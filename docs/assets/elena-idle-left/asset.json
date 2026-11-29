@@ -5,21 +5,21 @@
     "elena_idle_left_03.png",
     "elena_idle_left_04.png"
   ],
-  "sheet": "elena_idle_left_sheet.png",
-  "gif": "elena_idle_left_loop.gif",
-  "preview": "elena_idle_left_preview.png",
-  "sourceMetadata": "elena_idle_left_animation.json",
+  "durationsMs": [
+    730,
+    450,
+    120,
+    340
+  ],
   "footAnchor": {
     "x": 48,
     "y": 92
   },
-  "durationsMs": [
-    430,
-    240,
-    330,
-    400
-  ],
-  "qualityVerified": true,
-  "notes": "브라우저 검수용. 실제 게임 내 연결은 별도입니다.",
-  "gifLayout": "elena-review"
+  "sheet": "elena_idle_left_sheet.png",
+  "gif": "elena_idle_left_loop.gif",
+  "gifLayout": "elena-review",
+  "preview": "elena_idle_left_preview.png",
+  "sourceMetadata": "elena_idle_left_animation.json",
+  "loop": true,
+  "notes": "게임 내 의자·충돌 영역과의 결합은 미확인입니다. GIF는 검수 편의를 위해 반복합니다."
 }

@@ -16,21 +16,21 @@
     5
   ],
   "frameDurationsMs": [
+    130,
+    120,
     110,
-    100,
-    90,
-    110,
-    100,
-    90
+    130,
+    120,
+    110
   ],
-  "cycleDurationMs": 600,
+  "cycleDurationMs": 720,
   "poses": [
-    "left-contact",
-    "left-load",
-    "left-passing",
-    "right-contact",
-    "right-load",
-    "right-passing"
+    "contact-a",
+    "load-a",
+    "pass-a",
+    "contact-b",
+    "load-b",
+    "pass-b"
   ],
   "footAnchor": {
     "x": 48,

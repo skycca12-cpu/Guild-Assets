@@ -1,0 +1,115 @@
+{
+  "characterId": "elena",
+  "action": "drink",
+  "direction": "left",
+  "frameSize": {
+    "width": 96,
+    "height": 96
+  },
+  "frameCount": 6,
+  "frameOrder": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "frameDurationsMs": [
+    180,
+    120,
+    120,
+    220,
+    200,
+    260
+  ],
+  "cycleDurationMs": 1100,
+  "poses": [
+    "rest",
+    "lift",
+    "approach",
+    "consume",
+    "lower",
+    "settle"
+  ],
+  "footAnchor": {
+    "x": 48,
+    "y": 92
+  },
+  "propAnchors": {
+    "hand": [
+      null,
+      {
+        "x": 51,
+        "y": 57
+      },
+      {
+        "x": 52,
+        "y": 48
+      },
+      {
+        "x": 48,
+        "y": 42
+      },
+      {
+        "x": 54,
+        "y": 55
+      },
+      null
+    ],
+    "convention": "PNG 원점 기준 손 중심. null은 소품 숨김. 게임 장착 위치는 미검증."
+  },
+  "drawSize": 18,
+  "tileSize": 16,
+  "sampler": "nearest",
+  "loop": false,
+  "sheet": "elena_drink_sheet.png",
+  "frames": [
+    {
+      "x": 0,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "elena_drink_01.png"
+    },
+    {
+      "x": 96,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "elena_drink_02.png"
+    },
+    {
+      "x": 192,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "elena_drink_03.png"
+    },
+    {
+      "x": 288,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "elena_drink_04.png"
+    },
+    {
+      "x": 384,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "elena_drink_05.png"
+    },
+    {
+      "x": 480,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "elena_drink_06.png"
+    }
+  ],
+  "seatAnchor": {
+    "x": 62,
+    "y": 80
+  }
+}

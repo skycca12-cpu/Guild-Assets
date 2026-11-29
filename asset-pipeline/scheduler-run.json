@@ -1,7 +1,7 @@
 {
-  "at": "2026-11-29T21:16:39.709089+00:00",
+  "at": "2026-11-29T21:21:25.468809+00:00",
   "status": "produced",
-  "detail": "누적 중간 게시: 신규 정지 에셋 16개/16프레임(음료 4개, 상태 아이콘 12개). 엘레나 착석 3종과 정면·후면 걷기 재작화 5개/검수된 기존 프레임 슬롯 24개. 좌·우 걷기 재작화 후보와 대기 동작은 별도 검토 중입니다.",
-  "verifiedAssets": 33,
-  "verifiedFrames": 52
+  "detail": "이번 실행 신규 에셋 30개/40프레임: milk-full·beer-full·red-wine-full·white-wine-full 각 1, status-01~24 각 1, elena-eat·elena-drink 각 6. 별도 재작화 11개/기존 52슬롯: elena-sit·elena-seated·elena-stand 각 4, elena-walk 4방향 각 6, elena-idle 4방향 각 4. 실패 후보는 합계에서 제외했고 앞뒤 걸음이 교대하지 않던 측면 후보는 재작화했습니다. 실제 게임 조합과 사용 여부는 별도 검증이 필요합니다.",
+  "verifiedAssets": 53,
+  "verifiedFrames": 104
 }

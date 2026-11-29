@@ -14,14 +14,18 @@
     3
   ],
   "frameDurationsMs": [
+    650,
     430,
-    240,
-    330,
-    400
+    300,
+    330
   ],
-  "cycleDurationMs": 1400,
-  "effectiveFps": 2.857,
-  "loop": true,
+  "cycleDurationMs": 1710,
+  "poses": [
+    "rest",
+    "inhale",
+    "top",
+    "exhale"
+  ],
   "footAnchor": {
     "x": 48,
     "y": 92
@@ -30,6 +34,7 @@
   "drawSize": 18,
   "tileSize": 16,
   "sampler": "nearest",
+  "loop": true,
   "sheet": "elena_idle_up_sheet.png",
   "frames": [
     {

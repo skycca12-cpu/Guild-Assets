@@ -1,0 +1,29 @@
+{
+  "pngs": [
+    "elena_drink_01.png",
+    "elena_drink_02.png",
+    "elena_drink_03.png",
+    "elena_drink_04.png",
+    "elena_drink_05.png",
+    "elena_drink_06.png"
+  ],
+  "durationsMs": [
+    180,
+    120,
+    120,
+    220,
+    200,
+    260
+  ],
+  "footAnchor": {
+    "x": 48,
+    "y": 92
+  },
+  "sheet": "elena_drink_sheet.png",
+  "gif": "elena_drink_loop.gif",
+  "gifLayout": "elena-review",
+  "preview": "elena_drink_preview.png",
+  "sourceMetadata": "elena_drink_animation.json",
+  "loop": false,
+  "notes": "게임 내 의자·충돌 영역과의 결합은 미확인입니다. GIF는 검수 편의를 위해 반복합니다."
+}

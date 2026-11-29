@@ -33,7 +33,7 @@ for person,name in outcomes.items():
                            ('talk','대화 및 손짓',4),('clean','청소 및 정리',4)]:
         add('공통 생활 애니메이션',f'{person}-{action}',f'{name} {label}',n,'animation',[96,96],
             None if person=='elena' else missing,character=person,action=action,
-            **({'direction':'left'} if person=='elena' and action in ('sit','seated','stand') else {}))
+            **({'direction':'left'} if person=='elena' and action in ('sit','seated','stand','eat','drink') else {}))
     add('공통 생활 애니메이션',f'{person}-run-review',f'{name} 달리기 적용 확인',None,'review',hold='실제 게임에서 사용 여부 확인 필요')
 for i in range(1,11):
     for mood,title in enumerate(split(feelings),1):

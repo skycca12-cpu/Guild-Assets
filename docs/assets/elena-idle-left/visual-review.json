@@ -1,7 +1,7 @@
 {
-  "status": "failed",
-  "ruleset": "motion-v1",
-  "checkedAt": "2026-11-29T20:18:14.455059+00:00",
-  "signature": "e98a2a91b953d720ee8129fe8efde7f23ca43a1ebd162e871ff45d520a3538cb",
-  "notes": "소매와 옆머리 위치가 조금 달라지지만 어깨와 흉곽의 연동, 옷 주름 반응이 포즈로 읽히지 않습니다. 좌측 원화에 맞춰 지지점을 고정한 호흡 자세를 다시 그립니다."
+  "status": "passed",
+  "notes": "승인된 방향별 외형을 유지하는 전신 대기 자세를 재작화했습니다. 발은 공통 기준선에 고정되며 확대·18px 및 GIF 4상태를 확인했습니다.",
+  "checkedAt": "2026-11-29T21:21:23.643495+00:00",
+  "signature": "710a0b2daffaa172c8c372a427567a4c89d7ead462e31d89b250decc4fc646b6",
+  "ruleset": "motion-v1"
 }
