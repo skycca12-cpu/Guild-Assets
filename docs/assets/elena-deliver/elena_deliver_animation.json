@@ -1,0 +1,89 @@
+{
+  "characterId": "elena",
+  "action": "deliver",
+  "direction": "left",
+  "frameSize": {
+    "width": 96,
+    "height": 96
+  },
+  "frameCount": 4,
+  "frameOrder": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "frameDurationsMs": [
+    190,
+    150,
+    240,
+    250
+  ],
+  "cycleDurationMs": 830,
+  "poses": [
+    "cradle",
+    "reach",
+    "release",
+    "recover"
+  ],
+  "footAnchor": {
+    "x": 48,
+    "y": 92
+  },
+  "propAnchors": {
+    "item": [
+      {
+        "x": 44,
+        "y": 60
+      },
+      {
+        "x": 39,
+        "y": 56
+      },
+      {
+        "x": 35,
+        "y": 48
+      },
+      {
+        "x": 43,
+        "y": 61
+      }
+    ],
+    "convention": "기준 위치 초안 · 실제 게임 장착 미검증"
+  },
+  "drawSize": 18,
+  "tileSize": 16,
+  "sampler": "nearest",
+  "loop": false,
+  "sheet": "elena_deliver_sheet.png",
+  "frames": [
+    {
+      "x": 0,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "elena_deliver_01.png"
+    },
+    {
+      "x": 96,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "elena_deliver_02.png"
+    },
+    {
+      "x": 192,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "elena_deliver_03.png"
+    },
+    {
+      "x": 288,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "elena_deliver_04.png"
+    }
+  ]
+}

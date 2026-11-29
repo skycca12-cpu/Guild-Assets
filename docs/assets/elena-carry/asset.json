@@ -1,0 +1,25 @@
+{
+  "pngs": [
+    "elena_carry_01.png",
+    "elena_carry_02.png",
+    "elena_carry_03.png",
+    "elena_carry_04.png"
+  ],
+  "durationsMs": [
+    130,
+    160,
+    140,
+    160
+  ],
+  "footAnchor": {
+    "x": 48,
+    "y": 92
+  },
+  "sheet": "elena_carry_sheet.png",
+  "gif": "elena_carry_loop.gif",
+  "gifLayout": "elena-review",
+  "preview": "elena_carry_preview.png",
+  "sourceMetadata": "elena_carry_animation.json",
+  "loop": true,
+  "notes": "게임 내 의자·충돌 영역과의 결합은 미확인입니다. GIF는 검수 편의를 위해 반복합니다."
+}

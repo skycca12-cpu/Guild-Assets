@@ -1,0 +1,76 @@
+{
+  "characterId": "elena",
+  "action": "sleep",
+  "direction": "left",
+  "frameSize": {
+    "width": 96,
+    "height": 96
+  },
+  "frameCount": 4,
+  "frameOrder": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "frameDurationsMs": [
+    600,
+    420,
+    520,
+    440
+  ],
+  "cycleDurationMs": 1980,
+  "poses": [
+    "rest",
+    "inhale",
+    "hold",
+    "exhale"
+  ],
+  "footAnchor": {
+    "x": 48,
+    "y": 92
+  },
+  "propAnchors": {},
+  "drawSize": 18,
+  "tileSize": 16,
+  "sampler": "nearest",
+  "loop": true,
+  "sheet": "elena_sleep_sheet.png",
+  "frames": [
+    {
+      "x": 0,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "elena_sleep_01.png"
+    },
+    {
+      "x": 96,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "elena_sleep_02.png"
+    },
+    {
+      "x": 192,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "elena_sleep_03.png"
+    },
+    {
+      "x": 288,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "elena_sleep_04.png"
+    }
+  ],
+  "supportAnchors": {
+    "bed": {
+      "x": 55,
+      "y": 91
+    },
+    "coordinateSpace": "96px frame; game placement unverified"
+  }
+}

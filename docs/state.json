@@ -1017,16 +1017,40 @@
         96,
         96
       ],
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "direction": "left",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "elena_read_01.png",
+          "elena_read_02.png",
+          "elena_read_03.png",
+          "elena_read_04.png"
+        ],
+        "metadata": "elena_read_animation.json",
+        "sheet": "elena_read_sheet.png",
+        "gif": "elena_read_loop.gif",
+        "preview": "elena_read_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1795987629876824901,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "28d489ee1a4b975b95f930cea18513c4d9d62e939ee0f4946a7e79867d382e45",
+        "visualNotes": "가구와 책 없이도 내려다보는 시선, 받치는 팔과 페이지를 넘기는 손의 구분이 보입니다. 확대·18px 및 GIF 4상태를 확인했습니다. 책 배치는 미검증입니다.",
+        "visualCheckedAt": "2026-11-29T21:27:09.876547+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        480,
+        250,
+        230,
+        420
+      ],
+      "notes": "게임 내 의자·충돌 영역과의 결합은 미확인입니다. GIF는 검수 편의를 위해 반복합니다."
     },
     {
       "id": "elena-sleep",
@@ -1041,16 +1065,40 @@
         96,
         96
       ],
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "direction": "left",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "elena_sleep_01.png",
+          "elena_sleep_02.png",
+          "elena_sleep_03.png",
+          "elena_sleep_04.png"
+        ],
+        "metadata": "elena_sleep_animation.json",
+        "sheet": "elena_sleep_sheet.png",
+        "gif": "elena_sleep_loop.gif",
+        "preview": "elena_sleep_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1795987630017234121,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "2f3bea971210401974fec20fe643f7d2a18a2ad910c1309d5943d7c50cba88b7",
+        "visualNotes": "누운 신체의 옆모습과 머리·옷 드레이프를 새로 그렸습니다. 18px에서는 호흡이 미세하며 가구 없이도 옆잠이 구분됩니다.",
+        "visualCheckedAt": "2026-11-29T21:27:10.016975+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        600,
+        420,
+        520,
+        440
+      ],
+      "notes": "게임 내 의자·충돌 영역과의 결합은 미확인입니다. GIF는 검수 편의를 위해 반복합니다."
     },
     {
       "id": "elena-wake",
@@ -1065,16 +1113,40 @@
         96,
         96
       ],
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "direction": "left",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "elena_wake_01.png",
+          "elena_wake_02.png",
+          "elena_wake_03.png",
+          "elena_wake_04.png"
+        ],
+        "metadata": "elena_wake_animation.json",
+        "sheet": "elena_wake_sheet.png",
+        "gif": "elena_wake_loop.gif",
+        "preview": "elena_wake_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1795987630129156125,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "5ffc68b9c28c1a402908ba4227ed020350770429f216947fea1142e983eb1c9c",
+        "visualNotes": "팔꿈치와 손에 지지하며 옆잠에서 앉는 네 단계가 이어집니다. 실제 게임 침대 배치는 미검증입니다.",
+        "visualCheckedAt": "2026-11-29T21:27:10.128839+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        300,
+        240,
+        220,
+        320
+      ],
+      "notes": "게임 내 의자·충돌 영역과의 결합은 미확인입니다. GIF는 검수 편의를 위해 반복합니다."
     },
     {
       "id": "elena-carry",
@@ -1089,16 +1161,47 @@
         96,
         96
       ],
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "direction": "left",
+      "status": "revision",
+      "files": {
+        "pngs": [
+          "elena_carry_01.png",
+          "elena_carry_02.png",
+          "elena_carry_03.png",
+          "elena_carry_04.png"
+        ],
+        "metadata": "elena_carry_animation.json",
+        "sheet": "elena_carry_sheet.png",
+        "gif": "elena_carry_loop.gif",
+        "preview": "elena_carry_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1795987630471513492,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "failed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [
+          "anatomy 검수 통과 기록 필요",
+          "identity 검수 통과 기록 필요",
+          "propFree 검수 통과 기록 필요",
+          "zoomed 검수 통과 기록 필요",
+          "native 검수 통과 기록 필요",
+          "gif 검수 통과 기록 필요"
+        ],
+        "signature": "96520d69d08c26dcfaed22a005bd7aa5c700a1868bb01f3444c32c069f687fd0",
+        "visualNotes": "첫 후보의 2·4번에서 같은 가까운 부츠가 앞으로 나와 무게가 두 발로 교대하지 않습니다. 두 손 운반 자세는 구분되지만 보행 루프는 재작화가 필요합니다.",
+        "visualCheckedAt": "2026-11-29T21:27:10.471254+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        130,
+        160,
+        140,
+        160
+      ],
+      "notes": "게임 내 의자·충돌 영역과의 결합은 미확인입니다. GIF는 검수 편의를 위해 반복합니다."
     },
     {
       "id": "elena-deliver",
@@ -1113,16 +1216,40 @@
         96,
         96
       ],
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "direction": "left",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "elena_deliver_01.png",
+          "elena_deliver_02.png",
+          "elena_deliver_03.png",
+          "elena_deliver_04.png"
+        ],
+        "metadata": "elena_deliver_animation.json",
+        "sheet": "elena_deliver_sheet.png",
+        "gif": "elena_deliver_loop.gif",
+        "preview": "elena_deliver_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1795987630244965604,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "7007503a9f8cd5c126aae22b256d3d8e92727f3ab823b3ba5ff0d3d0c4020f66",
+        "visualNotes": "두 팔을 내밀 때 손, 소매, 어깨가 함께 움직입니다. 18px와 GIF에서 전달 후 돌아오는 자세를 확인했습니다.",
+        "visualCheckedAt": "2026-11-29T21:27:10.244646+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        190,
+        150,
+        240,
+        250
+      ],
+      "notes": "게임 내 의자·충돌 영역과의 결합은 미확인입니다. GIF는 검수 편의를 위해 반복합니다."
     },
     {
       "id": "elena-talk",
@@ -1137,16 +1264,40 @@
         96,
         96
       ],
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "direction": "left",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "elena_talk_01.png",
+          "elena_talk_02.png",
+          "elena_talk_03.png",
+          "elena_talk_04.png"
+        ],
+        "metadata": "elena_talk_animation.json",
+        "sheet": "elena_talk_sheet.png",
+        "gif": "elena_talk_loop.gif",
+        "preview": "elena_talk_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1795987630361553958,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "7c8901c4e5b0db35bd524937aafa452c4ba0ed7d8e58e3dcee2cf15d3634a2d3",
+        "visualNotes": "한 손을 들고 펼치는 몸짓이 양손 전달 동작과 구분됩니다. 18px 및 반복 GIF를 확인했습니다.",
+        "visualCheckedAt": "2026-11-29T21:27:10.361201+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        280,
+        190,
+        290,
+        340
+      ],
+      "notes": "게임 내 의자·충돌 영역과의 결합은 미확인입니다. GIF는 검수 편의를 위해 반복합니다."
     },
     {
       "id": "elena-clean",
@@ -36354,16 +36505,25 @@
       "frames": 1,
       "kind": "sprite",
       "interaction": true,
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "tools-01.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1795987630608530645,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "f69ea5b6f11d7c429627d563bb48252617bc67316a4265a7a29b0efbb926ef20",
+        "visualNotes": "24px에서 나무 자루와 직각 금속 날, 손잡이에서 금속으로 이어지는 윤곽이 읽힙니다.",
+        "visualCheckedAt": "2026-11-29T21:27:10.608309+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "24px 투명 소품. 게임 내 그립과 결합은 미검증입니다."
     },
     {
       "id": "tools-02",
@@ -36372,16 +36532,25 @@
       "frames": 1,
       "kind": "sprite",
       "interaction": true,
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "tools-02.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1795987630686338177,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "f10626a002387eb04002092c98671bedbd0f5bf772e1b481448904b5c4e968d1",
+        "visualNotes": "24px에서 구리 몸통과 물뿌리개 주둥이와 손잡이의 여백이 구분됩니다.",
+        "visualCheckedAt": "2026-11-29T21:27:10.686099+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "24px 투명 소품. 게임 내 그립과 결합은 미검증입니다."
     },
     {
       "id": "tools-03",
@@ -36390,16 +36559,25 @@
       "frames": 1,
       "kind": "sprite",
       "interaction": true,
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "tools-03.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1795987630767788913,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "4c89f2f85ab09f86669390dcfd8da677e56812411fdd1512c63c1589d783cb7c",
+        "visualNotes": "24px에서 밝은 천 주머니와 개방된 씨앗 입구가 어두운 보상 주머니와 구분됩니다.",
+        "visualCheckedAt": "2026-11-29T21:27:10.767519+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "24px 투명 소품. 게임 내 그립과 결합은 미검증입니다."
     },
     {
       "id": "tools-04",
@@ -36408,16 +36586,25 @@
       "frames": 1,
       "kind": "sprite",
       "interaction": true,
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "tools-04.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1795987630845419955,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "a08a146b74978983cf6a18870bbb1907512e9e91030620019560189b68a65324",
+        "visualNotes": "24px에서 엮은 바구니와 빈 내부 및 활꼴 손잡이를 확인했습니다.",
+        "visualCheckedAt": "2026-11-29T21:27:10.845209+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "24px 투명 소품. 게임 내 그립과 결합은 미검증입니다."
     },
     {
       "id": "tools-05",
@@ -36624,16 +36811,25 @@
       "frames": 1,
       "kind": "sprite",
       "interaction": true,
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "tools-16.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1795987630921863487,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "b4c978f65df238f93dddbd27bb68258ef76c154f7dd7f0edd4cb7c936d18aaae",
+        "visualNotes": "24px에서 어두운 철광석의 은빛 광물과 녹빛 갈색 결을 확인했습니다.",
+        "visualCheckedAt": "2026-11-29T21:27:10.921639+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "24px 투명 소품. 게임 내 그립과 결합은 미검증입니다."
     },
     {
       "id": "tools-17",
@@ -36642,16 +36838,25 @@
       "frames": 1,
       "kind": "sprite",
       "interaction": true,
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "tools-17.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1795987631000039825,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "3adc15b7cc6cf219d63a2b564bcc436a37a2056343b12d3c9eea604696a54dea",
+        "visualNotes": "24px에서 마력 수정의 보라빛 투명면과 어두운 기저가 분리됩니다.",
+        "visualCheckedAt": "2026-11-29T21:27:10.999760+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "24px 투명 소품. 게임 내 그립과 결합은 미검증입니다."
     },
     {
       "id": "tools-18",
@@ -36660,16 +36865,25 @@
       "frames": 1,
       "kind": "sprite",
       "interaction": true,
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "tools-18.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1795987631078178556,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "4b9b181f3fdceb207313e33de2afdeddba21c4eb789dbcfd600e2b652ba2d27d",
+        "visualNotes": "24px에서 미스릴의 은청색 밝은 결이 철광석·보라 수정과 구분됩니다.",
+        "visualCheckedAt": "2026-11-29T21:27:11.077945+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "24px 투명 소품. 게임 내 그립과 결합은 미검증입니다."
     },
     {
       "id": "tools-19",
@@ -36768,16 +36982,25 @@
       "frames": 1,
       "kind": "sprite",
       "interaction": true,
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "tools-24.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1795987631154342320,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "78f626072a4b7ca168d88295875a46ebc20095c653348f1d91445f4074860c4b",
+        "visualNotes": "24px에서 황동 마력코어 결합부 원형과 초록빛 중심석이 읽힙니다.",
+        "visualCheckedAt": "2026-11-29T21:27:11.154126+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "24px 투명 소품. 게임 내 그립과 결합은 미검증입니다."
     },
     {
       "id": "dungeon-01",
@@ -38860,16 +39083,25 @@
       "frames": 1,
       "kind": "sprite",
       "interaction": true,
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "effects-01.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1795987631230380217,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "e019c1f7d3ff0899ac38e2ad9da48d0f78f3cf4def4057fed3d718f76521af47",
+        "visualNotes": "24px에서 깃털의 잔결과 뾰족한 갈색 촉, 투명 여백을 확인했습니다.",
+        "visualCheckedAt": "2026-11-29T21:27:11.230164+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "24px 투명 소품. 게임 내 그립과 결합은 미검증입니다."
     },
     {
       "id": "effects-02",
@@ -38878,16 +39110,25 @@
       "frames": 1,
       "kind": "sprite",
       "interaction": true,
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "effects-02.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1795987631305985806,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "93f1ac932c25bc8e78c2baf79bf0a74f698180c6b066d37e6db14894c377f1b3",
+        "visualNotes": "24px에서 두꺼운 장부의 보랏빛 표지, 금장 모서리와 창백한 책장 면이 읽힙니다.",
+        "visualCheckedAt": "2026-11-29T21:27:11.305631+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "24px 투명 소품. 게임 내 그립과 결합은 미검증입니다."
     },
     {
       "id": "effects-03",
@@ -38896,16 +39137,25 @@
       "frames": 1,
       "kind": "sprite",
       "interaction": true,
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "effects-03.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1795987631381168775,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "fdd42984c05354035db57817eb91506e3536c97fd7eac94abcd4fb6a078dabcf",
+        "visualNotes": "24px에서 두루마리 가장자리와 붉은 밀랍 인장이 구분됩니다.",
+        "visualCheckedAt": "2026-11-29T21:27:11.380928+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "24px 투명 소품. 게임 내 그립과 결합은 미검증입니다."
     },
     {
       "id": "effects-04",
@@ -38914,16 +39164,25 @@
       "frames": 1,
       "kind": "sprite",
       "interaction": true,
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "effects-04.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1795987631458309352,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "ca3011bf9bbff1fd4fc17d8428430a48604a959c4bc84932cf0792c9e65753f3",
+        "visualNotes": "24px에서 묶은 주머니의 갈색 가죽과 밝은 황동 줄이 구분됩니다.",
+        "visualCheckedAt": "2026-11-29T21:27:11.458097+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "24px 투명 소품. 게임 내 그립과 결합은 미검증입니다."
     },
     {
       "id": "effects-05",
@@ -38932,16 +39191,25 @@
       "frames": 1,
       "kind": "sprite",
       "interaction": true,
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "effects-05.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1795987631528796993,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "47e62e06fa188ab3271915a5ae3fa61dcb7e4a0abe191dc82e6f32a5b6cb0d18",
+        "visualNotes": "24px에서 팬의 어두운 타원 면과 길게 이어지는 짧은 손잡이를 확인했습니다.",
+        "visualCheckedAt": "2026-11-29T21:27:11.528582+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "24px 투명 소품. 게임 내 그립과 결합은 미검증입니다."
     },
     {
       "id": "effects-06",
@@ -38950,16 +39218,25 @@
       "frames": 1,
       "kind": "sprite",
       "interaction": true,
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "effects-06.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1795987631605543042,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "33e92aa923d9f64cd0a62168c76f44ffd3ece96957234103ac7255f0f97107d9",
+        "visualNotes": "24px에서 국자의 밝은 통부분과 긴 자루가 프레임 내에서 끊기지 않습니다.",
+        "visualCheckedAt": "2026-11-29T21:27:11.605322+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "24px 투명 소품. 게임 내 그립과 결합은 미검증입니다."
     },
     {
       "id": "effects-07",
@@ -38968,16 +39245,25 @@
       "frames": 1,
       "kind": "sprite",
       "interaction": true,
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "effects-07.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1795987631680551944,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "6f7933d043543b60bf8383c3ec879974fce29c6a035b5d84cd402d6b77163d55",
+        "visualNotes": "24px에서 빈 사기 접시의 타원 테두리와 밝은 바닥이 읽힙니다.",
+        "visualCheckedAt": "2026-11-29T21:27:11.680043+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "24px 투명 소품. 게임 내 그립과 결합은 미검증입니다."
     },
     {
       "id": "effects-08",
@@ -38986,16 +39272,25 @@
       "frames": 1,
       "kind": "sprite",
       "interaction": true,
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "effects-08.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1795987631759696773,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "8fa9038b41a20203239a532d1fc2cd02d208066cc7414acdd381b1e5261c05d9",
+        "visualNotes": "24px에서 어두운 잔 내부, 금속 테두리와 좁은 받침대가 분리됩니다.",
+        "visualCheckedAt": "2026-11-29T21:27:11.759434+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "24px 투명 소품. 게임 내 그립과 결합은 미검증입니다."
     },
     {
       "id": "effects-09",
@@ -39102,16 +39397,16 @@
       "revision": 0
     },
     "공통 생활 애니메이션": {
-      "done": 13,
+      "done": 18,
       "total": 120,
-      "framesDone": 64,
+      "framesDone": 84,
       "framesTotal": 552,
       "unscoped": 6,
-      "generated": 13,
-      "filePassed": 13,
-      "visualPassed": 13,
-      "failed": 0,
-      "revision": 0
+      "generated": 19,
+      "filePassed": 19,
+      "visualPassed": 18,
+      "failed": 1,
+      "revision": 1
     },
     "초상화": {
       "done": 0,
@@ -39210,14 +39505,14 @@
       "revision": 0
     },
     "생산 도구": {
-      "done": 0,
+      "done": 8,
       "total": 24,
-      "framesDone": 0,
+      "framesDone": 8,
       "framesTotal": 24,
       "unscoped": 0,
-      "generated": 0,
-      "filePassed": 0,
-      "visualPassed": 0,
+      "generated": 8,
+      "filePassed": 8,
+      "visualPassed": 8,
       "failed": 0,
       "revision": 0
     },
@@ -39258,40 +39553,36 @@
       "revision": 0
     },
     "소품 및 이펙트": {
-      "done": 0,
+      "done": 8,
       "total": 13,
-      "framesDone": 0,
+      "framesDone": 8,
       "framesTotal": 13,
       "unscoped": 0,
-      "generated": 0,
-      "filePassed": 0,
-      "visualPassed": 0,
+      "generated": 8,
+      "filePassed": 8,
+      "visualPassed": 8,
       "failed": 0,
       "revision": 0
     }
   },
   "totals": {
-    "done": 53,
+    "done": 74,
     "total": 1618,
-    "framesDone": 104,
+    "framesDone": 140,
     "framesTotal": 5272,
     "unscoped": 7,
-    "generated": 53,
-    "filePassed": 53,
-    "visualPassed": 53,
-    "failed": 0,
-    "revision": 0
+    "generated": 75,
+    "filePassed": 75,
+    "visualPassed": 74,
+    "failed": 1,
+    "revision": 1
   },
   "briefing": {
     "active": [],
-    "revisions": [],
+    "revisions": [
+      "elena-carry"
+    ],
     "remaining": [
-      "elena-read",
-      "elena-sleep",
-      "elena-wake",
-      "elena-carry",
-      "elena-deliver",
-      "elena-talk",
       "elena-clean",
       "elena-reception-01",
       "elena-reception-02",
@@ -39455,10 +39746,6 @@
       "animal-1502-4",
       "animal-1503-5",
       "animal-1504-6",
-      "tools-01",
-      "tools-02",
-      "tools-03",
-      "tools-04",
       "tools-05",
       "tools-06",
       "tools-07",
@@ -39470,15 +39757,11 @@
       "tools-13",
       "tools-14",
       "tools-15",
-      "tools-16",
-      "tools-17",
-      "tools-18",
       "tools-19",
       "tools-20",
       "tools-21",
       "tools-22",
       "tools-23",
-      "tools-24",
       "dungeon-01",
       "dungeon-02",
       "dungeon-03",
@@ -39526,14 +39809,6 @@
       "beer-empty",
       "red-wine-empty",
       "white-wine-empty",
-      "effects-01",
-      "effects-02",
-      "effects-03",
-      "effects-04",
-      "effects-05",
-      "effects-06",
-      "effects-07",
-      "effects-08",
       "effects-09",
       "effects-10",
       "effects-11",
@@ -40860,14 +41135,19 @@
       "crop-species-review"
     ],
     "next": [
-      "elena-read",
-      "elena-sleep",
-      "elena-wake",
       "elena-carry",
-      "elena-deliver",
-      "elena-talk"
+      "elena-clean",
+      "elena-reception-01",
+      "elena-reception-02",
+      "elena-reception-03",
+      "elena-reception-04"
     ],
     "history": [
+      {
+        "at": "2026-11-29T21:27:10.535045+00:00",
+        "title": "독서·수면·기상·전달·대화 모션 검수 및 도구 세트 제작",
+        "detail": "기상과 수면의 공유 키를 확인했습니다. 첫 운반 후보는 앞발 교대가 없어 불합격 처리하고 재작화 중입니다. 농사·문구·주방·광물의 24px 아이콘을 준비했습니다."
+      },
       {
         "at": "2026-11-29T21:21:23.328825+00:00",
         "title": "엘레나 대기 4방향 재검수·식사와 음주 제작",
@@ -40953,9 +41233,35 @@
           "drink": {
             "missing": [],
             "pending": []
+          },
+          "read": {
+            "missing": [],
+            "pending": []
+          },
+          "sleep": {
+            "missing": [],
+            "pending": []
+          },
+          "wake": {
+            "missing": [],
+            "pending": []
+          },
+          "carry": {
+            "missing": [],
+            "pending": [
+              "left"
+            ]
+          },
+          "deliver": {
+            "missing": [],
+            "pending": []
+          },
+          "talk": {
+            "missing": [],
+            "pending": []
           }
         },
-        "actionsPending": 14
+        "actionsPending": 9
       },
       "sophia": {
         "directions": {
@@ -41988,6 +42294,116 @@
     },
     "statusHistory": [
       {
+        "at": "2026-11-29T21:27:15.823737+00:00",
+        "title": "엘레나 독서 · 대기 → 완료",
+        "detail": "가구와 책 없이도 내려다보는 시선, 받치는 팔과 페이지를 넘기는 손의 구분이 보입니다. 확대·18px 및 GIF 4상태를 확인했습니다. 책 배치는 미검증입니다."
+      },
+      {
+        "at": "2026-11-29T21:27:15.823737+00:00",
+        "title": "엘레나 수면 · 대기 → 완료",
+        "detail": "누운 신체의 옆모습과 머리·옷 드레이프를 새로 그렸습니다. 18px에서는 호흡이 미세하며 가구 없이도 옆잠이 구분됩니다."
+      },
+      {
+        "at": "2026-11-29T21:27:15.823737+00:00",
+        "title": "엘레나 기상 · 대기 → 완료",
+        "detail": "팔꿈치와 손에 지지하며 옆잠에서 앉는 네 단계가 이어집니다. 실제 게임 침대 배치는 미검증입니다."
+      },
+      {
+        "at": "2026-11-29T21:27:15.823737+00:00",
+        "title": "엘레나 운반 · 대기 → 수정 필요",
+        "detail": "첫 후보의 2·4번에서 같은 가까운 부츠가 앞으로 나와 무게가 두 발로 교대하지 않습니다. 두 손 운반 자세는 구분되지만 보행 루프는 재작화가 필요합니다."
+      },
+      {
+        "at": "2026-11-29T21:27:15.823737+00:00",
+        "title": "엘레나 물건 전달 · 대기 → 완료",
+        "detail": "두 팔을 내밀 때 손, 소매, 어깨가 함께 움직입니다. 18px와 GIF에서 전달 후 돌아오는 자세를 확인했습니다."
+      },
+      {
+        "at": "2026-11-29T21:27:15.823737+00:00",
+        "title": "엘레나 대화 및 손짓 · 대기 → 완료",
+        "detail": "한 손을 들고 펼치는 몸짓이 양손 전달 동작과 구분됩니다. 18px 및 반복 GIF를 확인했습니다."
+      },
+      {
+        "at": "2026-11-29T21:27:15.823737+00:00",
+        "title": "괭이 · 대기 → 완료",
+        "detail": "24px에서 나무 자루와 직각 금속 날, 손잡이에서 금속으로 이어지는 윤곽이 읽힙니다."
+      },
+      {
+        "at": "2026-11-29T21:27:15.823737+00:00",
+        "title": "물뿌리개 · 대기 → 완료",
+        "detail": "24px에서 구리 몸통과 물뿌리개 주둥이와 손잡이의 여백이 구분됩니다."
+      },
+      {
+        "at": "2026-11-29T21:27:15.823737+00:00",
+        "title": "씨앗 주머니 · 대기 → 완료",
+        "detail": "24px에서 밝은 천 주머니와 개방된 씨앗 입구가 어두운 보상 주머니와 구분됩니다."
+      },
+      {
+        "at": "2026-11-29T21:27:15.823737+00:00",
+        "title": "수확 바구니 · 대기 → 완료",
+        "detail": "24px에서 엮은 바구니와 빈 내부 및 활꼴 손잡이를 확인했습니다."
+      },
+      {
+        "at": "2026-11-29T21:27:15.823737+00:00",
+        "title": "철광석 · 대기 → 완료",
+        "detail": "24px에서 어두운 철광석의 은빛 광물과 녹빛 갈색 결을 확인했습니다."
+      },
+      {
+        "at": "2026-11-29T21:27:15.823737+00:00",
+        "title": "마력 수정 · 대기 → 완료",
+        "detail": "24px에서 마력 수정의 보라빛 투명면과 어두운 기저가 분리됩니다."
+      },
+      {
+        "at": "2026-11-29T21:27:15.823737+00:00",
+        "title": "미스릴 · 대기 → 완료",
+        "detail": "24px에서 미스릴의 은청색 밝은 결이 철광석·보라 수정과 구분됩니다."
+      },
+      {
+        "at": "2026-11-29T21:27:15.823737+00:00",
+        "title": "마력코어 강화 재료 · 대기 → 완료",
+        "detail": "24px에서 황동 마력코어 결합부 원형과 초록빛 중심석이 읽힙니다."
+      },
+      {
+        "at": "2026-11-29T21:27:15.823737+00:00",
+        "title": "깃펜 · 대기 → 완료",
+        "detail": "24px에서 깃털의 잔결과 뾰족한 갈색 촉, 투명 여백을 확인했습니다."
+      },
+      {
+        "at": "2026-11-29T21:27:15.823737+00:00",
+        "title": "장부 · 대기 → 완료",
+        "detail": "24px에서 두꺼운 장부의 보랏빛 표지, 금장 모서리와 창백한 책장 면이 읽힙니다."
+      },
+      {
+        "at": "2026-11-29T21:27:15.823737+00:00",
+        "title": "의뢰서 · 대기 → 완료",
+        "detail": "24px에서 두루마리 가장자리와 붉은 밀랍 인장이 구분됩니다."
+      },
+      {
+        "at": "2026-11-29T21:27:15.823737+00:00",
+        "title": "보상 주머니 · 대기 → 완료",
+        "detail": "24px에서 묶은 주머니의 갈색 가죽과 밝은 황동 줄이 구분됩니다."
+      },
+      {
+        "at": "2026-11-29T21:27:15.823737+00:00",
+        "title": "팬 · 대기 → 완료",
+        "detail": "24px에서 팬의 어두운 타원 면과 길게 이어지는 짧은 손잡이를 확인했습니다."
+      },
+      {
+        "at": "2026-11-29T21:27:15.823737+00:00",
+        "title": "국자 · 대기 → 완료",
+        "detail": "24px에서 국자의 밝은 통부분과 긴 자루가 프레임 내에서 끊기지 않습니다."
+      },
+      {
+        "at": "2026-11-29T21:27:15.823737+00:00",
+        "title": "접시 · 대기 → 완료",
+        "detail": "24px에서 빈 사기 접시의 타원 테두리와 밝은 바닥이 읽힙니다."
+      },
+      {
+        "at": "2026-11-29T21:27:15.823737+00:00",
+        "title": "잔 · 대기 → 완료",
+        "detail": "24px에서 어두운 잔 내부, 금속 테두리와 좁은 받침대가 분리됩니다."
+      },
+      {
         "at": "2026-11-29T21:21:28.089190+00:00",
         "title": "엘레나 정면 대기 · 수정 필요 → 완료",
         "detail": "승인된 방향별 외형을 유지하는 전신 대기 자세를 재작화했습니다. 발은 공통 기준선에 고정되며 확대·18px 및 GIF 4상태를 확인했습니다."
@@ -42026,125 +42442,15 @@
         "at": "2026-11-29T21:21:28.089190+00:00",
         "title": "엘레나 음주 · 대기 → 완료",
         "detail": "고개를 뒤로 보내고 손목을 기울이는 한 모금 동작을 확인했습니다. 확대·18px 및 GIF 6상태 검사를 통과했습니다. 게임 내 부착은 미검증입니다."
-      },
-      {
-        "at": "2026-11-29T21:21:28.089190+00:00",
-        "title": "질병 · 대기 → 완료",
-        "detail": "16px에서 갈색 유리관 테두리와 빨간 수은주, 녹색 구형 하단을 구분했습니다."
-      },
-      {
-        "at": "2026-11-29T21:21:28.089190+00:00",
-        "title": "부상 · 대기 → 완료",
-        "detail": "16px에서 두 붕대의 겹침과 밝은 중앙 패드가 읽힙니다."
-      },
-      {
-        "at": "2026-11-29T21:21:28.089190+00:00",
-        "title": "스트레스 · 대기 → 완료",
-        "detail": "16px에서 짙은 붉은 실타래의 꼬임과 투명 외곽을 확인했습니다."
-      },
-      {
-        "at": "2026-11-29T21:21:28.089190+00:00",
-        "title": "번식 가능 · 대기 → 완료",
-        "detail": "16px에서 높은 분홍 하트와 낮은 초록 하트가 한 쌍으로 구분돼 단일 애정 아이콘과 다릅니다."
-      },
-      {
-        "at": "2026-11-29T21:21:28.089190+00:00",
-        "title": "임신 · 대기 → 완료",
-        "detail": "16px에서 옆모습의 굽은 몸과 옅은 둥근 배가 구분되고 기존 부화 알과 혼동되지 않습니다."
-      },
-      {
-        "at": "2026-11-29T21:21:28.089190+00:00",
-        "title": "부화 대기 · 대기 → 완료",
-        "detail": "16px에서 밝은 알 윤곽과 상단 사선 금이 읽힙니다."
-      },
-      {
-        "at": "2026-11-29T21:21:28.089190+00:00",
-        "title": "성장 완료 · 대기 → 완료",
-        "detail": "16px에서 펼쳐진 잎과 흙 받침이 분리됩니다."
-      },
-      {
-        "at": "2026-11-29T21:21:28.089190+00:00",
-        "title": "생산물 수확 가능 · 대기 → 완료",
-        "detail": "16px에서 갈색 수확 바구니와 금빛 열매의 색이 분리됩니다."
-      },
-      {
-        "at": "2026-11-29T21:21:28.089190+00:00",
-        "title": "업무 완료 · 대기 → 완료",
-        "detail": "16px에서 장부의 녹색 체크가 배경 종이와 구분됩니다."
-      },
-      {
-        "at": "2026-11-29T21:21:28.089190+00:00",
-        "title": "업무 지연 · 대기 → 완료",
-        "detail": "16px에서 호박색 시계와 보라 보조 표시가 장부 아이콘과 구분됩니다."
-      },
-      {
-        "at": "2026-11-29T21:21:28.089190+00:00",
-        "title": "파업 · 대기 → 완료",
-        "detail": "16px에서 붉은 피켓의 막대와 가운데 밝은 주먹 실루엣을 확인했습니다."
-      },
-      {
-        "at": "2026-11-29T21:21:28.089190+00:00",
-        "title": "낚시 입질 · 대기 → 완료",
-        "detail": "16px 검사에서 파문 끝 두 곳이 분리돼 보정했습니다. 주황 찌와 청록 파문, 어두운 낚싯줄이 읽힙니다."
-      },
-      {
-        "at": "2026-11-29T21:16:42.151463+00:00",
-        "title": "엘레나 정면 걷기 · 수정 필요 → 완료",
-        "detail": "정면 원화와 동일한 외형에서 소품 없이 지지발과 반대 팔의 교대를 읽을 수 있습니다. 확대·18px·GIF 6상태를 검사했습니다. 게임 이동 속도는 미연동입니다."
-      },
-      {
-        "at": "2026-11-29T21:16:42.151463+00:00",
-        "title": "엘레나 후면 걷기 · 수정 필요 → 완료",
-        "detail": "후면의 리본과 올림머리를 유지하며 지지발과 들어 올린 발, 치마와 소매가 교대로 움직입니다. 확대·18px·GIF 6상태를 확인했습니다."
-      },
-      {
-        "at": "2026-11-29T21:16:42.151463+00:00",
-        "title": "기쁨 · 대기 → 완료",
-        "detail": "16px에서 금빛 웃는 태양의 광선과 중심 표정이 구분됩니다."
-      },
-      {
-        "at": "2026-11-29T21:16:42.151463+00:00",
-        "title": "만족 · 대기 → 완료",
-        "detail": "16px에서 연한 체크가 세이지색 인장과 명확히 분리됩니다."
-      },
-      {
-        "at": "2026-11-29T21:16:42.151463+00:00",
-        "title": "애정 · 대기 → 완료",
-        "detail": "16px에서 분홍 하트 윤곽과 작은 반사광이 읽힙니다."
-      },
-      {
-        "at": "2026-11-29T21:16:42.151463+00:00",
-        "title": "불만 · 대기 → 완료",
-        "detail": "16px에서 말풍선과 진한 가로 표시가 정돈되어 만족 체크와 구분됩니다."
-      },
-      {
-        "at": "2026-11-29T21:16:42.151463+00:00",
-        "title": "분노 · 대기 → 완료",
-        "detail": "16px에서 네 갈래 붉은 분노 표시가 읽히고 바깥 여백이 유지됩니다."
-      },
-      {
-        "at": "2026-11-29T21:16:42.151463+00:00",
-        "title": "놀람 · 대기 → 완료",
-        "detail": "16px에서 자주색 말풍선 가운데 노란 느낌표와 점이 구분됩니다."
-      },
-      {
-        "at": "2026-11-29T21:16:42.151463+00:00",
-        "title": "당황 · 대기 → 완료",
-        "detail": "16px에서 큰 땀방울과 작은 땀방울이 구분돼 목마름 단일 방울과 다릅니다."
-      },
-      {
-        "at": "2026-11-29T21:16:42.151463+00:00",
-        "title": "고민 · 대기 → 완료",
-        "detail": "16px에서 물음표와 생각 말풍선의 아래 꼬리가 읽힙니다."
       }
     ],
     "schedulerRun": {
-      "at": "2026-11-29T21:21:25.468809+00:00",
+      "at": "2026-11-29T21:27:12.623202+00:00",
       "status": "produced",
-      "detail": "이번 실행 신규 에셋 30개/40프레임: milk-full·beer-full·red-wine-full·white-wine-full 각 1, status-01~24 각 1, elena-eat·elena-drink 각 6. 별도 재작화 11개/기존 52슬롯: elena-sit·elena-seated·elena-stand 각 4, elena-walk 4방향 각 6, elena-idle 4방향 각 4. 실패 후보는 합계에서 제외했고 앞뒤 걸음이 교대하지 않던 측면 후보는 재작화했습니다. 실제 게임 조합과 사용 여부는 별도 검증이 필요합니다.",
-      "verifiedAssets": 53,
-      "verifiedFrames": 104
+      "detail": "누적 신규 검수 51개/76프레임: 음료 4, 상태 아이콘 24, 식사·음주 각 6, 독서·수면·기상·전달·대화 각 4, 생산 도구·소품 16. 별도 재작화 승인 11개/기존 52슬롯. 운반 첫 후보는 발 교대 실패로 제외하고 재작화 중.",
+      "verifiedAssets": 74,
+      "verifiedFrames": 140
     }
   },
-  "generatedAt": "2026-11-29T21:21:28.089190+00:00"
+  "generatedAt": "2026-11-29T21:27:15.823737+00:00"
 }

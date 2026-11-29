@@ -1,0 +1,93 @@
+{
+  "characterId": "elena",
+  "action": "read",
+  "direction": "left",
+  "frameSize": {
+    "width": 96,
+    "height": 96
+  },
+  "frameCount": 4,
+  "frameOrder": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "frameDurationsMs": [
+    480,
+    250,
+    230,
+    420
+  ],
+  "cycleDurationMs": 1380,
+  "poses": [
+    "gaze",
+    "scan",
+    "raise-page",
+    "turn"
+  ],
+  "footAnchor": {
+    "x": 48,
+    "y": 92
+  },
+  "propAnchors": {
+    "book": [
+      {
+        "x": 45,
+        "y": 65
+      },
+      {
+        "x": 44,
+        "y": 64
+      },
+      {
+        "x": 44,
+        "y": 64
+      },
+      {
+        "x": 45,
+        "y": 65
+      }
+    ],
+    "convention": "기준 위치 초안 · 실제 게임 장착 미검증"
+  },
+  "drawSize": 18,
+  "tileSize": 16,
+  "sampler": "nearest",
+  "loop": true,
+  "sheet": "elena_read_sheet.png",
+  "frames": [
+    {
+      "x": 0,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "elena_read_01.png"
+    },
+    {
+      "x": 96,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "elena_read_02.png"
+    },
+    {
+      "x": 192,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "elena_read_03.png"
+    },
+    {
+      "x": 288,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "elena_read_04.png"
+    }
+  ],
+  "seatAnchor": {
+    "x": 63,
+    "y": 80
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "ruleset": "motion-v1",
+  "reference": "승인 엘레나 좌측 정지 원화 및 재작화된 착석 키 포즈",
+  "mechanics": "팔꿈치를 굽히고 두 손을 몸 앞에 고정해 짐을 지지합니다. 골반과 양쪽 다리가 걸음을 이어가며, 근접 팔은 흔들리지 않습니다.",
+  "criterion": "짐 없이도 양팔이 앞으로 고정된 운반 자세가 일반 걷기와 구분되고 양쪽 부츠는 보폭을 교대합니다.",
+  "redraw": "팔·손의 지지 형태, 굽은 무릎과 양쪽 부츠의 가려짐, 치마와 흰 소매 외곽을 포즈마다 그렸습니다.",
+  "phases": [
+    {
+      "phase": "preparation",
+      "frames": [
+        1
+      ],
+      "notes": "양손과 몸통 앞에서 무게를 받습니다."
+    },
+    {
+      "phase": "action",
+      "frames": [
+        2,
+        3
+      ],
+      "notes": "앞발에 체중이 가고 반대 무릎이 통과합니다."
+    },
+    {
+      "phase": "completion",
+      "frames": [
+        4
+      ],
+      "notes": "반대편 발이 전진하며 같은 짐 높이를 유지합니다."
+    }
+  ],
+  "checks": {
+    "anatomy": {
+      "passed": false,
+      "notes": "실제 재생 검수 대기"
+    },
+    "identity": {
+      "passed": false,
+      "notes": "실제 재생 검수 대기"
+    },
+    "propFree": {
+      "passed": false,
+      "notes": "실제 재생 검수 대기"
+    },
+    "zoomed": {
+      "passed": false,
+      "notes": "실제 재생 검수 대기"
+    },
+    "native": {
+      "passed": false,
+      "notes": "실제 재생 검수 대기"
+    },
+    "gif": {
+      "passed": false,
+      "notes": "실제 재생 검수 대기"
+    }
+  }
+}

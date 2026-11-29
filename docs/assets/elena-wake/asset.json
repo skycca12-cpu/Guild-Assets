@@ -1,0 +1,25 @@
+{
+  "pngs": [
+    "elena_wake_01.png",
+    "elena_wake_02.png",
+    "elena_wake_03.png",
+    "elena_wake_04.png"
+  ],
+  "durationsMs": [
+    300,
+    240,
+    220,
+    320
+  ],
+  "footAnchor": {
+    "x": 48,
+    "y": 92
+  },
+  "sheet": "elena_wake_sheet.png",
+  "gif": "elena_wake_loop.gif",
+  "gifLayout": "elena-review",
+  "preview": "elena_wake_preview.png",
+  "sourceMetadata": "elena_wake_animation.json",
+  "loop": false,
+  "notes": "게임 내 의자·충돌 영역과의 결합은 미확인입니다. GIF는 검수 편의를 위해 반복합니다."
+}
