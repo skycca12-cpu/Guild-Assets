@@ -23,7 +23,7 @@ def export(folder_id,character,action,direction,source_paths,durations,poses,loo
         raise ValueError("expected 96×96 frames")
     directory=ASSETS/folder_id
     directory.mkdir(exist_ok=True,parents=True)
-    prefix=f'{character}_{action}'
+    prefix=f'{character}_{action}_{direction}' if action=='walk' else f'{character}_{action}'
     names=[f'{prefix}_{i+1:02}.png' for i in range(count)]
     with tempfile.TemporaryDirectory(dir=DATA) as temporary:
         scratch=Path(temporary)

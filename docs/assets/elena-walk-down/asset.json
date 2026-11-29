@@ -8,12 +8,12 @@
     "elena_walk_down_06.png"
   ],
   "durationsMs": [
+    130,
+    120,
     110,
-    100,
-    90,
-    110,
-    100,
-    90
+    130,
+    120,
+    110
   ],
   "footAnchor": {
     "x": 48,
@@ -24,5 +24,6 @@
   "gifLayout": "elena-review",
   "preview": "elena_walk_down_preview.png",
   "sourceMetadata": "elena_walk_down_animation.json",
-  "notes": "고정 좌표에서 반복하는 걷기 에셋 · 이동 속도는 게임에서 연동합니다."
+  "loop": true,
+  "notes": "게임 내 의자·충돌 영역과의 결합은 미확인입니다. GIF는 검수 편의를 위해 반복합니다."
 }

@@ -99,7 +99,7 @@
         96,
         96
       ],
-      "status": "revision",
+      "status": "complete",
       "files": {
         "pngs": [
           "elena_walk_down_01.png",
@@ -115,29 +115,27 @@
         "preview": "elena_walk_down_preview.png"
       },
       "errors": [],
-      "updated": 1795983495064099821,
+      "updated": 1795986998144132378,
       "quality": {
         "filesGenerated": true,
         "fileCheck": "passed",
-        "visualCheck": "failed",
+        "visualCheck": "passed",
         "motionRuleset": "motion-v1",
-        "motionFindings": [
-          "motion-v1 동작 설계·검수 기록 필요"
-        ],
-        "signature": "16bc565a68e1f9e95da38fdc5ee864083c7e9b45a0b525d64ce75c679c1058a6",
-        "visualNotes": "좌우 부츠의 높이는 교대하지만 머리와 상체가 거의 고정돼 지지발에 체중이 실리는 순간이 약합니다. 부츠 축척 변환이 무릎 굽힘을 대신합니다. 앞쪽 보행의 접지·부하·통과와 팔의 반대 움직임을 다시 그립니다.",
-        "visualCheckedAt": "2026-11-29T20:18:14.455059+00:00"
+        "motionFindings": [],
+        "signature": "0ec5eb6b7a96596b7f1ad8dc41e18a9aadf9fbc57b1cf2389d1e9410793c4a2a",
+        "visualNotes": "정면 원화와 동일한 외형에서 소품 없이 지지발과 반대 팔의 교대를 읽을 수 있습니다. 확대·18px·GIF 6상태를 검사했습니다. 게임 이동 속도는 미연동입니다.",
+        "visualCheckedAt": "2026-11-29T21:16:38.143768+00:00"
       },
       "verifiedFrames": 6,
       "timing": [
+        130,
+        120,
         110,
-        100,
-        90,
-        110,
-        100,
-        90
+        130,
+        120,
+        110
       ],
-      "notes": "고정 좌표에서 반복하는 걷기 에셋 · 이동 속도는 게임에서 연동합니다."
+      "notes": "게임 내 의자·충돌 영역과의 결합은 미확인입니다. GIF는 검수 편의를 위해 반복합니다."
     },
     {
       "id": "elena-static-left",
@@ -377,7 +375,7 @@
         96,
         96
       ],
-      "status": "revision",
+      "status": "complete",
       "files": {
         "pngs": [
           "elena_walk_up_01.png",
@@ -393,29 +391,27 @@
         "preview": "elena_walk_up_preview.png"
       },
       "errors": [],
-      "updated": 1795983495065277962,
+      "updated": 1795986998304622689,
       "quality": {
         "filesGenerated": true,
         "fileCheck": "passed",
-        "visualCheck": "failed",
+        "visualCheck": "passed",
         "motionRuleset": "motion-v1",
-        "motionFindings": [
-          "motion-v1 동작 설계·검수 기록 필요"
-        ],
-        "signature": "dda8d7555dc6703fefc4104577e72ac97fa34254051c203cd18e072c897bd296",
-        "visualNotes": "부츠 높이는 교대하지만 뒤쪽 골반의 중심 이동과 지지발 접지가 거의 표시되지 않습니다. 몸통, 옷자락, 다리의 관절 움직임이 함께 보이도록 새 포즈를 그립니다.",
-        "visualCheckedAt": "2026-11-29T20:18:14.455059+00:00"
+        "motionFindings": [],
+        "signature": "bdfbba388351349be6f60320ed560a9b37781b0b96dbd43940167e32103b7b1f",
+        "visualNotes": "후면의 리본과 올림머리를 유지하며 지지발과 들어 올린 발, 치마와 소매가 교대로 움직입니다. 확대·18px·GIF 6상태를 확인했습니다.",
+        "visualCheckedAt": "2026-11-29T21:16:38.304352+00:00"
       },
       "verifiedFrames": 6,
       "timing": [
+        130,
+        120,
         110,
-        100,
-        90,
-        110,
-        100,
-        90
+        130,
+        120,
+        110
       ],
-      "notes": "고정 좌표에서 반복하는 걷기 에셋 · 이동 속도는 게임에서 연동합니다."
+      "notes": "게임 내 의자·충돌 영역과의 결합은 미확인입니다. GIF는 검수 편의를 위해 반복합니다."
     },
     {
       "id": "elena-static-right",
@@ -38204,16 +38200,25 @@
         16,
         16
       ],
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "status-05.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1795986998384473019,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "8c6d17105809af3e05c706b9385d6e9c553019c6d2bbf0e51caa7604011378b5",
+        "visualNotes": "16px에서 금빛 웃는 태양의 광선과 중심 표정이 구분됩니다.",
+        "visualCheckedAt": "2026-11-29T21:16:38.384258+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "16px 투명 상태 아이콘"
     },
     {
       "id": "status-06",
@@ -38226,16 +38231,25 @@
         16,
         16
       ],
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "status-06.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1795986998467322636,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "3ab17310163990c994c770168cb83d072f23f93fe6caa48e63a94c4de59764ca",
+        "visualNotes": "16px에서 연한 체크가 세이지색 인장과 명확히 분리됩니다.",
+        "visualCheckedAt": "2026-11-29T21:16:38.466948+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "16px 투명 상태 아이콘"
     },
     {
       "id": "status-07",
@@ -38248,16 +38262,25 @@
         16,
         16
       ],
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "status-07.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1795986998560450578,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "9dd58895d5134c5db2530b1b2fe7525e150c483fb2f6f71a86a534d82d28146b",
+        "visualNotes": "16px에서 분홍 하트 윤곽과 작은 반사광이 읽힙니다.",
+        "visualCheckedAt": "2026-11-29T21:16:38.560127+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "16px 투명 상태 아이콘"
     },
     {
       "id": "status-08",
@@ -38270,16 +38293,25 @@
         16,
         16
       ],
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "status-08.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1795986998646835756,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "5841e891d78b858903323eb3775f5a83049ae01fdae3ed3e76a41c0983a48d6a",
+        "visualNotes": "16px에서 말풍선과 진한 가로 표시가 정돈되어 만족 체크와 구분됩니다.",
+        "visualCheckedAt": "2026-11-29T21:16:38.646463+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "16px 투명 상태 아이콘"
     },
     {
       "id": "status-09",
@@ -38292,16 +38324,25 @@
         16,
         16
       ],
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "status-09.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1795986998745750553,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "9655069c93599c667c68419f103ecf07aa7ffdcb6ffe623e7450500b4eeb103c",
+        "visualNotes": "16px에서 네 갈래 붉은 분노 표시가 읽히고 바깥 여백이 유지됩니다.",
+        "visualCheckedAt": "2026-11-29T21:16:38.745418+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "16px 투명 상태 아이콘"
     },
     {
       "id": "status-10",
@@ -38314,16 +38355,25 @@
         16,
         16
       ],
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "status-10.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1795986998827096260,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "42e1c88c7c3e8bd1621a01afecd918e2f4940680b1397858ea335d1f98eff2aa",
+        "visualNotes": "16px에서 자주색 말풍선 가운데 노란 느낌표와 점이 구분됩니다.",
+        "visualCheckedAt": "2026-11-29T21:16:38.826747+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "16px 투명 상태 아이콘"
     },
     {
       "id": "status-11",
@@ -38336,16 +38386,25 @@
         16,
         16
       ],
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "status-11.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1795986998910488340,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "33503867e381dabd90ab2136a36e94fa2649495f8824ecef340dc737a351411f",
+        "visualNotes": "16px에서 큰 땀방울과 작은 땀방울이 구분돼 목마름 단일 방울과 다릅니다.",
+        "visualCheckedAt": "2026-11-29T21:16:38.910138+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "16px 투명 상태 아이콘"
     },
     {
       "id": "status-12",
@@ -38358,16 +38417,25 @@
         16,
         16
       ],
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "status-12.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1795986999011501428,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "228149a4f3e8e85b07f3fc928e5c049f5d3ddaaada8963fc3c17abb153946555",
+        "visualNotes": "16px에서 물음표와 생각 말풍선의 아래 꼬리가 읽힙니다.",
+        "visualCheckedAt": "2026-11-29T21:16:39.011196+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "16px 투명 상태 아이콘"
     },
     {
       "id": "status-13",
@@ -38882,16 +38950,16 @@
       "revision": 0
     },
     "공통 생활 애니메이션": {
-      "done": 3,
+      "done": 5,
       "total": 120,
-      "framesDone": 12,
+      "framesDone": 24,
       "framesTotal": 552,
       "unscoped": 6,
       "generated": 11,
       "filePassed": 11,
-      "visualPassed": 3,
-      "failed": 8,
-      "revision": 8
+      "visualPassed": 5,
+      "failed": 6,
+      "revision": 6
     },
     "초상화": {
       "done": 0,
@@ -39026,14 +39094,14 @@
       "revision": 0
     },
     "상태 아이콘": {
-      "done": 4,
+      "done": 12,
       "total": 24,
-      "framesDone": 4,
+      "framesDone": 12,
       "framesTotal": 24,
       "unscoped": 0,
-      "generated": 4,
-      "filePassed": 4,
-      "visualPassed": 4,
+      "generated": 12,
+      "filePassed": 12,
+      "visualPassed": 12,
       "failed": 0,
       "revision": 0
     },
@@ -39051,26 +39119,24 @@
     }
   },
   "totals": {
-    "done": 23,
+    "done": 33,
     "total": 1618,
-    "framesDone": 32,
+    "framesDone": 52,
     "framesTotal": 5272,
     "unscoped": 7,
-    "generated": 31,
-    "filePassed": 31,
-    "visualPassed": 23,
-    "failed": 8,
-    "revision": 8
+    "generated": 39,
+    "filePassed": 39,
+    "visualPassed": 33,
+    "failed": 6,
+    "revision": 6
   },
   "briefing": {
     "active": [],
     "revisions": [
       "elena-idle-down",
-      "elena-walk-down",
       "elena-idle-left",
       "elena-walk-left",
       "elena-idle-up",
-      "elena-walk-up",
       "elena-idle-right",
       "elena-walk-right"
     ],
@@ -39317,14 +39383,6 @@
       "beer-empty",
       "red-wine-empty",
       "white-wine-empty",
-      "status-05",
-      "status-06",
-      "status-07",
-      "status-08",
-      "status-09",
-      "status-10",
-      "status-11",
-      "status-12",
       "status-13",
       "status-14",
       "status-15",
@@ -40671,14 +40729,19 @@
       "crop-species-review"
     ],
     "next": [
-      "elena-walk-down",
       "elena-walk-left",
-      "elena-walk-up",
       "elena-walk-right",
       "elena-idle-down",
-      "elena-idle-left"
+      "elena-idle-left",
+      "elena-idle-up",
+      "elena-idle-right"
     ],
     "history": [
+      {
+        "at": "2026-11-29T21:16:37.963829+00:00",
+        "title": "엘레나 정면·후면 걷기 재작화 및 상태 아이콘 추가",
+        "detail": "정면·후면 각 6프레임에서 지지발·부츠 원근과 반대 팔 교대를 검수했습니다. 초기 좌·우 후보는 두 보폭의 카메라 쪽 관절 전환이 약해 유지·재시도 중입니다. 상태 아이콘 8종은 16px에서 기호 구분을 확인했습니다."
+      },
       {
         "at": "2026-11-29T21:12:36.524612+00:00",
         "title": "착석 3종 재작화 및 상태 아이콘 4종 제작",
@@ -40734,9 +40797,7 @@
           "walk": {
             "missing": [],
             "pending": [
-              "down",
               "left",
-              "up",
               "right"
             ]
           },
@@ -40753,7 +40814,7 @@
             "pending": []
           }
         },
-        "actionsPending": 24
+        "actionsPending": 22
       },
       "sophia": {
         "directions": {
@@ -41786,6 +41847,56 @@
     },
     "statusHistory": [
       {
+        "at": "2026-11-29T21:16:42.151463+00:00",
+        "title": "엘레나 정면 걷기 · 수정 필요 → 완료",
+        "detail": "정면 원화와 동일한 외형에서 소품 없이 지지발과 반대 팔의 교대를 읽을 수 있습니다. 확대·18px·GIF 6상태를 검사했습니다. 게임 이동 속도는 미연동입니다."
+      },
+      {
+        "at": "2026-11-29T21:16:42.151463+00:00",
+        "title": "엘레나 후면 걷기 · 수정 필요 → 완료",
+        "detail": "후면의 리본과 올림머리를 유지하며 지지발과 들어 올린 발, 치마와 소매가 교대로 움직입니다. 확대·18px·GIF 6상태를 확인했습니다."
+      },
+      {
+        "at": "2026-11-29T21:16:42.151463+00:00",
+        "title": "기쁨 · 대기 → 완료",
+        "detail": "16px에서 금빛 웃는 태양의 광선과 중심 표정이 구분됩니다."
+      },
+      {
+        "at": "2026-11-29T21:16:42.151463+00:00",
+        "title": "만족 · 대기 → 완료",
+        "detail": "16px에서 연한 체크가 세이지색 인장과 명확히 분리됩니다."
+      },
+      {
+        "at": "2026-11-29T21:16:42.151463+00:00",
+        "title": "애정 · 대기 → 완료",
+        "detail": "16px에서 분홍 하트 윤곽과 작은 반사광이 읽힙니다."
+      },
+      {
+        "at": "2026-11-29T21:16:42.151463+00:00",
+        "title": "불만 · 대기 → 완료",
+        "detail": "16px에서 말풍선과 진한 가로 표시가 정돈되어 만족 체크와 구분됩니다."
+      },
+      {
+        "at": "2026-11-29T21:16:42.151463+00:00",
+        "title": "분노 · 대기 → 완료",
+        "detail": "16px에서 네 갈래 붉은 분노 표시가 읽히고 바깥 여백이 유지됩니다."
+      },
+      {
+        "at": "2026-11-29T21:16:42.151463+00:00",
+        "title": "놀람 · 대기 → 완료",
+        "detail": "16px에서 자주색 말풍선 가운데 노란 느낌표와 점이 구분됩니다."
+      },
+      {
+        "at": "2026-11-29T21:16:42.151463+00:00",
+        "title": "당황 · 대기 → 완료",
+        "detail": "16px에서 큰 땀방울과 작은 땀방울이 구분돼 목마름 단일 방울과 다릅니다."
+      },
+      {
+        "at": "2026-11-29T21:16:42.151463+00:00",
+        "title": "고민 · 대기 → 완료",
+        "detail": "16px에서 물음표와 생각 말풍선의 아래 꼬리가 읽힙니다."
+      },
+      {
         "at": "2026-11-29T21:12:40.116253+00:00",
         "title": "엘레나 앉기 · 수정 필요 → 완료",
         "detail": "승인 키 포즈에서 출발해 골반을 뒤로 이동하고 무릎을 굽히며 착석합니다. 가구 없는 18px·확대 실루엣과 실제 GIF 재생을 확인했습니다."
@@ -41884,60 +41995,15 @@
         "at": "2026-11-29T20:18:48.264217+00:00",
         "title": "엘레나 앉기 · 완료 → 수정 필요",
         "detail": "골반이 내려가는 동안 몸통과 머리가 거의 같은 각도로 평행 이동합니다. 고관절·무릎·발목의 연동과 엉덩이 후방 이동이 읽히지 않고, 마지막 자세에서 스커트와 부츠가 접힌 것처럼 이어집니다. 준비 자세부터 좌면 접촉까지 새로 작화합니다."
-      },
-      {
-        "at": "2026-11-29T20:18:48.264217+00:00",
-        "title": "엘레나 착석 유지 · 완료 → 수정 필요",
-        "detail": "앉기와 같은 하체 이음새가 남아 있고, 18px에서 손·무릎·옷자락이 겹칩니다. 4장 중 상체의 전체 높이 이동이 흉곽 호흡보다 두드러집니다. 발을 지지한 착석 자세와 호흡에 따른 옷 주름을 다시 그립니다."
-      },
-      {
-        "at": "2026-11-29T20:18:48.264217+00:00",
-        "title": "엘레나 일어서기 · 완료 → 수정 필요",
-        "detail": "앉기 중간 포즈를 역방향으로 사용해 상체가 먼저 앞으로 이동하고 발에서 밀어 올라오는 단계가 없습니다. 기립 전 체중 이동, 무릎·골반 신전과 안정 자세를 따로 설계합니다."
-      },
-      {
-        "at": "2026-11-29T20:03:57.249614+00:00",
-        "title": "엘레나 앉기 · 대기 → 완료",
-        "detail": "승인된 좌측 외형과 색상을 유지했습니다. 4프레임에서 골반이 내려가고 무릎과 손이 앞으로 이동합니다. 원본 및 18px 비교에서 최종 착석 윤곽을 확인했습니다. 실제 게임 의자와 배치 검수는 남아 있습니다."
-      },
-      {
-        "at": "2026-11-29T20:03:57.249614+00:00",
-        "title": "엘레나 착석 유지 · 대기 → 완료",
-        "detail": "착석 자세의 부츠와 머리·리본 색을 유지하고 상체의 작은 높이 변화를 확인했습니다. 18px에서는 호흡이 미세하게 보입니다. 실제 게임 의자와 배치 검수는 남아 있습니다."
-      },
-      {
-        "at": "2026-11-29T20:03:57.249614+00:00",
-        "title": "엘레나 일어서기 · 대기 → 완료",
-        "detail": "착석에서 일어설 때 무릎이 펴지고 마지막 프레임이 승인된 좌측 정지 자세에 이어집니다. 원본 및 18px 확대를 확인했습니다. 실제 게임 이동 연동은 남아 있습니다."
-      },
-      {
-        "at": "2026-11-29T19:22:14.080838+00:00",
-        "title": "엘레나 정면 걷기 · 대기 → 완료",
-        "detail": "정면 기준과 비교해 헤어·리본·의상 색이 일관됩니다. 좌우 부츠가 번갈아 지면에 닿고 18px에서도 든 발이 교대합니다. 실제 게임 이동 속도와의 연결은 미검증입니다."
-      },
-      {
-        "at": "2026-11-29T19:22:14.080838+00:00",
-        "title": "엘레나 좌측 걷기 · 대기 → 완료",
-        "detail": "좌측 원화의 얼굴, 옷, 뒤쪽 머리 실루엣을 유지했습니다. 늘어선 6프레임에서 두 발이 교대로 전후 이동하며 18px에서는 부츠 분리가 짧게 읽힙니다."
-      },
-      {
-        "at": "2026-11-29T19:22:14.080838+00:00",
-        "title": "엘레나 후면 걷기 · 대기 → 완료",
-        "detail": "후면 올림머리, 리본 위치와 스커트 색을 유지했습니다. 프레임별 부츠가 번갈아 지면에 닿는 것을 원본과 18px 비교에서 확인했습니다."
-      },
-      {
-        "at": "2026-11-29T19:22:14.080838+00:00",
-        "title": "엘레나 우측 걷기 · 대기 → 완료",
-        "detail": "우측 원화의 리본 위치와 머리 실루엣을 유지했습니다. 진행 방향으로 부츠가 번갈아 나오고 교차하는 것을 원본과 18px에서 확인했습니다."
       }
     ],
     "schedulerRun": {
-      "at": "2026-11-29T21:12:37.907212+00:00",
+      "at": "2026-11-29T21:16:39.709089+00:00",
       "status": "produced",
-      "detail": "중간 게시: 신규 정지 에셋 8개/8프레임(음료 4종, 상태 아이콘 4종). 엘레나 앉기·착석 유지·일어서기 3개/기존 슬롯 12개 교체 및 재검수 통과. 공유 연결 키는 신규 제작량에서 제외. 걷기 4방향 재작화 후보를 이어서 검수합니다.",
-      "verifiedAssets": 23,
-      "verifiedFrames": 32
+      "detail": "누적 중간 게시: 신규 정지 에셋 16개/16프레임(음료 4개, 상태 아이콘 12개). 엘레나 착석 3종과 정면·후면 걷기 재작화 5개/검수된 기존 프레임 슬롯 24개. 좌·우 걷기 재작화 후보와 대기 동작은 별도 검토 중입니다.",
+      "verifiedAssets": 33,
+      "verifiedFrames": 52
     }
   },
-  "generatedAt": "2026-11-29T21:12:40.116253+00:00"
+  "generatedAt": "2026-11-29T21:16:42.151463+00:00"
 }
