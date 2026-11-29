@@ -20807,7 +20807,11 @@
     "title": "잡초 땅",
     "frames": 1,
     "kind": "sprite",
-    "interaction": true
+    "interaction": true,
+    "size": [
+      32,
+      32
+    ]
   },
   {
     "id": "farm-02",
@@ -20815,7 +20819,11 @@
     "title": "정리된 맨땅",
     "frames": 1,
     "kind": "sprite",
-    "interaction": true
+    "interaction": true,
+    "size": [
+      32,
+      32
+    ]
   },
   {
     "id": "farm-03",
@@ -20823,7 +20831,11 @@
     "title": "갈아엎은 땅",
     "frames": 1,
     "kind": "sprite",
-    "interaction": true
+    "interaction": true,
+    "size": [
+      32,
+      32
+    ]
   },
   {
     "id": "farm-04",
@@ -20831,7 +20843,11 @@
     "title": "씨앗을 심은 땅",
     "frames": 1,
     "kind": "sprite",
-    "interaction": true
+    "interaction": true,
+    "size": [
+      32,
+      32
+    ]
   },
   {
     "id": "farm-05",
@@ -20839,7 +20855,11 @@
     "title": "물을 준 땅",
     "frames": 1,
     "kind": "sprite",
-    "interaction": true
+    "interaction": true,
+    "size": [
+      32,
+      32
+    ]
   },
   {
     "id": "farm-06",
@@ -20847,7 +20867,11 @@
     "title": "새싹",
     "frames": 1,
     "kind": "sprite",
-    "interaction": true
+    "interaction": true,
+    "size": [
+      32,
+      32
+    ]
   },
   {
     "id": "farm-07",
@@ -20855,7 +20879,11 @@
     "title": "성장 중인 작물",
     "frames": 1,
     "kind": "sprite",
-    "interaction": true
+    "interaction": true,
+    "size": [
+      32,
+      32
+    ]
   },
   {
     "id": "farm-08",
@@ -20863,7 +20891,11 @@
     "title": "수확 가능한 작물",
     "frames": 1,
     "kind": "sprite",
-    "interaction": true
+    "interaction": true,
+    "size": [
+      32,
+      32
+    ]
   },
   {
     "id": "farm-09",
@@ -20895,7 +20927,11 @@
     "title": "축사",
     "frames": 1,
     "kind": "sprite",
-    "interaction": true
+    "interaction": true,
+    "size": [
+      64,
+      64
+    ]
   },
   {
     "id": "farm-12",
@@ -20903,7 +20939,11 @@
     "title": "닭장",
     "frames": 1,
     "kind": "sprite",
-    "interaction": true
+    "interaction": true,
+    "size": [
+      48,
+      48
+    ]
   },
   {
     "id": "farm-13",
@@ -20911,7 +20951,11 @@
     "title": "울타리",
     "frames": 1,
     "kind": "sprite",
-    "interaction": true
+    "interaction": true,
+    "size": [
+      32,
+      32
+    ]
   },
   {
     "id": "farm-14",
@@ -20919,7 +20963,11 @@
     "title": "출입문",
     "frames": 1,
     "kind": "sprite",
-    "interaction": true
+    "interaction": true,
+    "size": [
+      32,
+      32
+    ]
   },
   {
     "id": "farm-15",
@@ -21424,7 +21472,11 @@
     "title": "모험가 입장 포털",
     "frames": 1,
     "kind": "sprite",
-    "interaction": true
+    "interaction": true,
+    "size": [
+      48,
+      48
+    ]
   },
   {
     "id": "dungeon-03",
@@ -21432,7 +21484,11 @@
     "title": "다음 층 이동 포털",
     "frames": 1,
     "kind": "sprite",
-    "interaction": true
+    "interaction": true,
+    "size": [
+      48,
+      48
+    ]
   },
   {
     "id": "dungeon-04",
@@ -21440,7 +21496,11 @@
     "title": "귀환 포털",
     "frames": 1,
     "kind": "sprite",
-    "interaction": true
+    "interaction": true,
+    "size": [
+      48,
+      48
+    ]
   },
   {
     "id": "dungeon-05",
@@ -21472,11 +21532,7 @@
     "title": "벽 횃불",
     "frames": 1,
     "kind": "sprite",
-    "interaction": true,
-    "size": [
-      32,
-      32
-    ]
+    "interaction": true
   },
   {
     "id": "dungeon-08",
@@ -21508,11 +21564,7 @@
     "title": "금화 더미",
     "frames": 1,
     "kind": "sprite",
-    "interaction": true,
-    "size": [
-      24,
-      24
-    ]
+    "interaction": true
   },
   {
     "id": "dungeon-11",
@@ -21520,11 +21572,7 @@
     "title": "장비 상자",
     "frames": 1,
     "kind": "sprite",
-    "interaction": true,
-    "size": [
-      32,
-      32
-    ]
+    "interaction": true
   },
   {
     "id": "dungeon-12",
@@ -21532,11 +21580,7 @@
     "title": "간식통",
     "frames": 1,
     "kind": "sprite",
-    "interaction": true,
-    "size": [
-      32,
-      32
-    ]
+    "interaction": true
   },
   {
     "id": "dungeon-13",

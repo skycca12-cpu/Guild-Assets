@@ -36546,16 +36546,29 @@
       "frames": 1,
       "kind": "sprite",
       "interaction": true,
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "size": [
+        32,
+        32
+      ],
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "farm-01.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1795990782544794159,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "f4dbf8464d1af702e48b4096ca5206be115046e8c89ec35b3576f5b0ea5e4c39",
+        "visualNotes": "지면 사각 윤곽 안의 낮은 잡초 무리가 정리된 흙과 구별됩니다. 투명 배경에서 확대와 원본 크기를 비교했습니다.",
+        "visualCheckedAt": "2026-11-29T22:19:42.544527+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "32px 투명 에셋. 배치·충돌·가림은 게임 연동에서 별도 검증합니다."
     },
     {
       "id": "farm-02",
@@ -36564,16 +36577,29 @@
       "frames": 1,
       "kind": "sprite",
       "interaction": true,
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "size": [
+        32,
+        32
+      ],
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "farm-02.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1795990782546101581,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "8aea685cc348a4953ff741b9ac099acfe7508aa6566399109622a07dae4240e6",
+        "visualNotes": "잡초가 없고 작은 알갱이만 남은 고른 흙이 읽힙니다. 투명 배경에서 확대와 원본 크기를 비교했습니다.",
+        "visualCheckedAt": "2026-11-29T22:19:42.545822+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "32px 투명 에셋. 배치·충돌·가림은 게임 연동에서 별도 검증합니다."
     },
     {
       "id": "farm-03",
@@ -36582,16 +36608,29 @@
       "frames": 1,
       "kind": "sprite",
       "interaction": true,
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "size": [
+        32,
+        32
+      ],
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "farm-03.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1795990782547200605,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "865b219e16327f0ee3b79548bc460795c53a125ada6162cdda0d870044baf7c5",
+        "visualNotes": "경사진 세 이랑과 빈 고랑이 파종 상태보다 매끈하게 보입니다. 투명 배경에서 확대와 원본 크기를 비교했습니다.",
+        "visualCheckedAt": "2026-11-29T22:19:42.547082+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "32px 투명 에셋. 배치·충돌·가림은 게임 연동에서 별도 검증합니다."
     },
     {
       "id": "farm-04",
@@ -36600,16 +36639,29 @@
       "frames": 1,
       "kind": "sprite",
       "interaction": true,
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "size": [
+        32,
+        32
+      ],
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "farm-04.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1795990782548333779,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "e2465ec8db9a0b096327b60f750a3846aa54ecc2d66848deebe780ac824ebcb0",
+        "visualNotes": "옆 상태와 이랑의 크기와 방향을 맞추고 고랑 속 밝은 씨앗을 구분했습니다. 투명 배경에서 확대와 원본 크기를 비교했습니다.",
+        "visualCheckedAt": "2026-11-29T22:19:42.548204+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "32px 투명 에셋. 배치·충돌·가림은 게임 연동에서 별도 검증합니다."
     },
     {
       "id": "farm-05",
@@ -36618,16 +36670,29 @@
       "frames": 1,
       "kind": "sprite",
       "interaction": true,
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "size": [
+        32,
+        32
+      ],
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "farm-05.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1795990782549269272,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "bcc93e9a577b6f757645f4e81c402657183b2856bb116f20c72183e40f37554c",
+        "visualNotes": "물을 준 흙의 어두운 색과 흙 위의 물기 하이라이트가 마른 흙과 구분됩니다. 투명 배경에서 확대와 원본 크기를 비교했습니다.",
+        "visualCheckedAt": "2026-11-29T22:19:42.549163+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "32px 투명 에셋. 배치·충돌·가림은 게임 연동에서 별도 검증합니다."
     },
     {
       "id": "farm-06",
@@ -36636,16 +36701,29 @@
       "frames": 1,
       "kind": "sprite",
       "interaction": true,
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "size": [
+        32,
+        32
+      ],
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "farm-06.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1795990782550196311,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "977ccf134b68ca9247614b43882fc3c042cb16933e73ca1f2ecb6cdc9ddfb5c5",
+        "visualNotes": "바닥에 심긴 작은 두 잎과 짧은 줄기가 다음 단계의 잎 무리와 다릅니다. 투명 배경에서 확대와 원본 크기를 비교했습니다.",
+        "visualCheckedAt": "2026-11-29T22:19:42.550097+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "32px 투명 에셋. 배치·충돌·가림은 게임 연동에서 별도 검증합니다."
     },
     {
       "id": "farm-07",
@@ -36654,16 +36732,29 @@
       "frames": 1,
       "kind": "sprite",
       "interaction": true,
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "size": [
+        32,
+        32
+      ],
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "farm-07.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1795990782551155409,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "814000222047a3249012f208079817bc64197227bdab95cd5d7fbe617e6964cc",
+        "visualNotes": "빽빽한 잎에 달린 덜 익은 녹색 열매가 바닥에 붙어 있습니다. 투명 배경에서 확대와 원본 크기를 비교했습니다.",
+        "visualCheckedAt": "2026-11-29T22:19:42.550987+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "32px 투명 에셋. 배치·충돌·가림은 게임 연동에서 별도 검증합니다."
     },
     {
       "id": "farm-08",
@@ -36672,16 +36763,29 @@
       "frames": 1,
       "kind": "sprite",
       "interaction": true,
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "size": [
+        32,
+        32
+      ],
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "farm-08.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1795990782552169087,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "3c66d387dc9c1eb9f4c2bde23e1b871b5a8e18d2095690659858722a084aa751",
+        "visualNotes": "같은 작물에서 붉어진 열매가 보이며 수확 상태가 녹색 열매와 구분됩니다. 투명 배경에서 확대와 원본 크기를 비교했습니다.",
+        "visualCheckedAt": "2026-11-29T22:19:42.552058+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "32px 투명 에셋. 배치·충돌·가림은 게임 연동에서 별도 검증합니다."
     },
     {
       "id": "farm-09",
@@ -36752,16 +36856,29 @@
       "frames": 1,
       "kind": "sprite",
       "interaction": true,
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "size": [
+        64,
+        64
+      ],
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "farm-11.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1795990782555199985,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "e5bb0887dcf178cf9cb3c0937935316aba9f1cb408c9146fc658d1470e7f5e16",
+        "visualNotes": "넓은 출입구와 둥근 경사의 기와지붕이 닭장과 구분됩니다. 투명 배경에서 확대와 원본 크기를 비교했습니다.",
+        "visualCheckedAt": "2026-11-29T22:19:42.554965+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "64px 투명 에셋. 배치·충돌·가림은 게임 연동에서 별도 검증합니다."
     },
     {
       "id": "farm-12",
@@ -36770,16 +36887,29 @@
       "frames": 1,
       "kind": "sprite",
       "interaction": true,
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "size": [
+        48,
+        48
+      ],
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "farm-12.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1795990782556709396,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "1a3eff97478157c69318012b3632bc1373020eda73dbb7a2e2df8b9003ff5fa1",
+        "visualNotes": "기둥 위 닭장과 경사로, 옆 둥지함을 구별했습니다. 투명 배경에서 확대와 원본 크기를 비교했습니다.",
+        "visualCheckedAt": "2026-11-29T22:19:42.556575+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "48px 투명 에셋. 배치·충돌·가림은 게임 연동에서 별도 검증합니다."
     },
     {
       "id": "farm-13",
@@ -36788,16 +36918,29 @@
       "frames": 1,
       "kind": "sprite",
       "interaction": true,
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "size": [
+        32,
+        32
+      ],
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "farm-13.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1795990782557507535,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "caf5bab11b2dfdd7bb4f2aeef0d59922d361416d386a80da6b16a8fd36020085",
+        "visualNotes": "양쪽 기둥에 고정된 수평 목재 울타리 세 줄을 확인했습니다. 투명 배경에서 확대와 원본 크기를 비교했습니다.",
+        "visualCheckedAt": "2026-11-29T22:19:42.557381+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "32px 투명 에셋. 배치·충돌·가림은 게임 연동에서 별도 검증합니다."
     },
     {
       "id": "farm-14",
@@ -36806,16 +36949,29 @@
       "frames": 1,
       "kind": "sprite",
       "interaction": true,
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "size": [
+        32,
+        32
+      ],
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "farm-14.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1795990782558369669,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "286bc5e8db57c8219bb4dff86f49d0a6fb45286a038de5122369a550a85de499",
+        "visualNotes": "사선 보강대와 양쪽 경첩이 있는 출입문이 평범한 울타리와 구분됩니다. 투명 배경에서 확대와 원본 크기를 비교했습니다.",
+        "visualCheckedAt": "2026-11-29T22:19:42.558229+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "32px 투명 에셋. 배치·충돌·가림은 게임 연동에서 별도 검증합니다."
     },
     {
       "id": "farm-15",
@@ -38149,16 +38305,29 @@
       "frames": 1,
       "kind": "sprite",
       "interaction": true,
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "size": [
+        48,
+        48
+      ],
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "dungeon-02.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1795990782560040268,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "582063518548f5eba74a8739e5fa1e5f23b058c94ee6127986b9426830b61c9b",
+        "visualNotes": "호박색 석조 입구와 전면의 푸른 차원막·턱이 한 실루엣으로 연결됩니다. 투명 배경에서 확대와 원본 크기를 비교했습니다.",
+        "visualCheckedAt": "2026-11-29T22:19:42.559919+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "48px 투명 에셋. 배치·충돌·가림은 게임 연동에서 별도 검증합니다."
     },
     {
       "id": "dungeon-03",
@@ -38167,16 +38336,29 @@
       "frames": 1,
       "kind": "sprite",
       "interaction": true,
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "size": [
+        48,
+        48
+      ],
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "dungeon-03.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1795990782562011461,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "7a6e5a4bb367cf3e831f18a10b16b5440d88980108b84b3c756884a054f67559",
+        "visualNotes": "계단과 수직 보라색 차원막이 다른 포털과 쉽게 구별됩니다. 투명 배경에서 확대와 원본 크기를 비교했습니다.",
+        "visualCheckedAt": "2026-11-29T22:19:42.561622+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "48px 투명 에셋. 배치·충돌·가림은 게임 연동에서 별도 검증합니다."
     },
     {
       "id": "dungeon-04",
@@ -38185,16 +38367,29 @@
       "frames": 1,
       "kind": "sprite",
       "interaction": true,
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "size": [
+        48,
+        48
+      ],
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "dungeon-04.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1795990782563659707,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "d2a880db87b5d014826137d49035dbc9cdb60f0e83bb8005152b777b741849a2",
+        "visualNotes": "둥근 청록색 고리와 받침이 다른 두 아치형 포털과 구분됩니다. 투명 배경에서 확대와 원본 크기를 비교했습니다.",
+        "visualCheckedAt": "2026-11-29T22:19:42.563506+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "48px 투명 에셋. 배치·충돌·가림은 게임 연동에서 별도 검증합니다."
     },
     {
       "id": "dungeon-05",
@@ -38265,10 +38460,6 @@
       "frames": 1,
       "kind": "sprite",
       "interaction": true,
-      "size": [
-        32,
-        32
-      ],
       "status": "complete",
       "files": {
         "pngs": [
@@ -38277,17 +38468,17 @@
         "metadata": "asset.json"
       },
       "errors": [],
-      "updated": 1795990646982748984,
+      "updated": 1795990682784392556,
       "quality": {
         "filesGenerated": true,
         "fileCheck": "passed",
         "visualCheck": "passed",
-        "signature": "25529b757e61d6148b5e204142e9744cd7823901f0b715606c717675130bfd27",
-        "visualNotes": "벽용 고정쇠와 호박색 불꽃이 하나의 횃불 실루엣에서 구분됩니다. 투명 배경에서 확대와 원본 크기를 비교했습니다.",
-        "visualCheckedAt": "2026-11-29T22:17:26.982634+00:00"
+        "signature": "0a3df20f39e292154031770003333b4a045de729fee9fd1e2fbaf26492287e36",
+        "visualNotes": "24px에서 두 불꽃 명암과 벽 고정부, 손잡이의 어두운 금속 윤곽이 읽힙니다.",
+        "visualCheckedAt": "2026-11-29T21:30:02.286433+00:00"
       },
       "verifiedFrames": 1,
-      "notes": "32px 투명 에셋. 배치·충돌·가림은 게임 연동에서 별도 검증합니다."
+      "notes": "24px 투명 소품. 게임 내 위치·충돌 결합은 미검증입니다."
     },
     {
       "id": "dungeon-08",
@@ -38358,10 +38549,6 @@
       "frames": 1,
       "kind": "sprite",
       "interaction": true,
-      "size": [
-        24,
-        24
-      ],
       "status": "complete",
       "files": {
         "pngs": [
@@ -38370,17 +38557,17 @@
         "metadata": "asset.json"
       },
       "errors": [],
-      "updated": 1795990646983739347,
+      "updated": 1795990682791545275,
       "quality": {
         "filesGenerated": true,
         "fileCheck": "passed",
         "visualCheck": "passed",
-        "signature": "95d5c8f6afc80f1f1692596af063b44defc89bd458e41e2452373abb36deaf0c",
-        "visualNotes": "쌓인 금화와 아래층에 겹친 낱개 동전들이 읽힙니다. 투명 배경에서 확대와 원본 크기를 비교했습니다.",
-        "visualCheckedAt": "2026-11-29T22:17:26.983654+00:00"
+        "signature": "045c122a5d161895e968d8fd3030eae89f8ebf1b4f1dd7fb68b00c6d28dc0f90",
+        "visualNotes": "24px에서 여러 금화 층의 금빛 하이라이트와 경사진 더미가 읽힙니다.",
+        "visualCheckedAt": "2026-11-29T21:30:02.362898+00:00"
       },
       "verifiedFrames": 1,
-      "notes": "24px 투명 에셋. 배치·충돌·가림은 게임 연동에서 별도 검증합니다."
+      "notes": "24px 투명 소품. 게임 내 위치·충돌 결합은 미검증입니다."
     },
     {
       "id": "dungeon-11",
@@ -38389,10 +38576,6 @@
       "frames": 1,
       "kind": "sprite",
       "interaction": true,
-      "size": [
-        32,
-        32
-      ],
       "status": "complete",
       "files": {
         "pngs": [
@@ -38401,17 +38584,17 @@
         "metadata": "asset.json"
       },
       "errors": [],
-      "updated": 1795990646984835046,
+      "updated": 1795990682800049066,
       "quality": {
         "filesGenerated": true,
         "fileCheck": "passed",
         "visualCheck": "passed",
-        "signature": "0699150d3f7b174141fad68ab7671bc6ebf1846e6380b10f0e2bbbf12e2102df",
-        "visualNotes": "어두운 장비 상자의 철제 보강과 칼 문장이 보물상자와 구별됩니다. 투명 배경에서 확대와 원본 크기를 비교했습니다.",
-        "visualCheckedAt": "2026-11-29T22:17:26.984752+00:00"
+        "signature": "017693d451817dfd1d45a2c24ce5424169202cc2c9d4b73ccc0297e36436a234",
+        "visualNotes": "24px에서 청회색 철 띠와 어두운 갈색 장비 상자의 창살 윤곽을 구분했습니다.",
+        "visualCheckedAt": "2026-11-29T21:30:02.446384+00:00"
       },
       "verifiedFrames": 1,
-      "notes": "32px 투명 에셋. 배치·충돌·가림은 게임 연동에서 별도 검증합니다."
+      "notes": "24px 투명 소품. 게임 내 위치·충돌 결합은 미검증입니다."
     },
     {
       "id": "dungeon-12",
@@ -38420,10 +38603,6 @@
       "frames": 1,
       "kind": "sprite",
       "interaction": true,
-      "size": [
-        32,
-        32
-      ],
       "status": "complete",
       "files": {
         "pngs": [
@@ -38432,17 +38611,17 @@
         "metadata": "asset.json"
       },
       "errors": [],
-      "updated": 1795990646986041099,
+      "updated": 1795990682808224702,
       "quality": {
         "filesGenerated": true,
         "fileCheck": "passed",
         "visualCheck": "passed",
-        "signature": "6d95c24346c8d69c57ec14f15fca33cd4e4ca6feae90701b5a7ce3f1167d09fc",
-        "visualNotes": "간식통의 뚜껑과 낮은 항아리 안의 밝은 빵 조각이 읽힙니다. 투명 배경에서 확대와 원본 크기를 비교했습니다.",
-        "visualCheckedAt": "2026-11-29T22:17:26.985957+00:00"
+        "signature": "644dd9a3246604386e9bd48a3592d04f74c7d283454509de304768c343d505da",
+        "visualNotes": "24px에서 목제 식기와 색이 다른 간식 조각, 숟가락의 외곽이 읽힙니다.",
+        "visualCheckedAt": "2026-11-29T21:30:02.533393+00:00"
       },
       "verifiedFrames": 1,
-      "notes": "32px 투명 에셋. 배치·충돌·가림은 게임 연동에서 별도 검증합니다."
+      "notes": "24px 투명 소품. 게임 내 위치·충돌 결합은 미검증입니다."
     },
     {
       "id": "dungeon-13",
@@ -40834,14 +41013,14 @@
       "revision": 0
     },
     "농장 및 목장": {
-      "done": 13,
+      "done": 25,
       "total": 25,
-      "framesDone": 13,
+      "framesDone": 25,
       "framesTotal": 25,
       "unscoped": 1,
-      "generated": 13,
-      "filePassed": 13,
-      "visualPassed": 13,
+      "generated": 25,
+      "filePassed": 25,
+      "visualPassed": 25,
       "failed": 0,
       "revision": 0
     },
@@ -40870,14 +41049,14 @@
       "revision": 0
     },
     "던전 시설": {
-      "done": 16,
+      "done": 19,
       "total": 19,
-      "framesDone": 16,
+      "framesDone": 19,
       "framesTotal": 19,
       "unscoped": 0,
-      "generated": 16,
-      "filePassed": 16,
-      "visualPassed": 16,
+      "generated": 19,
+      "filePassed": 19,
+      "visualPassed": 19,
       "failed": 0,
       "revision": 0
     },
@@ -40919,14 +41098,14 @@
     }
   },
   "totals": {
-    "done": 176,
+    "done": 191,
     "total": 1618,
-    "framesDone": 269,
+    "framesDone": 284,
     "framesTotal": 5272,
     "unscoped": 7,
-    "generated": 176,
-    "filePassed": 176,
-    "visualPassed": 176,
+    "generated": 191,
+    "filePassed": 191,
+    "visualPassed": 191,
     "failed": 0,
     "revision": 0
   },
@@ -40999,18 +41178,6 @@
       "kitchen-07",
       "kitchen-08",
       "kitchen-09",
-      "farm-01",
-      "farm-02",
-      "farm-03",
-      "farm-04",
-      "farm-05",
-      "farm-06",
-      "farm-07",
-      "farm-08",
-      "farm-11",
-      "farm-12",
-      "farm-13",
-      "farm-14",
       "animal-1488-1",
       "animal-1489-2",
       "animal-1490-3",
@@ -41032,9 +41199,6 @@
       "tools-09",
       "tools-13",
       "tools-15",
-      "dungeon-02",
-      "dungeon-03",
-      "dungeon-04",
       "fried-rice-held",
       "fried-rice-eating",
       "fried-rice-empty",
@@ -42385,14 +42549,19 @@
       "crop-species-review"
     ],
     "next": [
-      "farm-01",
-      "farm-05",
-      "farm-11",
-      "dungeon-02",
       "guild-2-01",
-      "guild-2-02"
+      "guild-2-03",
+      "guild-2-11",
+      "guild-2-15",
+      "guild-2-19",
+      "guild-2-23"
     ],
     "history": [
+      {
+        "at": "2026-11-29T22:19:43.877568+00:00",
+        "title": "세 번째 제작 묶음 검수 · 신규 99개 / 120프레임",
+        "detail": "농장 생육 단계 8점과 축사·닭장·울타리·출입문, 던전 포털 3점을 검수했습니다. 중간 게시에 중복된 던전 소품 4점은 시작 시점의 파일과 검수 기록으로 복원했습니다. 작물의 종별 생육 목록과 실제 맵 배치는 미확정입니다. 기존 교체 elena-carry 4. 191/1618개, 284/5272프레임. 다음은 guild-2-01, guild-2-03, guild-2-11, guild-2-15, guild-2-19, guild-2-23입니다."
+      },
       {
         "at": "2026-11-29T22:17:28.288319+00:00",
         "title": "두 번째 제작 묶음 검수 · 신규 84개 / 105프레임",
@@ -43589,6 +43758,81 @@
     },
     "statusHistory": [
       {
+        "at": "2026-11-29T22:19:48.047718+00:00",
+        "title": "잡초 땅 · 대기 → 완료",
+        "detail": "지면 사각 윤곽 안의 낮은 잡초 무리가 정리된 흙과 구별됩니다. 투명 배경에서 확대와 원본 크기를 비교했습니다."
+      },
+      {
+        "at": "2026-11-29T22:19:48.047718+00:00",
+        "title": "정리된 맨땅 · 대기 → 완료",
+        "detail": "잡초가 없고 작은 알갱이만 남은 고른 흙이 읽힙니다. 투명 배경에서 확대와 원본 크기를 비교했습니다."
+      },
+      {
+        "at": "2026-11-29T22:19:48.047718+00:00",
+        "title": "갈아엎은 땅 · 대기 → 완료",
+        "detail": "경사진 세 이랑과 빈 고랑이 파종 상태보다 매끈하게 보입니다. 투명 배경에서 확대와 원본 크기를 비교했습니다."
+      },
+      {
+        "at": "2026-11-29T22:19:48.047718+00:00",
+        "title": "씨앗을 심은 땅 · 대기 → 완료",
+        "detail": "옆 상태와 이랑의 크기와 방향을 맞추고 고랑 속 밝은 씨앗을 구분했습니다. 투명 배경에서 확대와 원본 크기를 비교했습니다."
+      },
+      {
+        "at": "2026-11-29T22:19:48.047718+00:00",
+        "title": "물을 준 땅 · 대기 → 완료",
+        "detail": "물을 준 흙의 어두운 색과 흙 위의 물기 하이라이트가 마른 흙과 구분됩니다. 투명 배경에서 확대와 원본 크기를 비교했습니다."
+      },
+      {
+        "at": "2026-11-29T22:19:48.047718+00:00",
+        "title": "새싹 · 대기 → 완료",
+        "detail": "바닥에 심긴 작은 두 잎과 짧은 줄기가 다음 단계의 잎 무리와 다릅니다. 투명 배경에서 확대와 원본 크기를 비교했습니다."
+      },
+      {
+        "at": "2026-11-29T22:19:48.047718+00:00",
+        "title": "성장 중인 작물 · 대기 → 완료",
+        "detail": "빽빽한 잎에 달린 덜 익은 녹색 열매가 바닥에 붙어 있습니다. 투명 배경에서 확대와 원본 크기를 비교했습니다."
+      },
+      {
+        "at": "2026-11-29T22:19:48.047718+00:00",
+        "title": "수확 가능한 작물 · 대기 → 완료",
+        "detail": "같은 작물에서 붉어진 열매가 보이며 수확 상태가 녹색 열매와 구분됩니다. 투명 배경에서 확대와 원본 크기를 비교했습니다."
+      },
+      {
+        "at": "2026-11-29T22:19:48.047718+00:00",
+        "title": "축사 · 대기 → 완료",
+        "detail": "넓은 출입구와 둥근 경사의 기와지붕이 닭장과 구분됩니다. 투명 배경에서 확대와 원본 크기를 비교했습니다."
+      },
+      {
+        "at": "2026-11-29T22:19:48.047718+00:00",
+        "title": "닭장 · 대기 → 완료",
+        "detail": "기둥 위 닭장과 경사로, 옆 둥지함을 구별했습니다. 투명 배경에서 확대와 원본 크기를 비교했습니다."
+      },
+      {
+        "at": "2026-11-29T22:19:48.047718+00:00",
+        "title": "울타리 · 대기 → 완료",
+        "detail": "양쪽 기둥에 고정된 수평 목재 울타리 세 줄을 확인했습니다. 투명 배경에서 확대와 원본 크기를 비교했습니다."
+      },
+      {
+        "at": "2026-11-29T22:19:48.047718+00:00",
+        "title": "출입문 · 대기 → 완료",
+        "detail": "사선 보강대와 양쪽 경첩이 있는 출입문이 평범한 울타리와 구분됩니다. 투명 배경에서 확대와 원본 크기를 비교했습니다."
+      },
+      {
+        "at": "2026-11-29T22:19:48.047718+00:00",
+        "title": "모험가 입장 포털 · 대기 → 완료",
+        "detail": "호박색 석조 입구와 전면의 푸른 차원막·턱이 한 실루엣으로 연결됩니다. 투명 배경에서 확대와 원본 크기를 비교했습니다."
+      },
+      {
+        "at": "2026-11-29T22:19:48.047718+00:00",
+        "title": "다음 층 이동 포털 · 대기 → 완료",
+        "detail": "계단과 수직 보라색 차원막이 다른 포털과 쉽게 구별됩니다. 투명 배경에서 확대와 원본 크기를 비교했습니다."
+      },
+      {
+        "at": "2026-11-29T22:19:48.047718+00:00",
+        "title": "귀환 포털 · 대기 → 완료",
+        "detail": "둥근 청록색 고리와 받침이 다른 두 아치형 포털과 구분됩니다. 투명 배경에서 확대와 원본 크기를 비교했습니다."
+      },
+      {
         "at": "2026-11-29T22:17:32.698671+00:00",
         "title": "장부 작성 · 대기 → 완료",
         "detail": "엉덩이와 부츠의 지지 위치를 유지하고 가까운 팔꿈치와 손목에서 짧은 필기 획이 움직입니다. 18px에서도 숙였다가 한 줄을 확인하는 고개와 아래의 작업 손이 보입니다. 의자나 장부를 빼도 아래를 보며 한 손으로 받쳐 쓰는 실루엣이 읽힙니다."
@@ -43662,90 +43906,15 @@
         "at": "2026-11-29T22:17:32.698671+00:00",
         "title": "스툴 · 대기 → 완료",
         "detail": "등받이 없는 원형 좌판과 아래의 가로 받침이 읽힙니다. 투명 배경에서 확대와 원본 크기를 비교했습니다."
-      },
-      {
-        "at": "2026-11-29T22:17:32.698671+00:00",
-        "title": "대기 벤치 · 대기 → 완료",
-        "detail": "긴 좌판, 아치형 팔걸이와 네모 받침으로 대기 벤치가 구분됩니다. 투명 배경에서 확대와 원본 크기를 비교했습니다."
-      },
-      {
-        "at": "2026-11-29T22:17:32.698671+00:00",
-        "title": "갑옷 장식 · 대기 → 완료",
-        "detail": "헬멧·견갑·다리가 받침 위에 놓이고 갑옷의 은색 면이 읽힙니다. 투명 배경에서 확대와 원본 크기를 비교했습니다."
-      },
-      {
-        "at": "2026-11-29T22:17:32.698671+00:00",
-        "title": "무기 거치대 · 대기 → 완료",
-        "detail": "세 무기의 길이와 손잡이가 나무 거치대 안에서 구분됩니다. 투명 배경에서 확대와 원본 크기를 비교했습니다."
-      },
-      {
-        "at": "2026-11-29T22:17:32.698671+00:00",
-        "title": "술통 · 대기 → 완료",
-        "detail": "목재 술통의 위쪽 원형 윤곽과 두 금속 띠를 확인했습니다. 투명 배경에서 확대와 원본 크기를 비교했습니다."
-      },
-      {
-        "at": "2026-11-29T22:17:32.698671+00:00",
-        "title": "식자재 상자 · 대기 → 완료",
-        "detail": "목재 식자재 상자 안의 빵, 채소와 병이 린넨 위에서 구분됩니다. 투명 배경에서 확대와 원본 크기를 비교했습니다."
-      },
-      {
-        "at": "2026-11-29T22:17:32.698671+00:00",
-        "title": "수리 모루 · 대기 → 완료",
-        "detail": "수리 모루의 한쪽 뿔과 목재 받침이 분리되어 읽힙니다. 투명 배경에서 확대와 원본 크기를 비교했습니다."
-      },
-      {
-        "at": "2026-11-29T22:17:32.698671+00:00",
-        "title": "약초 치료대 · 대기 → 완료",
-        "detail": "치료대의 유봉, 짙은 잎과 약병이 작업대 위에 읽힙니다. 투명 배경에서 확대와 원본 크기를 비교했습니다."
-      },
-      {
-        "at": "2026-11-29T22:17:32.698671+00:00",
-        "title": "출근 접수대 · 대기 → 완료",
-        "detail": "출근 접수대의 휘장, 장부와 우측 종이 대리석 테두리 안쪽에 잡힙니다. 투명 배경에서 확대와 원본 크기를 비교했습니다."
-      },
-      {
-        "at": "2026-11-29T22:17:32.698671+00:00",
-        "title": "집무실 책상 · 대기 → 완료",
-        "detail": "집무실 책상의 녹색 깔개와 서류, 높은 의자 등받이가 구분됩니다. 투명 배경에서 확대와 원본 크기를 비교했습니다."
-      },
-      {
-        "at": "2026-11-29T22:17:32.698671+00:00",
-        "title": "인사 장부 · 대기 → 완료",
-        "detail": "인사 장부의 두꺼운 책등, 잠금 띠와 묶인 책갈피가 읽힙니다. 투명 배경에서 확대와 원본 크기를 비교했습니다."
-      },
-      {
-        "at": "2026-11-29T22:17:32.698671+00:00",
-        "title": "비밀 통로 책장 · 대기 → 완료",
-        "detail": "책장의 아치와 두 개의 세로 칸, 중앙 잠금 장치로 비밀 통로를 표현합니다. 투명 배경에서 확대와 원본 크기를 비교했습니다."
-      },
-      {
-        "at": "2026-11-29T22:17:32.698671+00:00",
-        "title": "전용 주방 · 대기 → 완료",
-        "detail": "몬스터 주방의 주철 솥과 집기 선반·불길을 구분했습니다. 투명 배경에서 확대와 원본 크기를 비교했습니다."
-      },
-      {
-        "at": "2026-11-29T22:17:32.698671+00:00",
-        "title": "식탁 · 대기 → 완료",
-        "detail": "긴 식탁의 대칭 식기와 짙은 붉은 러너가 읽힙니다. 투명 배경에서 확대와 원본 크기를 비교했습니다."
-      },
-      {
-        "at": "2026-11-29T22:17:32.698671+00:00",
-        "title": "의자 · 대기 → 완료",
-        "detail": "목제 팔걸이와 붉은 등받이가 식탁에 맞는 팔걸이 의자로 구분됩니다. 투명 배경에서 확대와 원본 크기를 비교했습니다."
-      },
-      {
-        "at": "2026-11-29T22:17:32.698671+00:00",
-        "title": "오락기 · 대기 → 완료",
-        "detail": "오락기의 조작 패널과 보라색 화면이 위아래로 분리됩니다. 투명 배경에서 확대와 원본 크기를 비교했습니다."
       }
     ],
     "schedulerRun": {
-      "at": "2026-11-29T22:17:29.492583+00:00",
+      "at": "2026-11-29T22:19:45.122889+00:00",
       "status": "produced",
-      "detail": "두 번째 제작 묶음 검수 · 신규 84개 / 105프레임 (7개 동작, 정지 77점). 누적 176/1618개, 269/5272프레임, 규격 미확정 7개. 신규 동작별 프레임: 장부 작성 elena-reception-01 4, 깃펜 필기 elena-reception-02 4, 의뢰서 전달 elena-reception-03 4, 보상 전달 elena-reception-04 4, 접수 업무 elena-reception-05 4, 청소 및 정리 elena-reception-06 4, 모험가와 대화 elena-reception-07 4. 정지 에셋 (각 1프레임): guild-1-01, guild-1-02, guild-1-03, guild-1-04, guild-1-05, guild-1-06, guild-1-07, guild-1-08, guild-1-09, guild-1-10, guild-1-11, guild-1-12, guild-1-13, guild-1-14, guild-1-15, guild-1-16, guild-1-17, guild-1-18, guild-1-19, guild-1-20, guild-1-21, guild-1-22, guild-1-23, guild-1-24, guild-1-25, guild-1-26, guild-1-27, guild-1-28, monster-guild-01, monster-guild-02, monster-guild-03, monster-guild-04, monster-guild-05, monster-guild-06, monster-guild-07, monster-guild-08, monster-guild-09, monster-guild-10, monster-guild-11, monster-guild-12, monster-guild-13, monster-guild-14, monster-guild-15, monster-guild-16, monster-guild-17, monster-guild-18, monster-guild-19, monster-guild-20, farm-09, farm-10, farm-15, farm-16, farm-17, farm-18, farm-19, farm-20, farm-21, farm-22, farm-23, farm-24, farm-25, tools-20, tools-21, tools-22, tools-23, dungeon-01, dungeon-05, dungeon-06, dungeon-08, dungeon-09, dungeon-13, dungeon-14, dungeon-15, dungeon-16, dungeon-17, dungeon-18, dungeon-19. 기존 교체 8프레임: elena-carry 4, dungeon-07 1, dungeon-10 1, dungeon-11 1, dungeon-12 1. 현재 파일·시각 불합격: 없음. 미서명 후보: 없음. 앉기와 기존 청소의 골반 하강·발 지지를 GIF로 다시 확인했습니다. 접수 청소의 쓸기와 운반의 발 교대를 재작화했습니다. 초안이 에일 저장고, 온수 목욕, 휴게공간으로 판독되지 않아 해당 세 에셋을 교체하고 돼지고기와 휴게공간에서 떨어진 픽셀을 제거했습니다. 게임 배치·충돌은 미검증입니다. 이어서 할 작업: farm-01, farm-05, farm-11, dungeon-02, tools-24.",
-      "verifiedAssets": 176,
-      "verifiedFrames": 269
+      "detail": "세 번째 제작 묶음 검수 · 신규 99개 / 120프레임 (7개 동작, 정지 92점). 누적 191/1618개, 284/5272프레임, 규격 미확정 7개. 신규 동작별 프레임: 장부 작성 elena-reception-01 4, 깃펜 필기 elena-reception-02 4, 의뢰서 전달 elena-reception-03 4, 보상 전달 elena-reception-04 4, 접수 업무 elena-reception-05 4, 청소 및 정리 elena-reception-06 4, 모험가와 대화 elena-reception-07 4. 정지 에셋 (각 1프레임): guild-1-01, guild-1-02, guild-1-03, guild-1-04, guild-1-05, guild-1-06, guild-1-07, guild-1-08, guild-1-09, guild-1-10, guild-1-11, guild-1-12, guild-1-13, guild-1-14, guild-1-15, guild-1-16, guild-1-17, guild-1-18, guild-1-19, guild-1-20, guild-1-21, guild-1-22, guild-1-23, guild-1-24, guild-1-25, guild-1-26, guild-1-27, guild-1-28, monster-guild-01, monster-guild-02, monster-guild-03, monster-guild-04, monster-guild-05, monster-guild-06, monster-guild-07, monster-guild-08, monster-guild-09, monster-guild-10, monster-guild-11, monster-guild-12, monster-guild-13, monster-guild-14, monster-guild-15, monster-guild-16, monster-guild-17, monster-guild-18, monster-guild-19, monster-guild-20, farm-01, farm-02, farm-03, farm-04, farm-05, farm-06, farm-07, farm-08, farm-09, farm-10, farm-11, farm-12, farm-13, farm-14, farm-15, farm-16, farm-17, farm-18, farm-19, farm-20, farm-21, farm-22, farm-23, farm-24, farm-25, tools-20, tools-21, tools-22, tools-23, dungeon-01, dungeon-02, dungeon-03, dungeon-04, dungeon-05, dungeon-06, dungeon-08, dungeon-09, dungeon-13, dungeon-14, dungeon-15, dungeon-16, dungeon-17, dungeon-18, dungeon-19. 기존 교체 4프레임: elena-carry 4. 현재 파일·시각 불합격: 없음. 미서명 후보: 없음. 농장 생육 단계 8점과 축사·닭장·울타리·출입문, 던전 포털 3점을 검수했습니다. 중간 게시에 중복된 던전 소품 4점은 시작 시점의 파일과 검수 기록으로 복원했습니다. 작물의 종별 생육 목록과 실제 맵 배치는 미확정입니다. 이어서 할 작업: guild-2-01, guild-2-03, guild-2-11, guild-2-15, guild-2-19, guild-2-23.",
+      "verifiedAssets": 191,
+      "verifiedFrames": 284
     }
   },
-  "generatedAt": "2026-11-29T22:17:32.698671+00:00"
+  "generatedAt": "2026-11-29T22:19:48.047718+00:00"
 }

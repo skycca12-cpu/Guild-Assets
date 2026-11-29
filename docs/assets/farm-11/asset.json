@@ -1,0 +1,36 @@
+{
+  "pngs": [
+    "farm-11.png"
+  ],
+  "interaction": {
+    "size": {
+      "width": 64,
+      "height": 64
+    },
+    "anchor": {
+      "x": 32,
+      "y": 62
+    },
+    "placement": "floor",
+    "footprintTiles": [
+      2,
+      1
+    ],
+    "collision": {
+      "draftTiles": [
+        2,
+        1
+      ]
+    },
+    "approach": {
+      "side": "down",
+      "distanceTiles": 1
+    },
+    "visibility": {
+      "pivot": "bottom-center",
+      "separateOcclusionAsset": false
+    },
+    "integration": "draft; gameplay collision and approach need in-engine verification"
+  },
+  "notes": "64px 투명 에셋. 배치·충돌·가림은 게임 연동에서 별도 검증합니다."
+}
