@@ -1,7 +1,7 @@
 {
-  "at": "2026-11-29T21:27:12.623202+00:00",
+  "at": "2026-11-29T21:30:04.437577+00:00",
   "status": "produced",
-  "detail": "누적 신규 검수 51개/76프레임: 음료 4, 상태 아이콘 24, 식사·음주 각 6, 독서·수면·기상·전달·대화 각 4, 생산 도구·소품 16. 별도 재작화 승인 11개/기존 52슬롯. 운반 첫 후보는 발 교대 실패로 제외하고 재작화 중.",
-  "verifiedAssets": 74,
-  "verifiedFrames": 140
+  "detail": "신규 검수 통과 68개 에셋/96프레임. 신규 IDs 및 프레임: elena-eat=6, elena-drink=6, elena-read=4, elena-sleep=4, elena-wake=4, elena-deliver=4, elena-talk=4, elena-clean=4, tools-01=1, tools-02=1, tools-03=1, tools-04=1, tools-06=1, tools-07=1, tools-08=1, tools-10=1, tools-11=1, tools-12=1, tools-14=1, tools-16=1, tools-17=1, tools-18=1, tools-19=1, tools-24=1, dungeon-07=1, dungeon-10=1, dungeon-11=1, dungeon-12=1, milk-full=1, milk-empty=1, beer-full=1, beer-empty=1, red-wine-full=1, red-wine-empty=1, white-wine-full=1, white-wine-empty=1, status-01=1, status-02=1, status-03=1, status-04=1, status-05=1, status-06=1, status-07=1, status-08=1, status-09=1, status-10=1, status-11=1, status-12=1, status-13=1, status-14=1, status-15=1, status-16=1, status-17=1, status-18=1, status-19=1, status-20=1, status-21=1, status-22=1, status-23=1, status-24=1, effects-01=1, effects-02=1, effects-03=1, effects-04=1, effects-05=1, effects-06=1, effects-07=1, effects-08=1. 별도 재작화 11개/기존 슬롯 52프레임: elena-idle-down=4, elena-walk-down=6, elena-idle-left=4, elena-walk-left=6, elena-idle-up=4, elena-walk-up=6, elena-idle-right=4, elena-walk-right=6, elena-sit=4, elena-seated=4, elena-stand=4. 운반 재작화는 하중 교대가 확인되지 않아 실패로 두고 신규 집계에서 제외. 게임 내 배치·이동·소품 연동 미검증.",
+  "verifiedAssets": 91,
+  "verifiedFrames": 160
 }

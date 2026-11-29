@@ -1,0 +1,20 @@
+{
+  "pngs": [
+    "tools-06.png"
+  ],
+  "interaction": {
+    "context": "fishing-tool",
+    "collision": null,
+    "anchor": {
+      "x": 12,
+      "y": 22
+    },
+    "placement": "inventory",
+    "state": "base",
+    "lineTip": {
+      "x": 21,
+      "y": 4
+    }
+  },
+  "notes": "24px 투명 소품. 게임 내 위치·충돌 결합은 미검증입니다."
+}

@@ -1,12 +1,18 @@
 {
   "next": [
     "elena-carry",
-    "elena-clean",
     "elena-reception-01",
     "elena-reception-02",
-    "elena-reception-03"
+    "elena-reception-03",
+    "elena-reception-04",
+    "elena-reception-05"
   ],
   "history": [
+    {
+      "at": "2026-11-29T21:30:03.457286+00:00",
+      "title": "예약 실행 검수 완료 · 신규 68개 / 96프레임",
+      "detail": "기존 애니메이션 11개 52프레임은 재작화로 따로 집계했습니다. 운반 후보는 재시도 후에도 근거리 다리 하중 교대가 보이지 않아 수정 필요를 유지합니다. 게임 속도와 의자·소품 결합은 미검증입니다."
+    },
     {
       "at": "2026-11-29T21:27:10.535045+00:00",
       "title": "독서·수면·기상·전달·대화 모션 검수 및 도구 세트 제작",

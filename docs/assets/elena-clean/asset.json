@@ -1,0 +1,25 @@
+{
+  "pngs": [
+    "elena_clean_01.png",
+    "elena_clean_02.png",
+    "elena_clean_03.png",
+    "elena_clean_04.png"
+  ],
+  "durationsMs": [
+    210,
+    170,
+    230,
+    280
+  ],
+  "footAnchor": {
+    "x": 48,
+    "y": 92
+  },
+  "sheet": "elena_clean_sheet.png",
+  "gif": "elena_clean_loop.gif",
+  "gifLayout": "elena-review",
+  "preview": "elena_clean_preview.png",
+  "sourceMetadata": "elena_clean_animation.json",
+  "loop": false,
+  "notes": "게임 내 의자·충돌 영역과의 결합은 미확인입니다. GIF는 검수 편의를 위해 반복합니다."
+}

@@ -1,0 +1,16 @@
+{
+  "pngs": [
+    "dungeon-07.png"
+  ],
+  "interaction": {
+    "context": "craft-or-decor",
+    "collision": null,
+    "anchor": {
+      "x": 12,
+      "y": 22
+    },
+    "placement": "wall",
+    "state": "base"
+  },
+  "notes": "24px 투명 소품. 게임 내 위치·충돌 결합은 미검증입니다."
+}
