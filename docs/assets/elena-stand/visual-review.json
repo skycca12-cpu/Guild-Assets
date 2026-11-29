@@ -1,7 +1,7 @@
 {
-  "status": "failed",
-  "ruleset": "motion-v1",
-  "checkedAt": "2026-11-29T20:18:14.455059+00:00",
-  "signature": "0c5a3e0558c44618fea5cc91d411a40d7a48c91fab9e356eb6cc01b459585d5c",
-  "notes": "앉기 중간 포즈를 역방향으로 사용해 상체가 먼저 앞으로 이동하고 발에서 밀어 올라오는 단계가 없습니다. 기립 전 체중 이동, 무릎·골반 신전과 안정 자세를 따로 설계합니다."
+  "status": "passed",
+  "notes": "상체가 먼저 발 쪽으로 이동하고 무릎과 골반이 펴진 뒤 승인된 정지 키로 이어집니다. 원본 확대·18px·GIF를 확인했습니다.",
+  "checkedAt": "2026-11-29T21:12:36.924652+00:00",
+  "signature": "bae7dd4584c00a1464a8f9b52b35dcf7800d56ec3a843f0b177e5753028b58bd",
+  "ruleset": "motion-v1"
 }

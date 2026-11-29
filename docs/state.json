@@ -786,7 +786,7 @@
         96
       ],
       "direction": "left",
-      "status": "revision",
+      "status": "complete",
       "files": {
         "pngs": [
           "elena_sit_01.png",
@@ -800,27 +800,25 @@
         "preview": "elena_sit_preview.png"
       },
       "errors": [],
-      "updated": 1795983495066158684,
+      "updated": 1795986756676407905,
       "quality": {
         "filesGenerated": true,
         "fileCheck": "passed",
-        "visualCheck": "failed",
+        "visualCheck": "passed",
         "motionRuleset": "motion-v1",
-        "motionFindings": [
-          "motion-v1 동작 설계·검수 기록 필요"
-        ],
-        "signature": "3f2d52e6c8f239f7822b6a50637784b1fc8be2357f7ba6f2879e8a8f64280201",
-        "visualNotes": "골반이 내려가는 동안 몸통과 머리가 거의 같은 각도로 평행 이동합니다. 고관절·무릎·발목의 연동과 엉덩이 후방 이동이 읽히지 않고, 마지막 자세에서 스커트와 부츠가 접힌 것처럼 이어집니다. 준비 자세부터 좌면 접촉까지 새로 작화합니다.",
-        "visualCheckedAt": "2026-11-29T20:18:14.455059+00:00"
+        "motionFindings": [],
+        "signature": "5c1570de893540c7b6f8d9bb89177fc6d8cb1b7315e08f1be2740306ba967e43",
+        "visualNotes": "승인 키 포즈에서 출발해 골반을 뒤로 이동하고 무릎을 굽히며 착석합니다. 가구 없는 18px·확대 실루엣과 실제 GIF 재생을 확인했습니다.",
+        "visualCheckedAt": "2026-11-29T21:12:36.676144+00:00"
       },
       "verifiedFrames": 4,
       "timing": [
-        140,
+        200,
         120,
         130,
-        210
+        320
       ],
-      "notes": "왼쪽을 보는 의자 동작. 의자 이미지와 게임 배치 검수는 별도입니다."
+      "notes": "게임 내 의자·충돌 영역과의 결합은 미확인입니다. GIF는 검수 편의를 위해 반복합니다."
     },
     {
       "id": "elena-seated",
@@ -836,7 +834,7 @@
         96
       ],
       "direction": "left",
-      "status": "revision",
+      "status": "complete",
       "files": {
         "pngs": [
           "elena_seated_01.png",
@@ -850,27 +848,25 @@
         "preview": "elena_seated_preview.png"
       },
       "errors": [],
-      "updated": 1795983495066378009,
+      "updated": 1795986756812343537,
       "quality": {
         "filesGenerated": true,
         "fileCheck": "passed",
-        "visualCheck": "failed",
+        "visualCheck": "passed",
         "motionRuleset": "motion-v1",
-        "motionFindings": [
-          "motion-v1 동작 설계·검수 기록 필요"
-        ],
-        "signature": "d5e37112ec59034c6ae2c80afc10c5c28536f689f67b9a37a86387ad7e955165",
-        "visualNotes": "앉기와 같은 하체 이음새가 남아 있고, 18px에서 손·무릎·옷자락이 겹칩니다. 4장 중 상체의 전체 높이 이동이 흉곽 호흡보다 두드러집니다. 발을 지지한 착석 자세와 호흡에 따른 옷 주름을 다시 그립니다.",
-        "visualCheckedAt": "2026-11-29T20:18:14.455059+00:00"
+        "motionFindings": [],
+        "signature": "e55359c87148908c8beffbf951a6f70377220a605d5f295eed65fb483e4341e7",
+        "visualNotes": "착석 높이와 발 지지가 유지되며 흉곽 호흡과 깜빡임이 구분됩니다. 18px에서 호흡은 미세합니다.",
+        "visualCheckedAt": "2026-11-29T21:12:36.812022+00:00"
       },
       "verifiedFrames": 4,
       "timing": [
-        440,
-        170,
-        450,
-        170
+        570,
+        350,
+        110,
+        300
       ],
-      "notes": "왼쪽을 보는 의자 동작. 의자 이미지와 게임 배치 검수는 별도입니다."
+      "notes": "게임 내 의자·충돌 영역과의 결합은 미확인입니다. GIF는 검수 편의를 위해 반복합니다."
     },
     {
       "id": "elena-stand",
@@ -886,7 +882,7 @@
         96
       ],
       "direction": "left",
-      "status": "revision",
+      "status": "complete",
       "files": {
         "pngs": [
           "elena_stand_01.png",
@@ -900,27 +896,25 @@
         "preview": "elena_stand_preview.png"
       },
       "errors": [],
-      "updated": 1795983495066594589,
+      "updated": 1795986756924927038,
       "quality": {
         "filesGenerated": true,
         "fileCheck": "passed",
-        "visualCheck": "failed",
+        "visualCheck": "passed",
         "motionRuleset": "motion-v1",
-        "motionFindings": [
-          "motion-v1 동작 설계·검수 기록 필요"
-        ],
-        "signature": "0c5a3e0558c44618fea5cc91d411a40d7a48c91fab9e356eb6cc01b459585d5c",
-        "visualNotes": "앉기 중간 포즈를 역방향으로 사용해 상체가 먼저 앞으로 이동하고 발에서 밀어 올라오는 단계가 없습니다. 기립 전 체중 이동, 무릎·골반 신전과 안정 자세를 따로 설계합니다.",
-        "visualCheckedAt": "2026-11-29T20:18:14.455059+00:00"
+        "motionFindings": [],
+        "signature": "bae7dd4584c00a1464a8f9b52b35dcf7800d56ec3a843f0b177e5753028b58bd",
+        "visualNotes": "상체가 먼저 발 쪽으로 이동하고 무릎과 골반이 펴진 뒤 승인된 정지 키로 이어집니다. 원본 확대·18px·GIF를 확인했습니다.",
+        "visualCheckedAt": "2026-11-29T21:12:36.924652+00:00"
       },
       "verifiedFrames": 4,
       "timing": [
-        100,
-        110,
-        140,
-        220
+        150,
+        190,
+        160,
+        260
       ],
-      "notes": "왼쪽을 보는 의자 동작. 의자 이미지와 게임 배치 검수는 별도입니다."
+      "notes": "게임 내 의자·충돌 영역과의 결합은 미확인입니다. GIF는 검수 편의를 위해 반복합니다."
     },
     {
       "id": "elena-eat",
@@ -38086,16 +38080,25 @@
         16,
         16
       ],
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "status-01.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1795986757011767754,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "7bce198cd4db009de788fd3f9f9cc3b3d3a76640b310ee165d4064582c77dbfa",
+        "visualNotes": "16px에서 황금빛 빵 윤곽과 칼집이 분리되고, 기존 음식 팔레트와 어울립니다.",
+        "visualCheckedAt": "2026-11-29T21:12:37.011469+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "16px 투명 UI 상태 아이콘"
     },
     {
       "id": "status-02",
@@ -38108,16 +38111,25 @@
         16,
         16
       ],
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "status-02.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1795986757092126385,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "c2ae429ebed471e0759f303d41937480919e873e96472fb8726a088f2b176a11",
+        "visualNotes": "16px에서 물방울의 끝, 하이라이트와 청색 윤곽이 읽힙니다.",
+        "visualCheckedAt": "2026-11-29T21:12:37.091801+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "16px 투명 UI 상태 아이콘"
     },
     {
       "id": "status-03",
@@ -38130,16 +38142,25 @@
         16,
         16
       ],
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "status-03.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1795986757179815410,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "8e93f712168c80344622e7678666c095d3c0517ecea51a6cf56fcb6db53bd0c1",
+        "visualNotes": "16px에서 모래시계 상·하단의 테두리와 보라색으로 쌓인 모래를 구분했습니다.",
+        "visualCheckedAt": "2026-11-29T21:12:37.179475+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "16px 투명 UI 상태 아이콘"
     },
     {
       "id": "status-04",
@@ -38152,16 +38173,25 @@
         16,
         16
       ],
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "status-04.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1795986757258424445,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "94848ded7296fa7a40675ec7fde3c8b609787fff8fc20bbbad289beb14e01fe9",
+        "visualNotes": "16px에서 수면을 뜻하는 보라색 초승달의 두 끝과 안쪽 여백을 확인했습니다.",
+        "visualCheckedAt": "2026-11-29T21:12:37.258151+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "16px 투명 UI 상태 아이콘"
     },
     {
       "id": "status-05",
@@ -38852,16 +38882,16 @@
       "revision": 0
     },
     "공통 생활 애니메이션": {
-      "done": 0,
+      "done": 3,
       "total": 120,
-      "framesDone": 0,
+      "framesDone": 12,
       "framesTotal": 552,
       "unscoped": 6,
       "generated": 11,
       "filePassed": 11,
-      "visualPassed": 0,
-      "failed": 11,
-      "revision": 11
+      "visualPassed": 3,
+      "failed": 8,
+      "revision": 8
     },
     "초상화": {
       "done": 0,
@@ -38996,14 +39026,14 @@
       "revision": 0
     },
     "상태 아이콘": {
-      "done": 0,
+      "done": 4,
       "total": 24,
-      "framesDone": 0,
+      "framesDone": 4,
       "framesTotal": 24,
       "unscoped": 0,
-      "generated": 0,
-      "filePassed": 0,
-      "visualPassed": 0,
+      "generated": 4,
+      "filePassed": 4,
+      "visualPassed": 4,
       "failed": 0,
       "revision": 0
     },
@@ -39021,16 +39051,16 @@
     }
   },
   "totals": {
-    "done": 16,
+    "done": 23,
     "total": 1618,
-    "framesDone": 16,
+    "framesDone": 32,
     "framesTotal": 5272,
     "unscoped": 7,
-    "generated": 27,
-    "filePassed": 27,
-    "visualPassed": 16,
-    "failed": 11,
-    "revision": 11
+    "generated": 31,
+    "filePassed": 31,
+    "visualPassed": 23,
+    "failed": 8,
+    "revision": 8
   },
   "briefing": {
     "active": [],
@@ -39042,10 +39072,7 @@
       "elena-idle-up",
       "elena-walk-up",
       "elena-idle-right",
-      "elena-walk-right",
-      "elena-sit",
-      "elena-seated",
-      "elena-stand"
+      "elena-walk-right"
     ],
     "remaining": [
       "elena-eat",
@@ -39290,10 +39317,6 @@
       "beer-empty",
       "red-wine-empty",
       "white-wine-empty",
-      "status-01",
-      "status-02",
-      "status-03",
-      "status-04",
       "status-05",
       "status-06",
       "status-07",
@@ -40648,14 +40671,19 @@
       "crop-species-review"
     ],
     "next": [
-      "elena-sit",
-      "elena-seated",
-      "elena-stand",
       "elena-walk-down",
       "elena-walk-left",
-      "elena-walk-up"
+      "elena-walk-up",
+      "elena-walk-right",
+      "elena-idle-down",
+      "elena-idle-left"
     ],
     "history": [
+      {
+        "at": "2026-11-29T21:12:36.524612+00:00",
+        "title": "착석 3종 재작화 및 상태 아이콘 4종 제작",
+        "detail": "골반 후방 하강과 발 지지, 기립 전 상체 전방 이동을 새 포즈로 그렸습니다. 확대·18px·GIF 4상태 및 연결 프레임 일치를 확인했습니다. 상태 아이콘은 배고픔·목마름·피곤함·수면입니다. 게임 의자 배치 확인은 남았습니다."
+      },
       {
         "at": "2026-11-29T21:08:01.672708+00:00",
         "title": "음료 4종 담긴 상태 제작",
@@ -40714,24 +40742,18 @@
           },
           "sit": {
             "missing": [],
-            "pending": [
-              "left"
-            ]
+            "pending": []
           },
           "seated": {
             "missing": [],
-            "pending": [
-              "left"
-            ]
+            "pending": []
           },
           "stand": {
             "missing": [],
-            "pending": [
-              "left"
-            ]
+            "pending": []
           }
         },
-        "actionsPending": 27
+        "actionsPending": 24
       },
       "sophia": {
         "directions": {
@@ -41764,6 +41786,41 @@
     },
     "statusHistory": [
       {
+        "at": "2026-11-29T21:12:40.116253+00:00",
+        "title": "엘레나 앉기 · 수정 필요 → 완료",
+        "detail": "승인 키 포즈에서 출발해 골반을 뒤로 이동하고 무릎을 굽히며 착석합니다. 가구 없는 18px·확대 실루엣과 실제 GIF 재생을 확인했습니다."
+      },
+      {
+        "at": "2026-11-29T21:12:40.116253+00:00",
+        "title": "엘레나 착석 유지 · 수정 필요 → 완료",
+        "detail": "착석 높이와 발 지지가 유지되며 흉곽 호흡과 깜빡임이 구분됩니다. 18px에서 호흡은 미세합니다."
+      },
+      {
+        "at": "2026-11-29T21:12:40.116253+00:00",
+        "title": "엘레나 일어서기 · 수정 필요 → 완료",
+        "detail": "상체가 먼저 발 쪽으로 이동하고 무릎과 골반이 펴진 뒤 승인된 정지 키로 이어집니다. 원본 확대·18px·GIF를 확인했습니다."
+      },
+      {
+        "at": "2026-11-29T21:12:40.116253+00:00",
+        "title": "배고픔 · 대기 → 완료",
+        "detail": "16px에서 황금빛 빵 윤곽과 칼집이 분리되고, 기존 음식 팔레트와 어울립니다."
+      },
+      {
+        "at": "2026-11-29T21:12:40.116253+00:00",
+        "title": "목마름 · 대기 → 완료",
+        "detail": "16px에서 물방울의 끝, 하이라이트와 청색 윤곽이 읽힙니다."
+      },
+      {
+        "at": "2026-11-29T21:12:40.116253+00:00",
+        "title": "피곤함 · 대기 → 완료",
+        "detail": "16px에서 모래시계 상·하단의 테두리와 보라색으로 쌓인 모래를 구분했습니다."
+      },
+      {
+        "at": "2026-11-29T21:12:40.116253+00:00",
+        "title": "수면 · 대기 → 완료",
+        "detail": "16px에서 수면을 뜻하는 보라색 초승달의 두 끝과 안쪽 여백을 확인했습니다."
+      },
+      {
         "at": "2026-11-29T21:08:05.769480+00:00",
         "title": "우유 · 담긴 잔 · 대기 → 완료",
         "detail": "24px에서 갈색 머그 테두리와 우유 표면이 분리되고 손잡이와 바닥 윤곽이 읽힙니다. 기존 음식의 갈색 외곽과 따뜻한 명암을 따릅니다."
@@ -41875,12 +41932,12 @@
       }
     ],
     "schedulerRun": {
-      "at": "2026-11-29T21:08:03.272004+00:00",
+      "at": "2026-11-29T21:12:37.907212+00:00",
       "status": "produced",
-      "detail": "중간 게시: milk-full, beer-full, red-wine-full, white-wine-full 고유 에셋 4개, 신규 정지 스프라이트 4프레임. 엘레나 착석 동작과 추가 작업을 계속 검수합니다. 열린 외부 수정 요청 0건.",
-      "verifiedAssets": 16,
-      "verifiedFrames": 16
+      "detail": "중간 게시: 신규 정지 에셋 8개/8프레임(음료 4종, 상태 아이콘 4종). 엘레나 앉기·착석 유지·일어서기 3개/기존 슬롯 12개 교체 및 재검수 통과. 공유 연결 키는 신규 제작량에서 제외. 걷기 4방향 재작화 후보를 이어서 검수합니다.",
+      "verifiedAssets": 23,
+      "verifiedFrames": 32
     }
   },
-  "generatedAt": "2026-11-29T21:08:05.769480+00:00"
+  "generatedAt": "2026-11-29T21:12:40.116253+00:00"
 }

@@ -6,10 +6,10 @@
     "elena_sit_04.png"
   ],
   "durationsMs": [
-    140,
+    200,
     120,
     130,
-    210
+    320
   ],
   "footAnchor": {
     "x": 48,
@@ -21,5 +21,5 @@
   "preview": "elena_sit_preview.png",
   "sourceMetadata": "elena_sit_animation.json",
   "loop": false,
-  "notes": "왼쪽을 보는 의자 동작. 의자 이미지와 게임 배치 검수는 별도입니다."
+  "notes": "게임 내 의자·충돌 영역과의 결합은 미확인입니다. GIF는 검수 편의를 위해 반복합니다."
 }

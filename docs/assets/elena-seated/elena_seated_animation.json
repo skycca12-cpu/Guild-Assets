@@ -14,25 +14,21 @@
     3
   ],
   "frameDurationsMs": [
-    440,
-    170,
-    450,
-    170
+    570,
+    350,
+    110,
+    300
   ],
-  "cycleDurationMs": 1230,
+  "cycleDurationMs": 1330,
   "poses": [
-    "rest",
+    "seat_rest",
     "inhale",
-    "hold",
+    "blink",
     "exhale"
   ],
   "footAnchor": {
     "x": 48,
     "y": 92
-  },
-  "seatAnchor": {
-    "x": 56,
-    "y": 77
   },
   "propAnchors": {},
   "drawSize": 18,
@@ -69,5 +65,9 @@
       "height": 96,
       "image": "elena_seated_04.png"
     }
-  ]
+  ],
+  "seatAnchor": {
+    "x": 63,
+    "y": 80
+  }
 }

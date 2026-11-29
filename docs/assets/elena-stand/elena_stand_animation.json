@@ -14,25 +14,21 @@
     3
   ],
   "frameDurationsMs": [
-    100,
-    110,
-    140,
-    220
+    150,
+    190,
+    160,
+    260
   ],
-  "cycleDurationMs": 570,
+  "cycleDurationMs": 760,
   "poses": [
-    "seated",
-    "push",
-    "rise",
-    "standing"
+    "seat_rest",
+    "forward_load",
+    "extend",
+    "upright"
   ],
   "footAnchor": {
     "x": 48,
     "y": 92
-  },
-  "seatAnchor": {
-    "x": 56,
-    "y": 77
   },
   "propAnchors": {},
   "drawSize": 18,
@@ -69,5 +65,9 @@
       "height": 96,
       "image": "elena_stand_04.png"
     }
-  ]
+  ],
+  "seatAnchor": {
+    "x": 63,
+    "y": 80
+  }
 }
