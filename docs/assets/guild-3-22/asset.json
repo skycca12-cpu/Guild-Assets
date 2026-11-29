@@ -1,0 +1,35 @@
+{
+  "pngs": [
+    "guild-3-22.png"
+  ],
+  "interaction": {
+    "size": {
+      "width": 32,
+      "height": 32
+    },
+    "anchor": {
+      "x": 16,
+      "y": 30
+    },
+    "placement": "floor",
+    "footprintTiles": [
+      1,
+      1
+    ],
+    "collision": {
+      "draftTiles": [
+        1,
+        1
+      ]
+    },
+    "approach": {
+      "side": "down",
+      "distanceTiles": 1
+    },
+    "visibility": {
+      "pivot": "bottom-center",
+      "separateOcclusionAsset": false
+    },
+    "integration": "draft; stage III uses the stage II placement grid; verify collision and approach in game"
+  }
+}

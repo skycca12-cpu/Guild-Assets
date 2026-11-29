@@ -20538,7 +20538,11 @@
     "frames": 1,
     "kind": "sprite",
     "interaction": true,
-    "state": 3
+    "state": 3,
+    "size": [
+      48,
+      48
+    ]
   },
   {
     "id": "guild-3-16",
@@ -20547,7 +20551,11 @@
     "frames": 1,
     "kind": "sprite",
     "interaction": true,
-    "state": 3
+    "state": 3,
+    "size": [
+      48,
+      48
+    ]
   },
   {
     "id": "guild-3-17",
@@ -20556,7 +20564,11 @@
     "frames": 1,
     "kind": "sprite",
     "interaction": true,
-    "state": 3
+    "state": 3,
+    "size": [
+      48,
+      48
+    ]
   },
   {
     "id": "guild-3-18",
@@ -20565,7 +20577,11 @@
     "frames": 1,
     "kind": "sprite",
     "interaction": true,
-    "state": 3
+    "state": 3,
+    "size": [
+      48,
+      48
+    ]
   },
   {
     "id": "guild-3-19",
@@ -20574,7 +20590,11 @@
     "frames": 1,
     "kind": "sprite",
     "interaction": true,
-    "state": 3
+    "state": 3,
+    "size": [
+      48,
+      48
+    ]
   },
   {
     "id": "guild-3-20",
@@ -20583,7 +20603,11 @@
     "frames": 1,
     "kind": "sprite",
     "interaction": true,
-    "state": 3
+    "state": 3,
+    "size": [
+      48,
+      48
+    ]
   },
   {
     "id": "guild-3-21",
@@ -20592,7 +20616,11 @@
     "frames": 1,
     "kind": "sprite",
     "interaction": true,
-    "state": 3
+    "state": 3,
+    "size": [
+      32,
+      32
+    ]
   },
   {
     "id": "guild-3-22",
@@ -20601,7 +20629,11 @@
     "frames": 1,
     "kind": "sprite",
     "interaction": true,
-    "state": 3
+    "state": 3,
+    "size": [
+      32,
+      32
+    ]
   },
   {
     "id": "guild-3-23",
@@ -20610,7 +20642,11 @@
     "frames": 1,
     "kind": "sprite",
     "interaction": true,
-    "state": 3
+    "state": 3,
+    "size": [
+      24,
+      24
+    ]
   },
   {
     "id": "guild-3-24",
@@ -20619,7 +20655,11 @@
     "frames": 1,
     "kind": "sprite",
     "interaction": true,
-    "state": 3
+    "state": 3,
+    "size": [
+      24,
+      24
+    ]
   },
   {
     "id": "guild-3-25",
@@ -20628,7 +20668,11 @@
     "frames": 1,
     "kind": "sprite",
     "interaction": true,
-    "state": 3
+    "state": 3,
+    "size": [
+      48,
+      48
+    ]
   },
   {
     "id": "guild-3-26",
@@ -20637,7 +20681,11 @@
     "frames": 1,
     "kind": "sprite",
     "interaction": true,
-    "state": 3
+    "state": 3,
+    "size": [
+      48,
+      48
+    ]
   },
   {
     "id": "guild-3-27",
@@ -21328,7 +21376,11 @@
     "title": "소 송아지",
     "frames": 1,
     "kind": "sprite",
-    "interaction": false
+    "interaction": false,
+    "size": [
+      40,
+      40
+    ]
   },
   {
     "id": "animal-1489-2",
@@ -21336,7 +21388,11 @@
     "title": "소 성체",
     "frames": 1,
     "kind": "sprite",
-    "interaction": false
+    "interaction": false,
+    "size": [
+      48,
+      48
+    ]
   },
   {
     "id": "animal-1490-3",
@@ -21376,7 +21432,11 @@
     "title": "돼지 새끼",
     "frames": 1,
     "kind": "sprite",
-    "interaction": false
+    "interaction": false,
+    "size": [
+      32,
+      32
+    ]
   },
   {
     "id": "animal-1495-2",
@@ -21384,7 +21444,11 @@
     "title": "돼지 성체",
     "frames": 1,
     "kind": "sprite",
-    "interaction": false
+    "interaction": false,
+    "size": [
+      48,
+      48
+    ]
   },
   {
     "id": "animal-1496-3",
@@ -21416,7 +21480,11 @@
     "title": "닭 달걀",
     "frames": 1,
     "kind": "sprite",
-    "interaction": false
+    "interaction": false,
+    "size": [
+      24,
+      24
+    ]
   },
   {
     "id": "animal-1500-2",
@@ -21424,7 +21492,11 @@
     "title": "닭 병아리",
     "frames": 1,
     "kind": "sprite",
-    "interaction": false
+    "interaction": false,
+    "size": [
+      24,
+      24
+    ]
   },
   {
     "id": "animal-1501-3",
@@ -21432,7 +21504,11 @@
     "title": "닭 성체",
     "frames": 1,
     "kind": "sprite",
-    "interaction": false
+    "interaction": false,
+    "size": [
+      32,
+      32
+    ]
   },
   {
     "id": "animal-1502-4",
@@ -21496,7 +21572,11 @@
     "title": "강가 부두",
     "frames": 1,
     "kind": "sprite",
-    "interaction": true
+    "interaction": true,
+    "size": [
+      48,
+      48
+    ]
   },
   {
     "id": "tools-06",
@@ -21528,7 +21608,12 @@
     "title": "물결",
     "frames": 1,
     "kind": "sprite",
-    "interaction": true
+    "interaction": true,
+    "separateParticles": true,
+    "size": [
+      32,
+      32
+    ]
   },
   {
     "id": "tools-10",
@@ -21560,7 +21645,11 @@
     "title": "광산 입구",
     "frames": 1,
     "kind": "sprite",
-    "interaction": true
+    "interaction": true,
+    "size": [
+      48,
+      48
+    ]
   },
   {
     "id": "tools-14",
@@ -21576,7 +21665,11 @@
     "title": "광맥",
     "frames": 1,
     "kind": "sprite",
-    "interaction": true
+    "interaction": true,
+    "size": [
+      32,
+      32
+    ]
   },
   {
     "id": "tools-16",
@@ -22716,7 +22809,11 @@
     "title": "수면 이불 레이어",
     "frames": 1,
     "kind": "sprite",
-    "interaction": true
+    "interaction": true,
+    "size": [
+      32,
+      32
+    ]
   },
   {
     "id": "effects-10",
@@ -22724,7 +22821,11 @@
     "title": "포털 광원",
     "frames": 1,
     "kind": "sprite",
-    "interaction": true
+    "interaction": true,
+    "size": [
+      32,
+      32
+    ]
   },
   {
     "id": "effects-11",
@@ -22732,7 +22833,11 @@
     "title": "마법진 빛",
     "frames": 1,
     "kind": "sprite",
-    "interaction": true
+    "interaction": true,
+    "size": [
+      32,
+      32
+    ]
   },
   {
     "id": "effects-12",
@@ -22740,7 +22845,11 @@
     "title": "벽 횃불 불꽃",
     "frames": 1,
     "kind": "sprite",
-    "interaction": true
+    "interaction": true,
+    "size": [
+      24,
+      24
+    ]
   },
   {
     "id": "effects-13",
@@ -22748,6 +22857,10 @@
     "title": "생산물 수확 이펙트",
     "frames": 1,
     "kind": "sprite",
-    "interaction": true
+    "interaction": true,
+    "size": [
+      24,
+      24
+    ]
   }
 ]

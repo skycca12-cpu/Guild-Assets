@@ -1,0 +1,21 @@
+{
+  "pngs": [
+    "tools-05.png"
+  ],
+  "interaction": {
+    "placement": "floor",
+    "anchor": {
+      "x": 24,
+      "y": 46
+    },
+    "size": {
+      "width": 48,
+      "height": 48
+    },
+    "footprintTiles": [
+      2,
+      1
+    ],
+    "integration": "draft; world placement and collision need verification in game"
+  }
+}
