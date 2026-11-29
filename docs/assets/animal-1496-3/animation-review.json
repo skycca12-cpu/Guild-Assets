@@ -1,0 +1,57 @@
+{
+  "ruleset": "motion-v1",
+  "reference": "animal-1495-2 성체 좌측 ¾ 스프라이트의 비율·털·날개 색상.",
+  "mechanics": "짧은 다리에서 앞굽·뒷굽을 교대하며 어깨 아래에 하중을 옮깁니다. 공중에 든 이전 굽이 몸통 아래를 지납니다.",
+  "criterion": "가까운 다리와 먼 다리를 색과 겹침으로 구분하고 교대 접지를 확인합니다.",
+  "redraw": "지면 접촉이 변하는 다리, 목과 몸통, 털 또는 날개의 앞뒤 겹침 및 명암을 각 전신 포즈에 맞춰 따로 그렸습니다.",
+  "phases": [
+    {
+      "phase": "preparation",
+      "frames": [
+        1
+      ],
+      "notes": "near-fore-contact"
+    },
+    {
+      "phase": "action",
+      "frames": [
+        2,
+        3
+      ],
+      "notes": "near-support → far-fore-contact"
+    },
+    {
+      "phase": "completion",
+      "frames": [
+        4
+      ],
+      "notes": "far-support"
+    }
+  ],
+  "checks": {
+    "anatomy": {
+      "passed": true,
+      "notes": "짧은 앞굽의 접촉이 밝은 카메라 쪽에서 짙은 반대쪽으로 옮겨가고 뒷굽은 그 사이 몸통 밑을 통과합니다."
+    },
+    "identity": {
+      "passed": true,
+      "notes": "분홍 등과 말린 꼬리, 갈빛 굽과 눈을 성장 스프라이트와 비교했습니다."
+    },
+    "propFree": {
+      "passed": true,
+      "notes": "소품 없이 코를 정면으로 두고 네 다리가 전진하는 모습이 읽힙니다."
+    },
+    "zoomed": {
+      "passed": true,
+      "notes": "짧은 앞굽의 접촉이 밝은 카메라 쪽에서 짙은 반대쪽으로 옮겨가고 뒷굽은 그 사이 몸통 밑을 통과합니다. 확대본에서 지지와 외곽선을 비교했습니다."
+    },
+    "native": {
+      "passed": true,
+      "notes": "18px에서 벌어졌다 모이는 굽과 둥근 몸통의 지지가 보입니다."
+    },
+    "gif": {
+      "passed": true,
+      "notes": "Chromium에서 저장된 반복 GIF의 재생과 네 상태를 확인했습니다. 양쪽 앞굽 접지와 모아지는 굽이 번갈아 나옵니다."
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "ruleset": "motion-v1",
+  "reference": "animal-1495-2 성체 좌측 ¾ 스프라이트의 비율·털·날개 색상.",
+  "mechanics": "네 굽을 지면에 두고 목과 어깨를 굽혀 주둥이를 바닥에 가깝게 누릅니다. 씹는 동안 귀와 뺨이 따라 움직입니다.",
+  "criterion": "사료 없이도 코로 뒤지고 저작으로 이어지는 동작이 구분되어야 합니다.",
+  "redraw": "지면 접촉이 변하는 다리, 목과 몸통, 털 또는 날개의 앞뒤 겹침 및 명암을 각 전신 포즈에 맞춰 따로 그렸습니다.",
+  "phases": [
+    {
+      "phase": "preparation",
+      "frames": [
+        1
+      ],
+      "notes": "locate"
+    },
+    {
+      "phase": "action",
+      "frames": [
+        2,
+        3
+      ],
+      "notes": "lower-snout → root"
+    },
+    {
+      "phase": "completion",
+      "frames": [
+        4
+      ],
+      "notes": "chew"
+    }
+  ],
+  "checks": {
+    "anatomy": {
+      "passed": true,
+      "notes": "주둥이를 내릴 때 어깨가 같이 낮아지고 앞굽을 짚은 채 주둥이를 밀었다 들어 저작합니다."
+    },
+    "identity": {
+      "passed": true,
+      "notes": "분홍 털과 말린 꼬리, 짧은 다리와 두툼한 몸통 비율이 일관됩니다."
+    },
+    "propFree": {
+      "passed": true,
+      "notes": "먹이 없이도 주둥이를 바닥 쪽으로 밀어 먹이를 뒤지는 모양이 읽힙니다."
+    },
+    "zoomed": {
+      "passed": true,
+      "notes": "주둥이를 내릴 때 어깨가 같이 낮아지고 앞굽을 짚은 채 주둥이를 밀었다 들어 저작합니다. 확대본에서 지지와 외곽선을 비교했습니다."
+    },
+    "native": {
+      "passed": true,
+      "notes": "18px에서 귓바퀴와 등이 고정된 동안 바닥의 주둥이가 오르내립니다."
+    },
+    "gif": {
+      "passed": true,
+      "notes": "Chromium에서 저장된 반복 GIF의 재생과 네 상태를 확인했습니다. 탐색·머리 하강·짧은 저작의 순서가 구분됩니다."
+    }
+  }
+}

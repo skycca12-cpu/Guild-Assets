@@ -1,0 +1,57 @@
+{
+  "ruleset": "motion-v1",
+  "reference": "animal-1489-2 성체 좌측 ¾ 스프라이트의 비율·털·날개 색상.",
+  "mechanics": "앞뒤 굽은 네 박자 보행으로 교대합니다. 각각 두세 다리로 몸을 지지하는 동안 가슴과 목이 약간 따라갑니다.",
+  "criterion": "전방에 닿는 가까운 굽과 먼 굽의 색·겹침이 반 주기마다 바뀌어야 합니다.",
+  "redraw": "지면 접촉이 변하는 다리, 목과 몸통, 털 또는 날개의 앞뒤 겹침 및 명암을 각 전신 포즈에 맞춰 따로 그렸습니다.",
+  "phases": [
+    {
+      "phase": "preparation",
+      "frames": [
+        1
+      ],
+      "notes": "near-fore-contact"
+    },
+    {
+      "phase": "action",
+      "frames": [
+        2,
+        3
+      ],
+      "notes": "near-support → far-fore-contact"
+    },
+    {
+      "phase": "completion",
+      "frames": [
+        4
+      ],
+      "notes": "far-support"
+    }
+  ],
+  "checks": {
+    "anatomy": {
+      "passed": true,
+      "notes": "전방 접지 굽이 밝은 가까운 쪽에서 짙은 먼 쪽으로 바뀝니다. 반대쪽 뒷굽은 배 아래를 통과하며 하중을 옮깁니다."
+    },
+    "identity": {
+      "passed": true,
+      "notes": "성체 기준의 크림색 몸·갈색 반점·짧은 뿔·젖통을 매 상태에서 볼 수 있습니다."
+    },
+    "propFree": {
+      "passed": true,
+      "notes": "물체 도움 없이 앞뒤 굽과 목의 따라가는 움직임에서 전진 보행이 읽힙니다."
+    },
+    "zoomed": {
+      "passed": true,
+      "notes": "전방 접지 굽이 밝은 가까운 쪽에서 짙은 먼 쪽으로 바뀝니다. 반대쪽 뒷굽은 배 아래를 통과하며 하중을 옮깁니다. 확대본에서 지지와 외곽선을 비교했습니다."
+    },
+    "native": {
+      "passed": true,
+      "notes": "18px에서 긴 앞굽 접지와 양 발이 모이는 자세가 구분됩니다."
+    },
+    "gif": {
+      "passed": true,
+      "notes": "Chromium에서 저장된 반복 GIF의 재생과 네 상태를 확인했습니다. 대칭 접지 사이에 굽 교대가 유지되며 반복에서 몸통이 끊기지 않습니다."
+    }
+  }
+}

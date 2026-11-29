@@ -1,0 +1,25 @@
+{
+  "pngs": [
+    "hen_walk_left_01.png",
+    "hen_walk_left_02.png",
+    "hen_walk_left_03.png",
+    "hen_walk_left_04.png"
+  ],
+  "durationsMs": [
+    120,
+    130,
+    120,
+    130
+  ],
+  "footAnchor": {
+    "x": 48,
+    "y": 92
+  },
+  "sheet": "hen_walk_left_sheet.png",
+  "gif": "hen_walk_left_loop.gif",
+  "gifLayout": "elena-review",
+  "preview": "hen_walk_left_preview.png",
+  "sourceMetadata": "hen_walk_left_animation.json",
+  "loop": true,
+  "notes": "지면 이동 속도, 먹이·착유 도구와의 결합은 게임에서 미검증입니다. GIF는 검수용으로 반복합니다."
+}

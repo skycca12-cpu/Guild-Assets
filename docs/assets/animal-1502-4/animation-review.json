@@ -1,0 +1,57 @@
+{
+  "ruleset": "motion-v1",
+  "reference": "animal-1501-3 성체 좌측 ¾ 스프라이트의 비율·털·날개 색상.",
+  "mechanics": "앞쪽에 닿는 발이 바뀌며 반대쪽 발가락이 밀어냅니다. 몸통은 지지발 위를 지나고 날개는 접힌 채 남습니다.",
+  "criterion": "18px에서 두 발의 교대와 몸통을 받치는 발을 확인합니다.",
+  "redraw": "지면 접촉이 변하는 다리, 목과 몸통, 털 또는 날개의 앞뒤 겹침 및 명암을 각 전신 포즈에 맞춰 따로 그렸습니다.",
+  "phases": [
+    {
+      "phase": "preparation",
+      "frames": [
+        1
+      ],
+      "notes": "near-contact"
+    },
+    {
+      "phase": "action",
+      "frames": [
+        2,
+        3
+      ],
+      "notes": "near-load → far-contact"
+    },
+    {
+      "phase": "completion",
+      "frames": [
+        4
+      ],
+      "notes": "far-load"
+    }
+  ],
+  "checks": {
+    "anatomy": {
+      "passed": true,
+      "notes": "두 발의 색과 가려짐이 바뀝니다. 밝은 앞발이 닿을 때에는 다른 발가락이 뒤쪽에서 밀고 다음에는 어두운 발이 앞쪽에서 받칩니다."
+    },
+    "identity": {
+      "passed": true,
+      "notes": "성체의 붉은 볏과 밝은 날개를 유지하고 먼저 보였던 흰 테두리는 재작화로 제거했습니다."
+    },
+    "propFree": {
+      "passed": true,
+      "notes": "도구 없이도 발과 가슴의 리듬이 걷기로 읽힙니다."
+    },
+    "zoomed": {
+      "passed": true,
+      "notes": "두 발의 색과 가려짐이 바뀝니다. 밝은 앞발이 닿을 때에는 다른 발가락이 뒤쪽에서 밀고 다음에는 어두운 발이 앞쪽에서 받칩니다. 확대본에서 지지와 외곽선을 비교했습니다."
+    },
+    "native": {
+      "passed": true,
+      "notes": "18px에서도 길게 벌린 발과 가슴 아래로 모이는 발이 구분됩니다."
+    },
+    "gif": {
+      "passed": true,
+      "notes": "Chromium에서 저장된 반복 GIF의 재생과 네 상태를 확인했습니다. 두 지지 프레임 사이에 발이 들어 지나가는 프레임이 반복됩니다."
+    }
+  }
+}

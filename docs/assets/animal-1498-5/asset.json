@@ -1,0 +1,25 @@
+{
+  "pngs": [
+    "pig_sleep_01.png",
+    "pig_sleep_02.png",
+    "pig_sleep_03.png",
+    "pig_sleep_04.png"
+  ],
+  "durationsMs": [
+    240,
+    220,
+    330,
+    450
+  ],
+  "footAnchor": {
+    "x": 48,
+    "y": 92
+  },
+  "sheet": "pig_sleep_sheet.png",
+  "gif": "pig_sleep_loop.gif",
+  "gifLayout": "elena-review",
+  "preview": "pig_sleep_preview.png",
+  "sourceMetadata": "pig_sleep_animation.json",
+  "loop": false,
+  "notes": "지면 이동 속도, 먹이·착유 도구와의 결합은 게임에서 미검증입니다. GIF는 검수용으로 반복합니다."
+}

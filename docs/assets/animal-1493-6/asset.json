@@ -1,0 +1,25 @@
+{
+  "pngs": [
+    "cow_milk_01.png",
+    "cow_milk_02.png",
+    "cow_milk_03.png",
+    "cow_milk_04.png"
+  ],
+  "durationsMs": [
+    220,
+    180,
+    250,
+    260
+  ],
+  "footAnchor": {
+    "x": 48,
+    "y": 92
+  },
+  "sheet": "cow_milk_sheet.png",
+  "gif": "cow_milk_loop.gif",
+  "gifLayout": "elena-review",
+  "preview": "cow_milk_preview.png",
+  "sourceMetadata": "cow_milk_animation.json",
+  "loop": false,
+  "notes": "지면 이동 속도, 먹이·착유 도구와의 결합은 게임에서 미검증입니다. GIF는 검수용으로 반복합니다."
+}

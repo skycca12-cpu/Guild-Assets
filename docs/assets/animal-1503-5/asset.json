@@ -1,0 +1,25 @@
+{
+  "pngs": [
+    "hen_peck_01.png",
+    "hen_peck_02.png",
+    "hen_peck_03.png",
+    "hen_peck_04.png"
+  ],
+  "durationsMs": [
+    190,
+    150,
+    130,
+    190
+  ],
+  "footAnchor": {
+    "x": 48,
+    "y": 92
+  },
+  "sheet": "hen_peck_sheet.png",
+  "gif": "hen_peck_loop.gif",
+  "gifLayout": "elena-review",
+  "preview": "hen_peck_preview.png",
+  "sourceMetadata": "hen_peck_animation.json",
+  "loop": true,
+  "notes": "지면 이동 속도, 먹이·착유 도구와의 결합은 게임에서 미검증입니다. GIF는 검수용으로 반복합니다."
+}

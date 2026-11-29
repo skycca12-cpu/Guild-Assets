@@ -1,0 +1,57 @@
+{
+  "ruleset": "motion-v1",
+  "reference": "animal-1495-2 성체 좌측 ¾ 스프라이트의 비율·털·날개 색상.",
+  "mechanics": "가슴을 먼저 낮춘 뒤 몸통을 옆으로 내려 바닥에서 지지합니다. 앞다리와 뒷다리는 접힌 상태에서 진정되고 눈을 감습니다.",
+  "criterion": "턱과 통통한 옆구리가 바닥에서 지지되고 휴식·호흡이 보여야 합니다.",
+  "redraw": "지면 접촉이 변하는 다리, 목과 몸통, 털 또는 날개의 앞뒤 겹침 및 명암을 각 전신 포즈에 맞춰 따로 그렸습니다.",
+  "phases": [
+    {
+      "phase": "preparation",
+      "frames": [
+        1
+      ],
+      "notes": "bend"
+    },
+    {
+      "phase": "action",
+      "frames": [
+        2,
+        3
+      ],
+      "notes": "roll → sleep"
+    },
+    {
+      "phase": "completion",
+      "frames": [
+        4
+      ],
+      "notes": "breathe"
+    }
+  ],
+  "checks": {
+    "anatomy": {
+      "passed": true,
+      "notes": "앞쪽 무게를 내리며 다리를 접고, 엉덩이와 턱을 낮춘 뒤 옆구리가 넓게 닿습니다."
+    },
+    "identity": {
+      "passed": true,
+      "notes": "분홍 주둥이·갈빛 굽·말린 꼬리 및 명암을 남기며 척추와 흉곽을 굽혔습니다."
+    },
+    "propFree": {
+      "passed": true,
+      "notes": "깔개 없이도 눈을 감고 턱을 받치는 잠자리 자세로 읽힙니다."
+    },
+    "zoomed": {
+      "passed": true,
+      "notes": "앞쪽 무게를 내리며 다리를 접고, 엉덩이와 턱을 낮춘 뒤 옆구리가 넓게 닿습니다. 확대본에서 지지와 외곽선을 비교했습니다."
+    },
+    "native": {
+      "passed": true,
+      "notes": "18px에서도 높은 엉덩이와 바닥으로 내려앉은 몸통의 높이가 분명히 다릅니다."
+    },
+    "gif": {
+      "passed": true,
+      "notes": "Chromium에서 저장된 반복 GIF의 재생과 네 상태를 확인했습니다. 눕고 나면 턱과 옆구리만 미세하게 움직입니다."
+    }
+  }
+}

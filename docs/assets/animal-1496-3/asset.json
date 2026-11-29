@@ -1,0 +1,25 @@
+{
+  "pngs": [
+    "pig_walk_left_01.png",
+    "pig_walk_left_02.png",
+    "pig_walk_left_03.png",
+    "pig_walk_left_04.png"
+  ],
+  "durationsMs": [
+    130,
+    140,
+    130,
+    140
+  ],
+  "footAnchor": {
+    "x": 48,
+    "y": 92
+  },
+  "sheet": "pig_walk_left_sheet.png",
+  "gif": "pig_walk_left_loop.gif",
+  "gifLayout": "elena-review",
+  "preview": "pig_walk_left_preview.png",
+  "sourceMetadata": "pig_walk_left_animation.json",
+  "loop": true,
+  "notes": "지면 이동 속도, 먹이·착유 도구와의 결합은 게임에서 미검증입니다. GIF는 검수용으로 반복합니다."
+}

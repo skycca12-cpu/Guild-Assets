@@ -21400,7 +21400,14 @@
     "title": "소 걷기",
     "frames": 4,
     "kind": "animation",
-    "interaction": false
+    "interaction": false,
+    "character": "cow",
+    "action": "walk",
+    "direction": "left",
+    "size": [
+      96,
+      96
+    ]
   },
   {
     "id": "animal-1491-4",
@@ -21408,7 +21415,14 @@
     "title": "소 먹기",
     "frames": 4,
     "kind": "animation",
-    "interaction": false
+    "interaction": false,
+    "character": "cow",
+    "action": "grazing",
+    "direction": "left",
+    "size": [
+      96,
+      96
+    ]
   },
   {
     "id": "animal-1492-5",
@@ -21416,7 +21430,14 @@
     "title": "소 수면",
     "frames": 4,
     "kind": "animation",
-    "interaction": false
+    "interaction": false,
+    "character": "cow",
+    "action": "sleep",
+    "direction": "left",
+    "size": [
+      96,
+      96
+    ]
   },
   {
     "id": "animal-1493-6",
@@ -21424,7 +21445,14 @@
     "title": "소 착유",
     "frames": 4,
     "kind": "animation",
-    "interaction": false
+    "interaction": false,
+    "character": "cow",
+    "action": "milk",
+    "direction": "left",
+    "size": [
+      96,
+      96
+    ]
   },
   {
     "id": "animal-1494-1",
@@ -21456,7 +21484,14 @@
     "title": "돼지 걷기",
     "frames": 4,
     "kind": "animation",
-    "interaction": false
+    "interaction": false,
+    "character": "pig",
+    "action": "walk",
+    "direction": "left",
+    "size": [
+      96,
+      96
+    ]
   },
   {
     "id": "animal-1497-4",
@@ -21464,7 +21499,14 @@
     "title": "돼지 먹기",
     "frames": 4,
     "kind": "animation",
-    "interaction": false
+    "interaction": false,
+    "character": "pig",
+    "action": "rooting",
+    "direction": "left",
+    "size": [
+      96,
+      96
+    ]
   },
   {
     "id": "animal-1498-5",
@@ -21472,7 +21514,14 @@
     "title": "돼지 수면",
     "frames": 4,
     "kind": "animation",
-    "interaction": false
+    "interaction": false,
+    "character": "pig",
+    "action": "sleep",
+    "direction": "left",
+    "size": [
+      96,
+      96
+    ]
   },
   {
     "id": "animal-1499-1",
@@ -21516,7 +21565,14 @@
     "title": "닭 걷기",
     "frames": 4,
     "kind": "animation",
-    "interaction": false
+    "interaction": false,
+    "character": "hen",
+    "action": "walk",
+    "direction": "left",
+    "size": [
+      96,
+      96
+    ]
   },
   {
     "id": "animal-1503-5",
@@ -21524,7 +21580,14 @@
     "title": "닭 모이 쪼기",
     "frames": 4,
     "kind": "animation",
-    "interaction": false
+    "interaction": false,
+    "character": "hen",
+    "action": "peck",
+    "direction": "left",
+    "size": [
+      96,
+      96
+    ]
   },
   {
     "id": "animal-1504-6",
@@ -21532,7 +21595,14 @@
     "title": "닭 수면",
     "frames": 4,
     "kind": "animation",
-    "interaction": false
+    "interaction": false,
+    "character": "hen",
+    "action": "sleep",
+    "direction": "left",
+    "size": [
+      96,
+      96
+    ]
   },
   {
     "id": "tools-01",

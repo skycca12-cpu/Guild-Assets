@@ -1,0 +1,25 @@
+{
+  "pngs": [
+    "cow_grazing_01.png",
+    "cow_grazing_02.png",
+    "cow_grazing_03.png",
+    "cow_grazing_04.png"
+  ],
+  "durationsMs": [
+    220,
+    170,
+    260,
+    230
+  ],
+  "footAnchor": {
+    "x": 48,
+    "y": 92
+  },
+  "sheet": "cow_grazing_sheet.png",
+  "gif": "cow_grazing_loop.gif",
+  "gifLayout": "elena-review",
+  "preview": "cow_grazing_preview.png",
+  "sourceMetadata": "cow_grazing_animation.json",
+  "loop": true,
+  "notes": "지면 이동 속도, 먹이·착유 도구와의 결합은 게임에서 미검증입니다. GIF는 검수용으로 반복합니다."
+}

@@ -1,0 +1,25 @@
+{
+  "pngs": [
+    "pig_rooting_01.png",
+    "pig_rooting_02.png",
+    "pig_rooting_03.png",
+    "pig_rooting_04.png"
+  ],
+  "durationsMs": [
+    220,
+    170,
+    250,
+    240
+  ],
+  "footAnchor": {
+    "x": 48,
+    "y": 92
+  },
+  "sheet": "pig_rooting_sheet.png",
+  "gif": "pig_rooting_loop.gif",
+  "gifLayout": "elena-review",
+  "preview": "pig_rooting_preview.png",
+  "sourceMetadata": "pig_rooting_animation.json",
+  "loop": true,
+  "notes": "지면 이동 속도, 먹이·착유 도구와의 결합은 게임에서 미검증입니다. GIF는 검수용으로 반복합니다."
+}

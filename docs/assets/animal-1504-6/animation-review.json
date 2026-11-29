@@ -1,0 +1,57 @@
+{
+  "ruleset": "motion-v1",
+  "reference": "animal-1501-3 성체 좌측 ¾ 스프라이트의 비율·털·날개 색상.",
+  "mechanics": "두 발을 배 아래 접고 가슴을 낮추며 머리를 날개 쪽으로 돌립니다. 날개에 부리를 감추고 가볍게 호흡합니다.",
+  "criterion": "둥지 없이도 내려앉은 지지점, 접은 발과 감은 눈·숨을 확인합니다.",
+  "redraw": "지면 접촉이 변하는 다리, 목과 몸통, 털 또는 날개의 앞뒤 겹침 및 명암을 각 전신 포즈에 맞춰 따로 그렸습니다.",
+  "phases": [
+    {
+      "phase": "preparation",
+      "frames": [
+        1
+      ],
+      "notes": "crouch"
+    },
+    {
+      "phase": "action",
+      "frames": [
+        2,
+        3
+      ],
+      "notes": "fold → tuck"
+    },
+    {
+      "phase": "completion",
+      "frames": [
+        4
+      ],
+      "notes": "breathe"
+    }
+  ],
+  "checks": {
+    "anatomy": {
+      "passed": true,
+      "notes": "주황 발을 가슴 아래로 접고 배와 꼬리가 낮아진 뒤 목이 뒤로 돌아 날개 틈에 부리를 댑니다."
+    },
+    "identity": {
+      "passed": true,
+      "notes": "붉은 볏과 같은 황갈색 날개·꼬리 명암을 확인했습니다."
+    },
+    "propFree": {
+      "passed": true,
+      "notes": "둥지 없이도 발을 접고 부리를 날개에 숨기는 잠자세를 읽었습니다."
+    },
+    "zoomed": {
+      "passed": true,
+      "notes": "주황 발을 가슴 아래로 접고 배와 꼬리가 낮아진 뒤 목이 뒤로 돌아 날개 틈에 부리를 댑니다. 확대본에서 지지와 외곽선을 비교했습니다."
+    },
+    "native": {
+      "passed": true,
+      "notes": "18px에서 선 머리와 낮고 둥근 잠든 몸통 차이가 남습니다."
+    },
+    "gif": {
+      "passed": true,
+      "notes": "Chromium에서 저장된 반복 GIF의 재생과 네 상태를 확인했습니다. 마지막 두 상태는 접지 위치를 유지하며 목과 날개가 미세하게 움직입니다."
+    }
+  }
+}
