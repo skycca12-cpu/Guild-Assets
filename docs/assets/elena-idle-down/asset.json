@@ -1,0 +1,23 @@
+{
+  "pngs": [
+    "elena_idle_down_01.png",
+    "elena_idle_down_02.png",
+    "elena_idle_down_03.png",
+    "elena_idle_down_04.png"
+  ],
+  "sheet": "elena_idle_down_sheet.png",
+  "gif": "elena_idle_down_loop.gif",
+  "preview": "elena_idle_down_preview.png",
+  "footAnchor": {
+    "x": 48,
+    "y": 92
+  },
+  "durationsMs": [
+    1440,
+    450,
+    110,
+    100
+  ],
+  "qualityVerified": true,
+  "notes": "브라우저 검수용. 실제 게임 내 연결은 별도입니다."
+}
