@@ -8,7 +8,7 @@ import subprocess
 import time
 from datetime import datetime,timezone
 from pathlib import Path
-from server import ASSETS,BASE,ID,REVIEWS,read,snapshot,write
+from server import ASSETS,BASE,ID,REVIEWS,read,report,snapshot,write
 
 REPO='skycca12-cpu/Guild-Assets'
 GIT=['git','-c','credential.helper=','-c','credential.helper=!gh auth git-credential']
@@ -19,7 +19,7 @@ def run(args,repo,check=True):
 def sync_issues(repo):
     result=run(['gh','issue','list','--repo',REPO,'--state','all','--limit','1000','--json','number,title,body,state,url,updatedAt'],repo)
     issues=json.loads(result.stdout)
-    catalog={row['id'] for row in read(BASE/'production/catalog.json')}
+    catalog={row['id']:row for row in read(BASE/'production/catalog.json')}
     per_asset={}
     for issue in issues:
         if not issue['title'].startswith('[수정 요청]'): continue
@@ -31,7 +31,13 @@ def sync_issues(repo):
         file=REVIEWS/(key+'.json')
         old=read(file) if file.is_file() else {}
         latest=sorted(group,key=lambda issue:issue['updatedAt'],reverse=True)
-        active=next((issue for issue in latest if issue['state']=='OPEN'),None)
+        resolutions=ASSETS/key/'issue-resolutions.json'
+        recorded=read(resolutions) if resolutions.is_file() else {}
+        signature=report(catalog[key])['quality'].get('signature') if recorded else None
+        def pending(issue):
+            expected={'updatedAt':issue['updatedAt'],'signature':signature}
+            return issue['state']=='OPEN' and (not signature or recorded.get(str(issue['number']))!=expected)
+        active=next((issue for issue in latest if pending(issue)),None)
         if not active and old.get('source')!='github': continue
         issue=active or latest[0]
         note=issue['body'].split('수정할 내용:',1)[-1].strip()
@@ -44,7 +50,7 @@ def export(repo):
     checkpoint=repo/'asset-pipeline'
     checkpoint.mkdir(exist_ok=True)
     known=('catalog.py','quality.py','server.py','publish.py','lease.py','restore.py',
-           'record_visual.py','requirements.txt','package.json','make_elena_walk.py','make_elena_seating.py','record_run.py','HOURLY.md')
+           'record_visual.py','requirements.txt','package.json','make_elena_walk.py','make_elena_seating.py','record_run.py','record_issue_fix.py','HOURLY.md')
     for name in known:
         payload=BASE/name
         if payload.is_file(): shutil.copyfile(payload,checkpoint/name)
