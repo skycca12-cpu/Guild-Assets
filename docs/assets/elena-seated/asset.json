@@ -1,0 +1,25 @@
+{
+  "pngs": [
+    "elena_seated_01.png",
+    "elena_seated_02.png",
+    "elena_seated_03.png",
+    "elena_seated_04.png"
+  ],
+  "durationsMs": [
+    440,
+    170,
+    450,
+    170
+  ],
+  "footAnchor": {
+    "x": 48,
+    "y": 92
+  },
+  "sheet": "elena_seated_sheet.png",
+  "gif": "elena_seated_loop.gif",
+  "gifLayout": "elena-review",
+  "preview": "elena_seated_preview.png",
+  "sourceMetadata": "elena_seated_animation.json",
+  "loop": true,
+  "notes": "왼쪽을 보는 의자 동작. 의자 이미지와 게임 배치 검수는 별도입니다."
+}

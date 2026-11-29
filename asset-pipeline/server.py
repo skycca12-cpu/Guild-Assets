@@ -122,7 +122,7 @@ def report(row):
                 if any(source.get(key)!=val for key,val in {
                     'characterId':row.get('character'),'action':row.get('action'),'direction':row.get('direction'),
                     'frameCount':required,'frameSize':dict(zip(('width','height'),row.get('size',[]))),
-                    'frameDurationsMs':timing,'footAnchor':anchor,'loop':True,'sheet':meta.get('sheet')}.items()):
+                    'frameDurationsMs':timing,'footAnchor':anchor,'loop':meta.get('loop',True),'sheet':meta.get('sheet')}.items()):
                     errors.append('JSON과 애니메이션 규격 불일치')
                 definitions=source.get('frames',[])
                 if len(definitions)!=required or [f.get('image') for f in definitions]!=names or source.get('frameOrder')!=list(range(required)):

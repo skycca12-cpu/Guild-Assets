@@ -1,0 +1,73 @@
+{
+  "characterId": "elena",
+  "action": "stand",
+  "direction": "left",
+  "frameSize": {
+    "width": 96,
+    "height": 96
+  },
+  "frameCount": 4,
+  "frameOrder": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "frameDurationsMs": [
+    100,
+    110,
+    140,
+    220
+  ],
+  "cycleDurationMs": 570,
+  "poses": [
+    "seated",
+    "push",
+    "rise",
+    "standing"
+  ],
+  "footAnchor": {
+    "x": 48,
+    "y": 92
+  },
+  "seatAnchor": {
+    "x": 56,
+    "y": 77
+  },
+  "propAnchors": {},
+  "drawSize": 18,
+  "tileSize": 16,
+  "sampler": "nearest",
+  "loop": false,
+  "sheet": "elena_stand_sheet.png",
+  "frames": [
+    {
+      "x": 0,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "elena_stand_01.png"
+    },
+    {
+      "x": 96,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "elena_stand_02.png"
+    },
+    {
+      "x": 192,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "elena_stand_03.png"
+    },
+    {
+      "x": 288,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "elena_stand_04.png"
+    }
+  ]
+}

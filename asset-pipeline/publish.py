@@ -44,7 +44,7 @@ def export(repo):
     checkpoint=repo/'asset-pipeline'
     checkpoint.mkdir(exist_ok=True)
     known=('catalog.py','quality.py','server.py','publish.py','lease.py','restore.py',
-           'record_visual.py','requirements.txt','package.json','make_elena_walk.py','record_run.py','HOURLY.md')
+           'record_visual.py','requirements.txt','package.json','make_elena_walk.py','make_elena_seating.py','record_run.py','HOURLY.md')
     for name in known:
         payload=BASE/name
         if payload.is_file(): shutil.copyfile(payload,checkpoint/name)

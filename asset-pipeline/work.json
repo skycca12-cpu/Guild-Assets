@@ -1,12 +1,17 @@
 {
   "next": [
-    "elena-sit",
-    "elena-seated",
-    "elena-stand",
     "elena-eat",
-    "elena-drink"
+    "elena-drink",
+    "elena-read",
+    "elena-sleep",
+    "elena-wake"
   ],
   "history": [
+    {
+      "at": "2026-11-29T20:03:53.484346+00:00",
+      "title": "엘레나 측면 착석 동작 3개 제작 및 검수",
+      "detail": "앉기·착석 유지·일어서기 각 4프레임. 골반·무릎·손 움직임을 구성했고 동작 경계 프레임이 일치합니다. 의자 배치는 게임 연동 때 확인해야 합니다."
+    },
     {
       "at": "2026-11-29T19:22:13.505118+00:00",
       "title": "엘레나 4방향 걷기 24프레임 제작 및 검수",
