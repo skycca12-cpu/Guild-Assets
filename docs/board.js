@@ -19,6 +19,7 @@ function button(text, fn, active){
 function listItem(item){
   const b=button(item.title,()=>choose(item),selected.item===item.id);
   const tag=el('span',labels[item.status]); tag.dataset.state=item.status;
+  if(item.work?.frame)b.append(el('small',`${item.action||item.work.action||'작업'} ${item.work.frame}/${item.frames??'—'}번`));
   b.append(tag);
   return b;
 }
@@ -27,7 +28,7 @@ function updateTime(value){
 }
 function render(){
   if(!state)return;
-  const {totals,categories,items}=state;
+  const {totals,categories,items,briefing}=state;
   const pct=totals.framesTotal ? totals.framesDone/totals.framesTotal*100 : 0;
   $('percent').textContent=pct.toFixed(2)+'%';
   $('overall').value=pct;
@@ -41,8 +42,25 @@ function render(){
       return b;
     })
   );
-  const active=items.filter(item=>item.status==='active').slice(0,4);
-  $('active').replaceChildren(...(active.length?active.map(listItem):[el('small','현재 제작 중인 항목 없음')]));
+  const byId=new Map(items.map(item=>[item.id,item]));
+  const showTasks=(node,keys,empty,limit=6)=>{
+    const list=keys.slice(0,limit).map(key=>byId.get(key)).filter(Boolean);
+    $(node).replaceChildren(...(list.length?list.map(listItem):[el('small',empty)]));
+  };
+  showTasks('active',briefing.active,'현재 제작 중인 항목 없음',4);
+  showTasks('next-work',briefing.next,'다음 작업 미지정',4);
+  showTasks('rework',briefing.revisions,'수정 요청 없음',4);
+  $('remaining').textContent=`대기 ${briefing.remaining.length}건 · 목록에서 상태별 확인`;
+  $('quality-counts').replaceChildren(...[
+    ['파일 생성',totals.generated],['자동 파일 검사 통과',totals.filePassed],['시각 검수 통과',totals.visualPassed],
+    ['최종 완료',totals.done],['검수 실패',totals.failed],['수정 필요',totals.revision]
+  ].flatMap(([term,count])=>[el('dt',term),el('dd',count+'건')]));
+  $('history').replaceChildren(...briefing.history.slice(0,5).map(entry=>{
+    const row=el('article');
+    const time=el('time',updateTime(entry.at)); time.dateTime=entry.at;
+    row.append(time,el('h3',entry.title),el('p',entry.detail));
+    return row;
+  }));
   const recent=items.filter(item=>item.updated && item.status==='complete').sort((a,b)=>b.updated-a.updated).slice(0,4);
   $('recent').replaceChildren(...(recent.length?recent.map(listItem):[el('small','검수 결과 대기 중')]));
   const filter=$('search').value.trim().toLowerCase(), status=$('status').value;
@@ -107,6 +125,20 @@ function detail(item,items){
   box.replaceChildren(el('h2',item.title),el('small',`${item.category} · ${labels[item.status]} · ${item.frames??'규격 확인 중'} 프레임`));
   if(item.hold&&item.status==='waiting')box.append(el('p',item.hold));
   if(item.notes)box.append(el('p',item.notes));
+  const qa=item.quality;
+  const result={waiting:'대기',passed:'통과',failed:'실패',stale:'파일 변경 후 재검수 대기'};
+  box.append(el('p',`파일 ${qa.filesGenerated?'생성됨':'미생성'} · 자동 검사 ${result[qa.fileCheck]} · 시각 검수 ${result[qa.visualCheck]}`));
+  if(qa.visualNotes)box.append(el('p',qa.visualNotes));
+  if(item.work?.frame)box.append(el('p',`제작 중인 프레임 ${item.work.frame}/${item.frames??'—'}`));
+  const coverage=state.briefing.coverage[item.character];
+  if(coverage){
+    const directions={down:'정면',left:'좌측',up:'후면',right:'우측'};
+    const actionNames={static:'정지',idle:'대기',walk:'걷기'};
+    const missing=Object.entries(coverage.directions).filter(([,checks])=>checks.missing.length)
+      .map(([action,checks])=>`${actionNames[action]||action} ${checks.missing.map(direction=>directions[direction]).join(', ')}`);
+    if(missing.length)box.append(el('p','미제작 방향 · '+missing.join(' / ')));
+    if(coverage.actionsPending)box.append(el('p',`미완료 행동·방향 ${coverage.actionsPending}건`));
+  }
   for(const error of item.errors){const p=el('p',error);p.className='error';box.append(p);}
   if(item.files.pngs?.length)box.append(previewFrames(item));
   for(const [prop,label,width] of [['sheet','PNG 통합 시트',384],['gif','반복 GIF',420],['preview','검수 미리보기',400]]){
