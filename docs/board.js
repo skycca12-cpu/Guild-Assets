@@ -55,7 +55,7 @@ function render(){
     ['파일 생성',totals.generated],['자동 파일 검사 통과',totals.filePassed],['시각 검수 통과',totals.visualPassed],
     ['최종 완료',totals.done],['검수 실패',totals.failed],['수정 필요',totals.revision]
   ].flatMap(([term,count])=>[el('dt',term),el('dd',count+'건')]));
-  $('history').replaceChildren(...briefing.history.slice(0,5).map(entry=>{
+  $('history').replaceChildren(...[...briefing.history,...(briefing.statusHistory||[])].sort((a,b)=>b.at.localeCompare(a.at)).slice(0,5).map(entry=>{
     const row=el('article');
     const time=el('time',updateTime(entry.at)); time.dateTime=entry.at;
     row.append(time,el('h3',entry.title),el('p',entry.detail));
