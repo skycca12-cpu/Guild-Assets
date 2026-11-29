@@ -1,0 +1,28 @@
+{
+  "pngs": [
+    "elena_walk_right_01.png",
+    "elena_walk_right_02.png",
+    "elena_walk_right_03.png",
+    "elena_walk_right_04.png",
+    "elena_walk_right_05.png",
+    "elena_walk_right_06.png"
+  ],
+  "durationsMs": [
+    110,
+    100,
+    90,
+    110,
+    100,
+    90
+  ],
+  "footAnchor": {
+    "x": 48,
+    "y": 92
+  },
+  "sheet": "elena_walk_right_sheet.png",
+  "gif": "elena_walk_right_loop.gif",
+  "gifLayout": "elena-review",
+  "preview": "elena_walk_right_preview.png",
+  "sourceMetadata": "elena_walk_right_animation.json",
+  "notes": "고정 좌표에서 반복하는 걷기 에셋 · 이동 속도는 게임에서 연동합니다."
+}

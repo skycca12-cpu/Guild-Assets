@@ -95,16 +95,41 @@
         96,
         96
       ],
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "elena_walk_down_01.png",
+          "elena_walk_down_02.png",
+          "elena_walk_down_03.png",
+          "elena_walk_down_04.png",
+          "elena_walk_down_05.png",
+          "elena_walk_down_06.png"
+        ],
+        "metadata": "elena_walk_down_animation.json",
+        "sheet": "elena_walk_down_sheet.png",
+        "gif": "elena_walk_down_loop.gif",
+        "preview": "elena_walk_down_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1795980101917262527,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "visualNotes": "정면 기준과 비교해 헤어·리본·의상 색이 일관됩니다. 좌우 부츠가 번갈아 지면에 닿고 18px에서도 든 발이 교대합니다. 실제 게임 이동 속도와의 연결은 미검증입니다.",
+        "visualCheckedAt": "2026-11-29T19:21:41.916953+00:00",
+        "signature": "16bc565a68e1f9e95da38fdc5ee864083c7e9b45a0b525d64ce75c679c1058a6"
+      },
+      "verifiedFrames": 6,
+      "timing": [
+        110,
+        100,
+        90,
+        110,
+        100,
+        90
+      ],
+      "notes": "고정 좌표에서 반복하는 걷기 에셋 · 이동 속도는 게임에서 연동합니다."
     },
     {
       "id": "elena-static-left",
@@ -201,16 +226,41 @@
         96,
         96
       ],
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "elena_walk_left_01.png",
+          "elena_walk_left_02.png",
+          "elena_walk_left_03.png",
+          "elena_walk_left_04.png",
+          "elena_walk_left_05.png",
+          "elena_walk_left_06.png"
+        ],
+        "metadata": "elena_walk_left_animation.json",
+        "sheet": "elena_walk_left_sheet.png",
+        "gif": "elena_walk_left_loop.gif",
+        "preview": "elena_walk_left_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1795980133114840443,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "visualNotes": "좌측 원화의 얼굴, 옷, 뒤쪽 머리 실루엣을 유지했습니다. 늘어선 6프레임에서 두 발이 교대로 전후 이동하며 18px에서는 부츠 분리가 짧게 읽힙니다.",
+        "visualCheckedAt": "2026-11-29T19:22:13.114563+00:00",
+        "signature": "509d2bf2962f1442f6e157eda5a7dfba60020ca344598ddf3303ac80af2b3d72"
+      },
+      "verifiedFrames": 6,
+      "timing": [
+        110,
+        100,
+        90,
+        110,
+        100,
+        90
+      ],
+      "notes": "고정 좌표에서 반복하는 걷기 에셋 · 이동 속도는 게임에서 연동합니다."
     },
     {
       "id": "elena-static-up",
@@ -307,16 +357,41 @@
         96,
         96
       ],
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "elena_walk_up_01.png",
+          "elena_walk_up_02.png",
+          "elena_walk_up_03.png",
+          "elena_walk_up_04.png",
+          "elena_walk_up_05.png",
+          "elena_walk_up_06.png"
+        ],
+        "metadata": "elena_walk_up_animation.json",
+        "sheet": "elena_walk_up_sheet.png",
+        "gif": "elena_walk_up_loop.gif",
+        "preview": "elena_walk_up_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1795980133311035558,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "visualNotes": "후면 올림머리, 리본 위치와 스커트 색을 유지했습니다. 프레임별 부츠가 번갈아 지면에 닿는 것을 원본과 18px 비교에서 확인했습니다.",
+        "visualCheckedAt": "2026-11-29T19:22:13.311304+00:00",
+        "signature": "dda8d7555dc6703fefc4104577e72ac97fa34254051c203cd18e072c897bd296"
+      },
+      "verifiedFrames": 6,
+      "timing": [
+        110,
+        100,
+        90,
+        110,
+        100,
+        90
+      ],
+      "notes": "고정 좌표에서 반복하는 걷기 에셋 · 이동 속도는 게임에서 연동합니다."
     },
     {
       "id": "elena-static-right",
@@ -413,16 +488,41 @@
         96,
         96
       ],
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "elena_walk_right_01.png",
+          "elena_walk_right_02.png",
+          "elena_walk_right_03.png",
+          "elena_walk_right_04.png",
+          "elena_walk_right_05.png",
+          "elena_walk_right_06.png"
+        ],
+        "metadata": "elena_walk_right_animation.json",
+        "sheet": "elena_walk_right_sheet.png",
+        "gif": "elena_walk_right_loop.gif",
+        "preview": "elena_walk_right_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1795980133440135790,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "visualNotes": "우측 원화의 리본 위치와 머리 실루엣을 유지했습니다. 진행 방향으로 부츠가 번갈아 나오고 교차하는 것을 원본과 18px에서 확인했습니다.",
+        "visualCheckedAt": "2026-11-29T19:22:13.439505+00:00",
+        "signature": "c0bd02045bd1ac21346e543c475f90ff1b933bf48800fc31e67fd36199dcaf56"
+      },
+      "verifiedFrames": 6,
+      "timing": [
+        110,
+        100,
+        90,
+        110,
+        100,
+        90
+      ],
+      "notes": "고정 좌표에서 반복하는 걷기 에셋 · 이동 속도는 게임에서 연동합니다."
     },
     {
       "id": "elena-portrait-01",
@@ -38606,14 +38706,14 @@
       "revision": 0
     },
     "공통 생활 애니메이션": {
-      "done": 4,
+      "done": 8,
       "total": 120,
-      "framesDone": 16,
+      "framesDone": 40,
       "framesTotal": 552,
       "unscoped": 6,
-      "generated": 4,
-      "filePassed": 4,
-      "visualPassed": 4,
+      "generated": 8,
+      "filePassed": 8,
+      "visualPassed": 8,
       "failed": 0,
       "revision": 0
     },
@@ -38775,14 +38875,14 @@
     }
   },
   "totals": {
-    "done": 16,
+    "done": 20,
     "total": 1618,
-    "framesDone": 28,
+    "framesDone": 52,
     "framesTotal": 5272,
     "unscoped": 7,
-    "generated": 16,
-    "filePassed": 16,
-    "visualPassed": 16,
+    "generated": 20,
+    "filePassed": 20,
+    "visualPassed": 20,
     "failed": 0,
     "revision": 0
   },
@@ -38790,10 +38890,6 @@
     "active": [],
     "revisions": [],
     "remaining": [
-      "elena-walk-down",
-      "elena-walk-left",
-      "elena-walk-up",
-      "elena-walk-right",
       "elena-sit",
       "elena-seated",
       "elena-stand",
@@ -40401,14 +40497,19 @@
       "crop-species-review"
     ],
     "next": [
-      "elena-walk-down",
-      "elena-walk-left",
-      "elena-walk-up",
-      "elena-walk-right",
       "elena-sit",
-      "elena-seated"
+      "elena-seated",
+      "elena-stand",
+      "elena-eat",
+      "elena-drink",
+      "elena-read"
     ],
     "history": [
+      {
+        "at": "2026-11-29T19:22:13.505118+00:00",
+        "title": "엘레나 4방향 걷기 24프레임 제작 및 검수",
+        "detail": "정면·후면은 좌우 발의 교대 착지를, 측면은 앞뒤 발 교차를 구성했습니다. 18px 비교와 프레임 및 GIF 정합성 검사를 거쳤습니다. 실제 게임 이동 속도 연동은 미검증입니다."
+      },
       {
         "at": "2026-11-29T19:17:29.678193+00:00",
         "title": "기존 에셋 16개 재검수",
@@ -40432,16 +40533,11 @@
             "pending": []
           },
           "walk": {
-            "missing": [
-              "down",
-              "left",
-              "up",
-              "right"
-            ],
+            "missing": [],
             "pending": []
           }
         },
-        "actionsPending": 23
+        "actionsPending": 19
       },
       "sophia": {
         "directions": {
@@ -41472,7 +41568,28 @@
         "actionsPending": 33
       }
     },
-    "statusHistory": []
+    "statusHistory": [
+      {
+        "at": "2026-11-29T19:22:14.080838+00:00",
+        "title": "엘레나 정면 걷기 · 대기 → 완료",
+        "detail": "정면 기준과 비교해 헤어·리본·의상 색이 일관됩니다. 좌우 부츠가 번갈아 지면에 닿고 18px에서도 든 발이 교대합니다. 실제 게임 이동 속도와의 연결은 미검증입니다."
+      },
+      {
+        "at": "2026-11-29T19:22:14.080838+00:00",
+        "title": "엘레나 좌측 걷기 · 대기 → 완료",
+        "detail": "좌측 원화의 얼굴, 옷, 뒤쪽 머리 실루엣을 유지했습니다. 늘어선 6프레임에서 두 발이 교대로 전후 이동하며 18px에서는 부츠 분리가 짧게 읽힙니다."
+      },
+      {
+        "at": "2026-11-29T19:22:14.080838+00:00",
+        "title": "엘레나 후면 걷기 · 대기 → 완료",
+        "detail": "후면 올림머리, 리본 위치와 스커트 색을 유지했습니다. 프레임별 부츠가 번갈아 지면에 닿는 것을 원본과 18px 비교에서 확인했습니다."
+      },
+      {
+        "at": "2026-11-29T19:22:14.080838+00:00",
+        "title": "엘레나 우측 걷기 · 대기 → 완료",
+        "detail": "우측 원화의 리본 위치와 머리 실루엣을 유지했습니다. 진행 방향으로 부츠가 번갈아 나오고 교차하는 것을 원본과 18px에서 확인했습니다."
+      }
+    ]
   },
-  "generatedAt": "2026-11-29T19:18:05.941111+00:00"
+  "generatedAt": "2026-11-29T19:22:14.080838+00:00"
 }
