@@ -37874,16 +37874,25 @@
         24,
         24
       ],
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "milk-full.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1795986482392613067,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "105c25c7858795f2df53fcbfd54142d16d4bb4e282f59d4a4c7f4afc17835d10",
+        "visualNotes": "24px에서 갈색 머그 테두리와 우유 표면이 분리되고 손잡이와 바닥 윤곽이 읽힙니다. 기존 음식의 갈색 외곽과 따뜻한 명암을 따릅니다.",
+        "visualCheckedAt": "2026-11-29T21:08:02.392276+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "24px 투명 음료 · 담긴 상태"
     },
     {
       "id": "milk-empty",
@@ -37918,16 +37927,25 @@
         24,
         24
       ],
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "beer-full.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1795986482497641840,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "a666d168ca311c0d28d16138de3da2b041c753fbd2c0239eca372386ca16ce18",
+        "visualNotes": "24px에서 목제 통잔 띠, 손잡이, 옅은 거품과 앰버 맥주가 구분됩니다.",
+        "visualCheckedAt": "2026-11-29T21:08:02.497383+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "24px 투명 음료 · 담긴 상태"
     },
     {
       "id": "beer-empty",
@@ -37962,16 +37980,25 @@
         24,
         24
       ],
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "red-wine-full.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1795986482578740322,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "4ddecc97125a2c9e371822c468648209dc81e4d5c062d0c334032d4ba2715086",
+        "visualNotes": "24px에서 줄기와 잔 윤곽이 끊기지 않으며 버건디 색이 흰 와인과 구분됩니다.",
+        "visualCheckedAt": "2026-11-29T21:08:02.579399+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "24px 투명 음료 · 담긴 상태"
     },
     {
       "id": "red-wine-empty",
@@ -38006,16 +38033,25 @@
         24,
         24
       ],
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "white-wine-full.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1795986482662231468,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "98b06377771e18a8c2a93b1a293a3dcb48c7547cb0c8be0ad36973011be2498c",
+        "visualNotes": "24px에서 줄기와 잔 윤곽이 유지되고 따뜻한 금색 액체가 어두운 레드와인과 구분됩니다.",
+        "visualCheckedAt": "2026-11-29T21:08:02.661928+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "24px 투명 음료 · 담긴 상태"
     },
     {
       "id": "white-wine-empty",
@@ -38948,14 +38984,14 @@
       "revision": 0
     },
     "음식 및 음료": {
-      "done": 8,
+      "done": 12,
       "total": 40,
-      "framesDone": 8,
+      "framesDone": 12,
       "framesTotal": 40,
       "unscoped": 0,
-      "generated": 8,
-      "filePassed": 8,
-      "visualPassed": 8,
+      "generated": 12,
+      "filePassed": 12,
+      "visualPassed": 12,
       "failed": 0,
       "revision": 0
     },
@@ -38985,14 +39021,14 @@
     }
   },
   "totals": {
-    "done": 12,
+    "done": 16,
     "total": 1618,
-    "framesDone": 12,
+    "framesDone": 16,
     "framesTotal": 5272,
     "unscoped": 7,
-    "generated": 23,
-    "filePassed": 23,
-    "visualPassed": 12,
+    "generated": 27,
+    "filePassed": 27,
+    "visualPassed": 16,
     "failed": 11,
     "revision": 11
   },
@@ -39250,13 +39286,9 @@
       "soup-held",
       "soup-eating",
       "soup-empty",
-      "milk-full",
       "milk-empty",
-      "beer-full",
       "beer-empty",
-      "red-wine-full",
       "red-wine-empty",
-      "white-wine-full",
       "white-wine-empty",
       "status-01",
       "status-02",
@@ -40625,6 +40657,11 @@
     ],
     "history": [
       {
+        "at": "2026-11-29T21:08:01.672708+00:00",
+        "title": "음료 4종 담긴 상태 제작",
+        "detail": "우유 머그, 거품 맥주 통잔, 레드·화이트와인 잔의 실루엣과 내용물 대비를 24px와 확대본에서 검사했습니다."
+      },
+      {
         "at": "2026-11-29T20:18:14.455059+00:00",
         "title": "기존 캐릭터 애니메이션 전수 재검수",
         "detail": "완료로 표시됐던 대기 4방향·걷기 4방향·착석 3종(총 11개, 52프레임)의 완료를 취소했습니다. 포즈·관절·지지점과 소품 없는 실루엣 기준을 적용해 재작업 사유를 각 항목에 남겼습니다. 정지 스프라이트와 음식은 유지합니다."
@@ -41727,6 +41764,26 @@
     },
     "statusHistory": [
       {
+        "at": "2026-11-29T21:08:05.769480+00:00",
+        "title": "우유 · 담긴 잔 · 대기 → 완료",
+        "detail": "24px에서 갈색 머그 테두리와 우유 표면이 분리되고 손잡이와 바닥 윤곽이 읽힙니다. 기존 음식의 갈색 외곽과 따뜻한 명암을 따릅니다."
+      },
+      {
+        "at": "2026-11-29T21:08:05.769480+00:00",
+        "title": "맥주 · 담긴 잔 · 대기 → 완료",
+        "detail": "24px에서 목제 통잔 띠, 손잡이, 옅은 거품과 앰버 맥주가 구분됩니다."
+      },
+      {
+        "at": "2026-11-29T21:08:05.769480+00:00",
+        "title": "레드와인 · 담긴 잔 · 대기 → 완료",
+        "detail": "24px에서 줄기와 잔 윤곽이 끊기지 않으며 버건디 색이 흰 와인과 구분됩니다."
+      },
+      {
+        "at": "2026-11-29T21:08:05.769480+00:00",
+        "title": "화이트와인 · 담긴 잔 · 대기 → 완료",
+        "detail": "24px에서 줄기와 잔 윤곽이 유지되고 따뜻한 금색 액체가 어두운 레드와인과 구분됩니다."
+      },
+      {
         "at": "2026-11-29T20:18:48.264217+00:00",
         "title": "엘레나 정면 대기 · 완료 → 수정 필요",
         "detail": "새로 그린 눈 깜빡임은 읽힙니다. 다만 어깨와 머리 변형은 기존 픽셀을 이동한 것으로, 흉곽 호흡과 옷의 반응이 18px에서 픽셀 변화로만 보입니다. 눈 동작을 참조로 남기고 호흡 포즈를 재작화합니다."
@@ -41816,7 +41873,14 @@
         "title": "엘레나 우측 걷기 · 대기 → 완료",
         "detail": "우측 원화의 리본 위치와 머리 실루엣을 유지했습니다. 진행 방향으로 부츠가 번갈아 나오고 교차하는 것을 원본과 18px에서 확인했습니다."
       }
-    ]
+    ],
+    "schedulerRun": {
+      "at": "2026-11-29T21:08:03.272004+00:00",
+      "status": "produced",
+      "detail": "중간 게시: milk-full, beer-full, red-wine-full, white-wine-full 고유 에셋 4개, 신규 정지 스프라이트 4프레임. 엘레나 착석 동작과 추가 작업을 계속 검수합니다. 열린 외부 수정 요청 0건.",
+      "verifiedAssets": 16,
+      "verifiedFrames": 16
+    }
   },
-  "generatedAt": "2026-11-29T20:18:48.264217+00:00"
+  "generatedAt": "2026-11-29T21:08:05.769480+00:00"
 }
