@@ -1,0 +1,86 @@
+{
+  "characterId": "elena",
+  "action": "reception-quest",
+  "direction": "left",
+  "frameSize": {
+    "width": 96,
+    "height": 96
+  },
+  "frameCount": 4,
+  "frameOrder": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "frameDurationsMs": [
+    200,
+    160,
+    240,
+    230
+  ],
+  "cycleDurationMs": 830,
+  "poses": [
+    "ready",
+    "present",
+    "release",
+    "retract"
+  ],
+  "footAnchor": {
+    "x": 48,
+    "y": 92
+  },
+  "propAnchors": {
+    "grip": [
+      {
+        "x": 47,
+        "y": 56
+      },
+      {
+        "x": 39,
+        "y": 51
+      },
+      {
+        "x": 32,
+        "y": 48
+      },
+      null
+    ],
+    "convention": "96px PNG 원점 기준 · 실제 게임 장착 미검증"
+  },
+  "drawSize": 18,
+  "tileSize": 16,
+  "sampler": "nearest",
+  "loop": false,
+  "sheet": "elena_reception-quest_sheet.png",
+  "frames": [
+    {
+      "x": 0,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "elena_reception-quest_01.png"
+    },
+    {
+      "x": 96,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "elena_reception-quest_02.png"
+    },
+    {
+      "x": 192,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "elena_reception-quest_03.png"
+    },
+    {
+      "x": 288,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "elena_reception-quest_04.png"
+    }
+  ]
+}

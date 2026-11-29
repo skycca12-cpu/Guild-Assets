@@ -1,7 +1,7 @@
 {
-  "at": "2026-11-29T21:30:04.437577+00:00",
+  "at": "2026-11-29T22:10:02.688392+00:00",
   "status": "produced",
-  "detail": "신규 검수 통과 68개 에셋/96프레임. 신규 IDs 및 프레임: elena-eat=6, elena-drink=6, elena-read=4, elena-sleep=4, elena-wake=4, elena-deliver=4, elena-talk=4, elena-clean=4, tools-01=1, tools-02=1, tools-03=1, tools-04=1, tools-06=1, tools-07=1, tools-08=1, tools-10=1, tools-11=1, tools-12=1, tools-14=1, tools-16=1, tools-17=1, tools-18=1, tools-19=1, tools-24=1, dungeon-07=1, dungeon-10=1, dungeon-11=1, dungeon-12=1, milk-full=1, milk-empty=1, beer-full=1, beer-empty=1, red-wine-full=1, red-wine-empty=1, white-wine-full=1, white-wine-empty=1, status-01=1, status-02=1, status-03=1, status-04=1, status-05=1, status-06=1, status-07=1, status-08=1, status-09=1, status-10=1, status-11=1, status-12=1, status-13=1, status-14=1, status-15=1, status-16=1, status-17=1, status-18=1, status-19=1, status-20=1, status-21=1, status-22=1, status-23=1, status-24=1, effects-01=1, effects-02=1, effects-03=1, effects-04=1, effects-05=1, effects-06=1, effects-07=1, effects-08=1. 별도 재작화 11개/기존 슬롯 52프레임: elena-idle-down=4, elena-walk-down=6, elena-idle-left=4, elena-walk-left=6, elena-idle-up=4, elena-walk-up=6, elena-idle-right=4, elena-walk-right=6, elena-sit=4, elena-seated=4, elena-stand=4. 운반 재작화는 하중 교대가 확인되지 않아 실패로 두고 신규 집계에서 제외. 게임 내 배치·이동·소품 연동 미검증.",
-  "verifiedAssets": 91,
-  "verifiedFrames": 160
+  "detail": "중간 게시 신규 17개/20프레임: elena-reception-03=4, 길드·농장 정지 16개 각 1. 기존 운반 elena-carry=4 슬롯은 재작화로 별도 집계했습니다. 열린 외부 수정 요청 0건. 접수 모션과 인벤토리·시설 후보 검수를 계속합니다.",
+  "verifiedAssets": 109,
+  "verifiedFrames": 184
 }

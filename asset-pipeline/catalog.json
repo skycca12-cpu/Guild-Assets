@@ -4236,7 +4236,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "action": "reception-quest",
+    "direction": "left"
   },
   {
     "id": "elena-reception-04",
@@ -19632,7 +19634,11 @@
     "frames": 1,
     "kind": "sprite",
     "interaction": true,
-    "state": 1
+    "state": 1,
+    "size": [
+      48,
+      48
+    ]
   },
   {
     "id": "guild-1-04",
@@ -19641,7 +19647,11 @@
     "frames": 1,
     "kind": "sprite",
     "interaction": true,
-    "state": 1
+    "state": 1,
+    "size": [
+      48,
+      48
+    ]
   },
   {
     "id": "guild-1-05",
@@ -19668,7 +19678,11 @@
     "frames": 1,
     "kind": "sprite",
     "interaction": true,
-    "state": 1
+    "state": 1,
+    "size": [
+      48,
+      48
+    ]
   },
   {
     "id": "guild-1-08",
@@ -19677,7 +19691,11 @@
     "frames": 1,
     "kind": "sprite",
     "interaction": true,
-    "state": 1
+    "state": 1,
+    "size": [
+      48,
+      48
+    ]
   },
   {
     "id": "guild-1-09",
@@ -19740,7 +19758,11 @@
     "frames": 1,
     "kind": "sprite",
     "interaction": true,
-    "state": 1
+    "state": 1,
+    "size": [
+      48,
+      48
+    ]
   },
   {
     "id": "guild-1-16",
@@ -19749,7 +19771,11 @@
     "frames": 1,
     "kind": "sprite",
     "interaction": true,
-    "state": 1
+    "state": 1,
+    "size": [
+      48,
+      48
+    ]
   },
   {
     "id": "guild-1-17",
@@ -19758,7 +19784,11 @@
     "frames": 1,
     "kind": "sprite",
     "interaction": true,
-    "state": 1
+    "state": 1,
+    "size": [
+      48,
+      48
+    ]
   },
   {
     "id": "guild-1-18",
@@ -19767,7 +19797,11 @@
     "frames": 1,
     "kind": "sprite",
     "interaction": true,
-    "state": 1
+    "state": 1,
+    "size": [
+      48,
+      48
+    ]
   },
   {
     "id": "guild-1-19",
@@ -19812,7 +19846,11 @@
     "frames": 1,
     "kind": "sprite",
     "interaction": true,
-    "state": 1
+    "state": 1,
+    "size": [
+      24,
+      24
+    ]
   },
   {
     "id": "guild-1-24",
@@ -19821,7 +19859,11 @@
     "frames": 1,
     "kind": "sprite",
     "interaction": true,
-    "state": 1
+    "state": 1,
+    "size": [
+      24,
+      24
+    ]
   },
   {
     "id": "guild-1-25",
@@ -19830,7 +19872,11 @@
     "frames": 1,
     "kind": "sprite",
     "interaction": true,
-    "state": 1
+    "state": 1,
+    "size": [
+      48,
+      48
+    ]
   },
   {
     "id": "guild-1-26",
@@ -19839,7 +19885,11 @@
     "frames": 1,
     "kind": "sprite",
     "interaction": true,
-    "state": 1
+    "state": 1,
+    "size": [
+      48,
+      48
+    ]
   },
   {
     "id": "guild-1-27",
@@ -20665,7 +20715,11 @@
     "title": "허수아비",
     "frames": 1,
     "kind": "sprite",
-    "interaction": true
+    "interaction": true,
+    "size": [
+      48,
+      48
+    ]
   },
   {
     "id": "farm-10",
@@ -20673,7 +20727,11 @@
     "title": "스프링클러",
     "frames": 1,
     "kind": "sprite",
-    "interaction": true
+    "interaction": true,
+    "size": [
+      24,
+      24
+    ]
   },
   {
     "id": "farm-11",
@@ -20713,7 +20771,11 @@
     "title": "여물통",
     "frames": 1,
     "kind": "sprite",
-    "interaction": true
+    "interaction": true,
+    "size": [
+      32,
+      32
+    ]
   },
   {
     "id": "farm-16",
@@ -20721,7 +20783,11 @@
     "title": "물통",
     "frames": 1,
     "kind": "sprite",
-    "interaction": true
+    "interaction": true,
+    "size": [
+      32,
+      32
+    ]
   },
   {
     "id": "farm-17",

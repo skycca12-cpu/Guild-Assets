@@ -14,23 +14,43 @@
     3
   ],
   "frameDurationsMs": [
-    130,
-    160,
     140,
-    160
+    140,
+    140,
+    140
   ],
-  "cycleDurationMs": 590,
+  "cycleDurationMs": 560,
   "poses": [
-    "neutral-load",
-    "contact-a",
-    "pass-weight",
-    "contact-b"
+    "near-contact",
+    "near-support",
+    "far-contact",
+    "far-support"
   ],
   "footAnchor": {
     "x": 48,
     "y": 92
   },
-  "propAnchors": {},
+  "propAnchors": {
+    "grip": [
+      {
+        "x": 32,
+        "y": 56
+      },
+      {
+        "x": 32,
+        "y": 57
+      },
+      {
+        "x": 32,
+        "y": 56
+      },
+      {
+        "x": 32,
+        "y": 56
+      }
+    ],
+    "convention": "96px PNG 원점 기준 · 실제 게임 장착 미검증"
+  },
   "drawSize": 18,
   "tileSize": 16,
   "sampler": "nearest",

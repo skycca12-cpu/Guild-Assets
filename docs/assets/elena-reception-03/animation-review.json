@@ -1,0 +1,57 @@
+{
+  "ruleset": "motion-v1",
+  "reference": "승인 엘레나 좌측 정지 원화. 운반은 좌측 걷기의 지지발 설계, 책상 행동은 좌측 착석 키를 보조 참조.",
+  "mechanics": "발과 허리를 지지하고 가까운 손 하나를 가슴에서 앞으로 보냅니다. 손을 펴 건넨 다음 접어 되돌립니다.",
+  "criterion": "받치는 손은 허리에 남고 다른 손에서 전진과 놓기가 구분되어야 합니다.",
+  "redraw": "네 장의 전신을 독립 작화했습니다. 손·팔꿈치 또는 무릎 움직임에 따라 소매와 앞치마 겹침, 머리카락과 명암을 각각 새로 그렸습니다.",
+  "phases": [
+    {
+      "phase": "preparation",
+      "frames": [
+        1
+      ],
+      "notes": "ready · 시작 지지를 맞춥니다."
+    },
+    {
+      "phase": "action",
+      "frames": [
+        2,
+        3
+      ],
+      "notes": "present → release · 관절과 시선을 바꿉니다."
+    },
+    {
+      "phase": "completion",
+      "frames": [
+        4
+      ],
+      "notes": "retract · 가던 흐름을 마무리합니다."
+    }
+  ],
+  "checks": {
+    "anatomy": {
+      "passed": true,
+      "notes": "골반과 발 지지를 유지하고 한 팔꿈치를 펴 서류를 내주는 높이에 손이 갑니다. 손이 열렸다 되돌아오고 다른 손은 허리에 유지됩니다."
+    },
+    "identity": {
+      "passed": true,
+      "notes": "승인 좌측 원화와 금발 올림머리, 주황 리본, 흰 소매, 갈색 금장 의상과 체형을 비교했습니다."
+    },
+    "propFree": {
+      "passed": true,
+      "notes": "한 손을 수평으로 건네는 자세가 두 손 전달과 구분됩니다."
+    },
+    "zoomed": {
+      "passed": true,
+      "notes": "96px 및 확대에서 발·관절과 소매·손의 앞뒤 관계, 윤곽과 옷 디테일을 대조했습니다."
+    },
+    "native": {
+      "passed": true,
+      "notes": "18px에서 손이 가슴 앞에서 전진해 펼쳐지고 다시 회수되는 자세를 확인했습니다."
+    },
+    "gif": {
+      "passed": true,
+      "notes": "저장 GIF를 Chromium에서 연속 재생해 실제로 나타난 네 화면을 확대와 18px 비교로 확인했습니다."
+    }
+  }
+}
