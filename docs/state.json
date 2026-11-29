@@ -29,9 +29,9 @@
         "filesGenerated": true,
         "fileCheck": "passed",
         "visualCheck": "passed",
+        "signature": "082f8ed210552843ec2747bc0251b2667c7060ac6b562499220bb6e08bf1a5f4",
         "visualNotes": "정면 원화 시안과 비교해 올림머리, 주황 리본, 흰 소매, 적갈색 의상과 SD 머리·몸 비율을 확인했습니다.",
-        "visualCheckedAt": "2026-11-29T19:17:29.678193+00:00",
-        "signature": "082f8ed210552843ec2747bc0251b2667c7060ac6b562499220bb6e08bf1a5f4"
+        "visualCheckedAt": "2026-11-29T19:17:29.678193+00:00"
       },
       "verifiedFrames": 1
     },
@@ -49,7 +49,7 @@
         96,
         96
       ],
-      "status": "complete",
+      "status": "revision",
       "files": {
         "pngs": [
           "elena_idle_down_01.png",
@@ -63,14 +63,18 @@
         "preview": "elena_idle_down_preview.png"
       },
       "errors": [],
-      "updated": 1795979849969337704,
+      "updated": 1795983495063759247,
       "quality": {
         "filesGenerated": true,
         "fileCheck": "passed",
-        "visualCheck": "passed",
-        "visualNotes": "정면 정지 기준과 4프레임을 비교해 머리, 리본과 의상 색을 유지하고 발 위치가 고정되는 것을 확인했습니다. 눈 깜빡임은 확대 시 구분되며 18px에서는 작게 보입니다.",
-        "visualCheckedAt": "2026-11-29T19:17:29.678193+00:00",
-        "signature": "ef552e79853ec505fb964fcee1723c425cd07353aec624d5b773f3d70276d985"
+        "visualCheck": "failed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [
+          "motion-v1 동작 설계·검수 기록 필요"
+        ],
+        "signature": "ef552e79853ec505fb964fcee1723c425cd07353aec624d5b773f3d70276d985",
+        "visualNotes": "새로 그린 눈 깜빡임은 읽힙니다. 다만 어깨와 머리 변형은 기존 픽셀을 이동한 것으로, 흉곽 호흡과 옷의 반응이 18px에서 픽셀 변화로만 보입니다. 눈 동작을 참조로 남기고 호흡 포즈를 재작화합니다.",
+        "visualCheckedAt": "2026-11-29T20:18:14.455059+00:00"
       },
       "verifiedFrames": 4,
       "timing": [
@@ -95,7 +99,7 @@
         96,
         96
       ],
-      "status": "complete",
+      "status": "revision",
       "files": {
         "pngs": [
           "elena_walk_down_01.png",
@@ -111,14 +115,18 @@
         "preview": "elena_walk_down_preview.png"
       },
       "errors": [],
-      "updated": 1795980101917262527,
+      "updated": 1795983495064099821,
       "quality": {
         "filesGenerated": true,
         "fileCheck": "passed",
-        "visualCheck": "passed",
-        "visualNotes": "정면 기준과 비교해 헤어·리본·의상 색이 일관됩니다. 좌우 부츠가 번갈아 지면에 닿고 18px에서도 든 발이 교대합니다. 실제 게임 이동 속도와의 연결은 미검증입니다.",
-        "visualCheckedAt": "2026-11-29T19:21:41.916953+00:00",
-        "signature": "16bc565a68e1f9e95da38fdc5ee864083c7e9b45a0b525d64ce75c679c1058a6"
+        "visualCheck": "failed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [
+          "motion-v1 동작 설계·검수 기록 필요"
+        ],
+        "signature": "16bc565a68e1f9e95da38fdc5ee864083c7e9b45a0b525d64ce75c679c1058a6",
+        "visualNotes": "좌우 부츠의 높이는 교대하지만 머리와 상체가 거의 고정돼 지지발에 체중이 실리는 순간이 약합니다. 부츠 축척 변환이 무릎 굽힘을 대신합니다. 앞쪽 보행의 접지·부하·통과와 팔의 반대 움직임을 다시 그립니다.",
+        "visualCheckedAt": "2026-11-29T20:18:14.455059+00:00"
       },
       "verifiedFrames": 6,
       "timing": [
@@ -160,9 +168,9 @@
         "filesGenerated": true,
         "fileCheck": "passed",
         "visualCheck": "passed",
+        "signature": "7d346f641f3f3986ed7a0eec8a7d7788ccf95719c9fd6f8f213e7971baacfbd3",
         "visualNotes": "좌측 원화 시안과 비교해 올림머리, 주황 리본, 흰 소매, 적갈색 의상과 SD 머리·몸 비율을 확인했습니다.",
-        "visualCheckedAt": "2026-11-29T19:17:29.678193+00:00",
-        "signature": "7d346f641f3f3986ed7a0eec8a7d7788ccf95719c9fd6f8f213e7971baacfbd3"
+        "visualCheckedAt": "2026-11-29T19:17:29.678193+00:00"
       },
       "verifiedFrames": 1
     },
@@ -180,7 +188,7 @@
         96,
         96
       ],
-      "status": "complete",
+      "status": "revision",
       "files": {
         "pngs": [
           "elena_idle_left_01.png",
@@ -194,14 +202,18 @@
         "preview": "elena_idle_left_preview.png"
       },
       "errors": [],
-      "updated": 1795979849969524170,
+      "updated": 1795983495064396930,
       "quality": {
         "filesGenerated": true,
         "fileCheck": "passed",
-        "visualCheck": "passed",
-        "visualNotes": "좌측 정지 기준과 4프레임을 비교해 머리, 리본과 의상 색을 유지하고 발 위치가 고정되는 것을 확인했습니다.",
-        "visualCheckedAt": "2026-11-29T19:17:29.678193+00:00",
-        "signature": "e98a2a91b953d720ee8129fe8efde7f23ca43a1ebd162e871ff45d520a3538cb"
+        "visualCheck": "failed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [
+          "motion-v1 동작 설계·검수 기록 필요"
+        ],
+        "signature": "e98a2a91b953d720ee8129fe8efde7f23ca43a1ebd162e871ff45d520a3538cb",
+        "visualNotes": "소매와 옆머리 위치가 조금 달라지지만 어깨와 흉곽의 연동, 옷 주름 반응이 포즈로 읽히지 않습니다. 좌측 원화에 맞춰 지지점을 고정한 호흡 자세를 다시 그립니다.",
+        "visualCheckedAt": "2026-11-29T20:18:14.455059+00:00"
       },
       "verifiedFrames": 4,
       "timing": [
@@ -226,7 +238,7 @@
         96,
         96
       ],
-      "status": "complete",
+      "status": "revision",
       "files": {
         "pngs": [
           "elena_walk_left_01.png",
@@ -242,14 +254,18 @@
         "preview": "elena_walk_left_preview.png"
       },
       "errors": [],
-      "updated": 1795980133114840443,
+      "updated": 1795983495064637816,
       "quality": {
         "filesGenerated": true,
         "fileCheck": "passed",
-        "visualCheck": "passed",
-        "visualNotes": "좌측 원화의 얼굴, 옷, 뒤쪽 머리 실루엣을 유지했습니다. 늘어선 6프레임에서 두 발이 교대로 전후 이동하며 18px에서는 부츠 분리가 짧게 읽힙니다.",
-        "visualCheckedAt": "2026-11-29T19:22:13.114563+00:00",
-        "signature": "509d2bf2962f1442f6e157eda5a7dfba60020ca344598ddf3303ac80af2b3d72"
+        "visualCheck": "failed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [
+          "motion-v1 동작 설계·검수 기록 필요"
+        ],
+        "signature": "509d2bf2962f1442f6e157eda5a7dfba60020ca344598ddf3303ac80af2b3d72",
+        "visualNotes": "같은 측면 부츠의 복제·이동으로 겹침을 만들어 발은 앞뒤로 보이지만 무릎과 골반의 부하 전환이 읽히지 않습니다. 앞발 접지와 뒷발 이탈, 팔과 머리카락의 지연 움직임을 포즈별로 다시 그립니다.",
+        "visualCheckedAt": "2026-11-29T20:18:14.455059+00:00"
       },
       "verifiedFrames": 6,
       "timing": [
@@ -291,9 +307,9 @@
         "filesGenerated": true,
         "fileCheck": "passed",
         "visualCheck": "passed",
+        "signature": "276b1840078f416b791e1f2e63f7b54ddf9342a6b81466b3bcea678baf0aae9a",
         "visualNotes": "후면 원화 시안과 비교해 올림머리, 주황 리본, 흰 소매, 적갈색 의상과 SD 머리·몸 비율을 확인했습니다.",
-        "visualCheckedAt": "2026-11-29T19:17:29.678193+00:00",
-        "signature": "276b1840078f416b791e1f2e63f7b54ddf9342a6b81466b3bcea678baf0aae9a"
+        "visualCheckedAt": "2026-11-29T19:17:29.678193+00:00"
       },
       "verifiedFrames": 1
     },
@@ -311,7 +327,7 @@
         96,
         96
       ],
-      "status": "complete",
+      "status": "revision",
       "files": {
         "pngs": [
           "elena_idle_up_01.png",
@@ -325,14 +341,18 @@
         "preview": "elena_idle_up_preview.png"
       },
       "errors": [],
-      "updated": 1795979849970095174,
+      "updated": 1795983495065001904,
       "quality": {
         "filesGenerated": true,
         "fileCheck": "passed",
-        "visualCheck": "passed",
-        "visualNotes": "후면 정지 기준과 4프레임을 비교해 머리, 리본과 의상 색을 유지하고 발 위치가 고정되는 것을 확인했습니다.",
-        "visualCheckedAt": "2026-11-29T19:17:29.678193+00:00",
-        "signature": "bc87d3db7a9f855add3671c62c28548206485260408c50aad0011e2b7198432d"
+        "visualCheck": "failed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [
+          "motion-v1 동작 설계·검수 기록 필요"
+        ],
+        "signature": "bc87d3db7a9f855add3671c62c28548206485260408c50aad0011e2b7198432d",
+        "visualNotes": "등 뒤 머리카락의 일부 픽셀이 흔들리지만 어깨와 몸의 호흡에 따라 움직인 형태나 명암이 부족합니다. 후면 흉곽과 어깨 움직임에 맞춰 겹침과 하이라이트를 다시 그립니다.",
+        "visualCheckedAt": "2026-11-29T20:18:14.455059+00:00"
       },
       "verifiedFrames": 4,
       "timing": [
@@ -357,7 +377,7 @@
         96,
         96
       ],
-      "status": "complete",
+      "status": "revision",
       "files": {
         "pngs": [
           "elena_walk_up_01.png",
@@ -373,14 +393,18 @@
         "preview": "elena_walk_up_preview.png"
       },
       "errors": [],
-      "updated": 1795980133311035558,
+      "updated": 1795983495065277962,
       "quality": {
         "filesGenerated": true,
         "fileCheck": "passed",
-        "visualCheck": "passed",
-        "visualNotes": "후면 올림머리, 리본 위치와 스커트 색을 유지했습니다. 프레임별 부츠가 번갈아 지면에 닿는 것을 원본과 18px 비교에서 확인했습니다.",
-        "visualCheckedAt": "2026-11-29T19:22:13.311304+00:00",
-        "signature": "dda8d7555dc6703fefc4104577e72ac97fa34254051c203cd18e072c897bd296"
+        "visualCheck": "failed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [
+          "motion-v1 동작 설계·검수 기록 필요"
+        ],
+        "signature": "dda8d7555dc6703fefc4104577e72ac97fa34254051c203cd18e072c897bd296",
+        "visualNotes": "부츠 높이는 교대하지만 뒤쪽 골반의 중심 이동과 지지발 접지가 거의 표시되지 않습니다. 몸통, 옷자락, 다리의 관절 움직임이 함께 보이도록 새 포즈를 그립니다.",
+        "visualCheckedAt": "2026-11-29T20:18:14.455059+00:00"
       },
       "verifiedFrames": 6,
       "timing": [
@@ -422,9 +446,9 @@
         "filesGenerated": true,
         "fileCheck": "passed",
         "visualCheck": "passed",
+        "signature": "265c0f49fbc5fdb00a0d182ffbb02da11f35aa9ec357a03ff1547f2f89e778d5",
         "visualNotes": "우측 원화 시안과 비교해 올림머리, 주황 리본, 흰 소매, 적갈색 의상과 SD 머리·몸 비율을 확인했습니다.",
-        "visualCheckedAt": "2026-11-29T19:17:29.678193+00:00",
-        "signature": "265c0f49fbc5fdb00a0d182ffbb02da11f35aa9ec357a03ff1547f2f89e778d5"
+        "visualCheckedAt": "2026-11-29T19:17:29.678193+00:00"
       },
       "verifiedFrames": 1
     },
@@ -442,7 +466,7 @@
         96,
         96
       ],
-      "status": "complete",
+      "status": "revision",
       "files": {
         "pngs": [
           "elena_idle_right_01.png",
@@ -456,14 +480,18 @@
         "preview": "elena_idle_right_preview.png"
       },
       "errors": [],
-      "updated": 1795979849970254559,
+      "updated": 1795983495065568512,
       "quality": {
         "filesGenerated": true,
         "fileCheck": "passed",
-        "visualCheck": "passed",
-        "visualNotes": "우측 정지 기준과 4프레임을 비교해 머리, 리본과 의상 색을 유지하고 발 위치가 고정되는 것을 확인했습니다.",
-        "visualCheckedAt": "2026-11-29T19:17:29.678193+00:00",
-        "signature": "7ca03ff205a86c2d9671300882f96d157b9b211007dc0830b744414655d79f19"
+        "visualCheck": "failed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [
+          "motion-v1 동작 설계·검수 기록 필요"
+        ],
+        "signature": "7ca03ff205a86c2d9671300882f96d157b9b211007dc0830b744414655d79f19",
+        "visualNotes": "기존 소매와 머리 픽셀 이동으로 만든 미세 변화라, 18px에서 안정된 호흡보다 위치 변화로 보입니다. 지지점은 유지하고 흉곽·의상·머리카락 포즈를 다시 그립니다.",
+        "visualCheckedAt": "2026-11-29T20:18:14.455059+00:00"
       },
       "verifiedFrames": 4,
       "timing": [
@@ -488,7 +516,7 @@
         96,
         96
       ],
-      "status": "complete",
+      "status": "revision",
       "files": {
         "pngs": [
           "elena_walk_right_01.png",
@@ -504,14 +532,18 @@
         "preview": "elena_walk_right_preview.png"
       },
       "errors": [],
-      "updated": 1795980133440135790,
+      "updated": 1795983495065854455,
       "quality": {
         "filesGenerated": true,
         "fileCheck": "passed",
-        "visualCheck": "passed",
-        "visualNotes": "우측 원화의 리본 위치와 머리 실루엣을 유지했습니다. 진행 방향으로 부츠가 번갈아 나오고 교차하는 것을 원본과 18px에서 확인했습니다.",
-        "visualCheckedAt": "2026-11-29T19:22:13.439505+00:00",
-        "signature": "c0bd02045bd1ac21346e543c475f90ff1b933bf48800fc31e67fd36199dcaf56"
+        "visualCheck": "failed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [
+          "motion-v1 동작 설계·검수 기록 필요"
+        ],
+        "signature": "c0bd02045bd1ac21346e543c475f90ff1b933bf48800fc31e67fd36199dcaf56",
+        "visualNotes": "우측 원화는 유지하지만 동일 부츠의 변환에 의존해 뒤쪽 발이 지나갈 때 관절과 가려짐이 불분명합니다. 앞발 접지·통과·발끝 이탈을 따로 설계합니다.",
+        "visualCheckedAt": "2026-11-29T20:18:14.455059+00:00"
       },
       "verifiedFrames": 6,
       "timing": [
@@ -754,7 +786,7 @@
         96
       ],
       "direction": "left",
-      "status": "complete",
+      "status": "revision",
       "files": {
         "pngs": [
           "elena_sit_01.png",
@@ -768,14 +800,18 @@
         "preview": "elena_sit_preview.png"
       },
       "errors": [],
-      "updated": 1795982633130304526,
+      "updated": 1795983495066158684,
       "quality": {
         "filesGenerated": true,
         "fileCheck": "passed",
-        "visualCheck": "passed",
-        "visualNotes": "승인된 좌측 외형과 색상을 유지했습니다. 4프레임에서 골반이 내려가고 무릎과 손이 앞으로 이동합니다. 원본 및 18px 비교에서 최종 착석 윤곽을 확인했습니다. 실제 게임 의자와 배치 검수는 남아 있습니다.",
-        "visualCheckedAt": "2026-11-29T20:03:53.130010+00:00",
-        "signature": "3f2d52e6c8f239f7822b6a50637784b1fc8be2357f7ba6f2879e8a8f64280201"
+        "visualCheck": "failed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [
+          "motion-v1 동작 설계·검수 기록 필요"
+        ],
+        "signature": "3f2d52e6c8f239f7822b6a50637784b1fc8be2357f7ba6f2879e8a8f64280201",
+        "visualNotes": "골반이 내려가는 동안 몸통과 머리가 거의 같은 각도로 평행 이동합니다. 고관절·무릎·발목의 연동과 엉덩이 후방 이동이 읽히지 않고, 마지막 자세에서 스커트와 부츠가 접힌 것처럼 이어집니다. 준비 자세부터 좌면 접촉까지 새로 작화합니다.",
+        "visualCheckedAt": "2026-11-29T20:18:14.455059+00:00"
       },
       "verifiedFrames": 4,
       "timing": [
@@ -800,7 +836,7 @@
         96
       ],
       "direction": "left",
-      "status": "complete",
+      "status": "revision",
       "files": {
         "pngs": [
           "elena_seated_01.png",
@@ -814,14 +850,18 @@
         "preview": "elena_seated_preview.png"
       },
       "errors": [],
-      "updated": 1795982633298294866,
+      "updated": 1795983495066378009,
       "quality": {
         "filesGenerated": true,
         "fileCheck": "passed",
-        "visualCheck": "passed",
-        "visualNotes": "착석 자세의 부츠와 머리·리본 색을 유지하고 상체의 작은 높이 변화를 확인했습니다. 18px에서는 호흡이 미세하게 보입니다. 실제 게임 의자와 배치 검수는 남아 있습니다.",
-        "visualCheckedAt": "2026-11-29T20:03:53.297989+00:00",
-        "signature": "d5e37112ec59034c6ae2c80afc10c5c28536f689f67b9a37a86387ad7e955165"
+        "visualCheck": "failed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [
+          "motion-v1 동작 설계·검수 기록 필요"
+        ],
+        "signature": "d5e37112ec59034c6ae2c80afc10c5c28536f689f67b9a37a86387ad7e955165",
+        "visualNotes": "앉기와 같은 하체 이음새가 남아 있고, 18px에서 손·무릎·옷자락이 겹칩니다. 4장 중 상체의 전체 높이 이동이 흉곽 호흡보다 두드러집니다. 발을 지지한 착석 자세와 호흡에 따른 옷 주름을 다시 그립니다.",
+        "visualCheckedAt": "2026-11-29T20:18:14.455059+00:00"
       },
       "verifiedFrames": 4,
       "timing": [
@@ -846,7 +886,7 @@
         96
       ],
       "direction": "left",
-      "status": "complete",
+      "status": "revision",
       "files": {
         "pngs": [
           "elena_stand_01.png",
@@ -860,14 +900,18 @@
         "preview": "elena_stand_preview.png"
       },
       "errors": [],
-      "updated": 1795982633411312573,
+      "updated": 1795983495066594589,
       "quality": {
         "filesGenerated": true,
         "fileCheck": "passed",
-        "visualCheck": "passed",
-        "visualNotes": "착석에서 일어설 때 무릎이 펴지고 마지막 프레임이 승인된 좌측 정지 자세에 이어집니다. 원본 및 18px 확대를 확인했습니다. 실제 게임 이동 연동은 남아 있습니다.",
-        "visualCheckedAt": "2026-11-29T20:03:53.411023+00:00",
-        "signature": "0c5a3e0558c44618fea5cc91d411a40d7a48c91fab9e356eb6cc01b459585d5c"
+        "visualCheck": "failed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [
+          "motion-v1 동작 설계·검수 기록 필요"
+        ],
+        "signature": "0c5a3e0558c44618fea5cc91d411a40d7a48c91fab9e356eb6cc01b459585d5c",
+        "visualNotes": "앉기 중간 포즈를 역방향으로 사용해 상체가 먼저 앞으로 이동하고 발에서 밀어 올라오는 단계가 없습니다. 기립 전 체중 이동, 무릎·골반 신전과 안정 자세를 따로 설계합니다.",
+        "visualCheckedAt": "2026-11-29T20:18:14.455059+00:00"
       },
       "verifiedFrames": 4,
       "timing": [
@@ -37067,9 +37111,9 @@
         "filesGenerated": true,
         "fileCheck": "passed",
         "visualCheck": "passed",
+        "signature": "e6d6a3ec2b829a5dafd5d3062def6df7069fbfac86fff6f5b5fff4bed6f5c7e2",
         "visualNotes": "24px 원본과 확대본에서 접시·음식 실루엣, 색 구분, 가장자리 및 투명 여백을 확인했습니다.",
-        "visualCheckedAt": "2026-11-29T19:17:29.678193+00:00",
-        "signature": "e6d6a3ec2b829a5dafd5d3062def6df7069fbfac86fff6f5b5fff4bed6f5c7e2"
+        "visualCheckedAt": "2026-11-29T19:17:29.678193+00:00"
       },
       "verifiedFrames": 1,
       "notes": "식탁 위 기본 상태"
@@ -37164,9 +37208,9 @@
         "filesGenerated": true,
         "fileCheck": "passed",
         "visualCheck": "passed",
+        "signature": "52c685f4844907bf5b4f78fb8aa4c0bc3c4d41079f5a13db283f572948ab9190",
         "visualNotes": "24px 원본과 확대본에서 접시·음식 실루엣, 색 구분, 가장자리 및 투명 여백을 확인했습니다.",
-        "visualCheckedAt": "2026-11-29T19:17:29.678193+00:00",
-        "signature": "52c685f4844907bf5b4f78fb8aa4c0bc3c4d41079f5a13db283f572948ab9190"
+        "visualCheckedAt": "2026-11-29T19:17:29.678193+00:00"
       },
       "verifiedFrames": 1,
       "notes": "식탁 위 기본 상태"
@@ -37261,9 +37305,9 @@
         "filesGenerated": true,
         "fileCheck": "passed",
         "visualCheck": "passed",
+        "signature": "282ca2df1ac9e11f6eb427d2b506813f01d270cee31e21ce683c8872fc957c2a",
         "visualNotes": "24px 원본과 확대본에서 접시·음식 실루엣, 색 구분, 가장자리 및 투명 여백을 확인했습니다.",
-        "visualCheckedAt": "2026-11-29T19:17:29.678193+00:00",
-        "signature": "282ca2df1ac9e11f6eb427d2b506813f01d270cee31e21ce683c8872fc957c2a"
+        "visualCheckedAt": "2026-11-29T19:17:29.678193+00:00"
       },
       "verifiedFrames": 1,
       "notes": "식탁 위 기본 상태"
@@ -37358,9 +37402,9 @@
         "filesGenerated": true,
         "fileCheck": "passed",
         "visualCheck": "passed",
+        "signature": "c4e45474785416f06da1d6bcfaa7588e629be2e73c51256b39ed37c508017d41",
         "visualNotes": "24px 원본과 확대본에서 접시·음식 실루엣, 색 구분, 가장자리 및 투명 여백을 확인했습니다.",
-        "visualCheckedAt": "2026-11-29T19:17:29.678193+00:00",
-        "signature": "c4e45474785416f06da1d6bcfaa7588e629be2e73c51256b39ed37c508017d41"
+        "visualCheckedAt": "2026-11-29T19:17:29.678193+00:00"
       },
       "verifiedFrames": 1,
       "notes": "식탁 위 기본 상태"
@@ -37455,9 +37499,9 @@
         "filesGenerated": true,
         "fileCheck": "passed",
         "visualCheck": "passed",
+        "signature": "7db62cc5eab0467ad84cd5c1bab8b217e6dccc02e794c9a647f9b0291b5b4e53",
         "visualNotes": "24px 원본과 확대본에서 접시·음식 실루엣, 색 구분, 가장자리 및 투명 여백을 확인했습니다.",
-        "visualCheckedAt": "2026-11-29T19:17:29.678193+00:00",
-        "signature": "7db62cc5eab0467ad84cd5c1bab8b217e6dccc02e794c9a647f9b0291b5b4e53"
+        "visualCheckedAt": "2026-11-29T19:17:29.678193+00:00"
       },
       "verifiedFrames": 1,
       "notes": "식탁 위 기본 상태"
@@ -37552,9 +37596,9 @@
         "filesGenerated": true,
         "fileCheck": "passed",
         "visualCheck": "passed",
+        "signature": "9e1d2896d31462a384acceff9536d5ebfeff4cb17873e303510dbbe5fd9dd4bb",
         "visualNotes": "24px 원본과 확대본에서 접시·음식 실루엣, 색 구분, 가장자리 및 투명 여백을 확인했습니다.",
-        "visualCheckedAt": "2026-11-29T19:17:29.678193+00:00",
-        "signature": "9e1d2896d31462a384acceff9536d5ebfeff4cb17873e303510dbbe5fd9dd4bb"
+        "visualCheckedAt": "2026-11-29T19:17:29.678193+00:00"
       },
       "verifiedFrames": 1,
       "notes": "식탁 위 기본 상태"
@@ -37649,9 +37693,9 @@
         "filesGenerated": true,
         "fileCheck": "passed",
         "visualCheck": "passed",
+        "signature": "086a27d666fd7228d96c66e3ebcc4b470e89b87ad1117495b96873f1d3d21bf2",
         "visualNotes": "24px 원본과 확대본에서 접시·음식 실루엣, 색 구분, 가장자리 및 투명 여백을 확인했습니다.",
-        "visualCheckedAt": "2026-11-29T19:17:29.678193+00:00",
-        "signature": "086a27d666fd7228d96c66e3ebcc4b470e89b87ad1117495b96873f1d3d21bf2"
+        "visualCheckedAt": "2026-11-29T19:17:29.678193+00:00"
       },
       "verifiedFrames": 1,
       "notes": "식탁 위 기본 상태"
@@ -37746,9 +37790,9 @@
         "filesGenerated": true,
         "fileCheck": "passed",
         "visualCheck": "passed",
+        "signature": "51723c7f20f76eb9133fcc94cabc370c2701c87017b3f463fe47371332f932b1",
         "visualNotes": "24px 원본과 확대본에서 접시·음식 실루엣, 색 구분, 가장자리 및 투명 여백을 확인했습니다.",
-        "visualCheckedAt": "2026-11-29T19:17:29.678193+00:00",
-        "signature": "51723c7f20f76eb9133fcc94cabc370c2701c87017b3f463fe47371332f932b1"
+        "visualCheckedAt": "2026-11-29T19:17:29.678193+00:00"
       },
       "verifiedFrames": 1,
       "notes": "식탁 위 기본 상태"
@@ -38772,16 +38816,16 @@
       "revision": 0
     },
     "공통 생활 애니메이션": {
-      "done": 11,
+      "done": 0,
       "total": 120,
-      "framesDone": 52,
+      "framesDone": 0,
       "framesTotal": 552,
       "unscoped": 6,
       "generated": 11,
       "filePassed": 11,
-      "visualPassed": 11,
-      "failed": 0,
-      "revision": 0
+      "visualPassed": 0,
+      "failed": 11,
+      "revision": 11
     },
     "초상화": {
       "done": 0,
@@ -38941,20 +38985,32 @@
     }
   },
   "totals": {
-    "done": 23,
+    "done": 12,
     "total": 1618,
-    "framesDone": 64,
+    "framesDone": 12,
     "framesTotal": 5272,
     "unscoped": 7,
     "generated": 23,
     "filePassed": 23,
-    "visualPassed": 23,
-    "failed": 0,
-    "revision": 0
+    "visualPassed": 12,
+    "failed": 11,
+    "revision": 11
   },
   "briefing": {
     "active": [],
-    "revisions": [],
+    "revisions": [
+      "elena-idle-down",
+      "elena-walk-down",
+      "elena-idle-left",
+      "elena-walk-left",
+      "elena-idle-up",
+      "elena-walk-up",
+      "elena-idle-right",
+      "elena-walk-right",
+      "elena-sit",
+      "elena-seated",
+      "elena-stand"
+    ],
     "remaining": [
       "elena-eat",
       "elena-drink",
@@ -40560,14 +40616,19 @@
       "crop-species-review"
     ],
     "next": [
-      "elena-eat",
-      "elena-drink",
-      "elena-read",
-      "elena-sleep",
-      "elena-wake",
-      "elena-carry"
+      "elena-sit",
+      "elena-seated",
+      "elena-stand",
+      "elena-walk-down",
+      "elena-walk-left",
+      "elena-walk-up"
     ],
     "history": [
+      {
+        "at": "2026-11-29T20:18:14.455059+00:00",
+        "title": "기존 캐릭터 애니메이션 전수 재검수",
+        "detail": "완료로 표시됐던 대기 4방향·걷기 4방향·착석 3종(총 11개, 52프레임)의 완료를 취소했습니다. 포즈·관절·지지점과 소품 없는 실루엣 기준을 적용해 재작업 사유를 각 항목에 남겼습니다. 정지 스프라이트와 음식은 유지합니다."
+      },
       {
         "at": "2026-11-29T20:03:53.484346+00:00",
         "title": "엘레나 측면 착석 동작 3개 제작 및 검수",
@@ -40598,26 +40659,42 @@
           },
           "idle": {
             "missing": [],
-            "pending": []
+            "pending": [
+              "down",
+              "left",
+              "up",
+              "right"
+            ]
           },
           "walk": {
             "missing": [],
-            "pending": []
+            "pending": [
+              "down",
+              "left",
+              "up",
+              "right"
+            ]
           },
           "sit": {
             "missing": [],
-            "pending": []
+            "pending": [
+              "left"
+            ]
           },
           "seated": {
             "missing": [],
-            "pending": []
+            "pending": [
+              "left"
+            ]
           },
           "stand": {
             "missing": [],
-            "pending": []
+            "pending": [
+              "left"
+            ]
           }
         },
-        "actionsPending": 16
+        "actionsPending": 27
       },
       "sophia": {
         "directions": {
@@ -41650,6 +41727,61 @@
     },
     "statusHistory": [
       {
+        "at": "2026-11-29T20:18:48.264217+00:00",
+        "title": "엘레나 정면 대기 · 완료 → 수정 필요",
+        "detail": "새로 그린 눈 깜빡임은 읽힙니다. 다만 어깨와 머리 변형은 기존 픽셀을 이동한 것으로, 흉곽 호흡과 옷의 반응이 18px에서 픽셀 변화로만 보입니다. 눈 동작을 참조로 남기고 호흡 포즈를 재작화합니다."
+      },
+      {
+        "at": "2026-11-29T20:18:48.264217+00:00",
+        "title": "엘레나 정면 걷기 · 완료 → 수정 필요",
+        "detail": "좌우 부츠의 높이는 교대하지만 머리와 상체가 거의 고정돼 지지발에 체중이 실리는 순간이 약합니다. 부츠 축척 변환이 무릎 굽힘을 대신합니다. 앞쪽 보행의 접지·부하·통과와 팔의 반대 움직임을 다시 그립니다."
+      },
+      {
+        "at": "2026-11-29T20:18:48.264217+00:00",
+        "title": "엘레나 좌측 대기 · 완료 → 수정 필요",
+        "detail": "소매와 옆머리 위치가 조금 달라지지만 어깨와 흉곽의 연동, 옷 주름 반응이 포즈로 읽히지 않습니다. 좌측 원화에 맞춰 지지점을 고정한 호흡 자세를 다시 그립니다."
+      },
+      {
+        "at": "2026-11-29T20:18:48.264217+00:00",
+        "title": "엘레나 좌측 걷기 · 완료 → 수정 필요",
+        "detail": "같은 측면 부츠의 복제·이동으로 겹침을 만들어 발은 앞뒤로 보이지만 무릎과 골반의 부하 전환이 읽히지 않습니다. 앞발 접지와 뒷발 이탈, 팔과 머리카락의 지연 움직임을 포즈별로 다시 그립니다."
+      },
+      {
+        "at": "2026-11-29T20:18:48.264217+00:00",
+        "title": "엘레나 후면 대기 · 완료 → 수정 필요",
+        "detail": "등 뒤 머리카락의 일부 픽셀이 흔들리지만 어깨와 몸의 호흡에 따라 움직인 형태나 명암이 부족합니다. 후면 흉곽과 어깨 움직임에 맞춰 겹침과 하이라이트를 다시 그립니다."
+      },
+      {
+        "at": "2026-11-29T20:18:48.264217+00:00",
+        "title": "엘레나 후면 걷기 · 완료 → 수정 필요",
+        "detail": "부츠 높이는 교대하지만 뒤쪽 골반의 중심 이동과 지지발 접지가 거의 표시되지 않습니다. 몸통, 옷자락, 다리의 관절 움직임이 함께 보이도록 새 포즈를 그립니다."
+      },
+      {
+        "at": "2026-11-29T20:18:48.264217+00:00",
+        "title": "엘레나 우측 대기 · 완료 → 수정 필요",
+        "detail": "기존 소매와 머리 픽셀 이동으로 만든 미세 변화라, 18px에서 안정된 호흡보다 위치 변화로 보입니다. 지지점은 유지하고 흉곽·의상·머리카락 포즈를 다시 그립니다."
+      },
+      {
+        "at": "2026-11-29T20:18:48.264217+00:00",
+        "title": "엘레나 우측 걷기 · 완료 → 수정 필요",
+        "detail": "우측 원화는 유지하지만 동일 부츠의 변환에 의존해 뒤쪽 발이 지나갈 때 관절과 가려짐이 불분명합니다. 앞발 접지·통과·발끝 이탈을 따로 설계합니다."
+      },
+      {
+        "at": "2026-11-29T20:18:48.264217+00:00",
+        "title": "엘레나 앉기 · 완료 → 수정 필요",
+        "detail": "골반이 내려가는 동안 몸통과 머리가 거의 같은 각도로 평행 이동합니다. 고관절·무릎·발목의 연동과 엉덩이 후방 이동이 읽히지 않고, 마지막 자세에서 스커트와 부츠가 접힌 것처럼 이어집니다. 준비 자세부터 좌면 접촉까지 새로 작화합니다."
+      },
+      {
+        "at": "2026-11-29T20:18:48.264217+00:00",
+        "title": "엘레나 착석 유지 · 완료 → 수정 필요",
+        "detail": "앉기와 같은 하체 이음새가 남아 있고, 18px에서 손·무릎·옷자락이 겹칩니다. 4장 중 상체의 전체 높이 이동이 흉곽 호흡보다 두드러집니다. 발을 지지한 착석 자세와 호흡에 따른 옷 주름을 다시 그립니다."
+      },
+      {
+        "at": "2026-11-29T20:18:48.264217+00:00",
+        "title": "엘레나 일어서기 · 완료 → 수정 필요",
+        "detail": "앉기 중간 포즈를 역방향으로 사용해 상체가 먼저 앞으로 이동하고 발에서 밀어 올라오는 단계가 없습니다. 기립 전 체중 이동, 무릎·골반 신전과 안정 자세를 따로 설계합니다."
+      },
+      {
         "at": "2026-11-29T20:03:57.249614+00:00",
         "title": "엘레나 앉기 · 대기 → 완료",
         "detail": "승인된 좌측 외형과 색상을 유지했습니다. 4프레임에서 골반이 내려가고 무릎과 손이 앞으로 이동합니다. 원본 및 18px 비교에서 최종 착석 윤곽을 확인했습니다. 실제 게임 의자와 배치 검수는 남아 있습니다."
@@ -41684,14 +41816,7 @@
         "title": "엘레나 우측 걷기 · 대기 → 완료",
         "detail": "우측 원화의 리본 위치와 머리 실루엣을 유지했습니다. 진행 방향으로 부츠가 번갈아 나오고 교차하는 것을 원본과 18px에서 확인했습니다."
       }
-    ],
-    "schedulerRun": {
-      "at": "2026-11-29T20:03:54.601433+00:00",
-      "status": "produced",
-      "detail": "첫 예약 실행에서 GitHub 체크포인트를 복구했습니다. 공개 저장소에 열린 검수 요청은 0건이었고, 엘레나 좌측 앉기·착석 유지·일어서기 12프레임을 제작 및 검수했습니다.",
-      "verifiedAssets": 23,
-      "verifiedFrames": 64
-    }
+    ]
   },
-  "generatedAt": "2026-11-29T20:03:57.249614+00:00"
+  "generatedAt": "2026-11-29T20:18:48.264217+00:00"
 }

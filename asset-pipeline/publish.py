@@ -33,7 +33,8 @@ def sync_issues(repo):
         latest=sorted(group,key=lambda issue:issue['updatedAt'],reverse=True)
         resolutions=ASSETS/key/'issue-resolutions.json'
         recorded=read(resolutions) if resolutions.is_file() else {}
-        signature=report(catalog[key])['quality'].get('signature') if recorded else None
+        quality=report(catalog[key])['quality'] if recorded else {}
+        signature=quality.get('signature') if quality.get('visualCheck')=='passed' else None
         def pending(issue):
             expected={'updatedAt':issue['updatedAt'],'signature':signature}
             return issue['state']=='OPEN' and (not signature or recorded.get(str(issue['number']))!=expected)
@@ -50,7 +51,7 @@ def export(repo):
     checkpoint=repo/'asset-pipeline'
     checkpoint.mkdir(exist_ok=True)
     known=('catalog.py','quality.py','server.py','publish.py','lease.py','restore.py',
-           'record_visual.py','requirements.txt','package.json','make_elena_walk.py','make_elena_seating.py','record_run.py','record_issue_fix.py','HOURLY.md')
+           'record_visual.py','requirements.txt','package.json','make_elena_walk.py','make_elena_seating.py','record_run.py','record_issue_fix.py','animation_review.py','ANIMATION-STANDARD.md','HOURLY.md')
     for name in known:
         payload=BASE/name
         if payload.is_file(): shutil.copyfile(payload,checkpoint/name)

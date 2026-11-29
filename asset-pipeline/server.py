@@ -11,6 +11,7 @@ from threading import Lock
 from urllib.parse import unquote, urlsplit
 from zipfile import ZipFile,ZIP_DEFLATED
 from PIL import Image
+from animation_review import RULESET, validate_motion
 from quality import visible_image,stamp,shape_problems,compare_sheet,compare_gif
 
 BASE=Path(__file__).resolve().parent
@@ -160,20 +161,49 @@ def report(row):
                 except (ValueError,OSError,TypeError) as error: errors.append(str(error))
             if meta.get('notes'): item['notes']=meta['notes']
             visual_path=folder/'visual-review.json'
+            motion=row['kind']=='animation'
             item['quality']['fileCheck']='failed' if errors else 'passed'
-            if not errors and visual_path.is_file():
-                visual=read(visual_path)
-                item['quality']['visualCheck']='stale'
-                if visual.get('signature')==stamp(paths) and visual.get('status') in ('passed','failed') and isinstance(visual.get('notes'),str) and visual['notes'].strip():
-                    item['quality']['visualCheck']=visual['status']
-                    item['quality']['visualNotes']=visual['notes']
-                    item['quality']['visualCheckedAt']=visual.get('checkedAt')
-                item['quality']['signature']=stamp(paths)
-            elif not errors:
-                item['quality']['signature']=stamp(paths)
+            if motion:
+                evidence_path=folder/'animation-review.json'
+                findings=[]
+                if evidence_path.is_file():
+                    try:
+                        findings=validate_motion(read(evidence_path),required)
+                        paths.append(evidence_path)
+                    except (OSError,ValueError):
+                        findings=['동작 설계·검수 JSON을 읽을 수 없음']
+                else:
+                    findings=validate_motion(None,required)
+                if len(frames)==required and len({frame.tobytes() for frame in frames})!=len(frames):
+                    findings.append('동일 프레임 발견 · 멈춤 시간으로 표현하고 필요한 포즈만 사용')
+                item['quality'].update(motionRuleset=RULESET,motionFindings=findings)
+            if not errors:
+                signature=stamp(paths)
+                item['quality']['signature']=signature
+                if visual_path.is_file():
+                    visual=read(visual_path)
+                    quality=item['quality']
+                    quality['visualCheck']='stale'
+                    if (
+                        visual.get('signature')==signature and visual.get('status') in ('passed','failed') and
+                        isinstance(visual.get('notes'),str) and visual['notes'].strip()
+                    ):
+                        current=visual.get('ruleset')==RULESET
+                        if not motion or current and (visual['status']=='failed' or not findings):
+                            quality.update(visualCheck=visual['status'],visualNotes=visual['notes'],
+                                           visualCheckedAt=visual.get('checkedAt'))
             file_failed=item['quality']['fileCheck']=='failed'
-            visual_failed=item['quality']['visualCheck']=='failed'
-            item['status']='failed' if file_failed or visual_failed else 'complete' if required and item['quality']['visualCheck']=='passed' else 'active'
+            visual_check=item['quality']['visualCheck']
+            if file_failed:
+                item['status']='failed'
+            elif motion and visual_check in ('stale','failed'):
+                item['status']='revision'
+            elif visual_check=='failed':
+                item['status']='failed'
+            elif required and visual_check=='passed':
+                item['status']='complete'
+            else:
+                item['status']='active'
         except (OSError,ValueError,TypeError,AttributeError,IndexError,KeyError) as error:
             item['errors'].append(str(error))
             item['quality']['fileCheck']='failed'
@@ -213,8 +243,9 @@ def snapshot():
     revisions=[item['id'] for item in items if item['status']=='revision']
     planned=DATA/'work.json'
     work=read(planned) if planned.is_file() else {}
-    next_work=[key for key in work.get('next',[]) if key in ready]
-    next_work=list(dict.fromkeys([*revisions,*next_work,*ready]))[:6]
+    external=[item['id'] for item in items if item.get('review',{}).get('pending')]
+    planned=[key for key in work.get('next',[]) if key in ready or key in revisions or key in active]
+    next_work=list(dict.fromkeys([*external,*planned,*revisions,*ready]))[:6]
     coverage={}
     for item in items:
         if not item.get('character'): continue

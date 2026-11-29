@@ -1,12 +1,25 @@
 {
   "next": [
+    "elena-sit",
+    "elena-seated",
+    "elena-stand",
+    "elena-walk-down",
+    "elena-walk-left",
+    "elena-walk-up",
+    "elena-walk-right",
+    "elena-idle-down",
+    "elena-idle-left",
+    "elena-idle-up",
+    "elena-idle-right",
     "elena-eat",
-    "elena-drink",
-    "elena-read",
-    "elena-sleep",
-    "elena-wake"
+    "elena-drink"
   ],
   "history": [
+    {
+      "at": "2026-11-29T20:18:14.455059+00:00",
+      "title": "기존 캐릭터 애니메이션 전수 재검수",
+      "detail": "완료로 표시됐던 대기 4방향·걷기 4방향·착석 3종(총 11개, 52프레임)의 완료를 취소했습니다. 포즈·관절·지지점과 소품 없는 실루엣 기준을 적용해 재작업 사유를 각 항목에 남겼습니다. 정지 스프라이트와 음식은 유지합니다."
+    },
     {
       "at": "2026-11-29T20:03:53.484346+00:00",
       "title": "엘레나 측면 착석 동작 3개 제작 및 검수",

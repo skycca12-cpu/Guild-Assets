@@ -49,7 +49,7 @@ function render(){
   };
   showTasks('active',briefing.active,'현재 제작 중인 항목 없음',4);
   showTasks('next-work',briefing.next,'다음 작업 미지정',4);
-  showTasks('rework',briefing.revisions,'수정 요청 없음',4);
+  showTasks('rework',briefing.revisions,'수정 필요 항목 없음',4);
   $('remaining').textContent=`대기 ${briefing.remaining.length}건 · 목록에서 상태별 확인`;
   $('quality-counts').replaceChildren(...[
     ['파일 생성',totals.generated],['자동 파일 검사 통과',totals.filePassed],['시각 검수 통과',totals.visualPassed],
@@ -129,6 +129,7 @@ function detail(item,items){
   const result={waiting:'대기',passed:'통과',failed:'실패',stale:'파일 변경 후 재검수 대기'};
   box.append(el('p',`파일 ${qa.filesGenerated?'생성됨':'미생성'} · 자동 검사 ${result[qa.fileCheck]} · 시각 검수 ${result[qa.visualCheck]}`));
   if(qa.visualNotes)box.append(el('p',qa.visualNotes));
+  for(const finding of qa.motionFindings||[])box.append(el('p',finding));
   if(item.work?.frame)box.append(el('p',`제작 중인 프레임 ${item.work.frame}/${item.frames??'—'}`));
   const coverage=state.briefing.coverage[item.character];
   if(coverage){
