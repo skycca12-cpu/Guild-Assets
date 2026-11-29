@@ -4210,7 +4210,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "action": "reception-ledger",
+    "direction": "left"
   },
   {
     "id": "elena-reception-02",
@@ -4223,7 +4225,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "action": "reception-quill",
+    "direction": "left"
   },
   {
     "id": "elena-reception-03",
@@ -4251,7 +4255,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "action": "reception-reward",
+    "direction": "left"
   },
   {
     "id": "elena-reception-05",
@@ -4264,7 +4270,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "action": "reception-checkin",
+    "direction": "left"
   },
   {
     "id": "elena-reception-06",
@@ -4277,7 +4285,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "action": "reception-tidy",
+    "direction": "left"
   },
   {
     "id": "elena-reception-07",
@@ -4290,7 +4300,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "action": "reception-explain",
+    "direction": "left"
   },
   {
     "id": "sophia-reception-01",
@@ -19616,7 +19628,11 @@
     "frames": 1,
     "kind": "sprite",
     "interaction": true,
-    "state": 1
+    "state": 1,
+    "size": [
+      48,
+      48
+    ]
   },
   {
     "id": "guild-1-02",
@@ -19625,7 +19641,11 @@
     "frames": 1,
     "kind": "sprite",
     "interaction": true,
-    "state": 1
+    "state": 1,
+    "size": [
+      48,
+      48
+    ]
   },
   {
     "id": "guild-1-03",
@@ -19660,7 +19680,11 @@
     "frames": 1,
     "kind": "sprite",
     "interaction": true,
-    "state": 1
+    "state": 1,
+    "size": [
+      48,
+      48
+    ]
   },
   {
     "id": "guild-1-06",
@@ -19669,7 +19693,11 @@
     "frames": 1,
     "kind": "sprite",
     "interaction": true,
-    "state": 1
+    "state": 1,
+    "size": [
+      48,
+      48
+    ]
   },
   {
     "id": "guild-1-07",
@@ -19704,7 +19732,11 @@
     "frames": 1,
     "kind": "sprite",
     "interaction": true,
-    "state": 1
+    "state": 1,
+    "size": [
+      48,
+      48
+    ]
   },
   {
     "id": "guild-1-10",
@@ -19713,7 +19745,11 @@
     "frames": 1,
     "kind": "sprite",
     "interaction": true,
-    "state": 1
+    "state": 1,
+    "size": [
+      48,
+      48
+    ]
   },
   {
     "id": "guild-1-11",
@@ -19722,7 +19758,11 @@
     "frames": 1,
     "kind": "sprite",
     "interaction": true,
-    "state": 1
+    "state": 1,
+    "size": [
+      48,
+      48
+    ]
   },
   {
     "id": "guild-1-12",
@@ -19731,7 +19771,11 @@
     "frames": 1,
     "kind": "sprite",
     "interaction": true,
-    "state": 1
+    "state": 1,
+    "size": [
+      32,
+      32
+    ]
   },
   {
     "id": "guild-1-13",
@@ -19740,7 +19784,11 @@
     "frames": 1,
     "kind": "sprite",
     "interaction": true,
-    "state": 1
+    "state": 1,
+    "size": [
+      24,
+      24
+    ]
   },
   {
     "id": "guild-1-14",
@@ -19749,7 +19797,11 @@
     "frames": 1,
     "kind": "sprite",
     "interaction": true,
-    "state": 1
+    "state": 1,
+    "size": [
+      48,
+      48
+    ]
   },
   {
     "id": "guild-1-15",
@@ -19810,7 +19862,11 @@
     "frames": 1,
     "kind": "sprite",
     "interaction": true,
-    "state": 1
+    "state": 1,
+    "size": [
+      48,
+      48
+    ]
   },
   {
     "id": "guild-1-20",
@@ -19819,7 +19875,11 @@
     "frames": 1,
     "kind": "sprite",
     "interaction": true,
-    "state": 1
+    "state": 1,
+    "size": [
+      48,
+      48
+    ]
   },
   {
     "id": "guild-1-21",
@@ -19828,7 +19888,11 @@
     "frames": 1,
     "kind": "sprite",
     "interaction": true,
-    "state": 1
+    "state": 1,
+    "size": [
+      32,
+      32
+    ]
   },
   {
     "id": "guild-1-22",
@@ -19837,7 +19901,11 @@
     "frames": 1,
     "kind": "sprite",
     "interaction": true,
-    "state": 1
+    "state": 1,
+    "size": [
+      32,
+      32
+    ]
   },
   {
     "id": "guild-1-23",
@@ -19898,7 +19966,11 @@
     "frames": 1,
     "kind": "sprite",
     "interaction": true,
-    "state": 1
+    "state": 1,
+    "size": [
+      32,
+      32
+    ]
   },
   {
     "id": "guild-1-28",
@@ -19907,7 +19979,11 @@
     "frames": 1,
     "kind": "sprite",
     "interaction": true,
-    "state": 1
+    "state": 1,
+    "size": [
+      48,
+      48
+    ]
   },
   {
     "id": "guild-2-01",
@@ -20491,7 +20567,11 @@
     "title": "출근 접수대",
     "frames": 1,
     "kind": "sprite",
-    "interaction": true
+    "interaction": true,
+    "size": [
+      48,
+      48
+    ]
   },
   {
     "id": "monster-guild-02",
@@ -20499,7 +20579,11 @@
     "title": "집무실 책상",
     "frames": 1,
     "kind": "sprite",
-    "interaction": true
+    "interaction": true,
+    "size": [
+      48,
+      48
+    ]
   },
   {
     "id": "monster-guild-03",
@@ -20507,7 +20591,11 @@
     "title": "인사 장부",
     "frames": 1,
     "kind": "sprite",
-    "interaction": true
+    "interaction": true,
+    "size": [
+      24,
+      24
+    ]
   },
   {
     "id": "monster-guild-04",
@@ -20515,7 +20603,11 @@
     "title": "비밀 통로 책장",
     "frames": 1,
     "kind": "sprite",
-    "interaction": true
+    "interaction": true,
+    "size": [
+      48,
+      48
+    ]
   },
   {
     "id": "monster-guild-05",
@@ -20523,7 +20615,11 @@
     "title": "전용 주방",
     "frames": 1,
     "kind": "sprite",
-    "interaction": true
+    "interaction": true,
+    "size": [
+      48,
+      48
+    ]
   },
   {
     "id": "monster-guild-06",
@@ -20531,7 +20627,11 @@
     "title": "식탁",
     "frames": 1,
     "kind": "sprite",
-    "interaction": true
+    "interaction": true,
+    "size": [
+      48,
+      48
+    ]
   },
   {
     "id": "monster-guild-07",
@@ -20539,7 +20639,11 @@
     "title": "의자",
     "frames": 1,
     "kind": "sprite",
-    "interaction": true
+    "interaction": true,
+    "size": [
+      32,
+      32
+    ]
   },
   {
     "id": "monster-guild-08",
@@ -20547,7 +20651,11 @@
     "title": "오락기",
     "frames": 1,
     "kind": "sprite",
-    "interaction": true
+    "interaction": true,
+    "size": [
+      48,
+      48
+    ]
   },
   {
     "id": "monster-guild-09",
@@ -20555,7 +20663,11 @@
     "title": "만화 및 잡지 책장",
     "frames": 1,
     "kind": "sprite",
-    "interaction": true
+    "interaction": true,
+    "size": [
+      48,
+      48
+    ]
   },
   {
     "id": "monster-guild-10",
@@ -20563,7 +20675,11 @@
     "title": "카드게임 테이블",
     "frames": 1,
     "kind": "sprite",
-    "interaction": true
+    "interaction": true,
+    "size": [
+      48,
+      48
+    ]
   },
   {
     "id": "monster-guild-11",
@@ -20571,7 +20687,11 @@
     "title": "온수 목욕탕",
     "frames": 1,
     "kind": "sprite",
-    "interaction": true
+    "interaction": true,
+    "size": [
+      48,
+      48
+    ]
   },
   {
     "id": "monster-guild-12",
@@ -20579,7 +20699,11 @@
     "title": "욕조",
     "frames": 1,
     "kind": "sprite",
-    "interaction": true
+    "interaction": true,
+    "size": [
+      48,
+      48
+    ]
   },
   {
     "id": "monster-guild-13",
@@ -20587,7 +20711,11 @@
     "title": "숙소 침대",
     "frames": 1,
     "kind": "sprite",
-    "interaction": true
+    "interaction": true,
+    "size": [
+      48,
+      48
+    ]
   },
   {
     "id": "monster-guild-14",
@@ -20595,7 +20723,11 @@
     "title": "개인 사물함",
     "frames": 1,
     "kind": "sprite",
-    "interaction": true
+    "interaction": true,
+    "size": [
+      48,
+      48
+    ]
   },
   {
     "id": "monster-guild-15",
@@ -20603,7 +20735,11 @@
     "title": "타임카드기",
     "frames": 1,
     "kind": "sprite",
-    "interaction": true
+    "interaction": true,
+    "size": [
+      32,
+      32
+    ]
   },
   {
     "id": "monster-guild-16",
@@ -20611,7 +20747,11 @@
     "title": "월급 정산함",
     "frames": 1,
     "kind": "sprite",
-    "interaction": true
+    "interaction": true,
+    "size": [
+      32,
+      32
+    ]
   },
   {
     "id": "monster-guild-17",
@@ -20619,7 +20759,11 @@
     "title": "복지 자판기",
     "frames": 1,
     "kind": "sprite",
-    "interaction": true
+    "interaction": true,
+    "size": [
+      48,
+      48
+    ]
   },
   {
     "id": "monster-guild-18",
@@ -20627,7 +20771,11 @@
     "title": "흡연 및 잡담 공간",
     "frames": 1,
     "kind": "sprite",
-    "interaction": true
+    "interaction": true,
+    "size": [
+      48,
+      48
+    ]
   },
   {
     "id": "monster-guild-19",
@@ -20635,7 +20783,11 @@
     "title": "파업 피켓",
     "frames": 1,
     "kind": "sprite",
-    "interaction": true
+    "interaction": true,
+    "size": [
+      24,
+      24
+    ]
   },
   {
     "id": "monster-guild-20",
@@ -20643,7 +20795,11 @@
     "title": "의무실 침대",
     "frames": 1,
     "kind": "sprite",
-    "interaction": true
+    "interaction": true,
+    "size": [
+      48,
+      48
+    ]
   },
   {
     "id": "farm-01",
@@ -20795,7 +20951,11 @@
     "title": "건초",
     "frames": 1,
     "kind": "sprite",
-    "interaction": true
+    "interaction": true,
+    "size": [
+      32,
+      32
+    ]
   },
   {
     "id": "farm-18",
@@ -20803,7 +20963,11 @@
     "title": "사료",
     "frames": 1,
     "kind": "sprite",
-    "interaction": true
+    "interaction": true,
+    "size": [
+      32,
+      32
+    ]
   },
   {
     "id": "farm-19",
@@ -20811,7 +20975,11 @@
     "title": "우유통",
     "frames": 1,
     "kind": "sprite",
-    "interaction": true
+    "interaction": true,
+    "size": [
+      24,
+      24
+    ]
   },
   {
     "id": "farm-20",
@@ -20819,7 +20987,11 @@
     "title": "달걀 바구니",
     "frames": 1,
     "kind": "sprite",
-    "interaction": true
+    "interaction": true,
+    "size": [
+      24,
+      24
+    ]
   },
   {
     "id": "farm-21",
@@ -20827,7 +20999,11 @@
     "title": "우유",
     "frames": 1,
     "kind": "sprite",
-    "interaction": true
+    "interaction": true,
+    "size": [
+      24,
+      24
+    ]
   },
   {
     "id": "farm-22",
@@ -20835,7 +21011,11 @@
     "title": "달걀",
     "frames": 1,
     "kind": "sprite",
-    "interaction": true
+    "interaction": true,
+    "size": [
+      24,
+      24
+    ]
   },
   {
     "id": "farm-23",
@@ -20843,7 +21023,11 @@
     "title": "소고기",
     "frames": 1,
     "kind": "sprite",
-    "interaction": true
+    "interaction": true,
+    "size": [
+      24,
+      24
+    ]
   },
   {
     "id": "farm-24",
@@ -20851,7 +21035,11 @@
     "title": "돼지고기",
     "frames": 1,
     "kind": "sprite",
-    "interaction": true
+    "interaction": true,
+    "size": [
+      24,
+      24
+    ]
   },
   {
     "id": "farm-25",
@@ -20859,7 +21047,11 @@
     "title": "닭고기",
     "frames": 1,
     "kind": "sprite",
-    "interaction": true
+    "interaction": true,
+    "size": [
+      24,
+      24
+    ]
   },
   {
     "id": "crop-species-review",
@@ -21164,7 +21356,11 @@
     "title": "제작 작업대",
     "frames": 1,
     "kind": "sprite",
-    "interaction": true
+    "interaction": true,
+    "size": [
+      48,
+      48
+    ]
   },
   {
     "id": "tools-21",
@@ -21172,7 +21368,11 @@
     "title": "모루",
     "frames": 1,
     "kind": "sprite",
-    "interaction": true
+    "interaction": true,
+    "size": [
+      32,
+      32
+    ]
   },
   {
     "id": "tools-22",
@@ -21180,7 +21380,11 @@
     "title": "용광로",
     "frames": 1,
     "kind": "sprite",
-    "interaction": true
+    "interaction": true,
+    "size": [
+      48,
+      48
+    ]
   },
   {
     "id": "tools-23",
@@ -21188,7 +21392,11 @@
     "title": "제작 중인 장비",
     "frames": 1,
     "kind": "sprite",
-    "interaction": true
+    "interaction": true,
+    "size": [
+      32,
+      32
+    ]
   },
   {
     "id": "tools-24",
@@ -21204,7 +21412,11 @@
     "title": "마력코어",
     "frames": 1,
     "kind": "sprite",
-    "interaction": true
+    "interaction": true,
+    "size": [
+      48,
+      48
+    ]
   },
   {
     "id": "dungeon-02",
@@ -21236,7 +21448,11 @@
     "title": "몬스터 출근 통로",
     "frames": 1,
     "kind": "sprite",
-    "interaction": true
+    "interaction": true,
+    "size": [
+      48,
+      48
+    ]
   },
   {
     "id": "dungeon-06",
@@ -21244,7 +21460,11 @@
     "title": "석조 기둥",
     "frames": 1,
     "kind": "sprite",
-    "interaction": true
+    "interaction": true,
+    "size": [
+      48,
+      48
+    ]
   },
   {
     "id": "dungeon-07",
@@ -21252,7 +21472,11 @@
     "title": "벽 횃불",
     "frames": 1,
     "kind": "sprite",
-    "interaction": true
+    "interaction": true,
+    "size": [
+      32,
+      32
+    ]
   },
   {
     "id": "dungeon-08",
@@ -21260,7 +21484,11 @@
     "title": "닫힌 보물상자",
     "frames": 1,
     "kind": "sprite",
-    "interaction": true
+    "interaction": true,
+    "size": [
+      32,
+      32
+    ]
   },
   {
     "id": "dungeon-09",
@@ -21268,7 +21496,11 @@
     "title": "열린 보물상자",
     "frames": 1,
     "kind": "sprite",
-    "interaction": true
+    "interaction": true,
+    "size": [
+      32,
+      32
+    ]
   },
   {
     "id": "dungeon-10",
@@ -21276,7 +21508,11 @@
     "title": "금화 더미",
     "frames": 1,
     "kind": "sprite",
-    "interaction": true
+    "interaction": true,
+    "size": [
+      24,
+      24
+    ]
   },
   {
     "id": "dungeon-11",
@@ -21284,7 +21520,11 @@
     "title": "장비 상자",
     "frames": 1,
     "kind": "sprite",
-    "interaction": true
+    "interaction": true,
+    "size": [
+      32,
+      32
+    ]
   },
   {
     "id": "dungeon-12",
@@ -21292,7 +21532,11 @@
     "title": "간식통",
     "frames": 1,
     "kind": "sprite",
-    "interaction": true
+    "interaction": true,
+    "size": [
+      32,
+      32
+    ]
   },
   {
     "id": "dungeon-13",
@@ -21300,7 +21544,11 @@
     "title": "교대 벤치",
     "frames": 1,
     "kind": "sprite",
-    "interaction": true
+    "interaction": true,
+    "size": [
+      48,
+      48
+    ]
   },
   {
     "id": "dungeon-14",
@@ -21308,7 +21556,11 @@
     "title": "바닥 가시 함정",
     "frames": 1,
     "kind": "sprite",
-    "interaction": true
+    "interaction": true,
+    "size": [
+      32,
+      32
+    ]
   },
   {
     "id": "dungeon-15",
@@ -21316,7 +21568,11 @@
     "title": "마법진",
     "frames": 1,
     "kind": "sprite",
-    "interaction": true
+    "interaction": true,
+    "size": [
+      32,
+      32
+    ]
   },
   {
     "id": "dungeon-16",
@@ -21324,7 +21580,11 @@
     "title": "던전 광맥",
     "frames": 1,
     "kind": "sprite",
-    "interaction": true
+    "interaction": true,
+    "size": [
+      48,
+      48
+    ]
   },
   {
     "id": "dungeon-17",
@@ -21332,7 +21592,11 @@
     "title": "보스 제단",
     "frames": 1,
     "kind": "sprite",
-    "interaction": true
+    "interaction": true,
+    "size": [
+      48,
+      48
+    ]
   },
   {
     "id": "dungeon-18",
@@ -21340,7 +21604,11 @@
     "title": "왕좌",
     "frames": 1,
     "kind": "sprite",
-    "interaction": true
+    "interaction": true,
+    "size": [
+      48,
+      48
+    ]
   },
   {
     "id": "dungeon-19",
@@ -21348,7 +21616,11 @@
     "title": "고대 기사 갑옷",
     "frames": 1,
     "kind": "sprite",
-    "interaction": true
+    "interaction": true,
+    "size": [
+      48,
+      48
+    ]
   },
   {
     "id": "fried-rice-table",

@@ -1,0 +1,25 @@
+{
+  "pngs": [
+    "elena_reception-tidy_01.png",
+    "elena_reception-tidy_02.png",
+    "elena_reception-tidy_03.png",
+    "elena_reception-tidy_04.png"
+  ],
+  "durationsMs": [
+    200,
+    170,
+    230,
+    220
+  ],
+  "footAnchor": {
+    "x": 48,
+    "y": 92
+  },
+  "sheet": "elena_reception-tidy_sheet.png",
+  "gif": "elena_reception-tidy_loop.gif",
+  "gifLayout": "elena-review",
+  "preview": "elena_reception-tidy_preview.png",
+  "sourceMetadata": "elena_reception-tidy_animation.json",
+  "loop": false,
+  "notes": "게임 내 의자·충돌 영역과의 결합은 미확인입니다. GIF는 검수 편의를 위해 반복합니다."
+}

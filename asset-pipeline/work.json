@@ -1,13 +1,17 @@
 {
   "next": [
-    "elena-reception-01",
-    "elena-reception-02",
-    "elena-reception-04",
-    "elena-reception-05",
-    "elena-reception-06",
-    "elena-reception-07"
+    "farm-01",
+    "farm-05",
+    "farm-11",
+    "dungeon-02",
+    "tools-24"
   ],
   "history": [
+    {
+      "at": "2026-11-29T22:17:28.288319+00:00",
+      "title": "두 번째 제작 묶음 검수 · 신규 84개 / 105프레임",
+      "detail": "앉기와 기존 청소의 골반 하강·발 지지를 GIF로 다시 확인했습니다. 접수 청소의 쓸기와 운반의 발 교대를 재작화했습니다. 초안이 에일 저장고, 온수 목욕, 휴게공간으로 판독되지 않아 해당 세 에셋을 교체하고 돼지고기와 휴게공간에서 떨어진 픽셀을 제거했습니다. 게임 배치·충돌은 미검증입니다. 기존 교체 elena-carry 4, dungeon-07 1, dungeon-10 1, dungeon-11 1, dungeon-12 1. 176/1618개, 269/5272프레임. 다음은 farm-01, farm-05, farm-11, dungeon-02, tools-24입니다."
+    },
     {
       "at": "2026-11-29T22:10:01.006595+00:00",
       "title": "운반 재작화 검수 통과 · 접수대와 농장 에셋 중간 게시",

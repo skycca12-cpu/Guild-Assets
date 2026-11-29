@@ -1,0 +1,57 @@
+{
+  "ruleset": "motion-v1",
+  "reference": "승인 엘레나 좌측 정지 원화. 운반은 좌측 걷기의 지지발 설계, 책상 행동은 좌측 착석 키를 보조 참조.",
+  "mechanics": "골반을 좌면에 둔 채 몸통은 장부 쪽으로 작게 기울고 가까운 손목이 필기합니다. 다른 손은 아래에서 지지합니다.",
+  "criterion": "가구 없이도 아래로 향한 시선, 한 손 지지와 다른 손의 짧은 필기 동작이 구분되어야 합니다.",
+  "redraw": "네 장의 전신을 독립 작화했습니다. 손·팔꿈치 또는 무릎 움직임에 따라 소매와 앞치마 겹침, 머리카락과 명암을 각각 새로 그렸습니다.",
+  "phases": [
+    {
+      "phase": "preparation",
+      "frames": [
+        1
+      ],
+      "notes": "read-line · 시작 지지를 맞춥니다."
+    },
+    {
+      "phase": "action",
+      "frames": [
+        2,
+        3
+      ],
+      "notes": "grip → stroke · 관절과 시선을 바꿉니다."
+    },
+    {
+      "phase": "completion",
+      "frames": [
+        4
+      ],
+      "notes": "check · 가던 흐름을 마무리합니다."
+    }
+  ],
+  "checks": {
+    "anatomy": {
+      "passed": true,
+      "notes": "엉덩이와 부츠의 지지 위치를 유지하고 가까운 팔꿈치와 손목에서 짧은 필기 획이 움직입니다."
+    },
+    "identity": {
+      "passed": true,
+      "notes": "승인 좌측 원화와 금발 올림머리, 주황 리본, 흰 소매, 갈색 금장 의상과 체형을 비교했습니다."
+    },
+    "propFree": {
+      "passed": true,
+      "notes": "의자나 장부를 빼도 아래를 보며 한 손으로 받쳐 쓰는 실루엣이 읽힙니다."
+    },
+    "zoomed": {
+      "passed": true,
+      "notes": "96px 및 확대에서 발·관절과 소매·손의 앞뒤 관계, 윤곽과 옷 디테일을 대조했습니다."
+    },
+    "native": {
+      "passed": true,
+      "notes": "18px에서도 숙였다가 한 줄을 확인하는 고개와 아래의 작업 손이 보입니다."
+    },
+    "gif": {
+      "passed": true,
+      "notes": "저장 GIF를 Chromium에서 연속 재생해 실제로 나타난 네 화면을 확대와 18px 비교로 확인했습니다."
+    }
+  }
+}
