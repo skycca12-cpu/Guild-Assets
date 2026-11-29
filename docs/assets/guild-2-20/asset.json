@@ -1,0 +1,36 @@
+{
+  "pngs": [
+    "guild-2-20.png"
+  ],
+  "interaction": {
+    "size": {
+      "width": 48,
+      "height": 48
+    },
+    "anchor": {
+      "x": 24,
+      "y": 46
+    },
+    "placement": "floor",
+    "footprintTiles": [
+      2,
+      1
+    ],
+    "collision": {
+      "draftTiles": [
+        2,
+        1
+      ]
+    },
+    "approach": {
+      "side": "down",
+      "distanceTiles": 1
+    },
+    "visibility": {
+      "pivot": "bottom-center",
+      "separateOcclusionAsset": false
+    },
+    "integration": "draft; gameplay collision and approach need in-engine verification"
+  },
+  "notes": "48px 투명 에셋. 배치·충돌·가림은 게임 연동에서 별도 검증합니다."
+}
