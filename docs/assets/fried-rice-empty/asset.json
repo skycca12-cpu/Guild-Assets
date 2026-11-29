@@ -1,0 +1,23 @@
+{
+  "pngs": [
+    "fried-rice-empty.png"
+  ],
+  "interaction": {
+    "placement": "surface",
+    "anchor": {
+      "x": 12,
+      "y": 22
+    },
+    "size": {
+      "width": 24,
+      "height": 24
+    },
+    "footprintTiles": [
+      1,
+      1
+    ],
+    "integration": "draft; world placement and collision need verification in game",
+    "foodState": "empty",
+    "gripDraft": null
+  }
+}
