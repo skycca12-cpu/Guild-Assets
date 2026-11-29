@@ -19,12 +19,12 @@
         "pngs": [
           "elena_idle_down.png"
         ],
-        "metadata": "asset.json",
+        "metadata": "elena_metadata.json",
         "sheet": "elena_idle_sheet.png",
         "preview": "elena_preview.png"
       },
       "errors": [],
-      "updated": 1795979350678013233,
+      "updated": 1795979472977719316,
       "verifiedFrames": 1
     },
     {
@@ -49,13 +49,13 @@
           "elena_idle_down_03.png",
           "elena_idle_down_04.png"
         ],
-        "metadata": "asset.json",
+        "metadata": "elena_idle_down_animation.json",
         "sheet": "elena_idle_down_sheet.png",
         "gif": "elena_idle_down_loop.gif",
         "preview": "elena_idle_down_preview.png"
       },
       "errors": [],
-      "updated": 1795979350685878599,
+      "updated": 1795979472982380314,
       "timing": [
         1440,
         450,
@@ -103,12 +103,12 @@
         "pngs": [
           "elena_idle_left.png"
         ],
-        "metadata": "asset.json",
+        "metadata": "elena_metadata.json",
         "sheet": "elena_idle_sheet.png",
         "preview": "elena_preview.png"
       },
       "errors": [],
-      "updated": 1795979350679198815,
+      "updated": 1795979472978730460,
       "verifiedFrames": 1
     },
     {
@@ -133,13 +133,13 @@
           "elena_idle_left_03.png",
           "elena_idle_left_04.png"
         ],
-        "metadata": "asset.json",
+        "metadata": "elena_idle_left_animation.json",
         "sheet": "elena_idle_left_sheet.png",
         "gif": "elena_idle_left_loop.gif",
         "preview": "elena_idle_left_preview.png"
       },
       "errors": [],
-      "updated": 1795979350689794488,
+      "updated": 1795979472983901081,
       "timing": [
         430,
         240,
@@ -187,12 +187,12 @@
         "pngs": [
           "elena_idle_up.png"
         ],
-        "metadata": "asset.json",
+        "metadata": "elena_metadata.json",
         "sheet": "elena_idle_sheet.png",
         "preview": "elena_preview.png"
       },
       "errors": [],
-      "updated": 1795979350680398519,
+      "updated": 1795979472979735626,
       "verifiedFrames": 1
     },
     {
@@ -217,13 +217,13 @@
           "elena_idle_up_03.png",
           "elena_idle_up_04.png"
         ],
-        "metadata": "asset.json",
+        "metadata": "elena_idle_up_animation.json",
         "sheet": "elena_idle_up_sheet.png",
         "gif": "elena_idle_up_loop.gif",
         "preview": "elena_idle_up_preview.png"
       },
       "errors": [],
-      "updated": 1795979350693836413,
+      "updated": 1795979472985356001,
       "timing": [
         430,
         240,
@@ -271,12 +271,12 @@
         "pngs": [
           "elena_idle_right.png"
         ],
-        "metadata": "asset.json",
+        "metadata": "elena_metadata.json",
         "sheet": "elena_idle_sheet.png",
         "preview": "elena_preview.png"
       },
       "errors": [],
-      "updated": 1795979350681588938,
+      "updated": 1795979472980610398,
       "verifiedFrames": 1
     },
     {
@@ -301,13 +301,13 @@
           "elena_idle_right_03.png",
           "elena_idle_right_04.png"
         ],
-        "metadata": "asset.json",
+        "metadata": "elena_idle_right_animation.json",
         "sheet": "elena_idle_right_sheet.png",
         "gif": "elena_idle_right_loop.gif",
         "preview": "elena_idle_right_preview.png"
       },
       "errors": [],
-      "updated": 1795979350696063084,
+      "updated": 1795979472986913803,
       "timing": [
         430,
         240,
@@ -27797,10 +27797,17 @@
         24,
         24
       ],
-      "status": "waiting",
-      "files": {},
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "meat.png"
+        ],
+        "metadata": "asset.json"
+      },
       "errors": [],
-      "updated": 0
+      "updated": 1795979473064012365,
+      "verifiedFrames": 1,
+      "notes": "식탁 위 기본 상태"
     },
     {
       "id": "meat-held",
@@ -27861,10 +27868,17 @@
         24,
         24
       ],
-      "status": "waiting",
-      "files": {},
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "fish.png"
+        ],
+        "metadata": "asset.json"
+      },
       "errors": [],
-      "updated": 0
+      "updated": 1795979473065542415,
+      "verifiedFrames": 1,
+      "notes": "식탁 위 기본 상태"
     },
     {
       "id": "fish-held",
@@ -27925,10 +27939,17 @@
         24,
         24
       ],
-      "status": "waiting",
-      "files": {},
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "vegetable.png"
+        ],
+        "metadata": "asset.json"
+      },
       "errors": [],
-      "updated": 0
+      "updated": 1795979473067018717,
+      "verifiedFrames": 1,
+      "notes": "식탁 위 기본 상태"
     },
     {
       "id": "vegetable-held",
@@ -27989,10 +28010,17 @@
         24,
         24
       ],
-      "status": "waiting",
-      "files": {},
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "egg.png"
+        ],
+        "metadata": "asset.json"
+      },
       "errors": [],
-      "updated": 0
+      "updated": 1795979473068480777,
+      "verifiedFrames": 1,
+      "notes": "식탁 위 기본 상태"
     },
     {
       "id": "egg-held",
@@ -28868,9 +28896,9 @@
       "unscoped": 0
     },
     "음식 및 음료": {
-      "done": 4,
+      "done": 8,
       "total": 40,
-      "framesDone": 4,
+      "framesDone": 8,
       "framesTotal": 40,
       "unscoped": 0
     },
@@ -28890,11 +28918,11 @@
     }
   },
   "totals": {
-    "done": 12,
+    "done": 16,
     "total": 1618,
-    "framesDone": 24,
+    "framesDone": 28,
     "framesTotal": 5272,
     "unscoped": 7
   },
-  "generatedAt": "2026-11-29T19:09:46.713034+00:00"
+  "generatedAt": "2026-11-29T19:11:15.056519+00:00"
 }

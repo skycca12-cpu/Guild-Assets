@@ -12,7 +12,7 @@
     "up",
     "right"
   ],
-  "sheet": "../idle/elena_idle_sheet.png",
+  "sheet": "elena_idle_sheet.png",
   "sheetSize": {
     "width": 384,
     "height": 96
@@ -30,55 +30,9 @@
     "y": 0.9583333333333334
   },
   "animations": {
-    "down": {
-      "direction": "down",
-      "image": "../idle/elena_idle_down.png",
-      "frameCount": 1,
-      "frameOrder": [
-        0
-      ],
-      "fps": 0,
-      "loop": false,
-      "frames": [
-        {
-          "x": 0,
-          "y": 0,
-          "width": 96,
-          "height": 96
-        }
-      ],
-      "footAnchor": {
-        "x": 48,
-        "y": 92
-      },
-      "propAnchors": {}
-    },
-    "left": {
-      "direction": "left",
-      "image": "../idle/elena_idle_left.png",
-      "frameCount": 1,
-      "frameOrder": [
-        0
-      ],
-      "fps": 0,
-      "loop": false,
-      "frames": [
-        {
-          "x": 96,
-          "y": 0,
-          "width": 96,
-          "height": 96
-        }
-      ],
-      "footAnchor": {
-        "x": 48,
-        "y": 92
-      },
-      "propAnchors": {}
-    },
     "up": {
       "direction": "up",
-      "image": "../idle/elena_idle_up.png",
+      "image": "elena_idle_up.png",
       "frameCount": 1,
       "frameOrder": [
         0
@@ -88,29 +42,6 @@
       "frames": [
         {
           "x": 192,
-          "y": 0,
-          "width": 96,
-          "height": 96
-        }
-      ],
-      "footAnchor": {
-        "x": 48,
-        "y": 92
-      },
-      "propAnchors": {}
-    },
-    "right": {
-      "direction": "right",
-      "image": "../idle/elena_idle_right.png",
-      "frameCount": 1,
-      "frameOrder": [
-        0
-      ],
-      "fps": 0,
-      "loop": false,
-      "frames": [
-        {
-          "x": 288,
           "y": 0,
           "width": 96,
           "height": 96

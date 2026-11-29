@@ -37,7 +37,7 @@ function render(){
     button('전체',()=>{selected.category='';selected.limit=30;render();},!selected.category),
     ...Object.entries(categories).map(([category,count])=>{
       const b=button(category,()=>{selected.category=category;selected.limit=30;render();},selected.category===category);
-      b.append(el('small',`${count.done}/${count.total}`));
+      b.append(el('small',`${count.done}/${count.total} · ${count.framesTotal ? Math.round(100*count.framesDone/count.framesTotal) : 0}%`));
       return b;
     })
   );
@@ -49,7 +49,7 @@ function render(){
   const filtered=items.filter(item=>(!selected.category||item.category===selected.category)&&(!status||item.status===status)&&(!filter||(item.title+' '+item.id).toLowerCase().includes(filter)));
   $('items').replaceChildren(...(filtered.length?filtered.slice(0,selected.limit).map(listItem):[el('small','조건에 맞는 항목 없음')]));
   $('more').hidden=filtered.length<=selected.limit;
-  panelAsset=items.find(item=>item.id===selected.item)||recent[0];
+  panelAsset=items.find(item=>item.id===selected.item)||items.find(item=>item.id==='elena-idle-down')||recent[0];
   if(!panelAsset)return;
   const key=JSON.stringify(panelAsset);
   if(key!==renderKey){renderKey=key;detail(panelAsset,items);}
