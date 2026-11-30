@@ -30,7 +30,42 @@
     "x": 48,
     "y": 92
   },
-  "propAnchors": {},
+  "propAnchors": {
+    "quill": [
+      null,
+      {
+        "x": 47,
+        "y": 57
+      },
+      {
+        "x": 47,
+        "y": 62
+      },
+      {
+        "x": 45,
+        "y": 56
+      }
+    ],
+    "book": [
+      {
+        "x": 53,
+        "y": 66
+      },
+      {
+        "x": 53,
+        "y": 66
+      },
+      {
+        "x": 53,
+        "y": 66
+      },
+      {
+        "x": 53,
+        "y": 66
+      }
+    ],
+    "convention": "왼쪽 위가 원점인 96px 프레임 좌표. null은 분리된 소품 숨김. hand는 손바닥 접촉점입니다. 실제 게임 위치는 미검증입니다."
+  },
   "drawSize": 18,
   "tileSize": 16,
   "sampler": "nearest",
@@ -69,5 +104,31 @@
   "seatAnchor": {
     "x": 63,
     "y": 80
+  },
+  "propBindings": {
+    "quill": {
+      "assetId": "effects-01",
+      "png": "effects-01.png",
+      "sourcePivot": {
+        "x": 7,
+        "y": 17
+      },
+      "previewSize": [
+        19,
+        19
+      ]
+    },
+    "book": {
+      "assetId": "effects-02",
+      "png": "effects-02.png",
+      "sourcePivot": {
+        "x": 16,
+        "y": 16
+      },
+      "previewSize": [
+        24,
+        24
+      ]
+    }
   }
 }

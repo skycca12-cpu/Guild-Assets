@@ -7692,16 +7692,16 @@
         "preview": "elena_reception-ledger_preview.png"
       },
       "errors": [],
-      "updated": 1796018917641010426,
+      "updated": 1796018984608435539,
       "quality": {
         "filesGenerated": true,
         "fileCheck": "passed",
         "visualCheck": "passed",
         "motionRuleset": "motion-v1",
         "motionFindings": [],
-        "signature": "68013e9d85cc1c9da76844b84f907ebcfe88eb01af4e6a3b24370ee30c606d20",
-        "visualNotes": "엉덩이와 부츠의 지지 위치를 유지하고 가까운 팔꿈치와 손목에서 짧은 필기 획이 움직입니다. 18px에서도 숙였다가 한 줄을 확인하는 고개와 아래의 작업 손이 보입니다. 의자나 장부를 빼도 아래를 보며 한 손으로 받쳐 쓰는 실루엣이 읽힙니다.",
-        "visualCheckedAt": "2026-11-29T22:12:59.438766+00:00"
+        "signature": "519389d0a0a88796ed07c2f03a06523f0cae9b9e27670a36ecea397b5d71402a",
+        "visualNotes": "장부를 받치는 팔에 4개 좌표를 기록했고 필기 자세 2~4번에는 깃펜 쥔 손을 지정했습니다. 첫 정지 자세에서 펜을 숨겼습니다. 소품 없는 GIF 반복, 18px 및 확대 합성을 검수했습니다. 실제 게임 연동은 미검증입니다.",
+        "visualCheckedAt": "2026-11-30T06:09:44.608184+00:00"
       },
       "verifiedFrames": 4,
       "timing": [
@@ -7740,16 +7740,16 @@
         "preview": "elena_reception-quill_preview.png"
       },
       "errors": [],
-      "updated": 1796018917646145804,
+      "updated": 1796018984746774062,
       "quality": {
         "filesGenerated": true,
         "fileCheck": "passed",
         "visualCheck": "passed",
         "motionRuleset": "motion-v1",
         "motionFindings": [],
-        "signature": "b248976512b4c13e5babac250ac87cef80164f8f8a22716b9a2981fa9b9a2caa",
-        "visualNotes": "착석 지지 상태에서 주 사용 손이 아래 앞으로 갔다가 들려 돌아옵니다. 18px에서 손을 낮게 보내는 프레임과 손을 들어 되돌리는 프레임이 구분됩니다. 잉크병 없이 준비 손짓과 쓰기 복귀가 짧은 획만 있는 장부 기록과 구별됩니다.",
-        "visualCheckedAt": "2026-11-29T22:12:59.639957+00:00"
+        "signature": "968692c85d88b38aca7df965cac5447e0dbe1b0826e0be97caeba2e5cfbcc329",
+        "visualNotes": "깃펜을 쥔 손이 준비·낮춤·들어 올림·필기 자세에서 이동하는 위치를 지정했습니다. 소품 없는 GIF 반복, 18px 및 확대 합성을 검수했습니다. 실제 게임 연동은 미검증입니다.",
+        "visualCheckedAt": "2026-11-30T06:09:44.746458+00:00"
       },
       "verifiedFrames": 4,
       "timing": [
@@ -7836,16 +7836,16 @@
         "preview": "elena_reception-reward_preview.png"
       },
       "errors": [],
-      "updated": 1796018917649350630,
+      "updated": 1796018984868164151,
       "quality": {
         "filesGenerated": true,
         "fileCheck": "passed",
         "visualCheck": "passed",
         "motionRuleset": "motion-v1",
         "motionFindings": [],
-        "signature": "39ca76f31bcc915b5a49b2209dbf465d04be77d3e3303de47863c88df5ee6649",
-        "visualNotes": "양 팔꿈치를 같이 펴며 두 손바닥을 받쳐 내밀고 고개와 체중이 앞으로 따라옵니다. 18px에서 앞쪽 손 위치와 몸의 기울기가 달라지는 구간을 확인했습니다. 상자 없이도 두 손으로 받치는 보상 동작이 한 손 의뢰서 전달과 구분됩니다.",
-        "visualCheckedAt": "2026-11-29T22:12:59.869425+00:00"
+        "signature": "2d9855538d20854a8f2e5f043917cb901b6da59c31a32b622f4d8fd58986993c",
+        "visualNotes": "주머니를 받치고 들어 건네는 세 자세에서 손 중심을 잡고 마지막 자세에 주머니를 해제했습니다. 소품 없는 GIF 반복, 18px 및 확대 합성을 검수했습니다. 실제 게임 연동은 미검증입니다.",
+        "visualCheckedAt": "2026-11-30T06:09:44.867945+00:00"
       },
       "verifiedFrames": 4,
       "timing": [
@@ -7932,16 +7932,16 @@
         "preview": "elena_reception-tidy_preview.png"
       },
       "errors": [],
-      "updated": 1796018917652345946,
+      "updated": 1796018984984481285,
       "quality": {
         "filesGenerated": true,
         "fileCheck": "passed",
         "visualCheck": "passed",
         "motionRuleset": "motion-v1",
         "motionFindings": [],
-        "signature": "6cbacab061459bf92bb0b59968969b5779d018bab5e1403a8d8a20adb0d71a8c",
-        "visualNotes": "처음 후보는 내미는 손처럼 보여 반려했습니다. 다시 그린 네 자세에서 두 발을 짚고 무릎과 허리를 굽히며 가까운 손바닥이 허리 높이의 면을 누르고 길어집니다. 18px에서 손의 수평 뻗음과 상체의 전방 하중, 복귀가 보였습니다. 책상과 걸레가 없어도 손바닥을 아래로 펴고 수평으로 쓸며, 물건을 집는 공통 정리나 손을 뒤집어 건네는 동작과 구분됩니다.",
-        "visualCheckedAt": "2026-11-29T22:17:26.892535+00:00"
+        "signature": "0eed0019a9f1be6e7af33c6560ec53e5512d310f1ee651ce84ff2942e1ee8314",
+        "visualNotes": "네 자세에서 펼친 손바닥이 뻗고 되돌아오는 접촉점을 기록했습니다. 별도 청소 소품은 지정하지 않았습니다. 소품 없는 GIF 반복, 18px 및 확대 합성을 검수했습니다. 실제 게임 연동은 미검증입니다.",
+        "visualCheckedAt": "2026-11-30T06:09:44.984259+00:00"
       },
       "verifiedFrames": 4,
       "timing": [
@@ -44033,6 +44033,11 @@
     "next": [],
     "history": [
       {
+        "at": "2026-11-30T06:09:47.499970+00:00",
+        "title": "조리·배식 가림 레이어와 접수 소품 좌표 검수",
+        "detail": "신규 목록 에셋 0개·0프레임이며 기존 이미지 교체 0프레임입니다. 조리·배식 시설 8개(guild-1-04, guild-1-07, guild-2-04, guild-2-07, guild-3-04, guild-3-07, kitchen-01, kitchen-09)에 동일 좌표의 앞뒤 레이어 PNG 16장을 추가했습니다. 엘레나 접수 동작 4개(elena-reception-01, elena-reception-02, elena-reception-04, elena-reception-06)에 프레임별 장부·깃펜·주머니 및 정리 손바닥 위치를 추가했습니다. 원본 PNG/GIF와 동일 검증, 그림 합성, 확대·18px, GIF 반복, 연결 좌표와 파일 규격을 확인했습니다. 실제 게임 손·시설 연동과 충돌은 미검증입니다. 승인 원화·게임 데이터·등장인물과 동작 적용 범위가 필요한 미완료 항목은 대기 중입니다. Issue #1의 버전은 최근 해결 기록과 일치합니다."
+      },
+      {
         "at": "2026-11-30T06:08:38.564640+00:00",
         "title": "배식·조리 시설 가림 레이어 중간 게시",
         "detail": "배식 바·주방 조리대 8개에 가림 PNG 16장을 추가했습니다. 원본 합성 및 인물 뒤·앞 순서를 대조했습니다. 신규 집계 0개·0프레임. 다음은 엘레나의 프레임별 소품 위치 검수입니다."
@@ -45479,12 +45484,12 @@
       }
     ],
     "schedulerRun": {
-      "at": "2026-11-30T06:08:40.376520+00:00",
+      "at": "2026-11-30T06:09:49.274145+00:00",
       "status": "produced",
-      "detail": "배식 바·주방 조리대 8개에 가림 PNG 16장을 추가했습니다. 원본 합성 및 인물 뒤·앞 순서를 대조했습니다. 신규 집계 0개·0프레임. 다음은 엘레나의 프레임별 소품 위치 검수입니다.",
+      "detail": "신규 목록 에셋 0개·0프레임이며 기존 이미지 교체 0프레임입니다. 조리·배식 시설 8개(guild-1-04, guild-1-07, guild-2-04, guild-2-07, guild-3-04, guild-3-07, kitchen-01, kitchen-09)에 동일 좌표의 앞뒤 레이어 PNG 16장을 추가했습니다. 엘레나 접수 동작 4개(elena-reception-01, elena-reception-02, elena-reception-04, elena-reception-06)에 프레임별 장부·깃펜·주머니 및 정리 손바닥 위치를 추가했습니다. 원본 PNG/GIF와 동일 검증, 그림 합성, 확대·18px, GIF 반복, 연결 좌표와 파일 규격을 확인했습니다. 실제 게임 손·시설 연동과 충돌은 미검증입니다. 승인 원화·게임 데이터·등장인물과 동작 적용 범위가 필요한 미완료 항목은 대기 중입니다. Issue #1의 버전은 최근 해결 기록과 일치합니다.",
       "verifiedAssets": 306,
       "verifiedFrames": 429
     }
   },
-  "generatedAt": "2026-11-30T06:08:44.563171+00:00"
+  "generatedAt": "2026-11-30T06:09:53.155791+00:00"
 }

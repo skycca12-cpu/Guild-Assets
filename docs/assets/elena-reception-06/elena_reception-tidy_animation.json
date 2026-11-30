@@ -30,7 +30,27 @@
     "x": 48,
     "y": 92
   },
-  "propAnchors": {},
+  "propAnchors": {
+    "hand": [
+      {
+        "x": 38,
+        "y": 57
+      },
+      {
+        "x": 24,
+        "y": 57
+      },
+      {
+        "x": 14,
+        "y": 58
+      },
+      {
+        "x": 36,
+        "y": 58
+      }
+    ],
+    "convention": "왼쪽 위가 원점인 96px 프레임 좌표. null은 분리된 소품 숨김. hand는 손바닥 접촉점입니다. 실제 게임 위치는 미검증입니다."
+  },
   "drawSize": 18,
   "tileSize": 16,
   "sampler": "nearest",

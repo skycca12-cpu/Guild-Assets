@@ -30,7 +30,24 @@
     "x": 48,
     "y": 92
   },
-  "propAnchors": {},
+  "propAnchors": {
+    "grip": [
+      {
+        "x": 37,
+        "y": 59
+      },
+      {
+        "x": 30,
+        "y": 49
+      },
+      {
+        "x": 23,
+        "y": 53
+      },
+      null
+    ],
+    "convention": "왼쪽 위가 원점인 96px 프레임 좌표. null은 분리된 소품 숨김. hand는 손바닥 접촉점입니다. 실제 게임 위치는 미검증입니다."
+  },
   "drawSize": 18,
   "tileSize": 16,
   "sampler": "nearest",
@@ -65,5 +82,19 @@
       "height": 96,
       "image": "elena_reception-reward_04.png"
     }
-  ]
+  ],
+  "propBindings": {
+    "grip": {
+      "assetId": "effects-04",
+      "png": "effects-04.png",
+      "sourcePivot": {
+        "x": 11,
+        "y": 19
+      },
+      "previewSize": [
+        18,
+        18
+      ]
+    }
+  }
 }
