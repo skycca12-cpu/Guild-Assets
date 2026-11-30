@@ -1,0 +1,29 @@
+{
+  "pngs": [
+    "ethan_walk_up_01.png",
+    "ethan_walk_up_02.png",
+    "ethan_walk_up_03.png",
+    "ethan_walk_up_04.png",
+    "ethan_walk_up_05.png",
+    "ethan_walk_up_06.png"
+  ],
+  "durationsMs": [
+    130,
+    120,
+    110,
+    130,
+    120,
+    110
+  ],
+  "footAnchor": {
+    "x": 48,
+    "y": 92
+  },
+  "sheet": "ethan_walk_up_sheet.png",
+  "gif": "ethan_walk_up_loop.gif",
+  "gifLayout": "elena-review",
+  "preview": "ethan_walk_up_preview.png",
+  "sourceMetadata": "ethan_walk_up_animation.json",
+  "loop": true,
+  "notes": "에단 걷기 6프레임, 발 기준 (48,92), 표시 18px, 720ms 주기. 실제 게임 속도와 위치 충돌은 미검증입니다."
+}

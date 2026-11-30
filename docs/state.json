@@ -56905,20 +56905,47 @@
       "direction": "down",
       "action": "walk",
       "species": "human",
-      "status": "revision",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "ethan_walk_down_01.png",
+          "ethan_walk_down_02.png",
+          "ethan_walk_down_03.png",
+          "ethan_walk_down_04.png",
+          "ethan_walk_down_05.png",
+          "ethan_walk_down_06.png"
+        ],
+        "metadata": "ethan_walk_down_animation.json",
+        "sheet": "ethan_walk_down_sheet.png",
+        "gif": "ethan_walk_down_loop.gif",
+        "preview": "ethan_walk_down_preview.png"
       },
-      "verifiedFrames": 0,
+      "errors": [],
+      "updated": 1796027756187026719,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "1b7842809867393eab8439bcf834683aa961859fefe6ec7f3c6b0449813fc1f7",
+        "visualNotes": "2·4·6의 팔과 어깨를 다시 그려 양 보폭의 반대 팔 움직임을 확인했습니다. 확대·18px와 실제 GIF 720ms 두 순환에서 접지·통과·외형을 자체·독립 검수했습니다.",
+        "visualCheckedAt": "2026-11-30T08:35:56.186553+00:00"
+      },
+      "verifiedFrames": 6,
+      "timing": [
+        130,
+        120,
+        110,
+        130,
+        120,
+        110
+      ],
+      "notes": "에단 걷기 6프레임, 발 기준 (48,92), 표시 18px, 720ms 주기. 실제 게임 속도와 위치 충돌은 미검증입니다.",
       "review": {
-        "pending": true,
-        "note": "정면 걷기 초안에서 1·4번이 같은 화면 왼쪽 발로 접지하고 팔 교대도 엇박자로 보였습니다. 1·2·3번과 4·5·6번을 서로 반대 지지발로 재작화하고, 3·6번에서 지지발은 바닥에 남긴 채 반대 발을 통과시킵니다. 옷과 팔은 확정 정면 정지를 참조합니다.",
-        "at": "2026-11-30T08:27:41.094849+00:00",
+        "pending": false,
+        "note": "두 보폭 지지발의 교대를 수정하고 2·4·6 반대 팔과 소매를 다시 그렸습니다. 확대·18px·GIF 두 주기와 자동·자체·독립 검수를 통과했습니다.",
+        "at": "2026-11-30T08:35:56.258181+00:00",
         "source": "internal"
       }
     },
@@ -57131,20 +57158,47 @@
       "direction": "up",
       "action": "walk",
       "species": "human",
-      "status": "revision",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "ethan_walk_up_01.png",
+          "ethan_walk_up_02.png",
+          "ethan_walk_up_03.png",
+          "ethan_walk_up_04.png",
+          "ethan_walk_up_05.png",
+          "ethan_walk_up_06.png"
+        ],
+        "metadata": "ethan_walk_up_animation.json",
+        "sheet": "ethan_walk_up_sheet.png",
+        "gif": "ethan_walk_up_loop.gif",
+        "preview": "ethan_walk_up_preview.png"
       },
-      "verifiedFrames": 0,
+      "errors": [],
+      "updated": 1796027681155216972,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "c897757d22b8626651ea47fab9a744e9a8c4c091bd045d30faa634c018bababa",
+        "visualNotes": "후면 1–3과 4–6에서 두 발과 가까운 팔이 교대하고 적어도 한 발은 바닥을 지지합니다. 뒷매듭과 망토를 확대·18px에서 확인했고, 실제 GIF 720ms 두 주기를 자체·독립 검수했습니다.",
+        "visualCheckedAt": "2026-11-30T08:34:41.155319+00:00"
+      },
+      "verifiedFrames": 6,
+      "timing": [
+        130,
+        120,
+        110,
+        130,
+        120,
+        110
+      ],
+      "notes": "에단 걷기 6프레임, 발 기준 (48,92), 표시 18px, 720ms 주기. 실제 게임 속도와 위치 충돌은 미검증입니다.",
       "review": {
-        "pending": true,
-        "note": "후면 3·6번에서 지지발 앞을 지나가는 스윙 발이 다른 단계와 구분되지 않고, 정지 후면에 없는 앞치마 앞주머니가 등에 나타났습니다. 기존 후면 외형과 허리끈·망토를 참조해 네 단계의 지지·하중과 두 통과 자세를 재작화합니다.",
-        "at": "2026-11-30T08:27:41.094849+00:00",
+        "pending": false,
+        "note": "앞주머니·앞쪽 고리를 제거하고 4–6번 팔·지지 자세를 재작화했습니다. 자동·자체·독립 검수를 통과했습니다.",
+        "at": "2026-11-30T08:34:41.229858+00:00",
         "source": "internal"
       }
     },
@@ -58971,16 +59025,16 @@
       "revision": 0
     },
     "공통 생활 애니메이션": {
-      "done": 32,
+      "done": 34,
       "total": 216,
-      "framesDone": 148,
+      "framesDone": 160,
       "framesTotal": 1044,
       "unscoped": 0,
-      "generated": 32,
-      "filePassed": 32,
-      "visualPassed": 32,
+      "generated": 34,
+      "filePassed": 34,
+      "visualPassed": 34,
       "failed": 0,
-      "revision": 2
+      "revision": 0
     },
     "초상화": {
       "done": 40,
@@ -59140,23 +59194,20 @@
     }
   },
   "totals": {
-    "done": 391,
+    "done": 393,
     "total": 2284,
-    "framesDone": 558,
+    "framesDone": 570,
     "framesTotal": 6334,
     "unscoped": 0,
-    "generated": 391,
-    "filePassed": 391,
-    "visualPassed": 391,
+    "generated": 393,
+    "filePassed": 393,
+    "visualPassed": 393,
     "failed": 0,
-    "revision": 2
+    "revision": 0
   },
   "briefing": {
     "active": [],
-    "revisions": [
-      "ethan-walk-down",
-      "ethan-walk-up"
-    ],
+    "revisions": [],
     "remaining": [
       "sophia-static-down",
       "sophia-idle-down",
@@ -61051,14 +61102,19 @@
       "ethan-run-right"
     ],
     "next": [
-      "ethan-walk-down",
-      "ethan-walk-up",
       "ethan-walk-left",
       "ethan-walk-right",
       "kyle-idle-down",
-      "bram-idle-down"
+      "bram-idle-down",
+      "marta-portrait-gentle-smile",
+      "lilith-portrait-gentle-smile"
     ],
     "history": [
+      {
+        "at": "2026-11-30T08:35:56.329375+00:00",
+        "title": "에단 정면·후면 걷기 12프레임 오류 수정 및 게시",
+        "detail": "누적 393/2284개 · 570/6334프레임. 이번 재개 신규 56개·110프레임, 기존 검수 완료 교체 0개. 자율 제작 전환 이후 신규 78개·132프레임. 후면의 앞치마 앞주머니를 제거하고 4–6번에 어깨·팔을 교대했습니다. 정면은 발의 교대와 2·4·6번 반대 팔을 다시 그렸습니다. 두 방향 모두 18px 및 720ms GIF 두 주기를 검수했습니다. 이번 재개에서 신규 애니메이션 68프레임 및 신규 정지 42프레임. 에단 좌우 걷기, 카일·브람 대기와 남은 공통 표정이 다음 대상입니다. 실제 게임 속도, 애셋 배치 및 대화 UI 연동은 미검증입니다."
+      },
       {
         "at": "2026-11-30T08:31:27.393683+00:00",
         "title": "마르타·에단 4방향 대기와 마지막 에단 특수 표정",
@@ -62699,9 +62755,7 @@
           },
           "walk": {
             "missing": [
-              "down",
               "left",
-              "up",
               "right"
             ],
             "pending": []
@@ -62788,10 +62842,20 @@
             "pending": []
           }
         },
-        "actionsPending": 20
+        "actionsPending": 18
       }
     },
     "statusHistory": [
+      {
+        "at": "2026-11-30T08:36:26.259509+00:00",
+        "title": "에단 정면 걷기 · 수정 필요 → 완료",
+        "detail": "두 보폭 지지발의 교대를 수정하고 2·4·6 반대 팔과 소매를 다시 그렸습니다. 확대·18px·GIF 두 주기와 자동·자체·독립 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-11-30T08:36:26.259509+00:00",
+        "title": "에단 후면 걷기 · 수정 필요 → 완료",
+        "detail": "앞주머니·앞쪽 고리를 제거하고 4–6번 팔·지지 자세를 재작화했습니다. 자동·자체·독립 검수를 통과했습니다."
+      },
       {
         "at": "2026-11-30T08:31:54.846487+00:00",
         "title": "에단 · 황당함 · 대기 → 완료",
@@ -62931,25 +62995,15 @@
         "at": "2026-11-30T08:24:09.202741+00:00",
         "title": "밀 · 수확 · 대기 → 완료",
         "detail": "금빛 이삭과 잎이 서서 수확 직전 실루엣으로 읽힙니다. 32px와 18px 및 투명 외곽을 확인했습니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다."
-      },
-      {
-        "at": "2026-11-30T08:24:09.202741+00:00",
-        "title": "당근 · 새싹 · 대기 → 완료",
-        "detail": "낮은 새잎과 가는 가운데 잎이 32px와 18px에서 흙과 구분됩니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다."
-      },
-      {
-        "at": "2026-11-30T08:24:09.202741+00:00",
-        "title": "당근 · 성장 · 대기 → 완료",
-        "detail": "갈라지고 높아진 당근 잎이 보이며 주황 뿌리는 아직 흙 밖에 없습니다. 32px와 18px을 확인했습니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다."
       }
     ],
     "schedulerRun": {
-      "at": "2026-11-30T08:31:43.910768+00:00",
+      "at": "2026-11-30T08:36:15.123920+00:00",
       "status": "produced",
-      "detail": "누적 391/2284개 · 558/6334프레임. 이번 재개 신규 54개·98프레임, 기존 검수 완료 교체 0개. 자율 제작 전환 이후 신규 76개·120프레임. 마르타·에단 2명의 추가 대기 6방향·24프레임에서 고정 발·18px·실제 반복 GIF를 확인했습니다. 에단 황당함·무표정을 추가해 사용자 지정 직원 특수 포즈를 모두 게시했습니다. 에단 정면 걷기 두 번째 후보는 발 교대를 개선했지만 2·4·6번과 팔 위상까지 맞춰 재작업 중입니다. 앞뒤 걷기의 미검수 프레임은 집계에서 제외합니다. 에셋 ID 및 신규 프레임 sprite bram-static-down (1), bram-static-left (1), bram-static-up (1), bram-static-right (1), kyle-static-down (1), kyle-static-left (1), kyle-static-up (1), kyle-static-right (1), lilith-static-down (1), lilith-static-left (1), lilith-static-up (1), lilith-static-right (1), crop-wheat-seedling (1), crop-wheat-growing (1), crop-wheat-harvest (1), crop-carrot-seedling (1), crop-carrot-growing (1), crop-carrot-harvest (1), crop-turnip-seedling (1), crop-turnip-growing (1), crop-turnip-harvest (1) / portrait bram-portrait-01 (1), kyle-portrait-01 (1), kyle-portrait-04 (1), belpina-portrait-relaxed-smile (1), belpina-portrait-teasing (1), bram-portrait-hearty-laugh (1), bram-portrait-show-muscles (1), kyle-portrait-adjust-glasses (1), kyle-portrait-sweat-after-mistake (1), marta-portrait-ears-up (1), marta-portrait-ears-down (1), lilith-portrait-neutral (1), lilith-portrait-confident (1), lilith-portrait-mischievous (1), lilith-portrait-demon-poise (1), ethan-portrait-serious (1), ethan-portrait-bewildered (1), ethan-portrait-sigh (1), ethan-portrait-resignation (1), ethan-portrait-absurdity (1), ethan-portrait-deadpan (1) / animation marta-idle-down (4), marta-idle-left (4), marta-idle-up (4), marta-idle-right (4), ethan-idle-down (4), ethan-idle-left (4), ethan-idle-up (4), ethan-idle-right (4), elena-run-down (6), elena-run-left (6), elena-run-up (6), elena-run-right (6).",
-      "verifiedAssets": 391,
-      "verifiedFrames": 558
+      "detail": "누적 393/2284개 · 570/6334프레임. 이번 재개 신규 56개·110프레임, 기존 검수 완료 교체 0개. 자율 제작 전환 이후 신규 78개·132프레임. 후면의 앞치마 앞주머니를 제거하고 4–6번에 어깨·팔을 교대했습니다. 정면은 발의 교대와 2·4·6번 반대 팔을 다시 그렸습니다. 두 방향 모두 18px 및 720ms GIF 두 주기를 검수했습니다. 이번 재개에서 신규 애니메이션 68프레임 및 신규 정지 42프레임. 에단 좌우 걷기, 카일·브람 대기와 남은 공통 표정이 다음 대상입니다. 실제 게임 속도, 애셋 배치 및 대화 UI 연동은 미검증입니다. 에셋 ID 및 신규 프레임 sprite bram-static-down (1), bram-static-left (1), bram-static-up (1), bram-static-right (1), kyle-static-down (1), kyle-static-left (1), kyle-static-up (1), kyle-static-right (1), lilith-static-down (1), lilith-static-left (1), lilith-static-up (1), lilith-static-right (1), crop-wheat-seedling (1), crop-wheat-growing (1), crop-wheat-harvest (1), crop-carrot-seedling (1), crop-carrot-growing (1), crop-carrot-harvest (1), crop-turnip-seedling (1), crop-turnip-growing (1), crop-turnip-harvest (1) / portrait bram-portrait-01 (1), kyle-portrait-01 (1), kyle-portrait-04 (1), belpina-portrait-relaxed-smile (1), belpina-portrait-teasing (1), bram-portrait-hearty-laugh (1), bram-portrait-show-muscles (1), kyle-portrait-adjust-glasses (1), kyle-portrait-sweat-after-mistake (1), marta-portrait-ears-up (1), marta-portrait-ears-down (1), lilith-portrait-neutral (1), lilith-portrait-confident (1), lilith-portrait-mischievous (1), lilith-portrait-demon-poise (1), ethan-portrait-serious (1), ethan-portrait-bewildered (1), ethan-portrait-sigh (1), ethan-portrait-resignation (1), ethan-portrait-absurdity (1), ethan-portrait-deadpan (1) / animation marta-idle-down (4), marta-idle-left (4), marta-idle-up (4), marta-idle-right (4), ethan-idle-down (4), ethan-walk-down (6), ethan-idle-left (4), ethan-idle-up (4), ethan-walk-up (6), ethan-idle-right (4), elena-run-down (6), elena-run-left (6), elena-run-up (6), elena-run-right (6).",
+      "verifiedAssets": 393,
+      "verifiedFrames": 570
     }
   },
-  "generatedAt": "2026-11-30T08:31:54.846487+00:00"
+  "generatedAt": "2026-11-30T08:36:26.259509+00:00"
 }
