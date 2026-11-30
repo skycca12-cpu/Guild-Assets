@@ -3013,7 +3013,8 @@
       "expressions": {
         "neutral": {
           "assetId": "lilith-portrait-neutral",
-          "available": false
+          "available": true,
+          "image": "assets/lilith-portrait-neutral/lilith-portrait-neutral.png"
         },
         "gentle-smile": {
           "assetId": "lilith-portrait-gentle-smile",
@@ -3073,7 +3074,8 @@
         },
         "mischievous": {
           "assetId": "lilith-portrait-mischievous",
-          "available": false
+          "available": true,
+          "image": "assets/lilith-portrait-mischievous/lilith-portrait-mischievous.png"
         },
         "demon-poise": {
           "assetId": "lilith-portrait-demon-poise",
