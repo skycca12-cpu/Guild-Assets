@@ -252,7 +252,8 @@
         },
         "hearty-laugh": {
           "assetId": "bram-portrait-hearty-laugh",
-          "available": false
+          "available": true,
+          "image": "assets/bram-portrait-hearty-laugh/bram-portrait-hearty-laugh.png"
         },
         "show-muscles": {
           "assetId": "bram-portrait-show-muscles",
@@ -331,7 +332,8 @@
         },
         "relaxed-smile": {
           "assetId": "belpina-portrait-relaxed-smile",
-          "available": false
+          "available": true,
+          "image": "assets/belpina-portrait-relaxed-smile/belpina-portrait-relaxed-smile.png"
         },
         "teasing": {
           "assetId": "belpina-portrait-teasing",
@@ -416,7 +418,8 @@
         },
         "sweat-after-mistake": {
           "assetId": "kyle-portrait-sweat-after-mistake",
-          "available": false
+          "available": true,
+          "image": "assets/kyle-portrait-sweat-after-mistake/kyle-portrait-sweat-after-mistake.png"
         }
       }
     },
@@ -3082,7 +3085,8 @@
         },
         "demon-poise": {
           "assetId": "lilith-portrait-demon-poise",
-          "available": false
+          "available": true,
+          "image": "assets/lilith-portrait-demon-poise/lilith-portrait-demon-poise.png"
         }
       }
     },

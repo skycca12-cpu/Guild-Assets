@@ -1,12 +1,20 @@
 {
   "next": [
-    "elena-run-left",
-    "elena-run-right",
-    "kyle-portrait-sweat-after-mistake",
-    "bram-portrait-hearty-laugh",
-    "belpina-portrait-relaxed-smile"
+    "marta-idle-up",
+    "marta-idle-left",
+    "marta-idle-right",
+    "ethan-idle-up",
+    "ethan-idle-left",
+    "ethan-idle-right",
+    "ethan-walk-down",
+    "ethan-walk-up"
   ],
   "history": [
+    {
+      "at": "2026-11-30T08:28:13.967319+00:00",
+      "title": "엘레나 달리기 4방향과 마르타·에단 대기 검수",
+      "detail": "누적 383/2284개 · 532/6334프레임. 이번 재개 신규 46개·72프레임, 기존 검수 완료 교체 0개. 자율 제작 전환 이후 신규 68개·94프레임. 엘레나 좌측 6번과 우측 2·6번의 팔·무릎 원근을 고쳐 달리기 4방향 24프레임을 완료했습니다. 마르타·에단 정면 대기 8프레임은 고정 발 지지·작은 호흡·눈깜박임을 확인했습니다. 카일의 식은땀, 브람의 웃음, 벨피나의 여유, 리리스의 포즈를 추가했습니다. 에단 걷기 초안 2방향은 자세·의상 문제로 수정 필요로 기록합니다. 실제 게임 호흡·이동 시간은 미검증입니다."
+    },
     {
       "at": "2026-11-30T08:23:43.454616+00:00",
       "title": "작물 세 종류·추가 직원 표정 및 엘레나 정면 달리기",
