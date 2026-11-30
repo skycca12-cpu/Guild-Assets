@@ -1,0 +1,25 @@
+{
+  "pngs": [
+    "bram_read_01.png",
+    "bram_read_02.png",
+    "bram_read_03.png",
+    "bram_read_04.png"
+  ],
+  "durationsMs": [
+    200,
+    260,
+    340,
+    240
+  ],
+  "footAnchor": {
+    "x": 48,
+    "y": 92
+  },
+  "sheet": "bram_read_sheet.png",
+  "gif": "bram_read_loop.gif",
+  "gifLayout": "elena-review",
+  "preview": "bram_read_preview.png",
+  "sourceMetadata": "bram_read_animation.json",
+  "loop": true,
+  "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
+}

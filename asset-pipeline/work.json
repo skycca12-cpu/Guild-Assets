@@ -4,10 +4,15 @@
     "player-walk-up",
     "player-walk-right",
     "marta-carry",
-    "kyle-read",
-    "sophia-portrait-05"
+    "sophia-portrait-08",
+    "ethan-carry"
   ],
   "history": [
+    {
+      "at": "2026-11-30T19:42:17.898532+00:00",
+      "title": "카일·브람 독서와 대화 초상화 추가",
+      "detail": "수동 실행 신규 12개·30프레임(애니메이션 24, 정지 6). 누적 539/2308개·986/6379프레임. 기존 검수 완료 교체 0개·0프레임. 카일·브람이 시선을 낮추고 한 손으로 장을 넘기는 독서 포즈와 에단·카일의 신규 초상화 3점을 확인했다. 후드 관리자 걷기의 수정 프레임과 마르타 두 번째 운반 후보를 재검수한다. 신규 ID 및 검수 프레임 portrait sophia-portrait-04 1, sophia-portrait-07 1, kyle-portrait-moved 1, marta-portrait-sad 1, ethan-portrait-thoughtful 1, ethan-portrait-confident 1 / animation bram-read 4, bram-carry 4, kyle-read 4, sophia-reception-01 4, marta-read 4, ethan-read 4."
+    },
     {
       "at": "2026-11-30T19:40:00.559207+00:00",
       "title": "장부·독서·감정 초상화 검수 게시",
