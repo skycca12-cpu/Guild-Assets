@@ -6275,16 +6275,39 @@
         96
       ],
       "species": "human",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "kyle_carry_01.png",
+          "kyle_carry_02.png",
+          "kyle_carry_03.png",
+          "kyle_carry_04.png"
+        ],
+        "metadata": "kyle_carry_animation.json",
+        "sheet": "kyle_carry_sheet.png",
+        "gif": "kyle_carry_loop.gif",
+        "preview": "kyle_carry_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796068104652976236,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "f8a25e63bccff72b2fba58e2575b131f6f82d53d18d958882cbc4e28528494b4",
+        "visualNotes": "무릎과 어깨를 낮추고 두 손을 받친 뒤 3번에서 무게를 왼쪽 부츠에 둔 채 오른 무릎이 들립니다. 두 발을 다시 안정시키면서 받치는 자세, 기존 안경과 옷을 유지합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-11-30T19:48:24.652681+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        190,
+        210,
+        210,
+        240
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "kyle-deliver",
@@ -6783,21 +6806,48 @@
         96
       ],
       "species": "human",
-      "status": "revision",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "player_walk_up_01.png",
+          "player_walk_up_02.png",
+          "player_walk_up_03.png",
+          "player_walk_up_04.png",
+          "player_walk_up_05.png",
+          "player_walk_up_06.png"
+        ],
+        "metadata": "player_walk_up_animation.json",
+        "sheet": "player_walk_up_sheet.png",
+        "gif": "player_walk_up_loop.gif",
+        "preview": "player_walk_up_preview.png"
       },
-      "verifiedFrames": 0,
+      "errors": [],
+      "updated": 1796068104474665773,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "a0fda6e1cccf60f238f442382e244f4daf1c1c2f06a674ec4093afa216fd09a3",
+        "visualNotes": "후면에서는 첫 세 프레임의 왼발과 이후 오른발이 교대로 지지하며 다른 발의 들림이 접지·하중·통과마다 달라집니다. 낮게 보이는 손과 망토 끝도 그 순서에 맞춰 움직입니다. 두 프레임의 후드 색 튐을 맞추고 원래의 자수 없는 후드와 확대·18px·반복 GIF를 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-11-30T19:48:24.474345+00:00"
+      },
+      "verifiedFrames": 6,
+      "timing": [
+        130,
+        120,
+        110,
+        130,
+        120,
+        110
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다.",
       "review": {
-        "pending": true,
-        "note": "후면 1~3번과 4~6번에서 같은 들린 부츠 위치를 반복합니다. 1·4번 뒤꿈치 접지, 2·5번 무릎으로 하중 받기, 3·6번 반대 발 통과를 서로 다른 실루엣과 망토 주름으로 다시 그립니다.",
+        "pending": false,
+        "note": "후면에서는 첫 세 프레임의 왼발과 이후 오른발이 교대로 지지하며 다른 발의 들림이 접지·하중·통과마다 달라집니다. 낮게 보이는 손과 망토 끝도 그 순서에 맞춰 움직입니다. 두 프레임의 후드 색 튐을 맞추고 원래의 자수 없는 후드와 확대·18px·반복 GIF를 확인했습니다.",
         "source": "internal",
-        "at": "2026-11-30T19:24:43.552301+00:00"
+        "at": "2026-11-30T19:48:24.485529+00:00"
       }
     },
     {
@@ -62771,16 +62821,16 @@
       "revision": 0
     },
     "공통 생활 애니메이션": {
-      "done": 107,
+      "done": 109,
       "total": 216,
-      "framesDone": 510,
+      "framesDone": 520,
       "framesTotal": 1044,
       "unscoped": 0,
-      "generated": 107,
-      "filePassed": 107,
-      "visualPassed": 107,
+      "generated": 109,
+      "filePassed": 109,
+      "visualPassed": 109,
       "failed": 0,
-      "revision": 1
+      "revision": 0
     },
     "초상화": {
       "done": 95,
@@ -62964,22 +63014,20 @@
     }
   },
   "totals": {
-    "done": 555,
+    "done": 557,
     "total": 2308,
-    "framesDone": 1036,
+    "framesDone": 1046,
     "framesTotal": 6379,
     "unscoped": 0,
-    "generated": 555,
-    "filePassed": 555,
-    "visualPassed": 555,
+    "generated": 557,
+    "filePassed": 557,
+    "visualPassed": 557,
     "failed": 0,
-    "revision": 1
+    "revision": 0
   },
   "briefing": {
     "active": [],
-    "revisions": [
-      "player-walk-up"
-    ],
+    "revisions": [],
     "remaining": [
       "sophia-portrait-09",
       "sophia-sit",
@@ -63028,7 +63076,6 @@
       "kyle-drink",
       "kyle-sleep",
       "kyle-wake",
-      "kyle-carry",
       "kyle-clean",
       "player-portrait-02",
       "player-portrait-04",
@@ -64735,14 +64782,19 @@
       "ethan-run-right"
     ],
     "next": [
-      "player-walk-up",
+      "marta-deliver",
+      "ethan-clean",
+      "belpina-clean",
       "sophia-reception-02",
       "sophia-reception-04",
-      "kyle-carry",
-      "marta-deliver",
       "sophia-portrait-09"
     ],
     "history": [
+      {
+        "at": "2026-11-30T19:48:52.101848+00:00",
+        "title": "후드 관리자 4방향 걷기 검수 마감",
+        "detail": "수동 실행 신규 30개·90프레임(애니메이션 78, 정지 12). 누적 557/2308개·1046/6379프레임. 기존 검수 완료 교체 0개·0프레임. 후면 걷기의 발 교대·망토 움직임과 두 프레임의 후드 색을 바로잡아 4방향 걷기를 갖췄다. 카일 운반의 하중과 한발 단계도 확인했다. 신규 ID 및 검수 프레임 portrait sophia-portrait-04 1, sophia-portrait-05 1, sophia-portrait-06 1, sophia-portrait-07 1, sophia-portrait-08 1, kyle-portrait-moved 1, marta-portrait-sad 1, marta-portrait-shy 1, lilith-portrait-tired 1, lilith-portrait-moved 1, ethan-portrait-thoughtful 1, ethan-portrait-confident 1 / animation sophia-clean 4, bram-read 4, bram-carry 4, bram-clean 4, kyle-read 4, kyle-carry 4, kyle-deliver 4, player-walk-left 6, player-walk-up 6, player-walk-right 6, sophia-reception-01 4, sophia-reception-03 4, marta-read 4, marta-carry 4, marta-clean 4, ethan-read 4, ethan-carry 4, ethan-deliver 4."
+      },
       {
         "at": "2026-11-30T19:46:49.412642+00:00",
         "title": "후드 관리자 좌우 걷기와 접수·정리 추가",
@@ -65279,7 +65331,7 @@
             "pending": []
           }
         },
-        "actionsPending": 13
+        "actionsPending": 12
       },
       "player": {
         "directions": {
@@ -65292,9 +65344,7 @@
             "pending": []
           },
           "walk": {
-            "missing": [
-              "up"
-            ],
+            "missing": [],
             "pending": []
           },
           "run": {
@@ -65307,7 +65357,7 @@
             "pending": []
           }
         },
-        "actionsPending": 35
+        "actionsPending": 34
       },
       "secretary-01": {
         "directions": {},
@@ -66568,6 +66618,16 @@
     },
     "statusHistory": [
       {
+        "at": "2026-11-30T19:49:20.540891+00:00",
+        "title": "카일 운반 · 대기 → 완료",
+        "detail": "무릎과 어깨를 낮추고 두 손을 받친 뒤 3번에서 무게를 왼쪽 부츠에 둔 채 오른 무릎이 들립니다. 두 발을 다시 안정시키면서 받치는 자세, 기존 안경과 옷을 유지합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-11-30T19:49:20.540891+00:00",
+        "title": "주인공 후면 걷기 · 수정 필요 → 완료",
+        "detail": "후면에서는 첫 세 프레임의 왼발과 이후 오른발이 교대로 지지하며 다른 발의 들림이 접지·하중·통과마다 달라집니다. 낮게 보이는 손과 망토 끝도 그 순서에 맞춰 움직입니다. 두 프레임의 후드 색 튐을 맞추고 원래의 자수 없는 후드와 확대·18px·반복 GIF를 확인했습니다."
+      },
+      {
         "at": "2026-11-30T19:47:19.180769+00:00",
         "title": "소피아 청소 및 정리 · 대기 → 완료",
         "detail": "골반과 무릎을 굽혀 낮은 곳에 손을 닿게 하고 몸을 비틀며 반대쪽으로 쓸어냅니다. 두 부츠와 옷·머리 매듭이 이어집니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
@@ -66706,18 +66766,8 @@
         "at": "2026-11-30T19:38:34.681363+00:00",
         "title": "브람 운반 · 대기 → 완료",
         "detail": "브람의 넓은 어깨와 맨팔, 가죽 조끼를 기준 원화와 대조했습니다. 2번에서 무릎과 어깨를 낮추고 두 손을 받침 모양으로 냅니다. 3번 오른발이 하중을 받으며 왼발이 들리고 4번에 안정됩니다. 빈손 실루엣과 확대·18px·반복 GIF에서 운반 준비와 한 걸음이 읽힙니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-11-30T19:25:50.487840+00:00",
-        "title": "소피아 후면 걷기 · 대기 → 완료",
-        "detail": "후면 5번의 잘못된 왼발 지지를 오른발로 바로잡았습니다. 오른쪽 소매·왼쪽으로 들린 발, 뒤에서 보이는 묶음머리·스카프·허리끈과 발 교대를 확대 및 18px 연속 GIF에서 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-11-30T19:25:50.487840+00:00",
-        "title": "벨피나 대화 및 손짓 · 대기 → 완료",
-        "detail": "서 있는 양발 위에서 팔을 올리고 손바닥을 펴며 말을 건네고 느슨하게 돌아옵니다. 말린 뿔과 자줏빛 날개·청록색 옷·초승달 허리 장식을 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
       }
     ]
   },
-  "generatedAt": "2026-11-30T19:47:19.180769+00:00"
+  "generatedAt": "2026-11-30T19:49:20.540891+00:00"
 }
