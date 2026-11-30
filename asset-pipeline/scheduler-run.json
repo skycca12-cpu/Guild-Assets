@@ -1,7 +1,7 @@
 {
-  "at": "2026-11-30T15:13:59.325503+00:00",
+  "at": "2026-11-30T15:16:21.645753+00:00",
   "status": "produced",
-  "detail": "예약 실행 신규 3개·8프레임(애니메이션 6, 정지 2). 누적 454/2304개·735/6375프레임. 기존 검수 완료 교체 0개·0프레임. Issue #6·#7 기준을 작업 규정 및 에셋 연동 데이터에 반영했습니다. 게시된 초상화 56점 중 37점은 새 기준에 부합하고 19점은 재작화 대상으로 구분했습니다. 마르타 훈계·불만 및 벨피나 우측 걷기를 검수했습니다. 엘레나·브람 등의 초상화와 걷기는 순차 제작 중입니다. 신규 ID 및 검수 프레임 animation belpina-walk-right 6 / portrait marta-portrait-angry 1, marta-portrait-dissatisfied 1.",
-  "verifiedAssets": 454,
-  "verifiedFrames": 735
+  "detail": "예약 실행 신규 5개·10프레임(애니메이션 6, 정지 4). 누적 456/2304개·737/6375프레임. 기존 검수 완료 교체 3개·3프레임. 기존 공개 PNG 경로와 감정 ID를 보존하여 엘레나 기본·훈계·부끄러움을 교체했습니다. 브람의 당황과 리리스 불만은 다른 손·상체 자세로 신규 검수했습니다. 나머지 엘레나 초상화, 브람·벨피나 놀람과 리리스 분노를 재작화 중입니다. 실제 게임 UI는 미검증입니다. 교체 ID elena-portrait-01, elena-portrait-06, elena-portrait-shy. 신규 ID 및 검수 프레임 portrait bram-portrait-04 1, marta-portrait-angry 1, marta-portrait-dissatisfied 1, lilith-portrait-dissatisfied 1 / animation belpina-walk-right 6.",
+  "verifiedAssets": 456,
+  "verifiedFrames": 737
 }

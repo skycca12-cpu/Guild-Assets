@@ -207,7 +207,8 @@
         },
         "flustered": {
           "assetId": "bram-portrait-04",
-          "available": false
+          "available": true,
+          "image": "assets/bram-portrait-04/bram-portrait-04.png"
         },
         "thoughtful": {
           "assetId": "bram-portrait-05",
@@ -3066,7 +3067,8 @@
         },
         "dissatisfied": {
           "assetId": "lilith-portrait-dissatisfied",
-          "available": false
+          "available": true,
+          "image": "assets/lilith-portrait-dissatisfied/lilith-portrait-dissatisfied.png"
         },
         "sad": {
           "assetId": "lilith-portrait-sad",

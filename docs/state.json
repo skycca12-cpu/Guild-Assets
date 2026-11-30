@@ -574,17 +574,24 @@
         "metadata": "asset.json"
       },
       "errors": [],
-      "updated": 1796021197246808873,
+      "updated": 1796051745754085882,
       "quality": {
         "filesGenerated": true,
         "fileCheck": "passed",
         "visualCheck": "passed",
-        "signature": "6ffdff2273dbea55a32eeff93244ac6bf88bdcfa152fdb9419932bcdbf8fedcf",
-        "visualNotes": "정면·측면 확정 스프라이트와 꿀빛 올림머리, 주황 리본, 호박색 눈, 흰 소매, 갈색 금장 조끼와 금색 목걸이를 비교했습니다. 512px 투명 바탕과 128px·72px 대화용 축소에서 기본 표정을 확인했습니다.",
-        "visualCheckedAt": "2026-11-30T06:46:37.246523+00:00"
+        "signature": "77296d215859c182a3b5a6f2f21b42e7932c0d9c52305081d316fd43711ad78e",
+        "visualNotes": "머리의 꿀빛 올림머리와 주황 리본, 호박 눈·금목걸이를 확인했습니다. 금장 조끼 끝과 허리띠까지 보이고 손과 팔을 허리 아래에 자연스럽게 모아 후속 표정의 구도 기준이 됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-11-30T15:15:41.706027+00:00"
       },
       "verifiedFrames": 1,
-      "notes": "512×512 투명 대화용 초상화. 실제 게임 대화창 배치는 미검증입니다."
+      "notes": "허리까지 보이는 512px 투명 재작화 초상화. 실제 게임 대화창 크롭·교체는 미검증입니다.",
+      "review": {
+        "pending": false,
+        "note": "사용자 확정 피드백. #6 신규 그림체 및 허리까지 상반신 구도 유지. 대사 감정에 따라 눈/입만 교체하지 않고 자세, 고개, 어깨, 팔, 손, 시선까지 자연스럽게 변화. 훈계 예시: 양손 허리, 상체 약간 앞으로, 뾰루퉁한 표정으로 주인공에게 잔소리. 첨부 참고 자세는 대화에 있으며 이 이슈에는 이미지 미첨부.\n캐릭터별 성격에 맞는 표현: 불만 팔짱/고개 돌림, 당황 얼굴 가까이 손/시선 회피, 기쁨 손 모음, 자신감 가슴 펴기, 걱정 어깨 내림 등은 예시이며 획일적 포즈 금지. 기존 감정 ID와 대사 emotion 필드 우선 재사용, 필요한 pose/intent 매핑은 AI Studio와 호환 검토 후 추가. 대사 전환 시 해당 초상화 자연스럽게 교체, 누락 시 기본 초상화 fallback, 얼굴/체형/의상/그림체/앵커 일관성 유지. 모든 문장별 신규 이미지나 복잡한 실시간 애니메이션 필수 아님. 감정별 재사용 가능한 원화 우선, 기존 제작 중단 금지, #6과 함께 신규 생산 기준 적용 및 기존 일괄 검수. AI Studio는 실제 대화 UI에서 감정 전환/크롭/깜빡임 검수, 대사 담당은 상황에 맞는 감정 지정. 현재 구현 미검증.",
+        "at": "2026-11-30T14:33:50Z",
+        "source": "github",
+        "url": "https://github.com/skycca12-cpu/Guild-Assets/issues/7"
+      }
     },
     {
       "id": "elena-portrait-02",
@@ -744,17 +751,24 @@
         "metadata": "asset.json"
       },
       "errors": [],
-      "updated": 1796021371577025061,
+      "updated": 1796051747646804588,
       "quality": {
         "filesGenerated": true,
         "fileCheck": "passed",
         "visualCheck": "passed",
-        "signature": "ef1a49da19a5e02de9a7317236e0ccc59a5adce10d98a1958387045b7b9cc9c8",
-        "visualNotes": "안쪽을 향해 내려간 양 눈썹, 낮아진 윗눈꺼풀과 짧게 굳은 입이 분노로 읽힙니다. 원본과 축소본에서 투명 배경과 의상·머리 장식을 확인했습니다.",
-        "visualCheckedAt": "2026-11-30T06:49:31.576710+00:00"
+        "signature": "cd4bcbc902d01bbe7266f79b1e1f731cca11b7bf444a95dd28ad576c9ffd55fe",
+        "visualNotes": "고개와 상체가 상대에게 살짝 앞으로 가고 두 팔꿈치가 벌어지며 양손이 허리를 짚습니다. 손목·허리띠·가슴 장식이 잘리지 않고 길드 직원의 단호한 훈계가 읽힙니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-11-30T15:15:42.200736+00:00"
       },
       "verifiedFrames": 1,
-      "notes": "512×512 투명 대화용 초상화. 실제 게임 대화창 배치는 미검증입니다."
+      "notes": "허리까지 보이는 512px 투명 재작화 초상화. 실제 게임 대화창 크롭·교체는 미검증입니다.",
+      "review": {
+        "pending": false,
+        "note": "사용자 확정 피드백. #6 신규 그림체 및 허리까지 상반신 구도 유지. 대사 감정에 따라 눈/입만 교체하지 않고 자세, 고개, 어깨, 팔, 손, 시선까지 자연스럽게 변화. 훈계 예시: 양손 허리, 상체 약간 앞으로, 뾰루퉁한 표정으로 주인공에게 잔소리. 첨부 참고 자세는 대화에 있으며 이 이슈에는 이미지 미첨부.\n캐릭터별 성격에 맞는 표현: 불만 팔짱/고개 돌림, 당황 얼굴 가까이 손/시선 회피, 기쁨 손 모음, 자신감 가슴 펴기, 걱정 어깨 내림 등은 예시이며 획일적 포즈 금지. 기존 감정 ID와 대사 emotion 필드 우선 재사용, 필요한 pose/intent 매핑은 AI Studio와 호환 검토 후 추가. 대사 전환 시 해당 초상화 자연스럽게 교체, 누락 시 기본 초상화 fallback, 얼굴/체형/의상/그림체/앵커 일관성 유지. 모든 문장별 신규 이미지나 복잡한 실시간 애니메이션 필수 아님. 감정별 재사용 가능한 원화 우선, 기존 제작 중단 금지, #6과 함께 신규 생산 기준 적용 및 기존 일괄 검수. AI Studio는 실제 대화 UI에서 감정 전환/크롭/깜빡임 검수, 대사 담당은 상황에 맞는 감정 지정. 현재 구현 미검증.",
+        "at": "2026-11-30T14:33:50Z",
+        "source": "github",
+        "url": "https://github.com/skycca12-cpu/Guild-Assets/issues/7"
+      }
     },
     {
       "id": "elena-portrait-07",
@@ -2936,16 +2950,32 @@
       ],
       "species": "human",
       "expression": "flustered",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "bram-portrait-04.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796051751892101148,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "74aba4fc591c67daac5d3d7417e4a5049e9ebff287260c5a93f06348354085d9",
+        "visualNotes": "한 손이 머리 뒤로 올라가고 다른 손은 허리에 놓입니다. 손목 연결, 위팔과 전완·넓은 어깨를 기준과 비교했습니다. 비껴간 눈과 어색한 웃음으로 당황이 표현됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-11-30T15:15:43.240218+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "512×512 대화·비서 공용. 실제 게임 UI 연동은 미검증입니다.",
+      "review": {
+        "pending": false,
+        "note": "사용자 확정 피드백. #6 신규 그림체 및 허리까지 상반신 구도 유지. 대사 감정에 따라 눈/입만 교체하지 않고 자세, 고개, 어깨, 팔, 손, 시선까지 자연스럽게 변화. 훈계 예시: 양손 허리, 상체 약간 앞으로, 뾰루퉁한 표정으로 주인공에게 잔소리. 첨부 참고 자세는 대화에 있으며 이 이슈에는 이미지 미첨부.\n캐릭터별 성격에 맞는 표현: 불만 팔짱/고개 돌림, 당황 얼굴 가까이 손/시선 회피, 기쁨 손 모음, 자신감 가슴 펴기, 걱정 어깨 내림 등은 예시이며 획일적 포즈 금지. 기존 감정 ID와 대사 emotion 필드 우선 재사용, 필요한 pose/intent 매핑은 AI Studio와 호환 검토 후 추가. 대사 전환 시 해당 초상화 자연스럽게 교체, 누락 시 기본 초상화 fallback, 얼굴/체형/의상/그림체/앵커 일관성 유지. 모든 문장별 신규 이미지나 복잡한 실시간 애니메이션 필수 아님. 감정별 재사용 가능한 원화 우선, 기존 제작 중단 금지, #6과 함께 신규 생산 기준 적용 및 기존 일괄 검수. AI Studio는 실제 대화 UI에서 감정 전환/크롭/깜빡임 검수, 대사 담당은 상황에 맞는 감정 지정. 현재 구현 미검증.",
+        "at": "2026-11-30T14:33:50Z",
+        "source": "github",
+        "url": "https://github.com/skycca12-cpu/Guild-Assets/issues/7"
+      }
     },
     {
       "id": "bram-portrait-05",
@@ -42355,17 +42385,24 @@
         "metadata": "asset.json"
       },
       "errors": [],
-      "updated": 1796022391306445220,
+      "updated": 1796051749683188680,
       "quality": {
         "filesGenerated": true,
         "fileCheck": "passed",
         "visualCheck": "passed",
-        "signature": "c9390c1effded35c5b95b8abffba1c0218afba3bdb74187126f6412dc6140e1a",
-        "visualNotes": "시선을 아래 옆으로 내리고 볼이 붉으며 입은 차분히 웃습니다. 독립 검수에서 당황의 긴장한 눈썹·입과 구분했습니다. 투명 배경·원본과 표시 크기를 확인했습니다.",
-        "visualCheckedAt": "2026-11-30T07:06:31.306152+00:00"
+        "signature": "e132ffe9cdd47ff7b075a9777a9fd9652be1d7843155af9ada2d13ad28824e30",
+        "visualNotes": "손가락을 허리 앞에 조용히 모으고 팔꿈치는 몸쪽으로 오며 시선과 어깨는 비껴갑니다. 원본의 눈·장신구와 허리선을 유지했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-11-30T15:15:42.703621+00:00"
       },
       "verifiedFrames": 1,
-      "notes": "512×512 투명 대화·비서 공용 초상화. 실제 게임 연결 미검증."
+      "notes": "허리까지 보이는 512px 투명 재작화 초상화. 실제 게임 대화창 크롭·교체는 미검증입니다.",
+      "review": {
+        "pending": false,
+        "note": "사용자 확정 피드백. #6 신규 그림체 및 허리까지 상반신 구도 유지. 대사 감정에 따라 눈/입만 교체하지 않고 자세, 고개, 어깨, 팔, 손, 시선까지 자연스럽게 변화. 훈계 예시: 양손 허리, 상체 약간 앞으로, 뾰루퉁한 표정으로 주인공에게 잔소리. 첨부 참고 자세는 대화에 있으며 이 이슈에는 이미지 미첨부.\n캐릭터별 성격에 맞는 표현: 불만 팔짱/고개 돌림, 당황 얼굴 가까이 손/시선 회피, 기쁨 손 모음, 자신감 가슴 펴기, 걱정 어깨 내림 등은 예시이며 획일적 포즈 금지. 기존 감정 ID와 대사 emotion 필드 우선 재사용, 필요한 pose/intent 매핑은 AI Studio와 호환 검토 후 추가. 대사 전환 시 해당 초상화 자연스럽게 교체, 누락 시 기본 초상화 fallback, 얼굴/체형/의상/그림체/앵커 일관성 유지. 모든 문장별 신규 이미지나 복잡한 실시간 애니메이션 필수 아님. 감정별 재사용 가능한 원화 우선, 기존 제작 중단 금지, #6과 함께 신규 생산 기준 적용 및 기존 일괄 검수. AI Studio는 실제 대화 UI에서 감정 전환/크롭/깜빡임 검수, 대사 담당은 상황에 맞는 감정 지정. 현재 구현 미검증.",
+        "at": "2026-11-30T14:33:50Z",
+        "source": "github",
+        "url": "https://github.com/skycca12-cpu/Guild-Assets/issues/7"
+      }
     },
     {
       "id": "elena-portrait-serious",
@@ -44368,16 +44405,32 @@
       "character": "lilith",
       "expression": "dissatisfied",
       "species": "demon",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "lilith-portrait-dissatisfied.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796051753844768577,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "cf466fd36a11292899c407edb20a193a5b4e1528bc37cb4b50b20ffa8456e960",
+        "visualNotes": "상체와 눈길을 비껴 두고 두 팔을 허리 앞에 포갭니다. 가늘게 뜬 눈·다문 입과 짧은 머리, 검은 각진 뿔과 자주색 띠가 일치합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-11-30T15:15:43.733943+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "512×512 대화·비서 공용. 실제 게임 UI 연동은 미검증입니다.",
+      "review": {
+        "pending": false,
+        "note": "사용자 확정 피드백. #6 신규 그림체 및 허리까지 상반신 구도 유지. 대사 감정에 따라 눈/입만 교체하지 않고 자세, 고개, 어깨, 팔, 손, 시선까지 자연스럽게 변화. 훈계 예시: 양손 허리, 상체 약간 앞으로, 뾰루퉁한 표정으로 주인공에게 잔소리. 첨부 참고 자세는 대화에 있으며 이 이슈에는 이미지 미첨부.\n캐릭터별 성격에 맞는 표현: 불만 팔짱/고개 돌림, 당황 얼굴 가까이 손/시선 회피, 기쁨 손 모음, 자신감 가슴 펴기, 걱정 어깨 내림 등은 예시이며 획일적 포즈 금지. 기존 감정 ID와 대사 emotion 필드 우선 재사용, 필요한 pose/intent 매핑은 AI Studio와 호환 검토 후 추가. 대사 전환 시 해당 초상화 자연스럽게 교체, 누락 시 기본 초상화 fallback, 얼굴/체형/의상/그림체/앵커 일관성 유지. 모든 문장별 신규 이미지나 복잡한 실시간 애니메이션 필수 아님. 감정별 재사용 가능한 원화 우선, 기존 제작 중단 금지, #6과 함께 신규 생산 기준 적용 및 기존 일괄 검수. AI Studio는 실제 대화 UI에서 감정 전환/크롭/깜빡임 검수, 대사 담당은 상황에 맞는 감정 지정. 현재 구현 미검증.",
+        "at": "2026-11-30T14:33:50Z",
+        "source": "github",
+        "url": "https://github.com/skycca12-cpu/Guild-Assets/issues/7"
+      }
     },
     {
       "id": "lilith-portrait-sad",
@@ -60556,14 +60609,14 @@
       "revision": 0
     },
     "초상화": {
-      "done": 58,
+      "done": 60,
       "total": 720,
-      "framesDone": 58,
+      "framesDone": 60,
       "framesTotal": 720,
       "unscoped": 0,
-      "generated": 58,
-      "filePassed": 58,
-      "visualPassed": 58,
+      "generated": 60,
+      "filePassed": 60,
+      "visualPassed": 60,
       "failed": 0,
       "revision": 0
     },
@@ -60737,14 +60790,14 @@
     }
   },
   "totals": {
-    "done": 454,
+    "done": 456,
     "total": 2304,
-    "framesDone": 735,
+    "framesDone": 737,
     "framesTotal": 6375,
     "unscoped": 0,
-    "generated": 454,
-    "filePassed": 454,
-    "visualPassed": 454,
+    "generated": 456,
+    "filePassed": 456,
+    "visualPassed": 456,
     "failed": 0,
     "revision": 0
   },
@@ -60787,7 +60840,6 @@
       "sophia-clean",
       "bram-walk-left",
       "bram-walk-right",
-      "bram-portrait-04",
       "bram-portrait-06",
       "bram-portrait-07",
       "bram-portrait-08",
@@ -62058,7 +62110,6 @@
       "marta-portrait-moved",
       "lilith-portrait-broad-laugh",
       "lilith-portrait-flustered",
-      "lilith-portrait-dissatisfied",
       "lilith-portrait-sad",
       "lilith-portrait-shy",
       "lilith-portrait-serious",
@@ -62604,14 +62655,19 @@
       "ethan-run-right"
     ],
     "next": [
-      "bram-portrait-04",
+      "marta-walk-down",
+      "marta-walk-up",
       "bram-walk-left",
-      "kyle-walk-left",
       "lilith-walk-down",
       "sophia-static-down",
       "sophia-idle-down"
     ],
     "history": [
+      {
+        "at": "2026-11-30T15:16:09.066111+00:00",
+        "title": "엘레나 허리 구도·훈계·부끄러움 재작화 게시",
+        "detail": "예약 실행 신규 5개·10프레임(애니메이션 6, 정지 4). 누적 456/2304개·737/6375프레임. 기존 검수 완료 교체 3개·3프레임. 기존 공개 PNG 경로와 감정 ID를 보존하여 엘레나 기본·훈계·부끄러움을 교체했습니다. 브람의 당황과 리리스 불만은 다른 손·상체 자세로 신규 검수했습니다. 나머지 엘레나 초상화, 브람·벨피나 놀람과 리리스 분노를 재작화 중입니다. 실제 게임 UI는 미검증입니다. 교체 ID elena-portrait-01, elena-portrait-06, elena-portrait-shy."
+      },
       {
         "at": "2026-11-30T15:13:46.611664+00:00",
         "title": "허리 구도 기준 반영과 첫 초상화·걷기 게시",
@@ -64395,6 +64451,16 @@
     },
     "statusHistory": [
       {
+        "at": "2026-11-30T15:16:38.374312+00:00",
+        "title": "당황 · 대기 → 완료",
+        "detail": "사용자 확정 피드백. #6 신규 그림체 및 허리까지 상반신 구도 유지. 대사 감정에 따라 눈/입만 교체하지 않고 자세, 고개, 어깨, 팔, 손, 시선까지 자연스럽게 변화. 훈계 예시: 양손 허리, 상체 약간 앞으로, 뾰루퉁한 표정으로 주인공에게 잔소리. 첨부 참고 자세는 대화에 있으며 이 이슈에는 이미지 미첨부.\n캐릭터별 성격에 맞는 표현: 불만 팔짱/고개 돌림, 당황 얼굴 가까이 손/시선 회피, 기쁨 손 모음, 자신감 가슴 펴기, 걱정 어깨 내림 등은 예시이며 획일적 포즈 금지. 기존 감정 ID와 대사 emotion 필드 우선 재사용, 필요한 pose/intent 매핑은 AI Studio와 호환 검토 후 추가. 대사 전환 시 해당 초상화 자연스럽게 교체, 누락 시 기본 초상화 fallback, 얼굴/체형/의상/그림체/앵커 일관성 유지. 모든 문장별 신규 이미지나 복잡한 실시간 애니메이션 필수 아님. 감정별 재사용 가능한 원화 우선, 기존 제작 중단 금지, #6과 함께 신규 생산 기준 적용 및 기존 일괄 검수. AI Studio는 실제 대화 UI에서 감정 전환/크롭/깜빡임 검수, 대사 담당은 상황에 맞는 감정 지정. 현재 구현 미검증."
+      },
+      {
+        "at": "2026-11-30T15:16:38.374312+00:00",
+        "title": "리리스 · 불만 · 대기 → 완료",
+        "detail": "사용자 확정 피드백. #6 신규 그림체 및 허리까지 상반신 구도 유지. 대사 감정에 따라 눈/입만 교체하지 않고 자세, 고개, 어깨, 팔, 손, 시선까지 자연스럽게 변화. 훈계 예시: 양손 허리, 상체 약간 앞으로, 뾰루퉁한 표정으로 주인공에게 잔소리. 첨부 참고 자세는 대화에 있으며 이 이슈에는 이미지 미첨부.\n캐릭터별 성격에 맞는 표현: 불만 팔짱/고개 돌림, 당황 얼굴 가까이 손/시선 회피, 기쁨 손 모음, 자신감 가슴 펴기, 걱정 어깨 내림 등은 예시이며 획일적 포즈 금지. 기존 감정 ID와 대사 emotion 필드 우선 재사용, 필요한 pose/intent 매핑은 AI Studio와 호환 검토 후 추가. 대사 전환 시 해당 초상화 자연스럽게 교체, 누락 시 기본 초상화 fallback, 얼굴/체형/의상/그림체/앵커 일관성 유지. 모든 문장별 신규 이미지나 복잡한 실시간 애니메이션 필수 아님. 감정별 재사용 가능한 원화 우선, 기존 제작 중단 금지, #6과 함께 신규 생산 기준 적용 및 기존 일괄 검수. AI Studio는 실제 대화 UI에서 감정 전환/크롭/깜빡임 검수, 대사 담당은 상황에 맞는 감정 지정. 현재 구현 미검증."
+      },
+      {
         "at": "2026-11-30T15:14:14.676326+00:00",
         "title": "벨피나 우측 걷기 · 대기 → 완료",
         "detail": "1–3에는 밝은 가까운 다리가 지지하고 가까운 소매가 뒤로, 4–6에는 어두운 먼 다리에 하중이 가며 밝은 가까운 소매가 앞으로 옵니다. 청록 랩의 주름 아래에서 상·하퇴가 교대하고 몸의 높이와 날개가 안정됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
@@ -64533,25 +64599,15 @@
         "at": "2026-11-30T09:26:11.373524+00:00",
         "title": "고민 · 대기 → 완료",
         "detail": "고개와 시선을 아래로 내리고 팔을 감싸며 집중한 고민 자세와 안경·검푸른 머리·남색 재킷을 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-11-30T09:26:11.373524+00:00",
-        "title": "확장 · 폐허 던전 벽 모듈 · 대기 → 완료",
-        "detail": "48px에서 낮은 턱과 닳은 벽돌, 끊긴 윗턱 및 밑의 떨어진 돌을 확인했습니다. 온전한 벽의 동일 바닥 폭과 사암 팔레트를 사용하고 실제 맵 배치는 미검증입니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-11-30T09:26:11.373524+00:00",
-        "title": "리리스 · 고유 대기 턱 괴기 · 대기 → 수정 필요",
-        "detail": "첫 후보 몸이 지나치게 길고 두 번째는 머리와 뿔이 전체 높이 약 62%로, 승인 정지·대기의 약 45%보다 큽니다. 승인 대기 실루엣을 기준으로 턱·허리·무릎·부츠 높이를 맞추어 1–4번을 다시 제작합니다."
       }
     ],
     "schedulerRun": {
-      "at": "2026-11-30T15:13:59.325503+00:00",
+      "at": "2026-11-30T15:16:21.645753+00:00",
       "status": "produced",
-      "detail": "예약 실행 신규 3개·8프레임(애니메이션 6, 정지 2). 누적 454/2304개·735/6375프레임. 기존 검수 완료 교체 0개·0프레임. Issue #6·#7 기준을 작업 규정 및 에셋 연동 데이터에 반영했습니다. 게시된 초상화 56점 중 37점은 새 기준에 부합하고 19점은 재작화 대상으로 구분했습니다. 마르타 훈계·불만 및 벨피나 우측 걷기를 검수했습니다. 엘레나·브람 등의 초상화와 걷기는 순차 제작 중입니다. 신규 ID 및 검수 프레임 animation belpina-walk-right 6 / portrait marta-portrait-angry 1, marta-portrait-dissatisfied 1.",
-      "verifiedAssets": 454,
-      "verifiedFrames": 735
+      "detail": "예약 실행 신규 5개·10프레임(애니메이션 6, 정지 4). 누적 456/2304개·737/6375프레임. 기존 검수 완료 교체 3개·3프레임. 기존 공개 PNG 경로와 감정 ID를 보존하여 엘레나 기본·훈계·부끄러움을 교체했습니다. 브람의 당황과 리리스 불만은 다른 손·상체 자세로 신규 검수했습니다. 나머지 엘레나 초상화, 브람·벨피나 놀람과 리리스 분노를 재작화 중입니다. 실제 게임 UI는 미검증입니다. 교체 ID elena-portrait-01, elena-portrait-06, elena-portrait-shy. 신규 ID 및 검수 프레임 portrait bram-portrait-04 1, marta-portrait-angry 1, marta-portrait-dissatisfied 1, lilith-portrait-dissatisfied 1 / animation belpina-walk-right 6.",
+      "verifiedAssets": 456,
+      "verifiedFrames": 737
     }
   },
-  "generatedAt": "2026-11-30T15:14:14.676326+00:00"
+  "generatedAt": "2026-11-30T15:16:38.374312+00:00"
 }
