@@ -1,13 +1,19 @@
 {
   "next": [
-    "marta-portrait-neutral",
     "lilith-portrait-neutral",
-    "belpina-portrait-01",
-    "bram-portrait-01",
-    "kyle-portrait-01",
-    "elena-portrait-tired"
+    "lilith-static-down",
+    "lilith-portrait-mischievous",
+    "elena-run-left",
+    "elena-run-right",
+    "elena-run-down",
+    "elena-run-up"
   ],
   "history": [
+    {
+      "at": "2026-11-30T08:12:51.328834+00:00",
+      "title": "브람 비율 수정·카일 및 직원 특수 포즈 중간 게시",
+      "detail": "이번 재개에서 신규 정지 에셋 15개·15프레임을 자동·자체·독립 검수했습니다. 브람·카일 기본 초상화와 4방향 정지, 두 사람 및 마르타·에단·벨피나의 개별 포즈를 게시합니다. GitHub #2의 브람은 초안에서 큰 머리와 상완·전완·손 비율을 다시 그렸고, 기존 게시분 교체 0개입니다. 리리스 의상 재설계 및 엘레나 달리기 4방향 제작 중입니다. 누적 352/2284개, 475/6334프레임."
+    },
     {
       "at": "2026-11-30T07:10:02.690690+00:00",
       "title": "마르타·벨피나 및 엘레나 표정 게시",

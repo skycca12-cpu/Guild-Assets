@@ -187,7 +187,8 @@
       "expressions": {
         "neutral": {
           "assetId": "bram-portrait-01",
-          "available": false
+          "available": true,
+          "image": "assets/bram-portrait-01/bram-portrait-01.png"
         },
         "gentle-smile": {
           "assetId": "bram-portrait-02",
@@ -255,7 +256,8 @@
         },
         "show-muscles": {
           "assetId": "bram-portrait-show-muscles",
-          "available": false
+          "available": true,
+          "image": "assets/bram-portrait-show-muscles/bram-portrait-show-muscles.png"
         }
       }
     },
@@ -333,7 +335,8 @@
         },
         "teasing": {
           "assetId": "belpina-portrait-teasing",
-          "available": false
+          "available": true,
+          "image": "assets/belpina-portrait-teasing/belpina-portrait-teasing.png"
         }
       }
     },
@@ -342,7 +345,8 @@
       "expressions": {
         "neutral": {
           "assetId": "kyle-portrait-01",
-          "available": false
+          "available": true,
+          "image": "assets/kyle-portrait-01/kyle-portrait-01.png"
         },
         "gentle-smile": {
           "assetId": "kyle-portrait-02",
@@ -406,7 +410,8 @@
         },
         "adjust-glasses": {
           "assetId": "kyle-portrait-adjust-glasses",
-          "available": false
+          "available": true,
+          "image": "assets/kyle-portrait-adjust-glasses/kyle-portrait-adjust-glasses.png"
         },
         "sweat-after-mistake": {
           "assetId": "kyle-portrait-sweat-after-mistake",
@@ -2998,7 +3003,8 @@
         },
         "ears-down": {
           "assetId": "marta-portrait-ears-down",
-          "available": false
+          "available": true,
+          "image": "assets/marta-portrait-ears-down/marta-portrait-ears-down.png"
         }
       }
     },
@@ -3145,7 +3151,8 @@
         },
         "resignation": {
           "assetId": "ethan-portrait-resignation",
-          "available": false
+          "available": true,
+          "image": "assets/ethan-portrait-resignation/ethan-portrait-resignation.png"
         },
         "absurdity": {
           "assetId": "ethan-portrait-absurdity",

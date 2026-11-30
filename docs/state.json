@@ -2306,16 +2306,32 @@
         96
       ],
       "species": "human",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "bram-static-down.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796026362730530723,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "29d0696f9c88861aad3c459cf69f98d7d94c8be1df12448194ce09bf987b197d",
+        "visualNotes": "정면에서 양 팔이 어깨·상완·전완·손으로 나뉘고 손은 허리띠 아래 허벅지 가까이 옵니다. 넓은 어깨와 두 부츠의 지지가 18px에서 읽힙니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다.",
+        "visualCheckedAt": "2026-11-30T08:12:37.487050+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "96×96 투명 정지 방향 PNG. 게임 drawSize 18px, 실제 위치·이동 미검증.",
+      "review": {
+        "pending": false,
+        "note": "사용자 현황판 검수 피드백. 브람의 팔이 지나치게 짧아 보이며 근육질 체형의 비율 개선 필요. 어깨, 상완, 전완, 손, 몸통과 다리의 비율을 자연스럽게 재설계하고 모든 방향/동작/초상화에서 유지. 근육질이라는 기존 특징은 유지.\n사용자가 리리스로 추정한 우락부락한 여성 캐릭터가 도끼 전사처럼 보인다고 지적. 실제 캐릭터 ID를 먼저 확인하고 리리스가 맞다면 성인 악마 여성으로서 요염하고 도발적이며 자신감 있는 세련된 디자인으로 개선. 과도한 근육질 전사 실루엣과 전사풍 복장을 지양하고 개성 있는 악마풍 개인 복장, 뿔, 표정, 몸짓으로 표현. 벨피나(서큐버스)는 우아하고 능청스러운 매력으로 차별화. 기존 승인된 다른 캐릭터는 불필요하게 변경하지 말 것.\n수정 전후 정지/동작 프레임과 초상화 일관성을 실제 검수하고 현황판에 반영. 정확한 파일 경로와 프레임은 제작 기록에서 확인할 것. 사용자 피드백은 실제 파일 직접 검증 전 상태이며, 캐릭터 ID가 다르면 확인 후 대상 정정. 전체 신규 제작은 중단하지 말고 병행.",
+        "at": "2026-11-30T07:39:22Z",
+        "source": "github",
+        "url": "https://github.com/skycca12-cpu/Guild-Assets/issues/2"
+      }
     },
     {
       "id": "bram-idle-down",
@@ -2384,16 +2400,32 @@
         96
       ],
       "species": "human",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "bram-static-left.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796026363464848449,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "0a0a2fcaed6e01b7435a656e1f032dece5d8928e590e414c17e330413dc9e493",
+        "visualNotes": "좌측에서 두꺼운 상완과 전완 뒤에 손목이 보이며 팔 끝이 허리띠보다 아래에 옵니다. 왼쪽 시선·발의 지지와 스카프 색을 확인했습니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다.",
+        "visualCheckedAt": "2026-11-30T08:12:37.582222+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "96×96 투명 정지 방향 PNG. 게임 drawSize 18px, 실제 위치·이동 미검증.",
+      "review": {
+        "pending": false,
+        "note": "사용자 현황판 검수 피드백. 브람의 팔이 지나치게 짧아 보이며 근육질 체형의 비율 개선 필요. 어깨, 상완, 전완, 손, 몸통과 다리의 비율을 자연스럽게 재설계하고 모든 방향/동작/초상화에서 유지. 근육질이라는 기존 특징은 유지.\n사용자가 리리스로 추정한 우락부락한 여성 캐릭터가 도끼 전사처럼 보인다고 지적. 실제 캐릭터 ID를 먼저 확인하고 리리스가 맞다면 성인 악마 여성으로서 요염하고 도발적이며 자신감 있는 세련된 디자인으로 개선. 과도한 근육질 전사 실루엣과 전사풍 복장을 지양하고 개성 있는 악마풍 개인 복장, 뿔, 표정, 몸짓으로 표현. 벨피나(서큐버스)는 우아하고 능청스러운 매력으로 차별화. 기존 승인된 다른 캐릭터는 불필요하게 변경하지 말 것.\n수정 전후 정지/동작 프레임과 초상화 일관성을 실제 검수하고 현황판에 반영. 정확한 파일 경로와 프레임은 제작 기록에서 확인할 것. 사용자 피드백은 실제 파일 직접 검증 전 상태이며, 캐릭터 ID가 다르면 확인 후 대상 정정. 전체 신규 제작은 중단하지 말고 병행.",
+        "at": "2026-11-30T07:39:22Z",
+        "source": "github",
+        "url": "https://github.com/skycca12-cpu/Guild-Assets/issues/2"
+      }
     },
     {
       "id": "bram-idle-left",
@@ -2462,16 +2494,32 @@
         96
       ],
       "species": "human",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "bram-static-up.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796026364237831233,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "c9815c6130663db163f102ccfc8705c66fe746ebdb1328b137172ea787aa72b3",
+        "visualNotes": "후면 팔이 허리띠 아래까지 내려오며 양쪽 어깨·상완·전완 외곽과 다리·부츠가 구분됩니다. 얼굴은 노출되지 않습니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다.",
+        "visualCheckedAt": "2026-11-30T08:12:37.682939+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "96×96 투명 정지 방향 PNG. 게임 drawSize 18px, 실제 위치·이동 미검증.",
+      "review": {
+        "pending": false,
+        "note": "사용자 현황판 검수 피드백. 브람의 팔이 지나치게 짧아 보이며 근육질 체형의 비율 개선 필요. 어깨, 상완, 전완, 손, 몸통과 다리의 비율을 자연스럽게 재설계하고 모든 방향/동작/초상화에서 유지. 근육질이라는 기존 특징은 유지.\n사용자가 리리스로 추정한 우락부락한 여성 캐릭터가 도끼 전사처럼 보인다고 지적. 실제 캐릭터 ID를 먼저 확인하고 리리스가 맞다면 성인 악마 여성으로서 요염하고 도발적이며 자신감 있는 세련된 디자인으로 개선. 과도한 근육질 전사 실루엣과 전사풍 복장을 지양하고 개성 있는 악마풍 개인 복장, 뿔, 표정, 몸짓으로 표현. 벨피나(서큐버스)는 우아하고 능청스러운 매력으로 차별화. 기존 승인된 다른 캐릭터는 불필요하게 변경하지 말 것.\n수정 전후 정지/동작 프레임과 초상화 일관성을 실제 검수하고 현황판에 반영. 정확한 파일 경로와 프레임은 제작 기록에서 확인할 것. 사용자 피드백은 실제 파일 직접 검증 전 상태이며, 캐릭터 ID가 다르면 확인 후 대상 정정. 전체 신규 제작은 중단하지 말고 병행.",
+        "at": "2026-11-30T07:39:22Z",
+        "source": "github",
+        "url": "https://github.com/skycca12-cpu/Guild-Assets/issues/2"
+      }
     },
     {
       "id": "bram-idle-up",
@@ -2540,16 +2588,32 @@
         96
       ],
       "species": "human",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "bram-static-right.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796026364992897968,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "bbc2104ca33c62bb578d3754398e941c6ccc764e27f92678abf1d0508b1359cb",
+        "visualNotes": "우측 시선, 허리띠 아래 손, 상완·전완의 연결과 부츠 지지를 확인했습니다. 넓은 어깨와 스카프·벨트가 정면과 일치합니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다.",
+        "visualCheckedAt": "2026-11-30T08:12:37.793632+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "96×96 투명 정지 방향 PNG. 게임 drawSize 18px, 실제 위치·이동 미검증.",
+      "review": {
+        "pending": false,
+        "note": "사용자 현황판 검수 피드백. 브람의 팔이 지나치게 짧아 보이며 근육질 체형의 비율 개선 필요. 어깨, 상완, 전완, 손, 몸통과 다리의 비율을 자연스럽게 재설계하고 모든 방향/동작/초상화에서 유지. 근육질이라는 기존 특징은 유지.\n사용자가 리리스로 추정한 우락부락한 여성 캐릭터가 도끼 전사처럼 보인다고 지적. 실제 캐릭터 ID를 먼저 확인하고 리리스가 맞다면 성인 악마 여성으로서 요염하고 도발적이며 자신감 있는 세련된 디자인으로 개선. 과도한 근육질 전사 실루엣과 전사풍 복장을 지양하고 개성 있는 악마풍 개인 복장, 뿔, 표정, 몸짓으로 표현. 벨피나(서큐버스)는 우아하고 능청스러운 매력으로 차별화. 기존 승인된 다른 캐릭터는 불필요하게 변경하지 말 것.\n수정 전후 정지/동작 프레임과 초상화 일관성을 실제 검수하고 현황판에 반영. 정확한 파일 경로와 프레임은 제작 기록에서 확인할 것. 사용자 피드백은 실제 파일 직접 검증 전 상태이며, 캐릭터 ID가 다르면 확인 후 대상 정정. 전체 신규 제작은 중단하지 말고 병행.",
+        "at": "2026-11-30T07:39:22Z",
+        "source": "github",
+        "url": "https://github.com/skycca12-cpu/Guild-Assets/issues/2"
+      }
     },
     {
       "id": "bram-idle-right",
@@ -2617,16 +2681,32 @@
       ],
       "species": "human",
       "expression": "neutral",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "bram-portrait-01.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796026360810818696,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "1d0e5326352d7e1a4df3d0bfd27b17d03ff02e7b781ec3dc3462d405e79df016",
+        "visualNotes": "넓은 어깨와 두꺼운 팔에 어깨·상완·전완이 이어지고, 밤색 수염·노란 스카프·가죽 작업복이 방향 스프라이트와 일치합니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다.",
+        "visualCheckedAt": "2026-11-30T08:12:36.978252+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "512×512 투명 대화·비서 공용 초상화. 실제 게임 연결 미검증.",
+      "review": {
+        "pending": false,
+        "note": "사용자 현황판 검수 피드백. 브람의 팔이 지나치게 짧아 보이며 근육질 체형의 비율 개선 필요. 어깨, 상완, 전완, 손, 몸통과 다리의 비율을 자연스럽게 재설계하고 모든 방향/동작/초상화에서 유지. 근육질이라는 기존 특징은 유지.\n사용자가 리리스로 추정한 우락부락한 여성 캐릭터가 도끼 전사처럼 보인다고 지적. 실제 캐릭터 ID를 먼저 확인하고 리리스가 맞다면 성인 악마 여성으로서 요염하고 도발적이며 자신감 있는 세련된 디자인으로 개선. 과도한 근육질 전사 실루엣과 전사풍 복장을 지양하고 개성 있는 악마풍 개인 복장, 뿔, 표정, 몸짓으로 표현. 벨피나(서큐버스)는 우아하고 능청스러운 매력으로 차별화. 기존 승인된 다른 캐릭터는 불필요하게 변경하지 말 것.\n수정 전후 정지/동작 프레임과 초상화 일관성을 실제 검수하고 현황판에 반영. 정확한 파일 경로와 프레임은 제작 기록에서 확인할 것. 사용자 피드백은 실제 파일 직접 검증 전 상태이며, 캐릭터 ID가 다르면 확인 후 대상 정정. 전체 신규 제작은 중단하지 말고 병행.",
+        "at": "2026-11-30T07:39:22Z",
+        "source": "github",
+        "url": "https://github.com/skycca12-cpu/Guild-Assets/issues/2"
+      }
     },
     {
       "id": "bram-portrait-02",
@@ -4025,16 +4105,25 @@
         96
       ],
       "species": "human",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "kyle-static-down.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796026358425729886,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "9bd229986efa3157b3b558c3d4e84d12a822fc96ee9ca660f0ca7d1b5cad77d0",
+        "visualNotes": "정면의 안경과 높은 남색 깃, 금색 트림, 청록 핀, 발의 지지를 원본과 18px에서 확인했습니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다.",
+        "visualCheckedAt": "2026-11-30T08:12:38.425429+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "96×96 투명 정지 방향 PNG. 게임 drawSize 18px, 실제 위치·이동 미검증."
     },
     {
       "id": "kyle-idle-down",
@@ -4103,16 +4192,25 @@
         96
       ],
       "species": "human",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "kyle-static-left.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796026358529084798,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "4d835887ccae138110f2e427c23efad1b413e5661e9ca6cf325d44c753411743",
+        "visualNotes": "좌향 시선에 안경 렌즈·다리가 한쪽에서 보이며 남색 깃과 머리 실루엣을 확인했습니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다.",
+        "visualCheckedAt": "2026-11-30T08:12:38.528745+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "96×96 투명 정지 방향 PNG. 게임 drawSize 18px, 실제 위치·이동 미검증."
     },
     {
       "id": "kyle-idle-left",
@@ -4181,16 +4279,25 @@
         96
       ],
       "species": "human",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "kyle-static-up.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796026358621840256,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "87fb6822e616e7f21a3699fa34ddecceb4d719fb0c9106787ae75dca8d75af11",
+        "visualNotes": "후면 머리와 재킷 깃·절개선이 일관되고 얼굴 부위가 보이지 않습니다. 부츠 둘의 지지를 확인했습니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다.",
+        "visualCheckedAt": "2026-11-30T08:12:38.621627+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "96×96 투명 정지 방향 PNG. 게임 drawSize 18px, 실제 위치·이동 미검증."
     },
     {
       "id": "kyle-idle-up",
@@ -4259,16 +4366,25 @@
         96
       ],
       "species": "human",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "kyle-static-right.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796026358735489514,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "874d0f0d447a4ba571f6faa70b8861d706ab241ae379c26d7c5390c349134d3c",
+        "visualNotes": "우향 시선과 안경 렌즈·다리, 남색 높은 깃, 부츠의 지지를 확인했습니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다.",
+        "visualCheckedAt": "2026-11-30T08:12:38.735146+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "96×96 투명 정지 방향 PNG. 게임 drawSize 18px, 실제 위치·이동 미검증."
     },
     {
       "id": "kyle-idle-right",
@@ -4336,16 +4452,25 @@
       ],
       "species": "human",
       "expression": "neutral",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "kyle-portrait-01.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796026358029773726,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "b1b83c66c790de21f2c5b0dbb4c5345c821b348b4fc32305c4a02fef58ac0d5b",
+        "visualNotes": "정돈된 청흑색 가르마, 얇은 둥근 안경, 높은 남색 깃, 금속 트림과 청록 핀이 4방향 기준과 일치합니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다.",
+        "visualCheckedAt": "2026-11-30T08:12:38.029317+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "512×512 투명 대화·비서 공용 초상화. 실제 게임 연결 미검증."
     },
     {
       "id": "kyle-portrait-02",
@@ -42318,16 +42443,25 @@
       "character": "belpina",
       "expression": "teasing",
       "species": "succubus",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "belpina-portrait-teasing.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796026359648228757,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "26be767e52cd12c09e8949810d8fa6f88e8f054047b4777f5ea38e2df57caa32",
+        "visualNotes": "고개와 시선을 비틀고 손바닥을 내미는 능청스러운 포즈를 확인했습니다. 와인색 머리·상아색 굽은 뿔·보랏빛 날개·초승달 장식이 일치합니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다.",
+        "visualCheckedAt": "2026-11-30T08:12:39.647929+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "512×512 투명 대화·비서 공용 초상화. 실제 게임 연결 미검증."
     },
     {
       "id": "bram-portrait-dissatisfied",
@@ -42543,16 +42677,32 @@
       "character": "bram",
       "expression": "show-muscles",
       "species": "human",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "bram-portrait-show-muscles.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796026361863518486,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "544a4b3f34243d019a19edfb94abb475a010c90641613456189bd72e1d8227ad",
+        "visualNotes": "굽힌 팔의 상완·전완과 손목 경계, 반대편 어깨 지지 및 표정 변화를 확인했습니다. 스카프·수염·가죽 작업복이 기본과 일치합니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다.",
+        "visualCheckedAt": "2026-11-30T08:12:37.372355+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "512×512 투명 대화·비서 공용 초상화. 실제 게임 연결 미검증.",
+      "review": {
+        "pending": false,
+        "note": "사용자 현황판 검수 피드백. 브람의 팔이 지나치게 짧아 보이며 근육질 체형의 비율 개선 필요. 어깨, 상완, 전완, 손, 몸통과 다리의 비율을 자연스럽게 재설계하고 모든 방향/동작/초상화에서 유지. 근육질이라는 기존 특징은 유지.\n사용자가 리리스로 추정한 우락부락한 여성 캐릭터가 도끼 전사처럼 보인다고 지적. 실제 캐릭터 ID를 먼저 확인하고 리리스가 맞다면 성인 악마 여성으로서 요염하고 도발적이며 자신감 있는 세련된 디자인으로 개선. 과도한 근육질 전사 실루엣과 전사풍 복장을 지양하고 개성 있는 악마풍 개인 복장, 뿔, 표정, 몸짓으로 표현. 벨피나(서큐버스)는 우아하고 능청스러운 매력으로 차별화. 기존 승인된 다른 캐릭터는 불필요하게 변경하지 말 것.\n수정 전후 정지/동작 프레임과 초상화 일관성을 실제 검수하고 현황판에 반영. 정확한 파일 경로와 프레임은 제작 기록에서 확인할 것. 사용자 피드백은 실제 파일 직접 검증 전 상태이며, 캐릭터 ID가 다르면 확인 후 대상 정정. 전체 신규 제작은 중단하지 말고 병행.",
+        "at": "2026-11-30T07:39:22Z",
+        "source": "github",
+        "url": "https://github.com/skycca12-cpu/Guild-Assets/issues/2"
+      }
     },
     {
       "id": "kyle-portrait-dissatisfied",
@@ -42743,16 +42893,25 @@
       "character": "kyle",
       "expression": "adjust-glasses",
       "species": "human",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "kyle-portrait-adjust-glasses.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796026358290605579,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "f501c84b1f0bff90545c7e485bd7b038a134c43fc29810b86a9b82046ffa8571",
+        "visualNotes": "손가락이 안경테를 향하며 놀라지 않은 집중 시선이 읽힙니다. 안경 모양, 가르마·청록 핀·남색 재킷이 기본과 일치합니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다.",
+        "visualCheckedAt": "2026-11-30T08:12:38.290316+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "512×512 투명 대화·비서 공용 초상화. 실제 게임 연결 미검증."
     },
     {
       "id": "kyle-portrait-sweat-after-mistake",
@@ -43377,16 +43536,25 @@
       "character": "marta",
       "expression": "ears-down",
       "species": "fox-person",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "marta-portrait-ears-down.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796026359103787411,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "f26d7d47b2175b919fd014a9ffe06db92d3806cc8dcf23bab9611ecba898a521",
+        "visualNotes": "양쪽 여우 귀의 각도가 내려가고 표정이 달라집니다. 크림 귀털·끝 솜털, 녹색 눈, 주근깨, 한쪽 땋은 머리와 잎 장식이 기본과 일치합니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다.",
+        "visualCheckedAt": "2026-11-30T08:12:39.103408+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "512×512 투명 대화·비서 공용 초상화. 실제 게임 연결 미검증."
     },
     {
       "id": "lilith-portrait-neutral",
@@ -43402,7 +43570,7 @@
       "character": "lilith",
       "expression": "neutral",
       "species": "demon",
-      "status": "waiting",
+      "status": "revision",
       "files": {},
       "errors": [],
       "updated": 0,
@@ -43411,7 +43579,14 @@
         "fileCheck": "waiting",
         "visualCheck": "waiting"
       },
-      "verifiedFrames": 0
+      "verifiedFrames": 0,
+      "review": {
+        "pending": true,
+        "note": "사용자 현황판 검수 피드백. 브람의 팔이 지나치게 짧아 보이며 근육질 체형의 비율 개선 필요. 어깨, 상완, 전완, 손, 몸통과 다리의 비율을 자연스럽게 재설계하고 모든 방향/동작/초상화에서 유지. 근육질이라는 기존 특징은 유지.\n사용자가 리리스로 추정한 우락부락한 여성 캐릭터가 도끼 전사처럼 보인다고 지적. 실제 캐릭터 ID를 먼저 확인하고 리리스가 맞다면 성인 악마 여성으로서 요염하고 도발적이며 자신감 있는 세련된 디자인으로 개선. 과도한 근육질 전사 실루엣과 전사풍 복장을 지양하고 개성 있는 악마풍 개인 복장, 뿔, 표정, 몸짓으로 표현. 벨피나(서큐버스)는 우아하고 능청스러운 매력으로 차별화. 기존 승인된 다른 캐릭터는 불필요하게 변경하지 말 것.\n수정 전후 정지/동작 프레임과 초상화 일관성을 실제 검수하고 현황판에 반영. 정확한 파일 경로와 프레임은 제작 기록에서 확인할 것. 사용자 피드백은 실제 파일 직접 검증 전 상태이며, 캐릭터 ID가 다르면 확인 후 대상 정정. 전체 신규 제작은 중단하지 말고 병행.",
+        "at": "2026-11-30T07:39:22Z",
+        "source": "github",
+        "url": "https://github.com/skycca12-cpu/Guild-Assets/issues/2"
+      }
     },
     {
       "id": "lilith-portrait-gentle-smile",
@@ -43777,7 +43952,7 @@
       "character": "lilith",
       "expression": "mischievous",
       "species": "demon",
-      "status": "waiting",
+      "status": "revision",
       "files": {},
       "errors": [],
       "updated": 0,
@@ -43786,7 +43961,14 @@
         "fileCheck": "waiting",
         "visualCheck": "waiting"
       },
-      "verifiedFrames": 0
+      "verifiedFrames": 0,
+      "review": {
+        "pending": true,
+        "note": "사용자 현황판 검수 피드백. 브람의 팔이 지나치게 짧아 보이며 근육질 체형의 비율 개선 필요. 어깨, 상완, 전완, 손, 몸통과 다리의 비율을 자연스럽게 재설계하고 모든 방향/동작/초상화에서 유지. 근육질이라는 기존 특징은 유지.\n사용자가 리리스로 추정한 우락부락한 여성 캐릭터가 도끼 전사처럼 보인다고 지적. 실제 캐릭터 ID를 먼저 확인하고 리리스가 맞다면 성인 악마 여성으로서 요염하고 도발적이며 자신감 있는 세련된 디자인으로 개선. 과도한 근육질 전사 실루엣과 전사풍 복장을 지양하고 개성 있는 악마풍 개인 복장, 뿔, 표정, 몸짓으로 표현. 벨피나(서큐버스)는 우아하고 능청스러운 매력으로 차별화. 기존 승인된 다른 캐릭터는 불필요하게 변경하지 말 것.\n수정 전후 정지/동작 프레임과 초상화 일관성을 실제 검수하고 현황판에 반영. 정확한 파일 경로와 프레임은 제작 기록에서 확인할 것. 사용자 피드백은 실제 파일 직접 검증 전 상태이며, 캐릭터 ID가 다르면 확인 후 대상 정정. 전체 신규 제작은 중단하지 말고 병행.",
+        "at": "2026-11-30T07:39:22Z",
+        "source": "github",
+        "url": "https://github.com/skycca12-cpu/Guild-Assets/issues/2"
+      }
     },
     {
       "id": "lilith-portrait-demon-poise",
@@ -44236,16 +44418,25 @@
       "character": "ethan",
       "expression": "resignation",
       "species": "human",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "ethan-portrait-resignation.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796026359350742148,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "60447d46d57e7b0fcdfcdfbedfeea83e6ed079e504e99aa84bd44a5043e9e9be",
+        "visualNotes": "고개를 기울이고 시선을 비끼며 팔짱을 낀 체념 자세를 확인했습니다. 갈색 머리와 실용적인 패치 작업복을 유지합니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다.",
+        "visualCheckedAt": "2026-11-30T08:12:39.350380+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "512×512 투명 대화·비서 공용 초상화. 실제 게임 연결 미검증."
     },
     {
       "id": "ethan-portrait-absurdity",
@@ -55724,7 +55915,7 @@
       "direction": "down",
       "action": "static",
       "species": "demon",
-      "status": "waiting",
+      "status": "revision",
       "files": {},
       "errors": [],
       "updated": 0,
@@ -55733,7 +55924,14 @@
         "fileCheck": "waiting",
         "visualCheck": "waiting"
       },
-      "verifiedFrames": 0
+      "verifiedFrames": 0,
+      "review": {
+        "pending": true,
+        "note": "사용자 현황판 검수 피드백. 브람의 팔이 지나치게 짧아 보이며 근육질 체형의 비율 개선 필요. 어깨, 상완, 전완, 손, 몸통과 다리의 비율을 자연스럽게 재설계하고 모든 방향/동작/초상화에서 유지. 근육질이라는 기존 특징은 유지.\n사용자가 리리스로 추정한 우락부락한 여성 캐릭터가 도끼 전사처럼 보인다고 지적. 실제 캐릭터 ID를 먼저 확인하고 리리스가 맞다면 성인 악마 여성으로서 요염하고 도발적이며 자신감 있는 세련된 디자인으로 개선. 과도한 근육질 전사 실루엣과 전사풍 복장을 지양하고 개성 있는 악마풍 개인 복장, 뿔, 표정, 몸짓으로 표현. 벨피나(서큐버스)는 우아하고 능청스러운 매력으로 차별화. 기존 승인된 다른 캐릭터는 불필요하게 변경하지 말 것.\n수정 전후 정지/동작 프레임과 초상화 일관성을 실제 검수하고 현황판에 반영. 정확한 파일 경로와 프레임은 제작 기록에서 확인할 것. 사용자 피드백은 실제 파일 직접 검증 전 상태이며, 캐릭터 ID가 다르면 확인 후 대상 정정. 전체 신규 제작은 중단하지 말고 병행.",
+        "at": "2026-11-30T07:39:22Z",
+        "source": "github",
+        "url": "https://github.com/skycca12-cpu/Guild-Assets/issues/2"
+      }
     },
     {
       "id": "lilith-idle-down",
@@ -55802,7 +56000,7 @@
       "direction": "left",
       "action": "static",
       "species": "demon",
-      "status": "waiting",
+      "status": "revision",
       "files": {},
       "errors": [],
       "updated": 0,
@@ -55811,7 +56009,14 @@
         "fileCheck": "waiting",
         "visualCheck": "waiting"
       },
-      "verifiedFrames": 0
+      "verifiedFrames": 0,
+      "review": {
+        "pending": true,
+        "note": "사용자 현황판 검수 피드백. 브람의 팔이 지나치게 짧아 보이며 근육질 체형의 비율 개선 필요. 어깨, 상완, 전완, 손, 몸통과 다리의 비율을 자연스럽게 재설계하고 모든 방향/동작/초상화에서 유지. 근육질이라는 기존 특징은 유지.\n사용자가 리리스로 추정한 우락부락한 여성 캐릭터가 도끼 전사처럼 보인다고 지적. 실제 캐릭터 ID를 먼저 확인하고 리리스가 맞다면 성인 악마 여성으로서 요염하고 도발적이며 자신감 있는 세련된 디자인으로 개선. 과도한 근육질 전사 실루엣과 전사풍 복장을 지양하고 개성 있는 악마풍 개인 복장, 뿔, 표정, 몸짓으로 표현. 벨피나(서큐버스)는 우아하고 능청스러운 매력으로 차별화. 기존 승인된 다른 캐릭터는 불필요하게 변경하지 말 것.\n수정 전후 정지/동작 프레임과 초상화 일관성을 실제 검수하고 현황판에 반영. 정확한 파일 경로와 프레임은 제작 기록에서 확인할 것. 사용자 피드백은 실제 파일 직접 검증 전 상태이며, 캐릭터 ID가 다르면 확인 후 대상 정정. 전체 신규 제작은 중단하지 말고 병행.",
+        "at": "2026-11-30T07:39:22Z",
+        "source": "github",
+        "url": "https://github.com/skycca12-cpu/Guild-Assets/issues/2"
+      }
     },
     {
       "id": "lilith-idle-left",
@@ -55880,7 +56085,7 @@
       "direction": "up",
       "action": "static",
       "species": "demon",
-      "status": "waiting",
+      "status": "revision",
       "files": {},
       "errors": [],
       "updated": 0,
@@ -55889,7 +56094,14 @@
         "fileCheck": "waiting",
         "visualCheck": "waiting"
       },
-      "verifiedFrames": 0
+      "verifiedFrames": 0,
+      "review": {
+        "pending": true,
+        "note": "사용자 현황판 검수 피드백. 브람의 팔이 지나치게 짧아 보이며 근육질 체형의 비율 개선 필요. 어깨, 상완, 전완, 손, 몸통과 다리의 비율을 자연스럽게 재설계하고 모든 방향/동작/초상화에서 유지. 근육질이라는 기존 특징은 유지.\n사용자가 리리스로 추정한 우락부락한 여성 캐릭터가 도끼 전사처럼 보인다고 지적. 실제 캐릭터 ID를 먼저 확인하고 리리스가 맞다면 성인 악마 여성으로서 요염하고 도발적이며 자신감 있는 세련된 디자인으로 개선. 과도한 근육질 전사 실루엣과 전사풍 복장을 지양하고 개성 있는 악마풍 개인 복장, 뿔, 표정, 몸짓으로 표현. 벨피나(서큐버스)는 우아하고 능청스러운 매력으로 차별화. 기존 승인된 다른 캐릭터는 불필요하게 변경하지 말 것.\n수정 전후 정지/동작 프레임과 초상화 일관성을 실제 검수하고 현황판에 반영. 정확한 파일 경로와 프레임은 제작 기록에서 확인할 것. 사용자 피드백은 실제 파일 직접 검증 전 상태이며, 캐릭터 ID가 다르면 확인 후 대상 정정. 전체 신규 제작은 중단하지 말고 병행.",
+        "at": "2026-11-30T07:39:22Z",
+        "source": "github",
+        "url": "https://github.com/skycca12-cpu/Guild-Assets/issues/2"
+      }
     },
     {
       "id": "lilith-idle-up",
@@ -55958,7 +56170,7 @@
       "direction": "right",
       "action": "static",
       "species": "demon",
-      "status": "waiting",
+      "status": "revision",
       "files": {},
       "errors": [],
       "updated": 0,
@@ -55967,7 +56179,14 @@
         "fileCheck": "waiting",
         "visualCheck": "waiting"
       },
-      "verifiedFrames": 0
+      "verifiedFrames": 0,
+      "review": {
+        "pending": true,
+        "note": "사용자 현황판 검수 피드백. 브람의 팔이 지나치게 짧아 보이며 근육질 체형의 비율 개선 필요. 어깨, 상완, 전완, 손, 몸통과 다리의 비율을 자연스럽게 재설계하고 모든 방향/동작/초상화에서 유지. 근육질이라는 기존 특징은 유지.\n사용자가 리리스로 추정한 우락부락한 여성 캐릭터가 도끼 전사처럼 보인다고 지적. 실제 캐릭터 ID를 먼저 확인하고 리리스가 맞다면 성인 악마 여성으로서 요염하고 도발적이며 자신감 있는 세련된 디자인으로 개선. 과도한 근육질 전사 실루엣과 전사풍 복장을 지양하고 개성 있는 악마풍 개인 복장, 뿔, 표정, 몸짓으로 표현. 벨피나(서큐버스)는 우아하고 능청스러운 매력으로 차별화. 기존 승인된 다른 캐릭터는 불필요하게 변경하지 말 것.\n수정 전후 정지/동작 프레임과 초상화 일관성을 실제 검수하고 현황판에 반영. 정확한 파일 경로와 프레임은 제작 기록에서 확인할 것. 사용자 피드백은 실제 파일 직접 검증 전 상태이며, 캐릭터 ID가 다르면 확인 후 대상 정정. 전체 신규 제작은 중단하지 말고 병행.",
+        "at": "2026-11-30T07:39:22Z",
+        "source": "github",
+        "url": "https://github.com/skycca12-cpu/Guild-Assets/issues/2"
+      }
     },
     {
       "id": "lilith-idle-right",
@@ -58193,16 +58412,16 @@
   ],
   "categories": {
     "주요 등장인물": {
-      "done": 16,
+      "done": 24,
       "total": 36,
-      "framesDone": 16,
+      "framesDone": 24,
       "framesTotal": 36,
       "unscoped": 0,
-      "generated": 16,
-      "filePassed": 16,
-      "visualPassed": 16,
+      "generated": 24,
+      "filePassed": 24,
+      "visualPassed": 24,
       "failed": 0,
-      "revision": 0
+      "revision": 4
     },
     "공통 생활 애니메이션": {
       "done": 20,
@@ -58217,16 +58436,16 @@
       "revision": 0
     },
     "초상화": {
-      "done": 19,
+      "done": 26,
       "total": 720,
-      "framesDone": 19,
+      "framesDone": 26,
       "framesTotal": 720,
       "unscoped": 0,
-      "generated": 19,
-      "filePassed": 19,
-      "visualPassed": 19,
+      "generated": 26,
+      "filePassed": 26,
+      "visualPassed": 26,
       "failed": 0,
-      "revision": 0
+      "revision": 2
     },
     "역할별 전용 애니메이션": {
       "done": 7,
@@ -58374,20 +58593,27 @@
     }
   },
   "totals": {
-    "done": 337,
+    "done": 352,
     "total": 2284,
-    "framesDone": 460,
+    "framesDone": 475,
     "framesTotal": 6334,
     "unscoped": 0,
-    "generated": 337,
-    "filePassed": 337,
-    "visualPassed": 337,
+    "generated": 352,
+    "filePassed": 352,
+    "visualPassed": 352,
     "failed": 0,
-    "revision": 0
+    "revision": 6
   },
   "briefing": {
     "active": [],
-    "revisions": [],
+    "revisions": [
+      "lilith-portrait-neutral",
+      "lilith-portrait-mischievous",
+      "lilith-static-down",
+      "lilith-static-left",
+      "lilith-static-up",
+      "lilith-static-right"
+    ],
     "remaining": [
       "sophia-static-down",
       "sophia-idle-down",
@@ -58422,19 +58648,14 @@
       "sophia-deliver",
       "sophia-talk",
       "sophia-clean",
-      "bram-static-down",
       "bram-idle-down",
       "bram-walk-down",
-      "bram-static-left",
       "bram-idle-left",
       "bram-walk-left",
-      "bram-static-up",
       "bram-idle-up",
       "bram-walk-up",
-      "bram-static-right",
       "bram-idle-right",
       "bram-walk-right",
-      "bram-portrait-01",
       "bram-portrait-02",
       "bram-portrait-03",
       "bram-portrait-04",
@@ -58483,19 +58704,14 @@
       "belpina-deliver",
       "belpina-talk",
       "belpina-clean",
-      "kyle-static-down",
       "kyle-idle-down",
       "kyle-walk-down",
-      "kyle-static-left",
       "kyle-idle-left",
       "kyle-walk-left",
-      "kyle-static-up",
       "kyle-idle-up",
       "kyle-walk-up",
-      "kyle-static-right",
       "kyle-idle-right",
       "kyle-walk-right",
-      "kyle-portrait-01",
       "kyle-portrait-02",
       "kyle-portrait-03",
       "kyle-portrait-04",
@@ -59702,7 +59918,6 @@
       "belpina-portrait-confident",
       "belpina-portrait-moved",
       "belpina-portrait-relaxed-smile",
-      "belpina-portrait-teasing",
       "bram-portrait-dissatisfied",
       "bram-portrait-shy",
       "bram-portrait-serious",
@@ -59711,7 +59926,6 @@
       "bram-portrait-confident",
       "bram-portrait-moved",
       "bram-portrait-hearty-laugh",
-      "bram-portrait-show-muscles",
       "kyle-portrait-dissatisfied",
       "kyle-portrait-shy",
       "kyle-portrait-serious",
@@ -59719,7 +59933,6 @@
       "kyle-portrait-bewildered",
       "kyle-portrait-confident",
       "kyle-portrait-moved",
-      "kyle-portrait-adjust-glasses",
       "kyle-portrait-sweat-after-mistake",
       "player-portrait-dissatisfied",
       "player-portrait-shy",
@@ -59743,8 +59956,6 @@
       "marta-portrait-confident",
       "marta-portrait-moved",
       "marta-portrait-ears-up",
-      "marta-portrait-ears-down",
-      "lilith-portrait-neutral",
       "lilith-portrait-gentle-smile",
       "lilith-portrait-broad-laugh",
       "lilith-portrait-surprise",
@@ -59759,7 +59970,6 @@
       "lilith-portrait-bewildered",
       "lilith-portrait-confident",
       "lilith-portrait-moved",
-      "lilith-portrait-mischievous",
       "lilith-portrait-demon-poise",
       "ethan-portrait-gentle-smile",
       "ethan-portrait-broad-laugh",
@@ -59776,7 +59986,6 @@
       "ethan-portrait-confident",
       "ethan-portrait-moved",
       "ethan-portrait-sigh",
-      "ethan-portrait-resignation",
       "ethan-portrait-absurdity",
       "ethan-portrait-deadpan",
       "secretary-01-portrait-dissatisfied",
@@ -60247,16 +60456,12 @@
       "marta-deliver",
       "marta-talk",
       "marta-clean",
-      "lilith-static-down",
       "lilith-idle-down",
       "lilith-walk-down",
-      "lilith-static-left",
       "lilith-idle-left",
       "lilith-walk-left",
-      "lilith-static-up",
       "lilith-idle-up",
       "lilith-walk-up",
-      "lilith-static-right",
       "lilith-idle-right",
       "lilith-walk-right",
       "lilith-sit",
@@ -60339,13 +60544,18 @@
     ],
     "next": [
       "lilith-portrait-neutral",
-      "bram-portrait-01",
-      "kyle-portrait-01",
-      "sophia-static-down",
-      "sophia-idle-down",
-      "sophia-walk-down"
+      "lilith-portrait-mischievous",
+      "lilith-static-down",
+      "lilith-static-left",
+      "lilith-static-up",
+      "lilith-static-right"
     ],
     "history": [
+      {
+        "at": "2026-11-30T08:12:51.328834+00:00",
+        "title": "브람 비율 수정·카일 및 직원 특수 포즈 중간 게시",
+        "detail": "이번 재개에서 신규 정지 에셋 15개·15프레임을 자동·자체·독립 검수했습니다. 브람·카일 기본 초상화와 4방향 정지, 두 사람 및 마르타·에단·벨피나의 개별 포즈를 게시합니다. GitHub #2의 브람은 초안에서 큰 머리와 상완·전완·손 비율을 다시 그렸고, 기존 게시분 교체 0개입니다. 리리스 의상 재설계 및 엘레나 달리기 4방향 제작 중입니다. 누적 352/2284개, 475/6334프레임."
+      },
       {
         "at": "2026-11-30T07:10:02.690690+00:00",
         "title": "마르타·벨피나 및 엘레나 표정 게시",
@@ -60634,12 +60844,7 @@
       "bram": {
         "directions": {
           "static": {
-            "missing": [
-              "down",
-              "left",
-              "up",
-              "right"
-            ],
+            "missing": [],
             "pending": []
           },
           "idle": {
@@ -60711,12 +60916,7 @@
       "kyle": {
         "directions": {
           "static": {
-            "missing": [
-              "down",
-              "left",
-              "up",
-              "right"
-            ],
+            "missing": [],
             "pending": []
           },
           "idle": {
@@ -62085,6 +62285,111 @@
     },
     "statusHistory": [
       {
+        "at": "2026-11-30T08:13:05.717517+00:00",
+        "title": "브람 정면 정지 · 대기 → 완료",
+        "detail": "사용자 현황판 검수 피드백. 브람의 팔이 지나치게 짧아 보이며 근육질 체형의 비율 개선 필요. 어깨, 상완, 전완, 손, 몸통과 다리의 비율을 자연스럽게 재설계하고 모든 방향/동작/초상화에서 유지. 근육질이라는 기존 특징은 유지.\n사용자가 리리스로 추정한 우락부락한 여성 캐릭터가 도끼 전사처럼 보인다고 지적. 실제 캐릭터 ID를 먼저 확인하고 리리스가 맞다면 성인 악마 여성으로서 요염하고 도발적이며 자신감 있는 세련된 디자인으로 개선. 과도한 근육질 전사 실루엣과 전사풍 복장을 지양하고 개성 있는 악마풍 개인 복장, 뿔, 표정, 몸짓으로 표현. 벨피나(서큐버스)는 우아하고 능청스러운 매력으로 차별화. 기존 승인된 다른 캐릭터는 불필요하게 변경하지 말 것.\n수정 전후 정지/동작 프레임과 초상화 일관성을 실제 검수하고 현황판에 반영. 정확한 파일 경로와 프레임은 제작 기록에서 확인할 것. 사용자 피드백은 실제 파일 직접 검증 전 상태이며, 캐릭터 ID가 다르면 확인 후 대상 정정. 전체 신규 제작은 중단하지 말고 병행."
+      },
+      {
+        "at": "2026-11-30T08:13:05.717517+00:00",
+        "title": "브람 좌측 정지 · 대기 → 완료",
+        "detail": "사용자 현황판 검수 피드백. 브람의 팔이 지나치게 짧아 보이며 근육질 체형의 비율 개선 필요. 어깨, 상완, 전완, 손, 몸통과 다리의 비율을 자연스럽게 재설계하고 모든 방향/동작/초상화에서 유지. 근육질이라는 기존 특징은 유지.\n사용자가 리리스로 추정한 우락부락한 여성 캐릭터가 도끼 전사처럼 보인다고 지적. 실제 캐릭터 ID를 먼저 확인하고 리리스가 맞다면 성인 악마 여성으로서 요염하고 도발적이며 자신감 있는 세련된 디자인으로 개선. 과도한 근육질 전사 실루엣과 전사풍 복장을 지양하고 개성 있는 악마풍 개인 복장, 뿔, 표정, 몸짓으로 표현. 벨피나(서큐버스)는 우아하고 능청스러운 매력으로 차별화. 기존 승인된 다른 캐릭터는 불필요하게 변경하지 말 것.\n수정 전후 정지/동작 프레임과 초상화 일관성을 실제 검수하고 현황판에 반영. 정확한 파일 경로와 프레임은 제작 기록에서 확인할 것. 사용자 피드백은 실제 파일 직접 검증 전 상태이며, 캐릭터 ID가 다르면 확인 후 대상 정정. 전체 신규 제작은 중단하지 말고 병행."
+      },
+      {
+        "at": "2026-11-30T08:13:05.717517+00:00",
+        "title": "브람 후면 정지 · 대기 → 완료",
+        "detail": "사용자 현황판 검수 피드백. 브람의 팔이 지나치게 짧아 보이며 근육질 체형의 비율 개선 필요. 어깨, 상완, 전완, 손, 몸통과 다리의 비율을 자연스럽게 재설계하고 모든 방향/동작/초상화에서 유지. 근육질이라는 기존 특징은 유지.\n사용자가 리리스로 추정한 우락부락한 여성 캐릭터가 도끼 전사처럼 보인다고 지적. 실제 캐릭터 ID를 먼저 확인하고 리리스가 맞다면 성인 악마 여성으로서 요염하고 도발적이며 자신감 있는 세련된 디자인으로 개선. 과도한 근육질 전사 실루엣과 전사풍 복장을 지양하고 개성 있는 악마풍 개인 복장, 뿔, 표정, 몸짓으로 표현. 벨피나(서큐버스)는 우아하고 능청스러운 매력으로 차별화. 기존 승인된 다른 캐릭터는 불필요하게 변경하지 말 것.\n수정 전후 정지/동작 프레임과 초상화 일관성을 실제 검수하고 현황판에 반영. 정확한 파일 경로와 프레임은 제작 기록에서 확인할 것. 사용자 피드백은 실제 파일 직접 검증 전 상태이며, 캐릭터 ID가 다르면 확인 후 대상 정정. 전체 신규 제작은 중단하지 말고 병행."
+      },
+      {
+        "at": "2026-11-30T08:13:05.717517+00:00",
+        "title": "브람 우측 정지 · 대기 → 완료",
+        "detail": "사용자 현황판 검수 피드백. 브람의 팔이 지나치게 짧아 보이며 근육질 체형의 비율 개선 필요. 어깨, 상완, 전완, 손, 몸통과 다리의 비율을 자연스럽게 재설계하고 모든 방향/동작/초상화에서 유지. 근육질이라는 기존 특징은 유지.\n사용자가 리리스로 추정한 우락부락한 여성 캐릭터가 도끼 전사처럼 보인다고 지적. 실제 캐릭터 ID를 먼저 확인하고 리리스가 맞다면 성인 악마 여성으로서 요염하고 도발적이며 자신감 있는 세련된 디자인으로 개선. 과도한 근육질 전사 실루엣과 전사풍 복장을 지양하고 개성 있는 악마풍 개인 복장, 뿔, 표정, 몸짓으로 표현. 벨피나(서큐버스)는 우아하고 능청스러운 매력으로 차별화. 기존 승인된 다른 캐릭터는 불필요하게 변경하지 말 것.\n수정 전후 정지/동작 프레임과 초상화 일관성을 실제 검수하고 현황판에 반영. 정확한 파일 경로와 프레임은 제작 기록에서 확인할 것. 사용자 피드백은 실제 파일 직접 검증 전 상태이며, 캐릭터 ID가 다르면 확인 후 대상 정정. 전체 신규 제작은 중단하지 말고 병행."
+      },
+      {
+        "at": "2026-11-30T08:13:05.717517+00:00",
+        "title": "기본 · 대기 → 완료",
+        "detail": "사용자 현황판 검수 피드백. 브람의 팔이 지나치게 짧아 보이며 근육질 체형의 비율 개선 필요. 어깨, 상완, 전완, 손, 몸통과 다리의 비율을 자연스럽게 재설계하고 모든 방향/동작/초상화에서 유지. 근육질이라는 기존 특징은 유지.\n사용자가 리리스로 추정한 우락부락한 여성 캐릭터가 도끼 전사처럼 보인다고 지적. 실제 캐릭터 ID를 먼저 확인하고 리리스가 맞다면 성인 악마 여성으로서 요염하고 도발적이며 자신감 있는 세련된 디자인으로 개선. 과도한 근육질 전사 실루엣과 전사풍 복장을 지양하고 개성 있는 악마풍 개인 복장, 뿔, 표정, 몸짓으로 표현. 벨피나(서큐버스)는 우아하고 능청스러운 매력으로 차별화. 기존 승인된 다른 캐릭터는 불필요하게 변경하지 말 것.\n수정 전후 정지/동작 프레임과 초상화 일관성을 실제 검수하고 현황판에 반영. 정확한 파일 경로와 프레임은 제작 기록에서 확인할 것. 사용자 피드백은 실제 파일 직접 검증 전 상태이며, 캐릭터 ID가 다르면 확인 후 대상 정정. 전체 신규 제작은 중단하지 말고 병행."
+      },
+      {
+        "at": "2026-11-30T08:13:05.717517+00:00",
+        "title": "카일 정면 정지 · 대기 → 완료",
+        "detail": "정면의 안경과 높은 남색 깃, 금색 트림, 청록 핀, 발의 지지를 원본과 18px에서 확인했습니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다."
+      },
+      {
+        "at": "2026-11-30T08:13:05.717517+00:00",
+        "title": "카일 좌측 정지 · 대기 → 완료",
+        "detail": "좌향 시선에 안경 렌즈·다리가 한쪽에서 보이며 남색 깃과 머리 실루엣을 확인했습니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다."
+      },
+      {
+        "at": "2026-11-30T08:13:05.717517+00:00",
+        "title": "카일 후면 정지 · 대기 → 완료",
+        "detail": "후면 머리와 재킷 깃·절개선이 일관되고 얼굴 부위가 보이지 않습니다. 부츠 둘의 지지를 확인했습니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다."
+      },
+      {
+        "at": "2026-11-30T08:13:05.717517+00:00",
+        "title": "카일 우측 정지 · 대기 → 완료",
+        "detail": "우향 시선과 안경 렌즈·다리, 남색 높은 깃, 부츠의 지지를 확인했습니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다."
+      },
+      {
+        "at": "2026-11-30T08:13:05.717517+00:00",
+        "title": "기본 · 대기 → 완료",
+        "detail": "정돈된 청흑색 가르마, 얇은 둥근 안경, 높은 남색 깃, 금속 트림과 청록 핀이 4방향 기준과 일치합니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다."
+      },
+      {
+        "at": "2026-11-30T08:13:05.717517+00:00",
+        "title": "벨피나 · 능청스러운 표정 · 대기 → 완료",
+        "detail": "고개와 시선을 비틀고 손바닥을 내미는 능청스러운 포즈를 확인했습니다. 와인색 머리·상아색 굽은 뿔·보랏빛 날개·초승달 장식이 일치합니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다."
+      },
+      {
+        "at": "2026-11-30T08:13:05.717517+00:00",
+        "title": "브람 · 팔 근육 자랑 · 대기 → 완료",
+        "detail": "사용자 현황판 검수 피드백. 브람의 팔이 지나치게 짧아 보이며 근육질 체형의 비율 개선 필요. 어깨, 상완, 전완, 손, 몸통과 다리의 비율을 자연스럽게 재설계하고 모든 방향/동작/초상화에서 유지. 근육질이라는 기존 특징은 유지.\n사용자가 리리스로 추정한 우락부락한 여성 캐릭터가 도끼 전사처럼 보인다고 지적. 실제 캐릭터 ID를 먼저 확인하고 리리스가 맞다면 성인 악마 여성으로서 요염하고 도발적이며 자신감 있는 세련된 디자인으로 개선. 과도한 근육질 전사 실루엣과 전사풍 복장을 지양하고 개성 있는 악마풍 개인 복장, 뿔, 표정, 몸짓으로 표현. 벨피나(서큐버스)는 우아하고 능청스러운 매력으로 차별화. 기존 승인된 다른 캐릭터는 불필요하게 변경하지 말 것.\n수정 전후 정지/동작 프레임과 초상화 일관성을 실제 검수하고 현황판에 반영. 정확한 파일 경로와 프레임은 제작 기록에서 확인할 것. 사용자 피드백은 실제 파일 직접 검증 전 상태이며, 캐릭터 ID가 다르면 확인 후 대상 정정. 전체 신규 제작은 중단하지 말고 병행."
+      },
+      {
+        "at": "2026-11-30T08:13:05.717517+00:00",
+        "title": "카일 · 안경 고쳐 쓰기 · 대기 → 완료",
+        "detail": "손가락이 안경테를 향하며 놀라지 않은 집중 시선이 읽힙니다. 안경 모양, 가르마·청록 핀·남색 재킷이 기본과 일치합니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다."
+      },
+      {
+        "at": "2026-11-30T08:13:05.717517+00:00",
+        "title": "마르타 · 축 늘어진 귀 · 대기 → 완료",
+        "detail": "양쪽 여우 귀의 각도가 내려가고 표정이 달라집니다. 크림 귀털·끝 솜털, 녹색 눈, 주근깨, 한쪽 땋은 머리와 잎 장식이 기본과 일치합니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다."
+      },
+      {
+        "at": "2026-11-30T08:13:05.717517+00:00",
+        "title": "리리스 · 기본 · 대기 → 수정 필요",
+        "detail": "사용자 현황판 검수 피드백. 브람의 팔이 지나치게 짧아 보이며 근육질 체형의 비율 개선 필요. 어깨, 상완, 전완, 손, 몸통과 다리의 비율을 자연스럽게 재설계하고 모든 방향/동작/초상화에서 유지. 근육질이라는 기존 특징은 유지.\n사용자가 리리스로 추정한 우락부락한 여성 캐릭터가 도끼 전사처럼 보인다고 지적. 실제 캐릭터 ID를 먼저 확인하고 리리스가 맞다면 성인 악마 여성으로서 요염하고 도발적이며 자신감 있는 세련된 디자인으로 개선. 과도한 근육질 전사 실루엣과 전사풍 복장을 지양하고 개성 있는 악마풍 개인 복장, 뿔, 표정, 몸짓으로 표현. 벨피나(서큐버스)는 우아하고 능청스러운 매력으로 차별화. 기존 승인된 다른 캐릭터는 불필요하게 변경하지 말 것.\n수정 전후 정지/동작 프레임과 초상화 일관성을 실제 검수하고 현황판에 반영. 정확한 파일 경로와 프레임은 제작 기록에서 확인할 것. 사용자 피드백은 실제 파일 직접 검증 전 상태이며, 캐릭터 ID가 다르면 확인 후 대상 정정. 전체 신규 제작은 중단하지 말고 병행."
+      },
+      {
+        "at": "2026-11-30T08:13:05.717517+00:00",
+        "title": "리리스 · 장난스러운 표정 · 대기 → 수정 필요",
+        "detail": "사용자 현황판 검수 피드백. 브람의 팔이 지나치게 짧아 보이며 근육질 체형의 비율 개선 필요. 어깨, 상완, 전완, 손, 몸통과 다리의 비율을 자연스럽게 재설계하고 모든 방향/동작/초상화에서 유지. 근육질이라는 기존 특징은 유지.\n사용자가 리리스로 추정한 우락부락한 여성 캐릭터가 도끼 전사처럼 보인다고 지적. 실제 캐릭터 ID를 먼저 확인하고 리리스가 맞다면 성인 악마 여성으로서 요염하고 도발적이며 자신감 있는 세련된 디자인으로 개선. 과도한 근육질 전사 실루엣과 전사풍 복장을 지양하고 개성 있는 악마풍 개인 복장, 뿔, 표정, 몸짓으로 표현. 벨피나(서큐버스)는 우아하고 능청스러운 매력으로 차별화. 기존 승인된 다른 캐릭터는 불필요하게 변경하지 말 것.\n수정 전후 정지/동작 프레임과 초상화 일관성을 실제 검수하고 현황판에 반영. 정확한 파일 경로와 프레임은 제작 기록에서 확인할 것. 사용자 피드백은 실제 파일 직접 검증 전 상태이며, 캐릭터 ID가 다르면 확인 후 대상 정정. 전체 신규 제작은 중단하지 말고 병행."
+      },
+      {
+        "at": "2026-11-30T08:13:05.717517+00:00",
+        "title": "에단 · 체념 · 대기 → 완료",
+        "detail": "고개를 기울이고 시선을 비끼며 팔짱을 낀 체념 자세를 확인했습니다. 갈색 머리와 실용적인 패치 작업복을 유지합니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다."
+      },
+      {
+        "at": "2026-11-30T08:13:05.717517+00:00",
+        "title": "리리스 정면 정지 · 대기 → 수정 필요",
+        "detail": "사용자 현황판 검수 피드백. 브람의 팔이 지나치게 짧아 보이며 근육질 체형의 비율 개선 필요. 어깨, 상완, 전완, 손, 몸통과 다리의 비율을 자연스럽게 재설계하고 모든 방향/동작/초상화에서 유지. 근육질이라는 기존 특징은 유지.\n사용자가 리리스로 추정한 우락부락한 여성 캐릭터가 도끼 전사처럼 보인다고 지적. 실제 캐릭터 ID를 먼저 확인하고 리리스가 맞다면 성인 악마 여성으로서 요염하고 도발적이며 자신감 있는 세련된 디자인으로 개선. 과도한 근육질 전사 실루엣과 전사풍 복장을 지양하고 개성 있는 악마풍 개인 복장, 뿔, 표정, 몸짓으로 표현. 벨피나(서큐버스)는 우아하고 능청스러운 매력으로 차별화. 기존 승인된 다른 캐릭터는 불필요하게 변경하지 말 것.\n수정 전후 정지/동작 프레임과 초상화 일관성을 실제 검수하고 현황판에 반영. 정확한 파일 경로와 프레임은 제작 기록에서 확인할 것. 사용자 피드백은 실제 파일 직접 검증 전 상태이며, 캐릭터 ID가 다르면 확인 후 대상 정정. 전체 신규 제작은 중단하지 말고 병행."
+      },
+      {
+        "at": "2026-11-30T08:13:05.717517+00:00",
+        "title": "리리스 좌측 정지 · 대기 → 수정 필요",
+        "detail": "사용자 현황판 검수 피드백. 브람의 팔이 지나치게 짧아 보이며 근육질 체형의 비율 개선 필요. 어깨, 상완, 전완, 손, 몸통과 다리의 비율을 자연스럽게 재설계하고 모든 방향/동작/초상화에서 유지. 근육질이라는 기존 특징은 유지.\n사용자가 리리스로 추정한 우락부락한 여성 캐릭터가 도끼 전사처럼 보인다고 지적. 실제 캐릭터 ID를 먼저 확인하고 리리스가 맞다면 성인 악마 여성으로서 요염하고 도발적이며 자신감 있는 세련된 디자인으로 개선. 과도한 근육질 전사 실루엣과 전사풍 복장을 지양하고 개성 있는 악마풍 개인 복장, 뿔, 표정, 몸짓으로 표현. 벨피나(서큐버스)는 우아하고 능청스러운 매력으로 차별화. 기존 승인된 다른 캐릭터는 불필요하게 변경하지 말 것.\n수정 전후 정지/동작 프레임과 초상화 일관성을 실제 검수하고 현황판에 반영. 정확한 파일 경로와 프레임은 제작 기록에서 확인할 것. 사용자 피드백은 실제 파일 직접 검증 전 상태이며, 캐릭터 ID가 다르면 확인 후 대상 정정. 전체 신규 제작은 중단하지 말고 병행."
+      },
+      {
+        "at": "2026-11-30T08:13:05.717517+00:00",
+        "title": "리리스 후면 정지 · 대기 → 수정 필요",
+        "detail": "사용자 현황판 검수 피드백. 브람의 팔이 지나치게 짧아 보이며 근육질 체형의 비율 개선 필요. 어깨, 상완, 전완, 손, 몸통과 다리의 비율을 자연스럽게 재설계하고 모든 방향/동작/초상화에서 유지. 근육질이라는 기존 특징은 유지.\n사용자가 리리스로 추정한 우락부락한 여성 캐릭터가 도끼 전사처럼 보인다고 지적. 실제 캐릭터 ID를 먼저 확인하고 리리스가 맞다면 성인 악마 여성으로서 요염하고 도발적이며 자신감 있는 세련된 디자인으로 개선. 과도한 근육질 전사 실루엣과 전사풍 복장을 지양하고 개성 있는 악마풍 개인 복장, 뿔, 표정, 몸짓으로 표현. 벨피나(서큐버스)는 우아하고 능청스러운 매력으로 차별화. 기존 승인된 다른 캐릭터는 불필요하게 변경하지 말 것.\n수정 전후 정지/동작 프레임과 초상화 일관성을 실제 검수하고 현황판에 반영. 정확한 파일 경로와 프레임은 제작 기록에서 확인할 것. 사용자 피드백은 실제 파일 직접 검증 전 상태이며, 캐릭터 ID가 다르면 확인 후 대상 정정. 전체 신규 제작은 중단하지 말고 병행."
+      },
+      {
+        "at": "2026-11-30T08:13:05.717517+00:00",
+        "title": "리리스 우측 정지 · 대기 → 수정 필요",
+        "detail": "사용자 현황판 검수 피드백. 브람의 팔이 지나치게 짧아 보이며 근육질 체형의 비율 개선 필요. 어깨, 상완, 전완, 손, 몸통과 다리의 비율을 자연스럽게 재설계하고 모든 방향/동작/초상화에서 유지. 근육질이라는 기존 특징은 유지.\n사용자가 리리스로 추정한 우락부락한 여성 캐릭터가 도끼 전사처럼 보인다고 지적. 실제 캐릭터 ID를 먼저 확인하고 리리스가 맞다면 성인 악마 여성으로서 요염하고 도발적이며 자신감 있는 세련된 디자인으로 개선. 과도한 근육질 전사 실루엣과 전사풍 복장을 지양하고 개성 있는 악마풍 개인 복장, 뿔, 표정, 몸짓으로 표현. 벨피나(서큐버스)는 우아하고 능청스러운 매력으로 차별화. 기존 승인된 다른 캐릭터는 불필요하게 변경하지 말 것.\n수정 전후 정지/동작 프레임과 초상화 일관성을 실제 검수하고 현황판에 반영. 정확한 파일 경로와 프레임은 제작 기록에서 확인할 것. 사용자 피드백은 실제 파일 직접 검증 전 상태이며, 캐릭터 ID가 다르면 확인 후 대상 정정. 전체 신규 제작은 중단하지 말고 병행."
+      },
+      {
         "at": "2026-11-30T07:10:13.464281+00:00",
         "title": "벨피나 정면 정지 · 대기 → 완료",
         "detail": "앞쪽의 작은 상아색 뿔 두 개와 자주색 날개, 라일락 소매와 청록 의상이 보입니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다."
@@ -62128,120 +62433,15 @@
         "at": "2026-11-30T07:10:13.464281+00:00",
         "title": "마르타 정면 정지 · 대기 → 완료",
         "detail": "여우 귀와 밝은 꼬리 끝, 크림 목도리, 사선 가방 끈과 이끼색 옷이 확인됩니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다."
-      },
-      {
-        "at": "2026-11-30T07:10:13.464281+00:00",
-        "title": "마르타 좌측 정지 · 대기 → 완료",
-        "detail": "왼쪽 얼굴 반대편에서 엉덩이로 이어진 꼬리와 여우 귀가 보이며 크림 소매·부츠를 비교했습니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다."
-      },
-      {
-        "at": "2026-11-30T07:10:13.464281+00:00",
-        "title": "마르타 후면 정지 · 대기 → 완료",
-        "detail": "두 개의 여우 귀와 등 뒤 중앙의 꼬리, 후면 가방 끈, 소매가 보이고 얼굴은 가려집니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다."
-      },
-      {
-        "at": "2026-11-30T07:10:13.464281+00:00",
-        "title": "마르타 우측 정지 · 대기 → 완료",
-        "detail": "오른쪽을 향한 얼굴 뒤에 밝은 끝의 꼬리가 이어집니다. 여우 귀와 조끼·부츠가 반대 측면과 일치합니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다."
-      },
-      {
-        "at": "2026-11-30T07:06:49.635264+00:00",
-        "title": "엘레나 · 불만 · 대기 → 완료",
-        "detail": "눈꺼풀이 내려가고 한쪽 눈썹과 입이 비대칭입니다. 독립 검수에서 기존 분노의 강한 눈썹과 구분했습니다. 투명 배경·원본과 표시 크기를 확인했습니다."
-      },
-      {
-        "at": "2026-11-30T07:06:49.635264+00:00",
-        "title": "엘레나 · 부끄러움 · 대기 → 완료",
-        "detail": "시선을 아래 옆으로 내리고 볼이 붉으며 입은 차분히 웃습니다. 독립 검수에서 당황의 긴장한 눈썹·입과 구분했습니다. 투명 배경·원본과 표시 크기를 확인했습니다."
-      },
-      {
-        "at": "2026-11-30T07:06:49.635264+00:00",
-        "title": "엘레나 · 진지함 · 대기 → 완료",
-        "detail": "정면 응시, 수평에 가까운 눈썹과 다문 입을 확인했습니다. 독립 검수에서 기본 미소와 분노 사이의 차분한 집중으로 판정했습니다. 투명 배경·원본과 표시 크기를 확인했습니다."
-      },
-      {
-        "at": "2026-11-30T07:06:49.635264+00:00",
-        "title": "엘레나 · 어이없음 · 대기 → 완료",
-        "detail": "한쪽 눈썹이 올라가고 옆을 보며 입이 살짝 벌어집니다. 독립 검수에서 놀람·당황과 구분했습니다. 투명 배경·원본과 표시 크기를 확인했습니다."
-      },
-      {
-        "at": "2026-11-30T07:06:49.635264+00:00",
-        "title": "엘레나 · 감동 · 대기 → 완료",
-        "detail": "촉촉한 눈, 안쪽이 올라간 눈썹과 부드러운 미소를 확인했습니다. 독립 검수에서 기존 슬픔과 구분했습니다. 투명 배경·원본과 표시 크기를 확인했습니다."
-      },
-      {
-        "at": "2026-11-30T07:06:49.635264+00:00",
-        "title": "에단 · 기본 · 대기 → 완료",
-        "detail": "평균 체형, 짧은 갈색 머리, 회색 눈을 확인했습니다. 독립 검수에서 오트색 소매·적갈색 어깨 망토·짙은 녹회색 앞치마가 4방향 SD와 일치했습니다. 투명 배경·원본과 표시 크기를 확인했습니다."
-      },
-      {
-        "at": "2026-11-30T07:06:49.635264+00:00",
-        "title": "에단 정면 정지 · 대기 → 완료",
-        "detail": "평범한 어깨 폭에서 두루마기·철핀·앞치마 주머니가 보입니다. 독립 검수에서 18px 정면과 발 기준을 확인했습니다. 투명 배경·원본과 표시 크기를 확인했습니다."
-      },
-      {
-        "at": "2026-11-30T07:06:49.635264+00:00",
-        "title": "에단 좌측 정지 · 대기 → 완료",
-        "detail": "왼쪽 옆얼굴과 짧은 망토, 말아 올린 소매 및 부츠를 확인했습니다. 독립 검수에서 반대 옆면과 외형 일관성을 확인했습니다. 투명 배경·원본과 표시 크기를 확인했습니다."
-      },
-      {
-        "at": "2026-11-30T07:06:49.635264+00:00",
-        "title": "에단 후면 정지 · 대기 → 완료",
-        "detail": "눈이 보이지 않는 후면에서 짧은 머리·어깨 망토·허리 앞치마 끈이 이어집니다. 독립 검수에서 18px 후면과 발 기준을 확인했습니다. 투명 배경·원본과 표시 크기를 확인했습니다."
-      },
-      {
-        "at": "2026-11-30T07:06:49.635264+00:00",
-        "title": "에단 우측 정지 · 대기 → 완료",
-        "detail": "오른쪽을 향한 옆얼굴과 앞치마·어깨 망토·소매가 초상화와 맞습니다. 독립 검수에서 18px 우측과 발 기준을 확인했습니다. 투명 배경·원본과 표시 크기를 확인했습니다."
-      },
-      {
-        "at": "2026-11-30T06:52:46.624410+00:00",
-        "title": "기쁨 · 대기 → 완료",
-        "detail": "양쪽 호박색 눈을 뜬 채 입꼬리가 가볍게 올라갑니다. 기본 표정과는 입·볼, 양 눈을 감은 웃음과는 눈과 입에서 구분됩니다. 원본과 축소에서 복장·머리 및 투명 여백을 비교했습니다."
-      },
-      {
-        "at": "2026-11-30T06:52:46.624410+00:00",
-        "title": "놀람 · 대기 → 완료",
-        "detail": "크게 뜬 눈, 위로 올라간 눈썹과 작은 원형 입이 놀람으로 읽힙니다. 기본 및 다른 여덟 표정과 대조해 외형·복장의 일관성, 투명 여백과 축소 가독성을 확인했습니다."
-      },
-      {
-        "at": "2026-11-30T06:52:46.624410+00:00",
-        "title": "당황 · 대기 → 완료",
-        "detail": "양 볼의 홍조와 아래로 흐르는 시선, 난처한 눈썹과 작은 미소가 보입니다. 512px 투명 이미지와 축소본을 보고 꿀빛 머리, 리본, 금장 조끼가 기본 초상화와 같은 디자인인지 확인했습니다."
-      },
-      {
-        "at": "2026-11-30T06:52:46.624410+00:00",
-        "title": "고민 · 대기 → 완료",
-        "detail": "시선이 위쪽으로 향하고 눈썹 높이와 다문 입이 고민 표정을 만듭니다. 기본 초상화와 같은 머리·눈·복장 및 투명 여백을 원본과 작은 미리보기에서 대조했습니다."
-      },
-      {
-        "at": "2026-11-30T06:52:46.624410+00:00",
-        "title": "분노 · 대기 → 완료",
-        "detail": "안쪽을 향해 내려간 양 눈썹, 낮아진 윗눈꺼풀과 짧게 굳은 입이 분노로 읽힙니다. 원본과 축소본에서 투명 배경과 의상·머리 장식을 확인했습니다."
-      },
-      {
-        "at": "2026-11-30T06:52:46.624410+00:00",
-        "title": "웃음 · 대기 → 완료",
-        "detail": "두 눈을 감고 입을 분명하게 벌려 웃습니다. 두 눈을 뜨고 다문 입으로 미소 짓는 기쁨과 실제 결과를 대조했습니다. 원본·축소에서 올림머리와 의상 색상, 리본과 투명 여백을 확인했습니다."
-      },
-      {
-        "at": "2026-11-30T06:52:46.624410+00:00",
-        "title": "슬픔 · 대기 → 완료",
-        "detail": "안쪽 눈썹이 올라가고 시선과 입꼬리가 아래로 향해 슬픔으로 읽힙니다. 난처한 미소·홍조가 있는 당황과 구분하고, 동일한 복장과 투명 여백을 원본과 대화창 크기에서 확인했습니다."
-      },
-      {
-        "at": "2026-11-30T06:52:46.624410+00:00",
-        "title": "윙크 · 대기 → 완료",
-        "detail": "화면 왼쪽 눈만 감고 다른 눈은 호박색으로 떠 있으며 작은 미소가 보입니다. 투명 원본과 72px 축소에서 양 눈을 감은 웃음과 구분됩니다."
       }
     ],
     "schedulerRun": {
-      "at": "2026-11-30T07:10:06.775452+00:00",
+      "at": "2026-11-30T08:12:57.044523+00:00",
       "status": "produced",
-      "detail": "이번 작업에서 신규 22개·22프레임을 검수했습니다. 에단·마르타·벨피나의 기준 초상화와 4방향 정지, 엘레나의 남은 공통 표정 7개가 완료되었습니다. 리리스·브람·카일과 특수 포즈는 제작·검수 중입니다.",
-      "verifiedAssets": 337,
-      "verifiedFrames": 460
+      "detail": "자동 및 독립 시각 검수를 통과한 정지 에셋 15개·15프레임. 브람·카일 기본 10개와 직원 특수 5개. 애니메이션 신규 프레임 0개. #2 브람 초안 재작화 및 검수 서명 연결. 기존 게시분 교체 없음. 리리스 재설계와 달리기 4방향 이어서 제작 중.",
+      "verifiedAssets": 352,
+      "verifiedFrames": 475
     }
   },
-  "generatedAt": "2026-11-30T07:10:13.464281+00:00"
+  "generatedAt": "2026-11-30T08:13:05.717517+00:00"
 }
