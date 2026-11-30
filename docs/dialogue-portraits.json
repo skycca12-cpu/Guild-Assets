@@ -3168,11 +3168,13 @@
         },
         "absurdity": {
           "assetId": "ethan-portrait-absurdity",
-          "available": false
+          "available": true,
+          "image": "assets/ethan-portrait-absurdity/ethan-portrait-absurdity.png"
         },
         "deadpan": {
           "assetId": "ethan-portrait-deadpan",
-          "available": false
+          "available": true,
+          "image": "assets/ethan-portrait-deadpan/ethan-portrait-deadpan.png"
         }
       }
     }

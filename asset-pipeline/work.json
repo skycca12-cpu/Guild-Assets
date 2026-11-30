@@ -1,15 +1,18 @@
 {
   "next": [
-    "marta-idle-up",
-    "marta-idle-left",
-    "marta-idle-right",
-    "ethan-idle-up",
-    "ethan-idle-left",
-    "ethan-idle-right",
     "ethan-walk-down",
-    "ethan-walk-up"
+    "ethan-walk-up",
+    "ethan-walk-left",
+    "ethan-walk-right",
+    "kyle-idle-down",
+    "bram-idle-down"
   ],
   "history": [
+    {
+      "at": "2026-11-30T08:31:27.393683+00:00",
+      "title": "마르타·에단 4방향 대기와 마지막 에단 특수 표정",
+      "detail": "누적 391/2284개 · 558/6334프레임. 이번 재개 신규 54개·98프레임, 기존 검수 완료 교체 0개. 자율 제작 전환 이후 신규 76개·120프레임. 마르타·에단 2명의 추가 대기 6방향·24프레임에서 고정 발·18px·실제 반복 GIF를 확인했습니다. 에단 황당함·무표정을 추가해 사용자 지정 직원 특수 포즈를 모두 게시했습니다. 에단 정면 걷기 두 번째 후보는 발 교대를 개선했지만 2·4·6번과 팔 위상까지 맞춰 재작업 중입니다. 앞뒤 걷기의 미검수 프레임은 집계에서 제외합니다."
+    },
     {
       "at": "2026-11-30T08:28:13.967319+00:00",
       "title": "엘레나 달리기 4방향과 마르타·에단 대기 검수",

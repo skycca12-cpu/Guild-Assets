@@ -44560,16 +44560,25 @@
       "character": "ethan",
       "expression": "absurdity",
       "species": "human",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "ethan-portrait-absurdity.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796027469696654865,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "975832c69e3fe24c8686a10899ee018052157e5c985973af08d7ff94fcd2ccaa",
+        "visualNotes": "고개를 젖히고 옆을 보면서 한 손바닥을 들어 올립니다. 팔짱이나 허리 짚기와 동작이 구별되며 갈색 머리, 붉은 망토와 고리, 패치 앞치마는 기준과 일치합니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다.",
+        "visualCheckedAt": "2026-11-30T08:31:09.696277+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "512×512 투명 대화·비서 공용 초상화. 실제 게임 연결 미검증."
     },
     {
       "id": "ethan-portrait-deadpan",
@@ -44585,16 +44594,25 @@
       "character": "ethan",
       "expression": "deadpan",
       "species": "human",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "ethan-portrait-deadpan.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796027469982578266,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "e7b09a9039efa787cdb03200326968cf850453dfd7dbe3ec5e7c61029b57d21d",
+        "visualNotes": "중립의 둥근 눈과 다르게 윗눈꺼풀을 낮추고 입·눈썹을 편평하게 유지한 절제된 무표정입니다. 같은 머리, 얼굴형, 색상·앞치마와 붉은 망토의 구도를 확인했습니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다.",
+        "visualCheckedAt": "2026-11-30T08:31:09.982276+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "512×512 투명 대화·비서 공용 초상화. 실제 게임 연결 미검증."
     },
     {
       "id": "secretary-01-portrait-dissatisfied",
@@ -55508,16 +55526,39 @@
       "direction": "left",
       "action": "idle",
       "species": "fox-person",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "marta_idle_left_01.png",
+          "marta_idle_left_02.png",
+          "marta_idle_left_03.png",
+          "marta_idle_left_04.png"
+        ],
+        "metadata": "marta_idle_left_animation.json",
+        "sheet": "marta_idle_left_sheet.png",
+        "gif": "marta_idle_left_loop.gif",
+        "preview": "marta_idle_left_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796027450765399229,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "cc71b4ac00be84c9e0012241e095a56ba2bbaa3dd67eaa0b1b8e25439f6a8450",
+        "visualNotes": "왼쪽 눈의 깜박임, 안정적인 부츠와 여우 귀·꼬리, 확대·18px과 실제 GIF 두 주기를 자체·독립 검수했습니다.",
+        "visualCheckedAt": "2026-11-30T08:30:50.765056+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        350,
+        240,
+        130,
+        300
+      ],
+      "notes": "대기 4프레임, 발 기준 (48,92), 게임 표시 18px. 실제 게임 대기 시간 연결은 미검증입니다."
     },
     {
       "id": "marta-walk-left",
@@ -55595,16 +55636,39 @@
       "direction": "up",
       "action": "idle",
       "species": "fox-person",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "marta_idle_up_01.png",
+          "marta_idle_up_02.png",
+          "marta_idle_up_03.png",
+          "marta_idle_up_04.png"
+        ],
+        "metadata": "marta_idle_up_animation.json",
+        "sheet": "marta_idle_up_sheet.png",
+        "gif": "marta_idle_up_loop.gif",
+        "preview": "marta_idle_up_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796027450607755927,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "8c217e7ef4dd22037075279dfbb00962ee131a58a158a242d78317e222c078fd",
+        "visualNotes": "후면의 다리 지지와 귀·꼬리 끝의 호흡 반응, 디자인 및 확대·18px과 실제 GIF 두 주기를 자체·독립 검수했습니다.",
+        "visualCheckedAt": "2026-11-30T08:30:50.607457+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        350,
+        240,
+        130,
+        300
+      ],
+      "notes": "대기 4프레임, 발 기준 (48,92), 게임 표시 18px. 실제 게임 대기 시간 연결은 미검증입니다."
     },
     {
       "id": "marta-walk-up",
@@ -55682,16 +55746,39 @@
       "direction": "right",
       "action": "idle",
       "species": "fox-person",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "marta_idle_right_01.png",
+          "marta_idle_right_02.png",
+          "marta_idle_right_03.png",
+          "marta_idle_right_04.png"
+        ],
+        "metadata": "marta_idle_right_animation.json",
+        "sheet": "marta_idle_right_sheet.png",
+        "gif": "marta_idle_right_loop.gif",
+        "preview": "marta_idle_right_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796027468636287226,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "218427c962dae954f5b95449e1ee6a6825c583f93c9947ed5cf41723728c2963",
+        "visualNotes": "오른쪽 시선·귀와 꼬리, 눈 감김·숨과 발 지지를 확대와 18px, 실제 GIF 두 순환에서 자체·독립 검수했습니다.",
+        "visualCheckedAt": "2026-11-30T08:31:08.635985+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        350,
+        240,
+        130,
+        300
+      ],
+      "notes": "대기 4프레임, 발 기준 (48,92), 게임 표시 18px. 실제 게임 대기 시간 연결은 미검증입니다."
     },
     {
       "id": "marta-walk-right",
@@ -56885,16 +56972,39 @@
       "direction": "left",
       "action": "idle",
       "species": "human",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "ethan_idle_left_01.png",
+          "ethan_idle_left_02.png",
+          "ethan_idle_left_03.png",
+          "ethan_idle_left_04.png"
+        ],
+        "metadata": "ethan_idle_left_animation.json",
+        "sheet": "ethan_idle_left_sheet.png",
+        "gif": "ethan_idle_left_loop.gif",
+        "preview": "ethan_idle_left_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796027450380721642,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "753c15133509e214ee1cfd131a897b127cbe0bcb4bfdc643fcf879f8679eab5a",
+        "visualNotes": "좌측 의상 및 부츠 정렬, 3번 눈 감김과 호흡을 확대·18px, 실제 GIF 두 순환에서 자체·독립 검수했습니다.",
+        "visualCheckedAt": "2026-11-30T08:30:50.380457+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        350,
+        240,
+        130,
+        300
+      ],
+      "notes": "대기 4프레임, 발 기준 (48,92), 게임 표시 18px. 실제 게임 대기 시간 연결은 미검증입니다."
     },
     {
       "id": "ethan-walk-left",
@@ -56972,16 +57082,39 @@
       "direction": "up",
       "action": "idle",
       "species": "human",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "ethan_idle_up_01.png",
+          "ethan_idle_up_02.png",
+          "ethan_idle_up_03.png",
+          "ethan_idle_up_04.png"
+        ],
+        "metadata": "ethan_idle_up_animation.json",
+        "sheet": "ethan_idle_up_sheet.png",
+        "gif": "ethan_idle_up_loop.gif",
+        "preview": "ethan_idle_up_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796027450238978325,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "0808fa614ae3043e608e488082b26c8eb37f317243c2b8a50acefd1eba9e9ca0",
+        "visualNotes": "후면 부츠의 동일 높이, 망토 끝과 어깨의 호흡을 확대·18px에서 관찰하고 실제 GIF 1,020ms 두 순환으로 자체·독립 검수했습니다.",
+        "visualCheckedAt": "2026-11-30T08:30:50.238594+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        350,
+        240,
+        130,
+        300
+      ],
+      "notes": "대기 4프레임, 발 기준 (48,92), 게임 표시 18px. 실제 게임 대기 시간 연결은 미검증입니다."
     },
     {
       "id": "ethan-walk-up",
@@ -57065,16 +57198,39 @@
       "direction": "right",
       "action": "idle",
       "species": "human",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "ethan_idle_right_01.png",
+          "ethan_idle_right_02.png",
+          "ethan_idle_right_03.png",
+          "ethan_idle_right_04.png"
+        ],
+        "metadata": "ethan_idle_right_animation.json",
+        "sheet": "ethan_idle_right_sheet.png",
+        "gif": "ethan_idle_right_loop.gif",
+        "preview": "ethan_idle_right_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796027450499808350,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "a93247eeae7c5eae7300536fe35dd7039dbcfe687fdac094ac6d7062de1aad4f",
+        "visualNotes": "우측 두 발의 지지와 몸통이 안정적이며, 눈 감김과 재개를 확대·18px과 실제 GIF 두 순환에서 자체·독립 검수했습니다.",
+        "visualCheckedAt": "2026-11-30T08:30:50.499503+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        350,
+        240,
+        130,
+        300
+      ],
+      "notes": "대기 4프레임, 발 기준 (48,92), 게임 표시 18px. 실제 게임 대기 시간 연결은 미검증입니다."
     },
     {
       "id": "ethan-walk-right",
@@ -58815,26 +58971,26 @@
       "revision": 0
     },
     "공통 생활 애니메이션": {
-      "done": 26,
+      "done": 32,
       "total": 216,
-      "framesDone": 124,
+      "framesDone": 148,
       "framesTotal": 1044,
       "unscoped": 0,
-      "generated": 26,
-      "filePassed": 26,
-      "visualPassed": 26,
+      "generated": 32,
+      "filePassed": 32,
+      "visualPassed": 32,
       "failed": 0,
       "revision": 2
     },
     "초상화": {
-      "done": 38,
+      "done": 40,
       "total": 720,
-      "framesDone": 38,
+      "framesDone": 40,
       "framesTotal": 720,
       "unscoped": 0,
-      "generated": 38,
-      "filePassed": 38,
-      "visualPassed": 38,
+      "generated": 40,
+      "filePassed": 40,
+      "visualPassed": 40,
       "failed": 0,
       "revision": 0
     },
@@ -58984,14 +59140,14 @@
     }
   },
   "totals": {
-    "done": 383,
+    "done": 391,
     "total": 2284,
-    "framesDone": 532,
+    "framesDone": 558,
     "framesTotal": 6334,
     "unscoped": 0,
-    "generated": 383,
-    "filePassed": 383,
-    "visualPassed": 383,
+    "generated": 391,
+    "filePassed": 391,
+    "visualPassed": 391,
     "failed": 0,
     "revision": 2
   },
@@ -60363,8 +60519,6 @@
       "ethan-portrait-tired",
       "ethan-portrait-confident",
       "ethan-portrait-moved",
-      "ethan-portrait-absurdity",
-      "ethan-portrait-deadpan",
       "secretary-01-portrait-dissatisfied",
       "secretary-01-portrait-shy",
       "secretary-01-portrait-serious",
@@ -60814,11 +60968,8 @@
       "monster-17-portrait-confident",
       "monster-17-portrait-moved",
       "marta-walk-down",
-      "marta-idle-left",
       "marta-walk-left",
-      "marta-idle-up",
       "marta-walk-up",
-      "marta-idle-right",
       "marta-walk-right",
       "marta-sit",
       "marta-seated",
@@ -60852,10 +61003,7 @@
       "lilith-deliver",
       "lilith-talk",
       "lilith-clean",
-      "ethan-idle-left",
       "ethan-walk-left",
-      "ethan-idle-up",
-      "ethan-idle-right",
       "ethan-walk-right",
       "ethan-sit",
       "ethan-seated",
@@ -60905,12 +61053,17 @@
     "next": [
       "ethan-walk-down",
       "ethan-walk-up",
-      "marta-idle-up",
-      "marta-idle-left",
-      "marta-idle-right",
-      "ethan-idle-up"
+      "ethan-walk-left",
+      "ethan-walk-right",
+      "kyle-idle-down",
+      "bram-idle-down"
     ],
     "history": [
+      {
+        "at": "2026-11-30T08:31:27.393683+00:00",
+        "title": "마르타·에단 4방향 대기와 마지막 에단 특수 표정",
+        "detail": "누적 391/2284개 · 558/6334프레임. 이번 재개 신규 54개·98프레임, 기존 검수 완료 교체 0개. 자율 제작 전환 이후 신규 76개·120프레임. 마르타·에단 2명의 추가 대기 6방향·24프레임에서 고정 발·18px·실제 반복 GIF를 확인했습니다. 에단 황당함·무표정을 추가해 사용자 지정 직원 특수 포즈를 모두 게시했습니다. 에단 정면 걷기 두 번째 후보는 발 교대를 개선했지만 2·4·6번과 팔 위상까지 맞춰 재작업 중입니다. 앞뒤 걷기의 미검수 프레임은 집계에서 제외합니다."
+      },
       {
         "at": "2026-11-30T08:28:13.967319+00:00",
         "title": "엘레나 달리기 4방향과 마르타·에단 대기 검수",
@@ -62330,11 +62483,7 @@
             "pending": []
           },
           "idle": {
-            "missing": [
-              "left",
-              "up",
-              "right"
-            ],
+            "missing": [],
             "pending": []
           },
           "walk": {
@@ -62428,7 +62577,7 @@
             "pending": []
           }
         },
-        "actionsPending": 23
+        "actionsPending": 20
       },
       "lilith": {
         "directions": {
@@ -62545,11 +62694,7 @@
             "pending": []
           },
           "idle": {
-            "missing": [
-              "left",
-              "up",
-              "right"
-            ],
+            "missing": [],
             "pending": []
           },
           "walk": {
@@ -62643,10 +62788,50 @@
             "pending": []
           }
         },
-        "actionsPending": 23
+        "actionsPending": 20
       }
     },
     "statusHistory": [
+      {
+        "at": "2026-11-30T08:31:54.846487+00:00",
+        "title": "에단 · 황당함 · 대기 → 완료",
+        "detail": "고개를 젖히고 옆을 보면서 한 손바닥을 들어 올립니다. 팔짱이나 허리 짚기와 동작이 구별되며 갈색 머리, 붉은 망토와 고리, 패치 앞치마는 기준과 일치합니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다."
+      },
+      {
+        "at": "2026-11-30T08:31:54.846487+00:00",
+        "title": "에단 · 무표정 · 대기 → 완료",
+        "detail": "중립의 둥근 눈과 다르게 윗눈꺼풀을 낮추고 입·눈썹을 편평하게 유지한 절제된 무표정입니다. 같은 머리, 얼굴형, 색상·앞치마와 붉은 망토의 구도를 확인했습니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다."
+      },
+      {
+        "at": "2026-11-30T08:31:54.846487+00:00",
+        "title": "마르타 좌측 대기 · 대기 → 완료",
+        "detail": "왼쪽 눈의 깜박임, 안정적인 부츠와 여우 귀·꼬리, 확대·18px과 실제 GIF 두 주기를 자체·독립 검수했습니다."
+      },
+      {
+        "at": "2026-11-30T08:31:54.846487+00:00",
+        "title": "마르타 후면 대기 · 대기 → 완료",
+        "detail": "후면의 다리 지지와 귀·꼬리 끝의 호흡 반응, 디자인 및 확대·18px과 실제 GIF 두 주기를 자체·독립 검수했습니다."
+      },
+      {
+        "at": "2026-11-30T08:31:54.846487+00:00",
+        "title": "마르타 우측 대기 · 대기 → 완료",
+        "detail": "오른쪽 시선·귀와 꼬리, 눈 감김·숨과 발 지지를 확대와 18px, 실제 GIF 두 순환에서 자체·독립 검수했습니다."
+      },
+      {
+        "at": "2026-11-30T08:31:54.846487+00:00",
+        "title": "에단 좌측 대기 · 대기 → 완료",
+        "detail": "좌측 의상 및 부츠 정렬, 3번 눈 감김과 호흡을 확대·18px, 실제 GIF 두 순환에서 자체·독립 검수했습니다."
+      },
+      {
+        "at": "2026-11-30T08:31:54.846487+00:00",
+        "title": "에단 후면 대기 · 대기 → 완료",
+        "detail": "후면 부츠의 동일 높이, 망토 끝과 어깨의 호흡을 확대·18px에서 관찰하고 실제 GIF 1,020ms 두 순환으로 자체·독립 검수했습니다."
+      },
+      {
+        "at": "2026-11-30T08:31:54.846487+00:00",
+        "title": "에단 우측 대기 · 대기 → 완료",
+        "detail": "우측 두 발의 지지와 몸통이 안정적이며, 눈 감김과 재개를 확대·18px과 실제 GIF 두 순환에서 자체·독립 검수했습니다."
+      },
       {
         "at": "2026-11-30T08:28:42.372688+00:00",
         "title": "벨피나 · 여유로운 미소 · 대기 → 완료",
@@ -62756,55 +62941,15 @@
         "at": "2026-11-30T08:24:09.202741+00:00",
         "title": "당근 · 성장 · 대기 → 완료",
         "detail": "갈라지고 높아진 당근 잎이 보이며 주황 뿌리는 아직 흙 밖에 없습니다. 32px와 18px을 확인했습니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다."
-      },
-      {
-        "at": "2026-11-30T08:24:09.202741+00:00",
-        "title": "당근 · 수확 · 대기 → 완료",
-        "detail": "주황 뿌리 윗부분이 흙 위로 작게 보이며 깊게 갈린 잎과 다른 성장 단계가 구분됩니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다."
-      },
-      {
-        "at": "2026-11-30T08:24:09.202741+00:00",
-        "title": "순무 · 새싹 · 대기 → 완료",
-        "detail": "두 둥근 떡잎 형태가 작은 흙과 구분되고 투명 영역과 32px·18px 가독성이 맞습니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다."
-      },
-      {
-        "at": "2026-11-30T08:24:09.202741+00:00",
-        "title": "순무 · 성장 · 대기 → 완료",
-        "detail": "넓은 잎과 세운 잎자루가 떡잎과 구분되며 뿌리는 아직 흙에 있습니다. 확대·32px·18px을 확인했습니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다."
-      },
-      {
-        "at": "2026-11-30T08:24:09.202741+00:00",
-        "title": "순무 · 수확 · 대기 → 완료",
-        "detail": "자주빛과 미색의 둥근 뿌리 윗부분과 넓은 잎이 당근과 다릅니다. 흙 높이와 32px·18px 가독성을 확인했습니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다."
-      },
-      {
-        "at": "2026-11-30T08:17:35.008176+00:00",
-        "title": "리리스 · 기본 · 수정 필요 → 완료",
-        "detail": "사용자 현황판 검수 피드백. 브람의 팔이 지나치게 짧아 보이며 근육질 체형의 비율 개선 필요. 어깨, 상완, 전완, 손, 몸통과 다리의 비율을 자연스럽게 재설계하고 모든 방향/동작/초상화에서 유지. 근육질이라는 기존 특징은 유지.\n사용자가 리리스로 추정한 우락부락한 여성 캐릭터가 도끼 전사처럼 보인다고 지적. 실제 캐릭터 ID를 먼저 확인하고 리리스가 맞다면 성인 악마 여성으로서 요염하고 도발적이며 자신감 있는 세련된 디자인으로 개선. 과도한 근육질 전사 실루엣과 전사풍 복장을 지양하고 개성 있는 악마풍 개인 복장, 뿔, 표정, 몸짓으로 표현. 벨피나(서큐버스)는 우아하고 능청스러운 매력으로 차별화. 기존 승인된 다른 캐릭터는 불필요하게 변경하지 말 것.\n수정 전후 정지/동작 프레임과 초상화 일관성을 실제 검수하고 현황판에 반영. 정확한 파일 경로와 프레임은 제작 기록에서 확인할 것. 사용자 피드백은 실제 파일 직접 검증 전 상태이며, 캐릭터 ID가 다르면 확인 후 대상 정정. 전체 신규 제작은 중단하지 말고 병행."
-      },
-      {
-        "at": "2026-11-30T08:17:35.008176+00:00",
-        "title": "리리스 · 장난스러운 표정 · 수정 필요 → 완료",
-        "detail": "사용자 현황판 검수 피드백. 브람의 팔이 지나치게 짧아 보이며 근육질 체형의 비율 개선 필요. 어깨, 상완, 전완, 손, 몸통과 다리의 비율을 자연스럽게 재설계하고 모든 방향/동작/초상화에서 유지. 근육질이라는 기존 특징은 유지.\n사용자가 리리스로 추정한 우락부락한 여성 캐릭터가 도끼 전사처럼 보인다고 지적. 실제 캐릭터 ID를 먼저 확인하고 리리스가 맞다면 성인 악마 여성으로서 요염하고 도발적이며 자신감 있는 세련된 디자인으로 개선. 과도한 근육질 전사 실루엣과 전사풍 복장을 지양하고 개성 있는 악마풍 개인 복장, 뿔, 표정, 몸짓으로 표현. 벨피나(서큐버스)는 우아하고 능청스러운 매력으로 차별화. 기존 승인된 다른 캐릭터는 불필요하게 변경하지 말 것.\n수정 전후 정지/동작 프레임과 초상화 일관성을 실제 검수하고 현황판에 반영. 정확한 파일 경로와 프레임은 제작 기록에서 확인할 것. 사용자 피드백은 실제 파일 직접 검증 전 상태이며, 캐릭터 ID가 다르면 확인 후 대상 정정. 전체 신규 제작은 중단하지 말고 병행."
-      },
-      {
-        "at": "2026-11-30T08:17:35.008176+00:00",
-        "title": "리리스 정면 정지 · 수정 필요 → 완료",
-        "detail": "사용자 현황판 검수 피드백. 브람의 팔이 지나치게 짧아 보이며 근육질 체형의 비율 개선 필요. 어깨, 상완, 전완, 손, 몸통과 다리의 비율을 자연스럽게 재설계하고 모든 방향/동작/초상화에서 유지. 근육질이라는 기존 특징은 유지.\n사용자가 리리스로 추정한 우락부락한 여성 캐릭터가 도끼 전사처럼 보인다고 지적. 실제 캐릭터 ID를 먼저 확인하고 리리스가 맞다면 성인 악마 여성으로서 요염하고 도발적이며 자신감 있는 세련된 디자인으로 개선. 과도한 근육질 전사 실루엣과 전사풍 복장을 지양하고 개성 있는 악마풍 개인 복장, 뿔, 표정, 몸짓으로 표현. 벨피나(서큐버스)는 우아하고 능청스러운 매력으로 차별화. 기존 승인된 다른 캐릭터는 불필요하게 변경하지 말 것.\n수정 전후 정지/동작 프레임과 초상화 일관성을 실제 검수하고 현황판에 반영. 정확한 파일 경로와 프레임은 제작 기록에서 확인할 것. 사용자 피드백은 실제 파일 직접 검증 전 상태이며, 캐릭터 ID가 다르면 확인 후 대상 정정. 전체 신규 제작은 중단하지 말고 병행."
-      },
-      {
-        "at": "2026-11-30T08:17:35.008176+00:00",
-        "title": "리리스 좌측 정지 · 수정 필요 → 완료",
-        "detail": "사용자 현황판 검수 피드백. 브람의 팔이 지나치게 짧아 보이며 근육질 체형의 비율 개선 필요. 어깨, 상완, 전완, 손, 몸통과 다리의 비율을 자연스럽게 재설계하고 모든 방향/동작/초상화에서 유지. 근육질이라는 기존 특징은 유지.\n사용자가 리리스로 추정한 우락부락한 여성 캐릭터가 도끼 전사처럼 보인다고 지적. 실제 캐릭터 ID를 먼저 확인하고 리리스가 맞다면 성인 악마 여성으로서 요염하고 도발적이며 자신감 있는 세련된 디자인으로 개선. 과도한 근육질 전사 실루엣과 전사풍 복장을 지양하고 개성 있는 악마풍 개인 복장, 뿔, 표정, 몸짓으로 표현. 벨피나(서큐버스)는 우아하고 능청스러운 매력으로 차별화. 기존 승인된 다른 캐릭터는 불필요하게 변경하지 말 것.\n수정 전후 정지/동작 프레임과 초상화 일관성을 실제 검수하고 현황판에 반영. 정확한 파일 경로와 프레임은 제작 기록에서 확인할 것. 사용자 피드백은 실제 파일 직접 검증 전 상태이며, 캐릭터 ID가 다르면 확인 후 대상 정정. 전체 신규 제작은 중단하지 말고 병행."
       }
     ],
     "schedulerRun": {
-      "at": "2026-11-30T08:28:31.428057+00:00",
+      "at": "2026-11-30T08:31:43.910768+00:00",
       "status": "produced",
-      "detail": "누적 383/2284개 · 532/6334프레임. 이번 재개 신규 46개·72프레임, 기존 검수 완료 교체 0개. 자율 제작 전환 이후 신규 68개·94프레임. 엘레나 좌측 6번과 우측 2·6번의 팔·무릎 원근을 고쳐 달리기 4방향 24프레임을 완료했습니다. 마르타·에단 정면 대기 8프레임은 고정 발 지지·작은 호흡·눈깜박임을 확인했습니다. 카일의 식은땀, 브람의 웃음, 벨피나의 여유, 리리스의 포즈를 추가했습니다. 에단 걷기 초안 2방향은 자세·의상 문제로 수정 필요로 기록합니다. 실제 게임 호흡·이동 시간은 미검증입니다. 에셋 ID 및 신규 프레임 sprite bram-static-down (1), bram-static-left (1), bram-static-up (1), bram-static-right (1), kyle-static-down (1), kyle-static-left (1), kyle-static-up (1), kyle-static-right (1), lilith-static-down (1), lilith-static-left (1), lilith-static-up (1), lilith-static-right (1), crop-wheat-seedling (1), crop-wheat-growing (1), crop-wheat-harvest (1), crop-carrot-seedling (1), crop-carrot-growing (1), crop-carrot-harvest (1), crop-turnip-seedling (1), crop-turnip-growing (1), crop-turnip-harvest (1) / portrait bram-portrait-01 (1), kyle-portrait-01 (1), kyle-portrait-04 (1), belpina-portrait-relaxed-smile (1), belpina-portrait-teasing (1), bram-portrait-hearty-laugh (1), bram-portrait-show-muscles (1), kyle-portrait-adjust-glasses (1), kyle-portrait-sweat-after-mistake (1), marta-portrait-ears-up (1), marta-portrait-ears-down (1), lilith-portrait-neutral (1), lilith-portrait-confident (1), lilith-portrait-mischievous (1), lilith-portrait-demon-poise (1), ethan-portrait-serious (1), ethan-portrait-bewildered (1), ethan-portrait-sigh (1), ethan-portrait-resignation (1) / animation marta-idle-down (4), ethan-idle-down (4), elena-run-down (6), elena-run-left (6), elena-run-up (6), elena-run-right (6).",
-      "verifiedAssets": 383,
-      "verifiedFrames": 532
+      "detail": "누적 391/2284개 · 558/6334프레임. 이번 재개 신규 54개·98프레임, 기존 검수 완료 교체 0개. 자율 제작 전환 이후 신규 76개·120프레임. 마르타·에단 2명의 추가 대기 6방향·24프레임에서 고정 발·18px·실제 반복 GIF를 확인했습니다. 에단 황당함·무표정을 추가해 사용자 지정 직원 특수 포즈를 모두 게시했습니다. 에단 정면 걷기 두 번째 후보는 발 교대를 개선했지만 2·4·6번과 팔 위상까지 맞춰 재작업 중입니다. 앞뒤 걷기의 미검수 프레임은 집계에서 제외합니다. 에셋 ID 및 신규 프레임 sprite bram-static-down (1), bram-static-left (1), bram-static-up (1), bram-static-right (1), kyle-static-down (1), kyle-static-left (1), kyle-static-up (1), kyle-static-right (1), lilith-static-down (1), lilith-static-left (1), lilith-static-up (1), lilith-static-right (1), crop-wheat-seedling (1), crop-wheat-growing (1), crop-wheat-harvest (1), crop-carrot-seedling (1), crop-carrot-growing (1), crop-carrot-harvest (1), crop-turnip-seedling (1), crop-turnip-growing (1), crop-turnip-harvest (1) / portrait bram-portrait-01 (1), kyle-portrait-01 (1), kyle-portrait-04 (1), belpina-portrait-relaxed-smile (1), belpina-portrait-teasing (1), bram-portrait-hearty-laugh (1), bram-portrait-show-muscles (1), kyle-portrait-adjust-glasses (1), kyle-portrait-sweat-after-mistake (1), marta-portrait-ears-up (1), marta-portrait-ears-down (1), lilith-portrait-neutral (1), lilith-portrait-confident (1), lilith-portrait-mischievous (1), lilith-portrait-demon-poise (1), ethan-portrait-serious (1), ethan-portrait-bewildered (1), ethan-portrait-sigh (1), ethan-portrait-resignation (1), ethan-portrait-absurdity (1), ethan-portrait-deadpan (1) / animation marta-idle-down (4), marta-idle-left (4), marta-idle-up (4), marta-idle-right (4), ethan-idle-down (4), ethan-idle-left (4), ethan-idle-up (4), ethan-idle-right (4), elena-run-down (6), elena-run-left (6), elena-run-up (6), elena-run-right (6).",
+      "verifiedAssets": 391,
+      "verifiedFrames": 558
     }
   },
-  "generatedAt": "2026-11-30T08:28:42.372688+00:00"
+  "generatedAt": "2026-11-30T08:31:54.846487+00:00"
 }
