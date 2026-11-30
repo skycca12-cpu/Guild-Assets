@@ -1,14 +1,18 @@
 {
   "next": [
-    "kyle-idle-left",
-    "exp-marta-idle-listen",
     "exp-dungeon-ruined-wall",
-    "exp-dungeon-restored-wall",
     "exp-lilith-idle-chin-rest",
     "exp-belpina-idle-wave",
-    "exp-event-dwarf-lich-craft"
+    "exp-event-dwarf-lich-craft",
+    "kyle-walk-down",
+    "bram-walk-down"
   ],
   "history": [
+    {
+      "at": "2026-11-30T09:19:50.560536+00:00",
+      "title": "직원 대기 4방향과 마르타 고유 대기 게시",
+      "detail": "예약 실행 신규 38개·108프레임(애니메이션 92, 정지 16). 누적 431/2300개·678/6368프레임. 기존 검수 완료 교체 0개. 카일·브람·리리스·벨피나의 기본 대기 4방향과 에단 기본 걷기 4방향을 모두 게시했습니다. 이번 묶음에서 좌측 안경테 연결, 마르타의 분리 표시를 재작화했고 마을 이정표 및 복구 던전 벽을 검수했습니다. 폐허 벽과 두 고유 대기, 이벤트 일러스트 및 남은 표정 후보를 독립 검수 중입니다."
+    },
     {
       "at": "2026-11-30T09:18:22.466251+00:00",
       "title": "확장 시설·소품과 브람·카일 고유 대기 중간 게시",

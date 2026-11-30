@@ -1,0 +1,25 @@
+{
+  "pngs": [
+    "marta_listen_01.png",
+    "marta_listen_02.png",
+    "marta_listen_03.png",
+    "marta_listen_04.png"
+  ],
+  "durationsMs": [
+    220,
+    140,
+    330,
+    190
+  ],
+  "footAnchor": {
+    "x": 48,
+    "y": 92
+  },
+  "sheet": "marta_listen_sheet.png",
+  "gif": "marta_listen_loop.gif",
+  "gifLayout": "elena-review",
+  "preview": "marta_listen_preview.png",
+  "sourceMetadata": "marta_listen_animation.json",
+  "loop": true,
+  "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
+}

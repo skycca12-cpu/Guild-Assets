@@ -3350,16 +3350,39 @@
         96
       ],
       "species": "succubus",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "belpina_idle_down_01.png",
+          "belpina_idle_down_02.png",
+          "belpina_idle_down_03.png",
+          "belpina_idle_down_04.png"
+        ],
+        "metadata": "belpina_idle_down_animation.json",
+        "sheet": "belpina_idle_down_sheet.png",
+        "gif": "belpina_idle_down_loop.gif",
+        "preview": "belpina_idle_down_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796030377929673718,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "7e72e5ce14815b9b38c06f6e9cb873b57e8e6c76c8f267274e702aa884b6be43",
+        "visualNotes": "정면에서 속이 말린 밝은 뿔과 보랏빛 날개, 긴 포도주색 머리·청록 랩 의상을 확인했습니다. 양발을 그대로 둔 채 눈을 잠깐 감고 날개 끝이 호흡에 작게 반응합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-11-30T09:19:37.929396+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        350,
+        240,
+        130,
+        300
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "belpina-walk-down",
@@ -3437,16 +3460,39 @@
         96
       ],
       "species": "succubus",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "belpina_idle_left_01.png",
+          "belpina_idle_left_02.png",
+          "belpina_idle_left_03.png",
+          "belpina_idle_left_04.png"
+        ],
+        "metadata": "belpina_idle_left_animation.json",
+        "sheet": "belpina_idle_left_sheet.png",
+        "gif": "belpina_idle_left_loop.gif",
+        "preview": "belpina_idle_left_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796030378104236945,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "17b5454634047652e0abb247e5facf2205e950f5508cb972149ee2aebb5c0695",
+        "visualNotes": "좌측을 보는 한쪽 눈과 가슴부터 허리까지 이어지는 청록 랩, 크림색 뿔·머리와 날개를 대조했습니다. 발 위치를 두고 3번에 눈을 감았다 뜹니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-11-30T09:19:38.103803+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        350,
+        240,
+        130,
+        300
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "belpina-walk-left",
@@ -3524,16 +3570,39 @@
         96
       ],
       "species": "succubus",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "belpina_idle_up_01.png",
+          "belpina_idle_up_02.png",
+          "belpina_idle_up_03.png",
+          "belpina_idle_up_04.png"
+        ],
+        "metadata": "belpina_idle_up_animation.json",
+        "sheet": "belpina_idle_up_sheet.png",
+        "gif": "belpina_idle_up_loop.gif",
+        "preview": "belpina_idle_up_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796030378273938002,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "e2090682f27320c22f05e7bba520ca374e8706c3adfaeb416084351220849bcd",
+        "visualNotes": "뒤로 이어지는 긴 컬과 두 뿔·날개 막, 청록 옷 하부를 대조했습니다. 부츠를 그대로 두고 어깨·깃·날개 끝만 작게 오르내립니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-11-30T09:19:38.273562+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        350,
+        240,
+        130,
+        300
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "belpina-walk-up",
@@ -3611,16 +3680,39 @@
         96
       ],
       "species": "succubus",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "belpina_idle_right_01.png",
+          "belpina_idle_right_02.png",
+          "belpina_idle_right_03.png",
+          "belpina_idle_right_04.png"
+        ],
+        "metadata": "belpina_idle_right_animation.json",
+        "sheet": "belpina_idle_right_sheet.png",
+        "gif": "belpina_idle_right_loop.gif",
+        "preview": "belpina_idle_right_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796030378440600829,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "813649b10810b765662d3b7fb32989e8031c9255957311efaca4227cf356f841",
+        "visualNotes": "오른쪽 시선의 윗눈꺼풀, 청록 치마·말린 뿔과 포도주색 머리를 대조했습니다. 발 높이와 작은 호흡을 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-11-30T09:19:38.440351+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        350,
+        240,
+        130,
+        300
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "belpina-walk-right",
@@ -4342,16 +4434,39 @@
         96
       ],
       "species": "human",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "kyle_idle_left_01.png",
+          "kyle_idle_left_02.png",
+          "kyle_idle_left_03.png",
+          "kyle_idle_left_04.png"
+        ],
+        "metadata": "kyle_idle_left_animation.json",
+        "sheet": "kyle_idle_left_sheet.png",
+        "gif": "kyle_idle_left_loop.gif",
+        "preview": "kyle_idle_left_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796030377378720883,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "11135bf1910294630cde54b897cccebe9f50ecc9b41b44fa20ca7f6a45424fcc",
+        "visualNotes": "좌측 안경테와 콧등 연결을 다시 그려 눈을 감아도 황동 렌즈가 분리되지 않습니다. 높은 남색 깃과 가르마가 유지되고 4장 모두 y91에서 부츠를 지지합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-11-30T09:19:37.378454+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        350,
+        240,
+        130,
+        300
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "kyle-walk-left",
@@ -43435,16 +43550,25 @@
       "character": "marta",
       "expression": "surprise",
       "species": "fox-person",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "marta-portrait-surprise.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796030379081750648,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "f665e813d27297d9528e32794fe55b4829d25ca36790601721ee37d0ce4da3af",
+        "visualNotes": "넓어진 녹색 눈과 올라간 귀·어깨, 짧게 열린 입을 기본과 대조해 놀람이 읽힙니다. 꼬리·이끼색 조끼·크림색 스카프 외형이 일치합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-11-30T09:19:39.081426+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "512×512 대화·비서 공용. 실제 게임 UI 연동은 미검증입니다."
     },
     {
       "id": "marta-portrait-flustered",
@@ -43971,16 +44095,25 @@
       "character": "lilith",
       "expression": "angry",
       "species": "demon",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "lilith-portrait-angry.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796030379573941066,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "27a68e4c1002de6241e1c54a8ac5006083448f0cdc25e0bd6c43ebddf808b9cd",
+        "visualNotes": "내려간 눈썹과 좁아진 호박색 눈, 긴장한 턱을 기준 초상과 대조했습니다. 짧은 검푸른 머리, 각진 뿔·날개와 자주 조끼를 유지합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-11-30T09:19:39.573581+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "512×512 대화·비서 공용. 실제 게임 UI 연동은 미검증입니다."
     },
     {
       "id": "lilith-portrait-dissatisfied",
@@ -56507,16 +56640,39 @@
       "direction": "left",
       "action": "idle",
       "species": "demon",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "lilith_idle_left_01.png",
+          "lilith_idle_left_02.png",
+          "lilith_idle_left_03.png",
+          "lilith_idle_left_04.png"
+        ],
+        "metadata": "lilith_idle_left_animation.json",
+        "sheet": "lilith_idle_left_sheet.png",
+        "gif": "lilith_idle_left_loop.gif",
+        "preview": "lilith_idle_left_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796030377575152768,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "9aa7b84439bee8e917f7a92562f28d2a4e50f818644c4a7b09275727d63f202f",
+        "visualNotes": "정면 방향처럼 돌지 않고 좌시선·옆 뿔과 날개 대칭에 맞는 모습을 유지합니다. 차분한 호흡과 3번 눈 감김을 발의 안정 위에서 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-11-30T09:19:37.574843+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        350,
+        240,
+        130,
+        300
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "lilith-walk-left",
@@ -56718,16 +56874,39 @@
       "direction": "right",
       "action": "idle",
       "species": "demon",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "lilith_idle_right_01.png",
+          "lilith_idle_right_02.png",
+          "lilith_idle_right_03.png",
+          "lilith_idle_right_04.png"
+        ],
+        "metadata": "lilith_idle_right_animation.json",
+        "sheet": "lilith_idle_right_sheet.png",
+        "gif": "lilith_idle_right_loop.gif",
+        "preview": "lilith_idle_right_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796030377741228599,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "c7a00841b521ef727e5c1859c558d0c4f6c142eb5befaf0ba150939f67ac090d",
+        "visualNotes": "우측의 낮은 눈꺼풀과 각진 뿔·숯빛 날개, 자주 조끼와 포도주색 옷자락이 일치합니다. 눈감기와 작은 흉곽 변화를 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-11-30T09:19:37.740978+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        350,
+        240,
+        130,
+        300
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "lilith-walk-right",
@@ -59485,16 +59664,25 @@
       ],
       "interaction": false,
       "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "exp-village-waymarker.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796030379784378324,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "56ab702a6f5cb2106ad74a59519207513ccf236d3a62360aec406ad1ae065c89",
+        "visualNotes": "32px에서 글자 없는 목재 화살판과 작은 돌 받침대를 확인했습니다. 확대와 투명 윤곽·위아래 위치가 맞습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-11-30T09:19:39.784060+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "확장 그래픽 개별 규격. 실제 게임의 장착·맵 배치와 연결은 미검증입니다."
     },
     {
       "frames": 1,
@@ -59531,16 +59719,25 @@
       ],
       "interaction": false,
       "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "exp-dungeon-restored-wall.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796030379888252874,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "33379a75f7a16a1d9d58010370da69e794ee3a0aecc604665303474e6872f705",
+        "visualNotes": "48px에서 온전한 윗돌과 연속된 벽돌, 아래 띠를 확인했습니다. 기존 석재 팔레트와 규격 크기에 들어오며 실제 맵 타일 접합은 미검증입니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-11-30T09:19:39.888015+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "확장 그래픽 개별 규격. 실제 게임의 장착·맵 배치와 연결은 미검증입니다."
     },
     {
       "frames": 1,
@@ -59638,16 +59835,39 @@
       "direction": "down",
       "interaction": false,
       "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "marta_listen_01.png",
+          "marta_listen_02.png",
+          "marta_listen_03.png",
+          "marta_listen_04.png"
+        ],
+        "metadata": "marta_listen_animation.json",
+        "sheet": "marta_listen_sheet.png",
+        "gif": "marta_listen_loop.gif",
+        "preview": "marta_listen_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796030378626356028,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "d92c06d177dbd3b9d32f5a12135fe2039296344340797f5c5de130b10c8c693c",
+        "visualNotes": "2번에 귀가 음원 쪽으로 기울고 반대쪽 귀 윤곽이 남습니다. 3번은 시선과 꼬리가 뒤따르고 다시 중립으로 돌아옵니다. 2번의 떨어진 표시를 제거한 뒤 발의 지지와 귀가 18px에서 읽히는지 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-11-30T09:19:38.626105+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        220,
+        140,
+        330,
+        190
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "frames": 4,
@@ -59838,38 +60058,38 @@
       "revision": 0
     },
     "공통 생활 애니메이션": {
-      "done": 45,
+      "done": 52,
       "total": 216,
-      "framesDone": 208,
+      "framesDone": 236,
       "framesTotal": 1044,
       "unscoped": 0,
-      "generated": 45,
-      "filePassed": 45,
-      "visualPassed": 45,
+      "generated": 52,
+      "filePassed": 52,
+      "visualPassed": 52,
       "failed": 0,
       "revision": 0
     },
     "초상화": {
-      "done": 46,
+      "done": 48,
       "total": 720,
-      "framesDone": 46,
+      "framesDone": 48,
       "framesTotal": 720,
       "unscoped": 0,
-      "generated": 46,
-      "filePassed": 46,
-      "visualPassed": 46,
+      "generated": 48,
+      "filePassed": 48,
+      "visualPassed": 48,
       "failed": 0,
       "revision": 0
     },
     "역할별 전용 애니메이션": {
-      "done": 10,
+      "done": 11,
       "total": 52,
-      "framesDone": 40,
+      "framesDone": 44,
       "framesTotal": 208,
       "unscoped": 0,
-      "generated": 10,
-      "filePassed": 10,
-      "visualPassed": 10,
+      "generated": 11,
+      "filePassed": 11,
+      "visualPassed": 11,
       "failed": 0,
       "revision": 0
     },
@@ -59958,14 +60178,14 @@
       "revision": 0
     },
     "던전 시설": {
-      "done": 19,
+      "done": 20,
       "total": 21,
-      "framesDone": 19,
+      "framesDone": 20,
       "framesTotal": 21,
       "unscoped": 0,
-      "generated": 19,
-      "filePassed": 19,
-      "visualPassed": 19,
+      "generated": 20,
+      "filePassed": 20,
+      "visualPassed": 20,
       "failed": 0,
       "revision": 0
     },
@@ -60006,14 +60226,14 @@
       "revision": 0
     },
     "마을 및 환경": {
-      "done": 1,
+      "done": 2,
       "total": 2,
-      "framesDone": 1,
+      "framesDone": 2,
       "framesTotal": 2,
       "unscoped": 0,
-      "generated": 1,
-      "filePassed": 1,
-      "visualPassed": 1,
+      "generated": 2,
+      "filePassed": 2,
+      "visualPassed": 2,
       "failed": 0,
       "revision": 0
     },
@@ -60031,14 +60251,14 @@
     }
   },
   "totals": {
-    "done": 419,
+    "done": 431,
     "total": 2300,
-    "framesDone": 642,
+    "framesDone": 678,
     "framesTotal": 6368,
     "unscoped": 0,
-    "generated": 419,
-    "filePassed": 419,
-    "visualPassed": 419,
+    "generated": 431,
+    "filePassed": 431,
+    "visualPassed": 431,
     "failed": 0,
     "revision": 0
   },
@@ -60103,13 +60323,9 @@
       "bram-deliver",
       "bram-talk",
       "bram-clean",
-      "belpina-idle-down",
       "belpina-walk-down",
-      "belpina-idle-left",
       "belpina-walk-left",
-      "belpina-idle-up",
       "belpina-walk-up",
-      "belpina-idle-right",
       "belpina-walk-right",
       "belpina-portrait-02",
       "belpina-portrait-03",
@@ -60132,7 +60348,6 @@
       "belpina-talk",
       "belpina-clean",
       "kyle-walk-down",
-      "kyle-idle-left",
       "kyle-walk-left",
       "kyle-walk-up",
       "kyle-walk-right",
@@ -61360,7 +61575,6 @@
       "player-portrait-bewildered",
       "player-portrait-confident",
       "player-portrait-moved",
-      "marta-portrait-surprise",
       "marta-portrait-flustered",
       "marta-portrait-angry",
       "marta-portrait-dissatisfied",
@@ -61373,7 +61587,6 @@
       "marta-portrait-moved",
       "lilith-portrait-broad-laugh",
       "lilith-portrait-flustered",
-      "lilith-portrait-angry",
       "lilith-portrait-dissatisfied",
       "lilith-portrait-sad",
       "lilith-portrait-shy",
@@ -61859,10 +62072,8 @@
       "marta-talk",
       "marta-clean",
       "lilith-walk-down",
-      "lilith-idle-left",
       "lilith-walk-left",
       "lilith-walk-up",
-      "lilith-idle-right",
       "lilith-walk-right",
       "lilith-sit",
       "lilith-seated",
@@ -61920,23 +62131,25 @@
       "ethan-run-left",
       "ethan-run-up",
       "ethan-run-right",
-      "exp-village-waymarker",
       "exp-dungeon-ruined-wall",
-      "exp-dungeon-restored-wall",
-      "exp-marta-idle-listen",
       "exp-lilith-idle-chin-rest",
       "exp-belpina-idle-wave",
       "exp-event-dwarf-lich-craft"
     ],
     "next": [
-      "kyle-idle-left",
-      "exp-marta-idle-listen",
       "exp-dungeon-ruined-wall",
-      "exp-dungeon-restored-wall",
       "exp-lilith-idle-chin-rest",
-      "exp-belpina-idle-wave"
+      "exp-belpina-idle-wave",
+      "exp-event-dwarf-lich-craft",
+      "kyle-walk-down",
+      "bram-walk-down"
     ],
     "history": [
+      {
+        "at": "2026-11-30T09:19:50.560536+00:00",
+        "title": "직원 대기 4방향과 마르타 고유 대기 게시",
+        "detail": "예약 실행 신규 38개·108프레임(애니메이션 92, 정지 16). 누적 431/2300개·678/6368프레임. 기존 검수 완료 교체 0개. 카일·브람·리리스·벨피나의 기본 대기 4방향과 에단 기본 걷기 4방향을 모두 게시했습니다. 이번 묶음에서 좌측 안경테 연결, 마르타의 분리 표시를 재작화했고 마을 이정표 및 복구 던전 벽을 검수했습니다. 폐허 벽과 두 고유 대기, 이벤트 일러스트 및 남은 표정 후보를 독립 검수 중입니다."
+      },
       {
         "at": "2026-11-30T09:18:22.466251+00:00",
         "title": "확장 시설·소품과 브람·카일 고유 대기 중간 게시",
@@ -62304,12 +62517,7 @@
             "pending": []
           },
           "idle": {
-            "missing": [
-              "down",
-              "left",
-              "up",
-              "right"
-            ],
+            "missing": [],
             "pending": []
           },
           "walk": {
@@ -62337,7 +62545,7 @@
             "pending": []
           }
         },
-        "actionsPending": 32
+        "actionsPending": 28
       },
       "kyle": {
         "directions": {
@@ -62346,9 +62554,7 @@
             "pending": []
           },
           "idle": {
-            "missing": [
-              "left"
-            ],
+            "missing": [],
             "pending": []
           },
           "walk": {
@@ -62374,7 +62580,7 @@
             "pending": []
           }
         },
-        "actionsPending": 21
+        "actionsPending": 20
       },
       "player": {
         "directions": {
@@ -63481,13 +63687,11 @@
             "pending": []
           },
           "listen": {
-            "missing": [
-              "down"
-            ],
+            "missing": [],
             "pending": []
           }
         },
-        "actionsPending": 21
+        "actionsPending": 20
       },
       "lilith": {
         "directions": {
@@ -63496,10 +63700,7 @@
             "pending": []
           },
           "idle": {
-            "missing": [
-              "left",
-              "right"
-            ],
+            "missing": [],
             "pending": []
           },
           "walk": {
@@ -63599,7 +63800,7 @@
             "pending": []
           }
         },
-        "actionsPending": 23
+        "actionsPending": 21
       },
       "ethan": {
         "directions": {
@@ -63706,6 +63907,66 @@
     },
     "statusHistory": [
       {
+        "at": "2026-11-30T09:20:11.946836+00:00",
+        "title": "벨피나 정면 대기 · 대기 → 완료",
+        "detail": "정면에서 속이 말린 밝은 뿔과 보랏빛 날개, 긴 포도주색 머리·청록 랩 의상을 확인했습니다. 양발을 그대로 둔 채 눈을 잠깐 감고 날개 끝이 호흡에 작게 반응합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-11-30T09:20:11.946836+00:00",
+        "title": "벨피나 좌측 대기 · 대기 → 완료",
+        "detail": "좌측을 보는 한쪽 눈과 가슴부터 허리까지 이어지는 청록 랩, 크림색 뿔·머리와 날개를 대조했습니다. 발 위치를 두고 3번에 눈을 감았다 뜹니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-11-30T09:20:11.946836+00:00",
+        "title": "벨피나 후면 대기 · 대기 → 완료",
+        "detail": "뒤로 이어지는 긴 컬과 두 뿔·날개 막, 청록 옷 하부를 대조했습니다. 부츠를 그대로 두고 어깨·깃·날개 끝만 작게 오르내립니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-11-30T09:20:11.946836+00:00",
+        "title": "벨피나 우측 대기 · 대기 → 완료",
+        "detail": "오른쪽 시선의 윗눈꺼풀, 청록 치마·말린 뿔과 포도주색 머리를 대조했습니다. 발 높이와 작은 호흡을 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-11-30T09:20:11.946836+00:00",
+        "title": "카일 좌측 대기 · 대기 → 완료",
+        "detail": "좌측 안경테와 콧등 연결을 다시 그려 눈을 감아도 황동 렌즈가 분리되지 않습니다. 높은 남색 깃과 가르마가 유지되고 4장 모두 y91에서 부츠를 지지합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-11-30T09:20:11.946836+00:00",
+        "title": "마르타 · 놀람 · 대기 → 완료",
+        "detail": "넓어진 녹색 눈과 올라간 귀·어깨, 짧게 열린 입을 기본과 대조해 놀람이 읽힙니다. 꼬리·이끼색 조끼·크림색 스카프 외형이 일치합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-11-30T09:20:11.946836+00:00",
+        "title": "리리스 · 화남 · 대기 → 완료",
+        "detail": "내려간 눈썹과 좁아진 호박색 눈, 긴장한 턱을 기준 초상과 대조했습니다. 짧은 검푸른 머리, 각진 뿔·날개와 자주 조끼를 유지합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-11-30T09:20:11.946836+00:00",
+        "title": "리리스 좌측 대기 · 대기 → 완료",
+        "detail": "정면 방향처럼 돌지 않고 좌시선·옆 뿔과 날개 대칭에 맞는 모습을 유지합니다. 차분한 호흡과 3번 눈 감김을 발의 안정 위에서 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-11-30T09:20:11.946836+00:00",
+        "title": "리리스 우측 대기 · 대기 → 완료",
+        "detail": "우측의 낮은 눈꺼풀과 각진 뿔·숯빛 날개, 자주 조끼와 포도주색 옷자락이 일치합니다. 눈감기와 작은 흉곽 변화를 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-11-30T09:20:11.946836+00:00",
+        "title": "확장 · 마을 이정표 · 대기 → 완료",
+        "detail": "32px에서 글자 없는 목재 화살판과 작은 돌 받침대를 확인했습니다. 확대와 투명 윤곽·위아래 위치가 맞습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-11-30T09:20:11.946836+00:00",
+        "title": "확장 · 복구 던전 벽 모듈 · 대기 → 완료",
+        "detail": "48px에서 온전한 윗돌과 연속된 벽돌, 아래 띠를 확인했습니다. 기존 석재 팔레트와 규격 크기에 들어오며 실제 맵 타일 접합은 미검증입니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-11-30T09:20:11.946836+00:00",
+        "title": "마르타 · 고유 대기 귀 기울이기 · 대기 → 완료",
+        "detail": "2번에 귀가 음원 쪽으로 기울고 반대쪽 귀 윤곽이 남습니다. 3번은 시선과 꼬리가 뒤따르고 다시 중립으로 돌아옵니다. 2번의 떨어진 표시를 제거한 뒤 발의 지지와 귀가 18px에서 읽히는지 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
         "at": "2026-11-30T09:18:43.402378+00:00",
         "title": "리리스 · 놀람 · 대기 → 완료",
         "detail": "눈과 입이 열리고 어깨가 뒤로 물러서면서 날개가 안쪽으로 접힙니다. 홍채 색·검은 각진 뿔·자주 천 조끼와 같은 얼굴 크기를 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
@@ -63794,75 +64055,15 @@
         "at": "2026-11-30T09:16:12.156947+00:00",
         "title": "에단 우측 걷기 · 대기 → 완료",
         "detail": "1–3번 가까운 밝은 다리가 받치며 소매는 뒤로, 4–6번 먼 어두운 부츠가 받치며 가까운 소매가 앞으로 옵니다. 4번 후방 발끝의 지지, 두 통과, 일정한 부츠·망토·앞치마 및 다리 교대를 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-11-30T09:16:12.156947+00:00",
-        "title": "에단 · 고유 대기 하품 · 대기 → 완료",
-        "detail": "졸린 눈에서 입이 열리고 굽힌 팔의 손이 턱 쪽으로 가며 3번에서 가장 크게 하품합니다. 4번은 입과 손을 내리고 눈을 다시 뜹니다. 패치 앞치마와 부츠 위치가 안정적입니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-11-30T09:12:54.409788+00:00",
-        "title": "브람 정면 대기 · 대기 → 완료",
-        "detail": "정면의 넓은 어깨와 상완·두꺼운 전완·손목이 나뉘고 손이 허리띠 아래까지 닿습니다. 두 부츠가 y91에 안정되고 세 번째 포즈에서 눈을 감았다 뜨며 가슴과 스카프가 부드럽게 반응합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-11-30T09:12:54.409788+00:00",
-        "title": "브람 우측 대기 · 대기 → 완료",
-        "detail": "오른쪽에서 가까운 팔이 상완과 전완을 거쳐 허리띠 아래에 닿고 옆 턱수염·황토색 스카프와 두꺼운 어깨가 정지 기준과 일치합니다. 3번 눈 감김, 부츠의 지지와 작은 호흡을 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-11-30T09:12:54.409788+00:00",
-        "title": "카일 정면 대기 · 대기 → 완료",
-        "detail": "정면의 금속 원형 안경과 청록색 핀, 남색 높은 깃을 유지하고 3번 눈을 감습니다. 발이 고정되고 호흡이 오직 어깨 근처에 나타납니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-11-30T09:12:54.409788+00:00",
-        "title": "카일 우측 대기 · 대기 → 완료",
-        "detail": "오른쪽의 안경테와 옆 렌즈·남색 깃을 유지한 채 3번 눈을 감고 같은 발 지지와 작은 어깨 변화를 보입니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-11-30T09:12:54.409788+00:00",
-        "title": "카일 · 진지함 · 대기 → 완료",
-        "detail": "차분히 내린 눈썹과 닫힌 입, 곧게 편 어깨를 기본과 대조했습니다. 안경·가르마·녹색 눈과 목 핀, 남색 높은 깃이 기준과 일치합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-11-30T09:12:54.409788+00:00",
-        "title": "마르타 · 가벼운 미소 · 대기 → 완료",
-        "detail": "고개를 기울이고 아랫눈꺼풀과 입꼬리를 부드럽게 올려 가벼운 미소로 읽힙니다. 여우 귀·꼬리, 녹색 눈과 초록 조끼·크림 스카프의 외형 및 얼굴 크기를 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-11-30T09:12:54.409788+00:00",
-        "title": "에단 좌측 걷기 · 대기 → 완료",
-        "detail": "좌향의 1–3번에서 밝은 가까운 부츠가, 4–6번에서 어두운 먼 부츠가 접지합니다. 후반 가까운 밝은 소매가 앞으로 오고 발이 통과합니다. 4번에는 뒤끝으로 지지한 뒤 앞발 하중으로 옮기며 달리기처럼 양발이 동시에 뜨지 않습니다. 머리·망토·앞치마가 기준과 일치합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-11-30T08:36:26.259509+00:00",
-        "title": "에단 정면 걷기 · 수정 필요 → 완료",
-        "detail": "두 보폭 지지발의 교대를 수정하고 2·4·6 반대 팔과 소매를 다시 그렸습니다. 확대·18px·GIF 두 주기와 자동·자체·독립 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-11-30T08:36:26.259509+00:00",
-        "title": "에단 후면 걷기 · 수정 필요 → 완료",
-        "detail": "앞주머니·앞쪽 고리를 제거하고 4–6번 팔·지지 자세를 재작화했습니다. 자동·자체·독립 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-11-30T08:31:54.846487+00:00",
-        "title": "에단 · 황당함 · 대기 → 완료",
-        "detail": "고개를 젖히고 옆을 보면서 한 손바닥을 들어 올립니다. 팔짱이나 허리 짚기와 동작이 구별되며 갈색 머리, 붉은 망토와 고리, 패치 앞치마는 기준과 일치합니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다."
-      },
-      {
-        "at": "2026-11-30T08:31:54.846487+00:00",
-        "title": "에단 · 무표정 · 대기 → 완료",
-        "detail": "중립의 둥근 눈과 다르게 윗눈꺼풀을 낮추고 입·눈썹을 편평하게 유지한 절제된 무표정입니다. 같은 머리, 얼굴형, 색상·앞치마와 붉은 망토의 구도를 확인했습니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다."
       }
     ],
     "schedulerRun": {
-      "at": "2026-11-30T09:18:31.001329+00:00",
+      "at": "2026-11-30T09:19:59.809296+00:00",
       "status": "produced",
-      "detail": "예약 실행 신규 26개·72프레임(애니메이션 60, 정지 12). 누적 419/2300개·642/6368프레임. 기존 검수 완료 교체 0개. 온실, 축사 난방기, 마법 부여 작업대, 마을 참나무, 체스판과 추억 아이콘을 실제 게임 규격 크기로 검수했습니다. 브람은 고유 근육 자랑, 카일은 안경 고쳐 쓰기를 제작했습니다. 확장 작업군 9개 아래에서 개별 등록 16개의 진행을 추적하고 전체 수량은 미확정으로 유지합니다. 던전 벽 및 나머지 직원 동작을 제작·재검수 중입니다. 신규 ID 및 검수 프레임 animation bram-idle-down 4, bram-idle-left 4, bram-idle-up 4, bram-idle-right 4, kyle-idle-down 4, kyle-idle-up 4, kyle-idle-right 4, lilith-idle-down 4, lilith-idle-up 4, ethan-walk-left 6, ethan-walk-right 6, exp-kyle-idle-adjust-glasses 4, exp-bram-flex-pose 4, exp-ethan-idle-yawn 4 / portrait kyle-portrait-serious 1, marta-portrait-gentle-smile 1, marta-portrait-broad-laugh 1, marta-portrait-serious 1, lilith-portrait-gentle-smile 1, lilith-portrait-surprise 1 / sprite exp-greenhouse 1, exp-livestock-heater 1, exp-chess-set 1, exp-enchantment-bench 1, exp-village-oak 1, exp-event-memory-icon 1.",
-      "verifiedAssets": 419,
-      "verifiedFrames": 642
+      "detail": "예약 실행 신규 38개·108프레임(애니메이션 92, 정지 16). 누적 431/2300개·678/6368프레임. 기존 검수 완료 교체 0개. 카일·브람·리리스·벨피나의 기본 대기 4방향과 에단 기본 걷기 4방향을 모두 게시했습니다. 이번 묶음에서 좌측 안경테 연결, 마르타의 분리 표시를 재작화했고 마을 이정표 및 복구 던전 벽을 검수했습니다. 폐허 벽과 두 고유 대기, 이벤트 일러스트 및 남은 표정 후보를 독립 검수 중입니다. 신규 ID 및 검수 프레임 animation bram-idle-down 4, bram-idle-left 4, bram-idle-up 4, bram-idle-right 4, belpina-idle-down 4, belpina-idle-left 4, belpina-idle-up 4, belpina-idle-right 4, kyle-idle-down 4, kyle-idle-left 4, kyle-idle-up 4, kyle-idle-right 4, lilith-idle-down 4, lilith-idle-left 4, lilith-idle-up 4, lilith-idle-right 4, ethan-walk-left 6, ethan-walk-right 6, exp-kyle-idle-adjust-glasses 4, exp-marta-idle-listen 4, exp-bram-flex-pose 4, exp-ethan-idle-yawn 4 / portrait kyle-portrait-serious 1, marta-portrait-gentle-smile 1, marta-portrait-broad-laugh 1, marta-portrait-surprise 1, marta-portrait-serious 1, lilith-portrait-gentle-smile 1, lilith-portrait-surprise 1, lilith-portrait-angry 1 / sprite exp-greenhouse 1, exp-livestock-heater 1, exp-chess-set 1, exp-enchantment-bench 1, exp-village-oak 1, exp-village-waymarker 1, exp-dungeon-restored-wall 1, exp-event-memory-icon 1.",
+      "verifiedAssets": 431,
+      "verifiedFrames": 678
     }
   },
-  "generatedAt": "2026-11-30T09:18:43.402378+00:00"
+  "generatedAt": "2026-11-30T09:20:11.946836+00:00"
 }

@@ -2958,7 +2958,8 @@
         },
         "surprise": {
           "assetId": "marta-portrait-surprise",
-          "available": false
+          "available": true,
+          "image": "assets/marta-portrait-surprise/marta-portrait-surprise.png"
         },
         "flustered": {
           "assetId": "marta-portrait-flustered",
@@ -3045,7 +3046,8 @@
         },
         "angry": {
           "assetId": "lilith-portrait-angry",
-          "available": false
+          "available": true,
+          "image": "assets/lilith-portrait-angry/lilith-portrait-angry.png"
         },
         "dissatisfied": {
           "assetId": "lilith-portrait-dissatisfied",
