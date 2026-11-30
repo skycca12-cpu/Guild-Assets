@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>던전은 오늘도 영업 중 · 에셋 현황</title><link rel="stylesheet" href="style.css"></head>
 <body><header><div><small>던전은 오늘도 영업 중</small><h1>에셋 제작 현황</h1></div><span id="updated" role="status">목록 불러오는 중</span></header>
-<main>
+<main><style>[hidden]{display:none!important}.dash-tabs{display:flex;gap:12px;margin:16px 0}.dash-tabs a{padding:10px 16px;border:1px solid #64748b;border-radius:8px;color:inherit;text-decoration:none}.dash-tabs a[aria-current=page]{background:#475569;color:white}.dialog-card{border:1px solid #64748b;border-radius:10px;padding:16px;margin:12px 0}.dialog-card pre{white-space:pre-wrap;overflow-wrap:anywhere}.dialog-card p{margin:10px 0}</style><div class="dash-tabs" aria-label="제작 현황 탭"><a id="tab-assets" href="#assets">그래픽 에셋</a><a id="tab-dialog" href="#dialogue">대사·이벤트</a></div><div id="asset-panel">
 <section class="summary"><div><h2>전체 진행률</h2><strong id="percent">—</strong><p id="counts"></p><progress id="overall" value="0" max="100" aria-label="전체 진행률"></progress></div><div><h2>제작 중</h2><div id="active"></div></div><div><h2>최근 검수</h2><div id="recent"></div></div></section>
 <section class="summary briefing" aria-label="작업 브리핑">
 <div><h2>제작과 검수</h2><dl id="quality-counts"></dl></div>
@@ -11,4 +11,4 @@
 <div class="workspace"><nav aria-label="에셋 카테고리"><h2>카테고리</h2><div id="categories"></div></nav>
 <section class="listing"><div class="filters"><label>에셋 검색 <input id="search" type="search" placeholder="이름 또는 ID"></label><label>상태 <select id="status"><option value="">전체</option><option value="complete">완료</option><option value="active">제작 중</option><option value="waiting">대기</option><option value="revision">수정 필요</option><option value="failed">실패</option></select></label></div><div id="items"></div><button id="more" hidden>더 보기</button></section>
 <aside id="details"><h2>에셋 미리보기</h2><p>목록에서 에셋을 선택하세요.</p></aside></div>
-</main><script src="board.js" defer></script></body></html>
+</div><section id="dialog-panel" hidden><section class="summary"><div><h2>대사·이벤트 제작 현황</h2><strong id="dialog-count">—</strong><p id="dialog-unique"></p><p id="dialog-state" role="status"></p><button id="dialog-refresh">새로고침</button></div></section><div class="filters"><label>대사 검색 <input id="dialog-search" type="search" placeholder="대사, 캐릭터, 상황"></label><label>캐릭터 <select id="dialog-speaker"><option value="">전체</option></select></label><label>장소 <select id="dialog-location"><option value="">전체</option></select></label></div><p id="dialog-match"></p><div id="dialog-results"></div><button id="dialog-more" hidden>더 보기</button></section></main><script src="board.js" defer></script><script src="dialogue.js" defer></script></body></html>
