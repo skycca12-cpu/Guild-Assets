@@ -1,0 +1,69 @@
+{
+  "characterId": "kyle",
+  "action": "deliver",
+  "direction": null,
+  "frameSize": {
+    "width": 96,
+    "height": 96
+  },
+  "frameCount": 4,
+  "frameOrder": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "frameDurationsMs": [
+    180,
+    200,
+    280,
+    240
+  ],
+  "cycleDurationMs": 900,
+  "poses": [
+    "hold",
+    "advance",
+    "release",
+    "recover"
+  ],
+  "footAnchor": {
+    "x": 48,
+    "y": 92
+  },
+  "propAnchors": {},
+  "drawSize": 18,
+  "tileSize": 16,
+  "sampler": "nearest",
+  "loop": false,
+  "sheet": "kyle_deliver_sheet.png",
+  "frames": [
+    {
+      "x": 0,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "kyle_deliver_01.png"
+    },
+    {
+      "x": 96,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "kyle_deliver_02.png"
+    },
+    {
+      "x": 192,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "kyle_deliver_03.png"
+    },
+    {
+      "x": 288,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "kyle_deliver_04.png"
+    }
+  ]
+}

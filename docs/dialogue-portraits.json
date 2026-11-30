@@ -143,11 +143,13 @@
         },
         "thoughtful": {
           "assetId": "sophia-portrait-05",
-          "available": false
+          "available": true,
+          "image": "assets/sophia-portrait-05/sophia-portrait-05.png"
         },
         "angry": {
           "assetId": "sophia-portrait-06",
-          "available": false
+          "available": true,
+          "image": "assets/sophia-portrait-06/sophia-portrait-06.png"
         },
         "broad-laugh": {
           "assetId": "sophia-portrait-07",
@@ -156,7 +158,8 @@
         },
         "sad": {
           "assetId": "sophia-portrait-08",
-          "available": false
+          "available": true,
+          "image": "assets/sophia-portrait-08/sophia-portrait-08.png"
         },
         "wink": {
           "assetId": "sophia-portrait-09",
@@ -3113,7 +3116,8 @@
         },
         "tired": {
           "assetId": "lilith-portrait-tired",
-          "available": false
+          "available": true,
+          "image": "assets/lilith-portrait-tired/lilith-portrait-tired.png"
         },
         "bewildered": {
           "assetId": "lilith-portrait-bewildered",

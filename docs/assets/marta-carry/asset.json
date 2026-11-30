@@ -1,0 +1,25 @@
+{
+  "pngs": [
+    "marta_carry_01.png",
+    "marta_carry_02.png",
+    "marta_carry_03.png",
+    "marta_carry_04.png"
+  ],
+  "durationsMs": [
+    190,
+    210,
+    210,
+    240
+  ],
+  "footAnchor": {
+    "x": 48,
+    "y": 92
+  },
+  "sheet": "marta_carry_sheet.png",
+  "gif": "marta_carry_loop.gif",
+  "gifLayout": "elena-review",
+  "preview": "marta_carry_preview.png",
+  "sourceMetadata": "marta_carry_animation.json",
+  "loop": false,
+  "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
+}
