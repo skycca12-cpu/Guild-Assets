@@ -370,6 +370,10 @@
         "right": [
           19,
           19
+        ],
+        "down": [
+          16,
+          19
         ]
       },
       "clockwiseOrder": [
@@ -378,7 +382,7 @@
         "up",
         "right"
       ],
-      "frontSeatPointStatus": "기존 정면 의자는 재사용. 정면 착석점 및 실제 캐릭터 좌표는 연동 때 확인."
+      "frontSeatPointStatus": "기존 정면의 좌판 내부 좌표를 확인했습니다. 실제 캐릭터 착석점은 게임에서 검증이 필요합니다."
     },
     "issue5": {
       "barn": "farm-11",

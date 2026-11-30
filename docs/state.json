@@ -4719,16 +4719,43 @@
         96
       ],
       "species": "human",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "kyle_walk_up_01.png",
+          "kyle_walk_up_02.png",
+          "kyle_walk_up_03.png",
+          "kyle_walk_up_04.png",
+          "kyle_walk_up_05.png",
+          "kyle_walk_up_06.png"
+        ],
+        "metadata": "kyle_walk_up_animation.json",
+        "sheet": "kyle_walk_up_sheet.png",
+        "gif": "kyle_walk_up_loop.gif",
+        "preview": "kyle_walk_up_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796047856994103115,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "302fcc50ffd3d1601894da2fd4ad7857e2eaf66fd1faee2f816df4ffa01fcfe8",
+        "visualNotes": "1–3 왼쪽 부츠가 y91 x40–46에서, 4–6 오른쪽 부츠가 x47–54에 닿습니다. 수정된 5번은 반대쪽 부츠가 올라가고 오른쪽 손이 보이는 위상을 유지합니다. 후면 머리·금속 파이핑과 제복이 유지되며 18px에서 양발이 번갈아 지지합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-11-30T14:10:56.993707+00:00"
+      },
+      "verifiedFrames": 6,
+      "timing": [
+        130,
+        120,
+        110,
+        130,
+        120,
+        110
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "kyle-static-right",
@@ -60046,7 +60073,7 @@
       "direction": "down",
       "interaction": false,
       "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증",
-      "status": "revision",
+      "status": "complete",
       "files": {
         "pngs": [
           "bram_flex-pose_01.png",
@@ -60060,16 +60087,16 @@
         "preview": "bram_flex-pose_preview.png"
       },
       "errors": [],
-      "updated": 1796030290694973797,
+      "updated": 1796047988729145535,
       "quality": {
         "filesGenerated": true,
         "fileCheck": "passed",
         "visualCheck": "passed",
         "motionRuleset": "motion-v1",
         "motionFindings": [],
-        "signature": "fecfd030c1e7e620beddb8c6bccb4c37538007c139b91d7c053ad49724db05d0",
-        "visualNotes": "준비 때 손을 펼쳤다가 자연스러운 팔꿈치 연결을 따라 위팔을 굽히고 3번에 이두와 주먹을 보여 줍니다. 어깨·긴 전완·스카프와 정렬된 부츠로 브람 체형을 유지하고 4번에 힘을 풉니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
-        "visualCheckedAt": "2026-11-30T09:18:10.694556+00:00"
+        "signature": "2389e7377392f0c98f56b73ee18d469fa9a1347ea497dabfa1f0a75ac010665e",
+        "visualNotes": "1번 넓은 어깨·두꺼운 상완과 전완, 2번 손을 여는 준비, 3번 들어 올린 주먹까지의 팔꿈치·손목 외곽과 완만해진 근육 윤곽, 4번 힘을 풀고 손이 내려가는 자세를 확인했습니다. 앞선 게시본보다 팔꿈치부터 손목까지 길이가 분명하며 근육질 체형과 옷·수염을 유지합니다. 목·허리·다리의 동일한 높이와 y91에 있는 두 부츠, 18px와 880ms GIF 전환을 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-11-30T14:13:07.868335+00:00"
       },
       "verifiedFrames": 4,
       "timing": [
@@ -60080,7 +60107,7 @@
       ],
       "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다.",
       "review": {
-        "pending": true,
+        "pending": false,
         "note": "사용자 시각 검수: 브람의 한 팔을 굽혀 근육을 자랑하는 포즈에서 팔이 지나치게 작고 짧아 보임. 기존 #2의 체형 수정과 연계하되 해당 동작을 별도로 검증. 기본 승인 체형 대비 어깨, 상완, 전완, 손 크기 및 근육 볼륨을 유지하고 관절 굽힘에 따른 원근만 자연스럽게 적용. 모든 방향과 시작/중간/종료 프레임 및 18px 표시를 실제 비교. 오크와의 근육 교감 동작도 같은 기준 적용. 정확한 파일 경로와 프레임 번호는 아직 미확인으로 제작자가 식별할 것. 다른 제작을 중단하지 말고 재작업 큐에 반영.",
         "at": "2026-11-30T09:33:10Z",
         "source": "github",
@@ -60458,14 +60485,14 @@
       "revision": 0
     },
     "공통 생활 애니메이션": {
-      "done": 55,
+      "done": 56,
       "total": 216,
-      "framesDone": 254,
+      "framesDone": 260,
       "framesTotal": 1044,
       "unscoped": 0,
-      "generated": 55,
-      "filePassed": 55,
-      "visualPassed": 55,
+      "generated": 56,
+      "filePassed": 56,
+      "visualPassed": 56,
       "failed": 0,
       "revision": 0
     },
@@ -60482,16 +60509,16 @@
       "revision": 0
     },
     "역할별 전용 애니메이션": {
-      "done": 12,
+      "done": 13,
       "total": 52,
-      "framesDone": 48,
+      "framesDone": 52,
       "framesTotal": 208,
       "unscoped": 0,
       "generated": 13,
       "filePassed": 13,
       "visualPassed": 13,
       "failed": 0,
-      "revision": 1
+      "revision": 0
     },
     "모험가 10직업": {
       "done": 0,
@@ -60651,22 +60678,20 @@
     }
   },
   "totals": {
-    "done": 449,
+    "done": 451,
     "total": 2304,
-    "framesDone": 717,
+    "framesDone": 727,
     "framesTotal": 6375,
     "unscoped": 0,
-    "generated": 450,
-    "filePassed": 450,
-    "visualPassed": 450,
+    "generated": 451,
+    "filePassed": 451,
+    "visualPassed": 451,
     "failed": 0,
-    "revision": 1
+    "revision": 0
   },
   "briefing": {
     "active": [],
-    "revisions": [
-      "exp-bram-flex-pose"
-    ],
+    "revisions": [],
     "remaining": [
       "sophia-static-down",
       "sophia-idle-down",
@@ -60743,7 +60768,6 @@
       "belpina-talk",
       "belpina-clean",
       "kyle-walk-left",
-      "kyle-walk-up",
       "kyle-walk-right",
       "kyle-portrait-03",
       "kyle-portrait-06",
@@ -62524,14 +62548,19 @@
       "ethan-run-right"
     ],
     "next": [
-      "exp-bram-flex-pose",
-      "kyle-walk-up",
       "bram-walk-left",
       "bram-walk-right",
       "kyle-walk-left",
-      "kyle-walk-right"
+      "kyle-walk-right",
+      "marta-walk-down",
+      "lilith-walk-down"
     ],
     "history": [
+      {
+        "at": "2026-11-30T14:14:04.327258+00:00",
+        "title": "브람 근육 동작 및 카일 후면 걷기 검수 완료",
+        "detail": "예약 실행 신규 14개·38프레임(애니메이션 30, 정지 8). 누적 451/2304개·727/6375프레임. 기존 검수 완료 교체 1개·4프레임. Issue #3 브람 정면 근육 동작의 준비·중간·최종 자세에서 상완·전완 길이와 몸통 비율을 수정하고 4프레임을 교체했습니다. 카일 후면 걷기 5번의 지지발과 팔 교대도 재작화하여 신규 6프레임을 검수했습니다. 재시작 전 게시된 신규 44개·119프레임과 이번 복구 실행을 분리해 집계합니다. Issue #4·#5는 그래픽 결과 및 좌표를 연결했습니다. 게임 착석·충돌·날씨·축사 크기·오크 연계는 실제 게임에서 미검증입니다. 확장 전체 수량은 미확정입니다. 교체 ID exp-bram-flex-pose."
+      },
       {
         "at": "2026-11-30T14:08:36.379308+00:00",
         "title": "의자 4방향 원화와 참나무 약한 바람 게시",
@@ -62905,12 +62934,10 @@
           },
           "flex-pose": {
             "missing": [],
-            "pending": [
-              "down"
-            ]
+            "pending": []
           }
         },
-        "actionsPending": 19
+        "actionsPending": 18
       },
       "belpina": {
         "directions": {
@@ -62960,7 +62987,6 @@
           "walk": {
             "missing": [
               "left",
-              "up",
               "right"
             ],
             "pending": []
@@ -62979,7 +63005,7 @@
             "pending": []
           }
         },
-        "actionsPending": 19
+        "actionsPending": 18
       },
       "player": {
         "directions": {
@@ -64309,6 +64335,16 @@
     },
     "statusHistory": [
       {
+        "at": "2026-11-30T14:14:33.343833+00:00",
+        "title": "카일 후면 걷기 · 대기 → 완료",
+        "detail": "1–3 왼쪽 부츠가 y91 x40–46에서, 4–6 오른쪽 부츠가 x47–54에 닿습니다. 수정된 5번은 반대쪽 부츠가 올라가고 오른쪽 손이 보이는 위상을 유지합니다. 후면 머리·금속 파이핑과 제복이 유지되며 18px에서 양발이 번갈아 지지합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-11-30T14:14:33.343833+00:00",
+        "title": "브람 · 고유 대기 한 팔 근육 자랑 · 수정 필요 → 완료",
+        "detail": "사용자 시각 검수: 브람의 한 팔을 굽혀 근육을 자랑하는 포즈에서 팔이 지나치게 작고 짧아 보임. 기존 #2의 체형 수정과 연계하되 해당 동작을 별도로 검증. 기본 승인 체형 대비 어깨, 상완, 전완, 손 크기 및 근육 볼륨을 유지하고 관절 굽힘에 따른 원근만 자연스럽게 적용. 모든 방향과 시작/중간/종료 프레임 및 18px 표시를 실제 비교. 오크와의 근육 교감 동작도 같은 기준 적용. 정확한 파일 경로와 프레임 번호는 아직 미확인으로 제작자가 식별할 것. 다른 제작을 중단하지 말고 재작업 큐에 반영."
+      },
+      {
         "at": "2026-11-30T14:09:02.889798+00:00",
         "title": "카일 정면 걷기 · 대기 → 완료",
         "detail": "1–3 왼발, 4–6 오른발이 y91에 접지합니다. 2번에서 오른팔, 4–5에서 왼팔이 지지발과 반대로 전진하고 3·6에서 팔이 중립으로 옵니다. 안경·금속 테두리·남색 더블릿을 유지하며 두 발이 동시에 뜨지 않습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
@@ -64447,25 +64483,15 @@
         "at": "2026-11-30T09:20:11.946836+00:00",
         "title": "벨피나 정면 대기 · 대기 → 완료",
         "detail": "정면에서 속이 말린 밝은 뿔과 보랏빛 날개, 긴 포도주색 머리·청록 랩 의상을 확인했습니다. 양발을 그대로 둔 채 눈을 잠깐 감고 날개 끝이 호흡에 작게 반응합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-11-30T09:20:11.946836+00:00",
-        "title": "벨피나 좌측 대기 · 대기 → 완료",
-        "detail": "좌측을 보는 한쪽 눈과 가슴부터 허리까지 이어지는 청록 랩, 크림색 뿔·머리와 날개를 대조했습니다. 발 위치를 두고 3번에 눈을 감았다 뜹니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-11-30T09:20:11.946836+00:00",
-        "title": "벨피나 후면 대기 · 대기 → 완료",
-        "detail": "뒤로 이어지는 긴 컬과 두 뿔·날개 막, 청록 옷 하부를 대조했습니다. 부츠를 그대로 두고 어깨·깃·날개 끝만 작게 오르내립니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
       }
     ],
     "schedulerRun": {
-      "at": "2026-11-30T14:08:48.135730+00:00",
+      "at": "2026-11-30T14:14:16.929193+00:00",
       "status": "produced",
-      "detail": "예약 실행 신규 13개·32프레임(애니메이션 24, 정지 8). 누적 449/2304개·717/6375프레임. 기존 검수 완료 교체 0개. Issue #4 정면을 재사용한 의자 3방향 별도 원화와 배치·접근·좌판 좌표 시안을 제공했습니다. Issue #5는 참나무의 하부를 고정한 약한 바람 GIF를 게시하고 축사 64px 원본·60×51px 불투명 영역·2×1 임시 배치 규격을 분리해 기록했습니다. 게임의 충돌·착석·날씨·건축 및 축사 크기 원인은 미검증입니다. 카일 정면 걷기, 리리스 턱 괴기, 벨피나 진지함을 검수했습니다. 브람 팔과 카일 후면 걷기 각 수정본은 재검수 중입니다. 신규 ID 및 검수 프레임 animation bram-walk-down 6, kyle-walk-down 6, exp-lilith-idle-chin-rest 4, exp-belpina-idle-wave 4, exp-village-oak-breeze 4 / portrait bram-portrait-03 1, bram-portrait-05 1, belpina-portrait-03 1, kyle-portrait-02 1, belpina-portrait-serious 1 / sprite exp-guild-chair-left 1, exp-guild-chair-up 1, exp-guild-chair-right 1.",
-      "verifiedAssets": 449,
-      "verifiedFrames": 717
+      "detail": "예약 실행 신규 14개·38프레임(애니메이션 30, 정지 8). 누적 451/2304개·727/6375프레임. 기존 검수 완료 교체 1개·4프레임. Issue #3 브람 정면 근육 동작의 준비·중간·최종 자세에서 상완·전완 길이와 몸통 비율을 수정하고 4프레임을 교체했습니다. 카일 후면 걷기 5번의 지지발과 팔 교대도 재작화하여 신규 6프레임을 검수했습니다. 재시작 전 게시된 신규 44개·119프레임과 이번 복구 실행을 분리해 집계합니다. Issue #4·#5는 그래픽 결과 및 좌표를 연결했습니다. 게임 착석·충돌·날씨·축사 크기·오크 연계는 실제 게임에서 미검증입니다. 확장 전체 수량은 미확정입니다. 교체 ID exp-bram-flex-pose. 신규 ID 및 검수 프레임 animation bram-walk-down 6, kyle-walk-down 6, kyle-walk-up 6, exp-lilith-idle-chin-rest 4, exp-belpina-idle-wave 4, exp-village-oak-breeze 4 / portrait bram-portrait-03 1, bram-portrait-05 1, belpina-portrait-03 1, kyle-portrait-02 1, belpina-portrait-serious 1 / sprite exp-guild-chair-left 1, exp-guild-chair-up 1, exp-guild-chair-right 1.",
+      "verifiedAssets": 451,
+      "verifiedFrames": 727
     }
   },
-  "generatedAt": "2026-11-30T14:09:02.889798+00:00"
+  "generatedAt": "2026-11-30T14:14:33.343833+00:00"
 }
