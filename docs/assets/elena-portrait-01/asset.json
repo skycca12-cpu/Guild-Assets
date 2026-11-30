@@ -4,11 +4,9 @@
   ],
   "portrait": {
     "characterId": "elena",
-    "expression": "기본",
+    "expressionId": "neutral",
     "width": 512,
-    "height": 512,
-    "source": "승인 엘레나 4방향 스프라이트의 외형·의상·색상.",
-    "composition": "head-through-natural-waist"
+    "height": 512
   },
-  "notes": "허리까지 보이는 512px 투명 재작화 초상화. 실제 게임 대화창 크롭·교체는 미검증입니다."
+  "notes": "512×512 대화·비서 공용. 실제 게임 UI 연동은 미검증입니다."
 }

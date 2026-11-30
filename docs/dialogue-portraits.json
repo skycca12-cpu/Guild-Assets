@@ -38,7 +38,8 @@
       "expressions": {
         "neutral": {
           "assetId": "elena-portrait-01",
-          "available": false
+          "available": true,
+          "image": "assets/elena-portrait-01/elena_portrait_01.png"
         },
         "gentle-smile": {
           "assetId": "elena-portrait-02",
@@ -3065,7 +3066,8 @@
       "expressions": {
         "neutral": {
           "assetId": "lilith-portrait-neutral",
-          "available": false
+          "available": true,
+          "image": "assets/lilith-portrait-neutral/lilith-portrait-neutral.png"
         },
         "gentle-smile": {
           "assetId": "lilith-portrait-gentle-smile",

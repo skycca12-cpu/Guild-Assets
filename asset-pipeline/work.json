@@ -1,12 +1,17 @@
 {
   "next": [
-    "elena-portrait-01",
-    "lilith-portrait-neutral",
     "lilith-walk-down",
     "lilith-walk-up",
-    "lilith-walk-left"
+    "lilith-walk-left",
+    "lilith-walk-right",
+    "lilith-portrait-gentle-smile"
   ],
   "history": [
+    {
+      "at": "2026-11-30T22:50:16.424419+00:00",
+      "title": "엘레나·리리스 기본 초상화 검수 게시",
+      "detail": "수동 실행 신규 4개·10프레임(애니메이션 8, 정지 2). 누적 547/2312개·1025/6389프레임. 기존 검수 완료 교체 14개·26프레임. 이슈 #13의 기본 초상화를 기존 캐릭터와 같은 512px 원본과 표시 크기에서 대조했다. 엘레나의 둥근 꿀빛 올림머리, 양옆 웨이브와 주황 리본 위치를 유지했으며 새 표정 제작에 쓸 기준으로 저장했다. 리리스 기본 초상화도 기존 ID와 경로에 교체했다. 교체 ID elena-static-down, elena-static-left, elena-static-up, elena-static-right, elena-portrait-01, lilith-portrait-neutral, lilith-static-down, lilith-idle-down, lilith-static-left, lilith-idle-left, lilith-static-up, lilith-idle-up, lilith-static-right, lilith-idle-right. 신규 ID 및 검수 프레임 animation exp-lilith-idle-beckon 4, exp-lilith-rescue-smoke 4 / sprite exp-lilith-feather-duster 1, exp-guild-dust-overlay 1."
+    },
     {
       "at": "2026-11-30T22:47:35.730080+00:00",
       "title": "리리스 기본 4방향 대기와 구조 연기 게시",
