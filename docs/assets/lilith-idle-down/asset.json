@@ -1,0 +1,25 @@
+{
+  "pngs": [
+    "lilith_idle_down_01.png",
+    "lilith_idle_down_02.png",
+    "lilith_idle_down_03.png",
+    "lilith_idle_down_04.png"
+  ],
+  "durationsMs": [
+    350,
+    240,
+    130,
+    300
+  ],
+  "footAnchor": {
+    "x": 48,
+    "y": 92
+  },
+  "sheet": "lilith_idle_down_sheet.png",
+  "gif": "lilith_idle_down_loop.gif",
+  "gifLayout": "elena-review",
+  "preview": "lilith_idle_down_preview.png",
+  "sourceMetadata": "lilith_idle_down_animation.json",
+  "loop": true,
+  "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
+}

@@ -1,0 +1,25 @@
+{
+  "pngs": [
+    "kyle_idle_up_01.png",
+    "kyle_idle_up_02.png",
+    "kyle_idle_up_03.png",
+    "kyle_idle_up_04.png"
+  ],
+  "durationsMs": [
+    350,
+    240,
+    130,
+    300
+  ],
+  "footAnchor": {
+    "x": 48,
+    "y": 92
+  },
+  "sheet": "kyle_idle_up_sheet.png",
+  "gif": "kyle_idle_up_loop.gif",
+  "gifLayout": "elena-review",
+  "preview": "kyle_idle_up_preview.png",
+  "sourceMetadata": "kyle_idle_up_animation.json",
+  "loop": true,
+  "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
+}

@@ -1,13 +1,19 @@
 {
   "next": [
-    "ethan-walk-right",
     "kyle-idle-left",
-    "kyle-idle-up",
-    "bram-idle-left",
-    "bram-idle-up",
-    "lilith-portrait-gentle-smile"
+    "lilith-idle-left",
+    "lilith-idle-right",
+    "belpina-idle-up",
+    "belpina-idle-right",
+    "exp-bram-flex-pose",
+    "exp-kyle-idle-adjust-glasses"
   ],
   "history": [
+    {
+      "at": "2026-11-30T09:15:48.518932+00:00",
+      "title": "에단 4방향 걷기와 하품, 브람 4방향 대기",
+      "detail": "예약 실행 신규 17개·57프레임(애니메이션 52, 정지 5). 누적 410/2297개·627/6359프레임. 기존 검수 완료 교체 0개. 에단 우측 걷기 및 하품, 브람의 후면·좌측, 카일 후면, 리리스의 정면·후면 대기와 인물 표정을 검수했습니다. 카일 좌측 안경테 연결과 마르타 귀 기울이기 주변의 분리된 표시를 수정 중입니다. 시설 및 소품은 별도 검수 중입니다."
+    },
     {
       "at": "2026-11-30T09:12:35.208577+00:00",
       "title": "에단 좌측 걷기와 브람·카일 대기 중간 게시",
