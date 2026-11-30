@@ -1,11 +1,20 @@
 {
   "next": [
-    "sophia-portrait-confident",
-    "sophia-dialogue-background",
-    "lilith-run-down",
-    "lilith-run-left"
+    "sophia-sit",
+    "sophia-seated",
+    "sophia-stand",
+    "sophia-carry",
+    "sophia-deliver",
+    "sophia-read",
+    "sophia-eat",
+    "sophia-drink"
   ],
   "history": [
+    {
+      "at": "2026-11-30T23:40:09.800285+00:00",
+      "title": "리리스 달리기 4방향과 소피아 표정 전체",
+      "detail": "이번 실행 신규 20개·59프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 599/2319개·1168/6404프레임. 리리스의 정면·좌향 달리기에서 양쪽 지지발 교대를 다시 그렸습니다. 소피아 자신감과 512px 배경을 추가해 공통 15종과 윙크를 대화 카드에서 모두 확인했습니다. 신규 sophia-portrait-09 1프레임, sophia-portrait-dissatisfied 1프레임, sophia-portrait-shy 1프레임, sophia-portrait-serious 1프레임, sophia-portrait-tired 1프레임, sophia-portrait-bewildered 1프레임, sophia-portrait-confident 1프레임, sophia-portrait-moved 1프레임, lilith-eat 6프레임, lilith-drink 6프레임, lilith-read 4프레임, lilith-sleep 4프레임, lilith-wake 4프레임, lilith-run-down 6프레임, lilith-run-left 6프레임, lilith-run-up 6프레임, lilith-run-right 6프레임, exp-open-ledger 1프레임, exp-guild-bed-left 1프레임, sophia-dialogue-background 1프레임."
+    },
     {
       "at": "2026-11-30T23:37:55.698591+00:00",
       "title": "소피아 표정 7종과 리리스 달리기 두 방향",

@@ -205,13 +205,26 @@
         },
         "confident": {
           "assetId": "sophia-portrait-confident",
-          "available": false
+          "available": true,
+          "image": "assets/sophia-portrait-confident/sophia-portrait-confident.png"
         },
         "moved": {
           "assetId": "sophia-portrait-moved",
           "available": true,
           "image": "assets/sophia-portrait-moved/sophia-portrait-moved.png"
         }
+      },
+      "background": {
+        "assetId": "sophia-dialogue-background",
+        "image": "assets/sophia-dialogue-background/sophia-dialogue-background.png",
+        "size": [
+          512,
+          512
+        ],
+        "drawOrder": [
+          "background",
+          "portrait"
+        ]
       }
     },
     "bram": {
