@@ -28,9 +28,18 @@
     },
     "visibility": {
       "pivot": "bottom-center",
-      "separateOcclusionAsset": false
+      "separateOcclusionAsset": true,
+      "drawOrder": [
+        "back",
+        "actor",
+        "front"
+      ],
+      "layers": {
+        "back": "kitchen-01-layer-back.png",
+        "front": "kitchen-01-layer-front.png"
+      }
     },
     "integration": "draft; gameplay collision and approach need in-engine verification"
   },
-  "notes": "48px 투명 에셋. 배치·충돌·가림은 게임 연동에서 별도 검증합니다."
+  "notes": "원본 좌표를 공유하는 앞뒤 가림 PNG를 제공합니다. 실제 게임 인물 위치·충돌 및 식기 배치는 미검증입니다."
 }

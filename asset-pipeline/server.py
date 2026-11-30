@@ -75,6 +75,41 @@ def load_occlusion(folder, visibility, base):
     return names,paths
 
 
+def prop_attachment_paths(source, required, frame_size):
+    def valid_point(point, size):
+        return isinstance(point,dict) and all(
+            type(point.get(axis)) is int and 0<=point[axis]<limit
+            for axis,limit in zip(('x','y'),size)
+        )
+
+    anchors=source.get('propAnchors',{})
+    bindings=source.get('propBindings',{})
+    if not isinstance(anchors,dict) or not isinstance(bindings,dict):
+        raise ValueError('소품 연결 규격 불일치')
+    for role,points in anchors.items():
+        if role=='convention': continue
+        if not isinstance(points,list) or len(points)!=required:
+            raise ValueError(f'{role} 소품 좌표와 프레임 수 불일치')
+        if any(not valid_point(point,frame_size) for point in points if point is not None):
+            raise ValueError(f'{role} 소품 좌표가 프레임 범위를 벗어남')
+    paths=[]
+    for role,binding in bindings.items():
+        key=binding.get('assetId') if isinstance(binding,dict) else None
+        if role not in anchors or role=='convention' or not isinstance(key,str) or not ID.fullmatch(key):
+            raise ValueError(f'{role} 소품 연결 항목 불일치')
+        path=getfile(ASSETS/key,binding.get('png'))
+        if path.suffix.lower()!='.png':
+            raise ValueError(f'{role} 소품 PNG 필요')
+        size,count=inspect_image(path)
+        preview=binding.get('previewSize')
+        if count!=1 or not valid_point(binding.get('sourcePivot'),size):
+            raise ValueError(f'{role} 소품 원점이 PNG 범위를 벗어남')
+        if not isinstance(preview,list) or len(preview)!=2 or any(type(n) is not int or n<1 for n in preview):
+            raise ValueError(f'{role} 소품 미리보기 규격 불일치')
+        paths.append(path)
+    return paths
+
+
 def report(row):
     key=row['id']
     folder=ASSETS/key
@@ -149,6 +184,7 @@ def report(row):
                     'frameCount':required,'frameSize':dict(zip(('width','height'),row.get('size',[]))),
                     'frameDurationsMs':timing,'footAnchor':anchor,'loop':meta.get('loop',True),'sheet':meta.get('sheet')}.items()):
                     errors.append('JSON과 애니메이션 규격 불일치')
+                paths.extend(prop_attachment_paths(source,required,tuple(row['size'])))
                 definitions=source.get('frames',[])
                 if len(definitions)!=required or [f.get('image') for f in definitions]!=names or source.get('frameOrder')!=list(range(required)):
                     errors.append('JSON 프레임 순서 또는 경로 불일치')

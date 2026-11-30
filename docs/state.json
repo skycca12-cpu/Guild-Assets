@@ -7692,7 +7692,7 @@
         "preview": "elena_reception-ledger_preview.png"
       },
       "errors": [],
-      "updated": 1795990379439068292,
+      "updated": 1796018917641010426,
       "quality": {
         "filesGenerated": true,
         "fileCheck": "passed",
@@ -7740,7 +7740,7 @@
         "preview": "elena_reception-quill_preview.png"
       },
       "errors": [],
-      "updated": 1795990379640197548,
+      "updated": 1796018917646145804,
       "quality": {
         "filesGenerated": true,
         "fileCheck": "passed",
@@ -7836,7 +7836,7 @@
         "preview": "elena_reception-reward_preview.png"
       },
       "errors": [],
-      "updated": 1795990379869673323,
+      "updated": 1796018917649350630,
       "quality": {
         "filesGenerated": true,
         "fileCheck": "passed",
@@ -7932,7 +7932,7 @@
         "preview": "elena_reception-tidy_preview.png"
       },
       "errors": [],
-      "updated": 1795990646892793063,
+      "updated": 1796018917652345946,
       "quality": {
         "filesGenerated": true,
         "fileCheck": "passed",
@@ -33914,20 +33914,24 @@
         "pngs": [
           "guild-1-04.png"
         ],
-        "metadata": "asset.json"
+        "metadata": "asset.json",
+        "layers": {
+          "back": "guild-1-04-layer-back.png",
+          "front": "guild-1-04-layer-front.png"
+        }
       },
       "errors": [],
-      "updated": 1795990201004204869,
+      "updated": 1796018916526796241,
       "quality": {
         "filesGenerated": true,
         "fileCheck": "passed",
         "visualCheck": "passed",
-        "signature": "5eabc7e25c7422c3dbb9e65832fc1a140b5ecf158dc047654857852c05b12782",
-        "visualNotes": "48px에서 긴 바 상판, 병과 하단 발받침이 접수대와 구분됩니다.",
-        "visualCheckedAt": "2026-11-29T22:10:01.004093+00:00"
+        "signature": "d8dc7ed5891cb9c93febd60a37485cc61cf54c220c00db08cba3967c3f8c1727",
+        "visualNotes": "상판과 수납장 앞판을 같은 캔버스의 두 PNG로 분리했습니다. 원본·확대와 인물 합성 예시에서 상판의 비품과 앞판 경계를 대조했고 원본으로 픽셀 단위 복원됩니다.",
+        "visualCheckedAt": "2026-11-30T06:08:36.526584+00:00"
       },
       "verifiedFrames": 1,
-      "notes": "48px 투명 에셋. 배치·충돌·가림은 게임 연동에서 별도 검증합니다."
+      "notes": "원본 좌표를 공유하는 앞뒤 가림 PNG를 제공합니다. 실제 게임 인물 위치·충돌 및 식기 배치는 미검증입니다."
     },
     {
       "id": "guild-1-05",
@@ -34010,20 +34014,24 @@
         "pngs": [
           "guild-1-07.png"
         ],
-        "metadata": "asset.json"
+        "metadata": "asset.json",
+        "layers": {
+          "back": "guild-1-07-layer-back.png",
+          "front": "guild-1-07-layer-front.png"
+        }
       },
       "errors": [],
-      "updated": 1795990201004314941,
+      "updated": 1796018916792816184,
       "quality": {
         "filesGenerated": true,
         "fileCheck": "passed",
         "visualCheck": "passed",
-        "signature": "7b53b33b054f6b81bd118cb3ebae3c68aebd549c756f1f90c3417627a14e6ca7",
-        "visualNotes": "48px에서 조리 작업판, 구리 도구와 늘어진 헝겊이 전면 수납장과 구분됩니다.",
-        "visualCheckedAt": "2026-11-29T22:10:01.004234+00:00"
+        "signature": "aaf8c929043d4474e6994085fbe2dbc2223cc953929a7df5eff3324f09b27a24",
+        "visualNotes": "상판과 수납장 앞판을 같은 캔버스의 두 PNG로 분리했습니다. 원본·확대와 인물 합성 예시에서 상판의 비품과 앞판 경계를 대조했고 원본으로 픽셀 단위 복원됩니다.",
+        "visualCheckedAt": "2026-11-30T06:08:36.792608+00:00"
       },
       "verifiedFrames": 1,
-      "notes": "48px 투명 에셋. 배치·충돌·가림은 게임 연동에서 별도 검증합니다."
+      "notes": "원본 좌표를 공유하는 앞뒤 가림 PNG를 제공합니다. 실제 게임 인물 위치·충돌 및 식기 배치는 미검증입니다."
     },
     {
       "id": "guild-1-08",
@@ -34819,20 +34827,24 @@
         "pngs": [
           "guild-2-04.png"
         ],
-        "metadata": "asset.json"
+        "metadata": "asset.json",
+        "layers": {
+          "back": "guild-2-04-layer-back.png",
+          "front": "guild-2-04-layer-front.png"
+        }
       },
       "errors": [],
-      "updated": 1795990847346742078,
+      "updated": 1796018916616955368,
       "quality": {
         "filesGenerated": true,
         "fileCheck": "passed",
         "visualCheck": "passed",
-        "signature": "61236c23481b0201715f3c4961cbd8d1227f448c98acc9e4d64b8570adda4d9c",
-        "visualNotes": "여러 잔과 뒤쪽 탭·병이 보이고 촘촘한 황동 전면 패널이 1단계 배식 바와 구분됩니다. 투명 배경에서 확대와 원본 크기를 비교했습니다.",
-        "visualCheckedAt": "2026-11-29T22:20:47.346615+00:00"
+        "signature": "4b43534bc3805ceebbdf7c4787c4afec07247e7da27508604033177c76daae98",
+        "visualNotes": "상판과 수납장 앞판을 같은 캔버스의 두 PNG로 분리했습니다. 원본·확대와 인물 합성 예시에서 상판의 비품과 앞판 경계를 대조했고 원본으로 픽셀 단위 복원됩니다.",
+        "visualCheckedAt": "2026-11-30T06:08:36.616724+00:00"
       },
       "verifiedFrames": 1,
-      "notes": "48px 투명 에셋. 배치·충돌·가림은 게임 연동에서 별도 검증합니다."
+      "notes": "원본 좌표를 공유하는 앞뒤 가림 PNG를 제공합니다. 실제 게임 인물 위치·충돌 및 식기 배치는 미검증입니다."
     },
     {
       "id": "guild-2-05",
@@ -34915,20 +34927,24 @@
         "pngs": [
           "guild-2-07.png"
         ],
-        "metadata": "asset.json"
+        "metadata": "asset.json",
+        "layers": {
+          "back": "guild-2-07-layer-back.png",
+          "front": "guild-2-07-layer-front.png"
+        }
       },
       "errors": [],
-      "updated": 1795990847348640373,
+      "updated": 1796018916878404967,
       "quality": {
         "filesGenerated": true,
         "fileCheck": "passed",
         "visualCheck": "passed",
-        "signature": "661b41f5b7c9b87ee51b3da20cc1fe3ba1ff67fb2ead431360d9b12a019234c1",
-        "visualNotes": "밝은 작업 상판, 도마와 냄비, 곁에 걸린 행주가 읽힙니다. 투명 배경에서 확대와 원본 크기를 비교했습니다.",
-        "visualCheckedAt": "2026-11-29T22:20:47.348554+00:00"
+        "signature": "e0022a9f6504da1107c920961f1a873607bd2021f0db994fcc512846a3467817",
+        "visualNotes": "상판과 수납장 앞판을 같은 캔버스의 두 PNG로 분리했습니다. 원본·확대와 인물 합성 예시에서 상판의 비품과 앞판 경계를 대조했고 원본으로 픽셀 단위 복원됩니다.",
+        "visualCheckedAt": "2026-11-30T06:08:36.878209+00:00"
       },
       "verifiedFrames": 1,
-      "notes": "48px 투명 에셋. 배치·충돌·가림은 게임 연동에서 별도 검증합니다."
+      "notes": "원본 좌표를 공유하는 앞뒤 가림 PNG를 제공합니다. 실제 게임 인물 위치·충돌 및 식기 배치는 미검증입니다."
     },
     {
       "id": "guild-2-08",
@@ -35722,19 +35738,24 @@
         "pngs": [
           "guild-3-04.png"
         ],
-        "metadata": "asset.json"
+        "metadata": "asset.json",
+        "layers": {
+          "back": "guild-3-04-layer-back.png",
+          "front": "guild-3-04-layer-front.png"
+        }
       },
       "errors": [],
-      "updated": 1795993692099431941,
+      "updated": 1796018916706007368,
       "quality": {
         "filesGenerated": true,
         "fileCheck": "passed",
         "visualCheck": "passed",
-        "signature": "024cab36f91b7ccae02a7dee68d10ab7fa979f9a758d25d5a18d24fed0556df8",
-        "visualNotes": "황동 탭과 병에서 배식 바 기능이 보이고 대칭 전면이 매끈합니다. 원본 해상도·확대·투명 배경에서 확인했습니다.",
-        "visualCheckedAt": "2026-11-29T23:08:12.099314+00:00"
+        "signature": "3467c22ffb68db837323ed58ffca3005ddb450a2c436e9ca9598ae2420e79e5a",
+        "visualNotes": "상판과 수납장 앞판을 같은 캔버스의 두 PNG로 분리했습니다. 원본·확대와 인물 합성 예시에서 상판의 비품과 앞판 경계를 대조했고 원본으로 픽셀 단위 복원됩니다.",
+        "visualCheckedAt": "2026-11-30T06:08:36.705751+00:00"
       },
-      "verifiedFrames": 1
+      "verifiedFrames": 1,
+      "notes": "원본 좌표를 공유하는 앞뒤 가림 PNG를 제공합니다. 실제 게임 인물 위치·충돌 및 식기 배치는 미검증입니다."
     },
     {
       "id": "guild-3-05",
@@ -35815,19 +35836,24 @@
         "pngs": [
           "guild-3-07.png"
         ],
-        "metadata": "asset.json"
+        "metadata": "asset.json",
+        "layers": {
+          "back": "guild-3-07-layer-back.png",
+          "front": "guild-3-07-layer-front.png"
+        }
       },
       "errors": [],
-      "updated": 1795993692104210913,
+      "updated": 1796018916956856764,
       "quality": {
         "filesGenerated": true,
         "fileCheck": "passed",
         "visualCheck": "passed",
-        "signature": "1a6e4ced56f01d9b2cdf828ca4f92b279f216e1a7de5eaa0e603283628e07fdd",
-        "visualNotes": "밝은 조리면, 도마와 냄비 및 가장자리 행주가 읽힙니다. 원본 해상도·확대·투명 배경에서 확인했습니다.",
-        "visualCheckedAt": "2026-11-29T23:08:12.104104+00:00"
+        "signature": "998d42b33743970f2aebe83a91d7cdab1cf156dba9fd2bfdc180dca374811b06",
+        "visualNotes": "상판과 수납장 앞판을 같은 캔버스의 두 PNG로 분리했습니다. 원본·확대와 인물 합성 예시에서 상판의 비품과 앞판 경계를 대조했고 원본으로 픽셀 단위 복원됩니다.",
+        "visualCheckedAt": "2026-11-30T06:08:36.956665+00:00"
       },
-      "verifiedFrames": 1
+      "verifiedFrames": 1,
+      "notes": "원본 좌표를 공유하는 앞뒤 가림 PNG를 제공합니다. 실제 게임 인물 위치·충돌 및 식기 배치는 미검증입니다."
     },
     {
       "id": "guild-3-08",
@@ -36502,20 +36528,24 @@
         "pngs": [
           "kitchen-01.png"
         ],
-        "metadata": "asset.json"
+        "metadata": "asset.json",
+        "layers": {
+          "back": "kitchen-01-layer-back.png",
+          "front": "kitchen-01-layer-front.png"
+        }
       },
       "errors": [],
-      "updated": 1795991006826276969,
+      "updated": 1796018917157590615,
       "quality": {
         "filesGenerated": true,
         "fileCheck": "passed",
         "visualCheck": "passed",
-        "signature": "94dd85d8281d974a7e94d54c967f8f0d3bc70fe943e0f0070218da689a5e6e1c",
-        "visualNotes": "주방 조리대의 밝은 빈 상판, 두 손잡이와 어두운 나무 다리를 구분했습니다. 투명 배경에서 확대와 원본 크기를 비교했습니다.",
-        "visualCheckedAt": "2026-11-29T22:23:26.825946+00:00"
+        "signature": "927cbdefc88be75e92f7391d537838ea68a57418c003e6243529cffd17f319f2",
+        "visualNotes": "상판과 수납장 앞판을 같은 캔버스의 두 PNG로 분리했습니다. 원본·확대와 인물 합성 예시에서 상판의 비품과 앞판 경계를 대조했고 원본으로 픽셀 단위 복원됩니다.",
+        "visualCheckedAt": "2026-11-30T06:08:37.151600+00:00"
       },
       "verifiedFrames": 1,
-      "notes": "48px 투명 에셋. 배치·충돌·가림은 게임 연동에서 별도 검증합니다."
+      "notes": "원본 좌표를 공유하는 앞뒤 가림 PNG를 제공합니다. 실제 게임 인물 위치·충돌 및 식기 배치는 미검증입니다."
     },
     {
       "id": "kitchen-02",
@@ -36750,20 +36780,24 @@
         "pngs": [
           "kitchen-09.png"
         ],
-        "metadata": "asset.json"
+        "metadata": "asset.json",
+        "layers": {
+          "back": "kitchen-09-layer-back.png",
+          "front": "kitchen-09-layer-front.png"
+        }
       },
       "errors": [],
-      "updated": 1795991006834486554,
+      "updated": 1796018917610695070,
       "quality": {
         "filesGenerated": true,
         "fileCheck": "passed",
         "visualCheck": "passed",
-        "signature": "55423c75fd6c4d20497b8b76e5ae6dec5ac44d52d7870f7847833c4d328ad6e4",
-        "visualNotes": "배식 바 상판 중앙에 완성 요리 접시를 배치하고 뒤쪽 병 및 접시 외곽이 겹치지 않음을 확인했습니다. 투명 배경에서 확대와 원본 크기를 비교했습니다.",
-        "visualCheckedAt": "2026-11-29T22:23:26.834384+00:00"
+        "signature": "f6dac099c78bac134016e4a7fb2707bd901ffc4810be9ed38fa8f37b754c2425",
+        "visualNotes": "상판과 수납장 앞판을 같은 캔버스의 두 PNG로 분리했습니다. 원본·확대와 인물 합성 예시에서 상판의 비품과 앞판 경계를 대조했고 원본으로 픽셀 단위 복원됩니다.",
+        "visualCheckedAt": "2026-11-30T06:08:37.610377+00:00"
       },
       "verifiedFrames": 1,
-      "notes": "48px 투명 에셋. 배치·충돌·가림은 게임 연동에서 별도 검증합니다."
+      "notes": "원본 좌표를 공유하는 앞뒤 가림 PNG를 제공합니다. 실제 게임 인물 위치·충돌 및 식기 배치는 미검증입니다."
     },
     {
       "id": "monster-guild-01",
@@ -43999,6 +44033,11 @@
     "next": [],
     "history": [
       {
+        "at": "2026-11-30T06:08:38.564640+00:00",
+        "title": "배식·조리 시설 가림 레이어 중간 게시",
+        "detail": "배식 바·주방 조리대 8개에 가림 PNG 16장을 추가했습니다. 원본 합성 및 인물 뒤·앞 순서를 대조했습니다. 신규 집계 0개·0프레임. 다음은 엘레나의 프레임별 소품 위치 검수입니다."
+      },
+      {
         "at": "2026-11-30T05:04:04.674209+00:00",
         "title": "접수대와 침대 가림 레이어 제작·검수",
         "detail": "신규 목록 에셋 0개·0프레임, 기존 스프라이트 교체 0프레임. 승인 시설 7개에 원본과 동일한 좌표의 가림 PNG 17장을 추가했습니다. 접수대 guild-1-03, guild-2-03, guild-3-03, monster-guild-01은 뒤쪽→인물→앞쪽, 숙소 침대 guild-1-17, guild-2-17, guild-3-17은 뒤쪽→인물→이불→앞쪽 순서입니다. 빈 픽셀·중복·규격 불일치 검사, 원본과의 픽셀 합성 대조, 시각적 합성 예시, 현황판 이미지 로딩을 검증했습니다. 실제 게임 위치·충돌은 미검증입니다. 승인 캐릭터·초상화 원화, 직업·종족별 동작 적용 및 기타 게임 데이터가 필요한 신규 항목은 대기 중입니다. Issue #1은 같은 버전의 검수 기록과 일치합니다."
@@ -45440,12 +45479,12 @@
       }
     ],
     "schedulerRun": {
-      "at": "2026-11-30T05:04:06.383140+00:00",
+      "at": "2026-11-30T06:08:40.376520+00:00",
       "status": "produced",
-      "detail": "신규 목록 에셋 0개·0프레임, 기존 스프라이트 교체 0프레임. 승인 시설 7개에 원본과 동일한 좌표의 가림 PNG 17장을 추가했습니다. 접수대 guild-1-03, guild-2-03, guild-3-03, monster-guild-01은 뒤쪽→인물→앞쪽, 숙소 침대 guild-1-17, guild-2-17, guild-3-17은 뒤쪽→인물→이불→앞쪽 순서입니다. 빈 픽셀·중복·규격 불일치 검사, 원본과의 픽셀 합성 대조, 시각적 합성 예시, 현황판 이미지 로딩을 검증했습니다. 실제 게임 위치·충돌은 미검증입니다. 승인 캐릭터·초상화 원화, 직업·종족별 동작 적용 및 기타 게임 데이터가 필요한 신규 항목은 대기 중입니다. Issue #1은 같은 버전의 검수 기록과 일치합니다.",
+      "detail": "배식 바·주방 조리대 8개에 가림 PNG 16장을 추가했습니다. 원본 합성 및 인물 뒤·앞 순서를 대조했습니다. 신규 집계 0개·0프레임. 다음은 엘레나의 프레임별 소품 위치 검수입니다.",
       "verifiedAssets": 306,
       "verifiedFrames": 429
     }
   },
-  "generatedAt": "2026-11-30T05:04:10.298580+00:00"
+  "generatedAt": "2026-11-30T06:08:44.563171+00:00"
 }

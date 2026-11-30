@@ -28,8 +28,18 @@
     },
     "visibility": {
       "pivot": "bottom-center",
-      "separateOcclusionAsset": false
+      "separateOcclusionAsset": true,
+      "drawOrder": [
+        "back",
+        "actor",
+        "front"
+      ],
+      "layers": {
+        "back": "guild-3-04-layer-back.png",
+        "front": "guild-3-04-layer-front.png"
+      }
     },
     "integration": "draft; stage III uses the stage II placement grid; verify collision and approach in game"
-  }
+  },
+  "notes": "원본 좌표를 공유하는 앞뒤 가림 PNG를 제공합니다. 실제 게임 인물 위치·충돌 및 식기 배치는 미검증입니다."
 }
