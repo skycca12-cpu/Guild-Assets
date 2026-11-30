@@ -2,6 +2,7 @@
 import argparse
 import json
 import os
+import re
 from pathlib import Path
 from shutil import copy2,copytree
 
@@ -29,7 +30,15 @@ for name in ("index.html","board.js","style.css"):
 copytree(source/"docs"/"assets",production/"assets",copy_function=copy2)
 state=json.loads((source/"docs"/"state.json").read_text(encoding="utf8"))
 for item in state["items"]:
-    folder=production/"assets"/item["id"]
+    key=item["id"]
+    if not re.fullmatch(r"[a-z0-9][a-z0-9-]*",key):
+        raise ValueError(f"Invalid asset ID in checkpoint: {key!r}")
+    review=item.get("review")
+    if isinstance(review,dict) and review.get("source")!="github":
+        reviews=production/"reviews"
+        reviews.mkdir(exist_ok=True)
+        (reviews/f"{key}.json").write_text(json.dumps(review,ensure_ascii=False,indent=2)+"\n",encoding="utf8")
+    folder=production/"assets"/key
     ns=item["updated"]
     if folder.is_dir() and ns:
         for entry in folder.iterdir():
