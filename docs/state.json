@@ -584,16 +584,25 @@
         512,
         512
       ],
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "elena_portrait_02.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796021438757607714,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "e12b7cdd53d1de99bdbe87169c3f32aef721f851c71d08b1a479a00ae8cf4ad5",
+        "visualNotes": "양쪽 호박색 눈을 뜬 채 입꼬리가 가볍게 올라갑니다. 기본 표정과는 입·볼, 양 눈을 감은 웃음과는 눈과 입에서 구분됩니다. 원본과 축소에서 복장·머리 및 투명 여백을 비교했습니다.",
+        "visualCheckedAt": "2026-11-30T06:50:38.757318+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "512×512 투명 대화용 초상화. 실제 게임 대화창 배치는 미검증입니다."
     },
     {
       "id": "elena-portrait-03",
@@ -607,16 +616,25 @@
         512,
         512
       ],
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "elena_portrait_03.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796021554953456759,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "15e3334be93b7e27f98ebb36a93a4cfc245c9cd43554963ee304e8f1b8edc1e7",
+        "visualNotes": "크게 뜬 눈, 위로 올라간 눈썹과 작은 원형 입이 놀람으로 읽힙니다. 기본 및 다른 여덟 표정과 대조해 외형·복장의 일관성, 투명 여백과 축소 가독성을 확인했습니다.",
+        "visualCheckedAt": "2026-11-30T06:52:34.953165+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "512×512 투명 대화용 초상화. 실제 게임 대화창 배치는 미검증입니다."
     },
     {
       "id": "elena-portrait-04",
@@ -630,16 +648,25 @@
         512,
         512
       ],
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "elena_portrait_04.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796021370923490337,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "cfcb51d8e165f5ed645ac2494498b8b5cc5cd6531354bbfc07d9e63e306afba5",
+        "visualNotes": "양 볼의 홍조와 아래로 흐르는 시선, 난처한 눈썹과 작은 미소가 보입니다. 512px 투명 이미지와 축소본을 보고 꿀빛 머리, 리본, 금장 조끼가 기본 초상화와 같은 디자인인지 확인했습니다.",
+        "visualCheckedAt": "2026-11-30T06:49:30.923117+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "512×512 투명 대화용 초상화. 실제 게임 대화창 배치는 미검증입니다."
     },
     {
       "id": "elena-portrait-05",
@@ -653,16 +680,25 @@
         512,
         512
       ],
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "elena_portrait_05.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796021371268643252,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "325ebdecca87eb157108fffe05c2a4fcc2f0d678c16f09d52893503526827c12",
+        "visualNotes": "시선이 위쪽으로 향하고 눈썹 높이와 다문 입이 고민 표정을 만듭니다. 기본 초상화와 같은 머리·눈·복장 및 투명 여백을 원본과 작은 미리보기에서 대조했습니다.",
+        "visualCheckedAt": "2026-11-30T06:49:31.268270+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "512×512 투명 대화용 초상화. 실제 게임 대화창 배치는 미검증입니다."
     },
     {
       "id": "elena-portrait-06",
@@ -676,16 +712,25 @@
         512,
         512
       ],
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "elena_portrait_06.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796021371577025061,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "ef1a49da19a5e02de9a7317236e0ccc59a5adce10d98a1958387045b7b9cc9c8",
+        "visualNotes": "안쪽을 향해 내려간 양 눈썹, 낮아진 윗눈꺼풀과 짧게 굳은 입이 분노로 읽힙니다. 원본과 축소본에서 투명 배경과 의상·머리 장식을 확인했습니다.",
+        "visualCheckedAt": "2026-11-30T06:49:31.576710+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "512×512 투명 대화용 초상화. 실제 게임 대화창 배치는 미검증입니다."
     },
     {
       "id": "elena-portrait-07",
@@ -699,16 +744,25 @@
         512,
         512
       ],
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "elena_portrait_07.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796021439313605312,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "d927a3a41a9132c38d5a9d9e3aaf49a0f750977b10cb7b1de71088d4eeb0c59d",
+        "visualNotes": "두 눈을 감고 입을 분명하게 벌려 웃습니다. 두 눈을 뜨고 다문 입으로 미소 짓는 기쁨과 실제 결과를 대조했습니다. 원본·축소에서 올림머리와 의상 색상, 리본과 투명 여백을 확인했습니다.",
+        "visualCheckedAt": "2026-11-30T06:50:39.313285+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "512×512 투명 대화용 초상화. 실제 게임 대화창 배치는 미검증입니다."
     },
     {
       "id": "elena-portrait-08",
@@ -722,16 +776,25 @@
         512,
         512
       ],
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "elena_portrait_08.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796021489311171341,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "0b396ed49e1de1b15e190d704c27d3533b7517ab94b83532baf5183e61805d72",
+        "visualNotes": "안쪽 눈썹이 올라가고 시선과 입꼬리가 아래로 향해 슬픔으로 읽힙니다. 난처한 미소·홍조가 있는 당황과 구분하고, 동일한 복장과 투명 여백을 원본과 대화창 크기에서 확인했습니다.",
+        "visualCheckedAt": "2026-11-30T06:51:29.310768+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "512×512 투명 대화용 초상화. 실제 게임 대화창 배치는 미검증입니다."
     },
     {
       "id": "elena-portrait-09",
@@ -745,16 +808,25 @@
         512,
         512
       ],
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "elena_portrait_09.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796021439054457645,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "8e63d93fc4b34562c76512216a26a654ef8be6bca153efca2b481d1d1117c93d",
+        "visualNotes": "화면 왼쪽 눈만 감고 다른 눈은 호박색으로 떠 있으며 작은 미소가 보입니다. 투명 원본과 72px 축소에서 양 눈을 감은 웃음과 구분됩니다.",
+        "visualCheckedAt": "2026-11-30T06:50:39.054165+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "512×512 투명 대화용 초상화. 실제 게임 대화창 배치는 미검증입니다."
     },
     {
       "id": "elena-sit",
@@ -42538,14 +42610,14 @@
       "revision": 0
     },
     "초상화": {
-      "done": 1,
+      "done": 9,
       "total": 171,
-      "framesDone": 1,
+      "framesDone": 9,
       "framesTotal": 171,
       "unscoped": 0,
-      "generated": 1,
-      "filePassed": 1,
-      "visualPassed": 1,
+      "generated": 9,
+      "filePassed": 9,
+      "visualPassed": 9,
       "failed": 0,
       "revision": 0
     },
@@ -42695,14 +42767,14 @@
     }
   },
   "totals": {
-    "done": 307,
+    "done": 315,
     "total": 1618,
-    "framesDone": 430,
+    "framesDone": 438,
     "framesTotal": 5272,
     "unscoped": 7,
-    "generated": 307,
-    "filePassed": 307,
-    "visualPassed": 307,
+    "generated": 315,
+    "filePassed": 315,
+    "visualPassed": 315,
     "failed": 0,
     "revision": 0
   },
@@ -42710,14 +42782,6 @@
     "active": [],
     "revisions": [],
     "remaining": [
-      "elena-portrait-02",
-      "elena-portrait-03",
-      "elena-portrait-04",
-      "elena-portrait-05",
-      "elena-portrait-06",
-      "elena-portrait-07",
-      "elena-portrait-08",
-      "elena-portrait-09",
       "elena-run-review",
       "sophia-static-down",
       "sophia-idle-down",
@@ -44029,15 +44093,13 @@
       "monster-exclusive-03",
       "crop-species-review"
     ],
-    "next": [
-      "elena-portrait-02",
-      "elena-portrait-03",
-      "elena-portrait-04",
-      "elena-portrait-05",
-      "elena-portrait-06",
-      "elena-portrait-07"
-    ],
+    "next": [],
     "history": [
+      {
+        "at": "2026-11-30T06:52:38.739291+00:00",
+        "title": "엘레나 초상화 신규 9점 검수 및 게시",
+        "detail": "사용자 요청으로 신규 제작 원인을 점검하고 재개했습니다. 검수 완료 4방향 외형을 기준으로 엘레나 512px 투명 초상화 9개·정지 9프레임을 제작했습니다 (elena-portrait-01 기본, elena-portrait-02 기쁨, elena-portrait-03 놀람, elena-portrait-04 당황, elena-portrait-05 고민, elena-portrait-06 분노, elena-portrait-07 웃음, elena-portrait-08 슬픔, elena-portrait-09 윙크). 투명도, 해상도, 원본·축소에서 표정과 동일 외형을 검수했습니다. 기존 프레임 교체 0개. 추가 개별 승인 절차 없이 확정 참조로 재개하며 자료가 실제로 부족한 항목만 개별 보류하도록 규칙에 기록했습니다. 미완료는 에셋 1,303개 및 달리기·작물 규격 확인 7건입니다. 실제 게임 대화창 연동은 미검증입니다."
+      },
       {
         "at": "2026-11-30T06:46:39.728729+00:00",
         "title": "엘레나 초상화 제작 재개 및 기본 표정 게시",
@@ -45344,6 +45406,46 @@
     },
     "statusHistory": [
       {
+        "at": "2026-11-30T06:52:46.624410+00:00",
+        "title": "기쁨 · 대기 → 완료",
+        "detail": "양쪽 호박색 눈을 뜬 채 입꼬리가 가볍게 올라갑니다. 기본 표정과는 입·볼, 양 눈을 감은 웃음과는 눈과 입에서 구분됩니다. 원본과 축소에서 복장·머리 및 투명 여백을 비교했습니다."
+      },
+      {
+        "at": "2026-11-30T06:52:46.624410+00:00",
+        "title": "놀람 · 대기 → 완료",
+        "detail": "크게 뜬 눈, 위로 올라간 눈썹과 작은 원형 입이 놀람으로 읽힙니다. 기본 및 다른 여덟 표정과 대조해 외형·복장의 일관성, 투명 여백과 축소 가독성을 확인했습니다."
+      },
+      {
+        "at": "2026-11-30T06:52:46.624410+00:00",
+        "title": "당황 · 대기 → 완료",
+        "detail": "양 볼의 홍조와 아래로 흐르는 시선, 난처한 눈썹과 작은 미소가 보입니다. 512px 투명 이미지와 축소본을 보고 꿀빛 머리, 리본, 금장 조끼가 기본 초상화와 같은 디자인인지 확인했습니다."
+      },
+      {
+        "at": "2026-11-30T06:52:46.624410+00:00",
+        "title": "고민 · 대기 → 완료",
+        "detail": "시선이 위쪽으로 향하고 눈썹 높이와 다문 입이 고민 표정을 만듭니다. 기본 초상화와 같은 머리·눈·복장 및 투명 여백을 원본과 작은 미리보기에서 대조했습니다."
+      },
+      {
+        "at": "2026-11-30T06:52:46.624410+00:00",
+        "title": "분노 · 대기 → 완료",
+        "detail": "안쪽을 향해 내려간 양 눈썹, 낮아진 윗눈꺼풀과 짧게 굳은 입이 분노로 읽힙니다. 원본과 축소본에서 투명 배경과 의상·머리 장식을 확인했습니다."
+      },
+      {
+        "at": "2026-11-30T06:52:46.624410+00:00",
+        "title": "웃음 · 대기 → 완료",
+        "detail": "두 눈을 감고 입을 분명하게 벌려 웃습니다. 두 눈을 뜨고 다문 입으로 미소 짓는 기쁨과 실제 결과를 대조했습니다. 원본·축소에서 올림머리와 의상 색상, 리본과 투명 여백을 확인했습니다."
+      },
+      {
+        "at": "2026-11-30T06:52:46.624410+00:00",
+        "title": "슬픔 · 대기 → 완료",
+        "detail": "안쪽 눈썹이 올라가고 시선과 입꼬리가 아래로 향해 슬픔으로 읽힙니다. 난처한 미소·홍조가 있는 당황과 구분하고, 동일한 복장과 투명 여백을 원본과 대화창 크기에서 확인했습니다."
+      },
+      {
+        "at": "2026-11-30T06:52:46.624410+00:00",
+        "title": "윙크 · 대기 → 완료",
+        "detail": "화면 왼쪽 눈만 감고 다른 눈은 호박색으로 떠 있으며 작은 미소가 보입니다. 투명 원본과 72px 축소에서 양 눈을 감은 웃음과 구분됩니다."
+      },
+      {
         "at": "2026-11-30T06:46:45.120765+00:00",
         "title": "기본 · 대기 → 완료",
         "detail": "정면·측면 확정 스프라이트와 꿀빛 올림머리, 주황 리본, 호박색 눈, 흰 소매, 갈색 금장 조끼와 금색 목걸이를 비교했습니다. 512px 투명 바탕과 128px·72px 대화용 축소에서 기본 표정을 확인했습니다."
@@ -45452,55 +45554,15 @@
         "at": "2026-11-29T23:10:35.951342+00:00",
         "title": "창문 · 대기 → 완료",
         "detail": "끝이 뾰족한 다중 격자 창을 확인했고 프레임 둘레의 배경이 비어 있습니다. 원본 해상도·확대·투명 배경에서 확인했습니다."
-      },
-      {
-        "at": "2026-11-29T23:10:35.951342+00:00",
-        "title": "비밀 통로 책장 · 대기 → 완료",
-        "detail": "책등과 우측의 세로 황동 잠금·스크린 경계로 통로 위치가 구분됩니다. 원본 해상도·확대·투명 배경에서 확인했습니다."
-      },
-      {
-        "at": "2026-11-29T23:10:35.951342+00:00",
-        "title": "소 송아지 · 대기 → 완료",
-        "detail": "작은 몸통과 둥근 머리, 성체와 유사한 갈색 반점이 송아지로 읽힙니다. 원본 해상도·확대·투명 배경에서 확인했습니다."
-      },
-      {
-        "at": "2026-11-29T23:10:35.951342+00:00",
-        "title": "소 성체 · 대기 → 완료",
-        "detail": "성체 목과 굽, 작은 뿔, 크림·갈색 반점과 젖통을 확인했습니다. 원본 해상도·확대·투명 배경에서 확인했습니다."
-      },
-      {
-        "at": "2026-11-29T23:10:35.951342+00:00",
-        "title": "돼지 새끼 · 대기 → 완료",
-        "detail": "낮은 주둥이와 큰 귀가 높은 등과 구분되고 성체보다 체구가 작습니다. 원본 해상도·확대·투명 배경에서 확인했습니다."
-      },
-      {
-        "at": "2026-11-29T23:10:35.951342+00:00",
-        "title": "돼지 성체 · 대기 → 완료",
-        "detail": "넓은 등, 나선 꼬리와 주둥이가 한 실루엣에 붙고 네 다리의 앞뒤가 구분됩니다. 원본 해상도·확대·투명 배경에서 확인했습니다."
-      },
-      {
-        "at": "2026-11-29T23:10:35.951342+00:00",
-        "title": "닭 달걀 · 대기 → 완료",
-        "detail": "글자나 지면 없이 달걀의 따뜻한 음영과 둥근 아랫면을 확인했습니다. 원본 해상도·확대·투명 배경에서 확인했습니다."
-      },
-      {
-        "at": "2026-11-29T23:10:35.951342+00:00",
-        "title": "닭 병아리 · 대기 → 완료",
-        "detail": "노란 어린 몸통과 작은 부리, 두 가는 주황 발이 보입니다. 원본 해상도·확대·투명 배경에서 확인했습니다."
-      },
-      {
-        "at": "2026-11-29T23:10:35.951342+00:00",
-        "title": "닭 성체 · 대기 → 완료",
-        "detail": "붉은 볏과 밝은 날개, 갈색 꼬리와 발이 선명하게 갈리는 성체 기준입니다. 원본 해상도·확대·투명 배경에서 확인했습니다."
       }
     ],
     "schedulerRun": {
-      "at": "2026-11-30T06:46:41.532850+00:00",
+      "at": "2026-11-30T06:52:41.617481+00:00",
       "status": "produced",
-      "detail": "기존 외형으로 만들 수 있는 엘레나 초상화 9개를 일괄 보류에서 해제했습니다. 기본 elena-portrait-01 PNG를 신규 1개·1프레임으로 검수했습니다. 별도 개별 승인 절차 없이 같은 디자인으로 표정 8개를 제작 중입니다. 부족 자료 목록을 게시했습니다.",
-      "verifiedAssets": 307,
-      "verifiedFrames": 430
+      "detail": "사용자 요청으로 신규 제작 원인을 점검하고 재개했습니다. 검수 완료 4방향 외형을 기준으로 엘레나 512px 투명 초상화 9개·정지 9프레임을 제작했습니다 (elena-portrait-01 기본, elena-portrait-02 기쁨, elena-portrait-03 놀람, elena-portrait-04 당황, elena-portrait-05 고민, elena-portrait-06 분노, elena-portrait-07 웃음, elena-portrait-08 슬픔, elena-portrait-09 윙크). 투명도, 해상도, 원본·축소에서 표정과 동일 외형을 검수했습니다. 기존 프레임 교체 0개. 추가 개별 승인 절차 없이 확정 참조로 재개하며 자료가 실제로 부족한 항목만 개별 보류하도록 규칙에 기록했습니다. 미완료는 에셋 1,303개 및 달리기·작물 규격 확인 7건입니다. 실제 게임 대화창 연동은 미검증입니다.",
+      "verifiedAssets": 315,
+      "verifiedFrames": 438
     }
   },
-  "generatedAt": "2026-11-30T06:46:45.120765+00:00"
+  "generatedAt": "2026-11-30T06:52:46.624410+00:00"
 }
