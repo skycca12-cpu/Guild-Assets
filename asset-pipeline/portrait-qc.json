@@ -101,8 +101,8 @@
     "belpina-portrait-03": {
       "characterId": "belpina",
       "expressionId": "surprise",
-      "status": "수정 필요",
-      "note": "상체 후퇴와 손의 반응이 약해, 손과 어깨가 함께 반응하는 놀람을 재작화합니다."
+      "status": "재작화 검수 완료",
+      "note": "상체가 한쪽으로 물러나고 한 손은 가슴에 붙으며 다른 손은 허리선 가까이 두어 놀람을 표현합니다. 양쪽 뿔, 보랏빛 날개, 어두운 청록 옷을 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
     },
     "kyle-portrait-01": {
       "characterId": "kyle",
@@ -403,6 +403,24 @@
       "expressionId": "gentle-smile",
       "status": "신규 검수 완료",
       "note": "이완된 어깨와 한쪽 팔뚝에 가볍게 닿은 손, 작은 미소를 확인했습니다. 앞치마, 목걸이와 망토, 머리와 체형을 유지합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+    },
+    "kyle-portrait-confident": {
+      "characterId": "kyle",
+      "expressionId": "confident",
+      "status": "신규 검수 완료",
+      "note": "턱을 들어 올리고 정장 소매를 조정하는 손끝으로 침착한 자신감을 표현합니다. 둥근 금테 안경과 짙은 금장 외투의 실루엣을 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+    },
+    "kyle-portrait-tired": {
+      "characterId": "kyle",
+      "expressionId": "tired",
+      "status": "신규 검수 완료",
+      "note": "관자놀이에 닿는 한 손과 허리 옆에 머무는 반대 손, 낮아진 눈꺼풀과 어깨에서 피로를 확인했습니다. 금테 안경·높은 옷깃과 허리 너비가 일치합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+    },
+    "marta-portrait-moved": {
+      "characterId": "marta",
+      "expressionId": "moved",
+      "status": "신규 검수 완료",
+      "note": "스카프 앞에 모이는 손과 안으로 좁아지는 어깨, 부드러워지는 초록색 눈과 귀가 감동을 전달합니다. 크림색 꼬리 끝과 기존 옷을 유지합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
     }
   }
 }

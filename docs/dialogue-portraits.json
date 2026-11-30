@@ -413,7 +413,8 @@
         },
         "tired": {
           "assetId": "kyle-portrait-tired",
-          "available": false
+          "available": true,
+          "image": "assets/kyle-portrait-tired/kyle-portrait-tired.png"
         },
         "bewildered": {
           "assetId": "kyle-portrait-bewildered",
@@ -421,7 +422,8 @@
         },
         "confident": {
           "assetId": "kyle-portrait-confident",
-          "available": false
+          "available": true,
+          "image": "assets/kyle-portrait-confident/kyle-portrait-confident.png"
         },
         "moved": {
           "assetId": "kyle-portrait-moved",
@@ -3022,7 +3024,8 @@
         },
         "moved": {
           "assetId": "marta-portrait-moved",
-          "available": false
+          "available": true,
+          "image": "assets/marta-portrait-moved/marta-portrait-moved.png"
         },
         "ears-up": {
           "assetId": "marta-portrait-ears-up",
