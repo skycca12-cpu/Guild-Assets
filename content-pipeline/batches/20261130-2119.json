@@ -1,0 +1,1339 @@
+{
+  "schema_version": 1,
+  "status": "draft",
+  "batch_id": "20261130-2119",
+  "source": "EXPANSION-2026-11-30.md",
+  "integration_notes": "0001, 0002 전체 대사 정확 일치 검사 통과. 전체 배치 목록 API 접근 실패로 다른 배치 중복 미검증. 역할/조건 잠정, 실제 게임 검수 전 활성화 금지. 이슈 1~3 그래픽 관련, 콘텐츠 수정 요청 미확인. 외부 작품은 이번 배치 직접 조사하지 않음.",
+  "self_review": {
+    "character": 19,
+    "naturalness": 19,
+    "comedy_emotion": 18,
+    "originality": 14,
+    "world_secrecy": 15,
+    "integration": 7,
+    "total": 92,
+    "kind": "author self-assessment only; provisional mapping and independent QA pending"
+  },
+  "scenes": [
+    {
+      "id": "scene_b20261130_2119_forge_stamp",
+      "title": "완성 장비의 제작자 각인 확인",
+      "category": "craft",
+      "location": "monster_guild",
+      "participants": [
+        "dwarf_smith",
+        "lich_enchanter"
+      ],
+      "required_event": "forge_stamp_observed",
+      "conditions_provisional": true,
+      "secret": true,
+      "cooldown_game_days": 7,
+      "action": "드워프가 각인을 찍고 리치가 마법 검사를 마친다",
+      "condition_notes": "실제 명시된 행동 및 결과 확인, 참여자 현장 존재와 목격 필요. 역할·이벤트·장소·쿨다운 매핑 잠정. 동일 사건 인스턴스 재생 금지.",
+      "visibility": "모든 청취자가 비밀 인지자일 때만; 일반 모험가 제외",
+      "presentation": "ambient_bubbles",
+      "lines": [
+        {
+          "id": "b20261130_2119_forge_stamp_1",
+          "speaker": "dwarf_smith",
+          "addressee": [
+            "lich_enchanter"
+          ],
+          "text": "내 이름 옆에 자네 이름도 새겼어. 공간이 모자라더군.",
+          "emotion": "일상",
+          "translation_key": "b20261130_2119_forge_stamp_1",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261130_2119_forge_stamp_2"
+        },
+        {
+          "id": "b20261130_2119_forge_stamp_2",
+          "speaker": "lich_enchanter",
+          "addressee": [
+            "dwarf_smith"
+          ],
+          "text": "자네 이름을 조금 작게 쓰면 될 일이었네.",
+          "emotion": "일상",
+          "translation_key": "b20261130_2119_forge_stamp_2",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261130_2119_forge_stamp_3"
+        },
+        {
+          "id": "b20261130_2119_forge_stamp_3",
+          "speaker": "dwarf_smith",
+          "addressee": [
+            "lich_enchanter"
+          ],
+          "text": "망치질한 사람이 먼저지. 불만이면 다음에는 자네가 각인해.",
+          "emotion": "일상",
+          "translation_key": "b20261130_2119_forge_stamp_3",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261130_2119_forge_stamp_4"
+        },
+        {
+          "id": "b20261130_2119_forge_stamp_4",
+          "speaker": "lich_enchanter",
+          "addressee": [
+            "dwarf_smith"
+          ],
+          "text": "그럼 내 글씨를 읽을 수 있을 때까지 출고가 늦어지겠군.",
+          "emotion": "일상",
+          "translation_key": "b20261130_2119_forge_stamp_4",
+          "requires_present_and_event_knowledge": true
+        }
+      ]
+    },
+    {
+      "id": "scene_b20261130_2119_forge_rack",
+      "title": "냉각 완료 장비를 선반에 정리",
+      "category": "craft",
+      "location": "monster_guild",
+      "participants": [
+        "lich_enchanter",
+        "dwarf_smith"
+      ],
+      "required_event": "forge_rack_observed",
+      "conditions_provisional": true,
+      "secret": true,
+      "cooldown_game_days": 7,
+      "action": "두 제작자가 빈 선반에 장비를 옮긴다",
+      "condition_notes": "실제 명시된 행동 및 결과 확인, 참여자 현장 존재와 목격 필요. 역할·이벤트·장소·쿨다운 매핑 잠정. 동일 사건 인스턴스 재생 금지.",
+      "visibility": "모든 청취자가 비밀 인지자일 때만; 일반 모험가 제외",
+      "presentation": "ambient_bubbles",
+      "lines": [
+        {
+          "id": "b20261130_2119_forge_rack_1",
+          "speaker": "lich_enchanter",
+          "addressee": [
+            "dwarf_smith"
+          ],
+          "text": "이 선반은 검보다 자네 공구가 더 많이 차지하는군.",
+          "emotion": "일상",
+          "translation_key": "b20261130_2119_forge_rack_1",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261130_2119_forge_rack_2"
+        },
+        {
+          "id": "b20261130_2119_forge_rack_2",
+          "speaker": "dwarf_smith",
+          "addressee": [
+            "lich_enchanter"
+          ],
+          "text": "공구는 손님이 아니야. 여기서 일하는 식구지.",
+          "emotion": "일상",
+          "translation_key": "b20261130_2119_forge_rack_2",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261130_2119_forge_rack_3"
+        },
+        {
+          "id": "b20261130_2119_forge_rack_3",
+          "speaker": "lich_enchanter",
+          "addressee": [
+            "dwarf_smith"
+          ],
+          "text": "그 식구들 중 세 개가 내 작업대에서 발견됐네.",
+          "emotion": "일상",
+          "translation_key": "b20261130_2119_forge_rack_3",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261130_2119_forge_rack_4"
+        },
+        {
+          "id": "b20261130_2119_forge_rack_4",
+          "speaker": "dwarf_smith",
+          "addressee": [
+            "lich_enchanter"
+          ],
+          "text": "알았어. 오늘은 가족 상봉부터 시키지.",
+          "emotion": "일상",
+          "translation_key": "b20261130_2119_forge_rack_4",
+          "requires_present_and_event_knowledge": true
+        }
+      ]
+    },
+    {
+      "id": "scene_b20261130_2119_forge_help",
+      "title": "드워프가 작업 종료 후 손목을 쉬게 함",
+      "category": "friendship",
+      "location": "monster_guild",
+      "participants": [
+        "dwarf_smith",
+        "lich_enchanter"
+      ],
+      "required_event": "forge_help_observed",
+      "conditions_provisional": true,
+      "secret": true,
+      "cooldown_game_days": 7,
+      "action": "리치가 정리 작업을 대신한다",
+      "condition_notes": "실제 명시된 행동 및 결과 확인, 참여자 현장 존재와 목격 필요. 역할·이벤트·장소·쿨다운 매핑 잠정. 동일 사건 인스턴스 재생 금지.",
+      "visibility": "모든 청취자가 비밀 인지자일 때만; 일반 모험가 제외",
+      "presentation": "ambient_bubbles_and_optional_illustration",
+      "illustration": {
+        "id": "ill_b20261130_2119_forge_help",
+        "description": "리치가 정리 작업을 대신한다; 승인 외형 유지, 글자 없이 따뜻한 중세 판타지 일상",
+        "optional": true,
+        "dialogue_separate": true,
+        "no_text": true,
+        "gameplay_continues_if_ignored": true,
+        "gallery": true,
+        "category_mapping_provisional": true
+      },
+      "lines": [
+        {
+          "id": "b20261130_2119_forge_help_1",
+          "speaker": "dwarf_smith",
+          "addressee": [
+            "lich_enchanter"
+          ],
+          "text": "오늘은 집게를 놓아도 손이 계속 쥐어지는 기분이야.",
+          "emotion": "친근",
+          "translation_key": "b20261130_2119_forge_help_1",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261130_2119_forge_help_2"
+        },
+        {
+          "id": "b20261130_2119_forge_help_2",
+          "speaker": "lich_enchanter",
+          "addressee": [
+            "dwarf_smith"
+          ],
+          "text": "정리는 내가 맡겠네. 자네는 의자에 앉아 있게.",
+          "emotion": "친근",
+          "translation_key": "b20261130_2119_forge_help_2",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261130_2119_forge_help_3"
+        },
+        {
+          "id": "b20261130_2119_forge_help_3",
+          "speaker": "dwarf_smith",
+          "addressee": [
+            "lich_enchanter"
+          ],
+          "text": "내 공구 순서는 알고 있지?",
+          "emotion": "친근",
+          "translation_key": "b20261130_2119_forge_help_3",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261130_2119_forge_help_4"
+        },
+        {
+          "id": "b20261130_2119_forge_help_4",
+          "speaker": "lich_enchanter",
+          "addressee": [
+            "dwarf_smith"
+          ],
+          "text": "십 년을 잔소리 들었는데 모를 리가 있나.",
+          "emotion": "친근",
+          "translation_key": "b20261130_2119_forge_help_4",
+          "requires_present_and_event_knowledge": true
+        }
+      ]
+    },
+    {
+      "id": "scene_b20261130_2119_pose_judge",
+      "title": "브람과 오크가 포즈를 취하고 직원이 기록판을 뒤집음",
+      "category": "friendship",
+      "location": "monster_guild",
+      "participants": [
+        "staff_witness"
+      ],
+      "required_event": "pose_judge_observed",
+      "conditions_provisional": true,
+      "secret": true,
+      "cooldown_game_days": 7,
+      "action": "두 사람은 무언으로 포즈를 유지하고 목격 직원이 빈 기록판을 확인",
+      "condition_notes": "실제 명시된 행동 및 결과 확인, 참여자 현장 존재와 목격 필요. 역할·이벤트·장소·쿨다운 매핑 잠정. 동일 사건 인스턴스 재생 금지.",
+      "visibility": "모든 청취자가 비밀 인지자일 때만; 일반 모험가 제외",
+      "presentation": "ambient_bubbles",
+      "lines": [
+        {
+          "id": "b20261130_2119_pose_judge_1",
+          "speaker": "staff_witness",
+          "addressee": [
+            "staff_witness"
+          ],
+          "text": "점수를 매기려고 했는데 기준을 정한 사람이 없네요.",
+          "emotion": "친근",
+          "translation_key": "b20261130_2119_pose_judge_1",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261130_2119_pose_judge_2"
+        },
+        {
+          "id": "b20261130_2119_pose_judge_2",
+          "speaker": "staff_witness",
+          "addressee": [
+            "staff_witness"
+          ],
+          "text": "일단 둘 다 만족할 때까지 박수만 치겠습니다.",
+          "emotion": "친근",
+          "translation_key": "b20261130_2119_pose_judge_2",
+          "requires_present_and_event_knowledge": true
+        }
+      ]
+    },
+    {
+      "id": "scene_b20261130_2119_pose_apron",
+      "title": "운동 후 브람과 오크가 앞치마를 정리",
+      "category": "friendship",
+      "location": "monster_guild",
+      "participants": [
+        "staff_witness"
+      ],
+      "required_event": "pose_apron_observed",
+      "conditions_provisional": true,
+      "secret": true,
+      "cooldown_game_days": 7,
+      "action": "두 사람이 앞치마 끈을 묶고 서로 엄지를 올림",
+      "condition_notes": "실제 명시된 행동 및 결과 확인, 참여자 현장 존재와 목격 필요. 역할·이벤트·장소·쿨다운 매핑 잠정. 동일 사건 인스턴스 재생 금지.",
+      "visibility": "모든 청취자가 비밀 인지자일 때만; 일반 모험가 제외",
+      "presentation": "ambient_bubbles_and_optional_illustration",
+      "illustration": {
+        "id": "ill_b20261130_2119_pose_apron",
+        "description": "두 사람이 앞치마 끈을 묶고 서로 엄지를 올림; 승인 외형 유지, 글자 없이 따뜻한 중세 판타지 일상",
+        "optional": true,
+        "dialogue_separate": true,
+        "no_text": true,
+        "gameplay_continues_if_ignored": true,
+        "gallery": true,
+        "category_mapping_provisional": true
+      },
+      "lines": [
+        {
+          "id": "b20261130_2119_pose_apron_1",
+          "speaker": "staff_witness",
+          "addressee": [
+            "staff_witness"
+          ],
+          "text": "저렇게 진지한 얼굴로 앞치마 매듭을 검사하는 건 처음 봐요.",
+          "emotion": "친근",
+          "translation_key": "b20261130_2119_pose_apron_1",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261130_2119_pose_apron_2"
+        },
+        {
+          "id": "b20261130_2119_pose_apron_2",
+          "speaker": "staff_witness",
+          "addressee": [
+            "staff_witness"
+          ],
+          "text": "오늘의 승자는 매듭이 풀리지 않은 앞치마인 것 같네요.",
+          "emotion": "친근",
+          "translation_key": "b20261130_2119_pose_apron_2",
+          "requires_present_and_event_knowledge": true
+        }
+      ]
+    },
+    {
+      "id": "scene_b20261130_2119_bath_bench",
+      "title": "남성 목욕탕 퇴실 후 휴게 벤치에 착석",
+      "category": "rest",
+      "location": "monster_guild",
+      "participants": [
+        "bram",
+        "kyle"
+      ],
+      "required_event": "bath_bench_observed",
+      "conditions_provisional": true,
+      "secret": true,
+      "cooldown_game_days": 7,
+      "action": "충분히 가린 목욕복을 입고 휴게 벤치에 앉음",
+      "condition_notes": "실제 명시된 행동 및 결과 확인, 참여자 현장 존재와 목격 필요. 역할·이벤트·장소·쿨다운 매핑 잠정. 동일 사건 인스턴스 재생 금지.",
+      "visibility": "모든 청취자가 비밀 인지자일 때만; 일반 모험가 제외",
+      "presentation": "ambient_bubbles",
+      "lines": [
+        {
+          "id": "b20261130_2119_bath_bench_1",
+          "speaker": "bram",
+          "addressee": [
+            "kyle"
+          ],
+          "text": "운동 뒤에는 이 벤치가 세상에서 제일 편하군.",
+          "emotion": "편안",
+          "translation_key": "b20261130_2119_bath_bench_1",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261130_2119_bath_bench_2"
+        },
+        {
+          "id": "b20261130_2119_bath_bench_2",
+          "speaker": "kyle",
+          "addressee": [
+            "bram"
+          ],
+          "text": "저는 여기 앉으면 일어나야 할 이유부터 잊어버립니다.",
+          "emotion": "편안",
+          "translation_key": "b20261130_2119_bath_bench_2",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261130_2119_bath_bench_3"
+        },
+        {
+          "id": "b20261130_2119_bath_bench_3",
+          "speaker": "bram",
+          "addressee": [
+            "kyle"
+          ],
+          "text": "그럼 오늘은 이유를 찾지 말게.",
+          "emotion": "편안",
+          "translation_key": "b20261130_2119_bath_bench_3",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261130_2119_bath_bench_4"
+        },
+        {
+          "id": "b20261130_2119_bath_bench_4",
+          "speaker": "kyle",
+          "addressee": [
+            "bram"
+          ],
+          "text": "그 말씀은 근무 시작 전까지만 유효한 거죠?",
+          "emotion": "편안",
+          "translation_key": "b20261130_2119_bath_bench_4",
+          "requires_present_and_event_knowledge": true
+        }
+      ]
+    },
+    {
+      "id": "scene_b20261130_2119_bath_slipper",
+      "title": "목욕 후 개인 신발을 찾아 신음",
+      "category": "rest",
+      "location": "monster_guild",
+      "participants": [
+        "staff_witness",
+        "manager"
+      ],
+      "required_event": "bath_slipper_observed",
+      "conditions_provisional": true,
+      "secret": true,
+      "cooldown_game_days": 7,
+      "action": "완전히 가린 복장으로 탈의실 밖 신발 선반 확인",
+      "condition_notes": "실제 명시된 행동 및 결과 확인, 참여자 현장 존재와 목격 필요. 역할·이벤트·장소·쿨다운 매핑 잠정. 동일 사건 인스턴스 재생 금지.",
+      "visibility": "모든 청취자가 비밀 인지자일 때만; 일반 모험가 제외",
+      "presentation": "ambient_bubbles",
+      "lines": [
+        {
+          "id": "b20261130_2119_bath_slipper_1",
+          "speaker": "staff_witness",
+          "addressee": [
+            "manager"
+          ],
+          "text": "신발을 가지런히 놓았더니 퇴근하는 기분까지 정돈되네요.",
+          "emotion": "편안",
+          "translation_key": "b20261130_2119_bath_slipper_1",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261130_2119_bath_slipper_2"
+        },
+        {
+          "id": "b20261130_2119_bath_slipper_2",
+          "speaker": "manager",
+          "addressee": [
+            "staff_witness"
+          ],
+          "text": "다음 분도 편하게 쓰실 수 있겠어요.",
+          "emotion": "편안",
+          "translation_key": "b20261130_2119_bath_slipper_2",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261130_2119_bath_slipper_3"
+        },
+        {
+          "id": "b20261130_2119_bath_slipper_3",
+          "speaker": "staff_witness",
+          "addressee": [
+            "manager"
+          ],
+          "text": "이런 작은 일이 생각보다 기분 좋더라고요.",
+          "emotion": "편안",
+          "translation_key": "b20261130_2119_bath_slipper_3",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261130_2119_bath_slipper_4"
+        },
+        {
+          "id": "b20261130_2119_bath_slipper_4",
+          "speaker": "manager",
+          "addressee": [
+            "staff_witness"
+          ],
+          "text": "오늘도 수고하셨습니다.",
+          "emotion": "편안",
+          "translation_key": "b20261130_2119_bath_slipper_4",
+          "requires_present_and_event_knowledge": true
+        }
+      ]
+    },
+    {
+      "id": "scene_b20261130_2119_spring_seed",
+      "title": "봄 파종 완료",
+      "category": "season",
+      "location": "human_guild",
+      "participants": [
+        "manager",
+        "staff_witness"
+      ],
+      "required_event": "spring_seed_observed",
+      "conditions_provisional": true,
+      "secret": false,
+      "cooldown_game_days": 7,
+      "action": "마스터와 직원이 실제 파종된 밭을 확인",
+      "condition_notes": "실제 명시된 행동 및 결과 확인, 참여자 현장 존재와 목격 필요. 역할·이벤트·장소·쿨다운 매핑 잠정. 동일 사건 인스턴스 재생 금지.",
+      "visibility": "공개 가능; 비밀 언급 금지",
+      "presentation": "ambient_bubbles",
+      "lines": [
+        {
+          "id": "b20261130_2119_spring_seed_1",
+          "speaker": "manager",
+          "addressee": [
+            "staff_witness"
+          ],
+          "text": "오늘 심은 줄은 표시해 두셨나요?",
+          "emotion": "일상",
+          "translation_key": "b20261130_2119_spring_seed_1",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261130_2119_spring_seed_2"
+        },
+        {
+          "id": "b20261130_2119_spring_seed_2",
+          "speaker": "staff_witness",
+          "addressee": [
+            "manager"
+          ],
+          "text": "네. 싹이 나기 전까지는 흙만 봐서는 구분이 안 되니까요.",
+          "emotion": "일상",
+          "translation_key": "b20261130_2119_spring_seed_2",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261130_2119_spring_seed_3"
+        },
+        {
+          "id": "b20261130_2119_spring_seed_3",
+          "speaker": "manager",
+          "addressee": [
+            "staff_witness"
+          ],
+          "text": "표지판 덕분에 저도 물 줄 곳을 알겠네요.",
+          "emotion": "일상",
+          "translation_key": "b20261130_2119_spring_seed_3",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261130_2119_spring_seed_4"
+        },
+        {
+          "id": "b20261130_2119_spring_seed_4",
+          "speaker": "staff_witness",
+          "addressee": [
+            "manager"
+          ],
+          "text": "첫 수확 날에는 같이 확인해요.",
+          "emotion": "일상",
+          "translation_key": "b20261130_2119_spring_seed_4",
+          "requires_present_and_event_knowledge": true
+        }
+      ]
+    },
+    {
+      "id": "scene_b20261130_2119_summer_shade",
+      "title": "여름 그늘 쉼터 사용",
+      "category": "season",
+      "location": "human_guild",
+      "participants": [
+        "staff_witness",
+        "manager"
+      ],
+      "required_event": "summer_shade_observed",
+      "conditions_provisional": true,
+      "secret": false,
+      "cooldown_game_days": 7,
+      "action": "직원이 그늘에 앉아 휴식",
+      "condition_notes": "실제 명시된 행동 및 결과 확인, 참여자 현장 존재와 목격 필요. 역할·이벤트·장소·쿨다운 매핑 잠정. 동일 사건 인스턴스 재생 금지.",
+      "visibility": "공개 가능; 비밀 언급 금지",
+      "presentation": "ambient_bubbles",
+      "lines": [
+        {
+          "id": "b20261130_2119_summer_shade_1",
+          "speaker": "staff_witness",
+          "addressee": [
+            "manager"
+          ],
+          "text": "햇볕 아래에서는 의자까지 일을 하는 것 같았어요.",
+          "emotion": "일상",
+          "translation_key": "b20261130_2119_summer_shade_1",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261130_2119_summer_shade_2"
+        },
+        {
+          "id": "b20261130_2119_summer_shade_2",
+          "speaker": "manager",
+          "addressee": [
+            "staff_witness"
+          ],
+          "text": "그늘로 옮기니 좀 나으신가요?",
+          "emotion": "일상",
+          "translation_key": "b20261130_2119_summer_shade_2",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261130_2119_summer_shade_3"
+        },
+        {
+          "id": "b20261130_2119_summer_shade_3",
+          "speaker": "staff_witness",
+          "addressee": [
+            "manager"
+          ],
+          "text": "네. 이제 의자가 의자답습니다.",
+          "emotion": "일상",
+          "translation_key": "b20261130_2119_summer_shade_3",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261130_2119_summer_shade_4"
+        },
+        {
+          "id": "b20261130_2119_summer_shade_4",
+          "speaker": "manager",
+          "addressee": [
+            "staff_witness"
+          ],
+          "text": "충분히 쉬고 돌아오세요.",
+          "emotion": "일상",
+          "translation_key": "b20261130_2119_summer_shade_4",
+          "requires_present_and_event_knowledge": true
+        }
+      ]
+    },
+    {
+      "id": "scene_b20261130_2119_autumn_crate",
+      "title": "가을 수확물 상자 적재 완료",
+      "category": "season",
+      "location": "human_guild",
+      "participants": [
+        "elena",
+        "manager"
+      ],
+      "required_event": "autumn_crate_observed",
+      "conditions_provisional": true,
+      "secret": false,
+      "cooldown_game_days": 7,
+      "action": "엘레나가 수확량 기록과 상자를 대조",
+      "condition_notes": "실제 명시된 행동 및 결과 확인, 참여자 현장 존재와 목격 필요. 역할·이벤트·장소·쿨다운 매핑 잠정. 동일 사건 인스턴스 재생 금지.",
+      "visibility": "공개 가능; 비밀 언급 금지",
+      "presentation": "ambient_bubbles",
+      "lines": [
+        {
+          "id": "b20261130_2119_autumn_crate_1",
+          "speaker": "elena",
+          "addressee": [
+            "manager"
+          ],
+          "text": "상자마다 수량을 적어 두었습니다. 빈 상자는 제외했고요.",
+          "emotion": "일상",
+          "translation_key": "b20261130_2119_autumn_crate_1",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261130_2119_autumn_crate_2"
+        },
+        {
+          "id": "b20261130_2119_autumn_crate_2",
+          "speaker": "manager",
+          "addressee": [
+            "elena"
+          ],
+          "text": "정리해 주셔서 감사합니다. 옮기기 전에 다시 확인할게요.",
+          "emotion": "일상",
+          "translation_key": "b20261130_2119_autumn_crate_2",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261130_2119_autumn_crate_3"
+        },
+        {
+          "id": "b20261130_2119_autumn_crate_3",
+          "speaker": "elena",
+          "addressee": [
+            "manager"
+          ],
+          "text": "올해는 숫자가 늘어나는 게 눈으로도 보이네요.",
+          "emotion": "일상",
+          "translation_key": "b20261130_2119_autumn_crate_3",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261130_2119_autumn_crate_4"
+        },
+        {
+          "id": "b20261130_2119_autumn_crate_4",
+          "speaker": "manager",
+          "addressee": [
+            "elena"
+          ],
+          "text": "다 같이 수확한 보람이 있네요.",
+          "emotion": "일상",
+          "translation_key": "b20261130_2119_autumn_crate_4",
+          "requires_present_and_event_knowledge": true
+        }
+      ]
+    },
+    {
+      "id": "scene_b20261130_2119_winter_door",
+      "title": "겨울 축사 문 닫힘 확인",
+      "category": "season",
+      "location": "human_guild",
+      "participants": [
+        "staff_witness",
+        "manager"
+      ],
+      "required_event": "winter_door_observed",
+      "conditions_provisional": true,
+      "secret": false,
+      "cooldown_game_days": 7,
+      "action": "직원이 문을 닫고 가축 상태를 확인",
+      "condition_notes": "실제 명시된 행동 및 결과 확인, 참여자 현장 존재와 목격 필요. 역할·이벤트·장소·쿨다운 매핑 잠정. 동일 사건 인스턴스 재생 금지.",
+      "visibility": "공개 가능; 비밀 언급 금지",
+      "presentation": "ambient_bubbles",
+      "lines": [
+        {
+          "id": "b20261130_2119_winter_door_1",
+          "speaker": "staff_witness",
+          "addressee": [
+            "manager"
+          ],
+          "text": "문을 닫으니 바람 소리가 한결 줄었어요.",
+          "emotion": "일상",
+          "translation_key": "b20261130_2119_winter_door_1",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261130_2119_winter_door_2"
+        },
+        {
+          "id": "b20261130_2119_winter_door_2",
+          "speaker": "manager",
+          "addressee": [
+            "staff_witness"
+          ],
+          "text": "가축들이 드나들 필요가 있을 때는 다시 열어 주세요.",
+          "emotion": "일상",
+          "translation_key": "b20261130_2119_winter_door_2",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261130_2119_winter_door_3"
+        },
+        {
+          "id": "b20261130_2119_winter_door_3",
+          "speaker": "staff_witness",
+          "addressee": [
+            "manager"
+          ],
+          "text": "네. 따뜻한 것도 좋지만 갇히는 건 싫을 테니까요.",
+          "emotion": "일상",
+          "translation_key": "b20261130_2119_winter_door_3",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261130_2119_winter_door_4"
+        },
+        {
+          "id": "b20261130_2119_winter_door_4",
+          "speaker": "manager",
+          "addressee": [
+            "staff_witness"
+          ],
+          "text": "상태를 살펴 주셔서 감사합니다.",
+          "emotion": "일상",
+          "translation_key": "b20261130_2119_winter_door_4",
+          "requires_present_and_event_knowledge": true
+        }
+      ]
+    },
+    {
+      "id": "scene_b20261130_2119_advisor_path",
+      "title": "실제 가구 배치로 통행 경로 막힘",
+      "category": "advice",
+      "location": "human_guild",
+      "participants": [
+        "secretary",
+        "manager"
+      ],
+      "required_event": "advisor_path_observed",
+      "conditions_provisional": true,
+      "secret": false,
+      "cooldown_game_days": 7,
+      "action": "비서가 경로 검사 실패 지점을 가리킴",
+      "condition_notes": "실제 명시된 행동 및 결과 확인, 참여자 현장 존재와 목격 필요. 역할·이벤트·장소·쿨다운 매핑 잠정. 동일 사건 인스턴스 재생 금지.",
+      "visibility": "공개 가능; 비밀 언급 금지",
+      "presentation": "ambient_bubbles",
+      "lines": [
+        {
+          "id": "b20261130_2119_advisor_path_1",
+          "speaker": "secretary",
+          "addressee": [
+            "manager"
+          ],
+          "text": "마스터, 이 가구 때문에 통로가 막혀 있습니다.",
+          "emotion": "업무",
+          "translation_key": "b20261130_2119_advisor_path_1",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261130_2119_advisor_path_2"
+        },
+        {
+          "id": "b20261130_2119_advisor_path_2",
+          "speaker": "manager",
+          "addressee": [
+            "secretary"
+          ],
+          "text": "어느 쪽으로 옮기면 좋을까요?",
+          "emotion": "업무",
+          "translation_key": "b20261130_2119_advisor_path_2",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261130_2119_advisor_path_3"
+        },
+        {
+          "id": "b20261130_2119_advisor_path_3",
+          "speaker": "secretary",
+          "addressee": [
+            "manager"
+          ],
+          "text": "출입구까지 이어지는 빈 공간을 먼저 확보해 주세요.",
+          "emotion": "업무",
+          "translation_key": "b20261130_2119_advisor_path_3",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261130_2119_advisor_path_4"
+        },
+        {
+          "id": "b20261130_2119_advisor_path_4",
+          "speaker": "manager",
+          "addressee": [
+            "secretary"
+          ],
+          "text": "배치를 다시 확인하겠습니다.",
+          "emotion": "업무",
+          "translation_key": "b20261130_2119_advisor_path_4",
+          "requires_present_and_event_knowledge": true
+        }
+      ]
+    },
+    {
+      "id": "scene_b20261130_2119_advisor_stock",
+      "title": "제련 주문에 필요한 광석 부족 확인",
+      "category": "advice",
+      "location": "monster_guild",
+      "participants": [
+        "secretary",
+        "manager"
+      ],
+      "required_event": "advisor_stock_observed",
+      "conditions_provisional": true,
+      "secret": true,
+      "cooldown_game_days": 7,
+      "action": "비서가 실제 재고와 주문 요구량을 대조",
+      "condition_notes": "실제 명시된 행동 및 결과 확인, 참여자 현장 존재와 목격 필요. 역할·이벤트·장소·쿨다운 매핑 잠정. 동일 사건 인스턴스 재생 금지.",
+      "visibility": "모든 청취자가 비밀 인지자일 때만; 일반 모험가 제외",
+      "presentation": "ambient_bubbles",
+      "lines": [
+        {
+          "id": "b20261130_2119_advisor_stock_1",
+          "speaker": "secretary",
+          "addressee": [
+            "manager"
+          ],
+          "text": "마스터, 제련 주문에 필요한 광석이 부족합니다.",
+          "emotion": "업무",
+          "translation_key": "b20261130_2119_advisor_stock_1",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261130_2119_advisor_stock_2"
+        },
+        {
+          "id": "b20261130_2119_advisor_stock_2",
+          "speaker": "manager",
+          "addressee": [
+            "secretary"
+          ],
+          "text": "지금 있는 재료로 가능한 작업부터 확인해 주세요.",
+          "emotion": "업무",
+          "translation_key": "b20261130_2119_advisor_stock_2",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261130_2119_advisor_stock_3"
+        },
+        {
+          "id": "b20261130_2119_advisor_stock_3",
+          "speaker": "secretary",
+          "addressee": [
+            "manager"
+          ],
+          "text": "네. 부족한 주문은 재료가 확보될 때까지 보류하는 편이 좋겠습니다.",
+          "emotion": "업무",
+          "translation_key": "b20261130_2119_advisor_stock_3",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261130_2119_advisor_stock_4"
+        },
+        {
+          "id": "b20261130_2119_advisor_stock_4",
+          "speaker": "manager",
+          "addressee": [
+            "secretary"
+          ],
+          "text": "무리하게 작업을 시작하지 않도록 하겠습니다.",
+          "emotion": "업무",
+          "translation_key": "b20261130_2119_advisor_stock_4",
+          "requires_present_and_event_knowledge": true
+        }
+      ]
+    },
+    {
+      "id": "scene_b20261130_2119_chess_draw",
+      "title": "직원과 몬스터의 체스 무승부 확정",
+      "category": "friendship",
+      "location": "monster_guild",
+      "participants": [
+        "kyle",
+        "lich_enchanter"
+      ],
+      "required_event": "chess_draw_observed",
+      "conditions_provisional": true,
+      "secret": true,
+      "cooldown_game_days": 7,
+      "action": "두 사람이 체스 말을 정리",
+      "condition_notes": "실제 명시된 행동 및 결과 확인, 참여자 현장 존재와 목격 필요. 역할·이벤트·장소·쿨다운 매핑 잠정. 동일 사건 인스턴스 재생 금지.",
+      "visibility": "모든 청취자가 비밀 인지자일 때만; 일반 모험가 제외",
+      "presentation": "ambient_bubbles",
+      "lines": [
+        {
+          "id": "b20261130_2119_chess_draw_1",
+          "speaker": "kyle",
+          "addressee": [
+            "lich_enchanter"
+          ],
+          "text": "이겼다고 장부에 적을 수도 없고 졌다고 적을 수도 없네요.",
+          "emotion": "친근",
+          "translation_key": "b20261130_2119_chess_draw_1",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261130_2119_chess_draw_2"
+        },
+        {
+          "id": "b20261130_2119_chess_draw_2",
+          "speaker": "lich_enchanter",
+          "addressee": [
+            "kyle"
+          ],
+          "text": "그럼 즐거운 저녁이었다고 적게.",
+          "emotion": "친근",
+          "translation_key": "b20261130_2119_chess_draw_2",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261130_2119_chess_draw_3"
+        },
+        {
+          "id": "b20261130_2119_chess_draw_3",
+          "speaker": "kyle",
+          "addressee": [
+            "lich_enchanter"
+          ],
+          "text": "그건 승패 칸에 들어가지 않는데요.",
+          "emotion": "친근",
+          "translation_key": "b20261130_2119_chess_draw_3",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261130_2119_chess_draw_4"
+        },
+        {
+          "id": "b20261130_2119_chess_draw_4",
+          "speaker": "lich_enchanter",
+          "addressee": [
+            "kyle"
+          ],
+          "text": "장부에 칸 하나쯤 더 만드는 건 자네 특기 아닌가.",
+          "emotion": "친근",
+          "translation_key": "b20261130_2119_chess_draw_4",
+          "requires_present_and_event_knowledge": true
+        }
+      ]
+    },
+    {
+      "id": "scene_b20261130_2119_gift_shelf",
+      "title": "직원이 몬스터에게 선반 설치를 도와준 뒤 완료",
+      "category": "friendship",
+      "location": "monster_guild",
+      "participants": [
+        "staff_witness",
+        "monster_staff"
+      ],
+      "required_event": "gift_shelf_observed",
+      "conditions_provisional": true,
+      "secret": true,
+      "cooldown_game_days": 7,
+      "action": "둘이 선반 수평을 확인",
+      "condition_notes": "실제 명시된 행동 및 결과 확인, 참여자 현장 존재와 목격 필요. 역할·이벤트·장소·쿨다운 매핑 잠정. 동일 사건 인스턴스 재생 금지.",
+      "visibility": "모든 청취자가 비밀 인지자일 때만; 일반 모험가 제외",
+      "presentation": "ambient_bubbles",
+      "lines": [
+        {
+          "id": "b20261130_2119_gift_shelf_1",
+          "speaker": "staff_witness",
+          "addressee": [
+            "monster_staff"
+          ],
+          "text": "이제 취미 물건을 바닥에 놓지 않아도 되겠네요.",
+          "emotion": "친근",
+          "translation_key": "b20261130_2119_gift_shelf_1",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261130_2119_gift_shelf_2"
+        },
+        {
+          "id": "b20261130_2119_gift_shelf_2",
+          "speaker": "monster_staff",
+          "addressee": [
+            "staff_witness"
+          ],
+          "text": "제 방에 누가 와서 이런 걸 도와줄 줄은 몰랐어요.",
+          "emotion": "친근",
+          "translation_key": "b20261130_2119_gift_shelf_2",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261130_2119_gift_shelf_3"
+        },
+        {
+          "id": "b20261130_2119_gift_shelf_3",
+          "speaker": "staff_witness",
+          "addressee": [
+            "monster_staff"
+          ],
+          "text": "다음에 제가 가구를 옮길 때도 부탁드릴게요.",
+          "emotion": "친근",
+          "translation_key": "b20261130_2119_gift_shelf_3",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261130_2119_gift_shelf_4"
+        },
+        {
+          "id": "b20261130_2119_gift_shelf_4",
+          "speaker": "monster_staff",
+          "addressee": [
+            "staff_witness"
+          ],
+          "text": "그때는 제가 먼저 공구를 챙겨 갈게요.",
+          "emotion": "친근",
+          "translation_key": "b20261130_2119_gift_shelf_4",
+          "requires_present_and_event_knowledge": true
+        }
+      ]
+    },
+    {
+      "id": "scene_b20261130_2119_knight_game",
+      "title": "고대기사가 게임 종료 후 근무 시작 알림을 확인",
+      "category": "rest",
+      "location": "monster_guild",
+      "participants": [
+        "ancient_knight",
+        "staff_witness"
+      ],
+      "required_event": "knight_game_observed",
+      "conditions_provisional": true,
+      "secret": true,
+      "cooldown_game_days": 7,
+      "action": "갑옷을 착용한 상태로 게임판에서 일어나 근무표 확인",
+      "condition_notes": "실제 명시된 행동 및 결과 확인, 참여자 현장 존재와 목격 필요. 역할·이벤트·장소·쿨다운 매핑 잠정. 동일 사건 인스턴스 재생 금지.",
+      "visibility": "모든 청취자가 비밀 인지자일 때만; 일반 모험가 제외",
+      "presentation": "ambient_bubbles",
+      "lines": [
+        {
+          "id": "b20261130_2119_knight_game_1",
+          "speaker": "ancient_knight",
+          "addressee": [
+            "staff_witness"
+          ],
+          "text": "한 판만 더 하자는 말은 참 무서운 주문이군.",
+          "emotion": "편안",
+          "translation_key": "b20261130_2119_knight_game_1",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261130_2119_knight_game_2"
+        },
+        {
+          "id": "b20261130_2119_knight_game_2",
+          "speaker": "staff_witness",
+          "addressee": [
+            "ancient_knight"
+          ],
+          "text": "근무표를 보셨으니 이제 주문이 풀렸겠네요.",
+          "emotion": "편안",
+          "translation_key": "b20261130_2119_knight_game_2",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261130_2119_knight_game_3"
+        },
+        {
+          "id": "b20261130_2119_knight_game_3",
+          "speaker": "ancient_knight",
+          "addressee": [
+            "staff_witness"
+          ],
+          "text": "다음에는 시작 전에 종료 시각부터 정하겠네.",
+          "emotion": "편안",
+          "translation_key": "b20261130_2119_knight_game_3",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261130_2119_knight_game_4"
+        },
+        {
+          "id": "b20261130_2119_knight_game_4",
+          "speaker": "staff_witness",
+          "addressee": [
+            "ancient_knight"
+          ],
+          "text": "제가 옆에서 알려 드릴게요.",
+          "emotion": "편안",
+          "translation_key": "b20261130_2119_knight_game_4",
+          "requires_present_and_event_knowledge": true
+        }
+      ]
+    },
+    {
+      "id": "scene_b20261130_2119_first_table",
+      "title": "복구한 길드의 첫 공동 식사 완료",
+      "category": "friendship",
+      "location": "human_guild",
+      "participants": [
+        "staff_witness",
+        "manager"
+      ],
+      "required_event": "first_table_observed",
+      "conditions_provisional": true,
+      "secret": false,
+      "cooldown_game_days": 7,
+      "action": "직원과 마스터가 복구된 탁자에서 식사 후 정리",
+      "condition_notes": "실제 명시된 행동 및 결과 확인, 참여자 현장 존재와 목격 필요. 역할·이벤트·장소·쿨다운 매핑 잠정. 동일 사건 인스턴스 재생 금지.",
+      "visibility": "공개 가능; 비밀 언급 금지",
+      "presentation": "ambient_bubbles_and_optional_illustration",
+      "illustration": {
+        "id": "ill_b20261130_2119_first_table",
+        "description": "직원과 마스터가 복구된 탁자에서 식사 후 정리; 승인 외형 유지, 글자 없이 따뜻한 중세 판타지 일상",
+        "optional": true,
+        "dialogue_separate": true,
+        "no_text": true,
+        "gameplay_continues_if_ignored": true,
+        "gallery": true,
+        "category_mapping_provisional": true
+      },
+      "lines": [
+        {
+          "id": "b20261130_2119_first_table_1",
+          "speaker": "staff_witness",
+          "addressee": [
+            "manager"
+          ],
+          "text": "처음 이곳에 왔을 때는 앉을 곳도 없었는데요.",
+          "emotion": "친근",
+          "translation_key": "b20261130_2119_first_table_1",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261130_2119_first_table_2"
+        },
+        {
+          "id": "b20261130_2119_first_table_2",
+          "speaker": "manager",
+          "addressee": [
+            "staff_witness"
+          ],
+          "text": "이제는 함께 식사할 탁자가 생겼네요.",
+          "emotion": "친근",
+          "translation_key": "b20261130_2119_first_table_2",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261130_2119_first_table_3"
+        },
+        {
+          "id": "b20261130_2119_first_table_3",
+          "speaker": "staff_witness",
+          "addressee": [
+            "manager"
+          ],
+          "text": "다음에는 빈 의자도 채워졌으면 좋겠어요.",
+          "emotion": "친근",
+          "translation_key": "b20261130_2119_first_table_3",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261130_2119_first_table_4"
+        },
+        {
+          "id": "b20261130_2119_first_table_4",
+          "speaker": "manager",
+          "addressee": [
+            "staff_witness"
+          ],
+          "text": "천천히 좋은 동료들을 맞이해요.",
+          "emotion": "친근",
+          "translation_key": "b20261130_2119_first_table_4",
+          "requires_present_and_event_knowledge": true
+        }
+      ]
+    },
+    {
+      "id": "scene_b20261130_2119_marta_ribbon",
+      "title": "마르타가 업무 전 머리 장식을 정돈",
+      "category": "daily",
+      "location": "human_guild",
+      "participants": [
+        "marta",
+        "staff_witness"
+      ],
+      "required_event": "marta_ribbon_observed",
+      "conditions_provisional": true,
+      "secret": false,
+      "cooldown_game_days": 7,
+      "action": "마르타가 거울 앞에서 장식을 고쳐 매고 직원이 확인",
+      "condition_notes": "실제 명시된 행동 및 결과 확인, 참여자 현장 존재와 목격 필요. 역할·이벤트·장소·쿨다운 매핑 잠정. 동일 사건 인스턴스 재생 금지.",
+      "visibility": "공개 가능; 비밀 언급 금지",
+      "presentation": "ambient_bubbles",
+      "lines": [
+        {
+          "id": "b20261130_2119_marta_ribbon_1",
+          "speaker": "marta",
+          "addressee": [
+            "staff_witness"
+          ],
+          "text": "오늘은 매듭이 자꾸 한쪽으로 돌아가네요.",
+          "emotion": "일상",
+          "translation_key": "b20261130_2119_marta_ribbon_1",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261130_2119_marta_ribbon_2"
+        },
+        {
+          "id": "b20261130_2119_marta_ribbon_2",
+          "speaker": "staff_witness",
+          "addressee": [
+            "marta"
+          ],
+          "text": "잠깐만요. 뒤쪽이 조금 느슨해요.",
+          "emotion": "일상",
+          "translation_key": "b20261130_2119_marta_ribbon_2",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261130_2119_marta_ribbon_3"
+        },
+        {
+          "id": "b20261130_2119_marta_ribbon_3",
+          "speaker": "marta",
+          "addressee": [
+            "staff_witness"
+          ],
+          "text": "고마워요. 이제 손님 앞에서 신경 쓰지 않아도 되겠네요.",
+          "emotion": "일상",
+          "translation_key": "b20261130_2119_marta_ribbon_3",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261130_2119_marta_ribbon_4"
+        },
+        {
+          "id": "b20261130_2119_marta_ribbon_4",
+          "speaker": "staff_witness",
+          "addressee": [
+            "marta"
+          ],
+          "text": "잘 어울려요.",
+          "emotion": "일상",
+          "translation_key": "b20261130_2119_marta_ribbon_4",
+          "requires_present_and_event_knowledge": true
+        }
+      ]
+    },
+    {
+      "id": "scene_b20261130_2119_ethan_clock",
+      "title": "에단이 휴식 종료 알림을 확인",
+      "category": "daily",
+      "location": "human_guild",
+      "participants": [
+        "ethan",
+        "staff_witness"
+      ],
+      "required_event": "ethan_clock_observed",
+      "conditions_provisional": true,
+      "secret": false,
+      "cooldown_game_days": 7,
+      "action": "에단이 하품하고 자리에서 일어남",
+      "condition_notes": "실제 명시된 행동 및 결과 확인, 참여자 현장 존재와 목격 필요. 역할·이벤트·장소·쿨다운 매핑 잠정. 동일 사건 인스턴스 재생 금지.",
+      "visibility": "공개 가능; 비밀 언급 금지",
+      "presentation": "ambient_bubbles",
+      "lines": [
+        {
+          "id": "b20261130_2119_ethan_clock_1",
+          "speaker": "ethan",
+          "addressee": [
+            "staff_witness"
+          ],
+          "text": "휴식 시간은 왜 이렇게 발이 빠르지.",
+          "emotion": "일상",
+          "translation_key": "b20261130_2119_ethan_clock_1",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261130_2119_ethan_clock_2"
+        },
+        {
+          "id": "b20261130_2119_ethan_clock_2",
+          "speaker": "staff_witness",
+          "addressee": [
+            "ethan"
+          ],
+          "text": "일하는 시간도 그렇게 느껴지면 좋겠네요.",
+          "emotion": "일상",
+          "translation_key": "b20261130_2119_ethan_clock_2",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261130_2119_ethan_clock_3"
+        },
+        {
+          "id": "b20261130_2119_ethan_clock_3",
+          "speaker": "ethan",
+          "addressee": [
+            "staff_witness"
+          ],
+          "text": "그건 아직 연구 중이야.",
+          "emotion": "일상",
+          "translation_key": "b20261130_2119_ethan_clock_3",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261130_2119_ethan_clock_4"
+        },
+        {
+          "id": "b20261130_2119_ethan_clock_4",
+          "speaker": "staff_witness",
+          "addressee": [
+            "ethan"
+          ],
+          "text": "연구는 일하면서 해 주세요.",
+          "emotion": "일상",
+          "translation_key": "b20261130_2119_ethan_clock_4",
+          "requires_present_and_event_knowledge": true
+        }
+      ]
+    },
+    {
+      "id": "scene_b20261130_2119_lilith_chair",
+      "title": "리리스가 개인 공간 의자 배치 완료",
+      "category": "daily",
+      "location": "monster_guild",
+      "participants": [
+        "lilith",
+        "staff_witness"
+      ],
+      "required_event": "lilith_chair_observed",
+      "conditions_provisional": true,
+      "secret": true,
+      "cooldown_game_days": 7,
+      "action": "리리스가 새 의자에 앉아 턱을 괴고 직원이 확인",
+      "condition_notes": "실제 명시된 행동 및 결과 확인, 참여자 현장 존재와 목격 필요. 역할·이벤트·장소·쿨다운 매핑 잠정. 동일 사건 인스턴스 재생 금지.",
+      "visibility": "모든 청취자가 비밀 인지자일 때만; 일반 모험가 제외",
+      "presentation": "ambient_bubbles",
+      "lines": [
+        {
+          "id": "b20261130_2119_lilith_chair_1",
+          "speaker": "lilith",
+          "addressee": [
+            "staff_witness"
+          ],
+          "text": "이제야 내 방에 어울리는 자리가 생겼네.",
+          "emotion": "일상",
+          "translation_key": "b20261130_2119_lilith_chair_1",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261130_2119_lilith_chair_2"
+        },
+        {
+          "id": "b20261130_2119_lilith_chair_2",
+          "speaker": "staff_witness",
+          "addressee": [
+            "lilith"
+          ],
+          "text": "편하신가요?",
+          "emotion": "일상",
+          "translation_key": "b20261130_2119_lilith_chair_2",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261130_2119_lilith_chair_3"
+        },
+        {
+          "id": "b20261130_2119_lilith_chair_3",
+          "speaker": "lilith",
+          "addressee": [
+            "staff_witness"
+          ],
+          "text": "당연하지. 편하지 않은 의자에 우아하게 앉는 건 노동이거든.",
+          "emotion": "일상",
+          "translation_key": "b20261130_2119_lilith_chair_3",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261130_2119_lilith_chair_4"
+        },
+        {
+          "id": "b20261130_2119_lilith_chair_4",
+          "speaker": "staff_witness",
+          "addressee": [
+            "lilith"
+          ],
+          "text": "그럼 오늘은 제대로 쉬실 수 있겠네요.",
+          "emotion": "일상",
+          "translation_key": "b20261130_2119_lilith_chair_4",
+          "requires_present_and_event_knowledge": true
+        }
+      ]
+    }
+  ]
+}
