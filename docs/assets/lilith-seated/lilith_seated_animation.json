@@ -1,0 +1,74 @@
+{
+  "characterId": "lilith",
+  "action": "seated",
+  "direction": "left",
+  "frameSize": {
+    "width": 96,
+    "height": 96
+  },
+  "frameCount": 4,
+  "frameOrder": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "frameDurationsMs": [
+    570,
+    350,
+    110,
+    300
+  ],
+  "cycleDurationMs": 1330,
+  "poses": [
+    "seat_rest",
+    "inhale",
+    "blink",
+    "exhale"
+  ],
+  "footAnchor": {
+    "x": 48,
+    "y": 92
+  },
+  "propAnchors": {},
+  "drawSize": 18,
+  "tileSize": 16,
+  "sampler": "nearest",
+  "loop": true,
+  "sheet": "lilith_seated_sheet.png",
+  "frames": [
+    {
+      "x": 0,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "lilith_seated_01.png"
+    },
+    {
+      "x": 96,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "lilith_seated_02.png"
+    },
+    {
+      "x": 192,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "lilith_seated_03.png"
+    },
+    {
+      "x": 288,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "lilith_seated_04.png"
+    }
+  ],
+  "seatAnchor": {
+    "x": 66,
+    "y": 74
+  },
+  "seatAnchorUsage": "캐릭터 좌면 접촉점. 게임의 실제 의자 높이, 가림과 착석 이벤트의 연동은 미검증입니다."
+}

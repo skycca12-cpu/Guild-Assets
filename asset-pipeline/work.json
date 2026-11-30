@@ -1,12 +1,17 @@
 {
   "next": [
-    "lilith-sit",
-    "lilith-seated",
-    "lilith-stand",
-    "lilith-deliver",
-    "lilith-carry"
+    "lilith-read",
+    "lilith-eat",
+    "lilith-drink",
+    "lilith-sleep",
+    "lilith-wake"
   ],
   "history": [
+    {
+      "at": "2026-11-30T23:23:08.096310+00:00",
+      "title": "리리스 착석 3단계와 운반·건네기 마무리",
+      "detail": "이번 실행 신규 13개·39프레임, 수정 필요에서 복구 13개·39프레임, 기존 완료 교체 0개·0프레임. 누적 579/2316개·1109/6401프레임. 앉기 마지막, 착석 유지, 일어서기 첫 자세의 좌면 접촉점 (66,74)과 y92 부츠 위치를 한 좌표계에서 확인했습니다. 독서·식사·음주와 수면·기상은 다음 작업입니다. 실제 의자 충돌·가림과 구조 이벤트 연동은 미검증입니다. 신규 lilith-portrait-flustered 1프레임, lilith-portrait-sad 1프레임, lilith-portrait-shy 1프레임, lilith-portrait-serious 1프레임, lilith-portrait-bewildered 1프레임, lilith-sit 4프레임, lilith-seated 4프레임, lilith-stand 4프레임, lilith-carry 4프레임, lilith-deliver 4프레임, lilith-clean 4프레임, exp-lilith-rescue-ward 6프레임, exp-lilith-rescue-hover 4프레임. 재검수 복구 lilith-portrait-surprise 1프레임, lilith-portrait-dissatisfied 1프레임, lilith-portrait-tired 1프레임, lilith-portrait-confident 1프레임, lilith-portrait-moved 1프레임, lilith-portrait-mischievous 1프레임, lilith-portrait-demon-poise 1프레임, lilith-walk-down 6프레임, lilith-walk-left 6프레임, lilith-walk-up 6프레임, lilith-walk-right 6프레임, lilith-talk 4프레임, exp-lilith-idle-chin-rest 4프레임."
+    },
     {
       "at": "2026-11-30T23:19:10.865473+00:00",
       "title": "리리스 구조 부유와 저자세 청소",
