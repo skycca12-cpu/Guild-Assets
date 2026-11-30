@@ -1,5 +1,6 @@
 """Publish verified production state and assets to the existing GitHub Pages repository."""
 import argparse
+from dialogue_catalog import dialogue_manifest
 import json
 import os
 import re
@@ -58,7 +59,7 @@ def export(repo):
     checkpoint=repo/'asset-pipeline'
     checkpoint.mkdir(exist_ok=True)
     known=('catalog.py','quality.py','server.py','publish.py','lease.py','restore.py',
-           'record_visual.py','export_motion.py','strip_tools.py','requirements.txt','package.json','make_elena_walk.py','make_elena_seating.py','record_run.py','record_issue_fix.py','animation_review.py','ANIMATION-STANDARD.md','HOURLY.md')
+           'record_visual.py','export_motion.py','strip_tools.py','requirements.txt','package.json','make_elena_walk.py','make_elena_seating.py','record_run.py','record_issue_fix.py','animation_review.py','ANIMATION-STANDARD.md','HOURLY.md','STAFF-STANDARD.md','staff.json','dialogue_catalog.py')
     for name in known:
         payload=BASE/name
         if payload.is_file(): shutil.copyfile(payload,checkpoint/name)
@@ -90,6 +91,7 @@ def export(repo):
     if heartbeat.is_file(): data['briefing']['schedulerRun']=read(heartbeat)
     data['generatedAt']=at if data==old and at else now
     write(state_file,data)
+    write(docs/'dialogue-portraits.json',dialogue_manifest(data['items']))
     for item in data['items']:
         key=item['id']
         src=ASSETS/key

@@ -1,0 +1,3157 @@
+{
+  "version": 1,
+  "commonExpressions": {
+    "neutral": "기본",
+    "gentle-smile": "가벼운 미소",
+    "broad-laugh": "활짝 웃음",
+    "surprise": "놀람",
+    "flustered": "당황",
+    "angry": "화남",
+    "dissatisfied": "불만",
+    "sad": "슬픔",
+    "shy": "부끄러움",
+    "serious": "진지함",
+    "thoughtful": "고민",
+    "tired": "피곤함",
+    "bewildered": "어이없음",
+    "confident": "자신감",
+    "moved": "감동"
+  },
+  "size": [
+    512,
+    512
+  ],
+  "origin": "top-left",
+  "alignment": "bottom-center",
+  "consumers": [
+    "dialogue",
+    "secretary"
+  ],
+  "characters": {
+    "elena": {
+      "name": "엘레나",
+      "expressions": {
+        "neutral": {
+          "assetId": "elena-portrait-01",
+          "available": true,
+          "image": "assets/elena-portrait-01/elena_portrait_01.png"
+        },
+        "gentle-smile": {
+          "assetId": "elena-portrait-02",
+          "available": true,
+          "image": "assets/elena-portrait-02/elena_portrait_02.png"
+        },
+        "surprise": {
+          "assetId": "elena-portrait-03",
+          "available": true,
+          "image": "assets/elena-portrait-03/elena_portrait_03.png"
+        },
+        "flustered": {
+          "assetId": "elena-portrait-04",
+          "available": true,
+          "image": "assets/elena-portrait-04/elena_portrait_04.png"
+        },
+        "thoughtful": {
+          "assetId": "elena-portrait-05",
+          "available": true,
+          "image": "assets/elena-portrait-05/elena_portrait_05.png"
+        },
+        "angry": {
+          "assetId": "elena-portrait-06",
+          "available": true,
+          "image": "assets/elena-portrait-06/elena_portrait_06.png"
+        },
+        "broad-laugh": {
+          "assetId": "elena-portrait-07",
+          "available": true,
+          "image": "assets/elena-portrait-07/elena_portrait_07.png"
+        },
+        "sad": {
+          "assetId": "elena-portrait-08",
+          "available": true,
+          "image": "assets/elena-portrait-08/elena_portrait_08.png"
+        },
+        "wink": {
+          "assetId": "elena-portrait-09",
+          "available": true,
+          "image": "assets/elena-portrait-09/elena_portrait_09.png"
+        },
+        "dissatisfied": {
+          "assetId": "elena-portrait-dissatisfied",
+          "available": true,
+          "image": "assets/elena-portrait-dissatisfied/elena-portrait-dissatisfied.png"
+        },
+        "shy": {
+          "assetId": "elena-portrait-shy",
+          "available": true,
+          "image": "assets/elena-portrait-shy/elena-portrait-shy.png"
+        },
+        "serious": {
+          "assetId": "elena-portrait-serious",
+          "available": true,
+          "image": "assets/elena-portrait-serious/elena-portrait-serious.png"
+        },
+        "tired": {
+          "assetId": "elena-portrait-tired",
+          "available": false
+        },
+        "bewildered": {
+          "assetId": "elena-portrait-bewildered",
+          "available": true,
+          "image": "assets/elena-portrait-bewildered/elena-portrait-bewildered.png"
+        },
+        "confident": {
+          "assetId": "elena-portrait-confident",
+          "available": false
+        },
+        "moved": {
+          "assetId": "elena-portrait-moved",
+          "available": true,
+          "image": "assets/elena-portrait-moved/elena-portrait-moved.png"
+        }
+      }
+    },
+    "sophia": {
+      "name": "소피아",
+      "expressions": {
+        "neutral": {
+          "assetId": "sophia-portrait-01",
+          "available": false
+        },
+        "gentle-smile": {
+          "assetId": "sophia-portrait-02",
+          "available": false
+        },
+        "surprise": {
+          "assetId": "sophia-portrait-03",
+          "available": false
+        },
+        "flustered": {
+          "assetId": "sophia-portrait-04",
+          "available": false
+        },
+        "thoughtful": {
+          "assetId": "sophia-portrait-05",
+          "available": false
+        },
+        "angry": {
+          "assetId": "sophia-portrait-06",
+          "available": false
+        },
+        "broad-laugh": {
+          "assetId": "sophia-portrait-07",
+          "available": false
+        },
+        "sad": {
+          "assetId": "sophia-portrait-08",
+          "available": false
+        },
+        "wink": {
+          "assetId": "sophia-portrait-09",
+          "available": false
+        },
+        "dissatisfied": {
+          "assetId": "sophia-portrait-dissatisfied",
+          "available": false
+        },
+        "shy": {
+          "assetId": "sophia-portrait-shy",
+          "available": false
+        },
+        "serious": {
+          "assetId": "sophia-portrait-serious",
+          "available": false
+        },
+        "tired": {
+          "assetId": "sophia-portrait-tired",
+          "available": false
+        },
+        "bewildered": {
+          "assetId": "sophia-portrait-bewildered",
+          "available": false
+        },
+        "confident": {
+          "assetId": "sophia-portrait-confident",
+          "available": false
+        },
+        "moved": {
+          "assetId": "sophia-portrait-moved",
+          "available": false
+        }
+      }
+    },
+    "bram": {
+      "name": "브람",
+      "expressions": {
+        "neutral": {
+          "assetId": "bram-portrait-01",
+          "available": false
+        },
+        "gentle-smile": {
+          "assetId": "bram-portrait-02",
+          "available": false
+        },
+        "surprise": {
+          "assetId": "bram-portrait-03",
+          "available": false
+        },
+        "flustered": {
+          "assetId": "bram-portrait-04",
+          "available": false
+        },
+        "thoughtful": {
+          "assetId": "bram-portrait-05",
+          "available": false
+        },
+        "angry": {
+          "assetId": "bram-portrait-06",
+          "available": false
+        },
+        "broad-laugh": {
+          "assetId": "bram-portrait-07",
+          "available": false
+        },
+        "sad": {
+          "assetId": "bram-portrait-08",
+          "available": false
+        },
+        "wink": {
+          "assetId": "bram-portrait-09",
+          "available": false
+        },
+        "dissatisfied": {
+          "assetId": "bram-portrait-dissatisfied",
+          "available": false
+        },
+        "shy": {
+          "assetId": "bram-portrait-shy",
+          "available": false
+        },
+        "serious": {
+          "assetId": "bram-portrait-serious",
+          "available": false
+        },
+        "tired": {
+          "assetId": "bram-portrait-tired",
+          "available": false
+        },
+        "bewildered": {
+          "assetId": "bram-portrait-bewildered",
+          "available": false
+        },
+        "confident": {
+          "assetId": "bram-portrait-confident",
+          "available": false
+        },
+        "moved": {
+          "assetId": "bram-portrait-moved",
+          "available": false
+        },
+        "hearty-laugh": {
+          "assetId": "bram-portrait-hearty-laugh",
+          "available": false
+        },
+        "show-muscles": {
+          "assetId": "bram-portrait-show-muscles",
+          "available": false
+        }
+      }
+    },
+    "belpina": {
+      "name": "벨피나",
+      "expressions": {
+        "neutral": {
+          "assetId": "belpina-portrait-01",
+          "available": false
+        },
+        "gentle-smile": {
+          "assetId": "belpina-portrait-02",
+          "available": false
+        },
+        "surprise": {
+          "assetId": "belpina-portrait-03",
+          "available": false
+        },
+        "flustered": {
+          "assetId": "belpina-portrait-04",
+          "available": false
+        },
+        "thoughtful": {
+          "assetId": "belpina-portrait-05",
+          "available": false
+        },
+        "angry": {
+          "assetId": "belpina-portrait-06",
+          "available": false
+        },
+        "broad-laugh": {
+          "assetId": "belpina-portrait-07",
+          "available": false
+        },
+        "sad": {
+          "assetId": "belpina-portrait-08",
+          "available": false
+        },
+        "wink": {
+          "assetId": "belpina-portrait-09",
+          "available": false
+        },
+        "dissatisfied": {
+          "assetId": "belpina-portrait-dissatisfied",
+          "available": false
+        },
+        "shy": {
+          "assetId": "belpina-portrait-shy",
+          "available": false
+        },
+        "serious": {
+          "assetId": "belpina-portrait-serious",
+          "available": false
+        },
+        "tired": {
+          "assetId": "belpina-portrait-tired",
+          "available": false
+        },
+        "bewildered": {
+          "assetId": "belpina-portrait-bewildered",
+          "available": false
+        },
+        "confident": {
+          "assetId": "belpina-portrait-confident",
+          "available": false
+        },
+        "moved": {
+          "assetId": "belpina-portrait-moved",
+          "available": false
+        },
+        "relaxed-smile": {
+          "assetId": "belpina-portrait-relaxed-smile",
+          "available": false
+        },
+        "teasing": {
+          "assetId": "belpina-portrait-teasing",
+          "available": false
+        }
+      }
+    },
+    "kyle": {
+      "name": "카일",
+      "expressions": {
+        "neutral": {
+          "assetId": "kyle-portrait-01",
+          "available": false
+        },
+        "gentle-smile": {
+          "assetId": "kyle-portrait-02",
+          "available": false
+        },
+        "surprise": {
+          "assetId": "kyle-portrait-03",
+          "available": false
+        },
+        "flustered": {
+          "assetId": "kyle-portrait-04",
+          "available": false
+        },
+        "thoughtful": {
+          "assetId": "kyle-portrait-05",
+          "available": false
+        },
+        "angry": {
+          "assetId": "kyle-portrait-06",
+          "available": false
+        },
+        "broad-laugh": {
+          "assetId": "kyle-portrait-07",
+          "available": false
+        },
+        "sad": {
+          "assetId": "kyle-portrait-08",
+          "available": false
+        },
+        "wink": {
+          "assetId": "kyle-portrait-09",
+          "available": false
+        },
+        "dissatisfied": {
+          "assetId": "kyle-portrait-dissatisfied",
+          "available": false
+        },
+        "shy": {
+          "assetId": "kyle-portrait-shy",
+          "available": false
+        },
+        "serious": {
+          "assetId": "kyle-portrait-serious",
+          "available": false
+        },
+        "tired": {
+          "assetId": "kyle-portrait-tired",
+          "available": false
+        },
+        "bewildered": {
+          "assetId": "kyle-portrait-bewildered",
+          "available": false
+        },
+        "confident": {
+          "assetId": "kyle-portrait-confident",
+          "available": false
+        },
+        "moved": {
+          "assetId": "kyle-portrait-moved",
+          "available": false
+        },
+        "adjust-glasses": {
+          "assetId": "kyle-portrait-adjust-glasses",
+          "available": false
+        },
+        "sweat-after-mistake": {
+          "assetId": "kyle-portrait-sweat-after-mistake",
+          "available": false
+        }
+      }
+    },
+    "player": {
+      "name": "주인공",
+      "expressions": {
+        "neutral": {
+          "assetId": "player-portrait-01",
+          "available": false
+        },
+        "gentle-smile": {
+          "assetId": "player-portrait-02",
+          "available": false
+        },
+        "surprise": {
+          "assetId": "player-portrait-03",
+          "available": false
+        },
+        "flustered": {
+          "assetId": "player-portrait-04",
+          "available": false
+        },
+        "thoughtful": {
+          "assetId": "player-portrait-05",
+          "available": false
+        },
+        "angry": {
+          "assetId": "player-portrait-06",
+          "available": false
+        },
+        "broad-laugh": {
+          "assetId": "player-portrait-07",
+          "available": false
+        },
+        "sad": {
+          "assetId": "player-portrait-08",
+          "available": false
+        },
+        "wink": {
+          "assetId": "player-portrait-09",
+          "available": false
+        },
+        "dissatisfied": {
+          "assetId": "player-portrait-dissatisfied",
+          "available": false
+        },
+        "shy": {
+          "assetId": "player-portrait-shy",
+          "available": false
+        },
+        "serious": {
+          "assetId": "player-portrait-serious",
+          "available": false
+        },
+        "tired": {
+          "assetId": "player-portrait-tired",
+          "available": false
+        },
+        "bewildered": {
+          "assetId": "player-portrait-bewildered",
+          "available": false
+        },
+        "confident": {
+          "assetId": "player-portrait-confident",
+          "available": false
+        },
+        "moved": {
+          "assetId": "player-portrait-moved",
+          "available": false
+        }
+      }
+    },
+    "secretary-01": {
+      "name": "비서 후보 1",
+      "expressions": {
+        "neutral": {
+          "assetId": "secretary-01-portrait-01",
+          "available": false
+        },
+        "gentle-smile": {
+          "assetId": "secretary-01-portrait-02",
+          "available": false
+        },
+        "surprise": {
+          "assetId": "secretary-01-portrait-03",
+          "available": false
+        },
+        "flustered": {
+          "assetId": "secretary-01-portrait-04",
+          "available": false
+        },
+        "thoughtful": {
+          "assetId": "secretary-01-portrait-05",
+          "available": false
+        },
+        "angry": {
+          "assetId": "secretary-01-portrait-06",
+          "available": false
+        },
+        "broad-laugh": {
+          "assetId": "secretary-01-portrait-07",
+          "available": false
+        },
+        "sad": {
+          "assetId": "secretary-01-portrait-08",
+          "available": false
+        },
+        "wink": {
+          "assetId": "secretary-01-portrait-09",
+          "available": false
+        },
+        "dissatisfied": {
+          "assetId": "secretary-01-portrait-dissatisfied",
+          "available": false
+        },
+        "shy": {
+          "assetId": "secretary-01-portrait-shy",
+          "available": false
+        },
+        "serious": {
+          "assetId": "secretary-01-portrait-serious",
+          "available": false
+        },
+        "tired": {
+          "assetId": "secretary-01-portrait-tired",
+          "available": false
+        },
+        "bewildered": {
+          "assetId": "secretary-01-portrait-bewildered",
+          "available": false
+        },
+        "confident": {
+          "assetId": "secretary-01-portrait-confident",
+          "available": false
+        },
+        "moved": {
+          "assetId": "secretary-01-portrait-moved",
+          "available": false
+        }
+      }
+    },
+    "secretary-02": {
+      "name": "비서 후보 2",
+      "expressions": {
+        "neutral": {
+          "assetId": "secretary-02-portrait-01",
+          "available": false
+        },
+        "gentle-smile": {
+          "assetId": "secretary-02-portrait-02",
+          "available": false
+        },
+        "surprise": {
+          "assetId": "secretary-02-portrait-03",
+          "available": false
+        },
+        "flustered": {
+          "assetId": "secretary-02-portrait-04",
+          "available": false
+        },
+        "thoughtful": {
+          "assetId": "secretary-02-portrait-05",
+          "available": false
+        },
+        "angry": {
+          "assetId": "secretary-02-portrait-06",
+          "available": false
+        },
+        "broad-laugh": {
+          "assetId": "secretary-02-portrait-07",
+          "available": false
+        },
+        "sad": {
+          "assetId": "secretary-02-portrait-08",
+          "available": false
+        },
+        "wink": {
+          "assetId": "secretary-02-portrait-09",
+          "available": false
+        },
+        "dissatisfied": {
+          "assetId": "secretary-02-portrait-dissatisfied",
+          "available": false
+        },
+        "shy": {
+          "assetId": "secretary-02-portrait-shy",
+          "available": false
+        },
+        "serious": {
+          "assetId": "secretary-02-portrait-serious",
+          "available": false
+        },
+        "tired": {
+          "assetId": "secretary-02-portrait-tired",
+          "available": false
+        },
+        "bewildered": {
+          "assetId": "secretary-02-portrait-bewildered",
+          "available": false
+        },
+        "confident": {
+          "assetId": "secretary-02-portrait-confident",
+          "available": false
+        },
+        "moved": {
+          "assetId": "secretary-02-portrait-moved",
+          "available": false
+        }
+      }
+    },
+    "secretary-03": {
+      "name": "비서 후보 3",
+      "expressions": {
+        "neutral": {
+          "assetId": "secretary-03-portrait-01",
+          "available": false
+        },
+        "gentle-smile": {
+          "assetId": "secretary-03-portrait-02",
+          "available": false
+        },
+        "surprise": {
+          "assetId": "secretary-03-portrait-03",
+          "available": false
+        },
+        "flustered": {
+          "assetId": "secretary-03-portrait-04",
+          "available": false
+        },
+        "thoughtful": {
+          "assetId": "secretary-03-portrait-05",
+          "available": false
+        },
+        "angry": {
+          "assetId": "secretary-03-portrait-06",
+          "available": false
+        },
+        "broad-laugh": {
+          "assetId": "secretary-03-portrait-07",
+          "available": false
+        },
+        "sad": {
+          "assetId": "secretary-03-portrait-08",
+          "available": false
+        },
+        "wink": {
+          "assetId": "secretary-03-portrait-09",
+          "available": false
+        },
+        "dissatisfied": {
+          "assetId": "secretary-03-portrait-dissatisfied",
+          "available": false
+        },
+        "shy": {
+          "assetId": "secretary-03-portrait-shy",
+          "available": false
+        },
+        "serious": {
+          "assetId": "secretary-03-portrait-serious",
+          "available": false
+        },
+        "tired": {
+          "assetId": "secretary-03-portrait-tired",
+          "available": false
+        },
+        "bewildered": {
+          "assetId": "secretary-03-portrait-bewildered",
+          "available": false
+        },
+        "confident": {
+          "assetId": "secretary-03-portrait-confident",
+          "available": false
+        },
+        "moved": {
+          "assetId": "secretary-03-portrait-moved",
+          "available": false
+        }
+      }
+    },
+    "secretary-04": {
+      "name": "비서 후보 4",
+      "expressions": {
+        "neutral": {
+          "assetId": "secretary-04-portrait-01",
+          "available": false
+        },
+        "gentle-smile": {
+          "assetId": "secretary-04-portrait-02",
+          "available": false
+        },
+        "surprise": {
+          "assetId": "secretary-04-portrait-03",
+          "available": false
+        },
+        "flustered": {
+          "assetId": "secretary-04-portrait-04",
+          "available": false
+        },
+        "thoughtful": {
+          "assetId": "secretary-04-portrait-05",
+          "available": false
+        },
+        "angry": {
+          "assetId": "secretary-04-portrait-06",
+          "available": false
+        },
+        "broad-laugh": {
+          "assetId": "secretary-04-portrait-07",
+          "available": false
+        },
+        "sad": {
+          "assetId": "secretary-04-portrait-08",
+          "available": false
+        },
+        "wink": {
+          "assetId": "secretary-04-portrait-09",
+          "available": false
+        },
+        "dissatisfied": {
+          "assetId": "secretary-04-portrait-dissatisfied",
+          "available": false
+        },
+        "shy": {
+          "assetId": "secretary-04-portrait-shy",
+          "available": false
+        },
+        "serious": {
+          "assetId": "secretary-04-portrait-serious",
+          "available": false
+        },
+        "tired": {
+          "assetId": "secretary-04-portrait-tired",
+          "available": false
+        },
+        "bewildered": {
+          "assetId": "secretary-04-portrait-bewildered",
+          "available": false
+        },
+        "confident": {
+          "assetId": "secretary-04-portrait-confident",
+          "available": false
+        },
+        "moved": {
+          "assetId": "secretary-04-portrait-moved",
+          "available": false
+        }
+      }
+    },
+    "secretary-05": {
+      "name": "비서 후보 5",
+      "expressions": {
+        "neutral": {
+          "assetId": "secretary-05-portrait-01",
+          "available": false
+        },
+        "gentle-smile": {
+          "assetId": "secretary-05-portrait-02",
+          "available": false
+        },
+        "surprise": {
+          "assetId": "secretary-05-portrait-03",
+          "available": false
+        },
+        "flustered": {
+          "assetId": "secretary-05-portrait-04",
+          "available": false
+        },
+        "thoughtful": {
+          "assetId": "secretary-05-portrait-05",
+          "available": false
+        },
+        "angry": {
+          "assetId": "secretary-05-portrait-06",
+          "available": false
+        },
+        "broad-laugh": {
+          "assetId": "secretary-05-portrait-07",
+          "available": false
+        },
+        "sad": {
+          "assetId": "secretary-05-portrait-08",
+          "available": false
+        },
+        "wink": {
+          "assetId": "secretary-05-portrait-09",
+          "available": false
+        },
+        "dissatisfied": {
+          "assetId": "secretary-05-portrait-dissatisfied",
+          "available": false
+        },
+        "shy": {
+          "assetId": "secretary-05-portrait-shy",
+          "available": false
+        },
+        "serious": {
+          "assetId": "secretary-05-portrait-serious",
+          "available": false
+        },
+        "tired": {
+          "assetId": "secretary-05-portrait-tired",
+          "available": false
+        },
+        "bewildered": {
+          "assetId": "secretary-05-portrait-bewildered",
+          "available": false
+        },
+        "confident": {
+          "assetId": "secretary-05-portrait-confident",
+          "available": false
+        },
+        "moved": {
+          "assetId": "secretary-05-portrait-moved",
+          "available": false
+        }
+      }
+    },
+    "secretary-06": {
+      "name": "비서 후보 6",
+      "expressions": {
+        "neutral": {
+          "assetId": "secretary-06-portrait-01",
+          "available": false
+        },
+        "gentle-smile": {
+          "assetId": "secretary-06-portrait-02",
+          "available": false
+        },
+        "surprise": {
+          "assetId": "secretary-06-portrait-03",
+          "available": false
+        },
+        "flustered": {
+          "assetId": "secretary-06-portrait-04",
+          "available": false
+        },
+        "thoughtful": {
+          "assetId": "secretary-06-portrait-05",
+          "available": false
+        },
+        "angry": {
+          "assetId": "secretary-06-portrait-06",
+          "available": false
+        },
+        "broad-laugh": {
+          "assetId": "secretary-06-portrait-07",
+          "available": false
+        },
+        "sad": {
+          "assetId": "secretary-06-portrait-08",
+          "available": false
+        },
+        "wink": {
+          "assetId": "secretary-06-portrait-09",
+          "available": false
+        },
+        "dissatisfied": {
+          "assetId": "secretary-06-portrait-dissatisfied",
+          "available": false
+        },
+        "shy": {
+          "assetId": "secretary-06-portrait-shy",
+          "available": false
+        },
+        "serious": {
+          "assetId": "secretary-06-portrait-serious",
+          "available": false
+        },
+        "tired": {
+          "assetId": "secretary-06-portrait-tired",
+          "available": false
+        },
+        "bewildered": {
+          "assetId": "secretary-06-portrait-bewildered",
+          "available": false
+        },
+        "confident": {
+          "assetId": "secretary-06-portrait-confident",
+          "available": false
+        },
+        "moved": {
+          "assetId": "secretary-06-portrait-moved",
+          "available": false
+        }
+      }
+    },
+    "secretary-07": {
+      "name": "비서 후보 7",
+      "expressions": {
+        "neutral": {
+          "assetId": "secretary-07-portrait-01",
+          "available": false
+        },
+        "gentle-smile": {
+          "assetId": "secretary-07-portrait-02",
+          "available": false
+        },
+        "surprise": {
+          "assetId": "secretary-07-portrait-03",
+          "available": false
+        },
+        "flustered": {
+          "assetId": "secretary-07-portrait-04",
+          "available": false
+        },
+        "thoughtful": {
+          "assetId": "secretary-07-portrait-05",
+          "available": false
+        },
+        "angry": {
+          "assetId": "secretary-07-portrait-06",
+          "available": false
+        },
+        "broad-laugh": {
+          "assetId": "secretary-07-portrait-07",
+          "available": false
+        },
+        "sad": {
+          "assetId": "secretary-07-portrait-08",
+          "available": false
+        },
+        "wink": {
+          "assetId": "secretary-07-portrait-09",
+          "available": false
+        },
+        "dissatisfied": {
+          "assetId": "secretary-07-portrait-dissatisfied",
+          "available": false
+        },
+        "shy": {
+          "assetId": "secretary-07-portrait-shy",
+          "available": false
+        },
+        "serious": {
+          "assetId": "secretary-07-portrait-serious",
+          "available": false
+        },
+        "tired": {
+          "assetId": "secretary-07-portrait-tired",
+          "available": false
+        },
+        "bewildered": {
+          "assetId": "secretary-07-portrait-bewildered",
+          "available": false
+        },
+        "confident": {
+          "assetId": "secretary-07-portrait-confident",
+          "available": false
+        },
+        "moved": {
+          "assetId": "secretary-07-portrait-moved",
+          "available": false
+        }
+      }
+    },
+    "secretary-08": {
+      "name": "비서 후보 8",
+      "expressions": {
+        "neutral": {
+          "assetId": "secretary-08-portrait-01",
+          "available": false
+        },
+        "gentle-smile": {
+          "assetId": "secretary-08-portrait-02",
+          "available": false
+        },
+        "surprise": {
+          "assetId": "secretary-08-portrait-03",
+          "available": false
+        },
+        "flustered": {
+          "assetId": "secretary-08-portrait-04",
+          "available": false
+        },
+        "thoughtful": {
+          "assetId": "secretary-08-portrait-05",
+          "available": false
+        },
+        "angry": {
+          "assetId": "secretary-08-portrait-06",
+          "available": false
+        },
+        "broad-laugh": {
+          "assetId": "secretary-08-portrait-07",
+          "available": false
+        },
+        "sad": {
+          "assetId": "secretary-08-portrait-08",
+          "available": false
+        },
+        "wink": {
+          "assetId": "secretary-08-portrait-09",
+          "available": false
+        },
+        "dissatisfied": {
+          "assetId": "secretary-08-portrait-dissatisfied",
+          "available": false
+        },
+        "shy": {
+          "assetId": "secretary-08-portrait-shy",
+          "available": false
+        },
+        "serious": {
+          "assetId": "secretary-08-portrait-serious",
+          "available": false
+        },
+        "tired": {
+          "assetId": "secretary-08-portrait-tired",
+          "available": false
+        },
+        "bewildered": {
+          "assetId": "secretary-08-portrait-bewildered",
+          "available": false
+        },
+        "confident": {
+          "assetId": "secretary-08-portrait-confident",
+          "available": false
+        },
+        "moved": {
+          "assetId": "secretary-08-portrait-moved",
+          "available": false
+        }
+      }
+    },
+    "secretary-09": {
+      "name": "비서 후보 9",
+      "expressions": {
+        "neutral": {
+          "assetId": "secretary-09-portrait-01",
+          "available": false
+        },
+        "gentle-smile": {
+          "assetId": "secretary-09-portrait-02",
+          "available": false
+        },
+        "surprise": {
+          "assetId": "secretary-09-portrait-03",
+          "available": false
+        },
+        "flustered": {
+          "assetId": "secretary-09-portrait-04",
+          "available": false
+        },
+        "thoughtful": {
+          "assetId": "secretary-09-portrait-05",
+          "available": false
+        },
+        "angry": {
+          "assetId": "secretary-09-portrait-06",
+          "available": false
+        },
+        "broad-laugh": {
+          "assetId": "secretary-09-portrait-07",
+          "available": false
+        },
+        "sad": {
+          "assetId": "secretary-09-portrait-08",
+          "available": false
+        },
+        "wink": {
+          "assetId": "secretary-09-portrait-09",
+          "available": false
+        },
+        "dissatisfied": {
+          "assetId": "secretary-09-portrait-dissatisfied",
+          "available": false
+        },
+        "shy": {
+          "assetId": "secretary-09-portrait-shy",
+          "available": false
+        },
+        "serious": {
+          "assetId": "secretary-09-portrait-serious",
+          "available": false
+        },
+        "tired": {
+          "assetId": "secretary-09-portrait-tired",
+          "available": false
+        },
+        "bewildered": {
+          "assetId": "secretary-09-portrait-bewildered",
+          "available": false
+        },
+        "confident": {
+          "assetId": "secretary-09-portrait-confident",
+          "available": false
+        },
+        "moved": {
+          "assetId": "secretary-09-portrait-moved",
+          "available": false
+        }
+      }
+    },
+    "secretary-10": {
+      "name": "비서 후보 10",
+      "expressions": {
+        "neutral": {
+          "assetId": "secretary-10-portrait-01",
+          "available": false
+        },
+        "gentle-smile": {
+          "assetId": "secretary-10-portrait-02",
+          "available": false
+        },
+        "surprise": {
+          "assetId": "secretary-10-portrait-03",
+          "available": false
+        },
+        "flustered": {
+          "assetId": "secretary-10-portrait-04",
+          "available": false
+        },
+        "thoughtful": {
+          "assetId": "secretary-10-portrait-05",
+          "available": false
+        },
+        "angry": {
+          "assetId": "secretary-10-portrait-06",
+          "available": false
+        },
+        "broad-laugh": {
+          "assetId": "secretary-10-portrait-07",
+          "available": false
+        },
+        "sad": {
+          "assetId": "secretary-10-portrait-08",
+          "available": false
+        },
+        "wink": {
+          "assetId": "secretary-10-portrait-09",
+          "available": false
+        },
+        "dissatisfied": {
+          "assetId": "secretary-10-portrait-dissatisfied",
+          "available": false
+        },
+        "shy": {
+          "assetId": "secretary-10-portrait-shy",
+          "available": false
+        },
+        "serious": {
+          "assetId": "secretary-10-portrait-serious",
+          "available": false
+        },
+        "tired": {
+          "assetId": "secretary-10-portrait-tired",
+          "available": false
+        },
+        "bewildered": {
+          "assetId": "secretary-10-portrait-bewildered",
+          "available": false
+        },
+        "confident": {
+          "assetId": "secretary-10-portrait-confident",
+          "available": false
+        },
+        "moved": {
+          "assetId": "secretary-10-portrait-moved",
+          "available": false
+        }
+      }
+    },
+    "adventurer-01": {
+      "name": "모험가 1",
+      "expressions": {
+        "neutral": {
+          "assetId": "adventurer-01-portrait",
+          "available": false
+        },
+        "gentle-smile": {
+          "assetId": "adventurer-01-portrait-gentle-smile",
+          "available": false
+        },
+        "broad-laugh": {
+          "assetId": "adventurer-01-portrait-broad-laugh",
+          "available": false
+        },
+        "surprise": {
+          "assetId": "adventurer-01-portrait-surprise",
+          "available": false
+        },
+        "flustered": {
+          "assetId": "adventurer-01-portrait-flustered",
+          "available": false
+        },
+        "angry": {
+          "assetId": "adventurer-01-portrait-angry",
+          "available": false
+        },
+        "dissatisfied": {
+          "assetId": "adventurer-01-portrait-dissatisfied",
+          "available": false
+        },
+        "sad": {
+          "assetId": "adventurer-01-portrait-sad",
+          "available": false
+        },
+        "shy": {
+          "assetId": "adventurer-01-portrait-shy",
+          "available": false
+        },
+        "serious": {
+          "assetId": "adventurer-01-portrait-serious",
+          "available": false
+        },
+        "thoughtful": {
+          "assetId": "adventurer-01-portrait-thoughtful",
+          "available": false
+        },
+        "tired": {
+          "assetId": "adventurer-01-portrait-tired",
+          "available": false
+        },
+        "bewildered": {
+          "assetId": "adventurer-01-portrait-bewildered",
+          "available": false
+        },
+        "confident": {
+          "assetId": "adventurer-01-portrait-confident",
+          "available": false
+        },
+        "moved": {
+          "assetId": "adventurer-01-portrait-moved",
+          "available": false
+        }
+      }
+    },
+    "adventurer-02": {
+      "name": "모험가 2",
+      "expressions": {
+        "neutral": {
+          "assetId": "adventurer-02-portrait",
+          "available": false
+        },
+        "gentle-smile": {
+          "assetId": "adventurer-02-portrait-gentle-smile",
+          "available": false
+        },
+        "broad-laugh": {
+          "assetId": "adventurer-02-portrait-broad-laugh",
+          "available": false
+        },
+        "surprise": {
+          "assetId": "adventurer-02-portrait-surprise",
+          "available": false
+        },
+        "flustered": {
+          "assetId": "adventurer-02-portrait-flustered",
+          "available": false
+        },
+        "angry": {
+          "assetId": "adventurer-02-portrait-angry",
+          "available": false
+        },
+        "dissatisfied": {
+          "assetId": "adventurer-02-portrait-dissatisfied",
+          "available": false
+        },
+        "sad": {
+          "assetId": "adventurer-02-portrait-sad",
+          "available": false
+        },
+        "shy": {
+          "assetId": "adventurer-02-portrait-shy",
+          "available": false
+        },
+        "serious": {
+          "assetId": "adventurer-02-portrait-serious",
+          "available": false
+        },
+        "thoughtful": {
+          "assetId": "adventurer-02-portrait-thoughtful",
+          "available": false
+        },
+        "tired": {
+          "assetId": "adventurer-02-portrait-tired",
+          "available": false
+        },
+        "bewildered": {
+          "assetId": "adventurer-02-portrait-bewildered",
+          "available": false
+        },
+        "confident": {
+          "assetId": "adventurer-02-portrait-confident",
+          "available": false
+        },
+        "moved": {
+          "assetId": "adventurer-02-portrait-moved",
+          "available": false
+        }
+      }
+    },
+    "adventurer-03": {
+      "name": "모험가 3",
+      "expressions": {
+        "neutral": {
+          "assetId": "adventurer-03-portrait",
+          "available": false
+        },
+        "gentle-smile": {
+          "assetId": "adventurer-03-portrait-gentle-smile",
+          "available": false
+        },
+        "broad-laugh": {
+          "assetId": "adventurer-03-portrait-broad-laugh",
+          "available": false
+        },
+        "surprise": {
+          "assetId": "adventurer-03-portrait-surprise",
+          "available": false
+        },
+        "flustered": {
+          "assetId": "adventurer-03-portrait-flustered",
+          "available": false
+        },
+        "angry": {
+          "assetId": "adventurer-03-portrait-angry",
+          "available": false
+        },
+        "dissatisfied": {
+          "assetId": "adventurer-03-portrait-dissatisfied",
+          "available": false
+        },
+        "sad": {
+          "assetId": "adventurer-03-portrait-sad",
+          "available": false
+        },
+        "shy": {
+          "assetId": "adventurer-03-portrait-shy",
+          "available": false
+        },
+        "serious": {
+          "assetId": "adventurer-03-portrait-serious",
+          "available": false
+        },
+        "thoughtful": {
+          "assetId": "adventurer-03-portrait-thoughtful",
+          "available": false
+        },
+        "tired": {
+          "assetId": "adventurer-03-portrait-tired",
+          "available": false
+        },
+        "bewildered": {
+          "assetId": "adventurer-03-portrait-bewildered",
+          "available": false
+        },
+        "confident": {
+          "assetId": "adventurer-03-portrait-confident",
+          "available": false
+        },
+        "moved": {
+          "assetId": "adventurer-03-portrait-moved",
+          "available": false
+        }
+      }
+    },
+    "adventurer-04": {
+      "name": "모험가 4",
+      "expressions": {
+        "neutral": {
+          "assetId": "adventurer-04-portrait",
+          "available": false
+        },
+        "gentle-smile": {
+          "assetId": "adventurer-04-portrait-gentle-smile",
+          "available": false
+        },
+        "broad-laugh": {
+          "assetId": "adventurer-04-portrait-broad-laugh",
+          "available": false
+        },
+        "surprise": {
+          "assetId": "adventurer-04-portrait-surprise",
+          "available": false
+        },
+        "flustered": {
+          "assetId": "adventurer-04-portrait-flustered",
+          "available": false
+        },
+        "angry": {
+          "assetId": "adventurer-04-portrait-angry",
+          "available": false
+        },
+        "dissatisfied": {
+          "assetId": "adventurer-04-portrait-dissatisfied",
+          "available": false
+        },
+        "sad": {
+          "assetId": "adventurer-04-portrait-sad",
+          "available": false
+        },
+        "shy": {
+          "assetId": "adventurer-04-portrait-shy",
+          "available": false
+        },
+        "serious": {
+          "assetId": "adventurer-04-portrait-serious",
+          "available": false
+        },
+        "thoughtful": {
+          "assetId": "adventurer-04-portrait-thoughtful",
+          "available": false
+        },
+        "tired": {
+          "assetId": "adventurer-04-portrait-tired",
+          "available": false
+        },
+        "bewildered": {
+          "assetId": "adventurer-04-portrait-bewildered",
+          "available": false
+        },
+        "confident": {
+          "assetId": "adventurer-04-portrait-confident",
+          "available": false
+        },
+        "moved": {
+          "assetId": "adventurer-04-portrait-moved",
+          "available": false
+        }
+      }
+    },
+    "adventurer-05": {
+      "name": "모험가 5",
+      "expressions": {
+        "neutral": {
+          "assetId": "adventurer-05-portrait",
+          "available": false
+        },
+        "gentle-smile": {
+          "assetId": "adventurer-05-portrait-gentle-smile",
+          "available": false
+        },
+        "broad-laugh": {
+          "assetId": "adventurer-05-portrait-broad-laugh",
+          "available": false
+        },
+        "surprise": {
+          "assetId": "adventurer-05-portrait-surprise",
+          "available": false
+        },
+        "flustered": {
+          "assetId": "adventurer-05-portrait-flustered",
+          "available": false
+        },
+        "angry": {
+          "assetId": "adventurer-05-portrait-angry",
+          "available": false
+        },
+        "dissatisfied": {
+          "assetId": "adventurer-05-portrait-dissatisfied",
+          "available": false
+        },
+        "sad": {
+          "assetId": "adventurer-05-portrait-sad",
+          "available": false
+        },
+        "shy": {
+          "assetId": "adventurer-05-portrait-shy",
+          "available": false
+        },
+        "serious": {
+          "assetId": "adventurer-05-portrait-serious",
+          "available": false
+        },
+        "thoughtful": {
+          "assetId": "adventurer-05-portrait-thoughtful",
+          "available": false
+        },
+        "tired": {
+          "assetId": "adventurer-05-portrait-tired",
+          "available": false
+        },
+        "bewildered": {
+          "assetId": "adventurer-05-portrait-bewildered",
+          "available": false
+        },
+        "confident": {
+          "assetId": "adventurer-05-portrait-confident",
+          "available": false
+        },
+        "moved": {
+          "assetId": "adventurer-05-portrait-moved",
+          "available": false
+        }
+      }
+    },
+    "adventurer-06": {
+      "name": "모험가 6",
+      "expressions": {
+        "neutral": {
+          "assetId": "adventurer-06-portrait",
+          "available": false
+        },
+        "gentle-smile": {
+          "assetId": "adventurer-06-portrait-gentle-smile",
+          "available": false
+        },
+        "broad-laugh": {
+          "assetId": "adventurer-06-portrait-broad-laugh",
+          "available": false
+        },
+        "surprise": {
+          "assetId": "adventurer-06-portrait-surprise",
+          "available": false
+        },
+        "flustered": {
+          "assetId": "adventurer-06-portrait-flustered",
+          "available": false
+        },
+        "angry": {
+          "assetId": "adventurer-06-portrait-angry",
+          "available": false
+        },
+        "dissatisfied": {
+          "assetId": "adventurer-06-portrait-dissatisfied",
+          "available": false
+        },
+        "sad": {
+          "assetId": "adventurer-06-portrait-sad",
+          "available": false
+        },
+        "shy": {
+          "assetId": "adventurer-06-portrait-shy",
+          "available": false
+        },
+        "serious": {
+          "assetId": "adventurer-06-portrait-serious",
+          "available": false
+        },
+        "thoughtful": {
+          "assetId": "adventurer-06-portrait-thoughtful",
+          "available": false
+        },
+        "tired": {
+          "assetId": "adventurer-06-portrait-tired",
+          "available": false
+        },
+        "bewildered": {
+          "assetId": "adventurer-06-portrait-bewildered",
+          "available": false
+        },
+        "confident": {
+          "assetId": "adventurer-06-portrait-confident",
+          "available": false
+        },
+        "moved": {
+          "assetId": "adventurer-06-portrait-moved",
+          "available": false
+        }
+      }
+    },
+    "adventurer-07": {
+      "name": "모험가 7",
+      "expressions": {
+        "neutral": {
+          "assetId": "adventurer-07-portrait",
+          "available": false
+        },
+        "gentle-smile": {
+          "assetId": "adventurer-07-portrait-gentle-smile",
+          "available": false
+        },
+        "broad-laugh": {
+          "assetId": "adventurer-07-portrait-broad-laugh",
+          "available": false
+        },
+        "surprise": {
+          "assetId": "adventurer-07-portrait-surprise",
+          "available": false
+        },
+        "flustered": {
+          "assetId": "adventurer-07-portrait-flustered",
+          "available": false
+        },
+        "angry": {
+          "assetId": "adventurer-07-portrait-angry",
+          "available": false
+        },
+        "dissatisfied": {
+          "assetId": "adventurer-07-portrait-dissatisfied",
+          "available": false
+        },
+        "sad": {
+          "assetId": "adventurer-07-portrait-sad",
+          "available": false
+        },
+        "shy": {
+          "assetId": "adventurer-07-portrait-shy",
+          "available": false
+        },
+        "serious": {
+          "assetId": "adventurer-07-portrait-serious",
+          "available": false
+        },
+        "thoughtful": {
+          "assetId": "adventurer-07-portrait-thoughtful",
+          "available": false
+        },
+        "tired": {
+          "assetId": "adventurer-07-portrait-tired",
+          "available": false
+        },
+        "bewildered": {
+          "assetId": "adventurer-07-portrait-bewildered",
+          "available": false
+        },
+        "confident": {
+          "assetId": "adventurer-07-portrait-confident",
+          "available": false
+        },
+        "moved": {
+          "assetId": "adventurer-07-portrait-moved",
+          "available": false
+        }
+      }
+    },
+    "adventurer-08": {
+      "name": "모험가 8",
+      "expressions": {
+        "neutral": {
+          "assetId": "adventurer-08-portrait",
+          "available": false
+        },
+        "gentle-smile": {
+          "assetId": "adventurer-08-portrait-gentle-smile",
+          "available": false
+        },
+        "broad-laugh": {
+          "assetId": "adventurer-08-portrait-broad-laugh",
+          "available": false
+        },
+        "surprise": {
+          "assetId": "adventurer-08-portrait-surprise",
+          "available": false
+        },
+        "flustered": {
+          "assetId": "adventurer-08-portrait-flustered",
+          "available": false
+        },
+        "angry": {
+          "assetId": "adventurer-08-portrait-angry",
+          "available": false
+        },
+        "dissatisfied": {
+          "assetId": "adventurer-08-portrait-dissatisfied",
+          "available": false
+        },
+        "sad": {
+          "assetId": "adventurer-08-portrait-sad",
+          "available": false
+        },
+        "shy": {
+          "assetId": "adventurer-08-portrait-shy",
+          "available": false
+        },
+        "serious": {
+          "assetId": "adventurer-08-portrait-serious",
+          "available": false
+        },
+        "thoughtful": {
+          "assetId": "adventurer-08-portrait-thoughtful",
+          "available": false
+        },
+        "tired": {
+          "assetId": "adventurer-08-portrait-tired",
+          "available": false
+        },
+        "bewildered": {
+          "assetId": "adventurer-08-portrait-bewildered",
+          "available": false
+        },
+        "confident": {
+          "assetId": "adventurer-08-portrait-confident",
+          "available": false
+        },
+        "moved": {
+          "assetId": "adventurer-08-portrait-moved",
+          "available": false
+        }
+      }
+    },
+    "adventurer-09": {
+      "name": "모험가 9",
+      "expressions": {
+        "neutral": {
+          "assetId": "adventurer-09-portrait",
+          "available": false
+        },
+        "gentle-smile": {
+          "assetId": "adventurer-09-portrait-gentle-smile",
+          "available": false
+        },
+        "broad-laugh": {
+          "assetId": "adventurer-09-portrait-broad-laugh",
+          "available": false
+        },
+        "surprise": {
+          "assetId": "adventurer-09-portrait-surprise",
+          "available": false
+        },
+        "flustered": {
+          "assetId": "adventurer-09-portrait-flustered",
+          "available": false
+        },
+        "angry": {
+          "assetId": "adventurer-09-portrait-angry",
+          "available": false
+        },
+        "dissatisfied": {
+          "assetId": "adventurer-09-portrait-dissatisfied",
+          "available": false
+        },
+        "sad": {
+          "assetId": "adventurer-09-portrait-sad",
+          "available": false
+        },
+        "shy": {
+          "assetId": "adventurer-09-portrait-shy",
+          "available": false
+        },
+        "serious": {
+          "assetId": "adventurer-09-portrait-serious",
+          "available": false
+        },
+        "thoughtful": {
+          "assetId": "adventurer-09-portrait-thoughtful",
+          "available": false
+        },
+        "tired": {
+          "assetId": "adventurer-09-portrait-tired",
+          "available": false
+        },
+        "bewildered": {
+          "assetId": "adventurer-09-portrait-bewildered",
+          "available": false
+        },
+        "confident": {
+          "assetId": "adventurer-09-portrait-confident",
+          "available": false
+        },
+        "moved": {
+          "assetId": "adventurer-09-portrait-moved",
+          "available": false
+        }
+      }
+    },
+    "adventurer-10": {
+      "name": "모험가 10",
+      "expressions": {
+        "neutral": {
+          "assetId": "adventurer-10-portrait",
+          "available": false
+        },
+        "gentle-smile": {
+          "assetId": "adventurer-10-portrait-gentle-smile",
+          "available": false
+        },
+        "broad-laugh": {
+          "assetId": "adventurer-10-portrait-broad-laugh",
+          "available": false
+        },
+        "surprise": {
+          "assetId": "adventurer-10-portrait-surprise",
+          "available": false
+        },
+        "flustered": {
+          "assetId": "adventurer-10-portrait-flustered",
+          "available": false
+        },
+        "angry": {
+          "assetId": "adventurer-10-portrait-angry",
+          "available": false
+        },
+        "dissatisfied": {
+          "assetId": "adventurer-10-portrait-dissatisfied",
+          "available": false
+        },
+        "sad": {
+          "assetId": "adventurer-10-portrait-sad",
+          "available": false
+        },
+        "shy": {
+          "assetId": "adventurer-10-portrait-shy",
+          "available": false
+        },
+        "serious": {
+          "assetId": "adventurer-10-portrait-serious",
+          "available": false
+        },
+        "thoughtful": {
+          "assetId": "adventurer-10-portrait-thoughtful",
+          "available": false
+        },
+        "tired": {
+          "assetId": "adventurer-10-portrait-tired",
+          "available": false
+        },
+        "bewildered": {
+          "assetId": "adventurer-10-portrait-bewildered",
+          "available": false
+        },
+        "confident": {
+          "assetId": "adventurer-10-portrait-confident",
+          "available": false
+        },
+        "moved": {
+          "assetId": "adventurer-10-portrait-moved",
+          "available": false
+        }
+      }
+    },
+    "monster-01": {
+      "name": "몬스터 1",
+      "expressions": {
+        "neutral": {
+          "assetId": "monster-01-portrait",
+          "available": false
+        },
+        "gentle-smile": {
+          "assetId": "monster-01-portrait-gentle-smile",
+          "available": false
+        },
+        "broad-laugh": {
+          "assetId": "monster-01-portrait-broad-laugh",
+          "available": false
+        },
+        "surprise": {
+          "assetId": "monster-01-portrait-surprise",
+          "available": false
+        },
+        "flustered": {
+          "assetId": "monster-01-portrait-flustered",
+          "available": false
+        },
+        "angry": {
+          "assetId": "monster-01-portrait-angry",
+          "available": false
+        },
+        "dissatisfied": {
+          "assetId": "monster-01-portrait-dissatisfied",
+          "available": false
+        },
+        "sad": {
+          "assetId": "monster-01-portrait-sad",
+          "available": false
+        },
+        "shy": {
+          "assetId": "monster-01-portrait-shy",
+          "available": false
+        },
+        "serious": {
+          "assetId": "monster-01-portrait-serious",
+          "available": false
+        },
+        "thoughtful": {
+          "assetId": "monster-01-portrait-thoughtful",
+          "available": false
+        },
+        "tired": {
+          "assetId": "monster-01-portrait-tired",
+          "available": false
+        },
+        "bewildered": {
+          "assetId": "monster-01-portrait-bewildered",
+          "available": false
+        },
+        "confident": {
+          "assetId": "monster-01-portrait-confident",
+          "available": false
+        },
+        "moved": {
+          "assetId": "monster-01-portrait-moved",
+          "available": false
+        }
+      }
+    },
+    "monster-02": {
+      "name": "몬스터 2",
+      "expressions": {
+        "neutral": {
+          "assetId": "monster-02-portrait",
+          "available": false
+        },
+        "gentle-smile": {
+          "assetId": "monster-02-portrait-gentle-smile",
+          "available": false
+        },
+        "broad-laugh": {
+          "assetId": "monster-02-portrait-broad-laugh",
+          "available": false
+        },
+        "surprise": {
+          "assetId": "monster-02-portrait-surprise",
+          "available": false
+        },
+        "flustered": {
+          "assetId": "monster-02-portrait-flustered",
+          "available": false
+        },
+        "angry": {
+          "assetId": "monster-02-portrait-angry",
+          "available": false
+        },
+        "dissatisfied": {
+          "assetId": "monster-02-portrait-dissatisfied",
+          "available": false
+        },
+        "sad": {
+          "assetId": "monster-02-portrait-sad",
+          "available": false
+        },
+        "shy": {
+          "assetId": "monster-02-portrait-shy",
+          "available": false
+        },
+        "serious": {
+          "assetId": "monster-02-portrait-serious",
+          "available": false
+        },
+        "thoughtful": {
+          "assetId": "monster-02-portrait-thoughtful",
+          "available": false
+        },
+        "tired": {
+          "assetId": "monster-02-portrait-tired",
+          "available": false
+        },
+        "bewildered": {
+          "assetId": "monster-02-portrait-bewildered",
+          "available": false
+        },
+        "confident": {
+          "assetId": "monster-02-portrait-confident",
+          "available": false
+        },
+        "moved": {
+          "assetId": "monster-02-portrait-moved",
+          "available": false
+        }
+      }
+    },
+    "monster-03": {
+      "name": "몬스터 3",
+      "expressions": {
+        "neutral": {
+          "assetId": "monster-03-portrait",
+          "available": false
+        },
+        "gentle-smile": {
+          "assetId": "monster-03-portrait-gentle-smile",
+          "available": false
+        },
+        "broad-laugh": {
+          "assetId": "monster-03-portrait-broad-laugh",
+          "available": false
+        },
+        "surprise": {
+          "assetId": "monster-03-portrait-surprise",
+          "available": false
+        },
+        "flustered": {
+          "assetId": "monster-03-portrait-flustered",
+          "available": false
+        },
+        "angry": {
+          "assetId": "monster-03-portrait-angry",
+          "available": false
+        },
+        "dissatisfied": {
+          "assetId": "monster-03-portrait-dissatisfied",
+          "available": false
+        },
+        "sad": {
+          "assetId": "monster-03-portrait-sad",
+          "available": false
+        },
+        "shy": {
+          "assetId": "monster-03-portrait-shy",
+          "available": false
+        },
+        "serious": {
+          "assetId": "monster-03-portrait-serious",
+          "available": false
+        },
+        "thoughtful": {
+          "assetId": "monster-03-portrait-thoughtful",
+          "available": false
+        },
+        "tired": {
+          "assetId": "monster-03-portrait-tired",
+          "available": false
+        },
+        "bewildered": {
+          "assetId": "monster-03-portrait-bewildered",
+          "available": false
+        },
+        "confident": {
+          "assetId": "monster-03-portrait-confident",
+          "available": false
+        },
+        "moved": {
+          "assetId": "monster-03-portrait-moved",
+          "available": false
+        }
+      }
+    },
+    "monster-04": {
+      "name": "몬스터 4",
+      "expressions": {
+        "neutral": {
+          "assetId": "monster-04-portrait",
+          "available": false
+        },
+        "gentle-smile": {
+          "assetId": "monster-04-portrait-gentle-smile",
+          "available": false
+        },
+        "broad-laugh": {
+          "assetId": "monster-04-portrait-broad-laugh",
+          "available": false
+        },
+        "surprise": {
+          "assetId": "monster-04-portrait-surprise",
+          "available": false
+        },
+        "flustered": {
+          "assetId": "monster-04-portrait-flustered",
+          "available": false
+        },
+        "angry": {
+          "assetId": "monster-04-portrait-angry",
+          "available": false
+        },
+        "dissatisfied": {
+          "assetId": "monster-04-portrait-dissatisfied",
+          "available": false
+        },
+        "sad": {
+          "assetId": "monster-04-portrait-sad",
+          "available": false
+        },
+        "shy": {
+          "assetId": "monster-04-portrait-shy",
+          "available": false
+        },
+        "serious": {
+          "assetId": "monster-04-portrait-serious",
+          "available": false
+        },
+        "thoughtful": {
+          "assetId": "monster-04-portrait-thoughtful",
+          "available": false
+        },
+        "tired": {
+          "assetId": "monster-04-portrait-tired",
+          "available": false
+        },
+        "bewildered": {
+          "assetId": "monster-04-portrait-bewildered",
+          "available": false
+        },
+        "confident": {
+          "assetId": "monster-04-portrait-confident",
+          "available": false
+        },
+        "moved": {
+          "assetId": "monster-04-portrait-moved",
+          "available": false
+        }
+      }
+    },
+    "monster-05": {
+      "name": "몬스터 5",
+      "expressions": {
+        "neutral": {
+          "assetId": "monster-05-portrait",
+          "available": false
+        },
+        "gentle-smile": {
+          "assetId": "monster-05-portrait-gentle-smile",
+          "available": false
+        },
+        "broad-laugh": {
+          "assetId": "monster-05-portrait-broad-laugh",
+          "available": false
+        },
+        "surprise": {
+          "assetId": "monster-05-portrait-surprise",
+          "available": false
+        },
+        "flustered": {
+          "assetId": "monster-05-portrait-flustered",
+          "available": false
+        },
+        "angry": {
+          "assetId": "monster-05-portrait-angry",
+          "available": false
+        },
+        "dissatisfied": {
+          "assetId": "monster-05-portrait-dissatisfied",
+          "available": false
+        },
+        "sad": {
+          "assetId": "monster-05-portrait-sad",
+          "available": false
+        },
+        "shy": {
+          "assetId": "monster-05-portrait-shy",
+          "available": false
+        },
+        "serious": {
+          "assetId": "monster-05-portrait-serious",
+          "available": false
+        },
+        "thoughtful": {
+          "assetId": "monster-05-portrait-thoughtful",
+          "available": false
+        },
+        "tired": {
+          "assetId": "monster-05-portrait-tired",
+          "available": false
+        },
+        "bewildered": {
+          "assetId": "monster-05-portrait-bewildered",
+          "available": false
+        },
+        "confident": {
+          "assetId": "monster-05-portrait-confident",
+          "available": false
+        },
+        "moved": {
+          "assetId": "monster-05-portrait-moved",
+          "available": false
+        }
+      }
+    },
+    "monster-06": {
+      "name": "몬스터 6",
+      "expressions": {
+        "neutral": {
+          "assetId": "monster-06-portrait",
+          "available": false
+        },
+        "gentle-smile": {
+          "assetId": "monster-06-portrait-gentle-smile",
+          "available": false
+        },
+        "broad-laugh": {
+          "assetId": "monster-06-portrait-broad-laugh",
+          "available": false
+        },
+        "surprise": {
+          "assetId": "monster-06-portrait-surprise",
+          "available": false
+        },
+        "flustered": {
+          "assetId": "monster-06-portrait-flustered",
+          "available": false
+        },
+        "angry": {
+          "assetId": "monster-06-portrait-angry",
+          "available": false
+        },
+        "dissatisfied": {
+          "assetId": "monster-06-portrait-dissatisfied",
+          "available": false
+        },
+        "sad": {
+          "assetId": "monster-06-portrait-sad",
+          "available": false
+        },
+        "shy": {
+          "assetId": "monster-06-portrait-shy",
+          "available": false
+        },
+        "serious": {
+          "assetId": "monster-06-portrait-serious",
+          "available": false
+        },
+        "thoughtful": {
+          "assetId": "monster-06-portrait-thoughtful",
+          "available": false
+        },
+        "tired": {
+          "assetId": "monster-06-portrait-tired",
+          "available": false
+        },
+        "bewildered": {
+          "assetId": "monster-06-portrait-bewildered",
+          "available": false
+        },
+        "confident": {
+          "assetId": "monster-06-portrait-confident",
+          "available": false
+        },
+        "moved": {
+          "assetId": "monster-06-portrait-moved",
+          "available": false
+        }
+      }
+    },
+    "monster-07": {
+      "name": "몬스터 7",
+      "expressions": {
+        "neutral": {
+          "assetId": "monster-07-portrait",
+          "available": false
+        },
+        "gentle-smile": {
+          "assetId": "monster-07-portrait-gentle-smile",
+          "available": false
+        },
+        "broad-laugh": {
+          "assetId": "monster-07-portrait-broad-laugh",
+          "available": false
+        },
+        "surprise": {
+          "assetId": "monster-07-portrait-surprise",
+          "available": false
+        },
+        "flustered": {
+          "assetId": "monster-07-portrait-flustered",
+          "available": false
+        },
+        "angry": {
+          "assetId": "monster-07-portrait-angry",
+          "available": false
+        },
+        "dissatisfied": {
+          "assetId": "monster-07-portrait-dissatisfied",
+          "available": false
+        },
+        "sad": {
+          "assetId": "monster-07-portrait-sad",
+          "available": false
+        },
+        "shy": {
+          "assetId": "monster-07-portrait-shy",
+          "available": false
+        },
+        "serious": {
+          "assetId": "monster-07-portrait-serious",
+          "available": false
+        },
+        "thoughtful": {
+          "assetId": "monster-07-portrait-thoughtful",
+          "available": false
+        },
+        "tired": {
+          "assetId": "monster-07-portrait-tired",
+          "available": false
+        },
+        "bewildered": {
+          "assetId": "monster-07-portrait-bewildered",
+          "available": false
+        },
+        "confident": {
+          "assetId": "monster-07-portrait-confident",
+          "available": false
+        },
+        "moved": {
+          "assetId": "monster-07-portrait-moved",
+          "available": false
+        }
+      }
+    },
+    "monster-08": {
+      "name": "몬스터 8",
+      "expressions": {
+        "neutral": {
+          "assetId": "monster-08-portrait",
+          "available": false
+        },
+        "gentle-smile": {
+          "assetId": "monster-08-portrait-gentle-smile",
+          "available": false
+        },
+        "broad-laugh": {
+          "assetId": "monster-08-portrait-broad-laugh",
+          "available": false
+        },
+        "surprise": {
+          "assetId": "monster-08-portrait-surprise",
+          "available": false
+        },
+        "flustered": {
+          "assetId": "monster-08-portrait-flustered",
+          "available": false
+        },
+        "angry": {
+          "assetId": "monster-08-portrait-angry",
+          "available": false
+        },
+        "dissatisfied": {
+          "assetId": "monster-08-portrait-dissatisfied",
+          "available": false
+        },
+        "sad": {
+          "assetId": "monster-08-portrait-sad",
+          "available": false
+        },
+        "shy": {
+          "assetId": "monster-08-portrait-shy",
+          "available": false
+        },
+        "serious": {
+          "assetId": "monster-08-portrait-serious",
+          "available": false
+        },
+        "thoughtful": {
+          "assetId": "monster-08-portrait-thoughtful",
+          "available": false
+        },
+        "tired": {
+          "assetId": "monster-08-portrait-tired",
+          "available": false
+        },
+        "bewildered": {
+          "assetId": "monster-08-portrait-bewildered",
+          "available": false
+        },
+        "confident": {
+          "assetId": "monster-08-portrait-confident",
+          "available": false
+        },
+        "moved": {
+          "assetId": "monster-08-portrait-moved",
+          "available": false
+        }
+      }
+    },
+    "monster-09": {
+      "name": "몬스터 9",
+      "expressions": {
+        "neutral": {
+          "assetId": "monster-09-portrait",
+          "available": false
+        },
+        "gentle-smile": {
+          "assetId": "monster-09-portrait-gentle-smile",
+          "available": false
+        },
+        "broad-laugh": {
+          "assetId": "monster-09-portrait-broad-laugh",
+          "available": false
+        },
+        "surprise": {
+          "assetId": "monster-09-portrait-surprise",
+          "available": false
+        },
+        "flustered": {
+          "assetId": "monster-09-portrait-flustered",
+          "available": false
+        },
+        "angry": {
+          "assetId": "monster-09-portrait-angry",
+          "available": false
+        },
+        "dissatisfied": {
+          "assetId": "monster-09-portrait-dissatisfied",
+          "available": false
+        },
+        "sad": {
+          "assetId": "monster-09-portrait-sad",
+          "available": false
+        },
+        "shy": {
+          "assetId": "monster-09-portrait-shy",
+          "available": false
+        },
+        "serious": {
+          "assetId": "monster-09-portrait-serious",
+          "available": false
+        },
+        "thoughtful": {
+          "assetId": "monster-09-portrait-thoughtful",
+          "available": false
+        },
+        "tired": {
+          "assetId": "monster-09-portrait-tired",
+          "available": false
+        },
+        "bewildered": {
+          "assetId": "monster-09-portrait-bewildered",
+          "available": false
+        },
+        "confident": {
+          "assetId": "monster-09-portrait-confident",
+          "available": false
+        },
+        "moved": {
+          "assetId": "monster-09-portrait-moved",
+          "available": false
+        }
+      }
+    },
+    "monster-10": {
+      "name": "몬스터 10",
+      "expressions": {
+        "neutral": {
+          "assetId": "monster-10-portrait",
+          "available": false
+        },
+        "gentle-smile": {
+          "assetId": "monster-10-portrait-gentle-smile",
+          "available": false
+        },
+        "broad-laugh": {
+          "assetId": "monster-10-portrait-broad-laugh",
+          "available": false
+        },
+        "surprise": {
+          "assetId": "monster-10-portrait-surprise",
+          "available": false
+        },
+        "flustered": {
+          "assetId": "monster-10-portrait-flustered",
+          "available": false
+        },
+        "angry": {
+          "assetId": "monster-10-portrait-angry",
+          "available": false
+        },
+        "dissatisfied": {
+          "assetId": "monster-10-portrait-dissatisfied",
+          "available": false
+        },
+        "sad": {
+          "assetId": "monster-10-portrait-sad",
+          "available": false
+        },
+        "shy": {
+          "assetId": "monster-10-portrait-shy",
+          "available": false
+        },
+        "serious": {
+          "assetId": "monster-10-portrait-serious",
+          "available": false
+        },
+        "thoughtful": {
+          "assetId": "monster-10-portrait-thoughtful",
+          "available": false
+        },
+        "tired": {
+          "assetId": "monster-10-portrait-tired",
+          "available": false
+        },
+        "bewildered": {
+          "assetId": "monster-10-portrait-bewildered",
+          "available": false
+        },
+        "confident": {
+          "assetId": "monster-10-portrait-confident",
+          "available": false
+        },
+        "moved": {
+          "assetId": "monster-10-portrait-moved",
+          "available": false
+        }
+      }
+    },
+    "monster-11": {
+      "name": "몬스터 11",
+      "expressions": {
+        "neutral": {
+          "assetId": "monster-11-portrait",
+          "available": false
+        },
+        "gentle-smile": {
+          "assetId": "monster-11-portrait-gentle-smile",
+          "available": false
+        },
+        "broad-laugh": {
+          "assetId": "monster-11-portrait-broad-laugh",
+          "available": false
+        },
+        "surprise": {
+          "assetId": "monster-11-portrait-surprise",
+          "available": false
+        },
+        "flustered": {
+          "assetId": "monster-11-portrait-flustered",
+          "available": false
+        },
+        "angry": {
+          "assetId": "monster-11-portrait-angry",
+          "available": false
+        },
+        "dissatisfied": {
+          "assetId": "monster-11-portrait-dissatisfied",
+          "available": false
+        },
+        "sad": {
+          "assetId": "monster-11-portrait-sad",
+          "available": false
+        },
+        "shy": {
+          "assetId": "monster-11-portrait-shy",
+          "available": false
+        },
+        "serious": {
+          "assetId": "monster-11-portrait-serious",
+          "available": false
+        },
+        "thoughtful": {
+          "assetId": "monster-11-portrait-thoughtful",
+          "available": false
+        },
+        "tired": {
+          "assetId": "monster-11-portrait-tired",
+          "available": false
+        },
+        "bewildered": {
+          "assetId": "monster-11-portrait-bewildered",
+          "available": false
+        },
+        "confident": {
+          "assetId": "monster-11-portrait-confident",
+          "available": false
+        },
+        "moved": {
+          "assetId": "monster-11-portrait-moved",
+          "available": false
+        }
+      }
+    },
+    "monster-12": {
+      "name": "몬스터 12",
+      "expressions": {
+        "neutral": {
+          "assetId": "monster-12-portrait",
+          "available": false
+        },
+        "gentle-smile": {
+          "assetId": "monster-12-portrait-gentle-smile",
+          "available": false
+        },
+        "broad-laugh": {
+          "assetId": "monster-12-portrait-broad-laugh",
+          "available": false
+        },
+        "surprise": {
+          "assetId": "monster-12-portrait-surprise",
+          "available": false
+        },
+        "flustered": {
+          "assetId": "monster-12-portrait-flustered",
+          "available": false
+        },
+        "angry": {
+          "assetId": "monster-12-portrait-angry",
+          "available": false
+        },
+        "dissatisfied": {
+          "assetId": "monster-12-portrait-dissatisfied",
+          "available": false
+        },
+        "sad": {
+          "assetId": "monster-12-portrait-sad",
+          "available": false
+        },
+        "shy": {
+          "assetId": "monster-12-portrait-shy",
+          "available": false
+        },
+        "serious": {
+          "assetId": "monster-12-portrait-serious",
+          "available": false
+        },
+        "thoughtful": {
+          "assetId": "monster-12-portrait-thoughtful",
+          "available": false
+        },
+        "tired": {
+          "assetId": "monster-12-portrait-tired",
+          "available": false
+        },
+        "bewildered": {
+          "assetId": "monster-12-portrait-bewildered",
+          "available": false
+        },
+        "confident": {
+          "assetId": "monster-12-portrait-confident",
+          "available": false
+        },
+        "moved": {
+          "assetId": "monster-12-portrait-moved",
+          "available": false
+        }
+      }
+    },
+    "monster-13": {
+      "name": "몬스터 13",
+      "expressions": {
+        "neutral": {
+          "assetId": "monster-13-portrait",
+          "available": false
+        },
+        "gentle-smile": {
+          "assetId": "monster-13-portrait-gentle-smile",
+          "available": false
+        },
+        "broad-laugh": {
+          "assetId": "monster-13-portrait-broad-laugh",
+          "available": false
+        },
+        "surprise": {
+          "assetId": "monster-13-portrait-surprise",
+          "available": false
+        },
+        "flustered": {
+          "assetId": "monster-13-portrait-flustered",
+          "available": false
+        },
+        "angry": {
+          "assetId": "monster-13-portrait-angry",
+          "available": false
+        },
+        "dissatisfied": {
+          "assetId": "monster-13-portrait-dissatisfied",
+          "available": false
+        },
+        "sad": {
+          "assetId": "monster-13-portrait-sad",
+          "available": false
+        },
+        "shy": {
+          "assetId": "monster-13-portrait-shy",
+          "available": false
+        },
+        "serious": {
+          "assetId": "monster-13-portrait-serious",
+          "available": false
+        },
+        "thoughtful": {
+          "assetId": "monster-13-portrait-thoughtful",
+          "available": false
+        },
+        "tired": {
+          "assetId": "monster-13-portrait-tired",
+          "available": false
+        },
+        "bewildered": {
+          "assetId": "monster-13-portrait-bewildered",
+          "available": false
+        },
+        "confident": {
+          "assetId": "monster-13-portrait-confident",
+          "available": false
+        },
+        "moved": {
+          "assetId": "monster-13-portrait-moved",
+          "available": false
+        }
+      }
+    },
+    "monster-14": {
+      "name": "몬스터 14",
+      "expressions": {
+        "neutral": {
+          "assetId": "monster-14-portrait",
+          "available": false
+        },
+        "gentle-smile": {
+          "assetId": "monster-14-portrait-gentle-smile",
+          "available": false
+        },
+        "broad-laugh": {
+          "assetId": "monster-14-portrait-broad-laugh",
+          "available": false
+        },
+        "surprise": {
+          "assetId": "monster-14-portrait-surprise",
+          "available": false
+        },
+        "flustered": {
+          "assetId": "monster-14-portrait-flustered",
+          "available": false
+        },
+        "angry": {
+          "assetId": "monster-14-portrait-angry",
+          "available": false
+        },
+        "dissatisfied": {
+          "assetId": "monster-14-portrait-dissatisfied",
+          "available": false
+        },
+        "sad": {
+          "assetId": "monster-14-portrait-sad",
+          "available": false
+        },
+        "shy": {
+          "assetId": "monster-14-portrait-shy",
+          "available": false
+        },
+        "serious": {
+          "assetId": "monster-14-portrait-serious",
+          "available": false
+        },
+        "thoughtful": {
+          "assetId": "monster-14-portrait-thoughtful",
+          "available": false
+        },
+        "tired": {
+          "assetId": "monster-14-portrait-tired",
+          "available": false
+        },
+        "bewildered": {
+          "assetId": "monster-14-portrait-bewildered",
+          "available": false
+        },
+        "confident": {
+          "assetId": "monster-14-portrait-confident",
+          "available": false
+        },
+        "moved": {
+          "assetId": "monster-14-portrait-moved",
+          "available": false
+        }
+      }
+    },
+    "monster-15": {
+      "name": "몬스터 15",
+      "expressions": {
+        "neutral": {
+          "assetId": "monster-15-portrait",
+          "available": false
+        },
+        "gentle-smile": {
+          "assetId": "monster-15-portrait-gentle-smile",
+          "available": false
+        },
+        "broad-laugh": {
+          "assetId": "monster-15-portrait-broad-laugh",
+          "available": false
+        },
+        "surprise": {
+          "assetId": "monster-15-portrait-surprise",
+          "available": false
+        },
+        "flustered": {
+          "assetId": "monster-15-portrait-flustered",
+          "available": false
+        },
+        "angry": {
+          "assetId": "monster-15-portrait-angry",
+          "available": false
+        },
+        "dissatisfied": {
+          "assetId": "monster-15-portrait-dissatisfied",
+          "available": false
+        },
+        "sad": {
+          "assetId": "monster-15-portrait-sad",
+          "available": false
+        },
+        "shy": {
+          "assetId": "monster-15-portrait-shy",
+          "available": false
+        },
+        "serious": {
+          "assetId": "monster-15-portrait-serious",
+          "available": false
+        },
+        "thoughtful": {
+          "assetId": "monster-15-portrait-thoughtful",
+          "available": false
+        },
+        "tired": {
+          "assetId": "monster-15-portrait-tired",
+          "available": false
+        },
+        "bewildered": {
+          "assetId": "monster-15-portrait-bewildered",
+          "available": false
+        },
+        "confident": {
+          "assetId": "monster-15-portrait-confident",
+          "available": false
+        },
+        "moved": {
+          "assetId": "monster-15-portrait-moved",
+          "available": false
+        }
+      }
+    },
+    "monster-16": {
+      "name": "몬스터 16",
+      "expressions": {
+        "neutral": {
+          "assetId": "monster-16-portrait",
+          "available": false
+        },
+        "gentle-smile": {
+          "assetId": "monster-16-portrait-gentle-smile",
+          "available": false
+        },
+        "broad-laugh": {
+          "assetId": "monster-16-portrait-broad-laugh",
+          "available": false
+        },
+        "surprise": {
+          "assetId": "monster-16-portrait-surprise",
+          "available": false
+        },
+        "flustered": {
+          "assetId": "monster-16-portrait-flustered",
+          "available": false
+        },
+        "angry": {
+          "assetId": "monster-16-portrait-angry",
+          "available": false
+        },
+        "dissatisfied": {
+          "assetId": "monster-16-portrait-dissatisfied",
+          "available": false
+        },
+        "sad": {
+          "assetId": "monster-16-portrait-sad",
+          "available": false
+        },
+        "shy": {
+          "assetId": "monster-16-portrait-shy",
+          "available": false
+        },
+        "serious": {
+          "assetId": "monster-16-portrait-serious",
+          "available": false
+        },
+        "thoughtful": {
+          "assetId": "monster-16-portrait-thoughtful",
+          "available": false
+        },
+        "tired": {
+          "assetId": "monster-16-portrait-tired",
+          "available": false
+        },
+        "bewildered": {
+          "assetId": "monster-16-portrait-bewildered",
+          "available": false
+        },
+        "confident": {
+          "assetId": "monster-16-portrait-confident",
+          "available": false
+        },
+        "moved": {
+          "assetId": "monster-16-portrait-moved",
+          "available": false
+        }
+      }
+    },
+    "monster-17": {
+      "name": "몬스터 17",
+      "expressions": {
+        "neutral": {
+          "assetId": "monster-17-portrait",
+          "available": false
+        },
+        "gentle-smile": {
+          "assetId": "monster-17-portrait-gentle-smile",
+          "available": false
+        },
+        "broad-laugh": {
+          "assetId": "monster-17-portrait-broad-laugh",
+          "available": false
+        },
+        "surprise": {
+          "assetId": "monster-17-portrait-surprise",
+          "available": false
+        },
+        "flustered": {
+          "assetId": "monster-17-portrait-flustered",
+          "available": false
+        },
+        "angry": {
+          "assetId": "monster-17-portrait-angry",
+          "available": false
+        },
+        "dissatisfied": {
+          "assetId": "monster-17-portrait-dissatisfied",
+          "available": false
+        },
+        "sad": {
+          "assetId": "monster-17-portrait-sad",
+          "available": false
+        },
+        "shy": {
+          "assetId": "monster-17-portrait-shy",
+          "available": false
+        },
+        "serious": {
+          "assetId": "monster-17-portrait-serious",
+          "available": false
+        },
+        "thoughtful": {
+          "assetId": "monster-17-portrait-thoughtful",
+          "available": false
+        },
+        "tired": {
+          "assetId": "monster-17-portrait-tired",
+          "available": false
+        },
+        "bewildered": {
+          "assetId": "monster-17-portrait-bewildered",
+          "available": false
+        },
+        "confident": {
+          "assetId": "monster-17-portrait-confident",
+          "available": false
+        },
+        "moved": {
+          "assetId": "monster-17-portrait-moved",
+          "available": false
+        }
+      }
+    },
+    "marta": {
+      "name": "마르타",
+      "expressions": {
+        "neutral": {
+          "assetId": "marta-portrait-neutral",
+          "available": false
+        },
+        "gentle-smile": {
+          "assetId": "marta-portrait-gentle-smile",
+          "available": false
+        },
+        "broad-laugh": {
+          "assetId": "marta-portrait-broad-laugh",
+          "available": false
+        },
+        "surprise": {
+          "assetId": "marta-portrait-surprise",
+          "available": false
+        },
+        "flustered": {
+          "assetId": "marta-portrait-flustered",
+          "available": false
+        },
+        "angry": {
+          "assetId": "marta-portrait-angry",
+          "available": false
+        },
+        "dissatisfied": {
+          "assetId": "marta-portrait-dissatisfied",
+          "available": false
+        },
+        "sad": {
+          "assetId": "marta-portrait-sad",
+          "available": false
+        },
+        "shy": {
+          "assetId": "marta-portrait-shy",
+          "available": false
+        },
+        "serious": {
+          "assetId": "marta-portrait-serious",
+          "available": false
+        },
+        "thoughtful": {
+          "assetId": "marta-portrait-thoughtful",
+          "available": false
+        },
+        "tired": {
+          "assetId": "marta-portrait-tired",
+          "available": false
+        },
+        "bewildered": {
+          "assetId": "marta-portrait-bewildered",
+          "available": false
+        },
+        "confident": {
+          "assetId": "marta-portrait-confident",
+          "available": false
+        },
+        "moved": {
+          "assetId": "marta-portrait-moved",
+          "available": false
+        },
+        "ears-up": {
+          "assetId": "marta-portrait-ears-up",
+          "available": false
+        },
+        "ears-down": {
+          "assetId": "marta-portrait-ears-down",
+          "available": false
+        }
+      }
+    },
+    "lilith": {
+      "name": "리리스",
+      "expressions": {
+        "neutral": {
+          "assetId": "lilith-portrait-neutral",
+          "available": false
+        },
+        "gentle-smile": {
+          "assetId": "lilith-portrait-gentle-smile",
+          "available": false
+        },
+        "broad-laugh": {
+          "assetId": "lilith-portrait-broad-laugh",
+          "available": false
+        },
+        "surprise": {
+          "assetId": "lilith-portrait-surprise",
+          "available": false
+        },
+        "flustered": {
+          "assetId": "lilith-portrait-flustered",
+          "available": false
+        },
+        "angry": {
+          "assetId": "lilith-portrait-angry",
+          "available": false
+        },
+        "dissatisfied": {
+          "assetId": "lilith-portrait-dissatisfied",
+          "available": false
+        },
+        "sad": {
+          "assetId": "lilith-portrait-sad",
+          "available": false
+        },
+        "shy": {
+          "assetId": "lilith-portrait-shy",
+          "available": false
+        },
+        "serious": {
+          "assetId": "lilith-portrait-serious",
+          "available": false
+        },
+        "thoughtful": {
+          "assetId": "lilith-portrait-thoughtful",
+          "available": false
+        },
+        "tired": {
+          "assetId": "lilith-portrait-tired",
+          "available": false
+        },
+        "bewildered": {
+          "assetId": "lilith-portrait-bewildered",
+          "available": false
+        },
+        "confident": {
+          "assetId": "lilith-portrait-confident",
+          "available": false
+        },
+        "moved": {
+          "assetId": "lilith-portrait-moved",
+          "available": false
+        },
+        "mischievous": {
+          "assetId": "lilith-portrait-mischievous",
+          "available": false
+        },
+        "demon-poise": {
+          "assetId": "lilith-portrait-demon-poise",
+          "available": false
+        }
+      }
+    },
+    "ethan": {
+      "name": "에단",
+      "expressions": {
+        "neutral": {
+          "assetId": "ethan-portrait-neutral",
+          "available": true,
+          "image": "assets/ethan-portrait-neutral/ethan-portrait-neutral.png"
+        },
+        "gentle-smile": {
+          "assetId": "ethan-portrait-gentle-smile",
+          "available": false
+        },
+        "broad-laugh": {
+          "assetId": "ethan-portrait-broad-laugh",
+          "available": false
+        },
+        "surprise": {
+          "assetId": "ethan-portrait-surprise",
+          "available": false
+        },
+        "flustered": {
+          "assetId": "ethan-portrait-flustered",
+          "available": false
+        },
+        "angry": {
+          "assetId": "ethan-portrait-angry",
+          "available": false
+        },
+        "dissatisfied": {
+          "assetId": "ethan-portrait-dissatisfied",
+          "available": false
+        },
+        "sad": {
+          "assetId": "ethan-portrait-sad",
+          "available": false
+        },
+        "shy": {
+          "assetId": "ethan-portrait-shy",
+          "available": false
+        },
+        "serious": {
+          "assetId": "ethan-portrait-serious",
+          "available": false
+        },
+        "thoughtful": {
+          "assetId": "ethan-portrait-thoughtful",
+          "available": false
+        },
+        "tired": {
+          "assetId": "ethan-portrait-tired",
+          "available": false
+        },
+        "bewildered": {
+          "assetId": "ethan-portrait-bewildered",
+          "available": false
+        },
+        "confident": {
+          "assetId": "ethan-portrait-confident",
+          "available": false
+        },
+        "moved": {
+          "assetId": "ethan-portrait-moved",
+          "available": false
+        },
+        "sigh": {
+          "assetId": "ethan-portrait-sigh",
+          "available": false
+        },
+        "resignation": {
+          "assetId": "ethan-portrait-resignation",
+          "available": false
+        },
+        "absurdity": {
+          "assetId": "ethan-portrait-absurdity",
+          "available": false
+        },
+        "deadpan": {
+          "assetId": "ethan-portrait-deadpan",
+          "available": false
+        }
+      }
+    }
+  }
+}

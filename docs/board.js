@@ -165,13 +165,18 @@ function detail(item,items){
   ));
   if(related.length){
     const strip=el('div');strip.className='samples';
-    for(const row of related.slice(0,8)){
+    for(const row of (item.character?related:related.slice(0,8))){
       const pixels=row.kind==='portrait'?96:row.size?.[0]||96;
       strip.append(figure(row.title,img(asset(row,row.files.pngs[0]),row.title,pixels)));
     }
     box.append(el('h2',item.interaction?'캐릭터 비교':'캐릭터 비교 · 방향과 초상화'),strip);
   }
   if(item.files.metadata){const a=el('a','메타데이터 JSON');a.href=asset(item,item.files.metadata);a.target='_blank';box.append(a);}
+  if(item.kind==='portrait'&&isPages){
+    const manifest=el('a','대화·비서용 감정 ID 목록');
+    manifest.href='dialogue-portraits.json';
+    const row=el('p');row.append(manifest);box.append(row);
+  }
   if(item.review?.pending)box.append(el('p',item.review.note));
   if(isPages){
     const issue=el('a','GitHub에 수정 요청');
