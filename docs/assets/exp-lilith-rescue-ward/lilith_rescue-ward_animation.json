@@ -1,0 +1,94 @@
+{
+  "characterId": "lilith",
+  "action": "rescue-ward",
+  "direction": null,
+  "frameSize": {
+    "width": 96,
+    "height": 96
+  },
+  "frameCount": 6,
+  "frameOrder": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "frameDurationsMs": [
+    100,
+    110,
+    150,
+    190,
+    140,
+    160
+  ],
+  "cycleDurationMs": 850,
+  "poses": [
+    "trace",
+    "ellipse",
+    "rise",
+    "brighten",
+    "open",
+    "fade"
+  ],
+  "footAnchor": {
+    "x": 48,
+    "y": 92
+  },
+  "propAnchors": {},
+  "drawSize": 18,
+  "tileSize": 16,
+  "sampler": "nearest",
+  "loop": false,
+  "sheet": "lilith_rescue-ward_sheet.png",
+  "frames": [
+    {
+      "x": 0,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "lilith_rescue-ward_01.png"
+    },
+    {
+      "x": 96,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "lilith_rescue-ward_02.png"
+    },
+    {
+      "x": 192,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "lilith_rescue-ward_03.png"
+    },
+    {
+      "x": 288,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "lilith_rescue-ward_04.png"
+    },
+    {
+      "x": 384,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "lilith_rescue-ward_05.png"
+    },
+    {
+      "x": 480,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "lilith_rescue-ward_06.png"
+    }
+  ],
+  "drawOrder": [
+    "rescueWard",
+    "actor"
+  ],
+  "visualOnly": true
+}

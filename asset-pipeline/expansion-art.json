@@ -438,6 +438,36 @@
       "action": "rescue-smoke",
       "separateParticles": true,
       "designAssumption": "이슈 #9 구조 등장 효과. 보라 연기 타이밍을 제안했으며 발동·위치·침실 복귀 및 페널티는 게임 연동 전입니다."
+    },
+    {
+      "id": "exp-lilith-rescue-ward",
+      "category": "소품 및 이펙트",
+      "title": "확장 · 리리스 구조 보호 결계",
+      "frames": 6,
+      "kind": "animation",
+      "size": [
+        96,
+        96
+      ],
+      "character": "lilith",
+      "action": "rescue-ward",
+      "separateParticles": true,
+      "designAssumption": "이슈 #10의 주인공 보호 연출을 위한 보라색 결계 이펙트. 전투나 판정 구현과 별개인 단발 시각 에셋."
+    },
+    {
+      "id": "exp-lilith-rescue-hover",
+      "category": "역할별 전용 애니메이션",
+      "title": "확장 · 리리스 구조 공중 부유",
+      "frames": 4,
+      "kind": "animation",
+      "size": [
+        96,
+        96
+      ],
+      "character": "lilith",
+      "action": "rescue-hover",
+      "direction": "down",
+      "designAssumption": "이슈 #9에 맞춘 날개 없는 상승과 부유·하강. 이동·구조 트리거와 플레이어 운반은 별도 연결."
     }
   ],
   "integrationPreflight": {

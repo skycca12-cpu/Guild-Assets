@@ -3143,7 +3143,8 @@
         },
         "confident": {
           "assetId": "lilith-portrait-confident",
-          "available": false
+          "available": true,
+          "image": "assets/lilith-portrait-confident/lilith-portrait-confident.png"
         },
         "moved": {
           "assetId": "lilith-portrait-moved",
@@ -3152,11 +3153,13 @@
         },
         "mischievous": {
           "assetId": "lilith-portrait-mischievous",
-          "available": false
+          "available": true,
+          "image": "assets/lilith-portrait-mischievous/lilith-portrait-mischievous.png"
         },
         "demon-poise": {
           "assetId": "lilith-portrait-demon-poise",
-          "available": false
+          "available": true,
+          "image": "assets/lilith-portrait-demon-poise/lilith-portrait-demon-poise.png"
         }
       },
       "background": {

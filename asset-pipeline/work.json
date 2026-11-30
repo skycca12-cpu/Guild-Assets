@@ -1,13 +1,17 @@
 {
   "next": [
-    "lilith-walk-up",
-    "lilith-walk-left",
-    "lilith-walk-right",
-    "lilith-portrait-confident",
-    "lilith-portrait-mischievous",
-    "lilith-portrait-demon-poise"
+    "exp-lilith-rescue-hover",
+    "lilith-clean",
+    "lilith-sit",
+    "lilith-seated",
+    "lilith-stand"
   ],
   "history": [
+    {
+      "at": "2026-11-30T23:17:34.013228+00:00",
+      "title": "리리스 걷기 4방향·초상화 17종·보호 결계",
+      "detail": "이번 실행 신규 6개·11프레임, 수정 필요에서 복구 13개·39프레임, 기존 완료 교체 0개·0프레임. 누적 572/2316개·1081/6401프레임. 후면 꼬리의 불연속과 우향 이중 밴드를 수정했습니다. 네 걷기의 18px와 반복 GIF를 확인했습니다. 리리스 공통 15종과 특수 2종의 카드 PNG를 모두 준비했고, 보호막은 캐릭터 뒤에 놓이는 효과입니다. 부유와 청소는 이어서 검수 중입니다. 신규 lilith-portrait-flustered 1프레임, lilith-portrait-sad 1프레임, lilith-portrait-shy 1프레임, lilith-portrait-serious 1프레임, lilith-portrait-bewildered 1프레임, exp-lilith-rescue-ward 6프레임. 재검수 복구 lilith-portrait-surprise 1프레임, lilith-portrait-dissatisfied 1프레임, lilith-portrait-tired 1프레임, lilith-portrait-confident 1프레임, lilith-portrait-moved 1프레임, lilith-portrait-mischievous 1프레임, lilith-portrait-demon-poise 1프레임, lilith-walk-down 6프레임, lilith-walk-left 6프레임, lilith-walk-up 6프레임, lilith-walk-right 6프레임, lilith-talk 4프레임, exp-lilith-idle-chin-rest 4프레임."
+    },
     {
       "at": "2026-11-30T23:11:57.732173+00:00",
       "title": "리리스 정면 걷기와 감정 초상화 일곱 점",

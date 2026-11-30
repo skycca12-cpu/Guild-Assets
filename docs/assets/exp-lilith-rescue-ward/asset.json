@@ -1,0 +1,29 @@
+{
+  "pngs": [
+    "lilith_rescue-ward_01.png",
+    "lilith_rescue-ward_02.png",
+    "lilith_rescue-ward_03.png",
+    "lilith_rescue-ward_04.png",
+    "lilith_rescue-ward_05.png",
+    "lilith_rescue-ward_06.png"
+  ],
+  "durationsMs": [
+    100,
+    110,
+    150,
+    190,
+    140,
+    160
+  ],
+  "footAnchor": {
+    "x": 48,
+    "y": 92
+  },
+  "sheet": "lilith_rescue-ward_sheet.png",
+  "gif": "lilith_rescue-ward_loop.gif",
+  "gifLayout": "elena-review",
+  "preview": "lilith_rescue-ward_preview.png",
+  "sourceMetadata": "lilith_rescue-ward_animation.json",
+  "loop": false,
+  "notes": "보호 결계는 캐릭터 뒤에 그리는 1회 재생 연출입니다. 이벤트 발동과 실제 게임 배치는 미검증입니다."
+}

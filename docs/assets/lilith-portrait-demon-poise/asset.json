@@ -1,14 +1,12 @@
 {
+  "pngs": [
+    "lilith-portrait-demon-poise.png"
+  ],
   "portrait": {
     "characterId": "lilith",
     "expressionId": "demon-poise",
     "width": 512,
-    "height": 512,
-    "species": "demon",
-    "source": "확정 직원 설정과 Guild-Assets 그래픽 기준."
+    "height": 512
   },
-  "notes": "512×512 투명 대화·비서 공용 초상화. 실제 게임 연결 미검증.",
-  "pngs": [
-    "lilith-portrait-demon-poise.png"
-  ]
+  "notes": "512×512 대화·비서 공용. 실제 게임 UI 연동은 미검증입니다."
 }
