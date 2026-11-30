@@ -32151,5 +32151,31 @@
     "separateParticles": true,
     "designAssumption": "이슈 #9 구조 등장 효과. 보라 연기 타이밍을 제안했으며 발동·위치·침실 복귀 및 페널티는 게임 연동 전입니다.",
     "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증"
+  },
+  {
+    "id": "elena-dialogue-background",
+    "category": "초상화",
+    "title": "엘레나 · 길드 접수대 배경",
+    "frames": 1,
+    "kind": "portrait-background",
+    "size": [
+      512,
+      512
+    ],
+    "interaction": false,
+    "character": "elena"
+  },
+  {
+    "id": "lilith-dialogue-background",
+    "category": "초상화",
+    "title": "리리스 · 계약 문서고 배경",
+    "frames": 1,
+    "kind": "portrait-background",
+    "size": [
+      512,
+      512
+    ],
+    "interaction": false,
+    "character": "lilith"
   }
 ]

@@ -120,6 +120,17 @@ function previewFrames(item){
   }).catch(()=>group.append(el('p','프레임을 읽을 수 없습니다.')));
   return group;
 }
+function portraitCard(item,background){
+  const card=el('div');
+  card.className='portrait-card';
+  for(const [row,description] of [[background,''],[item,item.title]]){
+    const picture=el('img');
+    picture.src=asset(row,row.files.pngs[0]);
+    picture.alt=description;
+    card.append(picture);
+  }
+  return figure('대화 카드 배경 적용 · 176 × 192px',card);
+}
 function detail(item,items){
   if(animation)clearTimeout(animation.timer);
   animation=null;
@@ -143,7 +154,19 @@ function detail(item,items){
     if(coverage.actionsPending)box.append(el('p',`미완료 행동·방향 ${coverage.actionsPending}건`));
   }
   for(const error of item.errors){const p=el('p',error);p.className='error';box.append(p);}
-  if(item.files.pngs?.length)box.append(previewFrames(item));
+  if(item.files.pngs?.length){
+    if(item.kind==='portrait'){
+      const background=items.find(row=>row.kind==='portrait-background'&&row.character===item.character&&row.status==='complete');
+      if(background)box.append(portraitCard(item,background));
+      const picture=img(asset(item,item.files.pngs[0]),item.title,192);
+      picture.classList.add('portrait-original');
+      box.append(figure('투명 초상화 원본 · 512px',picture));
+    }else if(item.kind==='portrait-background'){
+      const picture=img(asset(item,item.files.pngs[0]),item.title,256);
+      picture.className='portrait-original';
+      box.append(figure('대화 카드 배경 원본 · 512px',picture));
+    }else box.append(previewFrames(item));
+  }
   for(const [prop,label,width] of [['sheet','PNG 통합 시트',384],['gif','반복 GIF',420],['preview','검수 미리보기',400]]){
     if(!item.files[prop])continue;
     box.append(figure(label,img(asset(item,item.files[prop]),label,width)));

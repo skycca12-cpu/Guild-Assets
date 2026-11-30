@@ -116,6 +116,18 @@
           "available": true,
           "image": "assets/elena-portrait-moved/elena-portrait-moved.png"
         }
+      },
+      "background": {
+        "assetId": "elena-dialogue-background",
+        "image": "assets/elena-dialogue-background/elena-dialogue-background.png",
+        "size": [
+          512,
+          512
+        ],
+        "drawOrder": [
+          "background",
+          "portrait"
+        ]
       }
     },
     "sophia": {
@@ -3075,7 +3087,8 @@
         },
         "broad-laugh": {
           "assetId": "lilith-portrait-broad-laugh",
-          "available": false
+          "available": true,
+          "image": "assets/lilith-portrait-broad-laugh/lilith-portrait-broad-laugh.png"
         },
         "surprise": {
           "assetId": "lilith-portrait-surprise",
@@ -3133,6 +3146,18 @@
           "assetId": "lilith-portrait-demon-poise",
           "available": false
         }
+      },
+      "background": {
+        "assetId": "lilith-dialogue-background",
+        "image": "assets/lilith-dialogue-background/lilith-dialogue-background.png",
+        "size": [
+          512,
+          512
+        ],
+        "drawOrder": [
+          "background",
+          "portrait"
+        ]
       }
     },
     "ethan": {

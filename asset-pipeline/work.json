@@ -1,12 +1,15 @@
 {
   "next": [
+    "lilith-idle-down",
     "lilith-walk-down",
-    "lilith-walk-up",
-    "lilith-walk-left",
-    "lilith-walk-right",
-    "lilith-portrait-gentle-smile"
+    "lilith-walk-up"
   ],
   "history": [
+    {
+      "at": "2026-11-30T22:57:29.280428+00:00",
+      "title": "엘레나 머리 대조와 대화 카드 배경 2종",
+      "detail": "수동 실행 신규 6개·12프레임(애니메이션 8, 정지 4). 누적 550/2314개·1028/6391프레임. 기존 검수 완료 교체 15개·27프레임. 엘레나의 기본 및 기존 15점에서 둥근 올림머리, 긴 웨이브 및 주황 리본 실루엣을 확인했습니다. 대화 카드에서 엘레나·리리스의 표정 2종씩 실제 합성을 검사했습니다. 다음은 리리스 오른쪽 허벅지 밴드와 대기 프레임에 같은 위치 적용입니다. 교체 ID elena-static-down, elena-static-left, elena-static-up, elena-static-right, elena-portrait-01, lilith-portrait-neutral, lilith-portrait-broad-laugh, lilith-static-down, lilith-idle-down, lilith-static-left, lilith-idle-left, lilith-static-up, lilith-idle-up, lilith-static-right, lilith-idle-right. 신규 ID 및 검수 프레임 animation exp-lilith-idle-beckon 4, exp-lilith-rescue-smoke 4 / sprite exp-lilith-feather-duster 1, exp-guild-dust-overlay 1 / portrait-background elena-dialogue-background 1, lilith-dialogue-background 1."
+    },
     {
       "at": "2026-11-30T22:50:16.424419+00:00",
       "title": "엘레나·리리스 기본 초상화 검수 게시",

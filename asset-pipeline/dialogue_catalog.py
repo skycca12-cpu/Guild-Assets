@@ -108,6 +108,21 @@ def expand_catalog(rows):
                     crop=crop,growthStage=phase,integration="게임에서 작물 목록과 성장 시간 검증 필요")
     return expanded
 
+PORTRAIT_BACKGROUNDS = {
+    "elena": "엘레나 · 길드 접수대 배경",
+    "lilith": "리리스 · 계약 문서고 배경",
+}
+
+
+def portrait_background_rows():
+    return [
+        dict(id=f"{character}-dialogue-background", category="초상화", title=title,
+             frames=1, kind="portrait-background", size=[512, 512],
+             interaction=False, character=character)
+        for character, title in PORTRAIT_BACKGROUNDS.items()
+    ]
+
+
 def dialogue_manifest(items):
     characters = {}
     for item in items:
@@ -126,6 +141,17 @@ def dialogue_manifest(items):
         if available:
             value["image"] = f"assets/{item['id']}/{item['files']['pngs'][0]}"
         expressions[expression] = value
+    for item in items:
+        if item["kind"] != "portrait-background" or item["status"] != "complete":
+            continue
+        entry = characters.get(item["character"])
+        if entry is not None:
+            entry["background"] = {
+                "assetId": item["id"],
+                "image": f"assets/{item['id']}/{item['files']['pngs'][0]}",
+                "size": item["size"],
+                "drawOrder": ["background", "portrait"],
+            }
     return {
         "version": 1,
         "commonExpressions": COMMON,

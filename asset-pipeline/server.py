@@ -140,17 +140,21 @@ def report(row):
                 errors.append('발 앵커 규격 불일치')
             interaction=meta.get('interaction')
             if row['interaction'] and not isinstance(interaction,dict): errors.append('상호작용 메타데이터 누락')
+            backdrop=row['kind']=='portrait-background'
             for index in range(required):
                 try:
                     if index>=len(names): raise ValueError('프레임 누락')
                     path=getfile(folder,names[index])
                     if path.suffix.lower()!='.png': raise ValueError('PNG 형식 필요')
-                    size,count=inspect_image(path)
+                    size,count=image_check(path,path.stat().st_mtime_ns,transparent=not backdrop)
                     if count!=1: raise ValueError('개별 PNG에 여러 프레임이 포함됨')
                     if row.get('size') and list(size)!=row['size']: raise ValueError('해상도 불일치')
                     frame=visible_image(path)
-                    problems=shape_problems(frame,anchor or (interaction or {}).get('anchor'),
-                        row.get('separateParticles',False),row.get('action') in ('static','idle'),row.get('edgeTile',False))
+                    if backdrop:
+                        problems=[] if frame.getchannel('A').getextrema()==(255,255) else ['초상화 배경은 불투명해야 합니다']
+                    else:
+                        problems=shape_problems(frame,anchor or (interaction or {}).get('anchor'),
+                            row.get('separateParticles',False),row.get('action') in ('static','idle'),row.get('edgeTile',False))
                     errors.extend(f'{index+1}번 {message}' for message in problems)
                     if not problems: item['verifiedFrames']+=1
                     frames.append(frame)
