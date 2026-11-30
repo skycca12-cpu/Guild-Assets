@@ -1,0 +1,29 @@
+{
+  "pngs": [
+    "marta_walk_up_01.png",
+    "marta_walk_up_02.png",
+    "marta_walk_up_03.png",
+    "marta_walk_up_04.png",
+    "marta_walk_up_05.png",
+    "marta_walk_up_06.png"
+  ],
+  "durationsMs": [
+    130,
+    120,
+    110,
+    130,
+    120,
+    110
+  ],
+  "footAnchor": {
+    "x": 48,
+    "y": 92
+  },
+  "sheet": "marta_walk_up_sheet.png",
+  "gif": "marta_walk_up_loop.gif",
+  "gifLayout": "elena-review",
+  "preview": "marta_walk_up_preview.png",
+  "sourceMetadata": "marta_walk_up_animation.json",
+  "loop": true,
+  "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
+}

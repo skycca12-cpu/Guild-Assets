@@ -1,0 +1,25 @@
+{
+  "pngs": [
+    "sophia_idle_right_01.png",
+    "sophia_idle_right_02.png",
+    "sophia_idle_right_03.png",
+    "sophia_idle_right_04.png"
+  ],
+  "durationsMs": [
+    350,
+    240,
+    130,
+    300
+  ],
+  "footAnchor": {
+    "x": 48,
+    "y": 92
+  },
+  "sheet": "sophia_idle_right_sheet.png",
+  "gif": "sophia_idle_right_loop.gif",
+  "gifLayout": "elena-review",
+  "preview": "sophia_idle_right_preview.png",
+  "sourceMetadata": "sophia_idle_right_animation.json",
+  "loop": true,
+  "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
+}

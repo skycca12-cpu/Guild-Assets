@@ -1,0 +1,25 @@
+{
+  "pngs": [
+    "player_idle_left_01.png",
+    "player_idle_left_02.png",
+    "player_idle_left_03.png",
+    "player_idle_left_04.png"
+  ],
+  "durationsMs": [
+    350,
+    240,
+    130,
+    300
+  ],
+  "footAnchor": {
+    "x": 48,
+    "y": 92
+  },
+  "sheet": "player_idle_left_sheet.png",
+  "gif": "player_idle_left_loop.gif",
+  "gifLayout": "elena-review",
+  "preview": "player_idle_left_preview.png",
+  "sourceMetadata": "player_idle_left_animation.json",
+  "loop": true,
+  "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
+}

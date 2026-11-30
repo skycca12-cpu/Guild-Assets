@@ -123,15 +123,18 @@
       "expressions": {
         "neutral": {
           "assetId": "sophia-portrait-01",
-          "available": false
+          "available": true,
+          "image": "assets/sophia-portrait-01/sophia-portrait-01.png"
         },
         "gentle-smile": {
           "assetId": "sophia-portrait-02",
-          "available": false
+          "available": true,
+          "image": "assets/sophia-portrait-02/sophia-portrait-02.png"
         },
         "surprise": {
           "assetId": "sophia-portrait-03",
-          "available": false
+          "available": true,
+          "image": "assets/sophia-portrait-03/sophia-portrait-03.png"
         },
         "flustered": {
           "assetId": "sophia-portrait-04",
@@ -452,7 +455,8 @@
       "expressions": {
         "neutral": {
           "assetId": "player-portrait-01",
-          "available": false
+          "available": true,
+          "image": "assets/player-portrait-01/player-portrait-01.png"
         },
         "gentle-smile": {
           "assetId": "player-portrait-02",
@@ -460,7 +464,8 @@
         },
         "surprise": {
           "assetId": "player-portrait-03",
-          "available": false
+          "available": true,
+          "image": "assets/player-portrait-03/player-portrait-03.png"
         },
         "flustered": {
           "assetId": "player-portrait-04",
@@ -468,7 +473,8 @@
         },
         "thoughtful": {
           "assetId": "player-portrait-05",
-          "available": false
+          "available": true,
+          "image": "assets/player-portrait-05/player-portrait-05.png"
         },
         "angry": {
           "assetId": "player-portrait-06",

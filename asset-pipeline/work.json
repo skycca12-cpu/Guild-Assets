@@ -1,12 +1,18 @@
 {
   "next": [
-    "player-idle-down",
-    "sophia-idle-down",
-    "marta-walk-down",
     "lilith-walk-down",
-    "bram-walk-right"
+    "kyle-walk-left",
+    "kyle-walk-right",
+    "sophia-walk-down",
+    "player-walk-down",
+    "marta-walk-left"
   ],
   "history": [
+    {
+      "at": "2026-11-30T19:11:24.104209+00:00",
+      "title": "소피아·관리자 4방향 대기와 액션 검수 게시",
+      "detail": "예약 실행 신규 19개·58프레임(애니메이션 50, 정지 8). 누적 504/2304개·854/6375프레임. 기존 검수 완료 교체 2개·2프레임. 소피아와 후드 관리자의 신규 대기 8개, 감정 초상화 6점과 브람 우향·마르타 정면/후면 걷기 3개를 게시했다. 시각 검수는 확대, 18px, 반복 재생을 확인했다. 리리스 정면 F1 비율과 카일 좌향 F5의 분리 픽셀은 재검수한다. 교체 ID elena-portrait-05, elena-portrait-08."
+    },
     {
       "at": "2026-11-30T19:08:21.929779+00:00",
       "title": "초상화 외부 검수 후속 4점 게시",
