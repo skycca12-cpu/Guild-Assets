@@ -2,13 +2,18 @@
   "next": [
     "elena-portrait-05",
     "elena-portrait-08",
-    "elena-portrait-09",
     "elena-portrait-serious",
-    "bram-portrait-03",
-    "marta-walk-down",
-    "marta-walk-up"
+    "player-static-down",
+    "lilith-walk-down",
+    "lilith-walk-up",
+    "bram-walk-left"
   ],
   "history": [
+    {
+      "at": "2026-11-30T15:29:27.618468+00:00",
+      "title": "캐릭터별 상반신 표정 6점 게시",
+      "detail": "예약 실행 신규 22개·47프레임(애니메이션 30, 정지 17). 누적 473/2304개·774/6375프레임. 기존 검수 완료 교체 16개·16프레임. 엘레나 윙크와 브람 놀람은 기존 경로를 유지해 다시 그렸다. 카일 부끄러움, 브람 슬픔, 마르타 고민, 벨피나 윙크를 등록했다. 교체 ID elena-portrait-01, elena-portrait-02, elena-portrait-03, elena-portrait-04, elena-portrait-06, elena-portrait-07, elena-portrait-09, bram-portrait-03, belpina-portrait-03, elena-portrait-dissatisfied, elena-portrait-shy, elena-portrait-tired, elena-portrait-bewildered, elena-portrait-confident, elena-portrait-moved, lilith-portrait-angry."
+    },
     {
       "at": "2026-11-30T15:27:13.559883+00:00",
       "title": "정면 걷기와 대화 초상화 검수 게시",
