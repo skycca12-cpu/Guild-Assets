@@ -3,11 +3,16 @@
     "player-walk-left",
     "player-walk-up",
     "player-walk-right",
-    "sophia-reception-01",
-    "sophia-portrait-04",
-    "marta-carry"
+    "marta-carry",
+    "kyle-read",
+    "sophia-portrait-05"
   ],
   "history": [
+    {
+      "at": "2026-11-30T19:40:00.559207+00:00",
+      "title": "장부·독서·감정 초상화 검수 게시",
+      "detail": "수동 실행 신규 7개·19프레임(애니메이션 16, 정지 3). 누적 534/2308개·975/6379프레임. 기존 검수 완료 교체 0개·0프레임. 소피아 장부 작성에서 받침 팔과 손목 획이 보이도록 다시 그렸다. 에단·마르타 독서와 소피아 당황·웃음, 마르타 슬픔을 게시했다. 신규 ID 및 검수 프레임 portrait sophia-portrait-04 1, sophia-portrait-07 1, marta-portrait-sad 1 / animation bram-carry 4, sophia-reception-01 4, marta-read 4, ethan-read 4."
+    },
     {
       "at": "2026-11-30T19:38:08.522623+00:00",
       "title": "브람 운반 동작 검수 및 게시",

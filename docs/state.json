@@ -2198,16 +2198,32 @@
       ],
       "species": "human",
       "expression": "flustered",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "sophia-portrait-04.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796067572833627162,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "e8ed59e5e9a2cac4617473a74018c20c053d76d28bb4bafe4ea675b2a790c178",
+        "visualNotes": "손바닥을 뺨에 대고 고개와 시선을 비껴 둡니다. 다른 손은 허리에 닿고 눌린 눈썹과 입꼬리의 조합이 놀람과 구분됩니다. 머리 매듭, 스카프와 허리띠를 대조했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-11-30T19:39:29.591658+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "512×512 대화·비서 공용. 실제 게임 UI 연동은 미검증입니다.",
+      "review": {
+        "pending": false,
+        "note": "사용자 확정 피드백. #6 신규 그림체 및 허리까지 상반신 구도 유지. 대사 감정에 따라 눈/입만 교체하지 않고 자세, 고개, 어깨, 팔, 손, 시선까지 자연스럽게 변화. 훈계 예시: 양손 허리, 상체 약간 앞으로, 뾰루퉁한 표정으로 주인공에게 잔소리. 첨부 참고 자세는 대화에 있으며 이 이슈에는 이미지 미첨부.\n캐릭터별 성격에 맞는 표현: 불만 팔짱/고개 돌림, 당황 얼굴 가까이 손/시선 회피, 기쁨 손 모음, 자신감 가슴 펴기, 걱정 어깨 내림 등은 예시이며 획일적 포즈 금지. 기존 감정 ID와 대사 emotion 필드 우선 재사용, 필요한 pose/intent 매핑은 AI Studio와 호환 검토 후 추가. 대사 전환 시 해당 초상화 자연스럽게 교체, 누락 시 기본 초상화 fallback, 얼굴/체형/의상/그림체/앵커 일관성 유지. 모든 문장별 신규 이미지나 복잡한 실시간 애니메이션 필수 아님. 감정별 재사용 가능한 원화 우선, 기존 제작 중단 금지, #6과 함께 신규 생산 기준 적용 및 기존 일괄 검수. AI Studio는 실제 대화 UI에서 감정 전환/크롭/깜빡임 검수, 대사 담당은 상황에 맞는 감정 지정. 현재 구현 미검증.",
+        "at": "2026-11-30T14:33:50Z",
+        "source": "github",
+        "url": "https://github.com/skycca12-cpu/Guild-Assets/issues/7"
+      }
     },
     {
       "id": "sophia-portrait-05",
@@ -2273,16 +2289,32 @@
       ],
       "species": "human",
       "expression": "broad-laugh",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "sophia-portrait-07.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796067574802049002,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "f4c3f0d23c65d2c04efa63b49f5b6314d24975a6aa96c44df3b283b37d3c4146",
+        "visualNotes": "고개에 뒤로 젖힘이 있고 접힌 눈과 열린 입, 가슴과 갈비뼈에 놓이는 두 손이 웃음을 나타냅니다. 복장과 가슴 아래 손의 연결, 자연 허리선을 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-11-30T19:39:29.989587+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "512×512 대화·비서 공용. 실제 게임 UI 연동은 미검증입니다.",
+      "review": {
+        "pending": false,
+        "note": "사용자 확정 피드백. #6 신규 그림체 및 허리까지 상반신 구도 유지. 대사 감정에 따라 눈/입만 교체하지 않고 자세, 고개, 어깨, 팔, 손, 시선까지 자연스럽게 변화. 훈계 예시: 양손 허리, 상체 약간 앞으로, 뾰루퉁한 표정으로 주인공에게 잔소리. 첨부 참고 자세는 대화에 있으며 이 이슈에는 이미지 미첨부.\n캐릭터별 성격에 맞는 표현: 불만 팔짱/고개 돌림, 당황 얼굴 가까이 손/시선 회피, 기쁨 손 모음, 자신감 가슴 펴기, 걱정 어깨 내림 등은 예시이며 획일적 포즈 금지. 기존 감정 ID와 대사 emotion 필드 우선 재사용, 필요한 pose/intent 매핑은 AI Studio와 호환 검토 후 추가. 대사 전환 시 해당 초상화 자연스럽게 교체, 누락 시 기본 초상화 fallback, 얼굴/체형/의상/그림체/앵커 일관성 유지. 모든 문장별 신규 이미지나 복잡한 실시간 애니메이션 필수 아님. 감정별 재사용 가능한 원화 우선, 기존 제작 중단 금지, #6과 함께 신규 생산 기준 적용 및 기존 일괄 검수. AI Studio는 실제 대화 UI에서 감정 전환/크롭/깜빡임 검수, 대사 담당은 상황에 맞는 감정 지정. 현재 구현 미검증.",
+        "at": "2026-11-30T14:33:50Z",
+        "source": "github",
+        "url": "https://github.com/skycca12-cpu/Guild-Assets/issues/7"
+      }
     },
     {
       "id": "sophia-portrait-08",
@@ -9807,16 +9839,39 @@
       "species": "human",
       "action": "reception-ledger",
       "direction": "down",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "sophia_reception-ledger_01.png",
+          "sophia_reception-ledger_02.png",
+          "sophia_reception-ledger_03.png",
+          "sophia_reception-ledger_04.png"
+        ],
+        "metadata": "sophia_reception-ledger_animation.json",
+        "sheet": "sophia_reception-ledger_sheet.png",
+        "gif": "sophia_reception-ledger_loop.gif",
+        "preview": "sophia_reception-ledger_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796067570772026002,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "786c71da7a04996e326f3aa9653519415fbcd825718a72f93927d6fed998b129",
+        "visualNotes": "각도를 바꿔 낮은 시선과 뻗은 받침 팔을 유지하고, 반대 손목을 굽혀 두 위치로 움직여 필기하는 실루엣을 표현했습니다. 끝에서 손과 시선을 올리고 양쪽 부츠는 지지합니다. 빈손과 확대·18px·GIF 반복을 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-11-30T19:39:30.771532+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        240,
+        180,
+        230,
+        260
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "sophia-reception-02",
@@ -45026,16 +45081,32 @@
       "character": "marta",
       "expression": "sad",
       "species": "fox-person",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "marta-portrait-sad.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796067576233635485,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "1197f20231def339f39840ec3e9beb97586f25c69b6071ea8eb48e0f865aeefb",
+        "visualNotes": "귀와 시선을 아래로 내리고 한 손으로 반대편 팔을 잡습니다. 여우 꼬리, 이끼색 조끼와 샅샅이 남은 장식, 크림 소매와 손가락을 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-11-30T19:39:30.503083+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "512×512 대화·비서 공용. 실제 게임 UI 연동은 미검증입니다.",
+      "review": {
+        "pending": false,
+        "note": "사용자 확정 피드백. #6 신규 그림체 및 허리까지 상반신 구도 유지. 대사 감정에 따라 눈/입만 교체하지 않고 자세, 고개, 어깨, 팔, 손, 시선까지 자연스럽게 변화. 훈계 예시: 양손 허리, 상체 약간 앞으로, 뾰루퉁한 표정으로 주인공에게 잔소리. 첨부 참고 자세는 대화에 있으며 이 이슈에는 이미지 미첨부.\n캐릭터별 성격에 맞는 표현: 불만 팔짱/고개 돌림, 당황 얼굴 가까이 손/시선 회피, 기쁨 손 모음, 자신감 가슴 펴기, 걱정 어깨 내림 등은 예시이며 획일적 포즈 금지. 기존 감정 ID와 대사 emotion 필드 우선 재사용, 필요한 pose/intent 매핑은 AI Studio와 호환 검토 후 추가. 대사 전환 시 해당 초상화 자연스럽게 교체, 누락 시 기본 초상화 fallback, 얼굴/체형/의상/그림체/앵커 일관성 유지. 모든 문장별 신규 이미지나 복잡한 실시간 애니메이션 필수 아님. 감정별 재사용 가능한 원화 우선, 기존 제작 중단 금지, #6과 함께 신규 생산 기준 적용 및 기존 일괄 검수. AI Studio는 실제 대화 UI에서 감정 전환/크롭/깜빡임 검수, 대사 담당은 상황에 맞는 감정 지정. 현재 구현 미검증.",
+        "at": "2026-11-30T14:33:50Z",
+        "source": "github",
+        "url": "https://github.com/skycca12-cpu/Guild-Assets/issues/7"
+      }
     },
     {
       "id": "marta-portrait-shy",
@@ -57909,16 +57980,39 @@
       "direction": "left",
       "action": "read",
       "species": "fox-person",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "marta_read_01.png",
+          "marta_read_02.png",
+          "marta_read_03.png",
+          "marta_read_04.png"
+        ],
+        "metadata": "marta_read_animation.json",
+        "sheet": "marta_read_sheet.png",
+        "gif": "marta_read_loop.gif",
+        "preview": "marta_read_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796067571131449316,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "8c3d69c43b4b2c23d0f52e65da488f297a177b015e60abb75fe56483eea48c0b",
+        "visualNotes": "손바닥을 가슴 앞으로 내고 머리를 아래로 기울이며 반대 손가락을 옮깁니다. 귀와 꼬리, 지지발은 이어지고 마지막에 눈길을 들어올립니다. 확대·18px·반복에서 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-11-30T19:39:31.131152+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        200,
+        260,
+        340,
+        240
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "marta-sleep",
@@ -59703,16 +59797,39 @@
       "direction": "left",
       "action": "read",
       "species": "human",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "ethan_read_01.png",
+          "ethan_read_02.png",
+          "ethan_read_03.png",
+          "ethan_read_04.png"
+        ],
+        "metadata": "ethan_read_animation.json",
+        "sheet": "ethan_read_sheet.png",
+        "gif": "ethan_read_loop.gif",
+        "preview": "ethan_read_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796067570962000516,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "1a4b46c0e68648dd1ae5dc821fe5a9b670c9e6fbf998a85cc62f83a5ed5ea5cc",
+        "visualNotes": "시선을 고개와 함께 아래로 옮기고 한쪽 손바닥이 펴진 상태에서 반대 손끝을 바깥으로 움직입니다. 앞치마·핀과 고정 발 위치를 유지하며 손끝과 고개의 시선 이동을 확대·18px·GIF에서 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-11-30T19:39:30.961709+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        200,
+        260,
+        340,
+        240
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "ethan-sleep",
@@ -62224,38 +62341,38 @@
       "revision": 0
     },
     "공통 생활 애니메이션": {
-      "done": 94,
+      "done": 96,
       "total": 216,
-      "framesDone": 454,
+      "framesDone": 462,
       "framesTotal": 1044,
       "unscoped": 0,
-      "generated": 94,
-      "filePassed": 94,
-      "visualPassed": 94,
+      "generated": 96,
+      "filePassed": 96,
+      "visualPassed": 96,
       "failed": 0,
       "revision": 3
     },
     "초상화": {
-      "done": 83,
+      "done": 86,
       "total": 720,
-      "framesDone": 83,
+      "framesDone": 86,
       "framesTotal": 720,
       "unscoped": 0,
-      "generated": 83,
-      "filePassed": 83,
-      "visualPassed": 83,
+      "generated": 86,
+      "filePassed": 86,
+      "visualPassed": 86,
       "failed": 0,
       "revision": 0
     },
     "역할별 전용 애니메이션": {
-      "done": 13,
+      "done": 14,
       "total": 52,
-      "framesDone": 52,
+      "framesDone": 56,
       "framesTotal": 208,
       "unscoped": 0,
-      "generated": 13,
-      "filePassed": 13,
-      "visualPassed": 13,
+      "generated": 14,
+      "filePassed": 14,
+      "visualPassed": 14,
       "failed": 0,
       "revision": 0
     },
@@ -62417,14 +62534,14 @@
     }
   },
   "totals": {
-    "done": 528,
+    "done": 534,
     "total": 2308,
-    "framesDone": 960,
+    "framesDone": 975,
     "framesTotal": 6379,
     "unscoped": 0,
-    "generated": 528,
-    "filePassed": 528,
-    "visualPassed": 528,
+    "generated": 534,
+    "filePassed": 534,
+    "visualPassed": 534,
     "failed": 0,
     "revision": 3
   },
@@ -62436,10 +62553,8 @@
       "player-walk-right"
     ],
     "remaining": [
-      "sophia-portrait-04",
       "sophia-portrait-05",
       "sophia-portrait-06",
-      "sophia-portrait-07",
       "sophia-portrait-08",
       "sophia-portrait-09",
       "sophia-sit",
@@ -62602,7 +62717,6 @@
       "secretary-10-portrait-07",
       "secretary-10-portrait-08",
       "secretary-10-portrait-09",
-      "sophia-reception-01",
       "sophia-reception-02",
       "sophia-reception-03",
       "sophia-reception-04",
@@ -63679,7 +63793,6 @@
       "player-portrait-bewildered",
       "player-portrait-confident",
       "player-portrait-moved",
-      "marta-portrait-sad",
       "marta-portrait-shy",
       "marta-portrait-tired",
       "marta-portrait-bewildered",
@@ -64153,7 +64266,6 @@
       "marta-stand",
       "marta-eat",
       "marta-drink",
-      "marta-read",
       "marta-sleep",
       "marta-wake",
       "marta-carry",
@@ -64175,7 +64287,6 @@
       "ethan-stand",
       "ethan-eat",
       "ethan-drink",
-      "ethan-read",
       "ethan-sleep",
       "ethan-wake",
       "ethan-carry",
@@ -64218,11 +64329,16 @@
       "player-walk-left",
       "player-walk-up",
       "player-walk-right",
-      "sophia-reception-01",
-      "sophia-portrait-04",
-      "marta-carry"
+      "marta-carry",
+      "kyle-read",
+      "sophia-portrait-05"
     ],
     "history": [
+      {
+        "at": "2026-11-30T19:40:00.559207+00:00",
+        "title": "장부·독서·감정 초상화 검수 게시",
+        "detail": "수동 실행 신규 7개·19프레임(애니메이션 16, 정지 3). 누적 534/2308개·975/6379프레임. 기존 검수 완료 교체 0개·0프레임. 소피아 장부 작성에서 받침 팔과 손목 획이 보이도록 다시 그렸다. 에단·마르타 독서와 소피아 당황·웃음, 마르타 슬픔을 게시했다. 신규 ID 및 검수 프레임 portrait sophia-portrait-04 1, sophia-portrait-07 1, marta-portrait-sad 1 / animation bram-carry 4, sophia-reception-01 4, marta-read 4, ethan-read 4."
+      },
       {
         "at": "2026-11-30T19:38:08.522623+00:00",
         "title": "브람 운반 동작 검수 및 게시",
@@ -64632,9 +64748,7 @@
             "pending": []
           },
           "reception-ledger": {
-            "missing": [
-              "down"
-            ],
+            "missing": [],
             "pending": []
           },
           "run": {
@@ -64647,7 +64761,7 @@
             "pending": []
           }
         },
-        "actionsPending": 22
+        "actionsPending": 21
       },
       "bram": {
         "directions": {
@@ -65777,9 +65891,7 @@
             "pending": []
           },
           "read": {
-            "missing": [
-              "left"
-            ],
+            "missing": [],
             "pending": []
           },
           "sleep": {
@@ -65830,7 +65942,7 @@
             "pending": []
           }
         },
-        "actionsPending": 15
+        "actionsPending": 14
       },
       "lilith": {
         "directions": {
@@ -65977,9 +66089,7 @@
             "pending": []
           },
           "read": {
-            "missing": [
-              "left"
-            ],
+            "missing": [],
             "pending": []
           },
           "sleep": {
@@ -66030,7 +66140,7 @@
             "pending": []
           }
         },
-        "actionsPending": 15
+        "actionsPending": 14
       }
     },
     "expansionScope": {
@@ -66039,6 +66149,36 @@
       "registeredAssets": 24
     },
     "statusHistory": [
+      {
+        "at": "2026-11-30T19:40:27.273221+00:00",
+        "title": "당황 · 대기 → 완료",
+        "detail": "사용자 확정 피드백. #6 신규 그림체 및 허리까지 상반신 구도 유지. 대사 감정에 따라 눈/입만 교체하지 않고 자세, 고개, 어깨, 팔, 손, 시선까지 자연스럽게 변화. 훈계 예시: 양손 허리, 상체 약간 앞으로, 뾰루퉁한 표정으로 주인공에게 잔소리. 첨부 참고 자세는 대화에 있으며 이 이슈에는 이미지 미첨부.\n캐릭터별 성격에 맞는 표현: 불만 팔짱/고개 돌림, 당황 얼굴 가까이 손/시선 회피, 기쁨 손 모음, 자신감 가슴 펴기, 걱정 어깨 내림 등은 예시이며 획일적 포즈 금지. 기존 감정 ID와 대사 emotion 필드 우선 재사용, 필요한 pose/intent 매핑은 AI Studio와 호환 검토 후 추가. 대사 전환 시 해당 초상화 자연스럽게 교체, 누락 시 기본 초상화 fallback, 얼굴/체형/의상/그림체/앵커 일관성 유지. 모든 문장별 신규 이미지나 복잡한 실시간 애니메이션 필수 아님. 감정별 재사용 가능한 원화 우선, 기존 제작 중단 금지, #6과 함께 신규 생산 기준 적용 및 기존 일괄 검수. AI Studio는 실제 대화 UI에서 감정 전환/크롭/깜빡임 검수, 대사 담당은 상황에 맞는 감정 지정. 현재 구현 미검증."
+      },
+      {
+        "at": "2026-11-30T19:40:27.273221+00:00",
+        "title": "웃음 · 대기 → 완료",
+        "detail": "사용자 확정 피드백. #6 신규 그림체 및 허리까지 상반신 구도 유지. 대사 감정에 따라 눈/입만 교체하지 않고 자세, 고개, 어깨, 팔, 손, 시선까지 자연스럽게 변화. 훈계 예시: 양손 허리, 상체 약간 앞으로, 뾰루퉁한 표정으로 주인공에게 잔소리. 첨부 참고 자세는 대화에 있으며 이 이슈에는 이미지 미첨부.\n캐릭터별 성격에 맞는 표현: 불만 팔짱/고개 돌림, 당황 얼굴 가까이 손/시선 회피, 기쁨 손 모음, 자신감 가슴 펴기, 걱정 어깨 내림 등은 예시이며 획일적 포즈 금지. 기존 감정 ID와 대사 emotion 필드 우선 재사용, 필요한 pose/intent 매핑은 AI Studio와 호환 검토 후 추가. 대사 전환 시 해당 초상화 자연스럽게 교체, 누락 시 기본 초상화 fallback, 얼굴/체형/의상/그림체/앵커 일관성 유지. 모든 문장별 신규 이미지나 복잡한 실시간 애니메이션 필수 아님. 감정별 재사용 가능한 원화 우선, 기존 제작 중단 금지, #6과 함께 신규 생산 기준 적용 및 기존 일괄 검수. AI Studio는 실제 대화 UI에서 감정 전환/크롭/깜빡임 검수, 대사 담당은 상황에 맞는 감정 지정. 현재 구현 미검증."
+      },
+      {
+        "at": "2026-11-30T19:40:27.273221+00:00",
+        "title": "장부 작성 · 대기 → 완료",
+        "detail": "각도를 바꿔 낮은 시선과 뻗은 받침 팔을 유지하고, 반대 손목을 굽혀 두 위치로 움직여 필기하는 실루엣을 표현했습니다. 끝에서 손과 시선을 올리고 양쪽 부츠는 지지합니다. 빈손과 확대·18px·GIF 반복을 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-11-30T19:40:27.273221+00:00",
+        "title": "마르타 · 슬픔 · 대기 → 완료",
+        "detail": "사용자 확정 피드백. #6 신규 그림체 및 허리까지 상반신 구도 유지. 대사 감정에 따라 눈/입만 교체하지 않고 자세, 고개, 어깨, 팔, 손, 시선까지 자연스럽게 변화. 훈계 예시: 양손 허리, 상체 약간 앞으로, 뾰루퉁한 표정으로 주인공에게 잔소리. 첨부 참고 자세는 대화에 있으며 이 이슈에는 이미지 미첨부.\n캐릭터별 성격에 맞는 표현: 불만 팔짱/고개 돌림, 당황 얼굴 가까이 손/시선 회피, 기쁨 손 모음, 자신감 가슴 펴기, 걱정 어깨 내림 등은 예시이며 획일적 포즈 금지. 기존 감정 ID와 대사 emotion 필드 우선 재사용, 필요한 pose/intent 매핑은 AI Studio와 호환 검토 후 추가. 대사 전환 시 해당 초상화 자연스럽게 교체, 누락 시 기본 초상화 fallback, 얼굴/체형/의상/그림체/앵커 일관성 유지. 모든 문장별 신규 이미지나 복잡한 실시간 애니메이션 필수 아님. 감정별 재사용 가능한 원화 우선, 기존 제작 중단 금지, #6과 함께 신규 생산 기준 적용 및 기존 일괄 검수. AI Studio는 실제 대화 UI에서 감정 전환/크롭/깜빡임 검수, 대사 담당은 상황에 맞는 감정 지정. 현재 구현 미검증."
+      },
+      {
+        "at": "2026-11-30T19:40:27.273221+00:00",
+        "title": "마르타 독서 · 대기 → 완료",
+        "detail": "손바닥을 가슴 앞으로 내고 머리를 아래로 기울이며 반대 손가락을 옮깁니다. 귀와 꼬리, 지지발은 이어지고 마지막에 눈길을 들어올립니다. 확대·18px·반복에서 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-11-30T19:40:27.273221+00:00",
+        "title": "에단 독서 · 대기 → 완료",
+        "detail": "시선을 고개와 함께 아래로 옮기고 한쪽 손바닥이 펴진 상태에서 반대 손끝을 바깥으로 움직입니다. 앞치마·핀과 고정 발 위치를 유지하며 손끝과 고개의 시선 이동을 확대·18px·GIF에서 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
       {
         "at": "2026-11-30T19:38:34.681363+00:00",
         "title": "브람 운반 · 대기 → 완료",
@@ -66158,38 +66298,8 @@
         "at": "2026-11-30T19:13:51.873026+00:00",
         "title": "카일 좌측 걷기 · 대기 → 완료",
         "detail": "5번 안경 옆의 분리 배경 픽셀 1개를 정리하고 다시 내보냈습니다. 첫 지지는 가까운 발, 반대 지지는 먼 발에 가고 6번에서 가까운 발이 들어 앞으로 통과합니다. 안경과 전환을 확대·18px·GIF에서 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-11-30T19:13:51.873026+00:00",
-        "title": "카일 우측 걷기 · 대기 → 완료",
-        "detail": "4번이 반대 발 착지, 5번 먼 발 지지, 6번이 들어 올린 가까운 발의 앞쪽 통과를 보여 줍니다. 팔·어깨의 교대와 금테 안경, 높은 옷깃을 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-11-30T19:13:51.873026+00:00",
-        "title": "마르타 좌측 걷기 · 대기 → 완료",
-        "detail": "5번 앞으로 디딘 먼쪽 부츠가 체중을 받고, 6번 밝은 가까운 부츠가 들려 뒤에서 앞으로 이동합니다. 여우 귀·꼬리와 소매를 기존 디자인과 대조했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-11-30T19:13:51.873026+00:00",
-        "title": "리리스 우측 걷기 · 대기 → 완료",
-        "detail": "5번 뒤쪽으로 들린 다리가 6번 무릎을 굽혀 앞으로 넘어갑니다. 어두운 지지발과 교대 어깨가 유지되며 뿔·날개·띠가 일치합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-11-30T19:12:05.588578+00:00",
-        "title": "소피아 정면 대기 · 대기 → 완료",
-        "detail": "두 발 위에서 가슴과 스카프가 올라갔다 내려옵니다. 세 번째 눈 감기, 이어지는 늘어진 허리끈, 청록색 여밈을 확대와 18px에서 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-11-30T19:12:05.588578+00:00",
-        "title": "소피아 좌측 대기 · 대기 → 완료",
-        "detail": "왼쪽을 향하는 코와 이어지는 묶음머리가 유지됩니다. 발의 바닥 접지와 눈 감기, 스카프와 옷단의 작은 움직임을 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-11-30T19:12:05.588578+00:00",
-        "title": "소피아 후면 대기 · 대기 → 완료",
-        "detail": "등의 스카프와 허리끈, 등 윗부분과 옷단이 호흡을 따라 움직입니다. 뒤쪽에서 얼굴이 드러나지 않으며 두 부츠의 접지가 유지됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
       }
     ]
   },
-  "generatedAt": "2026-11-30T19:38:34.681363+00:00"
+  "generatedAt": "2026-11-30T19:40:27.273221+00:00"
 }

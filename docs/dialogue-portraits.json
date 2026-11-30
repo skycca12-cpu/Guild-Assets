@@ -138,7 +138,8 @@
         },
         "flustered": {
           "assetId": "sophia-portrait-04",
-          "available": false
+          "available": true,
+          "image": "assets/sophia-portrait-04/sophia-portrait-04.png"
         },
         "thoughtful": {
           "assetId": "sophia-portrait-05",
@@ -150,7 +151,8 @@
         },
         "broad-laugh": {
           "assetId": "sophia-portrait-07",
-          "available": false
+          "available": true,
+          "image": "assets/sophia-portrait-07/sophia-portrait-07.png"
         },
         "sad": {
           "assetId": "sophia-portrait-08",
@@ -3007,7 +3009,8 @@
         },
         "sad": {
           "assetId": "marta-portrait-sad",
-          "available": false
+          "available": true,
+          "image": "assets/marta-portrait-sad/marta-portrait-sad.png"
         },
         "shy": {
           "assetId": "marta-portrait-shy",
