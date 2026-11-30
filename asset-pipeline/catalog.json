@@ -32134,5 +32134,22 @@
     "designAssumption": "이슈 #12 투명 바닥 먼지 오버레이. 청결도, 발동 주기와 타일 배치는 게임에서 미확정.",
     "separateParticles": true,
     "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증"
+  },
+  {
+    "frames": 4,
+    "kind": "animation",
+    "interaction": false,
+    "id": "exp-lilith-rescue-smoke",
+    "category": "소품 및 이펙트",
+    "title": "확장 · 리리스 구조 등장 보라 연기",
+    "size": [
+      96,
+      96
+    ],
+    "character": "lilith",
+    "action": "rescue-smoke",
+    "separateParticles": true,
+    "designAssumption": "이슈 #9 구조 등장 효과. 보라 연기 타이밍을 제안했으며 발동·위치·침실 복귀 및 페널티는 게임 연동 전입니다.",
+    "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증"
   }
 ]

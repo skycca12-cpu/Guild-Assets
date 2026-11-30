@@ -58790,7 +58790,7 @@
       "direction": "down",
       "action": "idle",
       "species": "demon",
-      "status": "revision",
+      "status": "complete",
       "files": {
         "pngs": [
           "lilith_idle_down_01.png",
@@ -58804,16 +58804,16 @@
         "preview": "lilith_idle_down_preview.png"
       },
       "errors": [],
-      "updated": 1796030134879765078,
+      "updated": 1796078827051712679,
       "quality": {
         "filesGenerated": true,
         "fileCheck": "passed",
         "visualCheck": "passed",
         "motionRuleset": "motion-v1",
         "motionFindings": [],
-        "signature": "3c8cdfd06b940e5d59f3c2ca2a75c8e48bc8c53ca2976d8d03c3c443af01a9d9",
-        "visualNotes": "정면에서 어두운 각진 뿔과 호박색 눈, 짧은 머리, 자수 조끼와 날개 실루엣을 확인했습니다. 눈 감김과 어깨·날개 끝의 호흡 반응을 보고 발은 고정되었습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
-        "visualCheckedAt": "2026-11-30T09:15:34.879419+00:00"
+        "signature": "bab4b91dcc87d09b2a76b7a3b93cb20ce6e1a84c9d1e1b9bb13c9cf2eec81e74",
+        "visualNotes": "두 부츠가 지면에 고정된 채 머리와 흉곽이 작게 움직이고 3번에서 짧게 눈을 감습니다. 날개 없이 은발과 뾰족한 꼬리, 옅은 라벤더색 스타킹, 짧은 치마를 18px와 확대 반복에서 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-11-30T22:47:05.499771+00:00"
       },
       "verifiedFrames": 4,
       "timing": [
@@ -58824,7 +58824,7 @@
       ],
       "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다.",
       "review": {
-        "pending": true,
+        "pending": false,
         "note": "사용자 확정: #2의 날개 관련 지침을 대체한다. 리리스는 날개 없는 성인 악마 여성. 은발 장발, 연보라 피부, 보라 눈, 검은 뿔에 보라 포인트, 뾰족한 악마 꼬리, 검정/흰색/보라 고딕 중세 의상. 도도하고 당당하며 짓궂은 성격. 벨피나와 차별화. 신규 그림체 유지, 허리까지 상반신 및 감정별 몸짓(#6,#7). 정면/측면/후면 도트 및 관련 애니메이션에서 날개 제거, 기존 공통 규격 유지. 예시 이미지가 대화에서 생성되었으나 이 이슈에는 첨부되지 않았으므로 문서 기준으로 진행. 예시의 역할 문구는 확정 기획 아님. 다음 제작 묶음에서 우선 반영하고 실제 PNG/GIF 검수 및 커밋. 다른 캐릭터 재제작 금지.",
         "at": "2026-11-30T19:58:24Z",
         "source": "github",
@@ -59106,7 +59106,7 @@
       "direction": "up",
       "action": "idle",
       "species": "demon",
-      "status": "revision",
+      "status": "complete",
       "files": {
         "pngs": [
           "lilith_idle_up_01.png",
@@ -59120,16 +59120,16 @@
         "preview": "lilith_idle_up_preview.png"
       },
       "errors": [],
-      "updated": 1796030134704691163,
+      "updated": 1796078827940261597,
       "quality": {
         "filesGenerated": true,
         "fileCheck": "passed",
         "visualCheck": "passed",
         "motionRuleset": "motion-v1",
         "motionFindings": [],
-        "signature": "7fd75e1f08bdbd4e0fe02d862264219c1a3e79202987ff4dfe63a058aee3355f",
-        "visualNotes": "긴 각진 뿔, 짧은 검푸른 머리, 숯빛 막날개 뿌리와 자주색 천 허리띠가 기준과 일치합니다. 양발을 둔 채 뒤 어깨·날개 끝이 미세하게 반응합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
-        "visualCheckedAt": "2026-11-30T09:15:34.704447+00:00"
+        "signature": "07783245d625a549e0512c654b71e14baf88eb8815b7b7d98b6782903eb3e6f0",
+        "visualNotes": "후면에서 얼굴이 보이지 않고 숨을 들이쉴 때 은발과 꼬리 끝이 조금 움직입니다. 배면의 치마와 양쪽 부츠, 이어지는 발 지지 및 반복을 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-11-30T22:47:05.678134+00:00"
       },
       "verifiedFrames": 4,
       "timing": [
@@ -59140,7 +59140,7 @@
       ],
       "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다.",
       "review": {
-        "pending": true,
+        "pending": false,
         "note": "사용자 확정: #2의 날개 관련 지침을 대체한다. 리리스는 날개 없는 성인 악마 여성. 은발 장발, 연보라 피부, 보라 눈, 검은 뿔에 보라 포인트, 뾰족한 악마 꼬리, 검정/흰색/보라 고딕 중세 의상. 도도하고 당당하며 짓궂은 성격. 벨피나와 차별화. 신규 그림체 유지, 허리까지 상반신 및 감정별 몸짓(#6,#7). 정면/측면/후면 도트 및 관련 애니메이션에서 날개 제거, 기존 공통 규격 유지. 예시 이미지가 대화에서 생성되었으나 이 이슈에는 첨부되지 않았으므로 문서 기준으로 진행. 예시의 역할 문구는 확정 기획 아님. 다음 제작 묶음에서 우선 반영하고 실제 PNG/GIF 검수 및 커밋. 다른 캐릭터 재제작 금지.",
         "at": "2026-11-30T19:58:24Z",
         "source": "github",
@@ -59264,7 +59264,7 @@
       "direction": "right",
       "action": "idle",
       "species": "demon",
-      "status": "revision",
+      "status": "complete",
       "files": {
         "pngs": [
           "lilith_idle_right_01.png",
@@ -59278,16 +59278,16 @@
         "preview": "lilith_idle_right_preview.png"
       },
       "errors": [],
-      "updated": 1796030377741228599,
+      "updated": 1796078828432286500,
       "quality": {
         "filesGenerated": true,
         "fileCheck": "passed",
         "visualCheck": "passed",
         "motionRuleset": "motion-v1",
         "motionFindings": [],
-        "signature": "c7a00841b521ef727e5c1859c558d0c4f6c142eb5befaf0ba150939f67ac090d",
-        "visualNotes": "우측의 낮은 눈꺼풀과 각진 뿔·숯빛 날개, 자주 조끼와 포도주색 옷자락이 일치합니다. 눈감기와 작은 흉곽 변화를 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
-        "visualCheckedAt": "2026-11-30T09:19:37.740978+00:00"
+        "signature": "837b8021a606b7042f84b7c72372a7d553528e5f471dc7856007ce08f013e4e9",
+        "visualNotes": "오른쪽으로 향한 얼굴과 부츠의 지지를 유지하며 3번에서 눈을 감고 머리 외곽이 미세하게 올라갔다 돌아옵니다. 옅은 스타킹과 꼬리, 18px 반복을 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-11-30T22:47:05.922423+00:00"
       },
       "verifiedFrames": 4,
       "timing": [
@@ -59298,7 +59298,7 @@
       ],
       "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다.",
       "review": {
-        "pending": true,
+        "pending": false,
         "note": "사용자 확정: #2의 날개 관련 지침을 대체한다. 리리스는 날개 없는 성인 악마 여성. 은발 장발, 연보라 피부, 보라 눈, 검은 뿔에 보라 포인트, 뾰족한 악마 꼬리, 검정/흰색/보라 고딕 중세 의상. 도도하고 당당하며 짓궂은 성격. 벨피나와 차별화. 신규 그림체 유지, 허리까지 상반신 및 감정별 몸짓(#6,#7). 정면/측면/후면 도트 및 관련 애니메이션에서 날개 제거, 기존 공통 규격 유지. 예시 이미지가 대화에서 생성되었으나 이 이슈에는 첨부되지 않았으므로 문서 기준으로 진행. 예시의 역할 문구는 확정 기획 아님. 다음 제작 묶음에서 우선 반영하고 실제 PNG/GIF 검수 및 커밋. 다른 캐릭터 재제작 금지.",
         "at": "2026-11-30T19:58:24Z",
         "source": "github",
@@ -63142,6 +63142,63 @@
         "source": "github",
         "url": "https://github.com/skycca12-cpu/Guild-Assets/issues/12"
       }
+    },
+    {
+      "frames": 4,
+      "kind": "animation",
+      "interaction": false,
+      "id": "exp-lilith-rescue-smoke",
+      "category": "소품 및 이펙트",
+      "title": "확장 · 리리스 구조 등장 보라 연기",
+      "size": [
+        96,
+        96
+      ],
+      "character": "lilith",
+      "action": "rescue-smoke",
+      "separateParticles": true,
+      "designAssumption": "이슈 #9 구조 등장 효과. 보라 연기 타이밍을 제안했으며 발동·위치·침실 복귀 및 페널티는 게임 연동 전입니다.",
+      "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "lilith_rescue-smoke_01.png",
+          "lilith_rescue-smoke_02.png",
+          "lilith_rescue-smoke_03.png",
+          "lilith_rescue-smoke_04.png"
+        ],
+        "metadata": "lilith_rescue-smoke_animation.json",
+        "sheet": "lilith_rescue-smoke_sheet.png",
+        "gif": "lilith_rescue-smoke_loop.gif",
+        "preview": "lilith_rescue-smoke_preview.png"
+      },
+      "errors": [],
+      "updated": 1796078829295800604,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "2cbc5b1122020fb45c97c7035555182508db225fdabab57dec34e9740b98b254",
+        "visualNotes": "낮은 보라 연기가 솟아 가운데가 비고, 큰 소용돌이와 작은 빛을 거쳐 옅은 띠로 흩어집니다. 18px에서도 단계별 실루엣을 구분할 수 있고 캐릭터나 소품 없이도 읽힙니다. 실제 구조 발동은 미검증입니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-11-30T22:47:06.081328+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        130,
+        170,
+        210,
+        200
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다.",
+      "review": {
+        "pending": false,
+        "note": "사용자 확정: RPG 탐험에서 주인공이 쓰러지면 고위급 악마 리리스가 연기처럼 나타나 날개 없이 요정처럼 공중에 떠서 주인공을 구조하고 침대에 눕혀준다. #8 날개 없는 디자인 유지. 제안 연출: 쓰러짐→보라 연기/마법 입자→공중 등장→마법으로 주인공 운반→순간이동→침대에 눕힘→회복 대화. 세부 연출은 제안이며 사망 페널티, 회복 시간, 침실 위치, 협동 처리, 리리스 부재 시 처리는 미확정. 그래픽 담당: 공중 부유/등장/소멸/구조/침대 상호작용에 필요한 에셋 및 효과, 기존 캐릭터 규격 유지. 대사 담당: 장소/횟수/친밀도별 리리스 구조 대사, 성격 유지. AI Studio: 기존 RPG 사망 처리와 충돌 검토 후 구현, 중복 구조 및 저장/협동 검수. 기존 제작 중단 금지, 미확정 페널티 임의 확정 금지.",
+        "at": "2026-11-30T20:11:44Z",
+        "source": "github",
+        "url": "https://github.com/skycca12-cpu/Guild-Assets/issues/9"
+      }
     }
   ],
   "categories": {
@@ -63158,16 +63215,16 @@
       "revision": 0
     },
     "공통 생활 애니메이션": {
-      "done": 104,
+      "done": 107,
       "total": 216,
-      "framesDone": 492,
+      "framesDone": 504,
       "framesTotal": 1044,
       "unscoped": 0,
       "generated": 112,
       "filePassed": 112,
       "visualPassed": 112,
       "failed": 0,
-      "revision": 8
+      "revision": 5
     },
     "초상화": {
       "done": 82,
@@ -63314,14 +63371,14 @@
       "revision": 0
     },
     "소품 및 이펙트": {
-      "done": 14,
-      "total": 14,
-      "framesDone": 14,
-      "framesTotal": 14,
+      "done": 15,
+      "total": 15,
+      "framesDone": 18,
+      "framesTotal": 18,
       "unscoped": 0,
-      "generated": 14,
-      "filePassed": 14,
-      "visualPassed": 14,
+      "generated": 15,
+      "filePassed": 15,
+      "visualPassed": 15,
       "failed": 0,
       "revision": 0
     },
@@ -63351,16 +63408,16 @@
     }
   },
   "totals": {
-    "done": 541,
-    "total": 2311,
-    "framesDone": 1007,
-    "framesTotal": 6385,
+    "done": 545,
+    "total": 2312,
+    "framesDone": 1023,
+    "framesTotal": 6389,
     "unscoped": 0,
-    "generated": 563,
-    "filePassed": 563,
-    "visualPassed": 563,
+    "generated": 564,
+    "filePassed": 564,
+    "visualPassed": 564,
     "failed": 0,
-    "revision": 22
+    "revision": 19
   },
   "briefing": {
     "active": [],
@@ -63378,12 +63435,9 @@
       "lilith-portrait-moved",
       "lilith-portrait-mischievous",
       "lilith-portrait-demon-poise",
-      "lilith-idle-down",
       "lilith-walk-down",
       "lilith-walk-left",
-      "lilith-idle-up",
       "lilith-walk-up",
-      "lilith-idle-right",
       "lilith-walk-right",
       "lilith-talk",
       "exp-lilith-idle-chin-rest"
@@ -65148,6 +65202,11 @@
     ],
     "history": [
       {
+        "at": "2026-11-30T22:47:35.730080+00:00",
+        "title": "리리스 기본 4방향 대기와 구조 연기 게시",
+        "detail": "수동 실행 신규 4개·10프레임(애니메이션 8, 정지 2). 누적 545/2312개·1023/6389프레임. 기존 검수 완료 교체 12개·24프레임. 정면·후면·우향 대기를 교체해 기존 좌향과 함께 기본 4방향 대기를 갖췄다. 이슈 #9의 구조 등장 보라 연기는 4개 고유 프레임을 검수했다. 실제 구조 발동과 시점은 연동 미검증이다. 교체 ID elena-static-down, elena-static-left, elena-static-up, elena-static-right, lilith-static-down, lilith-idle-down, lilith-static-left, lilith-idle-left, lilith-static-up, lilith-idle-up, lilith-static-right, lilith-idle-right. 신규 ID 및 검수 프레임 animation exp-lilith-idle-beckon 4, exp-lilith-rescue-smoke 4 / sprite exp-lilith-feather-duster 1, exp-guild-dust-overlay 1."
+      },
+      {
         "at": "2026-11-30T22:45:02.234619+00:00",
         "title": "리리스 고유 대기 손짓과 좌향 대기 게시",
         "detail": "수동 실행 신규 3개·6프레임(애니메이션 4, 정지 2). 누적 541/2311개·1007/6385프레임. 기존 검수 완료 교체 9개·12프레임. 신규 손짓 4프레임은 고개와 손을 올리고 내리는 동작 및 양발이 같은 위치에 놓이는지 확대·18px·GIF 반복에서 확인했다. 리리스의 좌향 호흡 대기와 길드의 어두운 바닥에 쓰는 먼지 오버레이도 게시했다. 교체 ID elena-static-down, elena-static-left, elena-static-up, elena-static-right, lilith-static-down, lilith-static-left, lilith-idle-left, lilith-static-up, lilith-static-right. 신규 ID 및 검수 프레임 animation exp-lilith-idle-beckon 4 / sprite exp-lilith-feather-duster 1, exp-guild-dust-overlay 1."
@@ -66794,11 +66853,7 @@
           },
           "idle": {
             "missing": [],
-            "pending": [
-              "down",
-              "up",
-              "right"
-            ]
+            "pending": []
           },
           "walk": {
             "missing": [],
@@ -66901,7 +66956,7 @@
             "pending": []
           }
         },
-        "actionsPending": 24
+        "actionsPending": 21
       },
       "ethan": {
         "directions": {
@@ -66999,9 +67054,29 @@
     "expansionScope": {
       "status": "partial",
       "totalAssets": null,
-      "registeredAssets": 27
+      "registeredAssets": 28
     },
     "statusHistory": [
+      {
+        "at": "2026-11-30T22:48:06.869132+00:00",
+        "title": "리리스 정면 대기 · 수정 필요 → 완료",
+        "detail": "사용자 확정: #2의 날개 관련 지침을 대체한다. 리리스는 날개 없는 성인 악마 여성. 은발 장발, 연보라 피부, 보라 눈, 검은 뿔에 보라 포인트, 뾰족한 악마 꼬리, 검정/흰색/보라 고딕 중세 의상. 도도하고 당당하며 짓궂은 성격. 벨피나와 차별화. 신규 그림체 유지, 허리까지 상반신 및 감정별 몸짓(#6,#7). 정면/측면/후면 도트 및 관련 애니메이션에서 날개 제거, 기존 공통 규격 유지. 예시 이미지가 대화에서 생성되었으나 이 이슈에는 첨부되지 않았으므로 문서 기준으로 진행. 예시의 역할 문구는 확정 기획 아님. 다음 제작 묶음에서 우선 반영하고 실제 PNG/GIF 검수 및 커밋. 다른 캐릭터 재제작 금지."
+      },
+      {
+        "at": "2026-11-30T22:48:06.869132+00:00",
+        "title": "리리스 후면 대기 · 수정 필요 → 완료",
+        "detail": "사용자 확정: #2의 날개 관련 지침을 대체한다. 리리스는 날개 없는 성인 악마 여성. 은발 장발, 연보라 피부, 보라 눈, 검은 뿔에 보라 포인트, 뾰족한 악마 꼬리, 검정/흰색/보라 고딕 중세 의상. 도도하고 당당하며 짓궂은 성격. 벨피나와 차별화. 신규 그림체 유지, 허리까지 상반신 및 감정별 몸짓(#6,#7). 정면/측면/후면 도트 및 관련 애니메이션에서 날개 제거, 기존 공통 규격 유지. 예시 이미지가 대화에서 생성되었으나 이 이슈에는 첨부되지 않았으므로 문서 기준으로 진행. 예시의 역할 문구는 확정 기획 아님. 다음 제작 묶음에서 우선 반영하고 실제 PNG/GIF 검수 및 커밋. 다른 캐릭터 재제작 금지."
+      },
+      {
+        "at": "2026-11-30T22:48:06.869132+00:00",
+        "title": "리리스 우측 대기 · 수정 필요 → 완료",
+        "detail": "사용자 확정: #2의 날개 관련 지침을 대체한다. 리리스는 날개 없는 성인 악마 여성. 은발 장발, 연보라 피부, 보라 눈, 검은 뿔에 보라 포인트, 뾰족한 악마 꼬리, 검정/흰색/보라 고딕 중세 의상. 도도하고 당당하며 짓궂은 성격. 벨피나와 차별화. 신규 그림체 유지, 허리까지 상반신 및 감정별 몸짓(#6,#7). 정면/측면/후면 도트 및 관련 애니메이션에서 날개 제거, 기존 공통 규격 유지. 예시 이미지가 대화에서 생성되었으나 이 이슈에는 첨부되지 않았으므로 문서 기준으로 진행. 예시의 역할 문구는 확정 기획 아님. 다음 제작 묶음에서 우선 반영하고 실제 PNG/GIF 검수 및 커밋. 다른 캐릭터 재제작 금지."
+      },
+      {
+        "at": "2026-11-30T22:48:06.869132+00:00",
+        "title": "확장 · 리리스 구조 등장 보라 연기 · 대기 → 완료",
+        "detail": "사용자 확정: RPG 탐험에서 주인공이 쓰러지면 고위급 악마 리리스가 연기처럼 나타나 날개 없이 요정처럼 공중에 떠서 주인공을 구조하고 침대에 눕혀준다. #8 날개 없는 디자인 유지. 제안 연출: 쓰러짐→보라 연기/마법 입자→공중 등장→마법으로 주인공 운반→순간이동→침대에 눕힘→회복 대화. 세부 연출은 제안이며 사망 페널티, 회복 시간, 침실 위치, 협동 처리, 리리스 부재 시 처리는 미확정. 그래픽 담당: 공중 부유/등장/소멸/구조/침대 상호작용에 필요한 에셋 및 효과, 기존 캐릭터 규격 유지. 대사 담당: 장소/횟수/친밀도별 리리스 구조 대사, 성격 유지. AI Studio: 기존 RPG 사망 처리와 충돌 검토 후 구현, 중복 구조 및 저장/협동 검수. 기존 제작 중단 금지, 미확정 페널티 임의 확정 금지."
+      },
       {
         "at": "2026-11-30T22:45:30.615086+00:00",
         "title": "리리스 좌측 대기 · 수정 필요 → 완료",
@@ -67131,28 +67206,8 @@
         "at": "2026-11-30T22:43:31.203818+00:00",
         "title": "리리스 · 고유 대기 턱 괴기 · 완료 → 수정 필요",
         "detail": "사용자 확정: #2의 날개 관련 지침을 대체한다. 리리스는 날개 없는 성인 악마 여성. 은발 장발, 연보라 피부, 보라 눈, 검은 뿔에 보라 포인트, 뾰족한 악마 꼬리, 검정/흰색/보라 고딕 중세 의상. 도도하고 당당하며 짓궂은 성격. 벨피나와 차별화. 신규 그림체 유지, 허리까지 상반신 및 감정별 몸짓(#6,#7). 정면/측면/후면 도트 및 관련 애니메이션에서 날개 제거, 기존 공통 규격 유지. 예시 이미지가 대화에서 생성되었으나 이 이슈에는 첨부되지 않았으므로 문서 기준으로 진행. 예시의 역할 문구는 확정 기획 아님. 다음 제작 묶음에서 우선 반영하고 실제 PNG/GIF 검수 및 커밋. 다른 캐릭터 재제작 금지."
-      },
-      {
-        "at": "2026-11-30T22:43:31.203818+00:00",
-        "title": "확장 · 리리스 먼지털이 · 대기 → 완료",
-        "detail": "사용자 확정: 청소를 오래 안 하면 바닥에 먼지가 쌓이고 NPC가 가끔 콜록거리는 환경 연출. 빈번한 관리 부담 금지. 희귀 리리스 이벤트: '어머, 먼지 쌓인 것 좀 봐요'→연기와 함께 메이드복 변신→귀여운 먼지털이 소환→고대기사/드래곤이 식은땀 흘리며 급히 청소. #11 관련 대사는 '미친놈인가?' 같은 짧고 자연스러운 혼잣말/행동 중심, '저 존재' 등 설정 설명식 경외 대사 금지. 리리스의 평소 존댓말 유지. 청결도 수치/기분 영향/발동 확률은 제안 또는 미확정. 중요 확정 출입 규칙: 인간 직원은 몬스터 길드 출입 가능, 몬스터 직원 및 몬스터는 인간 길드 출입 불가 원칙(리리스/벨피나 포함). 일반 모험가는 비밀 몬스터 길드 출입 불가. NPC 경로/포털/자동 행동/이벤트/협동/저장에 동일 적용. #9/#10 구조 이벤트와 침실 위치 충돌 검토, 임의 예외 금지. 그래픽: 먼지 오버레이, 기침/청소/메이드 변신/먼지털이/식은땀 동작 및 효과, 기존 규격 유지. 대사: 자연스러운 상황별 변형. AI Studio: 기존 시스템과 대조 후 통합, 중복 작업 금지. 기존 제작 중단 금지. 실제 구현 미검증."
-      },
-      {
-        "at": "2026-11-30T22:43:31.203818+00:00",
-        "title": "확장 · 길드 바닥 먼지 · 대기 → 수정 필요",
-        "detail": "사용자 확정: 청소를 오래 안 하면 바닥에 먼지가 쌓이고 NPC가 가끔 콜록거리는 환경 연출. 빈번한 관리 부담 금지. 희귀 리리스 이벤트: '어머, 먼지 쌓인 것 좀 봐요'→연기와 함께 메이드복 변신→귀여운 먼지털이 소환→고대기사/드래곤이 식은땀 흘리며 급히 청소. #11 관련 대사는 '미친놈인가?' 같은 짧고 자연스러운 혼잣말/행동 중심, '저 존재' 등 설정 설명식 경외 대사 금지. 리리스의 평소 존댓말 유지. 청결도 수치/기분 영향/발동 확률은 제안 또는 미확정. 중요 확정 출입 규칙: 인간 직원은 몬스터 길드 출입 가능, 몬스터 직원 및 몬스터는 인간 길드 출입 불가 원칙(리리스/벨피나 포함). 일반 모험가는 비밀 몬스터 길드 출입 불가. NPC 경로/포털/자동 행동/이벤트/협동/저장에 동일 적용. #9/#10 구조 이벤트와 침실 위치 충돌 검토, 임의 예외 금지. 그래픽: 먼지 오버레이, 기침/청소/메이드 변신/먼지털이/식은땀 동작 및 효과, 기존 규격 유지. 대사: 자연스러운 상황별 변형. AI Studio: 기존 시스템과 대조 후 통합, 중복 작업 금지. 기존 제작 중단 금지. 실제 구현 미검증."
-      },
-      {
-        "at": "2026-11-30T19:52:38.887615+00:00",
-        "title": "벨피나 청소 및 정리 · 대기 → 완료",
-        "detail": "무릎과 골반을 굽히고 한 손을 낮춰 반대쪽으로 쓸어냅니다. 같은 소매와 손목이 이어지고 두 발의 하중, 뿔·날개·청록색 옷을 18px와 확대에서 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-11-30T19:52:38.887615+00:00",
-        "title": "마르타 물건 전달 · 대기 → 완료",
-        "detail": "두 손을 모은 채 한 발을 들어 걸음을 시작하고 발이 닿을 때 상대 앞으로 두 손을 풉니다. 손이 아래로 돌아오고 귀와 꼬리, 이끼색 조끼가 이어집니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
       }
     ]
   },
-  "generatedAt": "2026-11-30T22:45:30.615086+00:00"
+  "generatedAt": "2026-11-30T22:48:06.869132+00:00"
 }

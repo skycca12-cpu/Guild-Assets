@@ -2,11 +2,16 @@
   "next": [
     "elena-portrait-01",
     "lilith-portrait-neutral",
-    "lilith-idle-down",
-    "lilith-idle-up",
-    "lilith-idle-right"
+    "lilith-walk-down",
+    "lilith-walk-up",
+    "lilith-walk-left"
   ],
   "history": [
+    {
+      "at": "2026-11-30T22:47:35.730080+00:00",
+      "title": "리리스 기본 4방향 대기와 구조 연기 게시",
+      "detail": "수동 실행 신규 4개·10프레임(애니메이션 8, 정지 2). 누적 545/2312개·1023/6389프레임. 기존 검수 완료 교체 12개·24프레임. 정면·후면·우향 대기를 교체해 기존 좌향과 함께 기본 4방향 대기를 갖췄다. 이슈 #9의 구조 등장 보라 연기는 4개 고유 프레임을 검수했다. 실제 구조 발동과 시점은 연동 미검증이다. 교체 ID elena-static-down, elena-static-left, elena-static-up, elena-static-right, lilith-static-down, lilith-idle-down, lilith-static-left, lilith-idle-left, lilith-static-up, lilith-idle-up, lilith-static-right, lilith-idle-right. 신규 ID 및 검수 프레임 animation exp-lilith-idle-beckon 4, exp-lilith-rescue-smoke 4 / sprite exp-lilith-feather-duster 1, exp-guild-dust-overlay 1."
+    },
     {
       "at": "2026-11-30T22:45:02.234619+00:00",
       "title": "리리스 고유 대기 손짓과 좌향 대기 게시",

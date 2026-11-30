@@ -1,0 +1,69 @@
+{
+  "characterId": "lilith",
+  "action": "rescue-smoke",
+  "direction": null,
+  "frameSize": {
+    "width": 96,
+    "height": 96
+  },
+  "frameCount": 4,
+  "frameOrder": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "frameDurationsMs": [
+    130,
+    170,
+    210,
+    200
+  ],
+  "cycleDurationMs": 710,
+  "poses": [
+    "appear",
+    "curl",
+    "spread",
+    "dissipate"
+  ],
+  "footAnchor": {
+    "x": 48,
+    "y": 92
+  },
+  "propAnchors": {},
+  "drawSize": 18,
+  "tileSize": 16,
+  "sampler": "nearest",
+  "loop": false,
+  "sheet": "lilith_rescue-smoke_sheet.png",
+  "frames": [
+    {
+      "x": 0,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "lilith_rescue-smoke_01.png"
+    },
+    {
+      "x": 96,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "lilith_rescue-smoke_02.png"
+    },
+    {
+      "x": 192,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "lilith_rescue-smoke_03.png"
+    },
+    {
+      "x": 288,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "lilith_rescue-smoke_04.png"
+    }
+  ]
+}
