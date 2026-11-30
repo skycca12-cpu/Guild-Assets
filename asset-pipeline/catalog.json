@@ -32088,5 +32088,51 @@
     ],
     "designAssumption": "기존 갑옷이 없는 거치 상태의 별도 48×48 원화. 고대기사 몬스터 ID 및 갑옷 탈착 타이밍 연결은 미확정입니다.",
     "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증"
+  },
+  {
+    "frames": 4,
+    "kind": "animation",
+    "interaction": false,
+    "id": "exp-lilith-idle-beckon",
+    "category": "역할별 전용 애니메이션",
+    "title": "리리스 · 고유 대기 손끝으로 부르기",
+    "size": [
+      96,
+      96
+    ],
+    "character": "lilith",
+    "action": "beckon",
+    "direction": "down",
+    "designAssumption": "가까이 있고 정면으로 마주한 주인공에게 한 번 재생하는 연출 가정. 실제 발동과 반복 간격 미검증.",
+    "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증"
+  },
+  {
+    "frames": 1,
+    "kind": "sprite",
+    "interaction": false,
+    "id": "exp-lilith-feather-duster",
+    "category": "생산 도구",
+    "title": "확장 · 리리스 먼지털이",
+    "size": [
+      24,
+      24
+    ],
+    "designAssumption": "이슈 #12 청소 이벤트 소품. 손 장착과 소환 애니메이션 연결은 미검증.",
+    "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증"
+  },
+  {
+    "frames": 1,
+    "kind": "sprite",
+    "interaction": false,
+    "id": "exp-guild-dust-overlay",
+    "category": "소품 및 이펙트",
+    "title": "확장 · 길드 바닥 먼지",
+    "size": [
+      24,
+      24
+    ],
+    "designAssumption": "이슈 #12 투명 바닥 먼지 오버레이. 청결도, 발동 주기와 타일 배치는 게임에서 미확정.",
+    "separateParticles": true,
+    "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증"
   }
 ]

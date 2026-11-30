@@ -84,7 +84,9 @@
       "pending": "휴게 및 개인실, 운동 도구, 포커·체스 소품, 주변 반응과 실제 플레이 동작. 기존 카드게임 테이블과 목욕 시설을 재사용한다. 체스판은 별도의 배치 소품이다.",
       "registered": [
         "exp-leisure-weight-rack",
-        "exp-leisure-game-timer"
+        "exp-leisure-game-timer",
+        "exp-lilith-feather-duster",
+        "exp-guild-dust-overlay"
       ]
     },
     {
@@ -98,7 +100,10 @@
         "belpina-portrait-teasing",
         "lilith-portrait-demon-poise"
       ],
-      "pending": "브람 운동·오크와 무언 근육 포즈, 벨피나 윙크·하트·손짓, 리리스 턱 괴기, 마르타 귀·꼬리, 카일 안경·당황, 엘레나 장부, 에단 하품을 도트 대기 동작으로 제작한다. 기존 초상화는 외형 참고에 쓰고, 엘레나 장부 모션을 재사용한다."
+      "pending": "브람 운동·오크와 무언 근육 포즈, 벨피나 윙크·하트·손짓, 리리스 턱 괴기, 마르타 귀·꼬리, 카일 안경·당황, 엘레나 장부, 에단 하품을 도트 대기 동작으로 제작한다. 기존 초상화는 외형 참고에 쓰고, 엘레나 장부 모션을 재사용한다.",
+      "registered": [
+        "exp-lilith-idle-beckon"
+      ]
     },
     {
       "id": "armour-removal",
@@ -382,6 +387,42 @@
         48
       ],
       "designAssumption": "기존 갑옷이 없는 거치 상태의 별도 48×48 원화. 고대기사 몬스터 ID 및 갑옷 탈착 타이밍 연결은 미확정입니다."
+    },
+    {
+      "id": "exp-lilith-idle-beckon",
+      "category": "역할별 전용 애니메이션",
+      "title": "리리스 · 고유 대기 손끝으로 부르기",
+      "size": [
+        96,
+        96
+      ],
+      "kind": "animation",
+      "frames": 4,
+      "character": "lilith",
+      "action": "beckon",
+      "direction": "down",
+      "designAssumption": "가까이 있고 정면으로 마주한 주인공에게 한 번 재생하는 연출 가정. 실제 발동과 반복 간격 미검증."
+    },
+    {
+      "id": "exp-lilith-feather-duster",
+      "category": "생산 도구",
+      "title": "확장 · 리리스 먼지털이",
+      "size": [
+        24,
+        24
+      ],
+      "designAssumption": "이슈 #12 청소 이벤트 소품. 손 장착과 소환 애니메이션 연결은 미검증."
+    },
+    {
+      "id": "exp-guild-dust-overlay",
+      "category": "소품 및 이펙트",
+      "title": "확장 · 길드 바닥 먼지",
+      "size": [
+        24,
+        24
+      ],
+      "designAssumption": "이슈 #12 투명 바닥 먼지 오버레이. 청결도, 발동 주기와 타일 배치는 게임에서 미확정.",
+      "separateParticles": true
     }
   ],
   "integrationPreflight": {

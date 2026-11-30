@@ -38,8 +38,7 @@
       "expressions": {
         "neutral": {
           "assetId": "elena-portrait-01",
-          "available": true,
-          "image": "assets/elena-portrait-01/elena_portrait_01.png"
+          "available": false
         },
         "gentle-smile": {
           "assetId": "elena-portrait-02",
@@ -3066,23 +3065,19 @@
       "expressions": {
         "neutral": {
           "assetId": "lilith-portrait-neutral",
-          "available": true,
-          "image": "assets/lilith-portrait-neutral/lilith-portrait-neutral.png"
+          "available": false
         },
         "gentle-smile": {
           "assetId": "lilith-portrait-gentle-smile",
-          "available": true,
-          "image": "assets/lilith-portrait-gentle-smile/lilith-portrait-gentle-smile.png"
+          "available": false
         },
         "broad-laugh": {
           "assetId": "lilith-portrait-broad-laugh",
-          "available": true,
-          "image": "assets/lilith-portrait-broad-laugh/lilith-portrait-broad-laugh.png"
+          "available": false
         },
         "surprise": {
           "assetId": "lilith-portrait-surprise",
-          "available": true,
-          "image": "assets/lilith-portrait-surprise/lilith-portrait-surprise.png"
+          "available": false
         },
         "flustered": {
           "assetId": "lilith-portrait-flustered",
@@ -3090,13 +3085,11 @@
         },
         "angry": {
           "assetId": "lilith-portrait-angry",
-          "available": true,
-          "image": "assets/lilith-portrait-angry/lilith-portrait-angry.png"
+          "available": false
         },
         "dissatisfied": {
           "assetId": "lilith-portrait-dissatisfied",
-          "available": true,
-          "image": "assets/lilith-portrait-dissatisfied/lilith-portrait-dissatisfied.png"
+          "available": false
         },
         "sad": {
           "assetId": "lilith-portrait-sad",
@@ -3112,13 +3105,11 @@
         },
         "thoughtful": {
           "assetId": "lilith-portrait-thoughtful",
-          "available": true,
-          "image": "assets/lilith-portrait-thoughtful/lilith-portrait-thoughtful.png"
+          "available": false
         },
         "tired": {
           "assetId": "lilith-portrait-tired",
-          "available": true,
-          "image": "assets/lilith-portrait-tired/lilith-portrait-tired.png"
+          "available": false
         },
         "bewildered": {
           "assetId": "lilith-portrait-bewildered",
@@ -3126,23 +3117,19 @@
         },
         "confident": {
           "assetId": "lilith-portrait-confident",
-          "available": true,
-          "image": "assets/lilith-portrait-confident/lilith-portrait-confident.png"
+          "available": false
         },
         "moved": {
           "assetId": "lilith-portrait-moved",
-          "available": true,
-          "image": "assets/lilith-portrait-moved/lilith-portrait-moved.png"
+          "available": false
         },
         "mischievous": {
           "assetId": "lilith-portrait-mischievous",
-          "available": true,
-          "image": "assets/lilith-portrait-mischievous/lilith-portrait-mischievous.png"
+          "available": false
         },
         "demon-poise": {
           "assetId": "lilith-portrait-demon-poise",
-          "available": true,
-          "image": "assets/lilith-portrait-demon-poise/lilith-portrait-demon-poise.png"
+          "available": false
         }
       }
     },

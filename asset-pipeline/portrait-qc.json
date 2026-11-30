@@ -2,7 +2,9 @@
   "standard": "waist-acting-v1",
   "issues": [
     6,
-    7
+    7,
+    8,
+    13
   ],
   "scope": "이 실행에서 기준 시점에 게시된 초상화 56점. 각 인물의 얼굴 크기와 허리선, 배경 및 소매·손의 실루엣을 비교했습니다.",
   "retention": "동일 자산 ID와 공개 PNG 경로를 유지합니다. 수정 큐에 있는 기존 그림은 새 그림이 검수되기 전까지 기존 게임 소비자에게 계속 제공됩니다.",
@@ -11,8 +13,8 @@
     "elena-portrait-01": {
       "characterId": "elena",
       "expressionId": "neutral",
-      "status": "재작화 검수 완료",
-      "note": "머리의 꿀빛 올림머리와 주황 리본, 호박 눈·금목걸이를 확인했습니다. 금장 조끼 끝과 허리띠까지 보이고 손과 팔을 허리 아래에 자연스럽게 모아 후속 표정의 구도 기준이 됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      "status": "수정 필요",
+      "note": "이슈 #13에 맞춰 기존 엘레나 외형을 유지하면서 소피아와 기존 직원 초상화의 눈·외곽·명암 밀도에 맞춥니다."
     },
     "elena-portrait-02": {
       "characterId": "elena",
@@ -263,44 +265,44 @@
     "lilith-portrait-neutral": {
       "characterId": "lilith",
       "expressionId": "neutral",
-      "status": "기준 충족",
-      "note": "기준 외형·허리선과 장식, 감정에 맞는 과장 없는 상체 또는 역할 고유의 실제 손·팔 자세를 확인했습니다."
+      "status": "수정 필요",
+      "note": "이슈 #8·#13에 맞춰 날개 없는 리리스 승인 디자인과 공통 픽셀 스타일을 적용합니다."
     },
     "lilith-portrait-gentle-smile": {
       "characterId": "lilith",
       "expressionId": "gentle-smile",
-      "status": "기준 충족",
-      "note": "기준 외형·허리선과 장식, 감정에 맞는 과장 없는 상체 또는 역할 고유의 실제 손·팔 자세를 확인했습니다."
+      "status": "수정 필요",
+      "note": "이슈 #8·#13에 맞춰 날개 없는 리리스 승인 디자인과 공통 픽셀 스타일을 적용합니다."
     },
     "lilith-portrait-surprise": {
       "characterId": "lilith",
       "expressionId": "surprise",
-      "status": "기준 충족",
-      "note": "기준 외형·허리선과 장식, 감정에 맞는 과장 없는 상체 또는 역할 고유의 실제 손·팔 자세를 확인했습니다."
+      "status": "수정 필요",
+      "note": "이슈 #8·#13에 맞춰 날개 없는 리리스 승인 디자인과 공통 픽셀 스타일을 적용합니다."
     },
     "lilith-portrait-angry": {
       "characterId": "lilith",
       "expressionId": "angry",
-      "status": "재작화 검수 완료",
-      "note": "상대에게 펴진 아래 방향 손바닥과 허리의 반대 손, 굽은 눈썹과 단단한 시선을 확인했습니다. 같은 얼굴과 의상으로 단호한 감정이 읽힙니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      "status": "수정 필요",
+      "note": "이슈 #8·#13에 맞춰 날개 없는 리리스 승인 디자인과 공통 픽셀 스타일을 적용합니다."
     },
     "lilith-portrait-confident": {
       "characterId": "lilith",
       "expressionId": "confident",
-      "status": "기준 충족",
-      "note": "기준 외형·허리선과 장식, 감정에 맞는 과장 없는 상체 또는 역할 고유의 실제 손·팔 자세를 확인했습니다."
+      "status": "수정 필요",
+      "note": "이슈 #8·#13에 맞춰 날개 없는 리리스 승인 디자인과 공통 픽셀 스타일을 적용합니다."
     },
     "lilith-portrait-mischievous": {
       "characterId": "lilith",
       "expressionId": "mischievous",
-      "status": "기준 충족",
-      "note": "기준 외형·허리선과 장식, 감정에 맞는 과장 없는 상체 또는 역할 고유의 실제 손·팔 자세를 확인했습니다."
+      "status": "수정 필요",
+      "note": "이슈 #8·#13에 맞춰 날개 없는 리리스 승인 디자인과 공통 픽셀 스타일을 적용합니다."
     },
     "lilith-portrait-demon-poise": {
       "characterId": "lilith",
       "expressionId": "demon-poise",
-      "status": "기준 충족",
-      "note": "기준 외형·허리선과 장식, 감정에 맞는 과장 없는 상체 또는 역할 고유의 실제 손·팔 자세를 확인했습니다."
+      "status": "수정 필요",
+      "note": "이슈 #8·#13에 맞춰 날개 없는 리리스 승인 디자인과 공통 픽셀 스타일을 적용합니다."
     },
     "ethan-portrait-neutral": {
       "characterId": "ethan",
@@ -365,8 +367,8 @@
     "lilith-portrait-dissatisfied": {
       "characterId": "lilith",
       "expressionId": "dissatisfied",
-      "status": "신규 검수 완료",
-      "note": "상체와 눈길을 비껴 두고 두 팔을 허리 앞에 포갭니다. 가늘게 뜬 눈·다문 입과 짧은 머리, 검은 각진 뿔과 자주색 띠가 일치합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      "status": "수정 필요",
+      "note": "이슈 #8·#13에 맞춰 날개 없는 리리스 승인 디자인과 공통 픽셀 스타일을 적용합니다."
     },
     "ethan-portrait-tired": {
       "characterId": "ethan",
@@ -383,8 +385,8 @@
     "lilith-portrait-broad-laugh": {
       "characterId": "lilith",
       "expressionId": "broad-laugh",
-      "status": "신규 검수 완료",
-      "note": "웃으며 고개를 뒤로 두고 한 손을 쇄골, 다른 손을 허리에 둡니다. 두 어깨가 자연스럽게 회전하며 뿔·날개와 자주색 천, 허리띠와 소매를 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      "status": "수정 필요",
+      "note": "이슈 #8·#13에 맞춰 날개 없는 리리스 승인 디자인과 공통 픽셀 스타일을 적용합니다."
     },
     "belpina-portrait-04": {
       "characterId": "belpina",
@@ -395,8 +397,8 @@
     "lilith-portrait-thoughtful": {
       "characterId": "lilith",
       "expressionId": "thoughtful",
-      "status": "신규 검수 완료",
-      "note": "옆으로 빠진 시선과 고개, 반대 팔의 소매 끝을 짚는 손으로 고민을 표현합니다. 불만 때의 교차 팔과 구별되며 뿔과 날개, 옷을 유지합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      "status": "수정 필요",
+      "note": "이슈 #8·#13에 맞춰 날개 없는 리리스 승인 디자인과 공통 픽셀 스타일을 적용합니다."
     },
     "ethan-portrait-gentle-smile": {
       "characterId": "ethan",
@@ -545,8 +547,8 @@
     "lilith-portrait-tired": {
       "characterId": "lilith",
       "expressionId": "tired",
-      "status": "신규 검수 완료",
-      "note": "눈꺼풀과 어깨가 내려오고 한 손끝을 관자놀이에 댑니다. 낮은 손은 허리에 머물며 호박색 눈, 뿔, 날개, 자주색 옷을 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      "status": "수정 필요",
+      "note": "이슈 #8·#13에 맞춰 날개 없는 리리스 승인 디자인과 공통 픽셀 스타일을 적용합니다."
     },
     "sophia-portrait-05": {
       "characterId": "sophia",
@@ -575,8 +577,8 @@
     "lilith-portrait-moved": {
       "characterId": "lilith",
       "expressionId": "moved",
-      "status": "신규 검수 완료",
-      "note": "시선을 부드럽게 올리고 한 손을 가슴에 놓으며 다른 손은 허리 가까이 둡니다. 기존 날개, 각진 어두운 뿔과 자주색 의상을 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      "status": "수정 필요",
+      "note": "이슈 #8·#13에 맞춰 날개 없는 리리스 승인 디자인과 공통 픽셀 스타일을 적용합니다."
     }
   }
 }

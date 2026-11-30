@@ -1,11 +1,16 @@
 {
   "next": [
-    "sophia-reception-02",
-    "sophia-reception-04",
-    "bram-deliver",
-    "kyle-clean"
+    "elena-portrait-01",
+    "lilith-portrait-neutral",
+    "exp-lilith-idle-beckon",
+    "exp-guild-dust-overlay"
   ],
   "history": [
+    {
+      "at": "2026-11-30T22:43:02.868333+00:00",
+      "title": "엘레나·리리스 4방향 SD와 먼지털이 게시",
+      "detail": "수동 실행 신규 1개·1프레임(애니메이션 0, 정지 1). 누적 538/2311개·998/6385프레임. 기존 검수 완료 교체 8개·8프레임. 이슈 #13에 따라 소피아·마르타·에단의 승인 PNG와 두 캐릭터의 변경 전후 모습을 같은 96px·18px 표시에서 비교했다. 정지 8점을 교체하고 이슈 #12 먼지털이를 게시했다. 리리스의 예전 날개 디자인과 두 캐릭터의 기본 초상화는 원본을 보존하고 수정 필요로 표시했다. 교체 ID elena-static-down, elena-static-left, elena-static-up, elena-static-right, lilith-static-down, lilith-static-left, lilith-static-up, lilith-static-right. 신규 ID 및 검수 프레임 sprite exp-lilith-feather-duster 1."
+    },
     {
       "at": "2026-11-30T19:52:08.498394+00:00",
       "title": "수동 재개 작업 검수와 게시 마감",
