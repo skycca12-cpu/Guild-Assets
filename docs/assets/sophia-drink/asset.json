@@ -1,0 +1,29 @@
+{
+  "pngs": [
+    "sophia_drink_01.png",
+    "sophia_drink_02.png",
+    "sophia_drink_03.png",
+    "sophia_drink_04.png",
+    "sophia_drink_05.png",
+    "sophia_drink_06.png"
+  ],
+  "durationsMs": [
+    180,
+    120,
+    120,
+    220,
+    200,
+    260
+  ],
+  "footAnchor": {
+    "x": 48,
+    "y": 92
+  },
+  "sheet": "sophia_drink_sheet.png",
+  "gif": "sophia_drink_loop.gif",
+  "gifLayout": "elena-review",
+  "preview": "sophia_drink_preview.png",
+  "sourceMetadata": "sophia_drink_animation.json",
+  "loop": false,
+  "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
+}

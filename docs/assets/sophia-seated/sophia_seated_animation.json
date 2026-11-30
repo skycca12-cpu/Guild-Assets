@@ -1,0 +1,85 @@
+{
+  "characterId": "sophia",
+  "action": "seated",
+  "direction": "left",
+  "frameSize": {
+    "width": 96,
+    "height": 96
+  },
+  "frameCount": 4,
+  "frameOrder": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "frameDurationsMs": [
+    570,
+    350,
+    110,
+    300
+  ],
+  "cycleDurationMs": 1330,
+  "poses": [
+    "seat_rest",
+    "inhale",
+    "blink",
+    "exhale"
+  ],
+  "footAnchor": {
+    "x": 48,
+    "y": 92
+  },
+  "propAnchors": {},
+  "drawSize": 18,
+  "tileSize": 16,
+  "sampler": "nearest",
+  "loop": true,
+  "sheet": "sophia_seated_sheet.png",
+  "frames": [
+    {
+      "x": 0,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "sophia_seated_01.png"
+    },
+    {
+      "x": 96,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "sophia_seated_02.png"
+    },
+    {
+      "x": 192,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "sophia_seated_03.png"
+    },
+    {
+      "x": 288,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "sophia_seated_04.png"
+    }
+  ],
+  "seatAnchor": {
+    "x": 64,
+    "y": 77
+  },
+  "furniturePreview": {
+    "assetId": "exp-guild-chair-left",
+    "seatAnchor": {
+      "x": 64,
+      "y": 77
+    },
+    "layerOrder": [
+      "chair",
+      "actor"
+    ],
+    "gameIntegration": "미검증"
+  }
+}

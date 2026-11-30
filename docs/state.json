@@ -2477,16 +2477,39 @@
       ],
       "species": "human",
       "direction": "left",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "sophia_sit_01.png",
+          "sophia_sit_02.png",
+          "sophia_sit_03.png",
+          "sophia_sit_04.png"
+        ],
+        "metadata": "sophia_sit_animation.json",
+        "sheet": "sophia_sit_sheet.png",
+        "gif": "sophia_sit_loop.gif",
+        "preview": "sophia_sit_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796082287060634949,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "f528c669fcf534d2519c057a308e3419650765186a276b79afbda1fdf3a1a90e",
+        "visualNotes": "양 부츠로 지지하며 무릎이 굽고 골반이 뒤로 내려갑니다. 마지막에 허벅지가 수평이 되고 손을 무릎 가까이 둡니다. 18px와 좌향 의자 합성에서 좌면에 자연스럽게 닿습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-11-30T23:44:47.060323+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        200,
+        120,
+        130,
+        320
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "sophia-seated",
@@ -2503,16 +2526,39 @@
       ],
       "species": "human",
       "direction": "left",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "sophia_seated_01.png",
+          "sophia_seated_02.png",
+          "sophia_seated_03.png",
+          "sophia_seated_04.png"
+        ],
+        "metadata": "sophia_seated_animation.json",
+        "sheet": "sophia_seated_sheet.png",
+        "gif": "sophia_seated_loop.gif",
+        "preview": "sophia_seated_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796082287263490900,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "3a707d3c348bd5936d42c56a5a694b03ee130f4449f679a20cc5e1a98ff39ce0",
+        "visualNotes": "골반과 두 발을 안정시키고 상체가 작게 호흡하며 눈을 잠깐 감습니다. 앉기 다음에 이어지는 허벅지·부츠 위치와 의자 좌면을 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-11-30T23:44:47.263122+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        570,
+        350,
+        110,
+        300
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "sophia-stand",
@@ -2529,16 +2575,39 @@
       ],
       "species": "human",
       "direction": "left",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "sophia_stand_01.png",
+          "sophia_stand_02.png",
+          "sophia_stand_03.png",
+          "sophia_stand_04.png"
+        ],
+        "metadata": "sophia_stand_animation.json",
+        "sheet": "sophia_stand_sheet.png",
+        "gif": "sophia_stand_loop.gif",
+        "preview": "sophia_stand_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796082287428848616,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "e3cb72cd02e2f94b62a23168c6c3639f3fe98ca0eead1fe5a194e3d57c8c6304",
+        "visualNotes": "앉은 상태에서 어깨를 먼저 발 위로 이동한 뒤 무릎을 펴고 골반을 들어 올립니다. 발 지지가 유지되며 18px에서 일어서는 순서가 읽힙니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-11-30T23:44:47.428505+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        150,
+        190,
+        160,
+        260
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "sophia-eat",
@@ -2555,16 +2624,43 @@
       ],
       "species": "human",
       "direction": "left",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "sophia_eat_01.png",
+          "sophia_eat_02.png",
+          "sophia_eat_03.png",
+          "sophia_eat_04.png",
+          "sophia_eat_05.png",
+          "sophia_eat_06.png"
+        ],
+        "metadata": "sophia_eat_animation.json",
+        "sheet": "sophia_eat_sheet.png",
+        "gif": "sophia_eat_loop.gif",
+        "preview": "sophia_eat_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796082287788723417,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "2f156a59b4946e59f2c8a3303c50794e53a2f67a611dbb4cf2c3f72ee4996ae3",
+        "visualNotes": "의자 자세를 잡고 손을 무릎에서 입으로 가져왔다가 씹고 내립니다. 빵이 손에 있던 두 단계와 빈 손이 내려오는 단계가 18px에서 구분됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-11-30T23:44:47.788285+00:00"
+      },
+      "verifiedFrames": 6,
+      "timing": [
+        180,
+        120,
+        120,
+        220,
+        200,
+        260
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "sophia-drink",
@@ -2581,16 +2677,43 @@
       ],
       "species": "human",
       "direction": "left",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "sophia_drink_01.png",
+          "sophia_drink_02.png",
+          "sophia_drink_03.png",
+          "sophia_drink_04.png",
+          "sophia_drink_05.png",
+          "sophia_drink_06.png"
+        ],
+        "metadata": "sophia_drink_animation.json",
+        "sheet": "sophia_drink_sheet.png",
+        "gif": "sophia_drink_loop.gif",
+        "preview": "sophia_drink_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796082287979684889,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "a3663cb3ab8efbcdaecb243a0606ca44a0eb9b8dde0a38e76279e5efb7738b8c",
+        "visualNotes": "잔을 든 손목과 팔꿈치가 올라오고 턱을 뒤로 들어 한 모금 마신 뒤 내려옵니다. 의자 합성에서 발과 좌면을 맞췄고 음식 동작과 다른 목의 움직임을 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-11-30T23:44:47.979296+00:00"
+      },
+      "verifiedFrames": 6,
+      "timing": [
+        180,
+        120,
+        120,
+        220,
+        200,
+        260
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "sophia-read",
@@ -2607,16 +2730,39 @@
       ],
       "species": "human",
       "direction": "left",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "sophia_read_01.png",
+          "sophia_read_02.png",
+          "sophia_read_03.png",
+          "sophia_read_04.png"
+        ],
+        "metadata": "sophia_read_animation.json",
+        "sheet": "sophia_read_sheet.png",
+        "gif": "sophia_read_loop.gif",
+        "preview": "sophia_read_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796082287596454683,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "d0018f7aeeb25db058c77b06cf8df8e67b6261332bd11619d0e79bec91d6ac69",
+        "visualNotes": "발을 딛고 내려다보며 한 손으로 공간을 받치고 다른 손으로 페이지를 넘깁니다. 펼친 장부 소품을 합성해 책과 손 기준점을 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-11-30T23:44:47.596171+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        200,
+        260,
+        340,
+        240
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "sophia-sleep",
@@ -64231,14 +64377,14 @@
       "revision": 0
     },
     "공통 생활 애니메이션": {
-      "done": 129,
+      "done": 135,
       "total": 216,
-      "framesDone": 612,
+      "framesDone": 640,
       "framesTotal": 1044,
       "unscoped": 0,
-      "generated": 129,
-      "filePassed": 129,
-      "visualPassed": 129,
+      "generated": 135,
+      "filePassed": 135,
+      "visualPassed": 135,
       "failed": 0,
       "revision": 0
     },
@@ -64424,14 +64570,14 @@
     }
   },
   "totals": {
-    "done": 601,
+    "done": 607,
     "total": 2319,
-    "framesDone": 1176,
+    "framesDone": 1204,
     "framesTotal": 6404,
     "unscoped": 0,
-    "generated": 601,
-    "filePassed": 601,
-    "visualPassed": 601,
+    "generated": 607,
+    "filePassed": 607,
+    "visualPassed": 607,
     "failed": 0,
     "revision": 0
   },
@@ -64439,12 +64585,6 @@
     "active": [],
     "revisions": [],
     "remaining": [
-      "sophia-sit",
-      "sophia-seated",
-      "sophia-stand",
-      "sophia-eat",
-      "sophia-drink",
-      "sophia-read",
       "sophia-sleep",
       "sophia-wake",
       "bram-portrait-06",
@@ -66159,14 +66299,19 @@
       "ethan-run-right"
     ],
     "next": [
-      "sophia-sit",
-      "sophia-seated",
-      "sophia-stand",
-      "sophia-read",
-      "sophia-eat",
-      "sophia-drink"
+      "sophia-sleep",
+      "sophia-wake",
+      "sophia-reception-02",
+      "sophia-reception-04",
+      "sophia-reception-05",
+      "sophia-reception-06"
     ],
     "history": [
+      {
+        "at": "2026-11-30T23:45:18.831138+00:00",
+        "title": "소피아 착석·독서·식사·음주 묶음",
+        "detail": "이번 실행 신규 28개·95프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 607/2319개·1204/6404프레임. 앉기 마지막의 좌면 접촉, 착석 호흡, 기립 전 체중 이동을 이어 검수했습니다. 리리스와 소피아 양쪽 모두 개별 동작의 18px·확대·GIF를 확인했고 소품·가구 위치는 합성에서 검수했습니다. 이어서 소피아 수면·기상과 접수 동작을 진행할 수 있게 남겼습니다. 실제 엔진의 가림·조작·가구 연결은 미검증입니다. 신규 sophia-portrait-09 1프레임, sophia-sit 4프레임, sophia-seated 4프레임, sophia-stand 4프레임, sophia-eat 6프레임, sophia-drink 6프레임, sophia-read 4프레임, sophia-carry 4프레임, sophia-deliver 4프레임, sophia-portrait-dissatisfied 1프레임, sophia-portrait-shy 1프레임, sophia-portrait-serious 1프레임, sophia-portrait-tired 1프레임, sophia-portrait-bewildered 1프레임, sophia-portrait-confident 1프레임, sophia-portrait-moved 1프레임, lilith-eat 6프레임, lilith-drink 6프레임, lilith-read 4프레임, lilith-sleep 4프레임, lilith-wake 4프레임, lilith-run-down 6프레임, lilith-run-left 6프레임, lilith-run-up 6프레임, lilith-run-right 6프레임, exp-open-ledger 1프레임, exp-guild-bed-left 1프레임, sophia-dialogue-background 1프레임."
+      },
       {
         "at": "2026-11-30T23:43:45.539659+00:00",
         "title": "소피아 들기와 건네기",
@@ -66681,39 +66826,27 @@
             "pending": []
           },
           "sit": {
-            "missing": [
-              "left"
-            ],
+            "missing": [],
             "pending": []
           },
           "seated": {
-            "missing": [
-              "left"
-            ],
+            "missing": [],
             "pending": []
           },
           "stand": {
-            "missing": [
-              "left"
-            ],
+            "missing": [],
             "pending": []
           },
           "eat": {
-            "missing": [
-              "left"
-            ],
+            "missing": [],
             "pending": []
           },
           "drink": {
-            "missing": [
-              "left"
-            ],
+            "missing": [],
             "pending": []
           },
           "read": {
-            "missing": [
-              "left"
-            ],
+            "missing": [],
             "pending": []
           },
           "carry": {
@@ -66742,7 +66875,7 @@
             "pending": []
           }
         },
-        "actionsPending": 17
+        "actionsPending": 11
       },
       "bram": {
         "directions": {
@@ -68096,6 +68229,36 @@
     },
     "statusHistory": [
       {
+        "at": "2026-11-30T23:45:52.152072+00:00",
+        "title": "소피아 앉기 · 대기 → 완료",
+        "detail": "양 부츠로 지지하며 무릎이 굽고 골반이 뒤로 내려갑니다. 마지막에 허벅지가 수평이 되고 손을 무릎 가까이 둡니다. 18px와 좌향 의자 합성에서 좌면에 자연스럽게 닿습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-11-30T23:45:52.152072+00:00",
+        "title": "소피아 착석 유지 · 대기 → 완료",
+        "detail": "골반과 두 발을 안정시키고 상체가 작게 호흡하며 눈을 잠깐 감습니다. 앉기 다음에 이어지는 허벅지·부츠 위치와 의자 좌면을 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-11-30T23:45:52.152072+00:00",
+        "title": "소피아 일어서기 · 대기 → 완료",
+        "detail": "앉은 상태에서 어깨를 먼저 발 위로 이동한 뒤 무릎을 펴고 골반을 들어 올립니다. 발 지지가 유지되며 18px에서 일어서는 순서가 읽힙니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-11-30T23:45:52.152072+00:00",
+        "title": "소피아 식사 · 대기 → 완료",
+        "detail": "의자 자세를 잡고 손을 무릎에서 입으로 가져왔다가 씹고 내립니다. 빵이 손에 있던 두 단계와 빈 손이 내려오는 단계가 18px에서 구분됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-11-30T23:45:52.152072+00:00",
+        "title": "소피아 음주 · 대기 → 완료",
+        "detail": "잔을 든 손목과 팔꿈치가 올라오고 턱을 뒤로 들어 한 모금 마신 뒤 내려옵니다. 의자 합성에서 발과 좌면을 맞췄고 음식 동작과 다른 목의 움직임을 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-11-30T23:45:52.152072+00:00",
+        "title": "소피아 독서 · 대기 → 완료",
+        "detail": "발을 딛고 내려다보며 한 손으로 공간을 받치고 다른 손으로 페이지를 넘깁니다. 펼친 장부 소품을 합성해 책과 손 기준점을 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
         "at": "2026-11-30T23:44:19.688981+00:00",
         "title": "소피아 운반 · 대기 → 완료",
         "detail": "발을 디딘 채 골반과 무릎을 접어 양손을 무게 아래로 보내고, 몸에 가까이 받치며 올라옵니다. 두 손의 높이 변화와 깊은 굽힘이 18px와 GIF에서 읽힙니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
@@ -68214,36 +68377,6 @@
         "at": "2026-11-30T23:23:58.611356+00:00",
         "title": "리리스 착석 유지 · 대기 → 완료",
         "detail": "사용자 확정: #2의 날개 관련 지침을 대체한다. 리리스는 날개 없는 성인 악마 여성. 은발 장발, 연보라 피부, 보라 눈, 검은 뿔에 보라 포인트, 뾰족한 악마 꼬리, 검정/흰색/보라 고딕 중세 의상. 도도하고 당당하며 짓궂은 성격. 벨피나와 차별화. 신규 그림체 유지, 허리까지 상반신 및 감정별 몸짓(#6,#7). 정면/측면/후면 도트 및 관련 애니메이션에서 날개 제거, 기존 공통 규격 유지. 예시 이미지가 대화에서 생성되었으나 이 이슈에는 첨부되지 않았으므로 문서 기준으로 진행. 예시의 역할 문구는 확정 기획 아님. 다음 제작 묶음에서 우선 반영하고 실제 PNG/GIF 검수 및 커밋. 다른 캐릭터 재제작 금지."
-      },
-      {
-        "at": "2026-11-30T23:23:58.611356+00:00",
-        "title": "리리스 일어서기 · 대기 → 완료",
-        "detail": "사용자 확정: #2의 날개 관련 지침을 대체한다. 리리스는 날개 없는 성인 악마 여성. 은발 장발, 연보라 피부, 보라 눈, 검은 뿔에 보라 포인트, 뾰족한 악마 꼬리, 검정/흰색/보라 고딕 중세 의상. 도도하고 당당하며 짓궂은 성격. 벨피나와 차별화. 신규 그림체 유지, 허리까지 상반신 및 감정별 몸짓(#6,#7). 정면/측면/후면 도트 및 관련 애니메이션에서 날개 제거, 기존 공통 규격 유지. 예시 이미지가 대화에서 생성되었으나 이 이슈에는 첨부되지 않았으므로 문서 기준으로 진행. 예시의 역할 문구는 확정 기획 아님. 다음 제작 묶음에서 우선 반영하고 실제 PNG/GIF 검수 및 커밋. 다른 캐릭터 재제작 금지."
-      },
-      {
-        "at": "2026-11-30T23:23:58.611356+00:00",
-        "title": "리리스 운반 · 대기 → 완료",
-        "detail": "사용자 확정: #2의 날개 관련 지침을 대체한다. 리리스는 날개 없는 성인 악마 여성. 은발 장발, 연보라 피부, 보라 눈, 검은 뿔에 보라 포인트, 뾰족한 악마 꼬리, 검정/흰색/보라 고딕 중세 의상. 도도하고 당당하며 짓궂은 성격. 벨피나와 차별화. 신규 그림체 유지, 허리까지 상반신 및 감정별 몸짓(#6,#7). 정면/측면/후면 도트 및 관련 애니메이션에서 날개 제거, 기존 공통 규격 유지. 예시 이미지가 대화에서 생성되었으나 이 이슈에는 첨부되지 않았으므로 문서 기준으로 진행. 예시의 역할 문구는 확정 기획 아님. 다음 제작 묶음에서 우선 반영하고 실제 PNG/GIF 검수 및 커밋. 다른 캐릭터 재제작 금지."
-      },
-      {
-        "at": "2026-11-30T23:23:58.611356+00:00",
-        "title": "리리스 물건 전달 · 대기 → 완료",
-        "detail": "사용자 확정: #2의 날개 관련 지침을 대체한다. 리리스는 날개 없는 성인 악마 여성. 은발 장발, 연보라 피부, 보라 눈, 검은 뿔에 보라 포인트, 뾰족한 악마 꼬리, 검정/흰색/보라 고딕 중세 의상. 도도하고 당당하며 짓궂은 성격. 벨피나와 차별화. 신규 그림체 유지, 허리까지 상반신 및 감정별 몸짓(#6,#7). 정면/측면/후면 도트 및 관련 애니메이션에서 날개 제거, 기존 공통 규격 유지. 예시 이미지가 대화에서 생성되었으나 이 이슈에는 첨부되지 않았으므로 문서 기준으로 진행. 예시의 역할 문구는 확정 기획 아님. 다음 제작 묶음에서 우선 반영하고 실제 PNG/GIF 검수 및 커밋. 다른 캐릭터 재제작 금지."
-      },
-      {
-        "at": "2026-11-30T23:19:41.765733+00:00",
-        "title": "리리스 청소 및 정리 · 대기 → 완료",
-        "detail": "사용자 확정: 청소를 오래 안 하면 바닥에 먼지가 쌓이고 NPC가 가끔 콜록거리는 환경 연출. 빈번한 관리 부담 금지. 희귀 리리스 이벤트: '어머, 먼지 쌓인 것 좀 봐요'→연기와 함께 메이드복 변신→귀여운 먼지털이 소환→고대기사/드래곤이 식은땀 흘리며 급히 청소. #11 관련 대사는 '미친놈인가?' 같은 짧고 자연스러운 혼잣말/행동 중심, '저 존재' 등 설정 설명식 경외 대사 금지. 리리스의 평소 존댓말 유지. 청결도 수치/기분 영향/발동 확률은 제안 또는 미확정. 중요 확정 출입 규칙: 인간 직원은 몬스터 길드 출입 가능, 몬스터 직원 및 몬스터는 인간 길드 출입 불가 원칙(리리스/벨피나 포함). 일반 모험가는 비밀 몬스터 길드 출입 불가. NPC 경로/포털/자동 행동/이벤트/협동/저장에 동일 적용. #9/#10 구조 이벤트와 침실 위치 충돌 검토, 임의 예외 금지. 그래픽: 먼지 오버레이, 기침/청소/메이드 변신/먼지털이/식은땀 동작 및 효과, 기존 규격 유지. 대사: 자연스러운 상황별 변형. AI Studio: 기존 시스템과 대조 후 통합, 중복 작업 금지. 기존 제작 중단 금지. 실제 구현 미검증."
-      },
-      {
-        "at": "2026-11-30T23:19:41.765733+00:00",
-        "title": "확장 · 리리스 구조 공중 부유 · 수정 필요 → 완료",
-        "detail": "사용자 확정: RPG 탐험에서 주인공이 쓰러지면 고위급 악마 리리스가 연기처럼 나타나 날개 없이 요정처럼 공중에 떠서 주인공을 구조하고 침대에 눕혀준다. #8 날개 없는 디자인 유지. 제안 연출: 쓰러짐→보라 연기/마법 입자→공중 등장→마법으로 주인공 운반→순간이동→침대에 눕힘→회복 대화. 세부 연출은 제안이며 사망 페널티, 회복 시간, 침실 위치, 협동 처리, 리리스 부재 시 처리는 미확정. 그래픽 담당: 공중 부유/등장/소멸/구조/침대 상호작용에 필요한 에셋 및 효과, 기존 캐릭터 규격 유지. 대사 담당: 장소/횟수/친밀도별 리리스 구조 대사, 성격 유지. AI Studio: 기존 RPG 사망 처리와 충돌 검토 후 구현, 중복 구조 및 저장/협동 검수. 기존 제작 중단 금지, 미확정 페널티 임의 확정 금지."
-      },
-      {
-        "at": "2026-11-30T23:18:04.004313+00:00",
-        "title": "리리스 · 자신감 · 수정 필요 → 완료",
-        "detail": "사용자 확정: #2의 날개 관련 지침을 대체한다. 리리스는 날개 없는 성인 악마 여성. 은발 장발, 연보라 피부, 보라 눈, 검은 뿔에 보라 포인트, 뾰족한 악마 꼬리, 검정/흰색/보라 고딕 중세 의상. 도도하고 당당하며 짓궂은 성격. 벨피나와 차별화. 신규 그림체 유지, 허리까지 상반신 및 감정별 몸짓(#6,#7). 정면/측면/후면 도트 및 관련 애니메이션에서 날개 제거, 기존 공통 규격 유지. 예시 이미지가 대화에서 생성되었으나 이 이슈에는 첨부되지 않았으므로 문서 기준으로 진행. 예시의 역할 문구는 확정 기획 아님. 다음 제작 묶음에서 우선 반영하고 실제 PNG/GIF 검수 및 커밋. 다른 캐릭터 재제작 금지."
       }
     ],
     "schedulerRun": {
@@ -68254,5 +68387,5 @@
       "verifiedFrames": 1109
     }
   },
-  "generatedAt": "2026-11-30T23:44:19.688981+00:00"
+  "generatedAt": "2026-11-30T23:45:52.152072+00:00"
 }
