@@ -1,0 +1,29 @@
+{
+  "pngs": [
+    "sophia_walk_down_01.png",
+    "sophia_walk_down_02.png",
+    "sophia_walk_down_03.png",
+    "sophia_walk_down_04.png",
+    "sophia_walk_down_05.png",
+    "sophia_walk_down_06.png"
+  ],
+  "durationsMs": [
+    130,
+    120,
+    110,
+    130,
+    120,
+    110
+  ],
+  "footAnchor": {
+    "x": 48,
+    "y": 92
+  },
+  "sheet": "sophia_walk_down_sheet.png",
+  "gif": "sophia_walk_down_loop.gif",
+  "gifLayout": "elena-review",
+  "preview": "sophia_walk_down_preview.png",
+  "sourceMetadata": "sophia_walk_down_animation.json",
+  "loop": true,
+  "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
+}

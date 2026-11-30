@@ -1,12 +1,17 @@
 {
   "next": [
-    "sophia-walk-down",
-    "sophia-walk-left",
     "lilith-walk-down",
     "player-walk-down",
-    "player-walk-right"
+    "player-walk-right",
+    "sophia-walk-up",
+    "sophia-walk-right"
   ],
   "history": [
+    {
+      "at": "2026-11-30T19:20:50.325350+00:00",
+      "title": "소피아 정면·좌향 걷기 재작화 게시",
+      "detail": "예약 실행 신규 36개·128프레임(애니메이션 116, 정지 12). 누적 521/2308개·924/6379프레임. 기존 검수 완료 교체 2개·2프레임. 정면 3번에서 왼쪽 발 지지와 반대 팔을 유지했고 좌향 3번은 먼 발이 축발 앞으로 이동하도록 수정했다. 리리스·관리자 보행 일부는 지지와 팔 자세를 회복했으나 프레임 팔레트가 튀어 교정 중이다. 교체 ID elena-portrait-05, elena-portrait-08."
+    },
     {
       "at": "2026-11-30T19:19:10.567749+00:00",
       "title": "캐릭터별 대화 손짓 5개 게시",
