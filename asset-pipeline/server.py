@@ -316,9 +316,15 @@ def snapshot():
             if not item['quality']['filesGenerated']: entry['missing'].append(item['direction'])
             elif item['status']!='complete': entry['pending'].append(item['direction'])
         if item['kind']=='animation' and item['status']!='complete': c['actionsPending']+=1
+    expansion_path=BASE/'expansion-art.json'
+    expansion=read(expansion_path) if expansion_path.is_file() else None
+    expansion_scope=None if expansion is None else {
+        'status':expansion['scopeStatus'], 'totalAssets':expansion['totalAssets'],
+        'registeredAssets':len(expansion['items']),
+    }
     return {'items':items,'categories':counts,'totals':{k:sum(c[k] for c in counts.values()) for k in next(iter(counts.values()))},
             'briefing':dict(active=active,revisions=revisions,remaining=[*ready,*waiting],next=next_work,
-              history=work.get('history',[]),coverage=coverage)}
+              history=work.get('history',[]),coverage=coverage,expansionScope=expansion_scope)}
 
 class Handler(BaseHTTPRequestHandler):
     def send(self,payload,kind='application/json; charset=utf-8',code=200,headers=()):

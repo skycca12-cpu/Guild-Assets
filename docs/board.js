@@ -32,7 +32,9 @@ function render(){
   const pct=totals.framesTotal ? totals.framesDone/totals.framesTotal*100 : 0;
   $('percent').textContent=pct.toFixed(2)+'%';
   $('overall').value=pct;
-  $('counts').textContent=`에셋 ${totals.done}/${totals.total} · 프레임 ${totals.framesDone}/${totals.framesTotal}`+(totals.unscoped?` · 규격 확인 ${totals.unscoped}건`:'');
+  const expansionScope=briefing.expansionScope;
+  const hasUnscopedExpansion=expansionScope && (expansionScope.status!=='confirmed' || expansionScope.totalAssets!==expansionScope.registeredAssets);
+  $('counts').textContent=`에셋 ${totals.done}/${totals.total} · 프레임 ${totals.framesDone}/${totals.framesTotal}`+(totals.unscoped?` · 규격 확인 ${totals.unscoped}건`:'')+(hasUnscopedExpansion?' · 확장 전체 수량 미확정':'');
   $('updated').textContent=state.generatedAt?'업데이트 '+updateTime(state.generatedAt):'실시간 파일 감시';
   $('categories').replaceChildren(
     button('전체',()=>{selected.category='';selected.limit=30;render();},!selected.category),

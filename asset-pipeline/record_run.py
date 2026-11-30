@@ -12,12 +12,18 @@ if not args.detail.strip():
 result=snapshot()
 totals=result["totals"]
 briefing=result["briefing"]
+expansion=briefing.get("expansionScope")
 complete = (
     totals["total"] > 0
     and totals["done"] == totals["total"]
     and totals["framesDone"] == totals["framesTotal"]
     and totals["unscoped"] == totals["failed"] == totals["revision"] == 0
     and not briefing["active"] and not briefing["remaining"]
+    and (expansion is None or (
+        expansion["status"] == "confirmed"
+        and type(expansion["totalAssets"]) is int
+        and expansion["totalAssets"] == expansion["registeredAssets"]
+    ))
 )
 if args.status == "complete" and not complete:
     parser.error("the exact project completion conditions are not met")
