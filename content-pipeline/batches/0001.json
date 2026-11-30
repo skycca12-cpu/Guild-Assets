@@ -1,0 +1,163 @@
+{
+  "schema_version": 1,
+  "status": "draft",
+  "batch_id": "0001",
+  "scenes": [
+    {
+      "id": "scene_late",
+      "location": "monster_guild",
+      "required_event": "late_for_shift",
+      "conditions_provisional": true,
+      "secret": true,
+      "cooldown_game_days": 2,
+      "lines": [
+        {
+          "id": "late_01",
+          "speaker": "monster_staff",
+          "text": "죄송합니다. 눈을 감았다 뜨니까 근무 시간이더라고요.",
+          "emotion": "지각",
+          "translation_key": "late_01",
+          "next": "late_02"
+        },
+        {
+          "id": "late_02",
+          "speaker": "manager",
+          "text": "그걸 보통 늦잠이라고 부르죠.",
+          "emotion": "neutral",
+          "translation_key": "late_02",
+          "requires_present_and_event_knowledge": true
+        }
+      ]
+    },
+    {
+      "id": "scene_arm",
+      "location": "dungeon",
+      "required_event": "arm_missing_and_adventurers_gone",
+      "conditions_provisional": true,
+      "secret": true,
+      "cooldown_game_days": 2,
+      "lines": [
+        {
+          "id": "arm_01",
+          "speaker": "skeleton",
+          "text": "잠깐, 제 팔 보신 분 계세요?",
+          "emotion": "당황",
+          "translation_key": "arm_01",
+          "next": "arm_02"
+        },
+        {
+          "id": "arm_02",
+          "speaker": "manager",
+          "text": "직접 본 사람에게 물어보세요.",
+          "emotion": "neutral",
+          "translation_key": "arm_02",
+          "requires_present_and_event_knowledge": true
+        }
+      ]
+    },
+    {
+      "id": "scene_order",
+      "location": "human_guild",
+      "required_event": "order_slip_misplaced",
+      "conditions_provisional": true,
+      "secret": false,
+      "cooldown_game_days": 2,
+      "lines": [
+        {
+          "id": "order_01",
+          "speaker": "kyle",
+          "text": "주문서는 분명 완벽하게 정리했는데…",
+          "emotion": "당황",
+          "translation_key": "order_01",
+          "next": "order_02"
+        },
+        {
+          "id": "order_02",
+          "speaker": "staff_witness",
+          "text": "카일 씨, 손에 들고 계신 건 뭔가요?",
+          "emotion": "neutral",
+          "translation_key": "order_02",
+          "requires_present_and_event_knowledge": true
+        }
+      ]
+    },
+    {
+      "id": "scene_burn",
+      "location": "human_guild",
+      "required_event": "food_burned",
+      "conditions_provisional": true,
+      "secret": false,
+      "cooldown_game_days": 2,
+      "lines": [
+        {
+          "id": "burn_01",
+          "speaker": "bram",
+          "text": "불 조절은 힘으로 해결할 수 없군.",
+          "emotion": "당황",
+          "translation_key": "burn_01",
+          "next": "burn_02"
+        },
+        {
+          "id": "burn_02",
+          "speaker": "manager",
+          "text": "다음에는 불부터 줄여 주세요.",
+          "emotion": "neutral",
+          "translation_key": "burn_02",
+          "requires_present_and_event_knowledge": true
+        }
+      ]
+    },
+    {
+      "id": "scene_seat",
+      "location": "human_guild",
+      "required_event": "seat_unavailable",
+      "conditions_provisional": true,
+      "secret": false,
+      "cooldown_game_days": 2,
+      "lines": [
+        {
+          "id": "seat_01",
+          "speaker": "adventurer",
+          "text": "오늘은 자리가 없네요.",
+          "emotion": "아쉬움",
+          "translation_key": "seat_01",
+          "next": "seat_02"
+        },
+        {
+          "id": "seat_02",
+          "speaker": "receptionist",
+          "text": "조금 기다리시겠어요?",
+          "emotion": "neutral",
+          "translation_key": "seat_02",
+          "requires_present_and_event_knowledge": true
+        }
+      ]
+    },
+    {
+      "id": "scene_rest",
+      "location": "monster_guild",
+      "required_event": "shift_finished",
+      "conditions_provisional": true,
+      "secret": true,
+      "cooldown_game_days": 2,
+      "lines": [
+        {
+          "id": "rest_01",
+          "speaker": "monster_staff",
+          "text": "오늘 근무도 무사히 끝났네요.",
+          "emotion": "안도",
+          "translation_key": "rest_01",
+          "next": "rest_02"
+        },
+        {
+          "id": "rest_02",
+          "speaker": "manager",
+          "text": "고생하셨습니다. 편히 쉬세요.",
+          "emotion": "neutral",
+          "translation_key": "rest_02",
+          "requires_present_and_event_knowledge": true
+        }
+      ]
+    }
+  ]
+}
