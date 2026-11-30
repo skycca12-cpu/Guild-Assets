@@ -1,0 +1,25 @@
+{
+  "pngs": [
+    "kyle_talk_01.png",
+    "kyle_talk_02.png",
+    "kyle_talk_03.png",
+    "kyle_talk_04.png"
+  ],
+  "durationsMs": [
+    220,
+    140,
+    330,
+    190
+  ],
+  "footAnchor": {
+    "x": 48,
+    "y": 92
+  },
+  "sheet": "kyle_talk_sheet.png",
+  "gif": "kyle_talk_loop.gif",
+  "gifLayout": "elena-review",
+  "preview": "kyle_talk_preview.png",
+  "sourceMetadata": "kyle_talk_animation.json",
+  "loop": true,
+  "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
+}

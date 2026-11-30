@@ -1,0 +1,25 @@
+{
+  "pngs": [
+    "bram_talk_01.png",
+    "bram_talk_02.png",
+    "bram_talk_03.png",
+    "bram_talk_04.png"
+  ],
+  "durationsMs": [
+    220,
+    140,
+    330,
+    190
+  ],
+  "footAnchor": {
+    "x": 48,
+    "y": 92
+  },
+  "sheet": "bram_talk_sheet.png",
+  "gif": "bram_talk_loop.gif",
+  "gifLayout": "elena-review",
+  "preview": "bram_talk_preview.png",
+  "sourceMetadata": "bram_talk_animation.json",
+  "loop": true,
+  "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
+}

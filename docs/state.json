@@ -2490,16 +2490,39 @@
         96
       ],
       "species": "human",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "sophia_talk_01.png",
+          "sophia_talk_02.png",
+          "sophia_talk_03.png",
+          "sophia_talk_04.png"
+        ],
+        "metadata": "sophia_talk_animation.json",
+        "sheet": "sophia_talk_sheet.png",
+        "gif": "sophia_talk_loop.gif",
+        "preview": "sophia_talk_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796066325991847286,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "e4578c1c76e0d22c52f7af216b03a4e7b5e4ed541cefe8e292d6d8e8d8bdcc33",
+        "visualNotes": "한쪽 어깨를 부드럽게 돌리고 스카프 근처의 손을 상대에게 펴며 고개가 호응합니다. 청록 랩 코트와 묶음머리, 고정된 발 지지와 마지막 손의 이완을 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-11-30T19:18:45.991461+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        220,
+        140,
+        330,
+        190
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "sophia-clean",
@@ -3673,16 +3696,39 @@
         96
       ],
       "species": "human",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "bram_talk_01.png",
+          "bram_talk_02.png",
+          "bram_talk_03.png",
+          "bram_talk_04.png"
+        ],
+        "metadata": "bram_talk_animation.json",
+        "sheet": "bram_talk_sheet.png",
+        "gif": "bram_talk_loop.gif",
+        "preview": "bram_talk_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796066325634618434,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "c3cdc43e2abae2ff349c4d1b5fc5c6656b767f502ca6e84b2e8929a13b72ce47",
+        "visualNotes": "상완과 전완을 자연스럽게 굽혀 손바닥을 내보이며 어깨와 흉곽이 조금 돌아옵니다. 넓은 맨어깨와 두 부츠의 지지, 스카프·가죽 조끼를 확대 및 18px GIF에서 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-11-30T19:18:45.634278+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        220,
+        140,
+        330,
+        190
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "bram-clean",
@@ -5953,16 +5999,39 @@
         96
       ],
       "species": "human",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "kyle_talk_01.png",
+          "kyle_talk_02.png",
+          "kyle_talk_03.png",
+          "kyle_talk_04.png"
+        ],
+        "metadata": "kyle_talk_animation.json",
+        "sheet": "kyle_talk_sheet.png",
+        "gif": "kyle_talk_loop.gif",
+        "preview": "kyle_talk_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796066325810446042,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "75a57c79732c2a06fb470bfc671aa460042c851d4b4b03092582b49562e058f0",
+        "visualNotes": "낮은 팔을 들어 손바닥을 열고 시선이 상대를 향합니다. 안경·커프스·금장 옷, 서 있는 두 발이 유지되며 손을 내리고 원위치로 돌아옵니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-11-30T19:18:45.810137+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        220,
+        140,
+        330,
+        190
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "kyle-clean",
@@ -6962,16 +7031,39 @@
         96
       ],
       "species": "human",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "player_talk_01.png",
+          "player_talk_02.png",
+          "player_talk_03.png",
+          "player_talk_04.png"
+        ],
+        "metadata": "player_talk_animation.json",
+        "sheet": "player_talk_sheet.png",
+        "gif": "player_talk_loop.gif",
+        "preview": "player_talk_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796066326170039833,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "3fc5b9c42b14a48892e516dee70dc7f1a586dab51f810d628a656803dddeb2a7",
+        "visualNotes": "후드가 기울고 한 장갑을 펴서 대화 손짓을 표현합니다. 반대 팔과 발이 자세를 잡고 후드 안에 얼굴이나 머리카락이 보이지 않으며 금장이 연결됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-11-30T19:18:46.169651+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        220,
+        140,
+        330,
+        190
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "player-clean",
@@ -58607,16 +58699,39 @@
       "direction": "left",
       "action": "talk",
       "species": "demon",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "lilith_talk_01.png",
+          "lilith_talk_02.png",
+          "lilith_talk_03.png",
+          "lilith_talk_04.png"
+        ],
+        "metadata": "lilith_talk_animation.json",
+        "sheet": "lilith_talk_sheet.png",
+        "gif": "lilith_talk_loop.gif",
+        "preview": "lilith_talk_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796066326348359769,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "c01f7f0569d3df47c8d4d5602b68b60d6d8532d5362ed1e134f00214515742c8",
+        "visualNotes": "상대를 향해 고개를 조금 들고 팔꿈치를 굽혔다 손바닥을 엽니다. 어깨가 돌아오면서 날개와 띠가 작게 따라오고 양발이 기준을 유지합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-11-30T19:18:46.347962+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        220,
+        140,
+        330,
+        190
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "lilith-clean",
@@ -61858,14 +61973,14 @@
       "revision": 0
     },
     "공통 생활 애니메이션": {
-      "done": 80,
+      "done": 85,
       "total": 216,
-      "framesDone": 386,
+      "framesDone": 406,
       "framesTotal": 1044,
       "unscoped": 0,
-      "generated": 80,
-      "filePassed": 80,
-      "visualPassed": 80,
+      "generated": 85,
+      "filePassed": 85,
+      "visualPassed": 85,
       "failed": 0,
       "revision": 0
     },
@@ -62051,14 +62166,14 @@
     }
   },
   "totals": {
-    "done": 514,
+    "done": 519,
     "total": 2308,
-    "framesDone": 892,
+    "framesDone": 912,
     "framesTotal": 6379,
     "unscoped": 0,
-    "generated": 514,
-    "filePassed": 514,
-    "visualPassed": 514,
+    "generated": 519,
+    "filePassed": 519,
+    "visualPassed": 519,
     "failed": 0,
     "revision": 0
   },
@@ -62086,7 +62201,6 @@
       "sophia-wake",
       "sophia-carry",
       "sophia-deliver",
-      "sophia-talk",
       "sophia-clean",
       "bram-portrait-06",
       "bram-portrait-07",
@@ -62101,7 +62215,6 @@
       "bram-wake",
       "bram-carry",
       "bram-deliver",
-      "bram-talk",
       "bram-clean",
       "belpina-portrait-06",
       "belpina-portrait-07",
@@ -62132,7 +62245,6 @@
       "kyle-wake",
       "kyle-carry",
       "kyle-deliver",
-      "kyle-talk",
       "kyle-clean",
       "player-walk-down",
       "player-walk-left",
@@ -62154,7 +62266,6 @@
       "player-wake",
       "player-carry",
       "player-deliver",
-      "player-talk",
       "player-clean",
       "secretary-01-portrait-01",
       "secretary-01-portrait-02",
@@ -63815,7 +63926,6 @@
       "lilith-wake",
       "lilith-carry",
       "lilith-deliver",
-      "lilith-talk",
       "lilith-clean",
       "ethan-sit",
       "ethan-seated",
@@ -63862,14 +63972,19 @@
       "ethan-run-right"
     ],
     "next": [
+      "sophia-walk-down",
+      "sophia-walk-left",
       "lilith-walk-down",
-      "bram-talk",
-      "sophia-talk",
-      "player-talk",
-      "kyle-talk",
-      "sophia-walk-left"
+      "player-walk-down",
+      "player-walk-right",
+      "sophia-walk-up"
     ],
     "history": [
+      {
+        "at": "2026-11-30T19:19:10.567749+00:00",
+        "title": "캐릭터별 대화 손짓 5개 게시",
+        "detail": "예약 실행 신규 34개·116프레임(애니메이션 104, 정지 12). 누적 519/2308개·912/6379프레임. 기존 검수 완료 교체 2개·2프레임. 브람·카일·소피아·후드 관리자·리리스의 대화 준비·손바닥 펼침·복귀를 각각 제작했다. 움직임을 읽는 데 도구나 말풍선이 필요 없고 각자의 옷·체형으로 구분된다. 앞서 완료한 에단을 포함한 대화 행동은 24프레임이다. 교체 ID elena-portrait-05, elena-portrait-08."
+      },
       {
         "at": "2026-11-30T19:16:54.472757+00:00",
         "title": "리리스 좌향·에단 대화와 확장 소품 4개",
@@ -64268,7 +64383,7 @@
             "pending": []
           }
         },
-        "actionsPending": 27
+        "actionsPending": 26
       },
       "bram": {
         "directions": {
@@ -64298,7 +64413,7 @@
             "pending": []
           }
         },
-        "actionsPending": 16
+        "actionsPending": 15
       },
       "belpina": {
         "directions": {
@@ -64358,7 +64473,7 @@
             "pending": []
           }
         },
-        "actionsPending": 16
+        "actionsPending": 15
       },
       "player": {
         "directions": {
@@ -64389,7 +64504,7 @@
             "pending": []
           }
         },
-        "actionsPending": 39
+        "actionsPending": 38
       },
       "secretary-01": {
         "directions": {},
@@ -65533,9 +65648,7 @@
             "pending": []
           },
           "talk": {
-            "missing": [
-              "left"
-            ],
+            "missing": [],
             "pending": []
           },
           "clean": {
@@ -65558,7 +65671,7 @@
             "pending": []
           }
         },
-        "actionsPending": 17
+        "actionsPending": 16
       },
       "ethan": {
         "directions": {
@@ -65667,6 +65780,31 @@
       "registeredAssets": 24
     },
     "statusHistory": [
+      {
+        "at": "2026-11-30T19:19:50.759089+00:00",
+        "title": "소피아 대화 및 손짓 · 대기 → 완료",
+        "detail": "한쪽 어깨를 부드럽게 돌리고 스카프 근처의 손을 상대에게 펴며 고개가 호응합니다. 청록 랩 코트와 묶음머리, 고정된 발 지지와 마지막 손의 이완을 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-11-30T19:19:50.759089+00:00",
+        "title": "브람 대화 및 손짓 · 대기 → 완료",
+        "detail": "상완과 전완을 자연스럽게 굽혀 손바닥을 내보이며 어깨와 흉곽이 조금 돌아옵니다. 넓은 맨어깨와 두 부츠의 지지, 스카프·가죽 조끼를 확대 및 18px GIF에서 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-11-30T19:19:50.759089+00:00",
+        "title": "카일 대화 및 손짓 · 대기 → 완료",
+        "detail": "낮은 팔을 들어 손바닥을 열고 시선이 상대를 향합니다. 안경·커프스·금장 옷, 서 있는 두 발이 유지되며 손을 내리고 원위치로 돌아옵니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-11-30T19:19:50.759089+00:00",
+        "title": "주인공 대화 및 손짓 · 대기 → 완료",
+        "detail": "후드가 기울고 한 장갑을 펴서 대화 손짓을 표현합니다. 반대 팔과 발이 자세를 잡고 후드 안에 얼굴이나 머리카락이 보이지 않으며 금장이 연결됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-11-30T19:19:50.759089+00:00",
+        "title": "리리스 대화 및 손짓 · 대기 → 완료",
+        "detail": "상대를 향해 고개를 조금 들고 팔꿈치를 굽혔다 손바닥을 엽니다. 어깨가 돌아오면서 날개와 띠가 작게 따라오고 양발이 기준을 유지합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
       {
         "at": "2026-11-30T19:17:33.912342+00:00",
         "title": "리리스 좌측 걷기 · 대기 → 완료",
@@ -65791,40 +65929,15 @@
         "at": "2026-11-30T19:12:05.588578+00:00",
         "title": "고민 · 대기 → 완료",
         "detail": "사용자 확정 피드백. #6 신규 그림체 및 허리까지 상반신 구도 유지. 대사 감정에 따라 눈/입만 교체하지 않고 자세, 고개, 어깨, 팔, 손, 시선까지 자연스럽게 변화. 훈계 예시: 양손 허리, 상체 약간 앞으로, 뾰루퉁한 표정으로 주인공에게 잔소리. 첨부 참고 자세는 대화에 있으며 이 이슈에는 이미지 미첨부.\n캐릭터별 성격에 맞는 표현: 불만 팔짱/고개 돌림, 당황 얼굴 가까이 손/시선 회피, 기쁨 손 모음, 자신감 가슴 펴기, 걱정 어깨 내림 등은 예시이며 획일적 포즈 금지. 기존 감정 ID와 대사 emotion 필드 우선 재사용, 필요한 pose/intent 매핑은 AI Studio와 호환 검토 후 추가. 대사 전환 시 해당 초상화 자연스럽게 교체, 누락 시 기본 초상화 fallback, 얼굴/체형/의상/그림체/앵커 일관성 유지. 모든 문장별 신규 이미지나 복잡한 실시간 애니메이션 필수 아님. 감정별 재사용 가능한 원화 우선, 기존 제작 중단 금지, #6과 함께 신규 생산 기준 적용 및 기존 일괄 검수. AI Studio는 실제 대화 UI에서 감정 전환/크롭/깜빡임 검수, 대사 담당은 상황에 맞는 감정 지정. 현재 구현 미검증."
-      },
-      {
-        "at": "2026-11-30T19:12:05.588578+00:00",
-        "title": "마르타 정면 걷기 · 대기 → 완료",
-        "detail": "4번에서 오른쪽 부츠 뒤꿈치가 닿고 왼쪽 주먹이 앞으로 옵니다. 옆 털과 퍼프 소매 폭을 되살려 3→4→5에서 머리와 상체가 갑자기 줄지 않으며 접지가 자연스럽게 이어집니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-11-30T19:12:05.588578+00:00",
-        "title": "마르타 후면 걷기 · 대기 → 완료",
-        "detail": "처음 세 프레임에서 왼발, 두 번째 세 프레임에서 오른발로 체중을 이동합니다. 반대편 소매가 앞뒤로 엇갈리고 꼬리가 그 움직임을 조금 늦게 따라옵니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-11-30T19:08:59.736721+00:00",
-        "title": "고민 · 대기 → 완료",
-        "detail": "사용자 확정 피드백. #6 신규 그림체 및 허리까지 상반신 구도 유지. 대사 감정에 따라 눈/입만 교체하지 않고 자세, 고개, 어깨, 팔, 손, 시선까지 자연스럽게 변화. 훈계 예시: 양손 허리, 상체 약간 앞으로, 뾰루퉁한 표정으로 주인공에게 잔소리. 첨부 참고 자세는 대화에 있으며 이 이슈에는 이미지 미첨부.\n캐릭터별 성격에 맞는 표현: 불만 팔짱/고개 돌림, 당황 얼굴 가까이 손/시선 회피, 기쁨 손 모음, 자신감 가슴 펴기, 걱정 어깨 내림 등은 예시이며 획일적 포즈 금지. 기존 감정 ID와 대사 emotion 필드 우선 재사용, 필요한 pose/intent 매핑은 AI Studio와 호환 검토 후 추가. 대사 전환 시 해당 초상화 자연스럽게 교체, 누락 시 기본 초상화 fallback, 얼굴/체형/의상/그림체/앵커 일관성 유지. 모든 문장별 신규 이미지나 복잡한 실시간 애니메이션 필수 아님. 감정별 재사용 가능한 원화 우선, 기존 제작 중단 금지, #6과 함께 신규 생산 기준 적용 및 기존 일괄 검수. AI Studio는 실제 대화 UI에서 감정 전환/크롭/깜빡임 검수, 대사 담당은 상황에 맞는 감정 지정. 현재 구현 미검증."
-      },
-      {
-        "at": "2026-11-30T19:08:59.736721+00:00",
-        "title": "분노 · 대기 → 완료",
-        "detail": "사용자 확정 피드백. #6 신규 그림체 및 허리까지 상반신 구도 유지. 대사 감정에 따라 눈/입만 교체하지 않고 자세, 고개, 어깨, 팔, 손, 시선까지 자연스럽게 변화. 훈계 예시: 양손 허리, 상체 약간 앞으로, 뾰루퉁한 표정으로 주인공에게 잔소리. 첨부 참고 자세는 대화에 있으며 이 이슈에는 이미지 미첨부.\n캐릭터별 성격에 맞는 표현: 불만 팔짱/고개 돌림, 당황 얼굴 가까이 손/시선 회피, 기쁨 손 모음, 자신감 가슴 펴기, 걱정 어깨 내림 등은 예시이며 획일적 포즈 금지. 기존 감정 ID와 대사 emotion 필드 우선 재사용, 필요한 pose/intent 매핑은 AI Studio와 호환 검토 후 추가. 대사 전환 시 해당 초상화 자연스럽게 교체, 누락 시 기본 초상화 fallback, 얼굴/체형/의상/그림체/앵커 일관성 유지. 모든 문장별 신규 이미지나 복잡한 실시간 애니메이션 필수 아님. 감정별 재사용 가능한 원화 우선, 기존 제작 중단 금지, #6과 함께 신규 생산 기준 적용 및 기존 일괄 검수. AI Studio는 실제 대화 UI에서 감정 전환/크롭/깜빡임 검수, 대사 담당은 상황에 맞는 감정 지정. 현재 구현 미검증."
-      },
-      {
-        "at": "2026-11-30T15:31:23.292573+00:00",
-        "title": "소피아 정면 정지 · 대기 → 완료",
-        "detail": "새로 설계한 인간 접수원. 둥근 머리 매듭과 청록 여밈, 밝은 목 스카프·황동과 리본, 두 발 지지를 96px와 18px에서 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
       }
     ],
     "schedulerRun": {
-      "at": "2026-11-30T19:17:09.685572+00:00",
+      "at": "2026-11-30T19:19:25.887344+00:00",
       "status": "produced",
-      "detail": "예약 실행 신규 29개·96프레임(애니메이션 84, 정지 12). 누적 514/2308개·892/6379프레임. 기존 검수 완료 교체 2개·2프레임. 리리스 좌향 6번을 다시 그려 근거리 무릎이 축발 앞으로 통과하는 것을 확인했다. 에단 대화 손짓과 확장용 담금질 물통·아령 선반·모래시계·빈 갑옷 걸이를 게시했다. 4점만 개별 규격으로 추가했으며 확장 전체 수량과 실제 게임 배치는 미확정이다. 교체 ID elena-portrait-05, elena-portrait-08. 신규 ID 및 검수 프레임 animation sophia-idle-down 4, sophia-idle-left 4, sophia-idle-up 4, sophia-idle-right 4, bram-walk-right 6, kyle-walk-left 6, kyle-walk-right 6, player-idle-down 4, player-idle-left 4, player-idle-up 4, player-idle-right 4, marta-walk-down 6, marta-walk-left 6, marta-walk-up 6, lilith-walk-left 6, lilith-walk-right 6, ethan-talk 4 / portrait sophia-portrait-01 1, sophia-portrait-02 1, sophia-portrait-03 1, belpina-portrait-05 1, kyle-portrait-06 1, player-portrait-01 1, player-portrait-03 1, player-portrait-05 1 / sprite exp-dwarf-quench-trough 1, exp-leisure-weight-rack 1, exp-leisure-game-timer 1, exp-ancient-knight-armour-stand 1.",
-      "verifiedAssets": 514,
-      "verifiedFrames": 892
+      "detail": "예약 실행 신규 34개·116프레임(애니메이션 104, 정지 12). 누적 519/2308개·912/6379프레임. 기존 검수 완료 교체 2개·2프레임. 브람·카일·소피아·후드 관리자·리리스의 대화 준비·손바닥 펼침·복귀를 각각 제작했다. 움직임을 읽는 데 도구나 말풍선이 필요 없고 각자의 옷·체형으로 구분된다. 앞서 완료한 에단을 포함한 대화 행동은 24프레임이다. 교체 ID elena-portrait-05, elena-portrait-08. 신규 ID 및 검수 프레임 animation sophia-idle-down 4, sophia-idle-left 4, sophia-idle-up 4, sophia-idle-right 4, sophia-talk 4, bram-walk-right 6, bram-talk 4, kyle-walk-left 6, kyle-walk-right 6, kyle-talk 4, player-idle-down 4, player-idle-left 4, player-idle-up 4, player-idle-right 4, player-talk 4, marta-walk-down 6, marta-walk-left 6, marta-walk-up 6, lilith-walk-left 6, lilith-walk-right 6, lilith-talk 4, ethan-talk 4 / portrait sophia-portrait-01 1, sophia-portrait-02 1, sophia-portrait-03 1, belpina-portrait-05 1, kyle-portrait-06 1, player-portrait-01 1, player-portrait-03 1, player-portrait-05 1 / sprite exp-dwarf-quench-trough 1, exp-leisure-weight-rack 1, exp-leisure-game-timer 1, exp-ancient-knight-armour-stand 1.",
+      "verifiedAssets": 519,
+      "verifiedFrames": 912
     }
   },
-  "generatedAt": "2026-11-30T19:17:33.912342+00:00"
+  "generatedAt": "2026-11-30T19:19:50.759089+00:00"
 }

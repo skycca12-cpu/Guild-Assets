@@ -1,14 +1,17 @@
 {
   "next": [
-    "lilith-walk-down",
-    "bram-talk",
-    "sophia-talk",
-    "player-talk",
-    "kyle-talk",
+    "sophia-walk-down",
     "sophia-walk-left",
-    "player-walk-down"
+    "lilith-walk-down",
+    "player-walk-down",
+    "player-walk-right"
   ],
   "history": [
+    {
+      "at": "2026-11-30T19:19:10.567749+00:00",
+      "title": "캐릭터별 대화 손짓 5개 게시",
+      "detail": "예약 실행 신규 34개·116프레임(애니메이션 104, 정지 12). 누적 519/2308개·912/6379프레임. 기존 검수 완료 교체 2개·2프레임. 브람·카일·소피아·후드 관리자·리리스의 대화 준비·손바닥 펼침·복귀를 각각 제작했다. 움직임을 읽는 데 도구나 말풍선이 필요 없고 각자의 옷·체형으로 구분된다. 앞서 완료한 에단을 포함한 대화 행동은 24프레임이다. 교체 ID elena-portrait-05, elena-portrait-08."
+    },
     {
       "at": "2026-11-30T19:16:54.472757+00:00",
       "title": "리리스 좌향·에단 대화와 확장 소품 4개",
