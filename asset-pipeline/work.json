@@ -1,10 +1,16 @@
 {
   "next": [
-    "lilith-idle-down",
     "lilith-walk-down",
-    "lilith-walk-up"
+    "lilith-walk-up",
+    "lilith-walk-left",
+    "lilith-walk-right"
   ],
   "history": [
+    {
+      "at": "2026-11-30T23:00:35.859459+00:00",
+      "title": "리리스 허벅지 밴드·표정 적용 및 대화 카드 검수",
+      "detail": "수동 실행 신규 6개·12프레임(애니메이션 8, 정지 4). 누적 553/2314개·1031/6391프레임. 기존 검수 완료 교체 18개·30프레임. 리리스의 정지 4방향과 기본 대기 4방향, 손짓 대기를 점검했습니다. 밴드가 가려지는 좌측은 원본을 유지했고 나머지는 PNG와 GIF를 재검수했습니다. 표정 4종을 새 의상과 동일한 외형으로 맞췄습니다. 걷기 초안은 양발 교대가 자연스럽게 이어지는지 정면 4~6번과 후면 1~2·6번부터 확인이 필요합니다. 교체 ID elena-static-down, elena-static-left, elena-static-up, elena-static-right, elena-portrait-01, lilith-portrait-neutral, lilith-portrait-gentle-smile, lilith-portrait-broad-laugh, lilith-portrait-angry, lilith-portrait-thoughtful, lilith-static-down, lilith-idle-down, lilith-static-left, lilith-idle-left, lilith-static-up, lilith-idle-up, lilith-static-right, lilith-idle-right. 신규 ID 및 검수 프레임 animation exp-lilith-idle-beckon 4, exp-lilith-rescue-smoke 4 / sprite exp-lilith-feather-duster 1, exp-guild-dust-overlay 1 / portrait-background elena-dialogue-background 1, lilith-dialogue-background 1."
+    },
     {
       "at": "2026-11-30T22:57:29.280428+00:00",
       "title": "엘레나 머리 대조와 대화 카드 배경 2종",

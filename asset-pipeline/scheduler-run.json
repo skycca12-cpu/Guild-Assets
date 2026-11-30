@@ -1,7 +1,7 @@
 {
-  "at": "2026-11-30T19:25:24.646514+00:00",
+  "at": "2026-11-30T23:00:55.686742+00:00",
   "status": "produced",
-  "detail": "예약 실행 신규 42개·160프레임(애니메이션 148, 정지 12). 누적 527/2308개·956/6379프레임. 기존 검수 완료 교체 2개·2프레임. 신규 대기 8동작·32프레임, 걷기 14동작·84프레임, 대화 8동작·32프레임, 초상화 8점·8프레임, 확장 소품 4점·4프레임을 검수했다. 엘레나 고민·슬픔의 기존 경로와 ID를 유지하여 교체하고 #6·#7 적용 기록에 연결했다. 관리자 좌향·후면·우향 걷기는 수정 필요로 기록했다. 실제 게임 UI 표시·가구 배치와 확장 전체 수량은 미검증 또는 미확정이다. 교체 ID elena-portrait-05, elena-portrait-08. 신규 ID 및 검수 프레임 animation sophia-idle-down 4, sophia-walk-down 6, sophia-idle-left 4, sophia-walk-left 6, sophia-idle-up 4, sophia-walk-up 6, sophia-idle-right 4, sophia-walk-right 6, sophia-talk 4, bram-walk-right 6, bram-talk 4, belpina-talk 4, kyle-walk-left 6, kyle-walk-right 6, kyle-talk 4, player-idle-down 4, player-walk-down 6, player-idle-left 4, player-idle-up 4, player-idle-right 4, player-talk 4, marta-walk-down 6, marta-walk-left 6, marta-walk-up 6, marta-talk 4, lilith-walk-down 6, lilith-walk-left 6, lilith-walk-right 6, lilith-talk 4, ethan-talk 4 / portrait sophia-portrait-01 1, sophia-portrait-02 1, sophia-portrait-03 1, belpina-portrait-05 1, kyle-portrait-06 1, player-portrait-01 1, player-portrait-03 1, player-portrait-05 1 / sprite exp-dwarf-quench-trough 1, exp-leisure-weight-rack 1, exp-leisure-game-timer 1, exp-ancient-knight-armour-stand 1.",
-  "verifiedAssets": 527,
-  "verifiedFrames": 956
+  "detail": "예약 요청에서 수동으로 재개한 제작 배치. 새로 게시하는 6개·12프레임: exp-lilith-idle-beckon 4, exp-lilith-rescue-smoke 4, exp-lilith-feather-duster 1, exp-guild-dust-overlay 1, elena-dialogue-background 1, lilith-dialogue-background 1. 신규 집계는 기존 검수의 교체 및 미게시 걷기 초안을 제외했습니다.",
+  "verifiedAssets": 553,
+  "verifiedFrames": 1031
 }

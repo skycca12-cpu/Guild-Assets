@@ -45842,7 +45842,7 @@
       "character": "lilith",
       "expression": "gentle-smile",
       "species": "demon",
-      "status": "revision",
+      "status": "complete",
       "files": {
         "pngs": [
           "lilith-portrait-gentle-smile.png"
@@ -45850,19 +45850,19 @@
         "metadata": "asset.json"
       },
       "errors": [],
-      "updated": 1796030136670090990,
+      "updated": 1796079600796696330,
       "quality": {
         "filesGenerated": true,
         "fileCheck": "passed",
         "visualCheck": "passed",
-        "signature": "2bd7274b5f89a5bcf188c11cd1f1f7bad24da9be3b78c8c5c32543a4f4b82b70",
-        "visualNotes": "낮은 눈꺼풀과 작은 미소, 고개 기울기를 기본·장난스러운 포즈와 대조했습니다. 호박색 눈, 검은 각진 뿔과 날개, 포도주색 띠·자수 조끼를 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
-        "visualCheckedAt": "2026-11-30T09:15:36.669698+00:00"
+        "signature": "0167320d5b068a4d3152ebe45349cf6da4cb82cd8ff974e60aeb9dfa644d7ffc",
+        "visualNotes": "다문 입으로 가볍게 미소 짓고 몸 앞에 손을 편히 둡니다. 기본형에서 은빛 웨이브와 검은 뿔, 보라 장신구와 자수 상의를 맞췄습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-11-30T22:59:48.162282+00:00"
       },
       "verifiedFrames": 1,
       "notes": "512×512 대화·비서 공용. 실제 게임 UI 연동은 미검증입니다.",
       "review": {
-        "pending": true,
+        "pending": false,
         "note": "사용자 확정: #2의 날개 관련 지침을 대체한다. 리리스는 날개 없는 성인 악마 여성. 은발 장발, 연보라 피부, 보라 눈, 검은 뿔에 보라 포인트, 뾰족한 악마 꼬리, 검정/흰색/보라 고딕 중세 의상. 도도하고 당당하며 짓궂은 성격. 벨피나와 차별화. 신규 그림체 유지, 허리까지 상반신 및 감정별 몸짓(#6,#7). 정면/측면/후면 도트 및 관련 애니메이션에서 날개 제거, 기존 공통 규격 유지. 예시 이미지가 대화에서 생성되었으나 이 이슈에는 첨부되지 않았으므로 문서 기준으로 진행. 예시의 역할 문구는 확정 기획 아님. 다음 제작 묶음에서 우선 반영하고 실제 PNG/GIF 검수 및 커밋. 다른 캐릭터 재제작 금지.",
         "at": "2026-11-30T19:58:24Z",
         "source": "github",
@@ -45990,7 +45990,7 @@
       "character": "lilith",
       "expression": "angry",
       "species": "demon",
-      "status": "revision",
+      "status": "complete",
       "files": {
         "pngs": [
           "lilith-portrait-angry.png"
@@ -45998,19 +45998,19 @@
         "metadata": "asset.json"
       },
       "errors": [],
-      "updated": 1796052297849527440,
+      "updated": 1796079603556742441,
       "quality": {
         "filesGenerated": true,
         "fileCheck": "passed",
         "visualCheck": "passed",
-        "signature": "d56d823cd07424513a9e131a827bdea7a6426bc41477d5b8d07f5646002ad6da",
-        "visualNotes": "상대에게 펴진 아래 방향 손바닥과 허리의 반대 손, 굽은 눈썹과 단단한 시선을 확인했습니다. 같은 얼굴과 의상으로 단호한 감정이 읽힙니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
-        "visualCheckedAt": "2026-11-30T15:24:48.343424+00:00"
+        "signature": "009843d5e94375e9aa6802261242d950bb820353a9448229c4054a322d4ed1f8",
+        "visualNotes": "내린 눈썹과 바깥으로 향한 장갑 낀 손이 분노를 드러냅니다. 기본형과 곡선 뿔, 은색 모발, 보라 눈과 의상을 맞췄습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-11-30T22:59:48.813070+00:00"
       },
       "verifiedFrames": 1,
-      "notes": "허리까지 보이는 512px 투명 재작화 초상화. 실제 게임 대화창 크롭·교체는 미검증입니다.",
+      "notes": "512×512 대화·비서 공용. 실제 게임 UI 연동은 미검증입니다.",
       "review": {
-        "pending": true,
+        "pending": false,
         "note": "사용자 확정: #2의 날개 관련 지침을 대체한다. 리리스는 날개 없는 성인 악마 여성. 은발 장발, 연보라 피부, 보라 눈, 검은 뿔에 보라 포인트, 뾰족한 악마 꼬리, 검정/흰색/보라 고딕 중세 의상. 도도하고 당당하며 짓궂은 성격. 벨피나와 차별화. 신규 그림체 유지, 허리까지 상반신 및 감정별 몸짓(#6,#7). 정면/측면/후면 도트 및 관련 애니메이션에서 날개 제거, 기존 공통 규격 유지. 예시 이미지가 대화에서 생성되었으나 이 이슈에는 첨부되지 않았으므로 문서 기준으로 진행. 예시의 역할 문구는 확정 기획 아님. 다음 제작 묶음에서 우선 반영하고 실제 PNG/GIF 검수 및 커밋. 다른 캐릭터 재제작 금지.",
         "at": "2026-11-30T19:58:24Z",
         "source": "github",
@@ -46147,7 +46147,7 @@
       "character": "lilith",
       "expression": "thoughtful",
       "species": "demon",
-      "status": "revision",
+      "status": "complete",
       "files": {
         "pngs": [
           "lilith-portrait-thoughtful.png"
@@ -46155,19 +46155,19 @@
         "metadata": "asset.json"
       },
       "errors": [],
-      "updated": 1796052296133977651,
+      "updated": 1796079606934588614,
       "quality": {
         "filesGenerated": true,
         "fileCheck": "passed",
         "visualCheck": "passed",
-        "signature": "6388a9b4a3c4f12e2f83e032353c153253168228883b9a76d5c851c5b0f01fbc",
-        "visualNotes": "옆으로 빠진 시선과 고개, 반대 팔의 소매 끝을 짚는 손으로 고민을 표현합니다. 불만 때의 교차 팔과 구별되며 뿔과 날개, 옷을 유지합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
-        "visualCheckedAt": "2026-11-30T15:24:47.821520+00:00"
+        "signature": "66c5710ced24e818db04c34107df8058e75e749965426f920d8d4a035a59967d",
+        "visualNotes": "아래로 향한 시선과 관자놀이 쪽 손짓으로 고민을 표현했습니다. 기본형의 얼굴 윤곽, 뿔, 웨이브, 장식과 의상을 맞췄습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-11-30T22:59:49.328782+00:00"
       },
       "verifiedFrames": 1,
       "notes": "512×512 대화·비서 공용. 실제 게임 UI 연동은 미검증입니다.",
       "review": {
-        "pending": true,
+        "pending": false,
         "note": "사용자 확정: #2의 날개 관련 지침을 대체한다. 리리스는 날개 없는 성인 악마 여성. 은발 장발, 연보라 피부, 보라 눈, 검은 뿔에 보라 포인트, 뾰족한 악마 꼬리, 검정/흰색/보라 고딕 중세 의상. 도도하고 당당하며 짓궂은 성격. 벨피나와 차별화. 신규 그림체 유지, 허리까지 상반신 및 감정별 몸짓(#6,#7). 정면/측면/후면 도트 및 관련 애니메이션에서 날개 제거, 기존 공통 규격 유지. 예시 이미지가 대화에서 생성되었으나 이 이슈에는 첨부되지 않았으므로 문서 기준으로 진행. 예시의 역할 문구는 확정 기획 아님. 다음 제작 묶음에서 우선 반영하고 실제 PNG/GIF 검수 및 커밋. 다른 캐릭터 재제작 금지.",
         "at": "2026-11-30T19:58:24Z",
         "source": "github",
@@ -58756,14 +58756,14 @@
         "metadata": "asset.json"
       },
       "errors": [],
-      "updated": 1796078548003831430,
+      "updated": 1796079591942978676,
       "quality": {
         "filesGenerated": true,
         "fileCheck": "passed",
         "visualCheck": "passed",
-        "signature": "ea1e3842b5078a5642672202da28d2f317efeb01f9d743b72e86704d8bf4a739",
-        "visualNotes": "은발, 보라 끝의 검은 뿔과 경쾌하게 휘어진 뾰족 꼬리를 확인했습니다. 날개가 없으며 옅은 라벤더색 스타킹은 짧은 검은 치마 및 부츠와 18px에서 구분됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
-        "visualCheckedAt": "2026-11-30T22:42:22.153577+00:00"
+        "signature": "62b85a783ed63fbf4f6c067102ed0433b1d4092b151ceadae5d1a8409def1f85",
+        "visualNotes": "정면에서 화면 왼쪽인 오른쪽 허벅지에 한 줄 밴드와 작은 보랏빛 포인트가 보입니다. 기존 실루엣과 옅은 스타킹을 유지했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-11-30T22:59:46.570799+00:00"
       },
       "verifiedFrames": 1,
       "notes": "96×96 원본, 발 기준 (48,92), 18px 표시에서 기존 캐릭터 기준과 비교했습니다. 실제 게임 렌더링은 미검증입니다.",
@@ -58804,16 +58804,16 @@
         "preview": "lilith_idle_down_preview.png"
       },
       "errors": [],
-      "updated": 1796078827051712679,
+      "updated": 1796079596809440646,
       "quality": {
         "filesGenerated": true,
         "fileCheck": "passed",
         "visualCheck": "passed",
         "motionRuleset": "motion-v1",
         "motionFindings": [],
-        "signature": "bab4b91dcc87d09b2a76b7a3b93cb20ce6e1a84c9d1e1b9bb13c9cf2eec81e74",
-        "visualNotes": "두 부츠가 지면에 고정된 채 머리와 흉곽이 작게 움직이고 3번에서 짧게 눈을 감습니다. 날개 없이 은발과 뾰족한 꼬리, 옅은 라벤더색 스타킹, 짧은 치마를 18px와 확대 반복에서 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
-        "visualCheckedAt": "2026-11-30T22:47:05.499771+00:00"
+        "signature": "06c394572110651d58aba4089fddca9ddbf8947dde52baac5dcf789d1c0040f5",
+        "visualNotes": "정면 호흡과 눈 깜박임에서 밴드가 오른쪽 다리에 붙어 있고, 밝은 스타킹과 발 실루엣을 유지합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-11-30T22:59:47.031369+00:00"
       },
       "verifiedFrames": 4,
       "timing": [
@@ -59072,14 +59072,14 @@
         "metadata": "asset.json"
       },
       "errors": [],
-      "updated": 1796078552296059821,
+      "updated": 1796079594089765758,
       "quality": {
         "filesGenerated": true,
         "fileCheck": "passed",
         "visualCheck": "passed",
-        "signature": "93788705fae773b407ff19c8e6eecf49276e8051f280aca31ef46d3132ef5e82",
-        "visualNotes": "후면의 은발 웨이브와 코르셋·치마, 이어지는 꼬리가 읽힙니다. 피부색에 가까운 스타킹과 검은 부츠도 구분됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
-        "visualCheckedAt": "2026-11-30T22:42:22.346922+00:00"
+        "signature": "ab1366913582513ec99697655ff51ebf994549e1d1ecc6b86a234f047f1e7799",
+        "visualNotes": "후면에서 같은 오른쪽 허벅지인 화면 오른쪽에만 띠를 보이게 했습니다. 발 위치와 옅은 스타킹을 유지했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-11-30T22:59:46.747669+00:00"
       },
       "verifiedFrames": 1,
       "notes": "96×96 원본, 발 기준 (48,92), 18px 표시에서 기존 캐릭터 기준과 비교했습니다. 실제 게임 렌더링은 미검증입니다.",
@@ -59120,16 +59120,16 @@
         "preview": "lilith_idle_up_preview.png"
       },
       "errors": [],
-      "updated": 1796078827940261597,
+      "updated": 1796079597324703031,
       "quality": {
         "filesGenerated": true,
         "fileCheck": "passed",
         "visualCheck": "passed",
         "motionRuleset": "motion-v1",
         "motionFindings": [],
-        "signature": "07783245d625a549e0512c654b71e14baf88eb8815b7b7d98b6782903eb3e6f0",
-        "visualNotes": "후면에서 얼굴이 보이지 않고 숨을 들이쉴 때 은발과 꼬리 끝이 조금 움직입니다. 배면의 치마와 양쪽 부츠, 이어지는 발 지지 및 반복을 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
-        "visualCheckedAt": "2026-11-30T22:47:05.678134+00:00"
+        "signature": "1fb89d908ae14bd2fd8b4641e61e48769ee28734658e459b3a57beda6c82d81f",
+        "visualNotes": "후면 호흡 중 머리카락과 옷 움직임을 그대로 유지하며 밴드가 화면 오른쪽의 같은 다리에 머무릅니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-11-30T22:59:47.214579+00:00"
       },
       "verifiedFrames": 4,
       "timing": [
@@ -59230,14 +59230,14 @@
         "metadata": "asset.json"
       },
       "errors": [],
-      "updated": 1796078553993047582,
+      "updated": 1796079596309399238,
       "quality": {
         "filesGenerated": true,
         "fileCheck": "passed",
         "visualCheck": "passed",
-        "signature": "768357702aa8901ad885946a1b9136c2a09609bf7f2184d01003b996c477eb48",
-        "visualNotes": "오른쪽 얼굴, 뿔, 치마와 스타킹, 뒤에서 이어지는 뾰족 꼬리를 확인했습니다. 확대와 18px에서 4방향 체형이 일치합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
-        "visualCheckedAt": "2026-11-30T22:42:22.432802+00:00"
+        "signature": "aa53056a09702e083a617f8322aa77472bb010b39c8a0940ca1842c37f24fe52",
+        "visualNotes": "오른쪽을 바라보는 자세에서 가까운 오른쪽 허벅지에만 밴드가 보입니다. 왼쪽을 바라볼 때는 먼쪽 다리에 가려집니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-11-30T22:59:46.834809+00:00"
       },
       "verifiedFrames": 1,
       "notes": "96×96 원본, 발 기준 (48,92), 18px 표시에서 기존 캐릭터 기준과 비교했습니다. 실제 게임 렌더링은 미검증입니다.",
@@ -59278,16 +59278,16 @@
         "preview": "lilith_idle_right_preview.png"
       },
       "errors": [],
-      "updated": 1796078828432286500,
+      "updated": 1796079597871945673,
       "quality": {
         "filesGenerated": true,
         "fileCheck": "passed",
         "visualCheck": "passed",
         "motionRuleset": "motion-v1",
         "motionFindings": [],
-        "signature": "837b8021a606b7042f84b7c72372a7d553528e5f471dc7856007ce08f013e4e9",
-        "visualNotes": "오른쪽으로 향한 얼굴과 부츠의 지지를 유지하며 3번에서 눈을 감고 머리 외곽이 미세하게 올라갔다 돌아옵니다. 옅은 스타킹과 꼬리, 18px 반복을 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
-        "visualCheckedAt": "2026-11-30T22:47:05.922423+00:00"
+        "signature": "f34af9be86f2fb6015b541ca59618bf408fc647dfb4e73cdabb8f03324f92540",
+        "visualNotes": "측면 호흡과 깜박임에서 가까운 오른쪽 허벅지에 밴드가 머물며 발과 치마 외곽이 유지됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-11-30T22:59:47.458732+00:00"
       },
       "verifiedFrames": 4,
       "timing": [
@@ -63035,16 +63035,16 @@
         "preview": "lilith_beckon_preview.png"
       },
       "errors": [],
-      "updated": 1796078674070058910,
+      "updated": 1796079598423023845,
       "quality": {
         "filesGenerated": true,
         "fileCheck": "passed",
         "visualCheck": "passed",
         "motionRuleset": "motion-v1",
         "motionFindings": [],
-        "signature": "ea8c44753b285a5f3311630b743628857cf2df5a18381d233de03d428819757a",
-        "visualNotes": "2번에서 고개를 기울이며 장갑 낀 손을 뺨 쪽으로 올리고, 3번에서 팔과 손끝을 바깥으로 살짝 냅니다. 4번에 손을 낮추고 꼬리가 돌아옵니다. 발 지지는 고정되고 확대와 18px에서 옅은 라벤더색 스타킹·치마·부츠 및 손짓이 구분됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
-        "visualCheckedAt": "2026-11-30T22:44:32.958580+00:00"
+        "signature": "87795e6829eb7b8a5affa2ed50c46b15b3eb6d41ce1ec4d01430aff24518be74",
+        "visualNotes": "시선을 받는 단계, 볼가 손동작, 손끝을 내미는 자세와 돌아오는 단계에서 발을 그대로 지지하고 얇은 밴드는 같은 오른쪽 다리에 고정됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-11-30T22:59:47.648762+00:00"
       },
       "verifiedFrames": 4,
       "timing": [
@@ -63291,16 +63291,16 @@
       "revision": 5
     },
     "초상화": {
-      "done": 87,
+      "done": 90,
       "total": 722,
-      "framesDone": 87,
+      "framesDone": 90,
       "framesTotal": 722,
       "unscoped": 0,
       "generated": 97,
       "filePassed": 97,
       "visualPassed": 97,
       "failed": 0,
-      "revision": 10
+      "revision": 7
     },
     "역할별 전용 애니메이션": {
       "done": 15,
@@ -63472,25 +63472,22 @@
     }
   },
   "totals": {
-    "done": 550,
+    "done": 553,
     "total": 2314,
-    "framesDone": 1028,
+    "framesDone": 1031,
     "framesTotal": 6391,
     "unscoped": 0,
     "generated": 566,
     "filePassed": 566,
     "visualPassed": 566,
     "failed": 0,
-    "revision": 16
+    "revision": 13
   },
   "briefing": {
     "active": [],
     "revisions": [
-      "lilith-portrait-gentle-smile",
       "lilith-portrait-surprise",
-      "lilith-portrait-angry",
       "lilith-portrait-dissatisfied",
-      "lilith-portrait-thoughtful",
       "lilith-portrait-tired",
       "lilith-portrait-confident",
       "lilith-portrait-moved",
@@ -65254,14 +65251,19 @@
       "ethan-run-right"
     ],
     "next": [
-      "lilith-portrait-gentle-smile",
       "lilith-portrait-surprise",
-      "lilith-portrait-angry",
       "lilith-portrait-dissatisfied",
-      "lilith-portrait-thoughtful",
-      "lilith-portrait-tired"
+      "lilith-portrait-tired",
+      "lilith-portrait-confident",
+      "lilith-portrait-moved",
+      "lilith-portrait-mischievous"
     ],
     "history": [
+      {
+        "at": "2026-11-30T23:00:35.859459+00:00",
+        "title": "리리스 허벅지 밴드·표정 적용 및 대화 카드 검수",
+        "detail": "수동 실행 신규 6개·12프레임(애니메이션 8, 정지 4). 누적 553/2314개·1031/6391프레임. 기존 검수 완료 교체 18개·30프레임. 리리스의 정지 4방향과 기본 대기 4방향, 손짓 대기를 점검했습니다. 밴드가 가려지는 좌측은 원본을 유지했고 나머지는 PNG와 GIF를 재검수했습니다. 표정 4종을 새 의상과 동일한 외형으로 맞췄습니다. 걷기 초안은 양발 교대가 자연스럽게 이어지는지 정면 4~6번과 후면 1~2·6번부터 확인이 필요합니다. 교체 ID elena-static-down, elena-static-left, elena-static-up, elena-static-right, elena-portrait-01, lilith-portrait-neutral, lilith-portrait-gentle-smile, lilith-portrait-broad-laugh, lilith-portrait-angry, lilith-portrait-thoughtful, lilith-static-down, lilith-idle-down, lilith-static-left, lilith-idle-left, lilith-static-up, lilith-idle-up, lilith-static-right, lilith-idle-right. 신규 ID 및 검수 프레임 animation exp-lilith-idle-beckon 4, exp-lilith-rescue-smoke 4 / sprite exp-lilith-feather-duster 1, exp-guild-dust-overlay 1 / portrait-background elena-dialogue-background 1, lilith-dialogue-background 1."
+      },
       {
         "at": "2026-11-30T22:57:29.280428+00:00",
         "title": "엘레나 머리 대조와 대화 카드 배경 2종",
@@ -67129,6 +67131,21 @@
     },
     "statusHistory": [
       {
+        "at": "2026-11-30T23:01:25.042081+00:00",
+        "title": "리리스 · 가벼운 미소 · 수정 필요 → 완료",
+        "detail": "사용자 확정: #2의 날개 관련 지침을 대체한다. 리리스는 날개 없는 성인 악마 여성. 은발 장발, 연보라 피부, 보라 눈, 검은 뿔에 보라 포인트, 뾰족한 악마 꼬리, 검정/흰색/보라 고딕 중세 의상. 도도하고 당당하며 짓궂은 성격. 벨피나와 차별화. 신규 그림체 유지, 허리까지 상반신 및 감정별 몸짓(#6,#7). 정면/측면/후면 도트 및 관련 애니메이션에서 날개 제거, 기존 공통 규격 유지. 예시 이미지가 대화에서 생성되었으나 이 이슈에는 첨부되지 않았으므로 문서 기준으로 진행. 예시의 역할 문구는 확정 기획 아님. 다음 제작 묶음에서 우선 반영하고 실제 PNG/GIF 검수 및 커밋. 다른 캐릭터 재제작 금지."
+      },
+      {
+        "at": "2026-11-30T23:01:25.042081+00:00",
+        "title": "리리스 · 화남 · 수정 필요 → 완료",
+        "detail": "사용자 확정: #2의 날개 관련 지침을 대체한다. 리리스는 날개 없는 성인 악마 여성. 은발 장발, 연보라 피부, 보라 눈, 검은 뿔에 보라 포인트, 뾰족한 악마 꼬리, 검정/흰색/보라 고딕 중세 의상. 도도하고 당당하며 짓궂은 성격. 벨피나와 차별화. 신규 그림체 유지, 허리까지 상반신 및 감정별 몸짓(#6,#7). 정면/측면/후면 도트 및 관련 애니메이션에서 날개 제거, 기존 공통 규격 유지. 예시 이미지가 대화에서 생성되었으나 이 이슈에는 첨부되지 않았으므로 문서 기준으로 진행. 예시의 역할 문구는 확정 기획 아님. 다음 제작 묶음에서 우선 반영하고 실제 PNG/GIF 검수 및 커밋. 다른 캐릭터 재제작 금지."
+      },
+      {
+        "at": "2026-11-30T23:01:25.042081+00:00",
+        "title": "리리스 · 고민 · 수정 필요 → 완료",
+        "detail": "사용자 확정: #2의 날개 관련 지침을 대체한다. 리리스는 날개 없는 성인 악마 여성. 은발 장발, 연보라 피부, 보라 눈, 검은 뿔에 보라 포인트, 뾰족한 악마 꼬리, 검정/흰색/보라 고딕 중세 의상. 도도하고 당당하며 짓궂은 성격. 벨피나와 차별화. 신규 그림체 유지, 허리까지 상반신 및 감정별 몸짓(#6,#7). 정면/측면/후면 도트 및 관련 애니메이션에서 날개 제거, 기존 공통 규격 유지. 예시 이미지가 대화에서 생성되었으나 이 이슈에는 첨부되지 않았으므로 문서 기준으로 진행. 예시의 역할 문구는 확정 기획 아님. 다음 제작 묶음에서 우선 반영하고 실제 PNG/GIF 검수 및 커밋. 다른 캐릭터 재제작 금지."
+      },
+      {
         "at": "2026-11-30T22:58:00.441847+00:00",
         "title": "리리스 · 활짝 웃음 · 수정 필요 → 완료",
         "detail": "사용자 확정: #2의 날개 관련 지침을 대체한다. 리리스는 날개 없는 성인 악마 여성. 은발 장발, 연보라 피부, 보라 눈, 검은 뿔에 보라 포인트, 뾰족한 악마 꼬리, 검정/흰색/보라 고딕 중세 의상. 도도하고 당당하며 짓궂은 성격. 벨피나와 차별화. 신규 그림체 유지, 허리까지 상반신 및 감정별 몸짓(#6,#7). 정면/측면/후면 도트 및 관련 애니메이션에서 날개 제거, 기존 공통 규격 유지. 예시 이미지가 대화에서 생성되었으나 이 이슈에는 첨부되지 않았으므로 문서 기준으로 진행. 예시의 역할 문구는 확정 기획 아님. 다음 제작 묶음에서 우선 반영하고 실제 PNG/GIF 검수 및 커밋. 다른 캐릭터 재제작 금지."
@@ -67262,23 +67279,15 @@
         "at": "2026-11-30T22:43:31.203818+00:00",
         "title": "리리스 정면 걷기 · 완료 → 수정 필요",
         "detail": "사용자 확정: #2의 날개 관련 지침을 대체한다. 리리스는 날개 없는 성인 악마 여성. 은발 장발, 연보라 피부, 보라 눈, 검은 뿔에 보라 포인트, 뾰족한 악마 꼬리, 검정/흰색/보라 고딕 중세 의상. 도도하고 당당하며 짓궂은 성격. 벨피나와 차별화. 신규 그림체 유지, 허리까지 상반신 및 감정별 몸짓(#6,#7). 정면/측면/후면 도트 및 관련 애니메이션에서 날개 제거, 기존 공통 규격 유지. 예시 이미지가 대화에서 생성되었으나 이 이슈에는 첨부되지 않았으므로 문서 기준으로 진행. 예시의 역할 문구는 확정 기획 아님. 다음 제작 묶음에서 우선 반영하고 실제 PNG/GIF 검수 및 커밋. 다른 캐릭터 재제작 금지."
-      },
-      {
-        "at": "2026-11-30T22:43:31.203818+00:00",
-        "title": "리리스 좌측 대기 · 완료 → 수정 필요",
-        "detail": "사용자 확정: #2의 날개 관련 지침을 대체한다. 리리스는 날개 없는 성인 악마 여성. 은발 장발, 연보라 피부, 보라 눈, 검은 뿔에 보라 포인트, 뾰족한 악마 꼬리, 검정/흰색/보라 고딕 중세 의상. 도도하고 당당하며 짓궂은 성격. 벨피나와 차별화. 신규 그림체 유지, 허리까지 상반신 및 감정별 몸짓(#6,#7). 정면/측면/후면 도트 및 관련 애니메이션에서 날개 제거, 기존 공통 규격 유지. 예시 이미지가 대화에서 생성되었으나 이 이슈에는 첨부되지 않았으므로 문서 기준으로 진행. 예시의 역할 문구는 확정 기획 아님. 다음 제작 묶음에서 우선 반영하고 실제 PNG/GIF 검수 및 커밋. 다른 캐릭터 재제작 금지."
-      },
-      {
-        "at": "2026-11-30T22:43:31.203818+00:00",
-        "title": "리리스 좌측 걷기 · 완료 → 수정 필요",
-        "detail": "사용자 확정: #2의 날개 관련 지침을 대체한다. 리리스는 날개 없는 성인 악마 여성. 은발 장발, 연보라 피부, 보라 눈, 검은 뿔에 보라 포인트, 뾰족한 악마 꼬리, 검정/흰색/보라 고딕 중세 의상. 도도하고 당당하며 짓궂은 성격. 벨피나와 차별화. 신규 그림체 유지, 허리까지 상반신 및 감정별 몸짓(#6,#7). 정면/측면/후면 도트 및 관련 애니메이션에서 날개 제거, 기존 공통 규격 유지. 예시 이미지가 대화에서 생성되었으나 이 이슈에는 첨부되지 않았으므로 문서 기준으로 진행. 예시의 역할 문구는 확정 기획 아님. 다음 제작 묶음에서 우선 반영하고 실제 PNG/GIF 검수 및 커밋. 다른 캐릭터 재제작 금지."
-      },
-      {
-        "at": "2026-11-30T22:43:31.203818+00:00",
-        "title": "리리스 후면 대기 · 완료 → 수정 필요",
-        "detail": "사용자 확정: #2의 날개 관련 지침을 대체한다. 리리스는 날개 없는 성인 악마 여성. 은발 장발, 연보라 피부, 보라 눈, 검은 뿔에 보라 포인트, 뾰족한 악마 꼬리, 검정/흰색/보라 고딕 중세 의상. 도도하고 당당하며 짓궂은 성격. 벨피나와 차별화. 신규 그림체 유지, 허리까지 상반신 및 감정별 몸짓(#6,#7). 정면/측면/후면 도트 및 관련 애니메이션에서 날개 제거, 기존 공통 규격 유지. 예시 이미지가 대화에서 생성되었으나 이 이슈에는 첨부되지 않았으므로 문서 기준으로 진행. 예시의 역할 문구는 확정 기획 아님. 다음 제작 묶음에서 우선 반영하고 실제 PNG/GIF 검수 및 커밋. 다른 캐릭터 재제작 금지."
       }
-    ]
+    ],
+    "schedulerRun": {
+      "at": "2026-11-30T23:00:55.686742+00:00",
+      "status": "produced",
+      "detail": "예약 요청에서 수동으로 재개한 제작 배치. 새로 게시하는 6개·12프레임: exp-lilith-idle-beckon 4, exp-lilith-rescue-smoke 4, exp-lilith-feather-duster 1, exp-guild-dust-overlay 1, elena-dialogue-background 1, lilith-dialogue-background 1. 신규 집계는 기존 검수의 교체 및 미게시 걷기 초안을 제외했습니다.",
+      "verifiedAssets": 553,
+      "verifiedFrames": 1031
+    }
   },
-  "generatedAt": "2026-11-30T22:58:00.441847+00:00"
+  "generatedAt": "2026-11-30T23:01:25.042081+00:00"
 }

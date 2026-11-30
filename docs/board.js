@@ -71,8 +71,11 @@ function render(){
   $('more').hidden=filtered.length<=selected.limit;
   panelAsset=items.find(item=>item.id===selected.item)||items.find(item=>item.id==='elena-idle-down')||recent[0];
   if(!panelAsset)return;
-  const key=JSON.stringify(panelAsset);
-  if(key!==renderKey){renderKey=key;detail(panelAsset,items);}
+  const background=panelAsset.kind==='portrait'
+    ? items.find(row=>row.kind==='portrait-background'&&row.character===panelAsset.character&&row.status==='complete')
+    : undefined;
+  const key=JSON.stringify([panelAsset,background?.updated]);
+  if(key!==renderKey){renderKey=key;detail(panelAsset,items,background);}
 }
 function figure(title,child){
   const f=el('figure');f.append(child,el('figcaption',title));return f;
@@ -131,7 +134,7 @@ function portraitCard(item,background){
   }
   return figure('대화 카드 배경 적용 · 176 × 192px',card);
 }
-function detail(item,items){
+function detail(item,items,background){
   if(animation)clearTimeout(animation.timer);
   animation=null;
   const box=$('details');
@@ -156,7 +159,6 @@ function detail(item,items){
   for(const error of item.errors){const p=el('p',error);p.className='error';box.append(p);}
   if(item.files.pngs?.length){
     if(item.kind==='portrait'){
-      const background=items.find(row=>row.kind==='portrait-background'&&row.character===item.character&&row.status==='complete');
       if(background)box.append(portraitCard(item,background));
       const picture=img(asset(item,item.files.pngs[0]),item.title,192);
       picture.classList.add('portrait-original');
