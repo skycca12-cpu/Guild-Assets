@@ -1,0 +1,69 @@
+{
+  "characterId": "sophia",
+  "action": "reception-quest",
+  "direction": "down",
+  "frameSize": {
+    "width": 96,
+    "height": 96
+  },
+  "frameCount": 4,
+  "frameOrder": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "frameDurationsMs": [
+    190,
+    200,
+    300,
+    240
+  ],
+  "cycleDurationMs": 930,
+  "poses": [
+    "hold",
+    "advance",
+    "offer",
+    "recover"
+  ],
+  "footAnchor": {
+    "x": 48,
+    "y": 92
+  },
+  "propAnchors": {},
+  "drawSize": 18,
+  "tileSize": 16,
+  "sampler": "nearest",
+  "loop": false,
+  "sheet": "sophia_reception-quest_sheet.png",
+  "frames": [
+    {
+      "x": 0,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "sophia_reception-quest_01.png"
+    },
+    {
+      "x": 96,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "sophia_reception-quest_02.png"
+    },
+    {
+      "x": 192,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "sophia_reception-quest_03.png"
+    },
+    {
+      "x": 288,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "sophia_reception-quest_04.png"
+    }
+  ]
+}

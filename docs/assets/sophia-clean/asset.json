@@ -1,0 +1,25 @@
+{
+  "pngs": [
+    "sophia_clean_01.png",
+    "sophia_clean_02.png",
+    "sophia_clean_03.png",
+    "sophia_clean_04.png"
+  ],
+  "durationsMs": [
+    190,
+    180,
+    300,
+    220
+  ],
+  "footAnchor": {
+    "x": 48,
+    "y": 92
+  },
+  "sheet": "sophia_clean_sheet.png",
+  "gif": "sophia_clean_loop.gif",
+  "gifLayout": "elena-review",
+  "preview": "sophia_clean_preview.png",
+  "sourceMetadata": "sophia_clean_animation.json",
+  "loop": true,
+  "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
+}

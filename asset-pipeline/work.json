@@ -1,13 +1,17 @@
 {
   "next": [
-    "player-walk-left",
     "player-walk-up",
-    "player-walk-right",
-    "sophia-reception-03",
-    "ethan-deliver",
-    "sophia-clean"
+    "sophia-reception-02",
+    "sophia-reception-04",
+    "kyle-carry",
+    "marta-deliver"
   ],
   "history": [
+    {
+      "at": "2026-11-30T19:46:49.412642+00:00",
+      "title": "후드 관리자 좌우 걷기와 접수·정리 추가",
+      "detail": "수동 실행 신규 28개·80프레임(애니메이션 68, 정지 12). 누적 555/2308개·1036/6379프레임. 기존 검수 완료 교체 0개·0프레임. 후드 관리자 좌우 걷기의 양발 하중, 팔 교대와 색을 확인했다. 에단 전달, 브람·소피아 정리, 소피아 의뢰서 전달과 초상화 두 점을 함께 게시했다. 후면 걷기는 발 교대와 후드 윤곽을 수정했고, 고개 부분의 프레임별 색 변화를 마지막으로 재검수 중이다. 신규 ID 및 검수 프레임 portrait sophia-portrait-04 1, sophia-portrait-05 1, sophia-portrait-06 1, sophia-portrait-07 1, sophia-portrait-08 1, kyle-portrait-moved 1, marta-portrait-sad 1, marta-portrait-shy 1, lilith-portrait-tired 1, lilith-portrait-moved 1, ethan-portrait-thoughtful 1, ethan-portrait-confident 1 / animation sophia-clean 4, bram-read 4, bram-carry 4, bram-clean 4, kyle-read 4, kyle-deliver 4, player-walk-left 6, player-walk-right 6, sophia-reception-01 4, sophia-reception-03 4, marta-read 4, marta-carry 4, marta-clean 4, ethan-read 4, ethan-carry 4, ethan-deliver 4."
+    },
     {
       "at": "2026-11-30T19:43:40.557788+00:00",
       "title": "운반·전달·정리와 초상화 묶음 게시",
