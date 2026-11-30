@@ -4536,16 +4536,25 @@
       ],
       "species": "human",
       "expression": "flustered",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "kyle-portrait-04.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796026941893662368,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "057df10aff85c0e72a98afbe2a499d78d5241ac076c48af837f45905e61d9ed4",
+        "visualNotes": "눈을 크게 뜨고 입과 눈썹이 벌어지며 손이 가슴에 닿는 당황 자세입니다. 양 안경 렌즈와 청흑색 가르마·남색 단추·목 핀이 기준과 일치합니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다.",
+        "visualCheckedAt": "2026-11-30T08:22:21.893336+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "512×512 투명 대화·비서 공용 초상화. 실제 게임 연결 미검증."
     },
     {
       "id": "kyle-portrait-05",
@@ -43511,16 +43520,25 @@
       "character": "marta",
       "expression": "ears-up",
       "species": "fox-person",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "marta-portrait-ears-up.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796026941380575220,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "d05842aa2bc1d7d72f46db0ae43bdb09a9ff18f8aa7ec015f611d68738127f4a",
+        "visualNotes": "양쪽 여우 귀가 더 수직으로 서고 안쪽 귀털 윤곽이 좁아지며 고개와 시선이 위쪽으로 향합니다. 턱·머리, 녹색 눈, 초록 조끼와 여우 꼬리가 기본과 일치합니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다.",
+        "visualCheckedAt": "2026-11-30T08:22:21.380182+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "512×512 투명 대화·비서 공용 초상화. 실제 게임 연결 미검증."
     },
     {
       "id": "marta-portrait-ears-down",
@@ -43911,16 +43929,25 @@
       "character": "lilith",
       "expression": "confident",
       "species": "demon",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "lilith-portrait-confident.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796027022594799255,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "4ac3566713d9f8d2bc853c880fa55c9fb61cd8b7a664646425ae07882aaeeb9c",
+        "visualNotes": "높인 턱과 호박색 눈, 비껴 웃는 입, 자연스럽게 접힌 팔과 손을 확인했습니다. 검푸른 비대칭 머리, 각진 어두운 뿔, 천 조끼와 자수 및 허리띠가 기준과 일치합니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다.",
+        "visualCheckedAt": "2026-11-30T08:23:42.594452+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "512×512 투명 대화·비서 공용 초상화. 실제 게임 연결 미검증."
     },
     {
       "id": "lilith-portrait-moved",
@@ -44261,16 +44288,25 @@
       "character": "ethan",
       "expression": "serious",
       "species": "human",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "ethan-portrait-serious.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796027021959519432,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "b3347560e76c0e9037e70027be1329e5db92f2e977514813dfc1b4f675e123a0",
+        "visualNotes": "초안보다 얼굴을 기본과 같은 크기로 두고 가슴·허리 위로 재구성했습니다. 가라앉은 눈썹과 정면의 집중 시선, 붉은 망토·고리 잠금·작업 앞치마를 확인했습니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다.",
+        "visualCheckedAt": "2026-11-30T08:23:41.959093+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "512×512 투명 대화·비서 공용 초상화. 실제 게임 연결 미검증."
     },
     {
       "id": "ethan-portrait-thoughtful",
@@ -44336,16 +44372,25 @@
       "character": "ethan",
       "expression": "bewildered",
       "species": "human",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "ethan-portrait-bewildered.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796026941688065850,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "d26b8f86fa8ad9cbf5b21eb7d1aac2f24fa414ebd6edaba5faf088a374854913",
+        "visualNotes": "비낀 눈썹과 열린 입·돌아간 고개, 허리에 놓은 양손으로 황당한 상황에 대한 반응을 보여 줍니다. 붉은 어깨 망토·원형 잠금과 꿰맨 앞치마를 유지합니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다.",
+        "visualCheckedAt": "2026-11-30T08:22:21.687624+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "512×512 투명 대화·비서 공용 초상화. 실제 게임 연결 미검증."
     },
     {
       "id": "ethan-portrait-confident",
@@ -44411,16 +44456,25 @@
       "character": "ethan",
       "expression": "sigh",
       "species": "human",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "ethan-portrait-sigh.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796027022373010167,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "88296eb2bef755c7bfd79be3cd838ac964903f27dda898f6ace50747194d25fd",
+        "visualNotes": "고개와 어깨가 내려가고 눈을 감은 채 손이 이마 가까이 갑니다. 팔짱을 낀 체념과 구분하며 머리색·망토·고리·작업복을 확인했습니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다.",
+        "visualCheckedAt": "2026-11-30T08:23:42.372640+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "512×512 투명 대화·비서 공용 초상화. 실제 게임 연결 미검증."
     },
     {
       "id": "ethan-portrait-resignation",
@@ -57282,16 +57336,43 @@
       "action": "run",
       "species": "human",
       "integration": "게임에서 달리기 속도·사용 여부 검증 필요",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "elena_run_01.png",
+          "elena_run_02.png",
+          "elena_run_03.png",
+          "elena_run_04.png",
+          "elena_run_05.png",
+          "elena_run_06.png"
+        ],
+        "metadata": "elena_run_animation.json",
+        "sheet": "elena_run_sheet.png",
+        "gif": "elena_run_loop.gif",
+        "preview": "elena_run_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796026942086643800,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "f2ca3d5ed191d7513b987670acd12e794912e237dda14228e6635781a1c86e14",
+        "visualNotes": "4번에 닿은 왼쪽 부츠가 5번에 체중을 받고 오른쪽 부츠는 뒤로 물러납니다. 1·2번에는 오른쪽 부츠가 체중을 받으며 3·6번에는 양발이 뜹니다. 확대·18px와 실제 420ms GIF 두 주기를 독립 검사와 함께 확인했습니다.",
+        "visualCheckedAt": "2026-11-30T08:22:22.086372+00:00"
+      },
+      "verifiedFrames": 6,
+      "timing": [
+        80,
+        70,
+        60,
+        80,
+        70,
+        60
+      ],
+      "notes": "엘레나 달리기. 발 기준 (48,92), 표시 18px, 420ms 주기. 실제 게임 속도·이동 충돌은 미검증입니다."
     },
     {
       "id": "elena-run-left",
@@ -58279,16 +58360,25 @@
       "crop": "wheat",
       "growthStage": "seedling",
       "integration": "게임에서 작물 목록과 성장 시간 검증 필요",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "crop-wheat-seedling.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796027022680279820,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "65b7c3664edfe7a77f803bac806cbdf147bb3598ed2f15ce5274cb448f9a021b",
+        "visualNotes": "32px와 18px에서 낮은 녹색 새싹 셋, 흙의 아래 정렬과 투명 외곽을 확인했습니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다.",
+        "visualCheckedAt": "2026-11-30T08:23:42.679850+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "32×32 투명 정지 작물. 작물 종류와 성장 시간은 게임에서 연결·검증 필요."
     },
     {
       "id": "crop-wheat-growing",
@@ -58304,16 +58394,25 @@
       "crop": "wheat",
       "growthStage": "growing",
       "integration": "게임에서 작물 목록과 성장 시간 검증 필요",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "crop-wheat-growing.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796027022780547576,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "d19df15841c12038992e0df62075efff00922075995712d4e477f1236432824a",
+        "visualNotes": "32px와 18px에서 긴 잎과 녹색 이삭이 새싹·수확기와 구분되며 흙 높이가 일관됩니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다.",
+        "visualCheckedAt": "2026-11-30T08:23:42.780177+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "32×32 투명 정지 작물. 작물 종류와 성장 시간은 게임에서 연결·검증 필요."
     },
     {
       "id": "crop-wheat-harvest",
@@ -58329,16 +58428,25 @@
       "crop": "wheat",
       "growthStage": "harvest",
       "integration": "게임에서 작물 목록과 성장 시간 검증 필요",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "crop-wheat-harvest.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796027022869074292,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "ebcf49383195a50681ddf90ec9d0fa790b6c80636870de752b17895e1c3b1ef4",
+        "visualNotes": "금빛 이삭과 잎이 서서 수확 직전 실루엣으로 읽힙니다. 32px와 18px 및 투명 외곽을 확인했습니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다.",
+        "visualCheckedAt": "2026-11-30T08:23:42.868693+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "32×32 투명 정지 작물. 작물 종류와 성장 시간은 게임에서 연결·검증 필요."
     },
     {
       "id": "crop-carrot-seedling",
@@ -58354,16 +58462,25 @@
       "crop": "carrot",
       "growthStage": "seedling",
       "integration": "게임에서 작물 목록과 성장 시간 검증 필요",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "crop-carrot-seedling.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796027022952420643,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "d5995fd4e109625aba88b77cf3556a59062b50538520ceeb11e582a9f8808020",
+        "visualNotes": "낮은 새잎과 가는 가운데 잎이 32px와 18px에서 흙과 구분됩니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다.",
+        "visualCheckedAt": "2026-11-30T08:23:42.952172+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "32×32 투명 정지 작물. 작물 종류와 성장 시간은 게임에서 연결·검증 필요."
     },
     {
       "id": "crop-carrot-growing",
@@ -58379,16 +58496,25 @@
       "crop": "carrot",
       "growthStage": "growing",
       "integration": "게임에서 작물 목록과 성장 시간 검증 필요",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "crop-carrot-growing.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796027023042271521,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "31fb01a845180cd1fa04f834a215f9f73a8d784161d33da6cd37d75b457cda58",
+        "visualNotes": "갈라지고 높아진 당근 잎이 보이며 주황 뿌리는 아직 흙 밖에 없습니다. 32px와 18px을 확인했습니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다.",
+        "visualCheckedAt": "2026-11-30T08:23:43.041991+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "32×32 투명 정지 작물. 작물 종류와 성장 시간은 게임에서 연결·검증 필요."
     },
     {
       "id": "crop-carrot-harvest",
@@ -58404,16 +58530,25 @@
       "crop": "carrot",
       "growthStage": "harvest",
       "integration": "게임에서 작물 목록과 성장 시간 검증 필요",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "crop-carrot-harvest.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796027023119524623,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "2924b60d3e595222046fc84297b707455a585629c210c9e56b15a91d84c07c02",
+        "visualNotes": "주황 뿌리 윗부분이 흙 위로 작게 보이며 깊게 갈린 잎과 다른 성장 단계가 구분됩니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다.",
+        "visualCheckedAt": "2026-11-30T08:23:43.119284+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "32×32 투명 정지 작물. 작물 종류와 성장 시간은 게임에서 연결·검증 필요."
     },
     {
       "id": "crop-turnip-seedling",
@@ -58429,16 +58564,25 @@
       "crop": "turnip",
       "growthStage": "seedling",
       "integration": "게임에서 작물 목록과 성장 시간 검증 필요",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "crop-turnip-seedling.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796027023200039195,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "601bd8f75b280b6139ef67b5c98f952a22933036f3d017ed1937859d733be2e5",
+        "visualNotes": "두 둥근 떡잎 형태가 작은 흙과 구분되고 투명 영역과 32px·18px 가독성이 맞습니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다.",
+        "visualCheckedAt": "2026-11-30T08:23:43.199761+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "32×32 투명 정지 작물. 작물 종류와 성장 시간은 게임에서 연결·검증 필요."
     },
     {
       "id": "crop-turnip-growing",
@@ -58454,16 +58598,25 @@
       "crop": "turnip",
       "growthStage": "growing",
       "integration": "게임에서 작물 목록과 성장 시간 검증 필요",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "crop-turnip-growing.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796027023276824575,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "efb39f67d5fffc8d0b5de930979cf57c43a850c79c619d51548669a4b4fa16db",
+        "visualNotes": "넓은 잎과 세운 잎자루가 떡잎과 구분되며 뿌리는 아직 흙에 있습니다. 확대·32px·18px을 확인했습니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다.",
+        "visualCheckedAt": "2026-11-30T08:23:43.276580+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "32×32 투명 정지 작물. 작물 종류와 성장 시간은 게임에서 연결·검증 필요."
     },
     {
       "id": "crop-turnip-harvest",
@@ -58479,16 +58632,25 @@
       "crop": "turnip",
       "growthStage": "harvest",
       "integration": "게임에서 작물 목록과 성장 시간 검증 필요",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "crop-turnip-harvest.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796027023354403009,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "2726dd3f8a3425fb410d08c218f6f4cd58a6dc33e76d942668f58c109122e56b",
+        "visualNotes": "자주빛과 미색의 둥근 뿌리 윗부분과 넓은 잎이 당근과 다릅니다. 흙 높이와 32px·18px 가독성을 확인했습니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다.",
+        "visualCheckedAt": "2026-11-30T08:23:43.354163+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "32×32 투명 정지 작물. 작물 종류와 성장 시간은 게임에서 연결·검증 필요."
     }
   ],
   "categories": {
@@ -58505,26 +58667,26 @@
       "revision": 0
     },
     "공통 생활 애니메이션": {
-      "done": 21,
+      "done": 22,
       "total": 216,
-      "framesDone": 98,
+      "framesDone": 104,
       "framesTotal": 1044,
       "unscoped": 0,
-      "generated": 21,
-      "filePassed": 21,
-      "visualPassed": 21,
+      "generated": 22,
+      "filePassed": 22,
+      "visualPassed": 22,
       "failed": 0,
       "revision": 0
     },
     "초상화": {
-      "done": 28,
+      "done": 34,
       "total": 720,
-      "framesDone": 28,
+      "framesDone": 34,
       "framesTotal": 720,
       "unscoped": 0,
-      "generated": 28,
-      "filePassed": 28,
-      "visualPassed": 28,
+      "generated": 34,
+      "filePassed": 34,
+      "visualPassed": 34,
       "failed": 0,
       "revision": 0
     },
@@ -58589,14 +58751,14 @@
       "revision": 0
     },
     "농장 및 목장": {
-      "done": 25,
+      "done": 34,
       "total": 34,
-      "framesDone": 25,
+      "framesDone": 34,
       "framesTotal": 34,
       "unscoped": 0,
-      "generated": 25,
-      "filePassed": 25,
-      "visualPassed": 25,
+      "generated": 34,
+      "filePassed": 34,
+      "visualPassed": 34,
       "failed": 0,
       "revision": 0
     },
@@ -58674,14 +58836,14 @@
     }
   },
   "totals": {
-    "done": 359,
+    "done": 375,
     "total": 2284,
-    "framesDone": 487,
+    "framesDone": 508,
     "framesTotal": 6334,
     "unscoped": 0,
-    "generated": 359,
-    "filePassed": 359,
-    "visualPassed": 359,
+    "generated": 375,
+    "filePassed": 375,
+    "visualPassed": 375,
     "failed": 0,
     "revision": 0
   },
@@ -58788,7 +58950,6 @@
       "kyle-walk-right",
       "kyle-portrait-02",
       "kyle-portrait-03",
-      "kyle-portrait-04",
       "kyle-portrait-05",
       "kyle-portrait-06",
       "kyle-portrait-07",
@@ -60029,7 +60190,6 @@
       "marta-portrait-bewildered",
       "marta-portrait-confident",
       "marta-portrait-moved",
-      "marta-portrait-ears-up",
       "lilith-portrait-gentle-smile",
       "lilith-portrait-broad-laugh",
       "lilith-portrait-surprise",
@@ -60042,7 +60202,6 @@
       "lilith-portrait-thoughtful",
       "lilith-portrait-tired",
       "lilith-portrait-bewildered",
-      "lilith-portrait-confident",
       "lilith-portrait-moved",
       "lilith-portrait-demon-poise",
       "ethan-portrait-gentle-smile",
@@ -60053,13 +60212,10 @@
       "ethan-portrait-dissatisfied",
       "ethan-portrait-sad",
       "ethan-portrait-shy",
-      "ethan-portrait-serious",
       "ethan-portrait-thoughtful",
       "ethan-portrait-tired",
-      "ethan-portrait-bewildered",
       "ethan-portrait-confident",
       "ethan-portrait-moved",
-      "ethan-portrait-sigh",
       "ethan-portrait-absurdity",
       "ethan-portrait-deadpan",
       "secretary-01-portrait-dissatisfied",
@@ -60570,7 +60726,6 @@
       "ethan-deliver",
       "ethan-talk",
       "ethan-clean",
-      "elena-run-down",
       "elena-run-left",
       "elena-run-right",
       "sophia-run-down",
@@ -60604,26 +60759,22 @@
       "ethan-run-down",
       "ethan-run-left",
       "ethan-run-up",
-      "ethan-run-right",
-      "crop-wheat-seedling",
-      "crop-wheat-growing",
-      "crop-wheat-harvest",
-      "crop-carrot-seedling",
-      "crop-carrot-growing",
-      "crop-carrot-harvest",
-      "crop-turnip-seedling",
-      "crop-turnip-growing",
-      "crop-turnip-harvest"
+      "ethan-run-right"
     ],
     "next": [
-      "elena-run-down",
       "elena-run-left",
       "elena-run-right",
-      "marta-portrait-ears-up",
-      "ethan-portrait-bewildered",
-      "kyle-portrait-sweat-after-mistake"
+      "kyle-portrait-sweat-after-mistake",
+      "bram-portrait-hearty-laugh",
+      "belpina-portrait-relaxed-smile",
+      "sophia-static-down"
     ],
     "history": [
+      {
+        "at": "2026-11-30T08:23:43.454616+00:00",
+        "title": "작물 세 종류·추가 직원 표정 및 엘레나 정면 달리기",
+        "detail": "누적 375/2284개 · 508/6334프레임. 이번 재개 신규 38개·48프레임, 기존 검수 완료 교체 0개. 자율 제작 전환 이후 신규 60개·70프레임. 이번 묶음에서 밀·당근·순무 각 3단계와 직원 초상화 6개, 엘레나 정면 달리기 6프레임을 추가했습니다. 좌측 6번과 우측 2·6번은 팔·무릎 교대가 부족하여 재작업 중입니다. 안전한 실제 배치, 작물 생장 시간 및 이동 속도는 게임에서 미검증입니다."
+      },
       {
         "at": "2026-11-30T08:17:19.508189+00:00",
         "title": "리리스 재설계 및 엘레나 후면 달리기 게시",
@@ -60868,14 +61019,13 @@
           },
           "run": {
             "missing": [
-              "down",
               "left",
               "right"
             ],
             "pending": []
           }
         },
-        "actionsPending": 3
+        "actionsPending": 2
       },
       "sophia": {
         "directions": {
@@ -62357,6 +62507,86 @@
     },
     "statusHistory": [
       {
+        "at": "2026-11-30T08:24:09.202741+00:00",
+        "title": "당황 · 대기 → 완료",
+        "detail": "눈을 크게 뜨고 입과 눈썹이 벌어지며 손이 가슴에 닿는 당황 자세입니다. 양 안경 렌즈와 청흑색 가르마·남색 단추·목 핀이 기준과 일치합니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다."
+      },
+      {
+        "at": "2026-11-30T08:24:09.202741+00:00",
+        "title": "마르타 · 귀를 쫑긋 · 대기 → 완료",
+        "detail": "양쪽 여우 귀가 더 수직으로 서고 안쪽 귀털 윤곽이 좁아지며 고개와 시선이 위쪽으로 향합니다. 턱·머리, 녹색 눈, 초록 조끼와 여우 꼬리가 기본과 일치합니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다."
+      },
+      {
+        "at": "2026-11-30T08:24:09.202741+00:00",
+        "title": "리리스 · 자신감 · 대기 → 완료",
+        "detail": "높인 턱과 호박색 눈, 비껴 웃는 입, 자연스럽게 접힌 팔과 손을 확인했습니다. 검푸른 비대칭 머리, 각진 어두운 뿔, 천 조끼와 자수 및 허리띠가 기준과 일치합니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다."
+      },
+      {
+        "at": "2026-11-30T08:24:09.202741+00:00",
+        "title": "에단 · 진지함 · 대기 → 완료",
+        "detail": "초안보다 얼굴을 기본과 같은 크기로 두고 가슴·허리 위로 재구성했습니다. 가라앉은 눈썹과 정면의 집중 시선, 붉은 망토·고리 잠금·작업 앞치마를 확인했습니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다."
+      },
+      {
+        "at": "2026-11-30T08:24:09.202741+00:00",
+        "title": "에단 · 어이없음 · 대기 → 완료",
+        "detail": "비낀 눈썹과 열린 입·돌아간 고개, 허리에 놓은 양손으로 황당한 상황에 대한 반응을 보여 줍니다. 붉은 어깨 망토·원형 잠금과 꿰맨 앞치마를 유지합니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다."
+      },
+      {
+        "at": "2026-11-30T08:24:09.202741+00:00",
+        "title": "에단 · 한숨 · 대기 → 완료",
+        "detail": "고개와 어깨가 내려가고 눈을 감은 채 손이 이마 가까이 갑니다. 팔짱을 낀 체념과 구분하며 머리색·망토·고리·작업복을 확인했습니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다."
+      },
+      {
+        "at": "2026-11-30T08:24:09.202741+00:00",
+        "title": "엘레나 정면 달리기 · 대기 → 완료",
+        "detail": "4번에 닿은 왼쪽 부츠가 5번에 체중을 받고 오른쪽 부츠는 뒤로 물러납니다. 1·2번에는 오른쪽 부츠가 체중을 받으며 3·6번에는 양발이 뜹니다. 확대·18px와 실제 420ms GIF 두 주기를 독립 검사와 함께 확인했습니다."
+      },
+      {
+        "at": "2026-11-30T08:24:09.202741+00:00",
+        "title": "밀 · 새싹 · 대기 → 완료",
+        "detail": "32px와 18px에서 낮은 녹색 새싹 셋, 흙의 아래 정렬과 투명 외곽을 확인했습니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다."
+      },
+      {
+        "at": "2026-11-30T08:24:09.202741+00:00",
+        "title": "밀 · 성장 · 대기 → 완료",
+        "detail": "32px와 18px에서 긴 잎과 녹색 이삭이 새싹·수확기와 구분되며 흙 높이가 일관됩니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다."
+      },
+      {
+        "at": "2026-11-30T08:24:09.202741+00:00",
+        "title": "밀 · 수확 · 대기 → 완료",
+        "detail": "금빛 이삭과 잎이 서서 수확 직전 실루엣으로 읽힙니다. 32px와 18px 및 투명 외곽을 확인했습니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다."
+      },
+      {
+        "at": "2026-11-30T08:24:09.202741+00:00",
+        "title": "당근 · 새싹 · 대기 → 완료",
+        "detail": "낮은 새잎과 가는 가운데 잎이 32px와 18px에서 흙과 구분됩니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다."
+      },
+      {
+        "at": "2026-11-30T08:24:09.202741+00:00",
+        "title": "당근 · 성장 · 대기 → 완료",
+        "detail": "갈라지고 높아진 당근 잎이 보이며 주황 뿌리는 아직 흙 밖에 없습니다. 32px와 18px을 확인했습니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다."
+      },
+      {
+        "at": "2026-11-30T08:24:09.202741+00:00",
+        "title": "당근 · 수확 · 대기 → 완료",
+        "detail": "주황 뿌리 윗부분이 흙 위로 작게 보이며 깊게 갈린 잎과 다른 성장 단계가 구분됩니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다."
+      },
+      {
+        "at": "2026-11-30T08:24:09.202741+00:00",
+        "title": "순무 · 새싹 · 대기 → 완료",
+        "detail": "두 둥근 떡잎 형태가 작은 흙과 구분되고 투명 영역과 32px·18px 가독성이 맞습니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다."
+      },
+      {
+        "at": "2026-11-30T08:24:09.202741+00:00",
+        "title": "순무 · 성장 · 대기 → 완료",
+        "detail": "넓은 잎과 세운 잎자루가 떡잎과 구분되며 뿌리는 아직 흙에 있습니다. 확대·32px·18px을 확인했습니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다."
+      },
+      {
+        "at": "2026-11-30T08:24:09.202741+00:00",
+        "title": "순무 · 수확 · 대기 → 완료",
+        "detail": "자주빛과 미색의 둥근 뿌리 윗부분과 넓은 잎이 당근과 다릅니다. 흙 높이와 32px·18px 가독성을 확인했습니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다."
+      },
+      {
         "at": "2026-11-30T08:17:35.008176+00:00",
         "title": "리리스 · 기본 · 수정 필요 → 완료",
         "detail": "사용자 현황판 검수 피드백. 브람의 팔이 지나치게 짧아 보이며 근육질 체형의 비율 개선 필요. 어깨, 상완, 전완, 손, 몸통과 다리의 비율을 자연스럽게 재설계하고 모든 방향/동작/초상화에서 유지. 근육질이라는 기존 특징은 유지.\n사용자가 리리스로 추정한 우락부락한 여성 캐릭터가 도끼 전사처럼 보인다고 지적. 실제 캐릭터 ID를 먼저 확인하고 리리스가 맞다면 성인 악마 여성으로서 요염하고 도발적이며 자신감 있는 세련된 디자인으로 개선. 과도한 근육질 전사 실루엣과 전사풍 복장을 지양하고 개성 있는 악마풍 개인 복장, 뿔, 표정, 몸짓으로 표현. 벨피나(서큐버스)는 우아하고 능청스러운 매력으로 차별화. 기존 승인된 다른 캐릭터는 불필요하게 변경하지 말 것.\n수정 전후 정지/동작 프레임과 초상화 일관성을 실제 검수하고 현황판에 반영. 정확한 파일 경로와 프레임은 제작 기록에서 확인할 것. 사용자 피드백은 실제 파일 직접 검증 전 상태이며, 캐릭터 ID가 다르면 확인 후 대상 정정. 전체 신규 제작은 중단하지 말고 병행."
@@ -62425,95 +62655,15 @@
         "at": "2026-11-30T08:13:05.717517+00:00",
         "title": "카일 좌측 정지 · 대기 → 완료",
         "detail": "좌향 시선에 안경 렌즈·다리가 한쪽에서 보이며 남색 깃과 머리 실루엣을 확인했습니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다."
-      },
-      {
-        "at": "2026-11-30T08:13:05.717517+00:00",
-        "title": "카일 후면 정지 · 대기 → 완료",
-        "detail": "후면 머리와 재킷 깃·절개선이 일관되고 얼굴 부위가 보이지 않습니다. 부츠 둘의 지지를 확인했습니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다."
-      },
-      {
-        "at": "2026-11-30T08:13:05.717517+00:00",
-        "title": "카일 우측 정지 · 대기 → 완료",
-        "detail": "우향 시선과 안경 렌즈·다리, 남색 높은 깃, 부츠의 지지를 확인했습니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다."
-      },
-      {
-        "at": "2026-11-30T08:13:05.717517+00:00",
-        "title": "기본 · 대기 → 완료",
-        "detail": "정돈된 청흑색 가르마, 얇은 둥근 안경, 높은 남색 깃, 금속 트림과 청록 핀이 4방향 기준과 일치합니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다."
-      },
-      {
-        "at": "2026-11-30T08:13:05.717517+00:00",
-        "title": "벨피나 · 능청스러운 표정 · 대기 → 완료",
-        "detail": "고개와 시선을 비틀고 손바닥을 내미는 능청스러운 포즈를 확인했습니다. 와인색 머리·상아색 굽은 뿔·보랏빛 날개·초승달 장식이 일치합니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다."
-      },
-      {
-        "at": "2026-11-30T08:13:05.717517+00:00",
-        "title": "브람 · 팔 근육 자랑 · 대기 → 완료",
-        "detail": "사용자 현황판 검수 피드백. 브람의 팔이 지나치게 짧아 보이며 근육질 체형의 비율 개선 필요. 어깨, 상완, 전완, 손, 몸통과 다리의 비율을 자연스럽게 재설계하고 모든 방향/동작/초상화에서 유지. 근육질이라는 기존 특징은 유지.\n사용자가 리리스로 추정한 우락부락한 여성 캐릭터가 도끼 전사처럼 보인다고 지적. 실제 캐릭터 ID를 먼저 확인하고 리리스가 맞다면 성인 악마 여성으로서 요염하고 도발적이며 자신감 있는 세련된 디자인으로 개선. 과도한 근육질 전사 실루엣과 전사풍 복장을 지양하고 개성 있는 악마풍 개인 복장, 뿔, 표정, 몸짓으로 표현. 벨피나(서큐버스)는 우아하고 능청스러운 매력으로 차별화. 기존 승인된 다른 캐릭터는 불필요하게 변경하지 말 것.\n수정 전후 정지/동작 프레임과 초상화 일관성을 실제 검수하고 현황판에 반영. 정확한 파일 경로와 프레임은 제작 기록에서 확인할 것. 사용자 피드백은 실제 파일 직접 검증 전 상태이며, 캐릭터 ID가 다르면 확인 후 대상 정정. 전체 신규 제작은 중단하지 말고 병행."
-      },
-      {
-        "at": "2026-11-30T08:13:05.717517+00:00",
-        "title": "카일 · 안경 고쳐 쓰기 · 대기 → 완료",
-        "detail": "손가락이 안경테를 향하며 놀라지 않은 집중 시선이 읽힙니다. 안경 모양, 가르마·청록 핀·남색 재킷이 기본과 일치합니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다."
-      },
-      {
-        "at": "2026-11-30T08:13:05.717517+00:00",
-        "title": "마르타 · 축 늘어진 귀 · 대기 → 완료",
-        "detail": "양쪽 여우 귀의 각도가 내려가고 표정이 달라집니다. 크림 귀털·끝 솜털, 녹색 눈, 주근깨, 한쪽 땋은 머리와 잎 장식이 기본과 일치합니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다."
-      },
-      {
-        "at": "2026-11-30T08:13:05.717517+00:00",
-        "title": "리리스 · 기본 · 대기 → 수정 필요",
-        "detail": "사용자 현황판 검수 피드백. 브람의 팔이 지나치게 짧아 보이며 근육질 체형의 비율 개선 필요. 어깨, 상완, 전완, 손, 몸통과 다리의 비율을 자연스럽게 재설계하고 모든 방향/동작/초상화에서 유지. 근육질이라는 기존 특징은 유지.\n사용자가 리리스로 추정한 우락부락한 여성 캐릭터가 도끼 전사처럼 보인다고 지적. 실제 캐릭터 ID를 먼저 확인하고 리리스가 맞다면 성인 악마 여성으로서 요염하고 도발적이며 자신감 있는 세련된 디자인으로 개선. 과도한 근육질 전사 실루엣과 전사풍 복장을 지양하고 개성 있는 악마풍 개인 복장, 뿔, 표정, 몸짓으로 표현. 벨피나(서큐버스)는 우아하고 능청스러운 매력으로 차별화. 기존 승인된 다른 캐릭터는 불필요하게 변경하지 말 것.\n수정 전후 정지/동작 프레임과 초상화 일관성을 실제 검수하고 현황판에 반영. 정확한 파일 경로와 프레임은 제작 기록에서 확인할 것. 사용자 피드백은 실제 파일 직접 검증 전 상태이며, 캐릭터 ID가 다르면 확인 후 대상 정정. 전체 신규 제작은 중단하지 말고 병행."
-      },
-      {
-        "at": "2026-11-30T08:13:05.717517+00:00",
-        "title": "리리스 · 장난스러운 표정 · 대기 → 수정 필요",
-        "detail": "사용자 현황판 검수 피드백. 브람의 팔이 지나치게 짧아 보이며 근육질 체형의 비율 개선 필요. 어깨, 상완, 전완, 손, 몸통과 다리의 비율을 자연스럽게 재설계하고 모든 방향/동작/초상화에서 유지. 근육질이라는 기존 특징은 유지.\n사용자가 리리스로 추정한 우락부락한 여성 캐릭터가 도끼 전사처럼 보인다고 지적. 실제 캐릭터 ID를 먼저 확인하고 리리스가 맞다면 성인 악마 여성으로서 요염하고 도발적이며 자신감 있는 세련된 디자인으로 개선. 과도한 근육질 전사 실루엣과 전사풍 복장을 지양하고 개성 있는 악마풍 개인 복장, 뿔, 표정, 몸짓으로 표현. 벨피나(서큐버스)는 우아하고 능청스러운 매력으로 차별화. 기존 승인된 다른 캐릭터는 불필요하게 변경하지 말 것.\n수정 전후 정지/동작 프레임과 초상화 일관성을 실제 검수하고 현황판에 반영. 정확한 파일 경로와 프레임은 제작 기록에서 확인할 것. 사용자 피드백은 실제 파일 직접 검증 전 상태이며, 캐릭터 ID가 다르면 확인 후 대상 정정. 전체 신규 제작은 중단하지 말고 병행."
-      },
-      {
-        "at": "2026-11-30T08:13:05.717517+00:00",
-        "title": "에단 · 체념 · 대기 → 완료",
-        "detail": "고개를 기울이고 시선을 비끼며 팔짱을 낀 체념 자세를 확인했습니다. 갈색 머리와 실용적인 패치 작업복을 유지합니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다."
-      },
-      {
-        "at": "2026-11-30T08:13:05.717517+00:00",
-        "title": "리리스 정면 정지 · 대기 → 수정 필요",
-        "detail": "사용자 현황판 검수 피드백. 브람의 팔이 지나치게 짧아 보이며 근육질 체형의 비율 개선 필요. 어깨, 상완, 전완, 손, 몸통과 다리의 비율을 자연스럽게 재설계하고 모든 방향/동작/초상화에서 유지. 근육질이라는 기존 특징은 유지.\n사용자가 리리스로 추정한 우락부락한 여성 캐릭터가 도끼 전사처럼 보인다고 지적. 실제 캐릭터 ID를 먼저 확인하고 리리스가 맞다면 성인 악마 여성으로서 요염하고 도발적이며 자신감 있는 세련된 디자인으로 개선. 과도한 근육질 전사 실루엣과 전사풍 복장을 지양하고 개성 있는 악마풍 개인 복장, 뿔, 표정, 몸짓으로 표현. 벨피나(서큐버스)는 우아하고 능청스러운 매력으로 차별화. 기존 승인된 다른 캐릭터는 불필요하게 변경하지 말 것.\n수정 전후 정지/동작 프레임과 초상화 일관성을 실제 검수하고 현황판에 반영. 정확한 파일 경로와 프레임은 제작 기록에서 확인할 것. 사용자 피드백은 실제 파일 직접 검증 전 상태이며, 캐릭터 ID가 다르면 확인 후 대상 정정. 전체 신규 제작은 중단하지 말고 병행."
-      },
-      {
-        "at": "2026-11-30T08:13:05.717517+00:00",
-        "title": "리리스 좌측 정지 · 대기 → 수정 필요",
-        "detail": "사용자 현황판 검수 피드백. 브람의 팔이 지나치게 짧아 보이며 근육질 체형의 비율 개선 필요. 어깨, 상완, 전완, 손, 몸통과 다리의 비율을 자연스럽게 재설계하고 모든 방향/동작/초상화에서 유지. 근육질이라는 기존 특징은 유지.\n사용자가 리리스로 추정한 우락부락한 여성 캐릭터가 도끼 전사처럼 보인다고 지적. 실제 캐릭터 ID를 먼저 확인하고 리리스가 맞다면 성인 악마 여성으로서 요염하고 도발적이며 자신감 있는 세련된 디자인으로 개선. 과도한 근육질 전사 실루엣과 전사풍 복장을 지양하고 개성 있는 악마풍 개인 복장, 뿔, 표정, 몸짓으로 표현. 벨피나(서큐버스)는 우아하고 능청스러운 매력으로 차별화. 기존 승인된 다른 캐릭터는 불필요하게 변경하지 말 것.\n수정 전후 정지/동작 프레임과 초상화 일관성을 실제 검수하고 현황판에 반영. 정확한 파일 경로와 프레임은 제작 기록에서 확인할 것. 사용자 피드백은 실제 파일 직접 검증 전 상태이며, 캐릭터 ID가 다르면 확인 후 대상 정정. 전체 신규 제작은 중단하지 말고 병행."
-      },
-      {
-        "at": "2026-11-30T08:13:05.717517+00:00",
-        "title": "리리스 후면 정지 · 대기 → 수정 필요",
-        "detail": "사용자 현황판 검수 피드백. 브람의 팔이 지나치게 짧아 보이며 근육질 체형의 비율 개선 필요. 어깨, 상완, 전완, 손, 몸통과 다리의 비율을 자연스럽게 재설계하고 모든 방향/동작/초상화에서 유지. 근육질이라는 기존 특징은 유지.\n사용자가 리리스로 추정한 우락부락한 여성 캐릭터가 도끼 전사처럼 보인다고 지적. 실제 캐릭터 ID를 먼저 확인하고 리리스가 맞다면 성인 악마 여성으로서 요염하고 도발적이며 자신감 있는 세련된 디자인으로 개선. 과도한 근육질 전사 실루엣과 전사풍 복장을 지양하고 개성 있는 악마풍 개인 복장, 뿔, 표정, 몸짓으로 표현. 벨피나(서큐버스)는 우아하고 능청스러운 매력으로 차별화. 기존 승인된 다른 캐릭터는 불필요하게 변경하지 말 것.\n수정 전후 정지/동작 프레임과 초상화 일관성을 실제 검수하고 현황판에 반영. 정확한 파일 경로와 프레임은 제작 기록에서 확인할 것. 사용자 피드백은 실제 파일 직접 검증 전 상태이며, 캐릭터 ID가 다르면 확인 후 대상 정정. 전체 신규 제작은 중단하지 말고 병행."
-      },
-      {
-        "at": "2026-11-30T08:13:05.717517+00:00",
-        "title": "리리스 우측 정지 · 대기 → 수정 필요",
-        "detail": "사용자 현황판 검수 피드백. 브람의 팔이 지나치게 짧아 보이며 근육질 체형의 비율 개선 필요. 어깨, 상완, 전완, 손, 몸통과 다리의 비율을 자연스럽게 재설계하고 모든 방향/동작/초상화에서 유지. 근육질이라는 기존 특징은 유지.\n사용자가 리리스로 추정한 우락부락한 여성 캐릭터가 도끼 전사처럼 보인다고 지적. 실제 캐릭터 ID를 먼저 확인하고 리리스가 맞다면 성인 악마 여성으로서 요염하고 도발적이며 자신감 있는 세련된 디자인으로 개선. 과도한 근육질 전사 실루엣과 전사풍 복장을 지양하고 개성 있는 악마풍 개인 복장, 뿔, 표정, 몸짓으로 표현. 벨피나(서큐버스)는 우아하고 능청스러운 매력으로 차별화. 기존 승인된 다른 캐릭터는 불필요하게 변경하지 말 것.\n수정 전후 정지/동작 프레임과 초상화 일관성을 실제 검수하고 현황판에 반영. 정확한 파일 경로와 프레임은 제작 기록에서 확인할 것. 사용자 피드백은 실제 파일 직접 검증 전 상태이며, 캐릭터 ID가 다르면 확인 후 대상 정정. 전체 신규 제작은 중단하지 말고 병행."
-      },
-      {
-        "at": "2026-11-30T07:10:13.464281+00:00",
-        "title": "벨피나 정면 정지 · 대기 → 완료",
-        "detail": "앞쪽의 작은 상아색 뿔 두 개와 자주색 날개, 라일락 소매와 청록 의상이 보입니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다."
-      },
-      {
-        "at": "2026-11-30T07:10:13.464281+00:00",
-        "title": "벨피나 좌측 정지 · 대기 → 완료",
-        "detail": "왼쪽 옆얼굴과 작은 뿔, 긴 머리 뒤로 접힌 자주색 둥근 날개 윤곽을 확대에서 확인했습니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다."
       }
     ],
     "schedulerRun": {
-      "at": "2026-11-30T08:17:25.961741+00:00",
+      "at": "2026-11-30T08:23:59.134488+00:00",
       "status": "produced",
-      "detail": "이 재개 실행에서 신규 22개·27프레임. 정지 및 초상화 21개·21프레임, 엘레나 후면 달리기 1개·6프레임. #2는 브람 및 리리스 12개 신규 파일의 검수를 연결했습니다. 기존 프레임 교체 0개. 정면 5번 및 양 측면 4~6번은 초기 후보 실패로 다시 그림.",
-      "verifiedAssets": 353,
-      "verifiedFrames": 481
+      "detail": "누적 375/2284개 · 508/6334프레임. 이번 재개 신규 38개·48프레임, 기존 검수 완료 교체 0개. 자율 제작 전환 이후 신규 60개·70프레임. 이번 묶음에서 밀·당근·순무 각 3단계와 직원 초상화 6개, 엘레나 정면 달리기 6프레임을 추가했습니다. 좌측 6번과 우측 2·6번은 팔·무릎 교대가 부족하여 재작업 중입니다. 안전한 실제 배치, 작물 생장 시간 및 이동 속도는 게임에서 미검증입니다. 에셋 ID 및 신규 프레임 sprite bram-static-down (1), bram-static-left (1), bram-static-up (1), bram-static-right (1), kyle-static-down (1), kyle-static-left (1), kyle-static-up (1), kyle-static-right (1), lilith-static-down (1), lilith-static-left (1), lilith-static-up (1), lilith-static-right (1), crop-wheat-seedling (1), crop-wheat-growing (1), crop-wheat-harvest (1), crop-carrot-seedling (1), crop-carrot-growing (1), crop-carrot-harvest (1), crop-turnip-seedling (1), crop-turnip-growing (1), crop-turnip-harvest (1) / portrait bram-portrait-01 (1), kyle-portrait-01 (1), kyle-portrait-04 (1), belpina-portrait-teasing (1), bram-portrait-show-muscles (1), kyle-portrait-adjust-glasses (1), marta-portrait-ears-up (1), marta-portrait-ears-down (1), lilith-portrait-neutral (1), lilith-portrait-confident (1), lilith-portrait-mischievous (1), ethan-portrait-serious (1), ethan-portrait-bewildered (1), ethan-portrait-sigh (1), ethan-portrait-resignation (1) / animation elena-run-down (6), elena-run-up (6).",
+      "verifiedAssets": 375,
+      "verifiedFrames": 508
     }
   },
-  "generatedAt": "2026-11-30T08:17:35.008176+00:00"
+  "generatedAt": "2026-11-30T08:24:09.202741+00:00"
 }

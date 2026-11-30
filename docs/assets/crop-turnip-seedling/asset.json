@@ -1,0 +1,16 @@
+{
+  "pngs": [
+    "crop-turnip-seedling.png"
+  ],
+  "crop": {
+    "speciesId": "turnip",
+    "growthStage": "seedling",
+    "origin": {
+      "x": 16,
+      "y": 30
+    },
+    "placement": "ground-tile",
+    "animation": false
+  },
+  "notes": "32×32 투명 정지 작물. 작물 종류와 성장 시간은 게임에서 연결·검증 필요."
+}
