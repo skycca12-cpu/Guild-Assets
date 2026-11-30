@@ -277,8 +277,8 @@
     "lilith-portrait-surprise": {
       "characterId": "lilith",
       "expressionId": "surprise",
-      "status": "수정 필요",
-      "note": "이슈 #8·#13에 맞춰 날개 없는 리리스 승인 디자인과 공통 픽셀 스타일을 적용합니다."
+      "status": "재작화 검수 완료",
+      "note": "눈을 크게 뜨고 입을 동그랗게 하며 빈 손바닥을 쇄골 가까이 드는 놀람입니다. 모든 장면에서 쓸 수 있게 책과 빛 효과를 제거한 시안을 썼습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
     },
     "lilith-portrait-angry": {
       "characterId": "lilith",
@@ -367,8 +367,8 @@
     "lilith-portrait-dissatisfied": {
       "characterId": "lilith",
       "expressionId": "dissatisfied",
-      "status": "수정 필요",
-      "note": "이슈 #8·#13에 맞춰 날개 없는 리리스 승인 디자인과 공통 픽셀 스타일을 적용합니다."
+      "status": "재작화 검수 완료",
+      "note": "턱과 시선을 옆으로 돌리고 입술을 다물며 팔짱을 낍니다. 기존 화남의 뻗은 손과 구분되고 목걸이, 장갑, 코르셋을 유지합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
     },
     "ethan-portrait-tired": {
       "characterId": "ethan",
@@ -547,8 +547,8 @@
     "lilith-portrait-tired": {
       "characterId": "lilith",
       "expressionId": "tired",
-      "status": "수정 필요",
-      "note": "이슈 #8·#13에 맞춰 날개 없는 리리스 승인 디자인과 공통 픽셀 스타일을 적용합니다."
+      "status": "재작화 검수 완료",
+      "note": "눈꺼풀을 낮추고 고개를 숙여 장갑 낀 손으로 이마를 짚습니다. 고민 표정과 달리 구부러진 어깨와 무거운 눈으로 피곤함이 읽힙니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
     },
     "sophia-portrait-05": {
       "characterId": "sophia",
@@ -577,8 +577,8 @@
     "lilith-portrait-moved": {
       "characterId": "lilith",
       "expressionId": "moved",
-      "status": "수정 필요",
-      "note": "이슈 #8·#13에 맞춰 날개 없는 리리스 승인 디자인과 공통 픽셀 스타일을 적용합니다."
+      "status": "재작화 검수 완료",
+      "note": "한 손을 가슴에 가볍게 붙이고 눈과 어깨를 부드럽게 내리며 감사에 감동하는 표정입니다. 동일한 은발과 보라 눈, 뿔과 의상을 유지합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
     },
     "lilith-portrait-flustered": {
       "characterId": "lilith",
@@ -591,6 +591,24 @@
       "expressionId": "sad",
       "status": "신규 검수 완료",
       "note": "눈을 내리고 어깨를 좁히며 팔을 감싸 슬픔을 표현했습니다. 176×192 카드에서도 시선과 어깨가 읽히며 은발, 뿔, 장갑, 목걸이와 금장 코르셋을 유지했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+    },
+    "lilith-portrait-bewildered": {
+      "characterId": "lilith",
+      "expressionId": "bewildered",
+      "status": "신규 검수 완료",
+      "note": "고개를 살짝 돌려 눈썹을 비대칭으로 들고 빈손을 뒤집어 의아함을 표현했습니다. 카드에서 얼굴과 손이 구분되고 기준 외형을 유지합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+    },
+    "lilith-portrait-shy": {
+      "characterId": "lilith",
+      "expressionId": "shy",
+      "status": "신규 검수 완료",
+      "note": "두 손을 허리께에서 모으고 뺨을 붉히며 눈길을 피합니다. 당황 표정보다 얌전한 긴장감을 보입니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+    },
+    "lilith-portrait-serious": {
+      "characterId": "lilith",
+      "expressionId": "serious",
+      "status": "신규 검수 완료",
+      "note": "정면을 바라보고 한 손가락을 세우며 단호하게 말하는 포즈입니다. 반듯한 어깨와 곧은 시선으로 진지함이 읽힙니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
     }
   }
 }
