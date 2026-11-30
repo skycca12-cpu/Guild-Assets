@@ -1,0 +1,360 @@
+{
+  "standard": "waist-acting-v1",
+  "issues": [
+    6,
+    7
+  ],
+  "scope": "이 실행에서 기준 시점에 게시된 초상화 56점. 각 인물의 얼굴 크기와 허리선, 배경 및 소매·손의 실루엣을 비교했습니다.",
+  "retention": "동일 자산 ID와 공개 PNG 경로를 유지합니다. 수정 큐에 있는 기존 그림은 새 그림이 검수되기 전까지 기존 게임 소비자에게 계속 제공됩니다.",
+  "integration": "기존 감정 ID를 쓰고 누락 시 사용 가능한 같은 캐릭터의 neutral을 대체 후보로 둡니다. 실제 UI에서 크롭, 깜빡임 및 전환은 미검증입니다.",
+  "reviews": {
+    "elena-portrait-01": {
+      "characterId": "elena",
+      "expressionId": "neutral",
+      "status": "수정 필요",
+      "note": "화이트 퍼프 소매 아래에 팔·손이 거의 보이지 않고 좁은 조끼에서 하단이 끝납니다. 머리부터 자연 허리선까지 몸통을 확보합니다."
+    },
+    "elena-portrait-02": {
+      "characterId": "elena",
+      "expressionId": "gentle-smile",
+      "status": "수정 필요",
+      "note": "화이트 퍼프 소매 아래에 팔·손이 거의 보이지 않고 좁은 조끼에서 하단이 끝납니다. 머리부터 자연 허리선까지 몸통을 확보합니다."
+    },
+    "elena-portrait-03": {
+      "characterId": "elena",
+      "expressionId": "surprise",
+      "status": "수정 필요",
+      "note": "화이트 퍼프 소매 아래에 팔·손이 거의 보이지 않고 좁은 조끼에서 하단이 끝납니다. 머리부터 자연 허리선까지 몸통을 확보합니다. 기존 자세에서 눈·입이 주로 달라져 고개·어깨·손·상체 동작으로 감정을 더 분명하게 표현합니다."
+    },
+    "elena-portrait-04": {
+      "characterId": "elena",
+      "expressionId": "flustered",
+      "status": "수정 필요",
+      "note": "화이트 퍼프 소매 아래에 팔·손이 거의 보이지 않고 좁은 조끼에서 하단이 끝납니다. 머리부터 자연 허리선까지 몸통을 확보합니다. 기존 자세에서 눈·입이 주로 달라져 고개·어깨·손·상체 동작으로 감정을 더 분명하게 표현합니다."
+    },
+    "elena-portrait-05": {
+      "characterId": "elena",
+      "expressionId": "thoughtful",
+      "status": "수정 필요",
+      "note": "화이트 퍼프 소매 아래에 팔·손이 거의 보이지 않고 좁은 조끼에서 하단이 끝납니다. 머리부터 자연 허리선까지 몸통을 확보합니다. 기존 자세에서 눈·입이 주로 달라져 고개·어깨·손·상체 동작으로 감정을 더 분명하게 표현합니다."
+    },
+    "elena-portrait-06": {
+      "characterId": "elena",
+      "expressionId": "angry",
+      "status": "수정 필요",
+      "note": "화이트 퍼프 소매 아래에 팔·손이 거의 보이지 않고 좁은 조끼에서 하단이 끝납니다. 머리부터 자연 허리선까지 몸통을 확보합니다. 기존 자세에서 눈·입이 주로 달라져 고개·어깨·손·상체 동작으로 감정을 더 분명하게 표현합니다."
+    },
+    "elena-portrait-07": {
+      "characterId": "elena",
+      "expressionId": "broad-laugh",
+      "status": "수정 필요",
+      "note": "화이트 퍼프 소매 아래에 팔·손이 거의 보이지 않고 좁은 조끼에서 하단이 끝납니다. 머리부터 자연 허리선까지 몸통을 확보합니다. 기존 자세에서 눈·입이 주로 달라져 고개·어깨·손·상체 동작으로 감정을 더 분명하게 표현합니다."
+    },
+    "elena-portrait-08": {
+      "characterId": "elena",
+      "expressionId": "sad",
+      "status": "수정 필요",
+      "note": "화이트 퍼프 소매 아래에 팔·손이 거의 보이지 않고 좁은 조끼에서 하단이 끝납니다. 머리부터 자연 허리선까지 몸통을 확보합니다. 기존 자세에서 눈·입이 주로 달라져 고개·어깨·손·상체 동작으로 감정을 더 분명하게 표현합니다."
+    },
+    "elena-portrait-09": {
+      "characterId": "elena",
+      "expressionId": "wink",
+      "status": "수정 필요",
+      "note": "화이트 퍼프 소매 아래에 팔·손이 거의 보이지 않고 좁은 조끼에서 하단이 끝납니다. 머리부터 자연 허리선까지 몸통을 확보합니다."
+    },
+    "bram-portrait-01": {
+      "characterId": "bram",
+      "expressionId": "neutral",
+      "status": "기준 충족",
+      "note": "기준 외형·허리선과 장식, 감정에 맞는 과장 없는 상체 또는 역할 고유의 실제 손·팔 자세를 확인했습니다."
+    },
+    "bram-portrait-02": {
+      "characterId": "bram",
+      "expressionId": "gentle-smile",
+      "status": "기준 충족",
+      "note": "기준 외형·허리선과 장식, 감정에 맞는 과장 없는 상체 또는 역할 고유의 실제 손·팔 자세를 확인했습니다."
+    },
+    "bram-portrait-03": {
+      "characterId": "bram",
+      "expressionId": "surprise",
+      "status": "수정 필요",
+      "note": "상체와 두 팔이 기본 자세와 거의 같아 눈·입 외 신체의 놀람 표현이 약합니다."
+    },
+    "bram-portrait-05": {
+      "characterId": "bram",
+      "expressionId": "thoughtful",
+      "status": "기준 충족",
+      "note": "기준 외형·허리선과 장식, 감정에 맞는 과장 없는 상체 또는 역할 고유의 실제 손·팔 자세를 확인했습니다."
+    },
+    "belpina-portrait-01": {
+      "characterId": "belpina",
+      "expressionId": "neutral",
+      "status": "기준 충족",
+      "note": "기준 외형·허리선과 장식, 감정에 맞는 과장 없는 상체 또는 역할 고유의 실제 손·팔 자세를 확인했습니다."
+    },
+    "belpina-portrait-02": {
+      "characterId": "belpina",
+      "expressionId": "gentle-smile",
+      "status": "기준 충족",
+      "note": "기준 외형·허리선과 장식, 감정에 맞는 과장 없는 상체 또는 역할 고유의 실제 손·팔 자세를 확인했습니다."
+    },
+    "belpina-portrait-03": {
+      "characterId": "belpina",
+      "expressionId": "surprise",
+      "status": "수정 필요",
+      "note": "상체 후퇴와 손의 반응이 약해, 손과 어깨가 함께 반응하는 놀람을 재작화합니다."
+    },
+    "kyle-portrait-01": {
+      "characterId": "kyle",
+      "expressionId": "neutral",
+      "status": "기준 충족",
+      "note": "기준 외형·허리선과 장식, 감정에 맞는 과장 없는 상체 또는 역할 고유의 실제 손·팔 자세를 확인했습니다."
+    },
+    "kyle-portrait-02": {
+      "characterId": "kyle",
+      "expressionId": "gentle-smile",
+      "status": "기준 충족",
+      "note": "기준 외형·허리선과 장식, 감정에 맞는 과장 없는 상체 또는 역할 고유의 실제 손·팔 자세를 확인했습니다."
+    },
+    "kyle-portrait-04": {
+      "characterId": "kyle",
+      "expressionId": "flustered",
+      "status": "기준 충족",
+      "note": "기준 외형·허리선과 장식, 감정에 맞는 과장 없는 상체 또는 역할 고유의 실제 손·팔 자세를 확인했습니다."
+    },
+    "kyle-portrait-05": {
+      "characterId": "kyle",
+      "expressionId": "thoughtful",
+      "status": "기준 충족",
+      "note": "기준 외형·허리선과 장식, 감정에 맞는 과장 없는 상체 또는 역할 고유의 실제 손·팔 자세를 확인했습니다."
+    },
+    "elena-portrait-dissatisfied": {
+      "characterId": "elena",
+      "expressionId": "dissatisfied",
+      "status": "수정 필요",
+      "note": "화이트 퍼프 소매 아래에 팔·손이 거의 보이지 않고 좁은 조끼에서 하단이 끝납니다. 머리부터 자연 허리선까지 몸통을 확보합니다. 기존 자세에서 눈·입이 주로 달라져 고개·어깨·손·상체 동작으로 감정을 더 분명하게 표현합니다."
+    },
+    "elena-portrait-shy": {
+      "characterId": "elena",
+      "expressionId": "shy",
+      "status": "수정 필요",
+      "note": "화이트 퍼프 소매 아래에 팔·손이 거의 보이지 않고 좁은 조끼에서 하단이 끝납니다. 머리부터 자연 허리선까지 몸통을 확보합니다. 기존 자세에서 눈·입이 주로 달라져 고개·어깨·손·상체 동작으로 감정을 더 분명하게 표현합니다."
+    },
+    "elena-portrait-serious": {
+      "characterId": "elena",
+      "expressionId": "serious",
+      "status": "수정 필요",
+      "note": "화이트 퍼프 소매 아래에 팔·손이 거의 보이지 않고 좁은 조끼에서 하단이 끝납니다. 머리부터 자연 허리선까지 몸통을 확보합니다."
+    },
+    "elena-portrait-tired": {
+      "characterId": "elena",
+      "expressionId": "tired",
+      "status": "수정 필요",
+      "note": "화이트 퍼프 소매 아래에 팔·손이 거의 보이지 않고 좁은 조끼에서 하단이 끝납니다. 머리부터 자연 허리선까지 몸통을 확보합니다. 기존 자세에서 눈·입이 주로 달라져 고개·어깨·손·상체 동작으로 감정을 더 분명하게 표현합니다."
+    },
+    "elena-portrait-bewildered": {
+      "characterId": "elena",
+      "expressionId": "bewildered",
+      "status": "수정 필요",
+      "note": "화이트 퍼프 소매 아래에 팔·손이 거의 보이지 않고 좁은 조끼에서 하단이 끝납니다. 머리부터 자연 허리선까지 몸통을 확보합니다. 기존 자세에서 눈·입이 주로 달라져 고개·어깨·손·상체 동작으로 감정을 더 분명하게 표현합니다."
+    },
+    "elena-portrait-confident": {
+      "characterId": "elena",
+      "expressionId": "confident",
+      "status": "수정 필요",
+      "note": "화이트 퍼프 소매 아래에 팔·손이 거의 보이지 않고 좁은 조끼에서 하단이 끝납니다. 머리부터 자연 허리선까지 몸통을 확보합니다. 기존 자세에서 눈·입이 주로 달라져 고개·어깨·손·상체 동작으로 감정을 더 분명하게 표현합니다."
+    },
+    "elena-portrait-moved": {
+      "characterId": "elena",
+      "expressionId": "moved",
+      "status": "수정 필요",
+      "note": "화이트 퍼프 소매 아래에 팔·손이 거의 보이지 않고 좁은 조끼에서 하단이 끝납니다. 머리부터 자연 허리선까지 몸통을 확보합니다. 기존 자세에서 눈·입이 주로 달라져 고개·어깨·손·상체 동작으로 감정을 더 분명하게 표현합니다."
+    },
+    "belpina-portrait-serious": {
+      "characterId": "belpina",
+      "expressionId": "serious",
+      "status": "기준 충족",
+      "note": "기준 외형·허리선과 장식, 감정에 맞는 과장 없는 상체 또는 역할 고유의 실제 손·팔 자세를 확인했습니다."
+    },
+    "belpina-portrait-relaxed-smile": {
+      "characterId": "belpina",
+      "expressionId": "relaxed-smile",
+      "status": "기준 충족",
+      "note": "기준 외형·허리선과 장식, 감정에 맞는 과장 없는 상체 또는 역할 고유의 실제 손·팔 자세를 확인했습니다."
+    },
+    "belpina-portrait-teasing": {
+      "characterId": "belpina",
+      "expressionId": "teasing",
+      "status": "기준 충족",
+      "note": "기준 외형·허리선과 장식, 감정에 맞는 과장 없는 상체 또는 역할 고유의 실제 손·팔 자세를 확인했습니다."
+    },
+    "bram-portrait-hearty-laugh": {
+      "characterId": "bram",
+      "expressionId": "hearty-laugh",
+      "status": "기준 충족",
+      "note": "기준 외형·허리선과 장식, 감정에 맞는 과장 없는 상체 또는 역할 고유의 실제 손·팔 자세를 확인했습니다."
+    },
+    "bram-portrait-show-muscles": {
+      "characterId": "bram",
+      "expressionId": "show-muscles",
+      "status": "기준 충족",
+      "note": "기준 외형·허리선과 장식, 감정에 맞는 과장 없는 상체 또는 역할 고유의 실제 손·팔 자세를 확인했습니다."
+    },
+    "kyle-portrait-serious": {
+      "characterId": "kyle",
+      "expressionId": "serious",
+      "status": "기준 충족",
+      "note": "기준 외형·허리선과 장식, 감정에 맞는 과장 없는 상체 또는 역할 고유의 실제 손·팔 자세를 확인했습니다."
+    },
+    "kyle-portrait-adjust-glasses": {
+      "characterId": "kyle",
+      "expressionId": "adjust-glasses",
+      "status": "기준 충족",
+      "note": "기준 외형·허리선과 장식, 감정에 맞는 과장 없는 상체 또는 역할 고유의 실제 손·팔 자세를 확인했습니다."
+    },
+    "kyle-portrait-sweat-after-mistake": {
+      "characterId": "kyle",
+      "expressionId": "sweat-after-mistake",
+      "status": "기준 충족",
+      "note": "기준 외형·허리선과 장식, 감정에 맞는 과장 없는 상체 또는 역할 고유의 실제 손·팔 자세를 확인했습니다."
+    },
+    "marta-portrait-neutral": {
+      "characterId": "marta",
+      "expressionId": "neutral",
+      "status": "기준 충족",
+      "note": "기준 외형·허리선과 장식, 감정에 맞는 과장 없는 상체 또는 역할 고유의 실제 손·팔 자세를 확인했습니다."
+    },
+    "marta-portrait-gentle-smile": {
+      "characterId": "marta",
+      "expressionId": "gentle-smile",
+      "status": "기준 충족",
+      "note": "기준 외형·허리선과 장식, 감정에 맞는 과장 없는 상체 또는 역할 고유의 실제 손·팔 자세를 확인했습니다."
+    },
+    "marta-portrait-broad-laugh": {
+      "characterId": "marta",
+      "expressionId": "broad-laugh",
+      "status": "기준 충족",
+      "note": "기준 외형·허리선과 장식, 감정에 맞는 과장 없는 상체 또는 역할 고유의 실제 손·팔 자세를 확인했습니다."
+    },
+    "marta-portrait-surprise": {
+      "characterId": "marta",
+      "expressionId": "surprise",
+      "status": "기준 충족",
+      "note": "기준 외형·허리선과 장식, 감정에 맞는 과장 없는 상체 또는 역할 고유의 실제 손·팔 자세를 확인했습니다."
+    },
+    "marta-portrait-serious": {
+      "characterId": "marta",
+      "expressionId": "serious",
+      "status": "기준 충족",
+      "note": "기준 외형·허리선과 장식, 감정에 맞는 과장 없는 상체 또는 역할 고유의 실제 손·팔 자세를 확인했습니다."
+    },
+    "marta-portrait-ears-up": {
+      "characterId": "marta",
+      "expressionId": "ears-up",
+      "status": "기준 충족",
+      "note": "기준 외형·허리선과 장식, 감정에 맞는 과장 없는 상체 또는 역할 고유의 실제 손·팔 자세를 확인했습니다."
+    },
+    "marta-portrait-ears-down": {
+      "characterId": "marta",
+      "expressionId": "ears-down",
+      "status": "기준 충족",
+      "note": "기준 외형·허리선과 장식, 감정에 맞는 과장 없는 상체 또는 역할 고유의 실제 손·팔 자세를 확인했습니다."
+    },
+    "lilith-portrait-neutral": {
+      "characterId": "lilith",
+      "expressionId": "neutral",
+      "status": "기준 충족",
+      "note": "기준 외형·허리선과 장식, 감정에 맞는 과장 없는 상체 또는 역할 고유의 실제 손·팔 자세를 확인했습니다."
+    },
+    "lilith-portrait-gentle-smile": {
+      "characterId": "lilith",
+      "expressionId": "gentle-smile",
+      "status": "기준 충족",
+      "note": "기준 외형·허리선과 장식, 감정에 맞는 과장 없는 상체 또는 역할 고유의 실제 손·팔 자세를 확인했습니다."
+    },
+    "lilith-portrait-surprise": {
+      "characterId": "lilith",
+      "expressionId": "surprise",
+      "status": "기준 충족",
+      "note": "기준 외형·허리선과 장식, 감정에 맞는 과장 없는 상체 또는 역할 고유의 실제 손·팔 자세를 확인했습니다."
+    },
+    "lilith-portrait-angry": {
+      "characterId": "lilith",
+      "expressionId": "angry",
+      "status": "수정 필요",
+      "note": "손을 모은 자세가 중립과 같아서 좁힌 눈과 턱 외에 꾸짖는 상체 연기가 부족합니다."
+    },
+    "lilith-portrait-confident": {
+      "characterId": "lilith",
+      "expressionId": "confident",
+      "status": "기준 충족",
+      "note": "기준 외형·허리선과 장식, 감정에 맞는 과장 없는 상체 또는 역할 고유의 실제 손·팔 자세를 확인했습니다."
+    },
+    "lilith-portrait-mischievous": {
+      "characterId": "lilith",
+      "expressionId": "mischievous",
+      "status": "기준 충족",
+      "note": "기준 외형·허리선과 장식, 감정에 맞는 과장 없는 상체 또는 역할 고유의 실제 손·팔 자세를 확인했습니다."
+    },
+    "lilith-portrait-demon-poise": {
+      "characterId": "lilith",
+      "expressionId": "demon-poise",
+      "status": "기준 충족",
+      "note": "기준 외형·허리선과 장식, 감정에 맞는 과장 없는 상체 또는 역할 고유의 실제 손·팔 자세를 확인했습니다."
+    },
+    "ethan-portrait-neutral": {
+      "characterId": "ethan",
+      "expressionId": "neutral",
+      "status": "기준 충족",
+      "note": "기준 외형·허리선과 장식, 감정에 맞는 과장 없는 상체 또는 역할 고유의 실제 손·팔 자세를 확인했습니다."
+    },
+    "ethan-portrait-serious": {
+      "characterId": "ethan",
+      "expressionId": "serious",
+      "status": "기준 충족",
+      "note": "기준 외형·허리선과 장식, 감정에 맞는 과장 없는 상체 또는 역할 고유의 실제 손·팔 자세를 확인했습니다."
+    },
+    "ethan-portrait-bewildered": {
+      "characterId": "ethan",
+      "expressionId": "bewildered",
+      "status": "기준 충족",
+      "note": "기준 외형·허리선과 장식, 감정에 맞는 과장 없는 상체 또는 역할 고유의 실제 손·팔 자세를 확인했습니다."
+    },
+    "ethan-portrait-sigh": {
+      "characterId": "ethan",
+      "expressionId": "sigh",
+      "status": "기준 충족",
+      "note": "기준 외형·허리선과 장식, 감정에 맞는 과장 없는 상체 또는 역할 고유의 실제 손·팔 자세를 확인했습니다."
+    },
+    "ethan-portrait-resignation": {
+      "characterId": "ethan",
+      "expressionId": "resignation",
+      "status": "기준 충족",
+      "note": "기준 외형·허리선과 장식, 감정에 맞는 과장 없는 상체 또는 역할 고유의 실제 손·팔 자세를 확인했습니다."
+    },
+    "ethan-portrait-absurdity": {
+      "characterId": "ethan",
+      "expressionId": "absurdity",
+      "status": "기준 충족",
+      "note": "기준 외형·허리선과 장식, 감정에 맞는 과장 없는 상체 또는 역할 고유의 실제 손·팔 자세를 확인했습니다."
+    },
+    "ethan-portrait-deadpan": {
+      "characterId": "ethan",
+      "expressionId": "deadpan",
+      "status": "기준 충족",
+      "note": "기준 외형·허리선과 장식, 감정에 맞는 과장 없는 상체 또는 역할 고유의 실제 손·팔 자세를 확인했습니다."
+    },
+    "marta-portrait-angry": {
+      "characterId": "marta",
+      "expressionId": "angry",
+      "status": "신규 검수 완료",
+      "note": "양손을 허리에 얹고 상체를 조금 숙여 훈계하는 자세가 읽힙니다. 팔꿈치·손목과 자연 허리선, 납작하게 기울어진 여우 귀, 초록 눈과 주근깨, 땋은 머리와 잎 장식을 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+    },
+    "marta-portrait-dissatisfied": {
+      "characterId": "marta",
+      "expressionId": "dissatisfied",
+      "status": "신규 검수 완료",
+      "note": "두 팔이 몸통을 가로지르고 손가락이 반대편 소매에 놓입니다. 상체는 비껴서고 눈은 상대를 향해 불만이 읽힙니다. 기존 이끼색 조끼·여우 귀와 꼬리·녹색 눈과 전체 허리선을 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+    }
+  }
+}

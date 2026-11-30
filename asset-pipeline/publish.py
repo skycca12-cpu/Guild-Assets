@@ -59,7 +59,7 @@ def export(repo):
     checkpoint=repo/'asset-pipeline'
     checkpoint.mkdir(exist_ok=True)
     known=('catalog.py','quality.py','server.py','publish.py','lease.py','restore.py',
-           'record_visual.py','export_motion.py','strip_tools.py','requirements.txt','package.json','make_elena_walk.py','make_elena_seating.py','record_run.py','record_issue_fix.py','animation_review.py','ANIMATION-STANDARD.md','HOURLY.md','STAFF-STANDARD.md','staff.json','dialogue_catalog.py','expansion-art.json','expansion_catalog.py')
+           'record_visual.py','export_motion.py','strip_tools.py','requirements.txt','package.json','make_elena_walk.py','make_elena_seating.py','record_run.py','record_issue_fix.py','animation_review.py','ANIMATION-STANDARD.md','HOURLY.md','STAFF-STANDARD.md','staff.json','dialogue_catalog.py','expansion-art.json','expansion_catalog.py','portrait-qc.json')
     for name in known:
         payload=BASE/name
         if payload.is_file(): shutil.copyfile(payload,checkpoint/name)
@@ -68,8 +68,9 @@ def export(repo):
         if payload.is_file(): shutil.copyfile(payload,checkpoint/name)
     for file in (BASE/'dist').iterdir():
         if file.is_file(): shutil.copyfile(file,docs/file.name)
-    expansion=BASE/'expansion-art.json'
-    if expansion.is_file(): shutil.copyfile(expansion,docs/expansion.name)
+    for supplemental in ('expansion-art.json', 'portrait-qc.json'):
+        page_data=BASE/supplemental
+        if page_data.is_file(): shutil.copyfile(page_data,docs/supplemental)
     (docs/'.nojekyll').touch()
     data=snapshot()
     state_file=docs/'state.json'

@@ -23,6 +23,11 @@
   ],
   "origin": "top-left",
   "alignment": "bottom-center",
+  "composition": "head-through-natural-waist",
+  "fallback": {
+    "expression": "neutral",
+    "requireAvailable": true
+  },
   "consumers": [
     "dialogue",
     "secretary"
@@ -2975,11 +2980,13 @@
         },
         "angry": {
           "assetId": "marta-portrait-angry",
-          "available": false
+          "available": true,
+          "image": "assets/marta-portrait-angry/marta-portrait-angry.png"
         },
         "dissatisfied": {
           "assetId": "marta-portrait-dissatisfied",
-          "available": false
+          "available": true,
+          "image": "assets/marta-portrait-dissatisfied/marta-portrait-dissatisfied.png"
         },
         "sad": {
           "assetId": "marta-portrait-sad",

@@ -132,6 +132,8 @@ def dialogue_manifest(items):
         "size": [512,512],
         "origin": "top-left",
         "alignment": "bottom-center",
+        "composition": "head-through-natural-waist",
+        "fallback": {"expression": "neutral", "requireAvailable": True},
         "consumers": ["dialogue","secretary"],
         "characters": characters,
     }
