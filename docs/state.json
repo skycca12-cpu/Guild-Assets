@@ -3641,16 +3641,43 @@
         96
       ],
       "species": "succubus",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "belpina_walk_left_01.png",
+          "belpina_walk_left_02.png",
+          "belpina_walk_left_03.png",
+          "belpina_walk_left_04.png",
+          "belpina_walk_left_05.png",
+          "belpina_walk_left_06.png"
+        ],
+        "metadata": "belpina_walk_left_animation.json",
+        "sheet": "belpina_walk_left_sheet.png",
+        "gif": "belpina_walk_left_loop.gif",
+        "preview": "belpina_walk_left_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796052099859276948,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "7fa9a033e545b955cddd4ed8a443617e4198dd8b54a6e2680c733cb5b5ff218c",
+        "visualNotes": "좌측 1–3에서 밝은 가까운 다리와 부츠가 체중을 받고 팔은 뒤로 옵니다. 4–6에서 어두운 먼 부츠가 지지하며 밝은 허벅지와 팔이 반대 위상으로 지나갑니다. 말린 뿔과 랩의 주름을 유지했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-11-30T15:21:39.858957+00:00"
+      },
+      "verifiedFrames": 6,
+      "timing": [
+        130,
+        120,
+        110,
+        130,
+        120,
+        110
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "belpina-static-up",
@@ -3751,16 +3778,43 @@
         96
       ],
       "species": "succubus",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "belpina_walk_up_01.png",
+          "belpina_walk_up_02.png",
+          "belpina_walk_up_03.png",
+          "belpina_walk_up_04.png",
+          "belpina_walk_up_05.png",
+          "belpina_walk_up_06.png"
+        ],
+        "metadata": "belpina_walk_up_animation.json",
+        "sheet": "belpina_walk_up_sheet.png",
+        "gif": "belpina_walk_up_loop.gif",
+        "preview": "belpina_walk_up_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796052100127348113,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "88201684e7b9ea3cd89110b669048f72d24da05a4818f1e2a41478eb9e6943a9",
+        "visualNotes": "후면에서 왼쪽 부츠 x40–47, 오른쪽 부츠 x47–54에 차례로 y91 접지가 보입니다. 밝은 소매가 좌우 교대하고 드레스 가장자리 아래 반대 부츠가 지나갑니다. 머리와 날개·청록 치마를 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-11-30T15:21:40.126892+00:00"
+      },
+      "verifiedFrames": 6,
+      "timing": [
+        130,
+        120,
+        110,
+        130,
+        120,
+        110
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "belpina-static-right",
@@ -56532,16 +56586,43 @@
       "direction": "right",
       "action": "walk",
       "species": "fox-person",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "marta_walk_right_01.png",
+          "marta_walk_right_02.png",
+          "marta_walk_right_03.png",
+          "marta_walk_right_04.png",
+          "marta_walk_right_05.png",
+          "marta_walk_right_06.png"
+        ],
+        "metadata": "marta_walk_right_animation.json",
+        "sheet": "marta_walk_right_sheet.png",
+        "gif": "marta_walk_right_loop.gif",
+        "preview": "marta_walk_right_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796052100335082037,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "d035945be7c3cbfd092fbda4dc1c99c1e5e77e9830459d96fcb8ffd0e933c34c",
+        "visualNotes": "우측 첫 보폭은 밝은 가까운 부츠가 접지하며 흰 소매가 뒤로 가고, 두 번째는 어두운 먼 부츠가 지지하고 흰 소매가 앞으로 옵니다. 여우 귀와 연결된 크림빛 꼬리가 걸음에 따라 자연스럽게 움직입니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-11-30T15:21:40.334781+00:00"
+      },
+      "verifiedFrames": 6,
+      "timing": [
+        130,
+        120,
+        110,
+        130,
+        120,
+        110
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "marta-sit",
@@ -60694,14 +60775,14 @@
       "revision": 0
     },
     "공통 생활 애니메이션": {
-      "done": 57,
+      "done": 60,
       "total": 216,
-      "framesDone": 266,
+      "framesDone": 284,
       "framesTotal": 1044,
       "unscoped": 0,
-      "generated": 57,
-      "filePassed": 57,
-      "visualPassed": 57,
+      "generated": 60,
+      "filePassed": 60,
+      "visualPassed": 60,
       "failed": 0,
       "revision": 0
     },
@@ -60887,14 +60968,14 @@
     }
   },
   "totals": {
-    "done": 459,
+    "done": 462,
     "total": 2304,
-    "framesDone": 740,
+    "framesDone": 758,
     "framesTotal": 6375,
     "unscoped": 0,
-    "generated": 459,
-    "filePassed": 459,
-    "visualPassed": 459,
+    "generated": 462,
+    "filePassed": 462,
+    "visualPassed": 462,
     "failed": 0,
     "revision": 0
   },
@@ -60954,8 +61035,6 @@
       "bram-talk",
       "bram-clean",
       "belpina-walk-down",
-      "belpina-walk-left",
-      "belpina-walk-up",
       "belpina-portrait-04",
       "belpina-portrait-05",
       "belpina-portrait-06",
@@ -62674,7 +62753,6 @@
       "marta-walk-down",
       "marta-walk-left",
       "marta-walk-up",
-      "marta-walk-right",
       "marta-sit",
       "marta-seated",
       "marta-stand",
@@ -62750,13 +62828,18 @@
     ],
     "next": [
       "bram-walk-left",
+      "bram-walk-right",
+      "kyle-walk-left",
       "lilith-walk-down",
       "sophia-static-down",
-      "sophia-idle-down",
-      "sophia-walk-down",
-      "sophia-static-left"
+      "sophia-idle-down"
     ],
     "history": [
+      {
+        "at": "2026-11-30T15:21:58.306525+00:00",
+        "title": "벨피나 세 방향·마르타 우측 걷기 게시",
+        "detail": "예약 실행 신규 11개·31프레임(애니메이션 24, 정지 7). 누적 462/2304개·758/6375프레임. 기존 검수 완료 교체 10개·10프레임. 벨피나 좌측 및 후면과 마르타 우측의 18px, GIF 및 접지·팔 교대를 통과시켰습니다. 일부 브람과 리리스 측면에서 후반 하중을 같은 발이 반복하는 자리를 찾아 재작화 중입니다. 새 허리 구도 검수를 통과한 초상화는 순차 게시합니다. 교체 ID elena-portrait-01, elena-portrait-03, elena-portrait-04, elena-portrait-06, elena-portrait-07, elena-portrait-dissatisfied, elena-portrait-shy, elena-portrait-bewildered, elena-portrait-confident, elena-portrait-moved."
+      },
       {
         "at": "2026-11-30T15:19:44.740984+00:00",
         "title": "엘레나 표정 7종 재작화 및 직원 표정 추가 게시",
@@ -63167,9 +63250,7 @@
           },
           "walk": {
             "missing": [
-              "down",
-              "left",
-              "up"
+              "down"
             ],
             "pending": []
           },
@@ -63187,7 +63268,7 @@
             "pending": []
           }
         },
-        "actionsPending": 26
+        "actionsPending": 24
       },
       "kyle": {
         "directions": {
@@ -64240,8 +64321,7 @@
             "missing": [
               "down",
               "left",
-              "up",
-              "right"
+              "up"
             ],
             "pending": []
           },
@@ -64331,7 +64411,7 @@
             "pending": []
           }
         },
-        "actionsPending": 20
+        "actionsPending": 19
       },
       "lilith": {
         "directions": {
@@ -64550,6 +64630,21 @@
     },
     "statusHistory": [
       {
+        "at": "2026-11-30T15:22:31.724984+00:00",
+        "title": "벨피나 좌측 걷기 · 대기 → 완료",
+        "detail": "좌측 1–3에서 밝은 가까운 다리와 부츠가 체중을 받고 팔은 뒤로 옵니다. 4–6에서 어두운 먼 부츠가 지지하며 밝은 허벅지와 팔이 반대 위상으로 지나갑니다. 말린 뿔과 랩의 주름을 유지했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-11-30T15:22:31.724984+00:00",
+        "title": "벨피나 후면 걷기 · 대기 → 완료",
+        "detail": "후면에서 왼쪽 부츠 x40–47, 오른쪽 부츠 x47–54에 차례로 y91 접지가 보입니다. 밝은 소매가 좌우 교대하고 드레스 가장자리 아래 반대 부츠가 지나갑니다. 머리와 날개·청록 치마를 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-11-30T15:22:31.724984+00:00",
+        "title": "마르타 우측 걷기 · 대기 → 완료",
+        "detail": "우측 첫 보폭은 밝은 가까운 부츠가 접지하며 흰 소매가 뒤로 가고, 두 번째는 어두운 먼 부츠가 지지하고 흰 소매가 앞으로 옵니다. 여우 귀와 연결된 크림빛 꼬리가 걸음에 따라 자연스럽게 움직입니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
         "at": "2026-11-30T15:20:19.993411+00:00",
         "title": "마르타 · 당황 · 대기 → 완료",
         "detail": "사용자 확정 피드백. #6 신규 그림체 및 허리까지 상반신 구도 유지. 대사 감정에 따라 눈/입만 교체하지 않고 자세, 고개, 어깨, 팔, 손, 시선까지 자연스럽게 변화. 훈계 예시: 양손 허리, 상체 약간 앞으로, 뾰루퉁한 표정으로 주인공에게 잔소리. 첨부 참고 자세는 대화에 있으며 이 이슈에는 이미지 미첨부.\n캐릭터별 성격에 맞는 표현: 불만 팔짱/고개 돌림, 당황 얼굴 가까이 손/시선 회피, 기쁨 손 모음, 자신감 가슴 펴기, 걱정 어깨 내림 등은 예시이며 획일적 포즈 금지. 기존 감정 ID와 대사 emotion 필드 우선 재사용, 필요한 pose/intent 매핑은 AI Studio와 호환 검토 후 추가. 대사 전환 시 해당 초상화 자연스럽게 교체, 누락 시 기본 초상화 fallback, 얼굴/체형/의상/그림체/앵커 일관성 유지. 모든 문장별 신규 이미지나 복잡한 실시간 애니메이션 필수 아님. 감정별 재사용 가능한 원화 우선, 기존 제작 중단 금지, #6과 함께 신규 생산 기준 적용 및 기존 일괄 검수. AI Studio는 실제 대화 UI에서 감정 전환/크롭/깜빡임 검수, 대사 담당은 상황에 맞는 감정 지정. 현재 구현 미검증."
@@ -64683,30 +64778,15 @@
         "at": "2026-11-30T14:03:18.290958+00:00",
         "title": "벨피나 · 고유 대기 손짓 · 수정 필요 → 완료",
         "detail": "승인 대기의 얼굴 폭·허리와 다리 높이에 맞춰 다시 그렸습니다. 팔이 어깨 옆으로 올라가 손목이 기울고 3번에 윙크한 뒤 내려옵니다. y91 지지와 밝은 뿔, 청록 랩을 유지합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-11-30T09:26:11.373524+00:00",
-        "title": "브람 후면 걷기 · 대기 → 완료",
-        "detail": "후면에서 왼쪽 부츠 접지 1–3과 오른쪽 4–6이 일관되고 반대쪽 발꿈치가 들어 올려지며 팔과 어깨가 교대합니다. 넓은 등·두꺼운 위아래 팔·가죽 띠와 무거운 평상 걷기를 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-11-30T09:26:11.373524+00:00",
-        "title": "기쁨 · 대기 → 완료",
-        "detail": "입꼬리를 부드럽게 올리고 고개를 살짝 기울인 미소입니다. 호탕한 웃음·기준과 다른 표정, 넓은 어깨·수염·스카프를 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-11-30T09:26:11.373524+00:00",
-        "title": "기쁨 · 대기 → 완료",
-        "detail": "눈을 뜬 채 뺨과 입꼬리를 올린 부드러운 웃음이 여유·능청 포즈와 구분됩니다. 밝은 말린 뿔·긴 머리·청록 랩과 초승달 장식이 기본과 일치합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
       }
     ],
     "schedulerRun": {
-      "at": "2026-11-30T15:19:59.182254+00:00",
+      "at": "2026-11-30T15:22:11.815025+00:00",
       "status": "produced",
-      "detail": "예약 실행 신규 8개·13프레임(애니메이션 6, 정지 7). 누적 459/2304개·740/6375프레임. 기존 검수 완료 교체 10개·10프레임. 엘레나 7점의 감정을 시선뿐 아니라 손·어깨와 몸통으로 재작화했습니다. 에단 피곤함·마르타 당황·리리스 웃음을 신규 검수했습니다. 카메라와 원래 공개 파일 경로를 유지했습니다. 다음 묶음에 걷기 교대 수정, 나머지 초상화 재작화 및 신규 태도가 있습니다. 교체 ID elena-portrait-01, elena-portrait-03, elena-portrait-04, elena-portrait-06, elena-portrait-07, elena-portrait-dissatisfied, elena-portrait-shy, elena-portrait-bewildered, elena-portrait-confident, elena-portrait-moved. 신규 ID 및 검수 프레임 portrait bram-portrait-04 1, marta-portrait-flustered 1, marta-portrait-angry 1, marta-portrait-dissatisfied 1, lilith-portrait-broad-laugh 1, lilith-portrait-dissatisfied 1, ethan-portrait-tired 1 / animation belpina-walk-right 6.",
-      "verifiedAssets": 459,
-      "verifiedFrames": 740
+      "detail": "예약 실행 신규 11개·31프레임(애니메이션 24, 정지 7). 누적 462/2304개·758/6375프레임. 기존 검수 완료 교체 10개·10프레임. 벨피나 좌측 및 후면과 마르타 우측의 18px, GIF 및 접지·팔 교대를 통과시켰습니다. 일부 브람과 리리스 측면에서 후반 하중을 같은 발이 반복하는 자리를 찾아 재작화 중입니다. 새 허리 구도 검수를 통과한 초상화는 순차 게시합니다. 교체 ID elena-portrait-01, elena-portrait-03, elena-portrait-04, elena-portrait-06, elena-portrait-07, elena-portrait-dissatisfied, elena-portrait-shy, elena-portrait-bewildered, elena-portrait-confident, elena-portrait-moved. 신규 ID 및 검수 프레임 portrait bram-portrait-04 1, marta-portrait-flustered 1, marta-portrait-angry 1, marta-portrait-dissatisfied 1, lilith-portrait-broad-laugh 1, lilith-portrait-dissatisfied 1, ethan-portrait-tired 1 / animation belpina-walk-left 6, belpina-walk-up 6, belpina-walk-right 6, marta-walk-right 6.",
+      "verifiedAssets": 462,
+      "verifiedFrames": 758
     }
   },
-  "generatedAt": "2026-11-30T15:20:19.993411+00:00"
+  "generatedAt": "2026-11-30T15:22:31.724984+00:00"
 }
