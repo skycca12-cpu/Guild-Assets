@@ -3143,16 +3143,25 @@
         96
       ],
       "species": "succubus",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "belpina-static-down.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796022497436468162,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "51f0b05de5f0c94da632318c5df482d61374b014412fbb44d550e891cf365287",
+        "visualNotes": "앞쪽의 작은 상아색 뿔 두 개와 자주색 날개, 라일락 소매와 청록 의상이 보입니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다.",
+        "visualCheckedAt": "2026-11-30T07:08:17.436255+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "96×96 투명 정지 방향 PNG. 게임 drawSize 18px, 실제 위치·이동 미검증."
     },
     {
       "id": "belpina-idle-down",
@@ -3221,16 +3230,25 @@
         96
       ],
       "species": "succubus",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "belpina-static-left.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796022497531818082,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "af725ae4c3dbb07d07f3b5250ba1887731ee23cfad1369876cbba5cb99bad446",
+        "visualNotes": "왼쪽 옆얼굴과 작은 뿔, 긴 머리 뒤로 접힌 자주색 둥근 날개 윤곽을 확대에서 확인했습니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다.",
+        "visualCheckedAt": "2026-11-30T07:08:17.531587+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "96×96 투명 정지 방향 PNG. 게임 drawSize 18px, 실제 위치·이동 미검증."
     },
     {
       "id": "belpina-idle-left",
@@ -3299,16 +3317,25 @@
         96
       ],
       "species": "succubus",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "belpina-static-up.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796022497616176741,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "0a38b5e83184ce441053107137af945d1a19de14c47d0ae005460c8b134409d8",
+        "visualNotes": "후면의 긴 웨이브 머리와 양쪽 날개가 초상화와 이어지며 눈과 앞면 장식이 가려져 있습니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다.",
+        "visualCheckedAt": "2026-11-30T07:08:17.615952+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "96×96 투명 정지 방향 PNG. 게임 drawSize 18px, 실제 위치·이동 미검증."
     },
     {
       "id": "belpina-idle-up",
@@ -3377,16 +3404,25 @@
         96
       ],
       "species": "succubus",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "belpina-static-right.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796022497694250270,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "1f583605396cdc66247d35e77d9b96a28582321eaa851b713abe31e3cbcfa328",
+        "visualNotes": "오른쪽으로 향하는 얼굴, 상아색 뿔과 머리 뒤로 보이는 자주색 날개, 청록 의상과 소매를 확인했습니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다.",
+        "visualCheckedAt": "2026-11-30T07:08:17.694042+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "96×96 투명 정지 방향 PNG. 게임 drawSize 18px, 실제 위치·이동 미검증."
     },
     {
       "id": "belpina-idle-right",
@@ -3454,16 +3490,25 @@
       ],
       "species": "succubus",
       "expression": "neutral",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "belpina-portrait-01.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796022497351148134,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "0bfa83f4b7a3124926bb970f3c9cbd1555976d0d16681188dca6141d3262f545",
+        "visualNotes": "가느다란 체형, 와인색 긴 머리, 연보라 피부·눈, 상아색 말린 뿔, 작고 둥근 날개, 라일락 깃과 청록 랩·은색 금속 장식을 4방향 SD와 대조했습니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다.",
+        "visualCheckedAt": "2026-11-30T07:08:17.350495+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "512×512 투명 대화·비서 공용 초상화. 실제 게임 연결 미검증."
     },
     {
       "id": "belpina-portrait-02",
@@ -41762,16 +41807,25 @@
       "character": "elena",
       "expression": "tired",
       "species": "human",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "elena-portrait-tired.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796022524385891991,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "1e010a872720a98ace300d77e0ee8783f4fd0831ed45d6e6af7c0aab718146a3",
+        "visualNotes": "무거운 눈꺼풀과 하품에 가까운 작은 입이 피곤함으로 읽힙니다. 독립 검수에서 올라간 눈썹과 크게 뜬 눈의 놀람과 구분했고 원본·표시 크기·복장·투명 배경을 확인했습니다.",
+        "visualCheckedAt": "2026-11-30T07:08:44.385566+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "512×512 투명 대화·비서 공용 초상화. 실제 게임 연결 미검증."
     },
     {
       "id": "elena-portrait-bewildered",
@@ -41821,16 +41875,25 @@
       "character": "elena",
       "expression": "confident",
       "species": "human",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "elena-portrait-confident.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796022497049918503,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "d845722c935a4f6a27cfa9297889979bf11c8b498216218fbc93c37bf8885a3b",
+        "visualNotes": "고개가 약간 들리고 한쪽 입꼬리가 올라갑니다. 기본 및 양쪽으로 미소 짓는 기쁨과 구분했습니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다.",
+        "visualCheckedAt": "2026-11-30T07:08:17.049598+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "512×512 투명 대화·비서 공용 초상화. 실제 게임 연결 미검증."
     },
     {
       "id": "elena-portrait-moved",
@@ -42905,16 +42968,25 @@
       "character": "marta",
       "expression": "neutral",
       "species": "fox-person",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "marta-portrait-neutral.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796022497910649487,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "d50b83212ada7c278edf152d0cb62823889b4ade8cda6730ff13376706b08891",
+        "visualNotes": "녹색 눈, 주근깨, 밝은 끝의 여우 귀와 연결된 꼬리, 사선 끈과 이끼색 조끼·크림 소매를 4방향 SD와 대조했습니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다.",
+        "visualCheckedAt": "2026-11-30T07:08:17.910326+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "512×512 투명 대화·비서 공용 초상화. 실제 게임 연결 미검증."
     },
     {
       "id": "marta-portrait-gentle-smile",
@@ -54992,16 +55064,25 @@
       "direction": "down",
       "action": "static",
       "species": "fox-person",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "marta-static-down.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796022497990249081,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "42d4cdf61ab10ff75dd3e4c10fda0196d284178ac2160fac95ca8a59b97225e3",
+        "visualNotes": "여우 귀와 밝은 꼬리 끝, 크림 목도리, 사선 가방 끈과 이끼색 옷이 확인됩니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다.",
+        "visualCheckedAt": "2026-11-30T07:08:17.989986+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "96×96 투명 정지 방향 PNG. 게임 drawSize 18px, 실제 위치·이동 미검증."
     },
     {
       "id": "marta-idle-down",
@@ -55070,16 +55151,25 @@
       "direction": "left",
       "action": "static",
       "species": "fox-person",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "marta-static-left.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796022498080575273,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "c35d1440a3ce3c94179762753fe06d11a661eede09e024029688871f2f627090",
+        "visualNotes": "왼쪽 얼굴 반대편에서 엉덩이로 이어진 꼬리와 여우 귀가 보이며 크림 소매·부츠를 비교했습니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다.",
+        "visualCheckedAt": "2026-11-30T07:08:18.080345+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "96×96 투명 정지 방향 PNG. 게임 drawSize 18px, 실제 위치·이동 미검증."
     },
     {
       "id": "marta-idle-left",
@@ -55148,16 +55238,25 @@
       "direction": "up",
       "action": "static",
       "species": "fox-person",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "marta-static-up.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796022498164615655,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "786b563f8f5e6faf676f657ff2c5a4da807c8fdd25a54f3b6ebdb74d470a99c0",
+        "visualNotes": "두 개의 여우 귀와 등 뒤 중앙의 꼬리, 후면 가방 끈, 소매가 보이고 얼굴은 가려집니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다.",
+        "visualCheckedAt": "2026-11-30T07:08:18.164330+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "96×96 투명 정지 방향 PNG. 게임 drawSize 18px, 실제 위치·이동 미검증."
     },
     {
       "id": "marta-idle-up",
@@ -55226,16 +55325,25 @@
       "direction": "right",
       "action": "static",
       "species": "fox-person",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "marta-static-right.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796022498248289436,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "001ad91403c6c466881cba33a9d5bd2b4a594436bb31ffe9437d4aee4a0bc3c7",
+        "visualNotes": "오른쪽을 향한 얼굴 뒤에 밝은 끝의 꼬리가 이어집니다. 여우 귀와 조끼·부츠가 반대 측면과 일치합니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다.",
+        "visualCheckedAt": "2026-11-30T07:08:18.248046+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "96×96 투명 정지 방향 PNG. 게임 drawSize 18px, 실제 위치·이동 미검증."
     },
     {
       "id": "marta-idle-right",
@@ -58085,14 +58193,14 @@
   ],
   "categories": {
     "주요 등장인물": {
-      "done": 8,
+      "done": 16,
       "total": 36,
-      "framesDone": 8,
+      "framesDone": 16,
       "framesTotal": 36,
       "unscoped": 0,
-      "generated": 8,
-      "filePassed": 8,
-      "visualPassed": 8,
+      "generated": 16,
+      "filePassed": 16,
+      "visualPassed": 16,
       "failed": 0,
       "revision": 0
     },
@@ -58109,14 +58217,14 @@
       "revision": 0
     },
     "초상화": {
-      "done": 15,
+      "done": 19,
       "total": 720,
-      "framesDone": 15,
+      "framesDone": 19,
       "framesTotal": 720,
       "unscoped": 0,
-      "generated": 15,
-      "filePassed": 15,
-      "visualPassed": 15,
+      "generated": 19,
+      "filePassed": 19,
+      "visualPassed": 19,
       "failed": 0,
       "revision": 0
     },
@@ -58266,14 +58374,14 @@
     }
   },
   "totals": {
-    "done": 325,
+    "done": 337,
     "total": 2284,
-    "framesDone": 448,
+    "framesDone": 460,
     "framesTotal": 6334,
     "unscoped": 0,
-    "generated": 325,
-    "filePassed": 325,
-    "visualPassed": 325,
+    "generated": 337,
+    "filePassed": 337,
+    "visualPassed": 337,
     "failed": 0,
     "revision": 0
   },
@@ -58347,19 +58455,14 @@
       "bram-deliver",
       "bram-talk",
       "bram-clean",
-      "belpina-static-down",
       "belpina-idle-down",
       "belpina-walk-down",
-      "belpina-static-left",
       "belpina-idle-left",
       "belpina-walk-left",
-      "belpina-static-up",
       "belpina-idle-up",
       "belpina-walk-up",
-      "belpina-static-right",
       "belpina-idle-right",
       "belpina-walk-right",
-      "belpina-portrait-01",
       "belpina-portrait-02",
       "belpina-portrait-03",
       "belpina-portrait-04",
@@ -59584,8 +59687,6 @@
       "monster-exclusive-01",
       "monster-exclusive-02",
       "monster-exclusive-03",
-      "elena-portrait-tired",
-      "elena-portrait-confident",
       "sophia-portrait-dissatisfied",
       "sophia-portrait-shy",
       "sophia-portrait-serious",
@@ -59627,7 +59728,6 @@
       "player-portrait-bewildered",
       "player-portrait-confident",
       "player-portrait-moved",
-      "marta-portrait-neutral",
       "marta-portrait-gentle-smile",
       "marta-portrait-broad-laugh",
       "marta-portrait-surprise",
@@ -60127,16 +60227,12 @@
       "monster-17-portrait-bewildered",
       "monster-17-portrait-confident",
       "monster-17-portrait-moved",
-      "marta-static-down",
       "marta-idle-down",
       "marta-walk-down",
-      "marta-static-left",
       "marta-idle-left",
       "marta-walk-left",
-      "marta-static-up",
       "marta-idle-up",
       "marta-walk-up",
-      "marta-static-right",
       "marta-idle-right",
       "marta-walk-right",
       "marta-sit",
@@ -60242,14 +60338,19 @@
       "crop-turnip-harvest"
     ],
     "next": [
-      "marta-portrait-neutral",
       "lilith-portrait-neutral",
-      "belpina-portrait-01",
       "bram-portrait-01",
       "kyle-portrait-01",
-      "elena-portrait-tired"
+      "sophia-static-down",
+      "sophia-idle-down",
+      "sophia-walk-down"
     ],
     "history": [
+      {
+        "at": "2026-11-30T07:10:02.690690+00:00",
+        "title": "마르타·벨피나 및 엘레나 표정 게시",
+        "detail": "이번 작업에서 신규 22개·22프레임을 검수했습니다. 에단·마르타·벨피나의 기준 초상화와 4방향 정지, 엘레나의 남은 공통 표정 7개가 완료되었습니다. 리리스·브람·카일과 특수 포즈는 제작·검수 중입니다."
+      },
       {
         "at": "2026-11-30T07:06:40.198470+00:00",
         "title": "자율 제작 규정·대화 목록 및 첫 에셋 묶음 게시",
@@ -60574,12 +60675,7 @@
       "belpina": {
         "directions": {
           "static": {
-            "missing": [
-              "down",
-              "left",
-              "up",
-              "right"
-            ],
+            "missing": [],
             "pending": []
           },
           "idle": {
@@ -61660,12 +61756,7 @@
       "marta": {
         "directions": {
           "static": {
-            "missing": [
-              "down",
-              "left",
-              "up",
-              "right"
-            ],
+            "missing": [],
             "pending": []
           },
           "idle": {
@@ -61994,6 +62085,66 @@
     },
     "statusHistory": [
       {
+        "at": "2026-11-30T07:10:13.464281+00:00",
+        "title": "벨피나 정면 정지 · 대기 → 완료",
+        "detail": "앞쪽의 작은 상아색 뿔 두 개와 자주색 날개, 라일락 소매와 청록 의상이 보입니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다."
+      },
+      {
+        "at": "2026-11-30T07:10:13.464281+00:00",
+        "title": "벨피나 좌측 정지 · 대기 → 완료",
+        "detail": "왼쪽 옆얼굴과 작은 뿔, 긴 머리 뒤로 접힌 자주색 둥근 날개 윤곽을 확대에서 확인했습니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다."
+      },
+      {
+        "at": "2026-11-30T07:10:13.464281+00:00",
+        "title": "벨피나 후면 정지 · 대기 → 완료",
+        "detail": "후면의 긴 웨이브 머리와 양쪽 날개가 초상화와 이어지며 눈과 앞면 장식이 가려져 있습니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다."
+      },
+      {
+        "at": "2026-11-30T07:10:13.464281+00:00",
+        "title": "벨피나 우측 정지 · 대기 → 완료",
+        "detail": "오른쪽으로 향하는 얼굴, 상아색 뿔과 머리 뒤로 보이는 자주색 날개, 청록 의상과 소매를 확인했습니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다."
+      },
+      {
+        "at": "2026-11-30T07:10:13.464281+00:00",
+        "title": "기본 · 대기 → 완료",
+        "detail": "가느다란 체형, 와인색 긴 머리, 연보라 피부·눈, 상아색 말린 뿔, 작고 둥근 날개, 라일락 깃과 청록 랩·은색 금속 장식을 4방향 SD와 대조했습니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다."
+      },
+      {
+        "at": "2026-11-30T07:10:13.464281+00:00",
+        "title": "엘레나 · 피곤함 · 대기 → 완료",
+        "detail": "무거운 눈꺼풀과 하품에 가까운 작은 입이 피곤함으로 읽힙니다. 독립 검수에서 올라간 눈썹과 크게 뜬 눈의 놀람과 구분했고 원본·표시 크기·복장·투명 배경을 확인했습니다."
+      },
+      {
+        "at": "2026-11-30T07:10:13.464281+00:00",
+        "title": "엘레나 · 자신감 · 대기 → 완료",
+        "detail": "고개가 약간 들리고 한쪽 입꼬리가 올라갑니다. 기본 및 양쪽으로 미소 짓는 기쁨과 구분했습니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다."
+      },
+      {
+        "at": "2026-11-30T07:10:13.464281+00:00",
+        "title": "마르타 · 기본 · 대기 → 완료",
+        "detail": "녹색 눈, 주근깨, 밝은 끝의 여우 귀와 연결된 꼬리, 사선 끈과 이끼색 조끼·크림 소매를 4방향 SD와 대조했습니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다."
+      },
+      {
+        "at": "2026-11-30T07:10:13.464281+00:00",
+        "title": "마르타 정면 정지 · 대기 → 완료",
+        "detail": "여우 귀와 밝은 꼬리 끝, 크림 목도리, 사선 가방 끈과 이끼색 옷이 확인됩니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다."
+      },
+      {
+        "at": "2026-11-30T07:10:13.464281+00:00",
+        "title": "마르타 좌측 정지 · 대기 → 완료",
+        "detail": "왼쪽 얼굴 반대편에서 엉덩이로 이어진 꼬리와 여우 귀가 보이며 크림 소매·부츠를 비교했습니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다."
+      },
+      {
+        "at": "2026-11-30T07:10:13.464281+00:00",
+        "title": "마르타 후면 정지 · 대기 → 완료",
+        "detail": "두 개의 여우 귀와 등 뒤 중앙의 꼬리, 후면 가방 끈, 소매가 보이고 얼굴은 가려집니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다."
+      },
+      {
+        "at": "2026-11-30T07:10:13.464281+00:00",
+        "title": "마르타 우측 정지 · 대기 → 완료",
+        "detail": "오른쪽을 향한 얼굴 뒤에 밝은 끝의 꼬리가 이어집니다. 여우 귀와 조끼·부츠가 반대 측면과 일치합니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다."
+      },
+      {
         "at": "2026-11-30T07:06:49.635264+00:00",
         "title": "엘레나 · 불만 · 대기 → 완료",
         "detail": "눈꺼풀이 내려가고 한쪽 눈썹과 입이 비대칭입니다. 독립 검수에서 기존 분노의 강한 눈썹과 구분했습니다. 투명 배경·원본과 표시 크기를 확인했습니다."
@@ -62082,75 +62233,15 @@
         "at": "2026-11-30T06:52:46.624410+00:00",
         "title": "윙크 · 대기 → 완료",
         "detail": "화면 왼쪽 눈만 감고 다른 눈은 호박색으로 떠 있으며 작은 미소가 보입니다. 투명 원본과 72px 축소에서 양 눈을 감은 웃음과 구분됩니다."
-      },
-      {
-        "at": "2026-11-30T06:46:45.120765+00:00",
-        "title": "기본 · 대기 → 완료",
-        "detail": "정면·측면 확정 스프라이트와 꿀빛 올림머리, 주황 리본, 호박색 눈, 흰 소매, 갈색 금장 조끼와 금색 목걸이를 비교했습니다. 512px 투명 바탕과 128px·72px 대화용 축소에서 기본 표정을 확인했습니다."
-      },
-      {
-        "at": "2026-11-29T23:16:13.650239+00:00",
-        "title": "소 걷기 · 대기 → 완료",
-        "detail": "전방 접지 굽이 밝은 가까운 쪽에서 짙은 먼 쪽으로 바뀝니다. 반대쪽 뒷굽은 배 아래를 통과하며 하중을 옮깁니다. 18px에서 긴 앞굽 접지와 양 발이 모이는 자세가 구분됩니다. 물체 도움 없이 앞뒤 굽과 목의 따라가는 움직임에서 전진 보행이 읽힙니다. 성체 기준의 크림색 몸·갈색 반점·짧은 뿔·젖통을 매 상태에서 볼 수 있습니다. 대칭 접지 사이에 굽 교대가 유지되며 반복에서 몸통이 끊기지 않습니다."
-      },
-      {
-        "at": "2026-11-29T23:16:13.650239+00:00",
-        "title": "소 먹기 · 대기 → 완료",
-        "detail": "앞굽을 지탱한 채 목과 어깨가 굽고 주둥이가 앞굽의 지면 가까이 닿았다가 조금 올라옵니다. 18px에서 곧게 선 목과 굽 옆까지 낮아진 주둥이가 구분됩니다. 풀과 구유 없이도 낮은 주둥이와 작은 저작 준비가 보입니다. 갈색 반점·뿔·젖통 위치를 성체 기준으로 유지하고 첫 후보의 구워진 회색 배경을 제거한 새 드로잉을 사용했습니다. 천천히 내린 뒤 낮은 상태에서 잠깐 씹고 돌아옵니다."
-      },
-      {
-        "at": "2026-11-29T23:16:13.650239+00:00",
-        "title": "소 수면 · 대기 → 완료",
-        "detail": "앞굽과 무릎이 먼저 낮아지고 뒷다리를 옆구리 쪽으로 접은 뒤 가슴과 다리로 무게를 받칩니다. 18px에서 가슴을 낮출 때 남은 뒷굽과 바닥 가까운 몸통이 구별됩니다. 누울 자리를 합성하지 않아도 머리를 내리고 쉼으로 들어가는 동작을 확인했습니다. 크림 털과 연갈색 반점·뿔을 유지했고 접힌 몸의 무늬는 윤곽을 따릅니다. 엎디는 움직임 후 머리와 옆구리만 작게 진정됩니다."
-      },
-      {
-        "at": "2026-11-29T23:16:13.650239+00:00",
-        "title": "소 착유 · 대기 → 완료",
-        "detail": "뒷굽을 옮겨 자세를 잡고 앞굽과 뒷굽이 몸통을 받칩니다. 꼬리가 젖통에서 멀어져 3번 포즈의 우유 줄기가 그 아래에 이어집니다. 18px 기준으로는 3번 포즈 한 곳에서만 젖통 아래의 아이보리 픽셀 두 줄이 확인됩니다. 너무 가늘던 첫 줄기의 윤곽과 길이를 보정했습니다. 양동이와 사람이 없고, 한 박자 동안 안정된 뒷다리 사이에 젖통과 출발점이 이어져 착유로 읽힙니다. 성체의 짧은 뿔·젖통·크림색 및 연갈색 반점과 굽을 유지했습니다. 짧게 나온 우유가 복귀 포즈에서는 사라져 네 상태로 구분됩니다."
-      },
-      {
-        "at": "2026-11-29T23:16:13.650239+00:00",
-        "title": "돼지 걷기 · 대기 → 완료",
-        "detail": "짧은 앞굽의 접촉이 밝은 카메라 쪽에서 짙은 반대쪽으로 옮겨가고 뒷굽은 그 사이 몸통 밑을 통과합니다. 18px에서 벌어졌다 모이는 굽과 둥근 몸통의 지지가 보입니다. 소품 없이 코를 정면으로 두고 네 다리가 전진하는 모습이 읽힙니다. 분홍 등과 말린 꼬리, 갈빛 굽과 눈을 성장 스프라이트와 비교했습니다. 양쪽 앞굽 접지와 모아지는 굽이 번갈아 나옵니다."
-      },
-      {
-        "at": "2026-11-29T23:16:13.650239+00:00",
-        "title": "돼지 먹기 · 대기 → 완료",
-        "detail": "주둥이를 내릴 때 어깨가 같이 낮아지고 앞굽을 짚은 채 주둥이를 밀었다 들어 저작합니다. 18px에서 귓바퀴와 등이 고정된 동안 바닥의 주둥이가 오르내립니다. 먹이 없이도 주둥이를 바닥 쪽으로 밀어 먹이를 뒤지는 모양이 읽힙니다. 분홍 털과 말린 꼬리, 짧은 다리와 두툼한 몸통 비율이 일관됩니다. 탐색·머리 하강·짧은 저작의 순서가 구분됩니다."
-      },
-      {
-        "at": "2026-11-29T23:16:13.650239+00:00",
-        "title": "돼지 수면 · 대기 → 완료",
-        "detail": "앞쪽 무게를 내리며 다리를 접고, 엉덩이와 턱을 낮춘 뒤 옆구리가 넓게 닿습니다. 18px에서도 높은 엉덩이와 바닥으로 내려앉은 몸통의 높이가 분명히 다릅니다. 깔개 없이도 눈을 감고 턱을 받치는 잠자리 자세로 읽힙니다. 분홍 주둥이·갈빛 굽·말린 꼬리 및 명암을 남기며 척추와 흉곽을 굽혔습니다. 눕고 나면 턱과 옆구리만 미세하게 움직입니다."
-      },
-      {
-        "at": "2026-11-29T23:16:13.650239+00:00",
-        "title": "닭 걷기 · 대기 → 완료",
-        "detail": "두 발의 색과 가려짐이 바뀝니다. 밝은 앞발이 닿을 때에는 다른 발가락이 뒤쪽에서 밀고 다음에는 어두운 발이 앞쪽에서 받칩니다. 18px에서도 길게 벌린 발과 가슴 아래로 모이는 발이 구분됩니다. 도구 없이도 발과 가슴의 리듬이 걷기로 읽힙니다. 성체의 붉은 볏과 밝은 날개를 유지하고 먼저 보였던 흰 테두리는 재작화로 제거했습니다. 두 지지 프레임 사이에 발이 들어 지나가는 프레임이 반복됩니다."
-      },
-      {
-        "at": "2026-11-29T23:16:13.650239+00:00",
-        "title": "닭 모이 쪼기 · 대기 → 완료",
-        "detail": "가슴 앞으로 체중을 보내며 목이 길게 접히고 부리가 발 앞 지면까지 내려갑니다. 뒤쪽 몸통은 균형을 유지합니다. 18px에서 위로 든 부리와 접지하는 부리가 구별됩니다. 모이 없이도 한 번 내려찍고 목을 당기는 짧은 쪼기가 보입니다. 갈색 성체의 붉은 볏·밝은 날개·갈색 꼬리가 계속 유지됩니다. 내려가려는 준비보다 실제 쪼기가 짧고 복귀도 읽힙니다."
-      },
-      {
-        "at": "2026-11-29T23:16:13.650239+00:00",
-        "title": "닭 수면 · 대기 → 완료",
-        "detail": "주황 발을 가슴 아래로 접고 배와 꼬리가 낮아진 뒤 목이 뒤로 돌아 날개 틈에 부리를 댑니다. 18px에서 선 머리와 낮고 둥근 잠든 몸통 차이가 남습니다. 둥지 없이도 발을 접고 부리를 날개에 숨기는 잠자세를 읽었습니다. 붉은 볏과 같은 황갈색 날개·꼬리 명암을 확인했습니다. 마지막 두 상태는 접지 위치를 유지하며 목과 날개가 미세하게 움직입니다."
-      },
-      {
-        "at": "2026-11-29T23:10:35.951342+00:00",
-        "title": "몬스터 도감 및 공략 서가 · 대기 → 완료",
-        "detail": "촘촘한 책등 사이 간격과 양끝 황동 기둥 및 열린 책장 외곽을 확인했습니다. 원본 해상도·확대·투명 배경에서 확인했습니다."
       }
     ],
     "schedulerRun": {
-      "at": "2026-11-30T07:06:43.798799+00:00",
+      "at": "2026-11-30T07:10:06.775452+00:00",
       "status": "produced",
-      "detail": "직원 종족·개별 복장과 자율 제작 규정을 적용했습니다. 신규 검수 10개·10프레임. 에단 기본 초상화·4방향 정지 및 엘레나 공통 표정 5개를 자동·자체·독립 시각 검수하고 게시합니다. 기존 ID와 파일을 보존하고 감정별 조회 목록에 연결했습니다. 마르타·리리스·벨피나·브람·카일의 기준 외형과 나머지 엘레나 표정을 작업 중입니다.",
-      "verifiedAssets": 325,
-      "verifiedFrames": 448
+      "detail": "이번 작업에서 신규 22개·22프레임을 검수했습니다. 에단·마르타·벨피나의 기준 초상화와 4방향 정지, 엘레나의 남은 공통 표정 7개가 완료되었습니다. 리리스·브람·카일과 특수 포즈는 제작·검수 중입니다.",
+      "verifiedAssets": 337,
+      "verifiedFrames": 460
     }
   },
-  "generatedAt": "2026-11-30T07:06:49.635264+00:00"
+  "generatedAt": "2026-11-30T07:10:13.464281+00:00"
 }

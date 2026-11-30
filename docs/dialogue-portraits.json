@@ -93,7 +93,8 @@
         },
         "tired": {
           "assetId": "elena-portrait-tired",
-          "available": false
+          "available": true,
+          "image": "assets/elena-portrait-tired/elena-portrait-tired.png"
         },
         "bewildered": {
           "assetId": "elena-portrait-bewildered",
@@ -102,7 +103,8 @@
         },
         "confident": {
           "assetId": "elena-portrait-confident",
-          "available": false
+          "available": true,
+          "image": "assets/elena-portrait-confident/elena-portrait-confident.png"
         },
         "moved": {
           "assetId": "elena-portrait-moved",
@@ -262,7 +264,8 @@
       "expressions": {
         "neutral": {
           "assetId": "belpina-portrait-01",
-          "available": false
+          "available": true,
+          "image": "assets/belpina-portrait-01/belpina-portrait-01.png"
         },
         "gentle-smile": {
           "assetId": "belpina-portrait-02",
@@ -2930,7 +2933,8 @@
       "expressions": {
         "neutral": {
           "assetId": "marta-portrait-neutral",
-          "available": false
+          "available": true,
+          "image": "assets/marta-portrait-neutral/marta-portrait-neutral.png"
         },
         "gentle-smile": {
           "assetId": "marta-portrait-gentle-smile",
