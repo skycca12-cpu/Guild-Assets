@@ -468,6 +468,28 @@
       "action": "rescue-hover",
       "direction": "down",
       "designAssumption": "이슈 #9에 맞춘 날개 없는 상승과 부유·하강. 이동·구조 트리거와 플레이어 운반은 별도 연결."
+    },
+    {
+      "id": "exp-open-ledger",
+      "category": "소품 및 이펙트",
+      "title": "확장 · 펼친 길드 장부",
+      "size": [
+        24,
+        24
+      ],
+      "interaction": false,
+      "designAssumption": "기존 닫힌 장부와 짝을 이루는 별도 펼친 지면. 독서·접수에서 공유하는 투명 도트 소품."
+    },
+    {
+      "id": "exp-guild-bed-left",
+      "category": "모험가 길드 시설",
+      "title": "확장 · 직원 숙소 침대 좌향",
+      "size": [
+        48,
+        48
+      ],
+      "interaction": true,
+      "designAssumption": "기존 목재 숙소 침대의 좌향 측면. 수면 자세를 앞에 합성할 수 있는 낮은 틀과 베개."
     }
   ],
   "integrationPreflight": {

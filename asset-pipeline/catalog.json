@@ -32211,5 +32211,46 @@
     "designAssumption": "이슈 #9에 맞춘 날개 없는 상승과 부유·하강. 이동·구조 트리거와 플레이어 운반은 별도 연결.",
     "interaction": false,
     "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증"
+  },
+  {
+    "frames": 1,
+    "kind": "sprite",
+    "id": "exp-open-ledger",
+    "category": "소품 및 이펙트",
+    "title": "확장 · 펼친 길드 장부",
+    "size": [
+      24,
+      24
+    ],
+    "interaction": false,
+    "designAssumption": "기존 닫힌 장부와 짝을 이루는 별도 펼친 지면. 독서·접수에서 공유하는 투명 도트 소품.",
+    "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증"
+  },
+  {
+    "frames": 1,
+    "kind": "sprite",
+    "id": "exp-guild-bed-left",
+    "category": "모험가 길드 시설",
+    "title": "확장 · 직원 숙소 침대 좌향",
+    "size": [
+      48,
+      48
+    ],
+    "interaction": true,
+    "designAssumption": "기존 목재 숙소 침대의 좌향 측면. 수면 자세를 앞에 합성할 수 있는 낮은 틀과 베개.",
+    "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증"
+  },
+  {
+    "id": "sophia-dialogue-background",
+    "category": "초상화",
+    "title": "소피아 · 안내 접수처 배경",
+    "frames": 1,
+    "kind": "portrait-background",
+    "size": [
+      512,
+      512
+    ],
+    "interaction": false,
+    "character": "sophia"
   }
 ]

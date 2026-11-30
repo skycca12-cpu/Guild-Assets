@@ -1,0 +1,141 @@
+{
+  "characterId": "lilith",
+  "action": "drink",
+  "direction": "left",
+  "frameSize": {
+    "width": 96,
+    "height": 96
+  },
+  "frameCount": 6,
+  "frameOrder": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "frameDurationsMs": [
+    180,
+    120,
+    120,
+    220,
+    200,
+    260
+  ],
+  "cycleDurationMs": 1100,
+  "poses": [
+    "rest",
+    "lift",
+    "approach",
+    "consume",
+    "lower",
+    "settle"
+  ],
+  "footAnchor": {
+    "x": 48,
+    "y": 92
+  },
+  "propAnchors": {
+    "hand": [
+      null,
+      {
+        "x": 49,
+        "y": 53
+      },
+      {
+        "x": 50,
+        "y": 43
+      },
+      {
+        "x": 49,
+        "y": 42
+      },
+      {
+        "x": 47,
+        "y": 49
+      },
+      null
+    ],
+    "convention": "프레임 PNG 원점에서의 프리뷰 그립. 실제 소품·손 가림과 작동 시점은 게임에서 검증해야 합니다."
+  },
+  "drawSize": 18,
+  "tileSize": 16,
+  "sampler": "nearest",
+  "loop": false,
+  "sheet": "lilith_drink_sheet.png",
+  "frames": [
+    {
+      "x": 0,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "lilith_drink_01.png"
+    },
+    {
+      "x": 96,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "lilith_drink_02.png"
+    },
+    {
+      "x": 192,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "lilith_drink_03.png"
+    },
+    {
+      "x": 288,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "lilith_drink_04.png"
+    },
+    {
+      "x": 384,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "lilith_drink_05.png"
+    },
+    {
+      "x": 480,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "lilith_drink_06.png"
+    }
+  ],
+  "seatAnchor": {
+    "x": 66,
+    "y": 74
+  },
+  "propBindings": {
+    "hand": {
+      "assetId": "effects-08",
+      "png": "effects-08.png",
+      "sourcePivot": {
+        "x": 12,
+        "y": 14
+      },
+      "previewSize": [
+        12,
+        12
+      ]
+    }
+  },
+  "furniturePreview": {
+    "assetId": "exp-guild-chair-left",
+    "layerOrder": [
+      "chair",
+      "actor"
+    ],
+    "seatAnchor": {
+      "x": 66,
+      "y": 74
+    },
+    "gameIntegration": "미검증"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "pngs": [
+    "exp-guild-bed-left.png"
+  ],
+  "previewScale": 1,
+  "notes": "확장 그래픽 개별 규격. 실제 게임의 장착·맵 배치와 연결은 미검증입니다.",
+  "designAssumption": "기존 목재 숙소 침대의 좌향 측면. 수면 자세를 앞에 합성할 수 있는 낮은 틀과 베개.",
+  "interaction": {
+    "size": {
+      "width": 48,
+      "height": 48
+    },
+    "anchor": {
+      "x": 24,
+      "y": 46
+    },
+    "mattressAnchor": {
+      "x": 24,
+      "y": 37
+    },
+    "placement": "floor",
+    "footprintTiles": [
+      2,
+      1
+    ],
+    "approach": {
+      "side": "down",
+      "distanceTiles": 1
+    },
+    "facing": "left",
+    "visibility": {
+      "pivot": "bottom-center",
+      "separateOcclusionAsset": false
+    },
+    "integration": "좌향 침대와 수면 캐릭터 합성 참고 좌표. 실제 타일·접근·가림은 미검증입니다."
+  }
+}

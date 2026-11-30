@@ -1,12 +1,17 @@
 {
   "next": [
-    "lilith-read",
-    "lilith-eat",
-    "lilith-drink",
-    "lilith-sleep",
-    "lilith-wake"
+    "sophia-portrait-09",
+    "lilith-run-left",
+    "lilith-run-right",
+    "lilith-run-down",
+    "lilith-run-up"
   ],
   "history": [
+    {
+      "at": "2026-11-30T23:35:13.159251+00:00",
+      "title": "리리스 일상 동작 다섯 가지와 합성 소품",
+      "detail": "이번 실행 신규 7개·26프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 586/2319개·1135/6404프레임. 독서·식사·음주·수면·기상 24프레임과 펼친 장부·좌향 침대를 검수했습니다. 식사·음주는 착석 높이에 맞추고 수면과 기상의 매트리스 지지점 및 바닥 접지를 맞췄습니다. 다음은 소피아 감정 카드와 리리스 달리기입니다. 신규 lilith-eat 6프레임, lilith-drink 6프레임, lilith-read 4프레임, lilith-sleep 4프레임, lilith-wake 4프레임, exp-open-ledger 1프레임, exp-guild-bed-left 1프레임."
+    },
     {
       "at": "2026-11-30T23:23:08.096310+00:00",
       "title": "리리스 착석 3단계와 운반·건네기 마무리",
