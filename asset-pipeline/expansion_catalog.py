@@ -11,7 +11,7 @@ def apply_expansion(rows):
     existing = {row["id"]: row for row in rows}
     additions = []
     for item in json.loads(BACKLOG.read_text(encoding="utf-8"))["items"]:
-        row = dict({"frames": 1, "kind": "sprite"}, **item, interaction=False,
+        row = dict({"frames": 1, "kind": "sprite", "interaction": False}, **item,
                    integration="개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증")
         key = row["id"]
         if key not in existing:

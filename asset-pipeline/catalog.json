@@ -31969,5 +31969,64 @@
     "designAssumption": "임시 장면 디자인. 밝은 회색 수염의 드워프 금속공과 녹청색 후드의 해골형 리치를 역할로 표현. 정식 게임 캐릭터 ID는 미확정.",
     "interaction": false,
     "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증"
+  },
+  {
+    "frames": 1,
+    "kind": "sprite",
+    "interaction": true,
+    "id": "exp-guild-chair-left",
+    "category": "모험가 길드 시설",
+    "title": "확장 · 1단계 목재 의자 좌향",
+    "size": [
+      32,
+      32
+    ],
+    "direction": "left",
+    "furnitureSet": "guild-stage-1-chair",
+    "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증"
+  },
+  {
+    "frames": 1,
+    "kind": "sprite",
+    "interaction": true,
+    "id": "exp-guild-chair-up",
+    "category": "모험가 길드 시설",
+    "title": "확장 · 1단계 목재 의자 후향",
+    "size": [
+      32,
+      32
+    ],
+    "direction": "up",
+    "furnitureSet": "guild-stage-1-chair",
+    "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증"
+  },
+  {
+    "frames": 1,
+    "kind": "sprite",
+    "interaction": true,
+    "id": "exp-guild-chair-right",
+    "category": "모험가 길드 시설",
+    "title": "확장 · 1단계 목재 의자 우향",
+    "size": [
+      32,
+      32
+    ],
+    "direction": "right",
+    "furnitureSet": "guild-stage-1-chair",
+    "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증"
+  },
+  {
+    "frames": 4,
+    "kind": "animation",
+    "interaction": false,
+    "id": "exp-village-oak-breeze",
+    "category": "마을 및 환경",
+    "title": "확장 · 참나무 약한 바람",
+    "size": [
+      64,
+      64
+    ],
+    "action": "breeze",
+    "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증"
   }
 ]

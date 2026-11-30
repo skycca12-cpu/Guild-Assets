@@ -1,0 +1,34 @@
+{
+  "pngs": [
+    "oak_breeze_01.png",
+    "oak_breeze_02.png",
+    "oak_breeze_03.png",
+    "oak_breeze_04.png"
+  ],
+  "durationsMs": [
+    400,
+    310,
+    360,
+    330
+  ],
+  "footAnchor": {
+    "x": 32,
+    "y": 62
+  },
+  "sheet": "oak_breeze_sheet.png",
+  "gif": "oak_breeze_loop.gif",
+  "gifLayout": "elena-review",
+  "loop": true,
+  "environment": {
+    "baseAnchorPx": [
+      32,
+      62
+    ],
+    "sizePx": [
+      64,
+      64
+    ],
+    "action": "light-breeze"
+  },
+  "notes": "참나무 약한 바람 4단계. 날씨와 바람 세기 연동은 게임에서 미검증입니다."
+}

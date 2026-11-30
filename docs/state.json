@@ -4472,16 +4472,43 @@
         96
       ],
       "species": "human",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "kyle_walk_down_01.png",
+          "kyle_walk_down_02.png",
+          "kyle_walk_down_03.png",
+          "kyle_walk_down_04.png",
+          "kyle_walk_down_05.png",
+          "kyle_walk_down_06.png"
+        ],
+        "metadata": "kyle_walk_down_animation.json",
+        "sheet": "kyle_walk_down_sheet.png",
+        "gif": "kyle_walk_down_loop.gif",
+        "preview": "kyle_walk_down_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796047633655270203,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "e26a7314d8da366d5cbf14c4f5b40b49ec9b490bbb5a8c3eff22db6188543ea9",
+        "visualNotes": "1–3 왼발, 4–6 오른발이 y91에 접지합니다. 2번에서 오른팔, 4–5에서 왼팔이 지지발과 반대로 전진하고 3·6에서 팔이 중립으로 옵니다. 안경·금속 테두리·남색 더블릿을 유지하며 두 발이 동시에 뜨지 않습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-11-30T14:07:13.655005+00:00"
+      },
+      "verifiedFrames": 6,
+      "timing": [
+        130,
+        120,
+        110,
+        130,
+        120,
+        110
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "kyle-static-left",
@@ -42695,16 +42722,25 @@
       "character": "belpina",
       "expression": "serious",
       "species": "succubus",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "belpina-portrait-serious.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796047634401335009,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "a5ea72091c777f0275cbb2c3170c03b2f35f4606c2ba1b04907dfaaad0f9a1ef",
+        "visualNotes": "눈썹과 입을 조이고 집중한 정면 시선에서 진지함이 읽힙니다. 얼굴 크기, 와인 머리·밝은 말린 뿔, 청록 옷과 초승달 장신구가 기준과 일치합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-11-30T14:07:14.400232+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "512×512 대화·비서 공용. 실제 게임 UI 연동은 미검증입니다."
     },
     {
       "id": "belpina-portrait-tired",
@@ -60115,16 +60151,39 @@
       "direction": "down",
       "interaction": false,
       "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "lilith_chin-rest_01.png",
+          "lilith_chin-rest_02.png",
+          "lilith_chin-rest_03.png",
+          "lilith_chin-rest_04.png"
+        ],
+        "metadata": "lilith_chin-rest_animation.json",
+        "sheet": "lilith_chin-rest_sheet.png",
+        "gif": "lilith_chin-rest_loop.gif",
+        "preview": "lilith_chin-rest_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796047633831366228,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "46bc585bec0f26bff0797c3ed553bc811b67608de7b000fe86ca8b8554361fb9",
+        "visualNotes": "승인 대기와 턱·허리·다리 길이를 맞췄습니다. 한쪽 손등이 턱에 가까워지고 다른 팔이 몸 앞으로 가서 받친 뒤, 턱과 손이 내려옵니다. 뿔·자주색 옷과 y91 지지, 18px에서 표정과 손을 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-11-30T14:07:13.831107+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        220,
+        140,
+        330,
+        190
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "frames": 4,
@@ -60207,6 +60266,182 @@
       },
       "verifiedFrames": 1,
       "notes": "확장 그래픽 개별 규격. 실제 게임의 장착·맵 배치와 연결은 미검증입니다."
+    },
+    {
+      "frames": 1,
+      "kind": "sprite",
+      "interaction": true,
+      "id": "exp-guild-chair-left",
+      "category": "모험가 길드 시설",
+      "title": "확장 · 1단계 목재 의자 좌향",
+      "size": [
+        32,
+        32
+      ],
+      "direction": "left",
+      "furnitureSet": "guild-stage-1-chair",
+      "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "exp-guild-chair-left.png"
+        ],
+        "metadata": "asset.json"
+      },
+      "errors": [],
+      "updated": 1796047699388717166,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "aaa8136bd403b6d71ef8fccb88370f5362df042aed6fb554ecc5afb17851f239",
+        "visualNotes": "왼쪽으로 열린 좌판과 오른쪽 등받이, 두 다리와 가로대를 원래 정면 원화·32px와 18px에서 비교했습니다. 기준점 (16,30), 좌판점 (13,19)은 그림 내부에서 확인했습니다. 게임 이동·착석 연동은 미검증입니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-11-30T14:08:18.296729+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "1단계 의자의 방향별 별도 원화. 게임 배치·충돌·캐릭터 앉기는 미검증입니다.",
+      "review": {
+        "pending": false,
+        "note": "사용자 확정 2026-11-30. 현재 인게임 가림막/가구가 길게 늘어나 보이고 의자 방향이 동일함. 원본 또는 렌더링 문제인지 확인 필요.\n\n- 건설 모드 정사각형 격자 표시, 평상시 숨김. 벽/문/바닥/울타리/농장/목장/가구/장식 동일 그리드 스냅. 배치 가능/불가 초록/빨강, 이동/철거/재배치.\n- 가구별 정수 타일 footprint와 그림 크기/앵커 분리, 원본 비율 유지(비균일 확대 금지). 1x1 의자, 2x2 원형 테이블 등은 예시이며 실제 규격 검수 후 결정.\n- 90도 4방향 회전, 방향별 원화/충돌/접근점/착석점/가림 순서 일치. 의자 착석/기립/식사/대화 방향 일치. 단순 이미지 회전으로 원근 왜곡 금지.\n- 이동/철거 시 예약 해제 및 경로 재계산, 저장/로드 및 협동 동기화 검수.\n- AI Studio 담당: 배치/렌더링/상호작용 구현 및 실제 스크린샷/영상 검수. 그래픽 담당: 필요한 방향별 원화와 footprint/anchor 메타데이터. 독립 검수: 4방향 실제 플레이 확인.\n- 공통 규격 오류는 대량 생산 전 수정, 개별 미관은 일괄 수정. 현재 미검증 상태. AI Studio 재개 시 이 이슈를 읽고 반영해야 함.",
+        "at": "2026-11-30T13:08:33Z",
+        "source": "github",
+        "url": "https://github.com/skycca12-cpu/Guild-Assets/issues/4"
+      }
+    },
+    {
+      "frames": 1,
+      "kind": "sprite",
+      "interaction": true,
+      "id": "exp-guild-chair-up",
+      "category": "모험가 길드 시설",
+      "title": "확장 · 1단계 목재 의자 후향",
+      "size": [
+        32,
+        32
+      ],
+      "direction": "up",
+      "furnitureSet": "guild-stage-1-chair",
+      "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "exp-guild-chair-up.png"
+        ],
+        "metadata": "asset.json"
+      },
+      "errors": [],
+      "updated": 1796047700084960059,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "9f9a83c44d736d8a1299f5e808df3ed1aab861974923eb7112519fec351e9ac4",
+        "visualNotes": "뒤쪽 가로살과 등받이가 앞에 보이고 노출된 좌판이 정면보다 작습니다. 원본 팔레트와 지지 높이, 기준점 (16,30)과 좌판점 (16,19)을 검수했습니다. 게임 착석·가림은 미검증입니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-11-30T14:08:18.380169+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "1단계 의자의 방향별 별도 원화. 게임 배치·충돌·캐릭터 앉기는 미검증입니다.",
+      "review": {
+        "pending": false,
+        "note": "사용자 확정 2026-11-30. 현재 인게임 가림막/가구가 길게 늘어나 보이고 의자 방향이 동일함. 원본 또는 렌더링 문제인지 확인 필요.\n\n- 건설 모드 정사각형 격자 표시, 평상시 숨김. 벽/문/바닥/울타리/농장/목장/가구/장식 동일 그리드 스냅. 배치 가능/불가 초록/빨강, 이동/철거/재배치.\n- 가구별 정수 타일 footprint와 그림 크기/앵커 분리, 원본 비율 유지(비균일 확대 금지). 1x1 의자, 2x2 원형 테이블 등은 예시이며 실제 규격 검수 후 결정.\n- 90도 4방향 회전, 방향별 원화/충돌/접근점/착석점/가림 순서 일치. 의자 착석/기립/식사/대화 방향 일치. 단순 이미지 회전으로 원근 왜곡 금지.\n- 이동/철거 시 예약 해제 및 경로 재계산, 저장/로드 및 협동 동기화 검수.\n- AI Studio 담당: 배치/렌더링/상호작용 구현 및 실제 스크린샷/영상 검수. 그래픽 담당: 필요한 방향별 원화와 footprint/anchor 메타데이터. 독립 검수: 4방향 실제 플레이 확인.\n- 공통 규격 오류는 대량 생산 전 수정, 개별 미관은 일괄 수정. 현재 미검증 상태. AI Studio 재개 시 이 이슈를 읽고 반영해야 함.",
+        "at": "2026-11-30T13:08:33Z",
+        "source": "github",
+        "url": "https://github.com/skycca12-cpu/Guild-Assets/issues/4"
+      }
+    },
+    {
+      "frames": 1,
+      "kind": "sprite",
+      "interaction": true,
+      "id": "exp-guild-chair-right",
+      "category": "모험가 길드 시설",
+      "title": "확장 · 1단계 목재 의자 우향",
+      "size": [
+        32,
+        32
+      ],
+      "direction": "right",
+      "furnitureSet": "guild-stage-1-chair",
+      "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "exp-guild-chair-right.png"
+        ],
+        "metadata": "asset.json"
+      },
+      "errors": [],
+      "updated": 1796047700828640828,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "d2b70d6b4870802fd3bad6e3664b7797b1c0e5630acd724fd8078e04df50ae5b",
+        "visualNotes": "오른쪽을 향한 좌판과 왼쪽 등받이·하부 가로대를 정면·좌측과 대조했습니다. 기준점 (16,30)과 좌판점 (19,19)의 자리를 확인했습니다. 게임 접근과 충돌은 미검증입니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-11-30T14:08:18.507079+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "1단계 의자의 방향별 별도 원화. 게임 배치·충돌·캐릭터 앉기는 미검증입니다.",
+      "review": {
+        "pending": false,
+        "note": "사용자 확정 2026-11-30. 현재 인게임 가림막/가구가 길게 늘어나 보이고 의자 방향이 동일함. 원본 또는 렌더링 문제인지 확인 필요.\n\n- 건설 모드 정사각형 격자 표시, 평상시 숨김. 벽/문/바닥/울타리/농장/목장/가구/장식 동일 그리드 스냅. 배치 가능/불가 초록/빨강, 이동/철거/재배치.\n- 가구별 정수 타일 footprint와 그림 크기/앵커 분리, 원본 비율 유지(비균일 확대 금지). 1x1 의자, 2x2 원형 테이블 등은 예시이며 실제 규격 검수 후 결정.\n- 90도 4방향 회전, 방향별 원화/충돌/접근점/착석점/가림 순서 일치. 의자 착석/기립/식사/대화 방향 일치. 단순 이미지 회전으로 원근 왜곡 금지.\n- 이동/철거 시 예약 해제 및 경로 재계산, 저장/로드 및 협동 동기화 검수.\n- AI Studio 담당: 배치/렌더링/상호작용 구현 및 실제 스크린샷/영상 검수. 그래픽 담당: 필요한 방향별 원화와 footprint/anchor 메타데이터. 독립 검수: 4방향 실제 플레이 확인.\n- 공통 규격 오류는 대량 생산 전 수정, 개별 미관은 일괄 수정. 현재 미검증 상태. AI Studio 재개 시 이 이슈를 읽고 반영해야 함.",
+        "at": "2026-11-30T13:08:33Z",
+        "source": "github",
+        "url": "https://github.com/skycca12-cpu/Guild-Assets/issues/4"
+      }
+    },
+    {
+      "frames": 4,
+      "kind": "animation",
+      "interaction": false,
+      "id": "exp-village-oak-breeze",
+      "category": "마을 및 환경",
+      "title": "확장 · 참나무 약한 바람",
+      "size": [
+        64,
+        64
+      ],
+      "action": "breeze",
+      "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "oak_breeze_01.png",
+          "oak_breeze_02.png",
+          "oak_breeze_03.png",
+          "oak_breeze_04.png"
+        ],
+        "metadata": "asset.json",
+        "sheet": "oak_breeze_sheet.png",
+        "gif": "oak_breeze_loop.gif"
+      },
+      "errors": [],
+      "updated": 1796047701750296107,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "a080f585a4347f4f34d7f7ece26921a8865ad8521f296fce82d37294eb189907",
+        "visualNotes": "64px 실제 원본과 확대·18px에서 뿌리와 줄기의 하부 y47–63 픽셀이 네 장에서 동일하고 접합선이 보이지 않습니다. 잎 무리 끝의 작은 변화를 소품 없이 확인했습니다. 실제 1,400ms 반복과 약한 바람 실루엣을 확인했습니다. 바람 세기와 날씨 연동은 게임에서 미검증입니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-11-30T14:08:18.708091+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        400,
+        310,
+        360,
+        330
+      ],
+      "notes": "참나무 약한 바람 4단계. 날씨와 바람 세기 연동은 게임에서 미검증입니다.",
+      "review": {
+        "pending": false,
+        "note": "2026-11-30 사용자 플레이 피드백. 기존 4차 개발 작업을 중단하거나 덮어쓰지 말 것. 재개 후 현재 구현과 적용된 에셋, 기존 작업 목록을 먼저 대조하고 이미 해결된 항목은 증거 확인 후 중복 작업하지 않는다. 미적용 에셋 때문에 생긴 문제는 통합 후 재검수. #4 타일 건설 규격과 연계.\n1. 건축: 주인공이 배치 지정 위치에 인접해 직접 설치하는 짧은 동작/효과음/먼지 연출. 원거리 즉시 생성 방지, 연속 배치 편의, 접근 불가/취소/재료 차감/협동 충돌 검수. 구체 시간 및 조작은 미확정.\n2. 나무: 사용자 관찰상 움직임 부자연스러움. 줄기 고정, 잎/가지 중심 미세 흔들림, 바람 세기 연동. 비/눈/폭풍 환경 연출은 기존 날씨 시스템을 먼저 확인하고 확장. 스타듀밸리 등 유사 게임의 자연스러운 연출 참고하되 복제 금지.\n3. 축사: 스크린샷상 가축 대비 건물이 작아 보임. 원본 에셋/렌더링/임시 리소스 여부 확인. 캐릭터 규격을 건물에 강제하지 않고 가축 수용량, 타일 footprint, 실제 그림 비율, 입구/이동/상호작용 기준으로 결정. 구체 칸수 미확정.\n4. 검수: 기존 작업 완료 및 실제 에셋 통합 후 스크린샷/영상으로 비교. 공통 규격 오류가 확인되면 확산 방지 우선, 개별 미관은 일괄 수정. 현 상태는 사용자 관찰이며 원인 미검증. 기존 정상 기능 삭제 금지. 변경 전 충돌 여부 기록, 수정 후 회귀 검수.",
+        "at": "2026-11-30T13:16:18Z",
+        "source": "github",
+        "url": "https://github.com/skycca12-cpu/Guild-Assets/issues/5"
+      }
     }
   ],
   "categories": {
@@ -60223,22 +60458,10 @@
       "revision": 0
     },
     "공통 생활 애니메이션": {
-      "done": 54,
-      "total": 216,
-      "framesDone": 248,
-      "framesTotal": 1044,
-      "unscoped": 0,
-      "generated": 54,
-      "filePassed": 54,
-      "visualPassed": 54,
-      "failed": 0,
-      "revision": 0
-    },
-    "초상화": {
       "done": 55,
-      "total": 720,
-      "framesDone": 55,
-      "framesTotal": 720,
+      "total": 216,
+      "framesDone": 254,
+      "framesTotal": 1044,
       "unscoped": 0,
       "generated": 55,
       "filePassed": 55,
@@ -60246,15 +60469,27 @@
       "failed": 0,
       "revision": 0
     },
+    "초상화": {
+      "done": 56,
+      "total": 720,
+      "framesDone": 56,
+      "framesTotal": 720,
+      "unscoped": 0,
+      "generated": 56,
+      "filePassed": 56,
+      "visualPassed": 56,
+      "failed": 0,
+      "revision": 0
+    },
     "역할별 전용 애니메이션": {
-      "done": 11,
+      "done": 12,
       "total": 52,
-      "framesDone": 44,
+      "framesDone": 48,
       "framesTotal": 208,
       "unscoped": 0,
-      "generated": 12,
-      "filePassed": 12,
-      "visualPassed": 12,
+      "generated": 13,
+      "filePassed": 13,
+      "visualPassed": 13,
       "failed": 0,
       "revision": 1
     },
@@ -60283,14 +60518,14 @@
       "revision": 0
     },
     "모험가 길드 시설": {
-      "done": 93,
-      "total": 93,
-      "framesDone": 93,
-      "framesTotal": 93,
+      "done": 96,
+      "total": 96,
+      "framesDone": 96,
+      "framesTotal": 96,
       "unscoped": 0,
-      "generated": 93,
-      "filePassed": 93,
-      "visualPassed": 93,
+      "generated": 96,
+      "filePassed": 96,
+      "visualPassed": 96,
       "failed": 0,
       "revision": 0
     },
@@ -60391,14 +60626,14 @@
       "revision": 0
     },
     "마을 및 환경": {
-      "done": 2,
-      "total": 2,
-      "framesDone": 2,
-      "framesTotal": 2,
+      "done": 3,
+      "total": 3,
+      "framesDone": 6,
+      "framesTotal": 6,
       "unscoped": 0,
-      "generated": 2,
-      "filePassed": 2,
-      "visualPassed": 2,
+      "generated": 3,
+      "filePassed": 3,
+      "visualPassed": 3,
       "failed": 0,
       "revision": 0
     },
@@ -60416,14 +60651,14 @@
     }
   },
   "totals": {
-    "done": 442,
-    "total": 2300,
-    "framesDone": 699,
-    "framesTotal": 6368,
+    "done": 449,
+    "total": 2304,
+    "framesDone": 717,
+    "framesTotal": 6375,
     "unscoped": 0,
-    "generated": 443,
-    "filePassed": 443,
-    "visualPassed": 443,
+    "generated": 450,
+    "filePassed": 450,
+    "visualPassed": 450,
     "failed": 0,
     "revision": 1
   },
@@ -60507,7 +60742,6 @@
       "belpina-deliver",
       "belpina-talk",
       "belpina-clean",
-      "kyle-walk-down",
       "kyle-walk-left",
       "kyle-walk-up",
       "kyle-walk-right",
@@ -61708,7 +61942,6 @@
       "sophia-portrait-moved",
       "belpina-portrait-dissatisfied",
       "belpina-portrait-shy",
-      "belpina-portrait-serious",
       "belpina-portrait-tired",
       "belpina-portrait-bewildered",
       "belpina-portrait-confident",
@@ -62288,18 +62521,22 @@
       "ethan-run-down",
       "ethan-run-left",
       "ethan-run-up",
-      "ethan-run-right",
-      "exp-lilith-idle-chin-rest"
+      "ethan-run-right"
     ],
     "next": [
       "exp-bram-flex-pose",
-      "kyle-walk-down",
       "kyle-walk-up",
-      "exp-lilith-idle-chin-rest",
       "bram-walk-left",
-      "sophia-static-down"
+      "bram-walk-right",
+      "kyle-walk-left",
+      "kyle-walk-right"
     ],
     "history": [
+      {
+        "at": "2026-11-30T14:08:36.379308+00:00",
+        "title": "의자 4방향 원화와 참나무 약한 바람 게시",
+        "detail": "예약 실행 신규 13개·32프레임(애니메이션 24, 정지 8). 누적 449/2304개·717/6375프레임. 기존 검수 완료 교체 0개. Issue #4 정면을 재사용한 의자 3방향 별도 원화와 배치·접근·좌판 좌표 시안을 제공했습니다. Issue #5는 참나무의 하부를 고정한 약한 바람 GIF를 게시하고 축사 64px 원본·60×51px 불투명 영역·2×1 임시 배치 규격을 분리해 기록했습니다. 게임의 충돌·착석·날씨·건축 및 축사 크기 원인은 미검증입니다. 카일 정면 걷기, 리리스 턱 괴기, 벨피나 진지함을 검수했습니다. 브람 팔과 카일 후면 걷기 각 수정본은 재검수 중입니다."
+      },
       {
         "at": "2026-11-30T14:02:51.148053+00:00",
         "title": "재시작 뒤 검수 완료 자료 복구 및 게시",
@@ -62722,7 +62959,6 @@
           },
           "walk": {
             "missing": [
-              "down",
               "left",
               "up",
               "right"
@@ -62743,7 +62979,7 @@
             "pending": []
           }
         },
-        "actionsPending": 20
+        "actionsPending": 19
       },
       "player": {
         "directions": {
@@ -63957,13 +64193,11 @@
             "pending": []
           },
           "chin-rest": {
-            "missing": [
-              "down"
-            ],
+            "missing": [],
             "pending": []
           }
         },
-        "actionsPending": 21
+        "actionsPending": 20
       },
       "ethan": {
         "directions": {
@@ -64071,9 +64305,44 @@
     "expansionScope": {
       "status": "partial",
       "totalAssets": null,
-      "registeredAssets": 16
+      "registeredAssets": 20
     },
     "statusHistory": [
+      {
+        "at": "2026-11-30T14:09:02.889798+00:00",
+        "title": "카일 정면 걷기 · 대기 → 완료",
+        "detail": "1–3 왼발, 4–6 오른발이 y91에 접지합니다. 2번에서 오른팔, 4–5에서 왼팔이 지지발과 반대로 전진하고 3·6에서 팔이 중립으로 옵니다. 안경·금속 테두리·남색 더블릿을 유지하며 두 발이 동시에 뜨지 않습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-11-30T14:09:02.889798+00:00",
+        "title": "벨피나 · 진지함 · 대기 → 완료",
+        "detail": "눈썹과 입을 조이고 집중한 정면 시선에서 진지함이 읽힙니다. 얼굴 크기, 와인 머리·밝은 말린 뿔, 청록 옷과 초승달 장신구가 기준과 일치합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-11-30T14:09:02.889798+00:00",
+        "title": "리리스 · 고유 대기 턱 괴기 · 대기 → 완료",
+        "detail": "승인 대기와 턱·허리·다리 길이를 맞췄습니다. 한쪽 손등이 턱에 가까워지고 다른 팔이 몸 앞으로 가서 받친 뒤, 턱과 손이 내려옵니다. 뿔·자주색 옷과 y91 지지, 18px에서 표정과 손을 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-11-30T14:09:02.889798+00:00",
+        "title": "확장 · 1단계 목재 의자 좌향 · 대기 → 완료",
+        "detail": "사용자 확정 2026-11-30. 현재 인게임 가림막/가구가 길게 늘어나 보이고 의자 방향이 동일함. 원본 또는 렌더링 문제인지 확인 필요.\n\n- 건설 모드 정사각형 격자 표시, 평상시 숨김. 벽/문/바닥/울타리/농장/목장/가구/장식 동일 그리드 스냅. 배치 가능/불가 초록/빨강, 이동/철거/재배치.\n- 가구별 정수 타일 footprint와 그림 크기/앵커 분리, 원본 비율 유지(비균일 확대 금지). 1x1 의자, 2x2 원형 테이블 등은 예시이며 실제 규격 검수 후 결정.\n- 90도 4방향 회전, 방향별 원화/충돌/접근점/착석점/가림 순서 일치. 의자 착석/기립/식사/대화 방향 일치. 단순 이미지 회전으로 원근 왜곡 금지.\n- 이동/철거 시 예약 해제 및 경로 재계산, 저장/로드 및 협동 동기화 검수.\n- AI Studio 담당: 배치/렌더링/상호작용 구현 및 실제 스크린샷/영상 검수. 그래픽 담당: 필요한 방향별 원화와 footprint/anchor 메타데이터. 독립 검수: 4방향 실제 플레이 확인.\n- 공통 규격 오류는 대량 생산 전 수정, 개별 미관은 일괄 수정. 현재 미검증 상태. AI Studio 재개 시 이 이슈를 읽고 반영해야 함."
+      },
+      {
+        "at": "2026-11-30T14:09:02.889798+00:00",
+        "title": "확장 · 1단계 목재 의자 후향 · 대기 → 완료",
+        "detail": "사용자 확정 2026-11-30. 현재 인게임 가림막/가구가 길게 늘어나 보이고 의자 방향이 동일함. 원본 또는 렌더링 문제인지 확인 필요.\n\n- 건설 모드 정사각형 격자 표시, 평상시 숨김. 벽/문/바닥/울타리/농장/목장/가구/장식 동일 그리드 스냅. 배치 가능/불가 초록/빨강, 이동/철거/재배치.\n- 가구별 정수 타일 footprint와 그림 크기/앵커 분리, 원본 비율 유지(비균일 확대 금지). 1x1 의자, 2x2 원형 테이블 등은 예시이며 실제 규격 검수 후 결정.\n- 90도 4방향 회전, 방향별 원화/충돌/접근점/착석점/가림 순서 일치. 의자 착석/기립/식사/대화 방향 일치. 단순 이미지 회전으로 원근 왜곡 금지.\n- 이동/철거 시 예약 해제 및 경로 재계산, 저장/로드 및 협동 동기화 검수.\n- AI Studio 담당: 배치/렌더링/상호작용 구현 및 실제 스크린샷/영상 검수. 그래픽 담당: 필요한 방향별 원화와 footprint/anchor 메타데이터. 독립 검수: 4방향 실제 플레이 확인.\n- 공통 규격 오류는 대량 생산 전 수정, 개별 미관은 일괄 수정. 현재 미검증 상태. AI Studio 재개 시 이 이슈를 읽고 반영해야 함."
+      },
+      {
+        "at": "2026-11-30T14:09:02.889798+00:00",
+        "title": "확장 · 1단계 목재 의자 우향 · 대기 → 완료",
+        "detail": "사용자 확정 2026-11-30. 현재 인게임 가림막/가구가 길게 늘어나 보이고 의자 방향이 동일함. 원본 또는 렌더링 문제인지 확인 필요.\n\n- 건설 모드 정사각형 격자 표시, 평상시 숨김. 벽/문/바닥/울타리/농장/목장/가구/장식 동일 그리드 스냅. 배치 가능/불가 초록/빨강, 이동/철거/재배치.\n- 가구별 정수 타일 footprint와 그림 크기/앵커 분리, 원본 비율 유지(비균일 확대 금지). 1x1 의자, 2x2 원형 테이블 등은 예시이며 실제 규격 검수 후 결정.\n- 90도 4방향 회전, 방향별 원화/충돌/접근점/착석점/가림 순서 일치. 의자 착석/기립/식사/대화 방향 일치. 단순 이미지 회전으로 원근 왜곡 금지.\n- 이동/철거 시 예약 해제 및 경로 재계산, 저장/로드 및 협동 동기화 검수.\n- AI Studio 담당: 배치/렌더링/상호작용 구현 및 실제 스크린샷/영상 검수. 그래픽 담당: 필요한 방향별 원화와 footprint/anchor 메타데이터. 독립 검수: 4방향 실제 플레이 확인.\n- 공통 규격 오류는 대량 생산 전 수정, 개별 미관은 일괄 수정. 현재 미검증 상태. AI Studio 재개 시 이 이슈를 읽고 반영해야 함."
+      },
+      {
+        "at": "2026-11-30T14:09:02.889798+00:00",
+        "title": "확장 · 참나무 약한 바람 · 대기 → 완료",
+        "detail": "2026-11-30 사용자 플레이 피드백. 기존 4차 개발 작업을 중단하거나 덮어쓰지 말 것. 재개 후 현재 구현과 적용된 에셋, 기존 작업 목록을 먼저 대조하고 이미 해결된 항목은 증거 확인 후 중복 작업하지 않는다. 미적용 에셋 때문에 생긴 문제는 통합 후 재검수. #4 타일 건설 규격과 연계.\n1. 건축: 주인공이 배치 지정 위치에 인접해 직접 설치하는 짧은 동작/효과음/먼지 연출. 원거리 즉시 생성 방지, 연속 배치 편의, 접근 불가/취소/재료 차감/협동 충돌 검수. 구체 시간 및 조작은 미확정.\n2. 나무: 사용자 관찰상 움직임 부자연스러움. 줄기 고정, 잎/가지 중심 미세 흔들림, 바람 세기 연동. 비/눈/폭풍 환경 연출은 기존 날씨 시스템을 먼저 확인하고 확장. 스타듀밸리 등 유사 게임의 자연스러운 연출 참고하되 복제 금지.\n3. 축사: 스크린샷상 가축 대비 건물이 작아 보임. 원본 에셋/렌더링/임시 리소스 여부 확인. 캐릭터 규격을 건물에 강제하지 않고 가축 수용량, 타일 footprint, 실제 그림 비율, 입구/이동/상호작용 기준으로 결정. 구체 칸수 미확정.\n4. 검수: 기존 작업 완료 및 실제 에셋 통합 후 스크린샷/영상으로 비교. 공통 규격 오류가 확인되면 확산 방지 우선, 개별 미관은 일괄 수정. 현 상태는 사용자 관찰이며 원인 미검증. 기존 정상 기능 삭제 금지. 변경 전 충돌 여부 기록, 수정 후 회귀 검수."
+      },
       {
         "at": "2026-11-30T14:03:18.290958+00:00",
         "title": "브람 정면 걷기 · 대기 → 완료",
@@ -64188,50 +64457,15 @@
         "at": "2026-11-30T09:20:11.946836+00:00",
         "title": "벨피나 후면 대기 · 대기 → 완료",
         "detail": "뒤로 이어지는 긴 컬과 두 뿔·날개 막, 청록 옷 하부를 대조했습니다. 부츠를 그대로 두고 어깨·깃·날개 끝만 작게 오르내립니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-11-30T09:20:11.946836+00:00",
-        "title": "벨피나 우측 대기 · 대기 → 완료",
-        "detail": "오른쪽 시선의 윗눈꺼풀, 청록 치마·말린 뿔과 포도주색 머리를 대조했습니다. 발 높이와 작은 호흡을 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-11-30T09:20:11.946836+00:00",
-        "title": "카일 좌측 대기 · 대기 → 완료",
-        "detail": "좌측 안경테와 콧등 연결을 다시 그려 눈을 감아도 황동 렌즈가 분리되지 않습니다. 높은 남색 깃과 가르마가 유지되고 4장 모두 y91에서 부츠를 지지합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-11-30T09:20:11.946836+00:00",
-        "title": "마르타 · 놀람 · 대기 → 완료",
-        "detail": "넓어진 녹색 눈과 올라간 귀·어깨, 짧게 열린 입을 기본과 대조해 놀람이 읽힙니다. 꼬리·이끼색 조끼·크림색 스카프 외형이 일치합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-11-30T09:20:11.946836+00:00",
-        "title": "리리스 · 화남 · 대기 → 완료",
-        "detail": "내려간 눈썹과 좁아진 호박색 눈, 긴장한 턱을 기준 초상과 대조했습니다. 짧은 검푸른 머리, 각진 뿔·날개와 자주 조끼를 유지합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-11-30T09:20:11.946836+00:00",
-        "title": "리리스 좌측 대기 · 대기 → 완료",
-        "detail": "정면 방향처럼 돌지 않고 좌시선·옆 뿔과 날개 대칭에 맞는 모습을 유지합니다. 차분한 호흡과 3번 눈 감김을 발의 안정 위에서 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-11-30T09:20:11.946836+00:00",
-        "title": "리리스 우측 대기 · 대기 → 완료",
-        "detail": "우측의 낮은 눈꺼풀과 각진 뿔·숯빛 날개, 자주 조끼와 포도주색 옷자락이 일치합니다. 눈감기와 작은 흉곽 변화를 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-11-30T09:20:11.946836+00:00",
-        "title": "확장 · 마을 이정표 · 대기 → 완료",
-        "detail": "32px에서 글자 없는 목재 화살판과 작은 돌 받침대를 확인했습니다. 확대와 투명 윤곽·위아래 위치가 맞습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
       }
     ],
     "schedulerRun": {
-      "at": "2026-11-30T14:03:03.473931+00:00",
+      "at": "2026-11-30T14:08:48.135730+00:00",
       "status": "produced",
-      "detail": "예약 실행 신규 6개·14프레임(애니메이션 10, 정지 4). 누적 442/2300개·699/6368프레임. 기존 검수 완료 교체 0개. 재시작 전에 제작·독립 검수한 브람 정면 걷기와 벨피나 손짓, 추가 직원 초상화 4종을 원본 파일로 복구했습니다. 신규 Issue #3의 브람 근육 자랑은 수정 필요로 등록했습니다. Issue #4 의자 및 배치, #5 나무·축사 관련 그래픽과 실제 게임 검수의 범위를 대조하는 중입니다. 신규 ID 및 검수 프레임 animation bram-walk-down 6, exp-belpina-idle-wave 4 / portrait bram-portrait-03 1, bram-portrait-05 1, belpina-portrait-03 1, kyle-portrait-02 1.",
-      "verifiedAssets": 442,
-      "verifiedFrames": 699
+      "detail": "예약 실행 신규 13개·32프레임(애니메이션 24, 정지 8). 누적 449/2304개·717/6375프레임. 기존 검수 완료 교체 0개. Issue #4 정면을 재사용한 의자 3방향 별도 원화와 배치·접근·좌판 좌표 시안을 제공했습니다. Issue #5는 참나무의 하부를 고정한 약한 바람 GIF를 게시하고 축사 64px 원본·60×51px 불투명 영역·2×1 임시 배치 규격을 분리해 기록했습니다. 게임의 충돌·착석·날씨·건축 및 축사 크기 원인은 미검증입니다. 카일 정면 걷기, 리리스 턱 괴기, 벨피나 진지함을 검수했습니다. 브람 팔과 카일 후면 걷기 각 수정본은 재검수 중입니다. 신규 ID 및 검수 프레임 animation bram-walk-down 6, kyle-walk-down 6, exp-lilith-idle-chin-rest 4, exp-belpina-idle-wave 4, exp-village-oak-breeze 4 / portrait bram-portrait-03 1, bram-portrait-05 1, belpina-portrait-03 1, kyle-portrait-02 1, belpina-portrait-serious 1 / sprite exp-guild-chair-left 1, exp-guild-chair-up 1, exp-guild-chair-right 1.",
+      "verifiedAssets": 449,
+      "verifiedFrames": 717
     }
   },
-  "generatedAt": "2026-11-30T14:03:18.290958+00:00"
+  "generatedAt": "2026-11-30T14:09:02.889798+00:00"
 }

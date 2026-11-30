@@ -284,6 +284,131 @@
       ],
       "kind": "illustration",
       "designAssumption": "임시 장면 디자인. 밝은 회색 수염의 드워프 금속공과 녹청색 후드의 해골형 리치를 역할로 표현. 정식 게임 캐릭터 ID는 미확정."
+    },
+    {
+      "id": "exp-guild-chair-left",
+      "category": "모험가 길드 시설",
+      "title": "확장 · 1단계 목재 의자 좌향",
+      "size": [
+        32,
+        32
+      ],
+      "direction": "left",
+      "furnitureSet": "guild-stage-1-chair",
+      "interaction": true
+    },
+    {
+      "id": "exp-guild-chair-up",
+      "category": "모험가 길드 시설",
+      "title": "확장 · 1단계 목재 의자 후향",
+      "size": [
+        32,
+        32
+      ],
+      "direction": "up",
+      "furnitureSet": "guild-stage-1-chair",
+      "interaction": true
+    },
+    {
+      "id": "exp-guild-chair-right",
+      "category": "모험가 길드 시설",
+      "title": "확장 · 1단계 목재 의자 우향",
+      "size": [
+        32,
+        32
+      ],
+      "direction": "right",
+      "furnitureSet": "guild-stage-1-chair",
+      "interaction": true
+    },
+    {
+      "id": "exp-village-oak-breeze",
+      "category": "마을 및 환경",
+      "title": "확장 · 참나무 약한 바람",
+      "size": [
+        64,
+        64
+      ],
+      "kind": "animation",
+      "frames": 4,
+      "action": "breeze"
     }
-  ]
+  ],
+  "integrationPreflight": {
+    "issue4": {
+      "asset": "guild-stage-1-chair",
+      "existingAsset": "guild-1-12",
+      "directionAssets": {
+        "down": "guild-1-12",
+        "left": "exp-guild-chair-left",
+        "up": "exp-guild-chair-up",
+        "right": "exp-guild-chair-right"
+      },
+      "tileFootprintDraft": [
+        1,
+        1
+      ],
+      "drawSizePx": [
+        32,
+        32
+      ],
+      "baseAnchorPx": [
+        16,
+        30
+      ],
+      "policy": "정수 칸 배치와 해상도/앵커의 좌표계를 분리. 방향별 그림만 사용하고 원본 폭·높이에 같은 배율 적용.",
+      "pending": "실제 게임의 충돌·접근·착석/기립·음식·대화·가림 순서 및 4방향 배치를 검증해야 함.",
+      "seatAnchorsPx": {
+        "left": [
+          13,
+          19
+        ],
+        "up": [
+          16,
+          19
+        ],
+        "right": [
+          19,
+          19
+        ]
+      },
+      "clockwiseOrder": [
+        "down",
+        "left",
+        "up",
+        "right"
+      ],
+      "frontSeatPointStatus": "기존 정면 의자는 재사용. 정면 착석점 및 실제 캐릭터 좌표는 연동 때 확인."
+    },
+    "issue5": {
+      "barn": "farm-11",
+      "barnSourceSizePx": [
+        64,
+        64
+      ],
+      "barnTileFootprintDraft": [
+        2,
+        1
+      ],
+      "oak": "exp-village-oak",
+      "oakBreeze": "exp-village-oak-breeze",
+      "pending": "축사 화면 축소 원인, 실제 가축 수용량과 문 접근 위치는 재현 화면·장착 데이터가 필요함. 실제 게임의 바람 세기, 날씨 시스템과 건축 설치 연출도 검증 필요.",
+      "policy": "축사 원본과 2×1 임시 작동 면적을 별도로 보존. 맵에 넣을 때 가축 표시 크기나 타일비를 건물 PNG에 강제로 적용하지 않는다.",
+      "barnOpaqueBoundsPx": [
+        2,
+        11,
+        62,
+        62
+      ],
+      "barnNotes": "원본 PNG의 불투명 영역은 60×51px입니다. 정방형 64px 원본과 비정방형 2×1 배치 시안은 별개입니다. 화면 렌더링 때 어떻게 스케일했는지는 원본만으로 확정할 수 없습니다.",
+      "oakFixedLowerRowsPx": [
+        47,
+        63
+      ],
+      "oakRootAnchorPx": [
+        32,
+        62
+      ]
+    }
+  }
 }

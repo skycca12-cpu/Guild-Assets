@@ -1,0 +1,41 @@
+{
+  "pngs": [
+    "exp-guild-chair-left.png"
+  ],
+  "interaction": {
+    "size": {
+      "width": 32,
+      "height": 32
+    },
+    "anchor": {
+      "x": 16,
+      "y": 30
+    },
+    "placement": "floor",
+    "footprintTiles": [
+      1,
+      1
+    ],
+    "collision": {
+      "draftTiles": [
+        1,
+        1
+      ]
+    },
+    "approach": {
+      "side": "left",
+      "distanceTiles": 1
+    },
+    "visibility": {
+      "pivot": "bottom-center",
+      "separateOcclusionAsset": false
+    },
+    "integration": "방향과 앵커 시안. 게임의 정사각 격자·캐릭터 착석점·가림을 검증해야 함.",
+    "facing": "left",
+    "seatAnchor": {
+      "x": 13,
+      "y": 19
+    }
+  },
+  "notes": "1단계 의자의 방향별 별도 원화. 게임 배치·충돌·캐릭터 앉기는 미검증입니다."
+}
