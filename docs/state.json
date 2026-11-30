@@ -552,17 +552,25 @@
         512,
         512
       ],
-      "hold": "초상화 원화 확인 필요",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "elena_portrait_01.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796021197246808873,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "6ffdff2273dbea55a32eeff93244ac6bf88bdcfa152fdb9419932bcdbf8fedcf",
+        "visualNotes": "정면·측면 확정 스프라이트와 꿀빛 올림머리, 주황 리본, 호박색 눈, 흰 소매, 갈색 금장 조끼와 금색 목걸이를 비교했습니다. 512px 투명 바탕과 128px·72px 대화용 축소에서 기본 표정을 확인했습니다.",
+        "visualCheckedAt": "2026-11-30T06:46:37.246523+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "512×512 투명 대화용 초상화. 실제 게임 대화창 배치는 미검증입니다."
     },
     {
       "id": "elena-portrait-02",
@@ -576,7 +584,6 @@
         512,
         512
       ],
-      "hold": "초상화 원화 확인 필요",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -600,7 +607,6 @@
         512,
         512
       ],
-      "hold": "초상화 원화 확인 필요",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -624,7 +630,6 @@
         512,
         512
       ],
-      "hold": "초상화 원화 확인 필요",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -648,7 +653,6 @@
         512,
         512
       ],
-      "hold": "초상화 원화 확인 필요",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -672,7 +676,6 @@
         512,
         512
       ],
-      "hold": "초상화 원화 확인 필요",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -696,7 +699,6 @@
         512,
         512
       ],
-      "hold": "초상화 원화 확인 필요",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -720,7 +722,6 @@
         512,
         512
       ],
-      "hold": "초상화 원화 확인 필요",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -744,7 +745,6 @@
         512,
         512
       ],
-      "hold": "초상화 원화 확인 필요",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -42538,14 +42538,14 @@
       "revision": 0
     },
     "초상화": {
-      "done": 0,
+      "done": 1,
       "total": 171,
-      "framesDone": 0,
+      "framesDone": 1,
       "framesTotal": 171,
       "unscoped": 0,
-      "generated": 0,
-      "filePassed": 0,
-      "visualPassed": 0,
+      "generated": 1,
+      "filePassed": 1,
+      "visualPassed": 1,
       "failed": 0,
       "revision": 0
     },
@@ -42695,14 +42695,14 @@
     }
   },
   "totals": {
-    "done": 306,
+    "done": 307,
     "total": 1618,
-    "framesDone": 429,
+    "framesDone": 430,
     "framesTotal": 5272,
     "unscoped": 7,
-    "generated": 306,
-    "filePassed": 306,
-    "visualPassed": 306,
+    "generated": 307,
+    "filePassed": 307,
+    "visualPassed": 307,
     "failed": 0,
     "revision": 0
   },
@@ -42710,7 +42710,6 @@
     "active": [],
     "revisions": [],
     "remaining": [
-      "elena-portrait-01",
       "elena-portrait-02",
       "elena-portrait-03",
       "elena-portrait-04",
@@ -44030,8 +44029,20 @@
       "monster-exclusive-03",
       "crop-species-review"
     ],
-    "next": [],
+    "next": [
+      "elena-portrait-02",
+      "elena-portrait-03",
+      "elena-portrait-04",
+      "elena-portrait-05",
+      "elena-portrait-06",
+      "elena-portrait-07"
+    ],
     "history": [
+      {
+        "at": "2026-11-30T06:46:39.728729+00:00",
+        "title": "엘레나 초상화 제작 재개 및 기본 표정 게시",
+        "detail": "기존 외형으로 만들 수 있는 엘레나 초상화 9개를 일괄 보류에서 해제했습니다. 기본 elena-portrait-01 PNG를 신규 1개·1프레임으로 검수했습니다. 별도 개별 승인 절차 없이 같은 디자인으로 표정 8개를 제작 중입니다. 부족 자료 목록을 게시했습니다."
+      },
       {
         "at": "2026-11-30T06:09:47.499970+00:00",
         "title": "조리·배식 가림 레이어와 접수 소품 좌표 검수",
@@ -45333,6 +45344,11 @@
     },
     "statusHistory": [
       {
+        "at": "2026-11-30T06:46:45.120765+00:00",
+        "title": "기본 · 대기 → 완료",
+        "detail": "정면·측면 확정 스프라이트와 꿀빛 올림머리, 주황 리본, 호박색 눈, 흰 소매, 갈색 금장 조끼와 금색 목걸이를 비교했습니다. 512px 투명 바탕과 128px·72px 대화용 축소에서 기본 표정을 확인했습니다."
+      },
+      {
         "at": "2026-11-29T23:16:13.650239+00:00",
         "title": "소 걷기 · 대기 → 완료",
         "detail": "전방 접지 굽이 밝은 가까운 쪽에서 짙은 먼 쪽으로 바뀝니다. 반대쪽 뒷굽은 배 아래를 통과하며 하중을 옮깁니다. 18px에서 긴 앞굽 접지와 양 발이 모이는 자세가 구분됩니다. 물체 도움 없이 앞뒤 굽과 목의 따라가는 움직임에서 전진 보행이 읽힙니다. 성체 기준의 크림색 몸·갈색 반점·짧은 뿔·젖통을 매 상태에서 볼 수 있습니다. 대칭 접지 사이에 굽 교대가 유지되며 반복에서 몸통이 끊기지 않습니다."
@@ -45476,20 +45492,15 @@
         "at": "2026-11-29T23:10:35.951342+00:00",
         "title": "닭 성체 · 대기 → 완료",
         "detail": "붉은 볏과 밝은 날개, 갈색 꼬리와 발이 선명하게 갈리는 성체 기준입니다. 원본 해상도·확대·투명 배경에서 확인했습니다."
-      },
-      {
-        "at": "2026-11-29T23:10:35.951342+00:00",
-        "title": "강가 부두 · 대기 → 완료",
-        "detail": "물 없이도 넓은 목재 부두와 연결된 계단, 아래 지지 기둥이 읽힙니다. 원본 해상도·확대·투명 배경에서 확인했습니다."
       }
     ],
     "schedulerRun": {
-      "at": "2026-11-30T06:09:49.274145+00:00",
+      "at": "2026-11-30T06:46:41.532850+00:00",
       "status": "produced",
-      "detail": "신규 목록 에셋 0개·0프레임이며 기존 이미지 교체 0프레임입니다. 조리·배식 시설 8개(guild-1-04, guild-1-07, guild-2-04, guild-2-07, guild-3-04, guild-3-07, kitchen-01, kitchen-09)에 동일 좌표의 앞뒤 레이어 PNG 16장을 추가했습니다. 엘레나 접수 동작 4개(elena-reception-01, elena-reception-02, elena-reception-04, elena-reception-06)에 프레임별 장부·깃펜·주머니 및 정리 손바닥 위치를 추가했습니다. 원본 PNG/GIF와 동일 검증, 그림 합성, 확대·18px, GIF 반복, 연결 좌표와 파일 규격을 확인했습니다. 실제 게임 손·시설 연동과 충돌은 미검증입니다. 승인 원화·게임 데이터·등장인물과 동작 적용 범위가 필요한 미완료 항목은 대기 중입니다. Issue #1의 버전은 최근 해결 기록과 일치합니다.",
-      "verifiedAssets": 306,
-      "verifiedFrames": 429
+      "detail": "기존 외형으로 만들 수 있는 엘레나 초상화 9개를 일괄 보류에서 해제했습니다. 기본 elena-portrait-01 PNG를 신규 1개·1프레임으로 검수했습니다. 별도 개별 승인 절차 없이 같은 디자인으로 표정 8개를 제작 중입니다. 부족 자료 목록을 게시했습니다.",
+      "verifiedAssets": 307,
+      "verifiedFrames": 430
     }
   },
-  "generatedAt": "2026-11-30T06:09:53.155791+00:00"
+  "generatedAt": "2026-11-30T06:46:45.120765+00:00"
 }

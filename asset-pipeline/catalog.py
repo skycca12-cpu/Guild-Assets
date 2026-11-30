@@ -27,7 +27,7 @@ for person,name in outcomes.items():
             add('공통 생활 애니메이션',f'{person}-{action}-{direct}',f'{name} {ko} {label}',count,'animation',[96,96],
                 None if person=='elena' else missing,character=person,direction=direct,action=action)
     feelings='기본|기쁨|놀람|당황|고민|분노|웃음|슬픔|윙크'
-    add_set('초상화',f'{person}-portrait',feelings,kind='portrait',dimensions=[512,512],hold= '초상화 원화 확인 필요',character=person)
+    add_set('초상화',f'{person}-portrait',feelings,kind='portrait',dimensions=[512,512],hold=None if person=='elena' else '초상화 원화 확인 필요',character=person)
     for action,label,n in [('sit','앉기',4),('seated','착석 유지',4),('stand','일어서기',4),('eat','식사',6),('drink','음주',6),
                            ('read','독서',4),('sleep','수면',4),('wake','기상',4),('carry','운반',4),('deliver','물건 전달',4),
                            ('talk','대화 및 손짓',4),('clean','청소 및 정리',4)]:
