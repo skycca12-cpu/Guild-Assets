@@ -1,11 +1,17 @@
 {
   "next": [
     "lilith-walk-down",
-    "lilith-walk-up",
     "lilith-walk-left",
-    "lilith-walk-right"
+    "lilith-walk-up",
+    "lilith-walk-right",
+    "lilith-portrait-surprise"
   ],
   "history": [
+    {
+      "at": "2026-11-30T23:09:23.192463+00:00",
+      "title": "리리스 대화 손짓과 턱 괴기 복구 및 표정 추가",
+      "detail": "이번 실행 신규 2개·2프레임, 수정 필요에서 복구 2개·8프레임, 기존 완료 교체 0개·0프레임. 누적 557/2314개·1041/6391프레임. 대화 손짓과 턱 괴기 기존 날개형을 확정 외형으로 교체했습니다. 당황과 슬픔은 새로 제작했습니다. 다음 작업은 리리스 걷기 발의 교대와 표정 카드 검수입니다. 신규 lilith-portrait-flustered 1프레임, lilith-portrait-sad 1프레임. 재검수 복구 lilith-talk 4프레임, exp-lilith-idle-chin-rest 4프레임."
+    },
     {
       "at": "2026-11-30T23:00:35.859459+00:00",
       "title": "리리스 허벅지 밴드·표정 적용 및 대화 카드 검수",

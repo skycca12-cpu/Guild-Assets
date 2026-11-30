@@ -3097,7 +3097,8 @@
         },
         "flustered": {
           "assetId": "lilith-portrait-flustered",
-          "available": false
+          "available": true,
+          "image": "assets/lilith-portrait-flustered/lilith-portrait-flustered.png"
         },
         "angry": {
           "assetId": "lilith-portrait-angry",
@@ -3110,7 +3111,8 @@
         },
         "sad": {
           "assetId": "lilith-portrait-sad",
-          "available": false
+          "available": true,
+          "image": "assets/lilith-portrait-sad/lilith-portrait-sad.png"
         },
         "shy": {
           "assetId": "lilith-portrait-shy",

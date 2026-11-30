@@ -579,6 +579,18 @@
       "expressionId": "moved",
       "status": "수정 필요",
       "note": "이슈 #8·#13에 맞춰 날개 없는 리리스 승인 디자인과 공통 픽셀 스타일을 적용합니다."
+    },
+    "lilith-portrait-flustered": {
+      "characterId": "lilith",
+      "expressionId": "flustered",
+      "status": "신규 검수 완료",
+      "note": "시선을 옆으로 피하고 상체를 살짝 움츠려 볼 옆으로 손을 들어 당황함을 보입니다. 기준과 은발 곡선, 보라색 뿔 끝, 장갑과 금장 코르셋, 허리 위치를 맞췄습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+    },
+    "lilith-portrait-sad": {
+      "characterId": "lilith",
+      "expressionId": "sad",
+      "status": "신규 검수 완료",
+      "note": "눈을 내리고 어깨를 좁히며 팔을 감싸 슬픔을 표현했습니다. 176×192 카드에서도 시선과 어깨가 읽히며 은발, 뿔, 장갑, 목걸이와 금장 코르셋을 유지했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
     }
   }
 }
