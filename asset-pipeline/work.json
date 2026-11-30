@@ -3,11 +3,16 @@
     "player-walk-left",
     "player-walk-up",
     "player-walk-right",
-    "elena-reception-01",
     "sophia-reception-01",
-    "bram-carry"
+    "sophia-portrait-04",
+    "marta-carry"
   ],
   "history": [
+    {
+      "at": "2026-11-30T19:38:08.522623+00:00",
+      "title": "브람 운반 동작 검수 및 게시",
+      "detail": "수동 실행 신규 1개·4프레임(애니메이션 4, 정지 0). 누적 528/2308개·960/6379프레임. 기존 검수 완료 교체 0개·0프레임. 브람의 4프레임에서 무릎 굽힘과 발 지지 교대를 확인했다. 후드 관리자의 좌향·후면·우향 걷기와 소피아 장부는 첫 후보의 발 지지 또는 손목 자세를 재작화 중이다. 신규 ID 및 검수 프레임 animation bram-carry 4."
+    },
     {
       "at": "2026-11-30T19:25:07.894016+00:00",
       "title": "이번 실행 검수·배포 마감",

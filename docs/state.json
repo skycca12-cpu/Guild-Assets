@@ -3754,16 +3754,39 @@
         96
       ],
       "species": "human",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "bram_carry_01.png",
+          "bram_carry_02.png",
+          "bram_carry_03.png",
+          "bram_carry_04.png"
+        ],
+        "metadata": "bram_carry_animation.json",
+        "sheet": "bram_carry_sheet.png",
+        "gif": "bram_carry_loop.gif",
+        "preview": "bram_carry_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796067464848029466,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "35797674855f32a2c304eb2bd7045cf52e18a5dcf53ebf7186eb734c676029aa",
+        "visualNotes": "브람의 넓은 어깨와 맨팔, 가죽 조끼를 기준 원화와 대조했습니다. 2번에서 무릎과 어깨를 낮추고 두 손을 받침 모양으로 냅니다. 3번 오른발이 하중을 받으며 왼발이 들리고 4번에 안정됩니다. 빈손 실루엣과 확대·18px·반복 GIF에서 운반 준비와 한 걸음이 읽힙니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-11-30T19:37:44.847743+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        190,
+        210,
+        210,
+        240
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "bram-deliver",
@@ -9782,6 +9805,8 @@
         96
       ],
       "species": "human",
+      "action": "reception-ledger",
+      "direction": "down",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -62199,14 +62224,14 @@
       "revision": 0
     },
     "공통 생활 애니메이션": {
-      "done": 93,
+      "done": 94,
       "total": 216,
-      "framesDone": 450,
+      "framesDone": 454,
       "framesTotal": 1044,
       "unscoped": 0,
-      "generated": 93,
-      "filePassed": 93,
-      "visualPassed": 93,
+      "generated": 94,
+      "filePassed": 94,
+      "visualPassed": 94,
       "failed": 0,
       "revision": 3
     },
@@ -62392,14 +62417,14 @@
     }
   },
   "totals": {
-    "done": 527,
+    "done": 528,
     "total": 2308,
-    "framesDone": 956,
+    "framesDone": 960,
     "framesTotal": 6379,
     "unscoped": 0,
-    "generated": 527,
-    "filePassed": 527,
-    "visualPassed": 527,
+    "generated": 528,
+    "filePassed": 528,
+    "visualPassed": 528,
     "failed": 0,
     "revision": 3
   },
@@ -62439,7 +62464,6 @@
       "bram-read",
       "bram-sleep",
       "bram-wake",
-      "bram-carry",
       "bram-deliver",
       "bram-clean",
       "belpina-portrait-06",
@@ -64195,10 +64219,15 @@
       "player-walk-up",
       "player-walk-right",
       "sophia-reception-01",
-      "bram-carry",
-      "sophia-portrait-04"
+      "sophia-portrait-04",
+      "marta-carry"
     ],
     "history": [
+      {
+        "at": "2026-11-30T19:38:08.522623+00:00",
+        "title": "브람 운반 동작 검수 및 게시",
+        "detail": "수동 실행 신규 1개·4프레임(애니메이션 4, 정지 0). 누적 528/2308개·960/6379프레임. 기존 검수 완료 교체 0개·0프레임. 브람의 4프레임에서 무릎 굽힘과 발 지지 교대를 확인했다. 후드 관리자의 좌향·후면·우향 걷기와 소피아 장부는 첫 후보의 발 지지 또는 손목 자세를 재작화 중이다. 신규 ID 및 검수 프레임 animation bram-carry 4."
+      },
       {
         "at": "2026-11-30T19:25:07.894016+00:00",
         "title": "이번 실행 검수·배포 마감",
@@ -64602,6 +64631,12 @@
             "missing": [],
             "pending": []
           },
+          "reception-ledger": {
+            "missing": [
+              "down"
+            ],
+            "pending": []
+          },
           "run": {
             "missing": [
               "down",
@@ -64642,7 +64677,7 @@
             "pending": []
           }
         },
-        "actionsPending": 15
+        "actionsPending": 14
       },
       "belpina": {
         "directions": {
@@ -66005,6 +66040,11 @@
     },
     "statusHistory": [
       {
+        "at": "2026-11-30T19:38:34.681363+00:00",
+        "title": "브람 운반 · 대기 → 완료",
+        "detail": "브람의 넓은 어깨와 맨팔, 가죽 조끼를 기준 원화와 대조했습니다. 2번에서 무릎과 어깨를 낮추고 두 손을 받침 모양으로 냅니다. 3번 오른발이 하중을 받으며 왼발이 들리고 4번에 안정됩니다. 빈손 실루엣과 확대·18px·반복 GIF에서 운반 준비와 한 걸음이 읽힙니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
         "at": "2026-11-30T19:25:50.487840+00:00",
         "title": "소피아 후면 걷기 · 대기 → 완료",
         "detail": "후면 5번의 잘못된 왼발 지지를 오른발로 바로잡았습니다. 오른쪽 소매·왼쪽으로 들린 발, 뒤에서 보이는 묶음머리·스카프·허리끈과 발 교대를 확대 및 18px 연속 GIF에서 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
@@ -66148,20 +66188,8 @@
         "at": "2026-11-30T19:12:05.588578+00:00",
         "title": "소피아 후면 대기 · 대기 → 완료",
         "detail": "등의 스카프와 허리끈, 등 윗부분과 옷단이 호흡을 따라 움직입니다. 뒤쪽에서 얼굴이 드러나지 않으며 두 부츠의 접지가 유지됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-11-30T19:12:05.588578+00:00",
-        "title": "소피아 우측 대기 · 대기 → 완료",
-        "detail": "오른쪽 얼굴과 뒷머리 각도, 낮아지는 눈꺼풀을 확인했습니다. 호흡 동안 장화와 바닥 기준이 유지되며 소매와 옷깃이 늦게 이완됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
       }
-    ],
-    "schedulerRun": {
-      "at": "2026-11-30T19:25:24.646514+00:00",
-      "status": "produced",
-      "detail": "예약 실행 신규 42개·160프레임(애니메이션 148, 정지 12). 누적 527/2308개·956/6379프레임. 기존 검수 완료 교체 2개·2프레임. 신규 대기 8동작·32프레임, 걷기 14동작·84프레임, 대화 8동작·32프레임, 초상화 8점·8프레임, 확장 소품 4점·4프레임을 검수했다. 엘레나 고민·슬픔의 기존 경로와 ID를 유지하여 교체하고 #6·#7 적용 기록에 연결했다. 관리자 좌향·후면·우향 걷기는 수정 필요로 기록했다. 실제 게임 UI 표시·가구 배치와 확장 전체 수량은 미검증 또는 미확정이다. 교체 ID elena-portrait-05, elena-portrait-08. 신규 ID 및 검수 프레임 animation sophia-idle-down 4, sophia-walk-down 6, sophia-idle-left 4, sophia-walk-left 6, sophia-idle-up 4, sophia-walk-up 6, sophia-idle-right 4, sophia-walk-right 6, sophia-talk 4, bram-walk-right 6, bram-talk 4, belpina-talk 4, kyle-walk-left 6, kyle-walk-right 6, kyle-talk 4, player-idle-down 4, player-walk-down 6, player-idle-left 4, player-idle-up 4, player-idle-right 4, player-talk 4, marta-walk-down 6, marta-walk-left 6, marta-walk-up 6, marta-talk 4, lilith-walk-down 6, lilith-walk-left 6, lilith-walk-right 6, lilith-talk 4, ethan-talk 4 / portrait sophia-portrait-01 1, sophia-portrait-02 1, sophia-portrait-03 1, belpina-portrait-05 1, kyle-portrait-06 1, player-portrait-01 1, player-portrait-03 1, player-portrait-05 1 / sprite exp-dwarf-quench-trough 1, exp-leisure-weight-rack 1, exp-leisure-game-timer 1, exp-ancient-knight-armour-stand 1.",
-      "verifiedAssets": 527,
-      "verifiedFrames": 956
-    }
+    ]
   },
-  "generatedAt": "2026-11-30T19:25:50.487840+00:00"
+  "generatedAt": "2026-11-30T19:38:34.681363+00:00"
 }
