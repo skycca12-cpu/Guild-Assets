@@ -64,7 +64,10 @@
         "tools-22",
         "dungeon-11"
       ],
-      "pending": "기존 오크 채굴과 도구를 재사용한다. 드워프 제련 및 리치 마법 부여의 도구·운반·장비 건네기와 장비 보관 상태를 작업 단계별로 구분한다. 리치 조작용 전용 작업대의 개별 규격을 등록한다."
+      "pending": "기존 오크 채굴과 도구를 재사용한다. 드워프 제련 및 리치 마법 부여의 도구·운반·장비 건네기와 장비 보관 상태를 작업 단계별로 구분한다. 리치 조작용 전용 작업대의 개별 규격을 등록한다.",
+      "registered": [
+        "exp-dwarf-quench-trough"
+      ]
     },
     {
       "id": "leisure-and-furnishings",
@@ -78,7 +81,11 @@
         "monster-guild-13",
         "monster-guild-14"
       ],
-      "pending": "휴게 및 개인실, 운동 도구, 포커·체스 소품, 주변 반응과 실제 플레이 동작. 기존 카드게임 테이블과 목욕 시설을 재사용한다. 체스판은 별도의 배치 소품이다."
+      "pending": "휴게 및 개인실, 운동 도구, 포커·체스 소품, 주변 반응과 실제 플레이 동작. 기존 카드게임 테이블과 목욕 시설을 재사용한다. 체스판은 별도의 배치 소품이다.",
+      "registered": [
+        "exp-leisure-weight-rack",
+        "exp-leisure-game-timer"
+      ]
     },
     {
       "id": "signature-idles",
@@ -99,7 +106,10 @@
       "existing": [
         "dungeon-19"
       ],
-      "pending": "기존 갑옷 자산 기준으로 거치·탈착과 작은 마력체, 지각 반응을 제작한다. 고대기사의 기존 몬스터 ID 연결은 미확정이다."
+      "pending": "기존 갑옷 자산 기준으로 거치·탈착과 작은 마력체, 지각 반응을 제작한다. 고대기사의 기존 몬스터 ID 연결은 미확정이다.",
+      "registered": [
+        "exp-ancient-knight-armour-stand"
+      ]
     },
     {
       "id": "illustrated-events",
@@ -332,6 +342,46 @@
       "kind": "animation",
       "frames": 4,
       "action": "breeze"
+    },
+    {
+      "id": "exp-dwarf-quench-trough",
+      "category": "생산 도구",
+      "title": "확장 · 드워프 담금질 물통",
+      "size": [
+        48,
+        48
+      ],
+      "designAssumption": "제작 작업대와 별개의 담금질 시설. 48×48 앞·옆면 시안. 배치 칸수와 냉각 처리 연동은 미확정입니다."
+    },
+    {
+      "id": "exp-leisure-weight-rack",
+      "category": "몬스터 길드 시설",
+      "title": "확장 · 운동 아령 선반",
+      "size": [
+        48,
+        48
+      ],
+      "designAssumption": "운동 공간의 아령 보관 가구. 48×48 배치 원화. 아령 사용 동작과 공간 충돌은 미검증입니다."
+    },
+    {
+      "id": "exp-leisure-game-timer",
+      "category": "몬스터 길드 시설",
+      "title": "확장 · 보드게임 모래시계",
+      "size": [
+        32,
+        32
+      ],
+      "designAssumption": "체스판과 함께 배치할 수 있는 글자 없는 모래시계. 32×32 정지 소품. 시간 규칙과 배치 칸수는 미확정입니다."
+    },
+    {
+      "id": "exp-ancient-knight-armour-stand",
+      "category": "던전 시설",
+      "title": "확장 · 고대기사 빈 갑옷 걸이",
+      "size": [
+        48,
+        48
+      ],
+      "designAssumption": "기존 갑옷이 없는 거치 상태의 별도 48×48 원화. 고대기사 몬스터 ID 및 갑옷 탈착 타이밍 연결은 미확정입니다."
     }
   ],
   "integrationPreflight": {

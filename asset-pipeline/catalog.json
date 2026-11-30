@@ -32028,5 +32028,61 @@
     ],
     "action": "breeze",
     "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증"
+  },
+  {
+    "frames": 1,
+    "kind": "sprite",
+    "interaction": false,
+    "id": "exp-dwarf-quench-trough",
+    "category": "생산 도구",
+    "title": "확장 · 드워프 담금질 물통",
+    "size": [
+      48,
+      48
+    ],
+    "designAssumption": "제작 작업대와 별개의 담금질 시설. 48×48 앞·옆면 시안. 배치 칸수와 냉각 처리 연동은 미확정입니다.",
+    "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증"
+  },
+  {
+    "frames": 1,
+    "kind": "sprite",
+    "interaction": false,
+    "id": "exp-leisure-weight-rack",
+    "category": "몬스터 길드 시설",
+    "title": "확장 · 운동 아령 선반",
+    "size": [
+      48,
+      48
+    ],
+    "designAssumption": "운동 공간의 아령 보관 가구. 48×48 배치 원화. 아령 사용 동작과 공간 충돌은 미검증입니다.",
+    "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증"
+  },
+  {
+    "frames": 1,
+    "kind": "sprite",
+    "interaction": false,
+    "id": "exp-leisure-game-timer",
+    "category": "몬스터 길드 시설",
+    "title": "확장 · 보드게임 모래시계",
+    "size": [
+      32,
+      32
+    ],
+    "designAssumption": "체스판과 함께 배치할 수 있는 글자 없는 모래시계. 32×32 정지 소품. 시간 규칙과 배치 칸수는 미확정입니다.",
+    "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증"
+  },
+  {
+    "frames": 1,
+    "kind": "sprite",
+    "interaction": false,
+    "id": "exp-ancient-knight-armour-stand",
+    "category": "던전 시설",
+    "title": "확장 · 고대기사 빈 갑옷 걸이",
+    "size": [
+      48,
+      48
+    ],
+    "designAssumption": "기존 갑옷이 없는 거치 상태의 별도 48×48 원화. 고대기사 몬스터 ID 및 갑옷 탈착 타이밍 연결은 미확정입니다.",
+    "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증"
   }
 ]

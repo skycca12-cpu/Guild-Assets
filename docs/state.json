@@ -58006,16 +58006,43 @@
       "direction": "left",
       "action": "walk",
       "species": "demon",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "lilith_walk_left_01.png",
+          "lilith_walk_left_02.png",
+          "lilith_walk_left_03.png",
+          "lilith_walk_left_04.png",
+          "lilith_walk_left_05.png",
+          "lilith_walk_left_06.png"
+        ],
+        "metadata": "lilith_walk_left_animation.json",
+        "sheet": "lilith_walk_left_sheet.png",
+        "gif": "lilith_walk_left_loop.gif",
+        "preview": "lilith_walk_left_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796066191045105034,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "947633150bb95a64d778a734c0fd31b9ca3cd407693807427edfb167b5e8b3f6",
+        "visualNotes": "수정한 6번에서 앞쪽으로 굽힌 밝은 무릎과 든 부츠가 어두운 축발 앞으로 통과합니다. 앞선 5번 뒤로 든 발에서 실제로 전진하고, 뿔·날개와 띠의 폭을 유지합니다. 확대·18px·연속 GIF에서 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-11-30T19:16:31.044767+00:00"
+      },
+      "verifiedFrames": 6,
+      "timing": [
+        130,
+        120,
+        110,
+        130,
+        120,
+        110
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "lilith-static-up",
@@ -59440,16 +59467,39 @@
       "direction": "left",
       "action": "talk",
       "species": "human",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "ethan_talk_01.png",
+          "ethan_talk_02.png",
+          "ethan_talk_03.png",
+          "ethan_talk_04.png"
+        ],
+        "metadata": "ethan_talk_animation.json",
+        "sheet": "ethan_talk_sheet.png",
+        "gif": "ethan_talk_loop.gif",
+        "preview": "ethan_talk_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796066190858984030,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "03499eefc559efcbc22f6e15c181471e2ee6b5eb1ec8c8c6ced47e67fed3f875",
+        "visualNotes": "두 부츠와 앞치마·어깨 망토 고정 상태에서 낮은 손이 준비를 거쳐 손바닥이 열립니다. 고개와 입이 호응하고 다른 팔은 지지합니다. 확대·18px·두 주기 GIF에서 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-11-30T19:16:30.858572+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        220,
+        140,
+        330,
+        190
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "ethan-clean",
@@ -61660,6 +61710,138 @@
         "source": "github",
         "url": "https://github.com/skycca12-cpu/Guild-Assets/issues/5"
       }
+    },
+    {
+      "frames": 1,
+      "kind": "sprite",
+      "interaction": false,
+      "id": "exp-dwarf-quench-trough",
+      "category": "생산 도구",
+      "title": "확장 · 드워프 담금질 물통",
+      "size": [
+        48,
+        48
+      ],
+      "designAssumption": "제작 작업대와 별개의 담금질 시설. 48×48 앞·옆면 시안. 배치 칸수와 냉각 처리 연동은 미확정입니다.",
+      "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "exp-dwarf-quench-trough.png"
+        ],
+        "metadata": "asset.json"
+      },
+      "errors": [],
+      "updated": 1796066190370609629,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "cb3d37fc6c91fd39ed5c323c357635591511261110edc53c2cd14297615b7b3b",
+        "visualNotes": "물의 수면과 물통 가장자리, 목재 다리와 금속 테두리의 깊이를 확인했습니다. 48px 투명 원본에서 바닥과 발 사이에 배경이 남지 않습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-11-30T19:16:30.370294+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "확장 그래픽 개별 규격. 실제 게임의 장착·맵 배치와 연결은 미검증입니다."
+    },
+    {
+      "frames": 1,
+      "kind": "sprite",
+      "interaction": false,
+      "id": "exp-leisure-weight-rack",
+      "category": "몬스터 길드 시설",
+      "title": "확장 · 운동 아령 선반",
+      "size": [
+        48,
+        48
+      ],
+      "designAssumption": "운동 공간의 아령 보관 가구. 48×48 배치 원화. 아령 사용 동작과 공간 충돌은 미검증입니다.",
+      "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "exp-leisure-weight-rack.png"
+        ],
+        "metadata": "asset.json"
+      },
+      "errors": [],
+      "updated": 1796066190550716085,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "b739e39be6c768d854f3493c5114f4fab798961fff223df76ad27ef62fc77eee",
+        "visualNotes": "두 선반에 얹힌 아령과 받침, 나무와 금속의 대비를 확인했습니다. 48px 투명 원본과 작은 표시에서 선반 구조가 읽힙니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-11-30T19:16:30.550294+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "확장 그래픽 개별 규격. 실제 게임의 장착·맵 배치와 연결은 미검증입니다."
+    },
+    {
+      "frames": 1,
+      "kind": "sprite",
+      "interaction": false,
+      "id": "exp-leisure-game-timer",
+      "category": "몬스터 길드 시설",
+      "title": "확장 · 보드게임 모래시계",
+      "size": [
+        32,
+        32
+      ],
+      "designAssumption": "체스판과 함께 배치할 수 있는 글자 없는 모래시계. 32×32 정지 소품. 시간 규칙과 배치 칸수는 미확정입니다.",
+      "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "exp-leisure-game-timer.png"
+        ],
+        "metadata": "asset.json"
+      },
+      "errors": [],
+      "updated": 1796066190456425479,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "ec812a8a1f67f844265b0b0831ef314b49c0d839e6e2257187816fcaa9a3ddaf",
+        "visualNotes": "중앙에서 좁아지는 유리관과 호박색 모래, 덮개와 받침을 확인했습니다. 32px 투명 소품과 작은 표시에서 실루엣이 분명합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-11-30T19:16:30.456176+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "확장 그래픽 개별 규격. 실제 게임의 장착·맵 배치와 연결은 미검증입니다."
+    },
+    {
+      "frames": 1,
+      "kind": "sprite",
+      "interaction": false,
+      "id": "exp-ancient-knight-armour-stand",
+      "category": "던전 시설",
+      "title": "확장 · 고대기사 빈 갑옷 걸이",
+      "size": [
+        48,
+        48
+      ],
+      "designAssumption": "기존 갑옷이 없는 거치 상태의 별도 48×48 원화. 고대기사 몬스터 ID 및 갑옷 탈착 타이밍 연결은 미확정입니다.",
+      "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "exp-ancient-knight-armour-stand.png"
+        ],
+        "metadata": "asset.json"
+      },
+      "errors": [],
+      "updated": 1796066190661134436,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "e41fb3da9edd29c0d28f6078d21b0e901ecf5fbd4099e1982575f8a2113f86ef",
+        "visualNotes": "완성 갑옷과 구분되는 빈 십자 받침과 투구 얹을 곳, 무거운 하단을 확인했습니다. 48px 투명 원본의 외곽이 분리되지 않습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-11-30T19:16:30.660813+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "확장 그래픽 개별 규격. 실제 게임의 장착·맵 배치와 연결은 미검증입니다."
     }
   ],
   "categories": {
@@ -61676,14 +61858,14 @@
       "revision": 0
     },
     "공통 생활 애니메이션": {
-      "done": 78,
+      "done": 80,
       "total": 216,
-      "framesDone": 376,
+      "framesDone": 386,
       "framesTotal": 1044,
       "unscoped": 0,
-      "generated": 78,
-      "filePassed": 78,
-      "visualPassed": 78,
+      "generated": 80,
+      "filePassed": 80,
+      "visualPassed": 80,
       "failed": 0,
       "revision": 0
     },
@@ -61748,14 +61930,14 @@
       "revision": 0
     },
     "몬스터 길드 시설": {
-      "done": 21,
-      "total": 21,
-      "framesDone": 21,
-      "framesTotal": 21,
+      "done": 23,
+      "total": 23,
+      "framesDone": 23,
+      "framesTotal": 23,
       "unscoped": 0,
-      "generated": 21,
-      "filePassed": 21,
-      "visualPassed": 21,
+      "generated": 23,
+      "filePassed": 23,
+      "visualPassed": 23,
       "failed": 0,
       "revision": 0
     },
@@ -61784,26 +61966,26 @@
       "revision": 0
     },
     "생산 도구": {
-      "done": 25,
-      "total": 25,
-      "framesDone": 25,
-      "framesTotal": 25,
+      "done": 26,
+      "total": 26,
+      "framesDone": 26,
+      "framesTotal": 26,
       "unscoped": 0,
-      "generated": 25,
-      "filePassed": 25,
-      "visualPassed": 25,
+      "generated": 26,
+      "filePassed": 26,
+      "visualPassed": 26,
       "failed": 0,
       "revision": 0
     },
     "던전 시설": {
-      "done": 21,
-      "total": 21,
-      "framesDone": 21,
-      "framesTotal": 21,
+      "done": 22,
+      "total": 22,
+      "framesDone": 22,
+      "framesTotal": 22,
       "unscoped": 0,
-      "generated": 21,
-      "filePassed": 21,
-      "visualPassed": 21,
+      "generated": 22,
+      "filePassed": 22,
+      "visualPassed": 22,
       "failed": 0,
       "revision": 0
     },
@@ -61869,14 +62051,14 @@
     }
   },
   "totals": {
-    "done": 508,
-    "total": 2304,
-    "framesDone": 878,
-    "framesTotal": 6375,
+    "done": 514,
+    "total": 2308,
+    "framesDone": 892,
+    "framesTotal": 6379,
     "unscoped": 0,
-    "generated": 508,
-    "filePassed": 508,
-    "visualPassed": 508,
+    "generated": 514,
+    "filePassed": 514,
+    "visualPassed": 514,
     "failed": 0,
     "revision": 0
   },
@@ -63623,7 +63805,6 @@
       "marta-talk",
       "marta-clean",
       "lilith-walk-down",
-      "lilith-walk-left",
       "lilith-sit",
       "lilith-seated",
       "lilith-stand",
@@ -63646,7 +63827,6 @@
       "ethan-wake",
       "ethan-carry",
       "ethan-deliver",
-      "ethan-talk",
       "ethan-clean",
       "sophia-run-down",
       "sophia-run-left",
@@ -63683,13 +63863,18 @@
     ],
     "next": [
       "lilith-walk-down",
-      "lilith-walk-left",
-      "player-walk-down",
-      "sophia-walk-down",
+      "bram-talk",
       "sophia-talk",
-      "player-talk"
+      "player-talk",
+      "kyle-talk",
+      "sophia-walk-left"
     ],
     "history": [
+      {
+        "at": "2026-11-30T19:16:54.472757+00:00",
+        "title": "리리스 좌향·에단 대화와 확장 소품 4개",
+        "detail": "예약 실행 신규 29개·96프레임(애니메이션 84, 정지 12). 누적 514/2308개·892/6379프레임. 기존 검수 완료 교체 2개·2프레임. 리리스 좌향 6번을 다시 그려 근거리 무릎이 축발 앞으로 통과하는 것을 확인했다. 에단 대화 손짓과 확장용 담금질 물통·아령 선반·모래시계·빈 갑옷 걸이를 게시했다. 4점만 개별 규격으로 추가했으며 확장 전체 수량과 실제 게임 배치는 미확정이다. 교체 ID elena-portrait-05, elena-portrait-08."
+      },
       {
         "at": "2026-11-30T19:13:11.921253+00:00",
         "title": "카일 양방향·마르타 좌향·리리스 우향 걷기 게시",
@@ -65283,8 +65468,7 @@
           },
           "walk": {
             "missing": [
-              "down",
-              "left"
+              "down"
             ],
             "pending": []
           },
@@ -65374,7 +65558,7 @@
             "pending": []
           }
         },
-        "actionsPending": 18
+        "actionsPending": 17
       },
       "ethan": {
         "directions": {
@@ -65451,9 +65635,7 @@
             "pending": []
           },
           "talk": {
-            "missing": [
-              "left"
-            ],
+            "missing": [],
             "pending": []
           },
           "clean": {
@@ -65476,15 +65658,45 @@
             "pending": []
           }
         },
-        "actionsPending": 16
+        "actionsPending": 15
       }
     },
     "expansionScope": {
       "status": "partial",
       "totalAssets": null,
-      "registeredAssets": 20
+      "registeredAssets": 24
     },
     "statusHistory": [
+      {
+        "at": "2026-11-30T19:17:33.912342+00:00",
+        "title": "리리스 좌측 걷기 · 대기 → 완료",
+        "detail": "수정한 6번에서 앞쪽으로 굽힌 밝은 무릎과 든 부츠가 어두운 축발 앞으로 통과합니다. 앞선 5번 뒤로 든 발에서 실제로 전진하고, 뿔·날개와 띠의 폭을 유지합니다. 확대·18px·연속 GIF에서 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-11-30T19:17:33.912342+00:00",
+        "title": "에단 대화 및 손짓 · 대기 → 완료",
+        "detail": "두 부츠와 앞치마·어깨 망토 고정 상태에서 낮은 손이 준비를 거쳐 손바닥이 열립니다. 고개와 입이 호응하고 다른 팔은 지지합니다. 확대·18px·두 주기 GIF에서 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-11-30T19:17:33.912342+00:00",
+        "title": "확장 · 드워프 담금질 물통 · 대기 → 완료",
+        "detail": "물의 수면과 물통 가장자리, 목재 다리와 금속 테두리의 깊이를 확인했습니다. 48px 투명 원본에서 바닥과 발 사이에 배경이 남지 않습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-11-30T19:17:33.912342+00:00",
+        "title": "확장 · 운동 아령 선반 · 대기 → 완료",
+        "detail": "두 선반에 얹힌 아령과 받침, 나무와 금속의 대비를 확인했습니다. 48px 투명 원본과 작은 표시에서 선반 구조가 읽힙니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-11-30T19:17:33.912342+00:00",
+        "title": "확장 · 보드게임 모래시계 · 대기 → 완료",
+        "detail": "중앙에서 좁아지는 유리관과 호박색 모래, 덮개와 받침을 확인했습니다. 32px 투명 소품과 작은 표시에서 실루엣이 분명합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-11-30T19:17:33.912342+00:00",
+        "title": "확장 · 고대기사 빈 갑옷 걸이 · 대기 → 완료",
+        "detail": "완성 갑옷과 구분되는 빈 십자 받침과 투구 얹을 곳, 무거운 하단을 확인했습니다. 48px 투명 원본의 외곽이 분리되지 않습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
       {
         "at": "2026-11-30T19:13:51.873026+00:00",
         "title": "카일 좌측 걷기 · 대기 → 완료",
@@ -65604,45 +65816,15 @@
         "at": "2026-11-30T15:31:23.292573+00:00",
         "title": "소피아 정면 정지 · 대기 → 완료",
         "detail": "새로 설계한 인간 접수원. 둥근 머리 매듭과 청록 여밈, 밝은 목 스카프·황동과 리본, 두 발 지지를 96px와 18px에서 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-11-30T15:31:23.292573+00:00",
-        "title": "소피아 좌측 정지 · 대기 → 완료",
-        "detail": "왼쪽 얼굴과 팔이 독립적으로 그려져 있습니다. 동일한 머리 매듭, 귀걸이와 허리 리본, 안쪽 코트와 부츠를 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-11-30T15:31:23.292573+00:00",
-        "title": "소피아 후면 정지 · 대기 → 완료",
-        "detail": "후면 매듭과 숄의 정면 접힘 대신 등판의 코트와 허리띠가 보입니다. 부츠·허리·목 스카프 위치와 실루엣이 일치합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-11-30T15:31:23.292573+00:00",
-        "title": "소피아 우측 정지 · 대기 → 완료",
-        "detail": "오른쪽의 코와 귀·머리 매듭, 몸 앞뒤 겹침, 청록 외투와 짙은 발목 부츠를 확인했습니다. 왼쪽과 색·소재를 공유합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-11-30T15:31:23.292573+00:00",
-        "title": "브람 좌측 걷기 · 대기 → 완료",
-        "detail": "첫 주기 밝은 가까운 다리, 두 번째 주기 어두운 먼 다리에 쓰이는 체중이 분명합니다. 4번 먼 발 접지에서 5번 먼 다리에 하중, 6번 가까운 무릎 통과를 확인하고 반대 팔과 일정한 어깨 너비를 확인했습니다. 확대·18px·GIF 연속 재생 검수. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-11-30T15:31:23.292573+00:00",
-        "title": "주인공 정면 정지 · 대기 → 완료",
-        "detail": "정면에서 후드 안의 얼굴·머리카락이 가려지고 금장 클라스프와 두 발이 보입니다. 96px RGBA와 18px 실루엣을 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-11-30T15:31:23.292573+00:00",
-        "title": "주인공 좌측 정지 · 대기 → 완료",
-        "detail": "왼쪽을 향한 후드 챙과 망토의 옆 겹침, 앞뒤 부츠를 확인했습니다. 검은 후드 내부와 황동 장식이 유지됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
       }
     ],
     "schedulerRun": {
-      "at": "2026-11-30T19:13:27.381388+00:00",
+      "at": "2026-11-30T19:17:09.685572+00:00",
       "status": "produced",
-      "detail": "예약 실행 신규 23개·82프레임(애니메이션 74, 정지 8). 누적 508/2304개·878/6375프레임. 기존 검수 완료 교체 2개·2프레임. 카일 좌향 5번의 안경 옆 분리 픽셀을 한 개만 정리한 뒤 PNG·GIF를 재출력했다. 카일 좌우와 마르타 좌향·리리스 우향의 접지, 하중, 반대발 통과 순서를 재검수했다. 교체 ID elena-portrait-05, elena-portrait-08. 신규 ID 및 검수 프레임 animation sophia-idle-down 4, sophia-idle-left 4, sophia-idle-up 4, sophia-idle-right 4, bram-walk-right 6, kyle-walk-left 6, kyle-walk-right 6, player-idle-down 4, player-idle-left 4, player-idle-up 4, player-idle-right 4, marta-walk-down 6, marta-walk-left 6, marta-walk-up 6, lilith-walk-right 6 / portrait sophia-portrait-01 1, sophia-portrait-02 1, sophia-portrait-03 1, belpina-portrait-05 1, kyle-portrait-06 1, player-portrait-01 1, player-portrait-03 1, player-portrait-05 1.",
-      "verifiedAssets": 508,
-      "verifiedFrames": 878
+      "detail": "예약 실행 신규 29개·96프레임(애니메이션 84, 정지 12). 누적 514/2308개·892/6379프레임. 기존 검수 완료 교체 2개·2프레임. 리리스 좌향 6번을 다시 그려 근거리 무릎이 축발 앞으로 통과하는 것을 확인했다. 에단 대화 손짓과 확장용 담금질 물통·아령 선반·모래시계·빈 갑옷 걸이를 게시했다. 4점만 개별 규격으로 추가했으며 확장 전체 수량과 실제 게임 배치는 미확정이다. 교체 ID elena-portrait-05, elena-portrait-08. 신규 ID 및 검수 프레임 animation sophia-idle-down 4, sophia-idle-left 4, sophia-idle-up 4, sophia-idle-right 4, bram-walk-right 6, kyle-walk-left 6, kyle-walk-right 6, player-idle-down 4, player-idle-left 4, player-idle-up 4, player-idle-right 4, marta-walk-down 6, marta-walk-left 6, marta-walk-up 6, lilith-walk-left 6, lilith-walk-right 6, ethan-talk 4 / portrait sophia-portrait-01 1, sophia-portrait-02 1, sophia-portrait-03 1, belpina-portrait-05 1, kyle-portrait-06 1, player-portrait-01 1, player-portrait-03 1, player-portrait-05 1 / sprite exp-dwarf-quench-trough 1, exp-leisure-weight-rack 1, exp-leisure-game-timer 1, exp-ancient-knight-armour-stand 1.",
+      "verifiedAssets": 514,
+      "verifiedFrames": 892
     }
   },
-  "generatedAt": "2026-11-30T19:13:51.873026+00:00"
+  "generatedAt": "2026-11-30T19:17:33.912342+00:00"
 }
