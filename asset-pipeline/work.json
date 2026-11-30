@@ -2,10 +2,16 @@
   "next": [
     "elena-portrait-01",
     "lilith-portrait-neutral",
-    "exp-lilith-idle-beckon",
-    "exp-guild-dust-overlay"
+    "lilith-idle-down",
+    "lilith-idle-up",
+    "lilith-idle-right"
   ],
   "history": [
+    {
+      "at": "2026-11-30T22:45:02.234619+00:00",
+      "title": "리리스 고유 대기 손짓과 좌향 대기 게시",
+      "detail": "수동 실행 신규 3개·6프레임(애니메이션 4, 정지 2). 누적 541/2311개·1007/6385프레임. 기존 검수 완료 교체 9개·12프레임. 신규 손짓 4프레임은 고개와 손을 올리고 내리는 동작 및 양발이 같은 위치에 놓이는지 확대·18px·GIF 반복에서 확인했다. 리리스의 좌향 호흡 대기와 길드의 어두운 바닥에 쓰는 먼지 오버레이도 게시했다. 교체 ID elena-static-down, elena-static-left, elena-static-up, elena-static-right, lilith-static-down, lilith-static-left, lilith-idle-left, lilith-static-up, lilith-static-right. 신규 ID 및 검수 프레임 animation exp-lilith-idle-beckon 4 / sprite exp-lilith-feather-duster 1, exp-guild-dust-overlay 1."
+    },
     {
       "at": "2026-11-30T22:43:02.868333+00:00",
       "title": "엘레나·리리스 4방향 SD와 먼지털이 게시",

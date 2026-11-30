@@ -1,0 +1,25 @@
+{
+  "pngs": [
+    "lilith_beckon_01.png",
+    "lilith_beckon_02.png",
+    "lilith_beckon_03.png",
+    "lilith_beckon_04.png"
+  ],
+  "durationsMs": [
+    380,
+    230,
+    410,
+    270
+  ],
+  "footAnchor": {
+    "x": 48,
+    "y": 92
+  },
+  "sheet": "lilith_beckon_sheet.png",
+  "gif": "lilith_beckon_loop.gif",
+  "gifLayout": "elena-review",
+  "preview": "lilith_beckon_preview.png",
+  "sourceMetadata": "lilith_beckon_animation.json",
+  "loop": false,
+  "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
+}
