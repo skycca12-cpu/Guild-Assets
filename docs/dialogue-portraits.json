@@ -393,7 +393,8 @@
         },
         "serious": {
           "assetId": "kyle-portrait-serious",
-          "available": false
+          "available": true,
+          "image": "assets/kyle-portrait-serious/kyle-portrait-serious.png"
         },
         "tired": {
           "assetId": "kyle-portrait-tired",
@@ -2947,7 +2948,8 @@
         },
         "gentle-smile": {
           "assetId": "marta-portrait-gentle-smile",
-          "available": false
+          "available": true,
+          "image": "assets/marta-portrait-gentle-smile/marta-portrait-gentle-smile.png"
         },
         "broad-laugh": {
           "assetId": "marta-portrait-broad-laugh",

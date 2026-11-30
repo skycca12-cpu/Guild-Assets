@@ -2348,16 +2348,39 @@
         96
       ],
       "species": "human",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "bram_idle_down_01.png",
+          "bram_idle_down_02.png",
+          "bram_idle_down_03.png",
+          "bram_idle_down_04.png"
+        ],
+        "metadata": "bram_idle_down_animation.json",
+        "sheet": "bram_idle_down_sheet.png",
+        "gif": "bram_idle_down_loop.gif",
+        "preview": "bram_idle_down_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796029943482195942,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "70711bad48e305de99d4516aefa6597455d149d39a5e5502972af44d022104f8",
+        "visualNotes": "정면의 넓은 어깨와 상완·두꺼운 전완·손목이 나뉘고 손이 허리띠 아래까지 닿습니다. 두 부츠가 y91에 안정되고 세 번째 포즈에서 눈을 감았다 뜨며 가슴과 스카프가 부드럽게 반응합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-11-30T09:12:23.481947+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        350,
+        240,
+        130,
+        300
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "bram-walk-down",
@@ -2630,16 +2653,39 @@
         96
       ],
       "species": "human",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "bram_idle_right_01.png",
+          "bram_idle_right_02.png",
+          "bram_idle_right_03.png",
+          "bram_idle_right_04.png"
+        ],
+        "metadata": "bram_idle_right_animation.json",
+        "sheet": "bram_idle_right_sheet.png",
+        "gif": "bram_idle_right_loop.gif",
+        "preview": "bram_idle_right_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796029943655294201,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "2c7fefc6b9915027bd42b567f5ea762d627e3ae9950e3c16982bd527b066139b",
+        "visualNotes": "오른쪽에서 가까운 팔이 상완과 전완을 거쳐 허리띠 아래에 닿고 옆 턱수염·황토색 스카프와 두꺼운 어깨가 정지 기준과 일치합니다. 3번 눈 감김, 부츠의 지지와 작은 호흡을 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-11-30T09:12:23.655051+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        350,
+        240,
+        130,
+        300
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "bram-walk-right",
@@ -4140,16 +4186,39 @@
         96
       ],
       "species": "human",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "kyle_idle_down_01.png",
+          "kyle_idle_down_02.png",
+          "kyle_idle_down_03.png",
+          "kyle_idle_down_04.png"
+        ],
+        "metadata": "kyle_idle_down_animation.json",
+        "sheet": "kyle_idle_down_sheet.png",
+        "gif": "kyle_idle_down_loop.gif",
+        "preview": "kyle_idle_down_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796029943850954193,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "1d319b7dea3604255e6582af181791f526a2ee298fd083326bf7b89767cd1e9f",
+        "visualNotes": "정면의 금속 원형 안경과 청록색 핀, 남색 높은 깃을 유지하고 3번 눈을 감습니다. 발이 고정되고 호흡이 오직 어깨 근처에 나타납니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-11-30T09:12:23.848639+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        350,
+        240,
+        130,
+        300
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "kyle-walk-down",
@@ -4401,16 +4470,39 @@
         96
       ],
       "species": "human",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "kyle_idle_right_01.png",
+          "kyle_idle_right_02.png",
+          "kyle_idle_right_03.png",
+          "kyle_idle_right_04.png"
+        ],
+        "metadata": "kyle_idle_right_animation.json",
+        "sheet": "kyle_idle_right_sheet.png",
+        "gif": "kyle_idle_right_loop.gif",
+        "preview": "kyle_idle_right_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796029944047452328,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "d1ac24a124fb49c0f08d822d5e78364feb359e64583f4ef56b0c7ab4c0d3d536",
+        "visualNotes": "오른쪽의 안경테와 옆 렌즈·남색 깃을 유지한 채 3번 눈을 감고 같은 발 지지와 작은 어깨 변화를 보입니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-11-30T09:12:24.047162+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        350,
+        240,
+        130,
+        300
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "kyle-walk-right",
@@ -42795,16 +42887,25 @@
       "character": "kyle",
       "expression": "serious",
       "species": "human",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "kyle-portrait-serious.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796029945276946489,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "3f918df6ff8eefc668e0e6f0b5d2aa667c3ab122804238fee7aaed5ea81a27d6",
+        "visualNotes": "차분히 내린 눈썹과 닫힌 입, 곧게 편 어깨를 기본과 대조했습니다. 안경·가르마·녹색 눈과 목 핀, 남색 높은 깃이 기준과 일치합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-11-30T09:12:25.276611+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "512×512 대화·비서 공용. 실제 게임 UI 연동은 미검증입니다."
     },
     {
       "id": "kyle-portrait-tired",
@@ -43197,16 +43298,25 @@
       "character": "marta",
       "expression": "gentle-smile",
       "species": "fox-person",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "marta-portrait-gentle-smile.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796029944803768893,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "1142d5b2f3787994f9d519116c3151392a7a433a5984b75f9b0c1c4c547a3363",
+        "visualNotes": "고개를 기울이고 아랫눈꺼풀과 입꼬리를 부드럽게 올려 가벼운 미소로 읽힙니다. 여우 귀·꼬리, 녹색 눈과 초록 조끼·크림 스카프의 외형 및 얼굴 크기를 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-11-30T09:12:24.803451+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "512×512 대화·비서 공용. 실제 게임 UI 연동은 미검증입니다."
     },
     {
       "id": "marta-portrait-broad-laugh",
@@ -56941,13 +57051,7 @@
         120,
         110
       ],
-      "notes": "에단 걷기 6프레임, 발 기준 (48,92), 표시 18px, 720ms 주기. 실제 게임 속도와 위치 충돌은 미검증입니다.",
-      "review": {
-        "pending": false,
-        "note": "두 보폭 지지발의 교대를 수정하고 2·4·6 반대 팔과 소매를 다시 그렸습니다. 확대·18px·GIF 두 주기와 자동·자체·독립 검수를 통과했습니다.",
-        "at": "2026-11-30T08:35:56.258181+00:00",
-        "source": "internal"
-      }
+      "notes": "에단 걷기 6프레임, 발 기준 (48,92), 표시 18px, 720ms 주기. 실제 게임 속도와 위치 충돌은 미검증입니다."
     },
     {
       "id": "ethan-static-left",
@@ -57048,16 +57152,43 @@
       "direction": "left",
       "action": "walk",
       "species": "human",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "ethan_walk_left_01.png",
+          "ethan_walk_left_02.png",
+          "ethan_walk_left_03.png",
+          "ethan_walk_left_04.png",
+          "ethan_walk_left_05.png",
+          "ethan_walk_left_06.png"
+        ],
+        "metadata": "ethan_walk_left_animation.json",
+        "sheet": "ethan_walk_left_sheet.png",
+        "gif": "ethan_walk_left_loop.gif",
+        "preview": "ethan_walk_left_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796029944268335496,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "edb96ab20c209432c2f28af76f93ca71ecf628be4e1de5e8419d0a53642043f4",
+        "visualNotes": "좌향의 1–3번에서 밝은 가까운 부츠가, 4–6번에서 어두운 먼 부츠가 접지합니다. 후반 가까운 밝은 소매가 앞으로 오고 발이 통과합니다. 4번에는 뒤끝으로 지지한 뒤 앞발 하중으로 옮기며 달리기처럼 양발이 동시에 뜨지 않습니다. 머리·망토·앞치마가 기준과 일치합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-11-30T09:12:24.268070+00:00"
+      },
+      "verifiedFrames": 6,
+      "timing": [
+        130,
+        120,
+        110,
+        130,
+        120,
+        110
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "ethan-static-up",
@@ -57194,13 +57325,7 @@
         120,
         110
       ],
-      "notes": "에단 걷기 6프레임, 발 기준 (48,92), 표시 18px, 720ms 주기. 실제 게임 속도와 위치 충돌은 미검증입니다.",
-      "review": {
-        "pending": false,
-        "note": "앞주머니·앞쪽 고리를 제거하고 4–6번 팔·지지 자세를 재작화했습니다. 자동·자체·독립 검수를 통과했습니다.",
-        "at": "2026-11-30T08:34:41.229858+00:00",
-        "source": "internal"
-      }
+      "notes": "에단 걷기 6프레임, 발 기준 (48,92), 표시 18px, 720ms 주기. 실제 게임 속도와 위치 충돌은 미검증입니다."
     },
     {
       "id": "ethan-static-right",
@@ -59009,6 +59134,317 @@
       },
       "verifiedFrames": 1,
       "notes": "32×32 투명 정지 작물. 작물 종류와 성장 시간은 게임에서 연결·검증 필요."
+    },
+    {
+      "frames": 1,
+      "kind": "sprite",
+      "id": "exp-greenhouse",
+      "category": "농장 및 목장",
+      "title": "확장 · 온실 외관",
+      "size": [
+        96,
+        96
+      ],
+      "interaction": false,
+      "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증",
+      "status": "waiting",
+      "files": {},
+      "errors": [],
+      "updated": 0,
+      "quality": {
+        "filesGenerated": false,
+        "fileCheck": "waiting",
+        "visualCheck": "waiting"
+      },
+      "verifiedFrames": 0
+    },
+    {
+      "frames": 1,
+      "kind": "sprite",
+      "id": "exp-livestock-heater",
+      "category": "농장 및 목장",
+      "title": "확장 · 축사 난방기",
+      "size": [
+        48,
+        48
+      ],
+      "interaction": false,
+      "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증",
+      "status": "waiting",
+      "files": {},
+      "errors": [],
+      "updated": 0,
+      "quality": {
+        "filesGenerated": false,
+        "fileCheck": "waiting",
+        "visualCheck": "waiting"
+      },
+      "verifiedFrames": 0
+    },
+    {
+      "frames": 1,
+      "kind": "sprite",
+      "id": "exp-chess-set",
+      "category": "몬스터 길드 시설",
+      "title": "확장 · 휴게 체스판",
+      "size": [
+        48,
+        48
+      ],
+      "interaction": false,
+      "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증",
+      "status": "waiting",
+      "files": {},
+      "errors": [],
+      "updated": 0,
+      "quality": {
+        "filesGenerated": false,
+        "fileCheck": "waiting",
+        "visualCheck": "waiting"
+      },
+      "verifiedFrames": 0
+    },
+    {
+      "frames": 1,
+      "kind": "sprite",
+      "id": "exp-enchantment-bench",
+      "category": "생산 도구",
+      "title": "확장 · 리치 마법 부여 작업대",
+      "size": [
+        64,
+        64
+      ],
+      "interaction": false,
+      "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증",
+      "status": "waiting",
+      "files": {},
+      "errors": [],
+      "updated": 0,
+      "quality": {
+        "filesGenerated": false,
+        "fileCheck": "waiting",
+        "visualCheck": "waiting"
+      },
+      "verifiedFrames": 0
+    },
+    {
+      "frames": 1,
+      "kind": "sprite",
+      "id": "exp-village-oak",
+      "category": "마을 및 환경",
+      "title": "확장 · 마을 참나무 성목",
+      "size": [
+        64,
+        64
+      ],
+      "interaction": false,
+      "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증",
+      "status": "waiting",
+      "files": {},
+      "errors": [],
+      "updated": 0,
+      "quality": {
+        "filesGenerated": false,
+        "fileCheck": "waiting",
+        "visualCheck": "waiting"
+      },
+      "verifiedFrames": 0
+    },
+    {
+      "frames": 1,
+      "kind": "sprite",
+      "id": "exp-village-waymarker",
+      "category": "마을 및 환경",
+      "title": "확장 · 마을 이정표",
+      "size": [
+        32,
+        32
+      ],
+      "interaction": false,
+      "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증",
+      "status": "waiting",
+      "files": {},
+      "errors": [],
+      "updated": 0,
+      "quality": {
+        "filesGenerated": false,
+        "fileCheck": "waiting",
+        "visualCheck": "waiting"
+      },
+      "verifiedFrames": 0
+    },
+    {
+      "frames": 1,
+      "kind": "sprite",
+      "id": "exp-dungeon-ruined-wall",
+      "category": "던전 시설",
+      "title": "확장 · 폐허 던전 벽 모듈",
+      "size": [
+        48,
+        48
+      ],
+      "interaction": false,
+      "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증",
+      "status": "waiting",
+      "files": {},
+      "errors": [],
+      "updated": 0,
+      "quality": {
+        "filesGenerated": false,
+        "fileCheck": "waiting",
+        "visualCheck": "waiting"
+      },
+      "verifiedFrames": 0
+    },
+    {
+      "frames": 1,
+      "kind": "sprite",
+      "id": "exp-dungeon-restored-wall",
+      "category": "던전 시설",
+      "title": "확장 · 복구 던전 벽 모듈",
+      "size": [
+        48,
+        48
+      ],
+      "interaction": false,
+      "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증",
+      "status": "waiting",
+      "files": {},
+      "errors": [],
+      "updated": 0,
+      "quality": {
+        "filesGenerated": false,
+        "fileCheck": "waiting",
+        "visualCheck": "waiting"
+      },
+      "verifiedFrames": 0
+    },
+    {
+      "frames": 1,
+      "kind": "sprite",
+      "id": "exp-event-memory-icon",
+      "category": "특별 이벤트 그래픽",
+      "title": "확장 · 추억 보기 아이콘",
+      "size": [
+        24,
+        24
+      ],
+      "interaction": false,
+      "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증",
+      "status": "waiting",
+      "files": {},
+      "errors": [],
+      "updated": 0,
+      "quality": {
+        "filesGenerated": false,
+        "fileCheck": "waiting",
+        "visualCheck": "waiting"
+      },
+      "verifiedFrames": 0
+    },
+    {
+      "frames": 4,
+      "kind": "animation",
+      "id": "exp-kyle-idle-adjust-glasses",
+      "category": "역할별 전용 애니메이션",
+      "title": "카일 · 고유 대기 안경 고쳐 쓰기",
+      "size": [
+        96,
+        96
+      ],
+      "character": "kyle",
+      "action": "adjust-glasses",
+      "direction": "down",
+      "interaction": false,
+      "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증",
+      "status": "waiting",
+      "files": {},
+      "errors": [],
+      "updated": 0,
+      "quality": {
+        "filesGenerated": false,
+        "fileCheck": "waiting",
+        "visualCheck": "waiting"
+      },
+      "verifiedFrames": 0
+    },
+    {
+      "frames": 4,
+      "kind": "animation",
+      "id": "exp-marta-idle-listen",
+      "category": "역할별 전용 애니메이션",
+      "title": "마르타 · 고유 대기 귀 기울이기",
+      "size": [
+        96,
+        96
+      ],
+      "character": "marta",
+      "action": "listen",
+      "direction": "down",
+      "interaction": false,
+      "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증",
+      "status": "waiting",
+      "files": {},
+      "errors": [],
+      "updated": 0,
+      "quality": {
+        "filesGenerated": false,
+        "fileCheck": "waiting",
+        "visualCheck": "waiting"
+      },
+      "verifiedFrames": 0
+    },
+    {
+      "frames": 4,
+      "kind": "animation",
+      "id": "exp-bram-flex-pose",
+      "category": "역할별 전용 애니메이션",
+      "title": "브람 · 고유 대기 한 팔 근육 자랑",
+      "size": [
+        96,
+        96
+      ],
+      "character": "bram",
+      "action": "flex-pose",
+      "direction": "down",
+      "interaction": false,
+      "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증",
+      "status": "waiting",
+      "files": {},
+      "errors": [],
+      "updated": 0,
+      "quality": {
+        "filesGenerated": false,
+        "fileCheck": "waiting",
+        "visualCheck": "waiting"
+      },
+      "verifiedFrames": 0
+    },
+    {
+      "frames": 4,
+      "kind": "animation",
+      "id": "exp-ethan-idle-yawn",
+      "category": "역할별 전용 애니메이션",
+      "title": "에단 · 고유 대기 하품",
+      "size": [
+        96,
+        96
+      ],
+      "character": "ethan",
+      "action": "yawn",
+      "direction": "down",
+      "interaction": false,
+      "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증",
+      "status": "waiting",
+      "files": {},
+      "errors": [],
+      "updated": 0,
+      "quality": {
+        "filesGenerated": false,
+        "fileCheck": "waiting",
+        "visualCheck": "waiting"
+      },
+      "verifiedFrames": 0
     }
   ],
   "categories": {
@@ -59025,34 +59461,34 @@
       "revision": 0
     },
     "공통 생활 애니메이션": {
-      "done": 34,
+      "done": 39,
       "total": 216,
-      "framesDone": 160,
+      "framesDone": 182,
       "framesTotal": 1044,
       "unscoped": 0,
-      "generated": 34,
-      "filePassed": 34,
-      "visualPassed": 34,
+      "generated": 39,
+      "filePassed": 39,
+      "visualPassed": 39,
       "failed": 0,
       "revision": 0
     },
     "초상화": {
-      "done": 40,
+      "done": 42,
       "total": 720,
-      "framesDone": 40,
+      "framesDone": 42,
       "framesTotal": 720,
       "unscoped": 0,
-      "generated": 40,
-      "filePassed": 40,
-      "visualPassed": 40,
+      "generated": 42,
+      "filePassed": 42,
+      "visualPassed": 42,
       "failed": 0,
       "revision": 0
     },
     "역할별 전용 애니메이션": {
       "done": 7,
-      "total": 46,
+      "total": 50,
       "framesDone": 28,
-      "framesTotal": 184,
+      "framesTotal": 200,
       "unscoped": 0,
       "generated": 7,
       "filePassed": 7,
@@ -59098,9 +59534,9 @@
     },
     "몬스터 길드 시설": {
       "done": 20,
-      "total": 20,
+      "total": 21,
       "framesDone": 20,
-      "framesTotal": 20,
+      "framesTotal": 21,
       "unscoped": 0,
       "generated": 20,
       "filePassed": 20,
@@ -59110,9 +59546,9 @@
     },
     "농장 및 목장": {
       "done": 34,
-      "total": 34,
+      "total": 36,
       "framesDone": 34,
-      "framesTotal": 34,
+      "framesTotal": 36,
       "unscoped": 0,
       "generated": 34,
       "filePassed": 34,
@@ -59134,9 +59570,9 @@
     },
     "생산 도구": {
       "done": 24,
-      "total": 24,
+      "total": 25,
       "framesDone": 24,
-      "framesTotal": 24,
+      "framesTotal": 25,
       "unscoped": 0,
       "generated": 24,
       "filePassed": 24,
@@ -59146,9 +59582,9 @@
     },
     "던전 시설": {
       "done": 19,
-      "total": 19,
+      "total": 21,
       "framesDone": 19,
-      "framesTotal": 19,
+      "framesTotal": 21,
       "unscoped": 0,
       "generated": 19,
       "filePassed": 19,
@@ -59191,17 +59627,41 @@
       "visualPassed": 13,
       "failed": 0,
       "revision": 0
+    },
+    "마을 및 환경": {
+      "done": 0,
+      "total": 2,
+      "framesDone": 0,
+      "framesTotal": 2,
+      "unscoped": 0,
+      "generated": 0,
+      "filePassed": 0,
+      "visualPassed": 0,
+      "failed": 0,
+      "revision": 0
+    },
+    "특별 이벤트 그래픽": {
+      "done": 0,
+      "total": 1,
+      "framesDone": 0,
+      "framesTotal": 1,
+      "unscoped": 0,
+      "generated": 0,
+      "filePassed": 0,
+      "visualPassed": 0,
+      "failed": 0,
+      "revision": 0
     }
   },
   "totals": {
-    "done": 393,
-    "total": 2284,
-    "framesDone": 570,
-    "framesTotal": 6334,
+    "done": 400,
+    "total": 2297,
+    "framesDone": 594,
+    "framesTotal": 6359,
     "unscoped": 0,
-    "generated": 393,
-    "filePassed": 393,
-    "visualPassed": 393,
+    "generated": 400,
+    "filePassed": 400,
+    "visualPassed": 400,
     "failed": 0,
     "revision": 0
   },
@@ -59242,13 +59702,11 @@
       "sophia-deliver",
       "sophia-talk",
       "sophia-clean",
-      "bram-idle-down",
       "bram-walk-down",
       "bram-idle-left",
       "bram-walk-left",
       "bram-idle-up",
       "bram-walk-up",
-      "bram-idle-right",
       "bram-walk-right",
       "bram-portrait-02",
       "bram-portrait-03",
@@ -59298,13 +59756,11 @@
       "belpina-deliver",
       "belpina-talk",
       "belpina-clean",
-      "kyle-idle-down",
       "kyle-walk-down",
       "kyle-idle-left",
       "kyle-walk-left",
       "kyle-idle-up",
       "kyle-walk-up",
-      "kyle-idle-right",
       "kyle-walk-right",
       "kyle-portrait-02",
       "kyle-portrait-03",
@@ -60519,7 +60975,6 @@
       "bram-portrait-moved",
       "kyle-portrait-dissatisfied",
       "kyle-portrait-shy",
-      "kyle-portrait-serious",
       "kyle-portrait-tired",
       "kyle-portrait-bewildered",
       "kyle-portrait-confident",
@@ -60531,7 +60986,6 @@
       "player-portrait-bewildered",
       "player-portrait-confident",
       "player-portrait-moved",
-      "marta-portrait-gentle-smile",
       "marta-portrait-broad-laugh",
       "marta-portrait-surprise",
       "marta-portrait-flustered",
@@ -61054,7 +61508,6 @@
       "lilith-deliver",
       "lilith-talk",
       "lilith-clean",
-      "ethan-walk-left",
       "ethan-walk-right",
       "ethan-sit",
       "ethan-seated",
@@ -61099,17 +61552,35 @@
       "ethan-run-down",
       "ethan-run-left",
       "ethan-run-up",
-      "ethan-run-right"
+      "ethan-run-right",
+      "exp-greenhouse",
+      "exp-livestock-heater",
+      "exp-chess-set",
+      "exp-enchantment-bench",
+      "exp-village-oak",
+      "exp-village-waymarker",
+      "exp-dungeon-ruined-wall",
+      "exp-dungeon-restored-wall",
+      "exp-event-memory-icon",
+      "exp-kyle-idle-adjust-glasses",
+      "exp-marta-idle-listen",
+      "exp-bram-flex-pose",
+      "exp-ethan-idle-yawn"
     ],
     "next": [
-      "ethan-walk-left",
       "ethan-walk-right",
-      "kyle-idle-down",
-      "bram-idle-down",
-      "marta-portrait-gentle-smile",
+      "kyle-idle-left",
+      "kyle-idle-up",
+      "bram-idle-left",
+      "bram-idle-up",
       "lilith-portrait-gentle-smile"
     ],
     "history": [
+      {
+        "at": "2026-11-30T09:12:35.208577+00:00",
+        "title": "에단 좌측 걷기와 브람·카일 대기 중간 게시",
+        "detail": "예약 실행 신규 7개·24프레임(애니메이션 22, 정지 2). 누적 400/2297개·594/6359프레임. 기존 검수 완료 교체 0개. 기존 Issue #1과 #2의 버전과 검수 서명이 일치합니다. 확장 명세를 9개 작업군 및 개별 규격 13개로 등록했으며 확장 전체 수량은 미확정으로 기록했습니다. 첫 신규 묶음은 에단 좌측 걷기, 브람·카일 대기 4개, 마르타·카일 공통 표정입니다. 나머지 방향, 온실·가축 난방·체스판 등 확장 소품과 고유 대기를 이어서 검수 중입니다."
+      },
       {
         "at": "2026-11-30T08:35:56.329375+00:00",
         "title": "에단 정면·후면 걷기 12프레임 오류 수정 및 게시",
@@ -61428,10 +61899,8 @@
           },
           "idle": {
             "missing": [
-              "down",
               "left",
-              "up",
-              "right"
+              "up"
             ],
             "pending": []
           },
@@ -61452,9 +61921,15 @@
               "right"
             ],
             "pending": []
+          },
+          "flex-pose": {
+            "missing": [
+              "down"
+            ],
+            "pending": []
           }
         },
-        "actionsPending": 24
+        "actionsPending": 23
       },
       "belpina": {
         "directions": {
@@ -61500,10 +61975,8 @@
           },
           "idle": {
             "missing": [
-              "down",
               "left",
-              "up",
-              "right"
+              "up"
             ],
             "pending": []
           },
@@ -61524,9 +61997,15 @@
               "right"
             ],
             "pending": []
+          },
+          "adjust-glasses": {
+            "missing": [
+              "down"
+            ],
+            "pending": []
           }
         },
-        "actionsPending": 24
+        "actionsPending": 23
       },
       "player": {
         "directions": {
@@ -62631,9 +63110,15 @@
               "right"
             ],
             "pending": []
+          },
+          "listen": {
+            "missing": [
+              "down"
+            ],
+            "pending": []
           }
         },
-        "actionsPending": 20
+        "actionsPending": 21
       },
       "lilith": {
         "directions": {
@@ -62755,7 +63240,6 @@
           },
           "walk": {
             "missing": [
-              "left",
               "right"
             ],
             "pending": []
@@ -62840,12 +63324,53 @@
               "right"
             ],
             "pending": []
+          },
+          "yawn": {
+            "missing": [
+              "down"
+            ],
+            "pending": []
           }
         },
         "actionsPending": 18
       }
     },
     "statusHistory": [
+      {
+        "at": "2026-11-30T09:12:54.409788+00:00",
+        "title": "브람 정면 대기 · 대기 → 완료",
+        "detail": "정면의 넓은 어깨와 상완·두꺼운 전완·손목이 나뉘고 손이 허리띠 아래까지 닿습니다. 두 부츠가 y91에 안정되고 세 번째 포즈에서 눈을 감았다 뜨며 가슴과 스카프가 부드럽게 반응합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-11-30T09:12:54.409788+00:00",
+        "title": "브람 우측 대기 · 대기 → 완료",
+        "detail": "오른쪽에서 가까운 팔이 상완과 전완을 거쳐 허리띠 아래에 닿고 옆 턱수염·황토색 스카프와 두꺼운 어깨가 정지 기준과 일치합니다. 3번 눈 감김, 부츠의 지지와 작은 호흡을 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-11-30T09:12:54.409788+00:00",
+        "title": "카일 정면 대기 · 대기 → 완료",
+        "detail": "정면의 금속 원형 안경과 청록색 핀, 남색 높은 깃을 유지하고 3번 눈을 감습니다. 발이 고정되고 호흡이 오직 어깨 근처에 나타납니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-11-30T09:12:54.409788+00:00",
+        "title": "카일 우측 대기 · 대기 → 완료",
+        "detail": "오른쪽의 안경테와 옆 렌즈·남색 깃을 유지한 채 3번 눈을 감고 같은 발 지지와 작은 어깨 변화를 보입니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-11-30T09:12:54.409788+00:00",
+        "title": "카일 · 진지함 · 대기 → 완료",
+        "detail": "차분히 내린 눈썹과 닫힌 입, 곧게 편 어깨를 기본과 대조했습니다. 안경·가르마·녹색 눈과 목 핀, 남색 높은 깃이 기준과 일치합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-11-30T09:12:54.409788+00:00",
+        "title": "마르타 · 가벼운 미소 · 대기 → 완료",
+        "detail": "고개를 기울이고 아랫눈꺼풀과 입꼬리를 부드럽게 올려 가벼운 미소로 읽힙니다. 여우 귀·꼬리, 녹색 눈과 초록 조끼·크림 스카프의 외형 및 얼굴 크기를 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-11-30T09:12:54.409788+00:00",
+        "title": "에단 좌측 걷기 · 대기 → 완료",
+        "detail": "좌향의 1–3번에서 밝은 가까운 부츠가, 4–6번에서 어두운 먼 부츠가 접지합니다. 후반 가까운 밝은 소매가 앞으로 오고 발이 통과합니다. 4번에는 뒤끝으로 지지한 뒤 앞발 하중으로 옮기며 달리기처럼 양발이 동시에 뜨지 않습니다. 머리·망토·앞치마가 기준과 일치합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
       {
         "at": "2026-11-30T08:36:26.259509+00:00",
         "title": "에단 정면 걷기 · 수정 필요 → 완료",
@@ -62960,50 +63485,15 @@
         "at": "2026-11-30T08:24:09.202741+00:00",
         "title": "리리스 · 자신감 · 대기 → 완료",
         "detail": "높인 턱과 호박색 눈, 비껴 웃는 입, 자연스럽게 접힌 팔과 손을 확인했습니다. 검푸른 비대칭 머리, 각진 어두운 뿔, 천 조끼와 자수 및 허리띠가 기준과 일치합니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다."
-      },
-      {
-        "at": "2026-11-30T08:24:09.202741+00:00",
-        "title": "에단 · 진지함 · 대기 → 완료",
-        "detail": "초안보다 얼굴을 기본과 같은 크기로 두고 가슴·허리 위로 재구성했습니다. 가라앉은 눈썹과 정면의 집중 시선, 붉은 망토·고리 잠금·작업 앞치마를 확인했습니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다."
-      },
-      {
-        "at": "2026-11-30T08:24:09.202741+00:00",
-        "title": "에단 · 어이없음 · 대기 → 완료",
-        "detail": "비낀 눈썹과 열린 입·돌아간 고개, 허리에 놓은 양손으로 황당한 상황에 대한 반응을 보여 줍니다. 붉은 어깨 망토·원형 잠금과 꿰맨 앞치마를 유지합니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다."
-      },
-      {
-        "at": "2026-11-30T08:24:09.202741+00:00",
-        "title": "에단 · 한숨 · 대기 → 완료",
-        "detail": "고개와 어깨가 내려가고 눈을 감은 채 손이 이마 가까이 갑니다. 팔짱을 낀 체념과 구분하며 머리색·망토·고리·작업복을 확인했습니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다."
-      },
-      {
-        "at": "2026-11-30T08:24:09.202741+00:00",
-        "title": "엘레나 정면 달리기 · 대기 → 완료",
-        "detail": "4번에 닿은 왼쪽 부츠가 5번에 체중을 받고 오른쪽 부츠는 뒤로 물러납니다. 1·2번에는 오른쪽 부츠가 체중을 받으며 3·6번에는 양발이 뜹니다. 확대·18px와 실제 420ms GIF 두 주기를 독립 검사와 함께 확인했습니다."
-      },
-      {
-        "at": "2026-11-30T08:24:09.202741+00:00",
-        "title": "밀 · 새싹 · 대기 → 완료",
-        "detail": "32px와 18px에서 낮은 녹색 새싹 셋, 흙의 아래 정렬과 투명 외곽을 확인했습니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다."
-      },
-      {
-        "at": "2026-11-30T08:24:09.202741+00:00",
-        "title": "밀 · 성장 · 대기 → 완료",
-        "detail": "32px와 18px에서 긴 잎과 녹색 이삭이 새싹·수확기와 구분되며 흙 높이가 일관됩니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다."
-      },
-      {
-        "at": "2026-11-30T08:24:09.202741+00:00",
-        "title": "밀 · 수확 · 대기 → 완료",
-        "detail": "금빛 이삭과 잎이 서서 수확 직전 실루엣으로 읽힙니다. 32px와 18px 및 투명 외곽을 확인했습니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다."
       }
     ],
     "schedulerRun": {
-      "at": "2026-11-30T08:36:15.123920+00:00",
+      "at": "2026-11-30T09:12:43.257928+00:00",
       "status": "produced",
-      "detail": "누적 393/2284개 · 570/6334프레임. 이번 재개 신규 56개·110프레임, 기존 검수 완료 교체 0개. 자율 제작 전환 이후 신규 78개·132프레임. 후면의 앞치마 앞주머니를 제거하고 4–6번에 어깨·팔을 교대했습니다. 정면은 발의 교대와 2·4·6번 반대 팔을 다시 그렸습니다. 두 방향 모두 18px 및 720ms GIF 두 주기를 검수했습니다. 이번 재개에서 신규 애니메이션 68프레임 및 신규 정지 42프레임. 에단 좌우 걷기, 카일·브람 대기와 남은 공통 표정이 다음 대상입니다. 실제 게임 속도, 애셋 배치 및 대화 UI 연동은 미검증입니다. 에셋 ID 및 신규 프레임 sprite bram-static-down (1), bram-static-left (1), bram-static-up (1), bram-static-right (1), kyle-static-down (1), kyle-static-left (1), kyle-static-up (1), kyle-static-right (1), lilith-static-down (1), lilith-static-left (1), lilith-static-up (1), lilith-static-right (1), crop-wheat-seedling (1), crop-wheat-growing (1), crop-wheat-harvest (1), crop-carrot-seedling (1), crop-carrot-growing (1), crop-carrot-harvest (1), crop-turnip-seedling (1), crop-turnip-growing (1), crop-turnip-harvest (1) / portrait bram-portrait-01 (1), kyle-portrait-01 (1), kyle-portrait-04 (1), belpina-portrait-relaxed-smile (1), belpina-portrait-teasing (1), bram-portrait-hearty-laugh (1), bram-portrait-show-muscles (1), kyle-portrait-adjust-glasses (1), kyle-portrait-sweat-after-mistake (1), marta-portrait-ears-up (1), marta-portrait-ears-down (1), lilith-portrait-neutral (1), lilith-portrait-confident (1), lilith-portrait-mischievous (1), lilith-portrait-demon-poise (1), ethan-portrait-serious (1), ethan-portrait-bewildered (1), ethan-portrait-sigh (1), ethan-portrait-resignation (1), ethan-portrait-absurdity (1), ethan-portrait-deadpan (1) / animation marta-idle-down (4), marta-idle-left (4), marta-idle-up (4), marta-idle-right (4), ethan-idle-down (4), ethan-walk-down (6), ethan-idle-left (4), ethan-idle-up (4), ethan-walk-up (6), ethan-idle-right (4), elena-run-down (6), elena-run-left (6), elena-run-up (6), elena-run-right (6).",
-      "verifiedAssets": 393,
-      "verifiedFrames": 570
+      "detail": "예약 실행 신규 7개·24프레임(애니메이션 22, 정지 2). 누적 400/2297개·594/6359프레임. 기존 검수 완료 교체 0개. 기존 Issue #1과 #2의 버전과 검수 서명이 일치합니다. 확장 명세를 9개 작업군 및 개별 규격 13개로 등록했으며 확장 전체 수량은 미확정으로 기록했습니다. 첫 신규 묶음은 에단 좌측 걷기, 브람·카일 대기 4개, 마르타·카일 공통 표정입니다. 나머지 방향, 온실·가축 난방·체스판 등 확장 소품과 고유 대기를 이어서 검수 중입니다. 신규 ID 및 검수 프레임 animation bram-idle-down 4, bram-idle-right 4, kyle-idle-down 4, kyle-idle-right 4, ethan-walk-left 6 / portrait kyle-portrait-serious 1, marta-portrait-gentle-smile 1.",
+      "verifiedAssets": 400,
+      "verifiedFrames": 594
     }
   },
-  "generatedAt": "2026-11-30T08:36:26.259509+00:00"
+  "generatedAt": "2026-11-30T09:12:54.409788+00:00"
 }

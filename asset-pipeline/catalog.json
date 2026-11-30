@@ -31742,5 +31742,186 @@
     "crop": "turnip",
     "growthStage": "harvest",
     "integration": "게임에서 작물 목록과 성장 시간 검증 필요"
+  },
+  {
+    "frames": 1,
+    "kind": "sprite",
+    "id": "exp-greenhouse",
+    "category": "농장 및 목장",
+    "title": "확장 · 온실 외관",
+    "size": [
+      96,
+      96
+    ],
+    "interaction": false,
+    "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증"
+  },
+  {
+    "frames": 1,
+    "kind": "sprite",
+    "id": "exp-livestock-heater",
+    "category": "농장 및 목장",
+    "title": "확장 · 축사 난방기",
+    "size": [
+      48,
+      48
+    ],
+    "interaction": false,
+    "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증"
+  },
+  {
+    "frames": 1,
+    "kind": "sprite",
+    "id": "exp-chess-set",
+    "category": "몬스터 길드 시설",
+    "title": "확장 · 휴게 체스판",
+    "size": [
+      48,
+      48
+    ],
+    "interaction": false,
+    "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증"
+  },
+  {
+    "frames": 1,
+    "kind": "sprite",
+    "id": "exp-enchantment-bench",
+    "category": "생산 도구",
+    "title": "확장 · 리치 마법 부여 작업대",
+    "size": [
+      64,
+      64
+    ],
+    "interaction": false,
+    "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증"
+  },
+  {
+    "frames": 1,
+    "kind": "sprite",
+    "id": "exp-village-oak",
+    "category": "마을 및 환경",
+    "title": "확장 · 마을 참나무 성목",
+    "size": [
+      64,
+      64
+    ],
+    "interaction": false,
+    "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증"
+  },
+  {
+    "frames": 1,
+    "kind": "sprite",
+    "id": "exp-village-waymarker",
+    "category": "마을 및 환경",
+    "title": "확장 · 마을 이정표",
+    "size": [
+      32,
+      32
+    ],
+    "interaction": false,
+    "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증"
+  },
+  {
+    "frames": 1,
+    "kind": "sprite",
+    "id": "exp-dungeon-ruined-wall",
+    "category": "던전 시설",
+    "title": "확장 · 폐허 던전 벽 모듈",
+    "size": [
+      48,
+      48
+    ],
+    "interaction": false,
+    "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증"
+  },
+  {
+    "frames": 1,
+    "kind": "sprite",
+    "id": "exp-dungeon-restored-wall",
+    "category": "던전 시설",
+    "title": "확장 · 복구 던전 벽 모듈",
+    "size": [
+      48,
+      48
+    ],
+    "interaction": false,
+    "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증"
+  },
+  {
+    "frames": 1,
+    "kind": "sprite",
+    "id": "exp-event-memory-icon",
+    "category": "특별 이벤트 그래픽",
+    "title": "확장 · 추억 보기 아이콘",
+    "size": [
+      24,
+      24
+    ],
+    "interaction": false,
+    "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증"
+  },
+  {
+    "frames": 4,
+    "kind": "animation",
+    "id": "exp-kyle-idle-adjust-glasses",
+    "category": "역할별 전용 애니메이션",
+    "title": "카일 · 고유 대기 안경 고쳐 쓰기",
+    "size": [
+      96,
+      96
+    ],
+    "character": "kyle",
+    "action": "adjust-glasses",
+    "direction": "down",
+    "interaction": false,
+    "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증"
+  },
+  {
+    "frames": 4,
+    "kind": "animation",
+    "id": "exp-marta-idle-listen",
+    "category": "역할별 전용 애니메이션",
+    "title": "마르타 · 고유 대기 귀 기울이기",
+    "size": [
+      96,
+      96
+    ],
+    "character": "marta",
+    "action": "listen",
+    "direction": "down",
+    "interaction": false,
+    "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증"
+  },
+  {
+    "frames": 4,
+    "kind": "animation",
+    "id": "exp-bram-flex-pose",
+    "category": "역할별 전용 애니메이션",
+    "title": "브람 · 고유 대기 한 팔 근육 자랑",
+    "size": [
+      96,
+      96
+    ],
+    "character": "bram",
+    "action": "flex-pose",
+    "direction": "down",
+    "interaction": false,
+    "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증"
+  },
+  {
+    "frames": 4,
+    "kind": "animation",
+    "id": "exp-ethan-idle-yawn",
+    "category": "역할별 전용 애니메이션",
+    "title": "에단 · 고유 대기 하품",
+    "size": [
+      96,
+      96
+    ],
+    "character": "ethan",
+    "action": "yawn",
+    "direction": "down",
+    "interaction": false,
+    "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증"
   }
 ]

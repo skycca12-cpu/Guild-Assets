@@ -1,0 +1,250 @@
+{
+  "source": "content-pipeline/EXPANSION-2026-11-30.md",
+  "scopeStatus": "partial",
+  "totalAssets": null,
+  "notes": "이번에 개별 규격을 정한 작업만 items에 등록한다. 확장 전체 수량, 실제 타일 충돌, 가격과 기간, 게임 ID 매핑은 미확정이다. 종족과 직업은 별개이며 기존 ID와 승인 외형을 우선한다.",
+  "workstreams": [
+    {
+      "id": "ruin-and-repair",
+      "label": "폐허와 복구",
+      "existing": [
+        "dungeon-01",
+        "dungeon-06",
+        "tools-24"
+      ],
+      "pending": "폐허/복구 바닥·경계, 타일 연결 규칙과 길드 자유 건축용 재질 변형."
+    },
+    {
+      "id": "village-and-hidden-routes",
+      "label": "마을과 숨겨진 이동",
+      "existing": [
+        "guild-1-26",
+        "guild-2-26",
+        "guild-3-26",
+        "monster-guild-04",
+        "dungeon-02",
+        "dungeon-03",
+        "dungeon-04",
+        "dungeon-05"
+      ],
+      "pending": "마을 길·상점·지형, 인간 길드의 숨겨진 포털과 직원 전용 비밀문 변형. 비밀 몬스터 길드는 지하 전용이며 지상 지도에는 표시하지 않는다."
+    },
+    {
+      "id": "season-weather-and-light",
+      "label": "계절·날씨·조명과 농장",
+      "existing": [
+        "farm-03",
+        "farm-08",
+        "farm-11",
+        "crop-wheat-growing",
+        "crop-carrot-growing",
+        "crop-turnip-growing",
+        "effects-12"
+      ],
+      "pending": "계절별 작물 시각 변화, 야간 조명, 날씨, 나무 성장·벌목·과일 상태. 온실과 난방기 건물·소품 작업은 items의 각 ID에서 시작한다."
+    },
+    {
+      "id": "adventurer-species",
+      "label": "모험가 종족",
+      "existing": [
+        "adventurer-01-static-down",
+        "marta-static-down"
+      ],
+      "pending": "인간·엘프·드워프·수인의 신체 실루엣·외형 변형. 직업별 기존 캐릭터와 중복되지 않도록 종족·직업 조합과 게임 ID를 확인하고 4방향 정지·공용 움직임을 연결한다."
+    },
+    {
+      "id": "crafting-chain",
+      "label": "오크·드워프·리치 제작",
+      "existing": [
+        "monster-exclusive-02",
+        "monster-exclusive-03",
+        "tools-14",
+        "tools-20",
+        "tools-21",
+        "tools-22",
+        "dungeon-11"
+      ],
+      "pending": "기존 오크 채굴과 도구를 재사용한다. 드워프 제련 및 리치 마법 부여의 도구·운반·장비 건네기와 장비 보관 상태를 작업 단계별로 구분한다. 리치 조작용 전용 작업대의 개별 규격을 등록한다."
+    },
+    {
+      "id": "leisure-and-furnishings",
+      "label": "가구와 휴식·게임·운동",
+      "existing": [
+        "monster-guild-07",
+        "monster-guild-08",
+        "monster-guild-10",
+        "monster-guild-11",
+        "monster-guild-12",
+        "monster-guild-13",
+        "monster-guild-14"
+      ],
+      "pending": "휴게 및 개인실, 운동 도구, 포커·체스 소품, 주변 반응과 실제 플레이 동작. 기존 카드게임 테이블과 목욕 시설을 재사용한다. 체스판은 별도의 배치 소품이다."
+    },
+    {
+      "id": "signature-idles",
+      "label": "인물별 고유 대기와 반응",
+      "existing": [
+        "elena-reception-01",
+        "bram-portrait-show-muscles",
+        "marta-portrait-ears-up",
+        "kyle-portrait-adjust-glasses",
+        "belpina-portrait-teasing",
+        "lilith-portrait-demon-poise"
+      ],
+      "pending": "브람 운동·오크와 무언 근육 포즈, 벨피나 윙크·하트·손짓, 리리스 턱 괴기, 마르타 귀·꼬리, 카일 안경·당황, 엘레나 장부, 에단 하품을 도트 대기 동작으로 제작한다. 기존 초상화는 외형 참고에 쓰고, 엘레나 장부 모션을 재사용한다."
+    },
+    {
+      "id": "armour-removal",
+      "label": "고대기사 갑옷과 마력체",
+      "existing": [
+        "dungeon-19"
+      ],
+      "pending": "기존 갑옷 자산 기준으로 거치·탈착과 작은 마력체, 지각 반응을 제작한다. 고대기사의 기존 몬스터 ID 연결은 미확정이다."
+    },
+    {
+      "id": "illustrated-events",
+      "label": "특별 이벤트 아이콘과 일러스트",
+      "existing": [],
+      "pending": "시작 연결용 아이콘, 글자 없는 추억 일러스트, 드워프·리치 친목, 브람·오크 무언극과 주변 반응, 고대기사 지각. 목욕 장면은 성인 등장인물의 얼굴 중심으로, 복장·수건·수증기 등으로 충분히 가리고 알몸은 그리지 않는다. 실제 대사·트리거·선택 UI 연동은 추후 확인한다."
+    }
+  ],
+  "items": [
+    {
+      "id": "exp-greenhouse",
+      "category": "농장 및 목장",
+      "title": "확장 · 온실 외관",
+      "size": [
+        96,
+        96
+      ]
+    },
+    {
+      "id": "exp-livestock-heater",
+      "category": "농장 및 목장",
+      "title": "확장 · 축사 난방기",
+      "size": [
+        48,
+        48
+      ]
+    },
+    {
+      "id": "exp-chess-set",
+      "category": "몬스터 길드 시설",
+      "title": "확장 · 휴게 체스판",
+      "size": [
+        48,
+        48
+      ]
+    },
+    {
+      "id": "exp-enchantment-bench",
+      "category": "생산 도구",
+      "title": "확장 · 리치 마법 부여 작업대",
+      "size": [
+        64,
+        64
+      ]
+    },
+    {
+      "id": "exp-village-oak",
+      "category": "마을 및 환경",
+      "title": "확장 · 마을 참나무 성목",
+      "size": [
+        64,
+        64
+      ]
+    },
+    {
+      "id": "exp-village-waymarker",
+      "category": "마을 및 환경",
+      "title": "확장 · 마을 이정표",
+      "size": [
+        32,
+        32
+      ]
+    },
+    {
+      "id": "exp-dungeon-ruined-wall",
+      "category": "던전 시설",
+      "title": "확장 · 폐허 던전 벽 모듈",
+      "size": [
+        48,
+        48
+      ]
+    },
+    {
+      "id": "exp-dungeon-restored-wall",
+      "category": "던전 시설",
+      "title": "확장 · 복구 던전 벽 모듈",
+      "size": [
+        48,
+        48
+      ]
+    },
+    {
+      "id": "exp-event-memory-icon",
+      "category": "특별 이벤트 그래픽",
+      "title": "확장 · 추억 보기 아이콘",
+      "size": [
+        24,
+        24
+      ]
+    },
+    {
+      "id": "exp-kyle-idle-adjust-glasses",
+      "category": "역할별 전용 애니메이션",
+      "title": "카일 · 고유 대기 안경 고쳐 쓰기",
+      "size": [
+        96,
+        96
+      ],
+      "kind": "animation",
+      "frames": 4,
+      "character": "kyle",
+      "action": "adjust-glasses",
+      "direction": "down"
+    },
+    {
+      "id": "exp-marta-idle-listen",
+      "category": "역할별 전용 애니메이션",
+      "title": "마르타 · 고유 대기 귀 기울이기",
+      "size": [
+        96,
+        96
+      ],
+      "kind": "animation",
+      "frames": 4,
+      "character": "marta",
+      "action": "listen",
+      "direction": "down"
+    },
+    {
+      "id": "exp-bram-flex-pose",
+      "category": "역할별 전용 애니메이션",
+      "title": "브람 · 고유 대기 한 팔 근육 자랑",
+      "size": [
+        96,
+        96
+      ],
+      "kind": "animation",
+      "frames": 4,
+      "character": "bram",
+      "action": "flex-pose",
+      "direction": "down"
+    },
+    {
+      "id": "exp-ethan-idle-yawn",
+      "category": "역할별 전용 애니메이션",
+      "title": "에단 · 고유 대기 하품",
+      "size": [
+        96,
+        96
+      ],
+      "kind": "animation",
+      "frames": 4,
+      "character": "ethan",
+      "action": "yawn",
+      "direction": "down"
+    }
+  ]
+}

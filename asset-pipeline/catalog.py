@@ -1,5 +1,6 @@
 import json
 from dialogue_catalog import expand_catalog
+from expansion_catalog import apply_expansion
 from pathlib import Path
 
 root = Path(__file__).parent / 'production'
@@ -79,7 +80,7 @@ for key,name in [('milk','우유'),('beer','맥주'),('red-wine','레드와인')
         add('음식 및 음료',f'{key}-{state}',f'{name} · {label}',dimensions=[24,24],interaction=True)
 add_set('상태 아이콘','status','배고픔|목마름|피곤함|수면|기쁨|만족|애정|불만|분노|놀람|당황|고민|질병|부상|스트레스|번식 가능|임신|부화 대기|성장 완료|생산물 수확 가능|업무 완료|업무 지연|파업|낚시 입질',dimensions=[16,16])
 add_set('소품 및 이펙트','effects','깃펜|장부|의뢰서|보상 주머니|팬|국자|접시|잔|수면 이불 레이어|포털 광원|마법진 빛|벽 횃불 불꽃|생산물 수확 이펙트',interaction=True)
-rows = expand_catalog(rows)
+rows = apply_expansion(expand_catalog(rows))
 assert len({r['id'] for r in rows})==len(rows)
 root.mkdir(exist_ok=True)
 (root/'catalog.json').write_text(json.dumps(rows,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
