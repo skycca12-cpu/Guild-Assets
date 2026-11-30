@@ -17,8 +17,8 @@
     "elena-portrait-02": {
       "characterId": "elena",
       "expressionId": "gentle-smile",
-      "status": "수정 필요",
-      "note": "화이트 퍼프 소매 아래에 팔·손이 거의 보이지 않고 좁은 조끼에서 하단이 끝납니다. 머리부터 자연 허리선까지 몸통을 확보합니다."
+      "status": "재작화 검수 완료",
+      "note": "눈을 부드럽게 접고 입꼬리와 시선을 조금 올립니다. 가슴 앞으로 이어지는 팔과 허리 아래에 자연히 둔 손, 브로치와 금장 조끼를 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
     },
     "elena-portrait-03": {
       "characterId": "elena",
@@ -149,8 +149,8 @@
     "elena-portrait-tired": {
       "characterId": "elena",
       "expressionId": "tired",
-      "status": "수정 필요",
-      "note": "화이트 퍼프 소매 아래에 팔·손이 거의 보이지 않고 좁은 조끼에서 하단이 끝납니다. 머리부터 자연 허리선까지 몸통을 확보합니다. 기존 자세에서 눈·입이 주로 달라져 고개·어깨·손·상체 동작으로 감정을 더 분명하게 표현합니다."
+      "status": "재작화 검수 완료",
+      "note": "내려온 눈꺼풀과 턱, 이완된 어깨로 피로를 표현합니다. 관자놀이로 가는 손과 허리의 반대 팔, 체형과 퍼프 소매 연속성을 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
     },
     "elena-portrait-bewildered": {
       "characterId": "elena",
@@ -281,8 +281,8 @@
     "lilith-portrait-angry": {
       "characterId": "lilith",
       "expressionId": "angry",
-      "status": "수정 필요",
-      "note": "손을 모은 자세가 중립과 같아서 좁힌 눈과 턱 외에 꾸짖는 상체 연기가 부족합니다."
+      "status": "재작화 검수 완료",
+      "note": "상대에게 펴진 아래 방향 손바닥과 허리의 반대 손, 굽은 눈썹과 단단한 시선을 확인했습니다. 같은 얼굴과 의상으로 단호한 감정이 읽힙니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
     },
     "lilith-portrait-confident": {
       "characterId": "lilith",
@@ -385,6 +385,24 @@
       "expressionId": "broad-laugh",
       "status": "신규 검수 완료",
       "note": "웃으며 고개를 뒤로 두고 한 손을 쇄골, 다른 손을 허리에 둡니다. 두 어깨가 자연스럽게 회전하며 뿔·날개와 자주색 천, 허리띠와 소매를 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+    },
+    "belpina-portrait-04": {
+      "characterId": "belpina",
+      "expressionId": "flustered",
+      "status": "신규 검수 완료",
+      "note": "귀 쪽으로 올라가는 한 손과 허리 쪽 남은 손, 안쪽으로 모이는 어깨가 당황을 전달합니다. 헤어와 공통 의상, 좌우 뿔의 형태를 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+    },
+    "lilith-portrait-thoughtful": {
+      "characterId": "lilith",
+      "expressionId": "thoughtful",
+      "status": "신규 검수 완료",
+      "note": "옆으로 빠진 시선과 고개, 반대 팔의 소매 끝을 짚는 손으로 고민을 표현합니다. 불만 때의 교차 팔과 구별되며 뿔과 날개, 옷을 유지합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+    },
+    "ethan-portrait-gentle-smile": {
+      "characterId": "ethan",
+      "expressionId": "gentle-smile",
+      "status": "신규 검수 완료",
+      "note": "이완된 어깨와 한쪽 팔뚝에 가볍게 닿은 손, 작은 미소를 확인했습니다. 앞치마, 목걸이와 망토, 머리와 체형을 유지합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
     }
   }
 }
