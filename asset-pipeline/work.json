@@ -1,13 +1,18 @@
 {
   "next": [
     "lilith-walk-down",
-    "kyle-walk-left",
-    "kyle-walk-right",
-    "sophia-walk-down",
+    "lilith-walk-left",
     "player-walk-down",
-    "marta-walk-left"
+    "sophia-walk-down",
+    "sophia-talk",
+    "player-talk"
   ],
   "history": [
+    {
+      "at": "2026-11-30T19:13:11.921253+00:00",
+      "title": "카일 양방향·마르타 좌향·리리스 우향 걷기 게시",
+      "detail": "예약 실행 신규 23개·82프레임(애니메이션 74, 정지 8). 누적 508/2304개·878/6375프레임. 기존 검수 완료 교체 2개·2프레임. 카일 좌향 5번의 안경 옆 분리 픽셀을 한 개만 정리한 뒤 PNG·GIF를 재출력했다. 카일 좌우와 마르타 좌향·리리스 우향의 접지, 하중, 반대발 통과 순서를 재검수했다. 교체 ID elena-portrait-05, elena-portrait-08."
+    },
     {
       "at": "2026-11-30T19:11:24.104209+00:00",
       "title": "소피아·관리자 4방향 대기와 액션 검수 게시",

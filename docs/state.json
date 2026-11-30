@@ -5100,16 +5100,43 @@
         96
       ],
       "species": "human",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "kyle_walk_left_01.png",
+          "kyle_walk_left_02.png",
+          "kyle_walk_left_03.png",
+          "kyle_walk_left_04.png",
+          "kyle_walk_left_05.png",
+          "kyle_walk_left_06.png"
+        ],
+        "metadata": "kyle_walk_left_animation.json",
+        "sheet": "kyle_walk_left_sheet.png",
+        "gif": "kyle_walk_left_loop.gif",
+        "preview": "kyle_walk_left_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796065967522303061,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "77a0d494bcb2710afa2c5858413b5699b64fc7caeb5efdb184d1a71276eca172",
+        "visualNotes": "5번 안경 옆의 분리 배경 픽셀 1개를 정리하고 다시 내보냈습니다. 첫 지지는 가까운 발, 반대 지지는 먼 발에 가고 6번에서 가까운 발이 들어 앞으로 통과합니다. 안경과 전환을 확대·18px·GIF에서 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-11-30T19:12:47.521957+00:00"
+      },
+      "verifiedFrames": 6,
+      "timing": [
+        130,
+        120,
+        110,
+        130,
+        120,
+        110
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "kyle-static-up",
@@ -5347,16 +5374,43 @@
         96
       ],
       "species": "human",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "kyle_walk_right_01.png",
+          "kyle_walk_right_02.png",
+          "kyle_walk_right_03.png",
+          "kyle_walk_right_04.png",
+          "kyle_walk_right_05.png",
+          "kyle_walk_right_06.png"
+        ],
+        "metadata": "kyle_walk_right_animation.json",
+        "sheet": "kyle_walk_right_sheet.png",
+        "gif": "kyle_walk_right_loop.gif",
+        "preview": "kyle_walk_right_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796065967856618129,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "6065a98b159d2ce51a394690f0de3d5cc72510fe7497d644a0d4c01d8dd3c8b1",
+        "visualNotes": "4번이 반대 발 착지, 5번 먼 발 지지, 6번이 들어 올린 가까운 발의 앞쪽 통과를 보여 줍니다. 팔·어깨의 교대와 금테 안경, 높은 옷깃을 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-11-30T19:12:47.856300+00:00"
+      },
+      "verifiedFrames": 6,
+      "timing": [
+        130,
+        120,
+        110,
+        130,
+        120,
+        110
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "kyle-portrait-01",
@@ -57105,16 +57159,43 @@
       "direction": "left",
       "action": "walk",
       "species": "fox-person",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "marta_walk_left_01.png",
+          "marta_walk_left_02.png",
+          "marta_walk_left_03.png",
+          "marta_walk_left_04.png",
+          "marta_walk_left_05.png",
+          "marta_walk_left_06.png"
+        ],
+        "metadata": "marta_walk_left_animation.json",
+        "sheet": "marta_walk_left_sheet.png",
+        "gif": "marta_walk_left_loop.gif",
+        "preview": "marta_walk_left_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796065968068578974,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "d89b102d0064ea0fed8a09866375d3d5f8b187a104bc4a06c98c6fb0e0bceb15",
+        "visualNotes": "5번 앞으로 디딘 먼쪽 부츠가 체중을 받고, 6번 밝은 가까운 부츠가 들려 뒤에서 앞으로 이동합니다. 여우 귀·꼬리와 소매를 기존 디자인과 대조했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-11-30T19:12:48.068295+00:00"
+      },
+      "verifiedFrames": 6,
+      "timing": [
+        130,
+        120,
+        110,
+        130,
+        120,
+        110
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "marta-static-up",
@@ -58186,16 +58267,43 @@
       "direction": "right",
       "action": "walk",
       "species": "demon",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "lilith_walk_right_01.png",
+          "lilith_walk_right_02.png",
+          "lilith_walk_right_03.png",
+          "lilith_walk_right_04.png",
+          "lilith_walk_right_05.png",
+          "lilith_walk_right_06.png"
+        ],
+        "metadata": "lilith_walk_right_animation.json",
+        "sheet": "lilith_walk_right_sheet.png",
+        "gif": "lilith_walk_right_loop.gif",
+        "preview": "lilith_walk_right_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796065968304407656,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "2806947ec32d9b59bd7e44e7e3731606719aed021962993a48251e590fa88b53",
+        "visualNotes": "5번 뒤쪽으로 들린 다리가 6번 무릎을 굽혀 앞으로 넘어갑니다. 어두운 지지발과 교대 어깨가 유지되며 뿔·날개·띠가 일치합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-11-30T19:12:48.303931+00:00"
+      },
+      "verifiedFrames": 6,
+      "timing": [
+        130,
+        120,
+        110,
+        130,
+        120,
+        110
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "lilith-sit",
@@ -61568,14 +61676,14 @@
       "revision": 0
     },
     "공통 생활 애니메이션": {
-      "done": 74,
+      "done": 78,
       "total": 216,
-      "framesDone": 352,
+      "framesDone": 376,
       "framesTotal": 1044,
       "unscoped": 0,
-      "generated": 74,
-      "filePassed": 74,
-      "visualPassed": 74,
+      "generated": 78,
+      "filePassed": 78,
+      "visualPassed": 78,
       "failed": 0,
       "revision": 0
     },
@@ -61761,14 +61869,14 @@
     }
   },
   "totals": {
-    "done": 504,
+    "done": 508,
     "total": 2304,
-    "framesDone": 854,
+    "framesDone": 878,
     "framesTotal": 6375,
     "unscoped": 0,
-    "generated": 504,
-    "filePassed": 504,
-    "visualPassed": 504,
+    "generated": 508,
+    "filePassed": 508,
+    "visualPassed": 508,
     "failed": 0,
     "revision": 0
   },
@@ -61828,8 +61936,6 @@
       "belpina-deliver",
       "belpina-talk",
       "belpina-clean",
-      "kyle-walk-left",
-      "kyle-walk-right",
       "kyle-portrait-03",
       "kyle-portrait-07",
       "kyle-portrait-08",
@@ -63504,7 +63610,6 @@
       "monster-17-portrait-bewildered",
       "monster-17-portrait-confident",
       "monster-17-portrait-moved",
-      "marta-walk-left",
       "marta-sit",
       "marta-seated",
       "marta-stand",
@@ -63519,7 +63624,6 @@
       "marta-clean",
       "lilith-walk-down",
       "lilith-walk-left",
-      "lilith-walk-right",
       "lilith-sit",
       "lilith-seated",
       "lilith-stand",
@@ -63579,13 +63683,18 @@
     ],
     "next": [
       "lilith-walk-down",
-      "kyle-walk-left",
-      "kyle-walk-right",
-      "sophia-walk-down",
+      "lilith-walk-left",
       "player-walk-down",
-      "marta-walk-left"
+      "sophia-walk-down",
+      "sophia-talk",
+      "player-talk"
     ],
     "history": [
+      {
+        "at": "2026-11-30T19:13:11.921253+00:00",
+        "title": "카일 양방향·마르타 좌향·리리스 우향 걷기 게시",
+        "detail": "예약 실행 신규 23개·82프레임(애니메이션 74, 정지 8). 누적 508/2304개·878/6375프레임. 기존 검수 완료 교체 2개·2프레임. 카일 좌향 5번의 안경 옆 분리 픽셀을 한 개만 정리한 뒤 PNG·GIF를 재출력했다. 카일 좌우와 마르타 좌향·리리스 우향의 접지, 하중, 반대발 통과 순서를 재검수했다. 교체 ID elena-portrait-05, elena-portrait-08."
+      },
       {
         "at": "2026-11-30T19:11:24.104209+00:00",
         "title": "소피아·관리자 4방향 대기와 액션 검수 게시",
@@ -64047,10 +64156,7 @@
             "pending": []
           },
           "walk": {
-            "missing": [
-              "left",
-              "right"
-            ],
+            "missing": [],
             "pending": []
           },
           "run": {
@@ -64067,7 +64173,7 @@
             "pending": []
           }
         },
-        "actionsPending": 18
+        "actionsPending": 16
       },
       "player": {
         "directions": {
@@ -65074,9 +65180,7 @@
             "pending": []
           },
           "walk": {
-            "missing": [
-              "left"
-            ],
+            "missing": [],
             "pending": []
           },
           "sit": {
@@ -65165,7 +65269,7 @@
             "pending": []
           }
         },
-        "actionsPending": 17
+        "actionsPending": 16
       },
       "lilith": {
         "directions": {
@@ -65180,8 +65284,7 @@
           "walk": {
             "missing": [
               "down",
-              "left",
-              "right"
+              "left"
             ],
             "pending": []
           },
@@ -65271,7 +65374,7 @@
             "pending": []
           }
         },
-        "actionsPending": 19
+        "actionsPending": 18
       },
       "ethan": {
         "directions": {
@@ -65382,6 +65485,26 @@
       "registeredAssets": 20
     },
     "statusHistory": [
+      {
+        "at": "2026-11-30T19:13:51.873026+00:00",
+        "title": "카일 좌측 걷기 · 대기 → 완료",
+        "detail": "5번 안경 옆의 분리 배경 픽셀 1개를 정리하고 다시 내보냈습니다. 첫 지지는 가까운 발, 반대 지지는 먼 발에 가고 6번에서 가까운 발이 들어 앞으로 통과합니다. 안경과 전환을 확대·18px·GIF에서 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-11-30T19:13:51.873026+00:00",
+        "title": "카일 우측 걷기 · 대기 → 완료",
+        "detail": "4번이 반대 발 착지, 5번 먼 발 지지, 6번이 들어 올린 가까운 발의 앞쪽 통과를 보여 줍니다. 팔·어깨의 교대와 금테 안경, 높은 옷깃을 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-11-30T19:13:51.873026+00:00",
+        "title": "마르타 좌측 걷기 · 대기 → 완료",
+        "detail": "5번 앞으로 디딘 먼쪽 부츠가 체중을 받고, 6번 밝은 가까운 부츠가 들려 뒤에서 앞으로 이동합니다. 여우 귀·꼬리와 소매를 기존 디자인과 대조했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-11-30T19:13:51.873026+00:00",
+        "title": "리리스 우측 걷기 · 대기 → 완료",
+        "detail": "5번 뒤쪽으로 들린 다리가 6번 무릎을 굽혀 앞으로 넘어갑니다. 어두운 지지발과 교대 어깨가 유지되며 뿔·날개·띠가 일치합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
       {
         "at": "2026-11-30T19:12:05.588578+00:00",
         "title": "소피아 정면 대기 · 대기 → 완료",
@@ -65511,35 +65634,15 @@
         "at": "2026-11-30T15:31:23.292573+00:00",
         "title": "주인공 좌측 정지 · 대기 → 완료",
         "detail": "왼쪽을 향한 후드 챙과 망토의 옆 겹침, 앞뒤 부츠를 확인했습니다. 검은 후드 내부와 황동 장식이 유지됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-11-30T15:31:23.292573+00:00",
-        "title": "주인공 후면 정지 · 대기 → 완료",
-        "detail": "뒤로 떨어지는 후드, 케이프와 자수, 두 부츠를 확인했습니다. 후면에서 얼굴이나 앞 장식이 드러나지 않습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-11-30T15:31:23.292573+00:00",
-        "title": "주인공 우측 정지 · 대기 → 완료",
-        "detail": "오른쪽 프로필 후드가 특징 없이 어둡고 오른쪽을 향합니다. 옆면의 금장 가장자리, 장갑·부츠와 발 기준점을 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-11-30T15:31:23.292573+00:00",
-        "title": "브람 · 감동 · 대기 → 완료",
-        "detail": "사용자 확정 피드백. #6 신규 그림체 및 허리까지 상반신 구도 유지. 대사 감정에 따라 눈/입만 교체하지 않고 자세, 고개, 어깨, 팔, 손, 시선까지 자연스럽게 변화. 훈계 예시: 양손 허리, 상체 약간 앞으로, 뾰루퉁한 표정으로 주인공에게 잔소리. 첨부 참고 자세는 대화에 있으며 이 이슈에는 이미지 미첨부.\n캐릭터별 성격에 맞는 표현: 불만 팔짱/고개 돌림, 당황 얼굴 가까이 손/시선 회피, 기쁨 손 모음, 자신감 가슴 펴기, 걱정 어깨 내림 등은 예시이며 획일적 포즈 금지. 기존 감정 ID와 대사 emotion 필드 우선 재사용, 필요한 pose/intent 매핑은 AI Studio와 호환 검토 후 추가. 대사 전환 시 해당 초상화 자연스럽게 교체, 누락 시 기본 초상화 fallback, 얼굴/체형/의상/그림체/앵커 일관성 유지. 모든 문장별 신규 이미지나 복잡한 실시간 애니메이션 필수 아님. 감정별 재사용 가능한 원화 우선, 기존 제작 중단 금지, #6과 함께 신규 생산 기준 적용 및 기존 일괄 검수. AI Studio는 실제 대화 UI에서 감정 전환/크롭/깜빡임 검수, 대사 담당은 상황에 맞는 감정 지정. 현재 구현 미검증."
-      },
-      {
-        "at": "2026-11-30T15:31:23.292573+00:00",
-        "title": "마르타 · 자신감 · 대기 → 완료",
-        "detail": "사용자 확정 피드백. #6 신규 그림체 및 허리까지 상반신 구도 유지. 대사 감정에 따라 눈/입만 교체하지 않고 자세, 고개, 어깨, 팔, 손, 시선까지 자연스럽게 변화. 훈계 예시: 양손 허리, 상체 약간 앞으로, 뾰루퉁한 표정으로 주인공에게 잔소리. 첨부 참고 자세는 대화에 있으며 이 이슈에는 이미지 미첨부.\n캐릭터별 성격에 맞는 표현: 불만 팔짱/고개 돌림, 당황 얼굴 가까이 손/시선 회피, 기쁨 손 모음, 자신감 가슴 펴기, 걱정 어깨 내림 등은 예시이며 획일적 포즈 금지. 기존 감정 ID와 대사 emotion 필드 우선 재사용, 필요한 pose/intent 매핑은 AI Studio와 호환 검토 후 추가. 대사 전환 시 해당 초상화 자연스럽게 교체, 누락 시 기본 초상화 fallback, 얼굴/체형/의상/그림체/앵커 일관성 유지. 모든 문장별 신규 이미지나 복잡한 실시간 애니메이션 필수 아님. 감정별 재사용 가능한 원화 우선, 기존 제작 중단 금지, #6과 함께 신규 생산 기준 적용 및 기존 일괄 검수. AI Studio는 실제 대화 UI에서 감정 전환/크롭/깜빡임 검수, 대사 담당은 상황에 맞는 감정 지정. 현재 구현 미검증."
       }
     ],
     "schedulerRun": {
-      "at": "2026-11-30T19:11:40.374515+00:00",
+      "at": "2026-11-30T19:13:27.381388+00:00",
       "status": "produced",
-      "detail": "예약 실행 신규 19개·58프레임(애니메이션 50, 정지 8). 누적 504/2304개·854/6375프레임. 기존 검수 완료 교체 2개·2프레임. 소피아와 후드 관리자의 신규 대기 8개, 감정 초상화 6점과 브람 우향·마르타 정면/후면 걷기 3개를 게시했다. 시각 검수는 확대, 18px, 반복 재생을 확인했다. 리리스 정면 F1 비율과 카일 좌향 F5의 분리 픽셀은 재검수한다. 교체 ID elena-portrait-05, elena-portrait-08. 신규 ID 및 검수 프레임 animation sophia-idle-down 4, sophia-idle-left 4, sophia-idle-up 4, sophia-idle-right 4, bram-walk-right 6, player-idle-down 4, player-idle-left 4, player-idle-up 4, player-idle-right 4, marta-walk-down 6, marta-walk-up 6 / portrait sophia-portrait-01 1, sophia-portrait-02 1, sophia-portrait-03 1, belpina-portrait-05 1, kyle-portrait-06 1, player-portrait-01 1, player-portrait-03 1, player-portrait-05 1.",
-      "verifiedAssets": 504,
-      "verifiedFrames": 854
+      "detail": "예약 실행 신규 23개·82프레임(애니메이션 74, 정지 8). 누적 508/2304개·878/6375프레임. 기존 검수 완료 교체 2개·2프레임. 카일 좌향 5번의 안경 옆 분리 픽셀을 한 개만 정리한 뒤 PNG·GIF를 재출력했다. 카일 좌우와 마르타 좌향·리리스 우향의 접지, 하중, 반대발 통과 순서를 재검수했다. 교체 ID elena-portrait-05, elena-portrait-08. 신규 ID 및 검수 프레임 animation sophia-idle-down 4, sophia-idle-left 4, sophia-idle-up 4, sophia-idle-right 4, bram-walk-right 6, kyle-walk-left 6, kyle-walk-right 6, player-idle-down 4, player-idle-left 4, player-idle-up 4, player-idle-right 4, marta-walk-down 6, marta-walk-left 6, marta-walk-up 6, lilith-walk-right 6 / portrait sophia-portrait-01 1, sophia-portrait-02 1, sophia-portrait-03 1, belpina-portrait-05 1, kyle-portrait-06 1, player-portrait-01 1, player-portrait-03 1, player-portrait-05 1.",
+      "verifiedAssets": 508,
+      "verifiedFrames": 878
     }
   },
-  "generatedAt": "2026-11-30T19:12:05.588578+00:00"
+  "generatedAt": "2026-11-30T19:13:51.873026+00:00"
 }
