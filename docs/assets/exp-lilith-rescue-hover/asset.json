@@ -1,0 +1,25 @@
+{
+  "pngs": [
+    "lilith_rescue-hover_01.png",
+    "lilith_rescue-hover_02.png",
+    "lilith_rescue-hover_03.png",
+    "lilith_rescue-hover_04.png"
+  ],
+  "durationsMs": [
+    200,
+    170,
+    300,
+    220
+  ],
+  "footAnchor": {
+    "x": 48,
+    "y": 92
+  },
+  "sheet": "lilith_rescue-hover_sheet.png",
+  "gif": "lilith_rescue-hover_loop.gif",
+  "gifLayout": "elena-review",
+  "preview": "lilith_rescue-hover_preview.png",
+  "sourceMetadata": "lilith_rescue-hover_animation.json",
+  "loop": false,
+  "notes": "고정 지면 y=92에서 발끝 표시 높이는 92, 88, 82, 87px입니다. 단발 부유 연출이며 경로·구조 및 침대 연동은 미검증입니다."
+}
