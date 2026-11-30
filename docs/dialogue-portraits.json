@@ -175,27 +175,33 @@
         },
         "wink": {
           "assetId": "sophia-portrait-09",
-          "available": false
+          "available": true,
+          "image": "assets/sophia-portrait-09/sophia-portrait-09.png"
         },
         "dissatisfied": {
           "assetId": "sophia-portrait-dissatisfied",
-          "available": false
+          "available": true,
+          "image": "assets/sophia-portrait-dissatisfied/sophia-portrait-dissatisfied.png"
         },
         "shy": {
           "assetId": "sophia-portrait-shy",
-          "available": false
+          "available": true,
+          "image": "assets/sophia-portrait-shy/sophia-portrait-shy.png"
         },
         "serious": {
           "assetId": "sophia-portrait-serious",
-          "available": false
+          "available": true,
+          "image": "assets/sophia-portrait-serious/sophia-portrait-serious.png"
         },
         "tired": {
           "assetId": "sophia-portrait-tired",
-          "available": false
+          "available": true,
+          "image": "assets/sophia-portrait-tired/sophia-portrait-tired.png"
         },
         "bewildered": {
           "assetId": "sophia-portrait-bewildered",
-          "available": false
+          "available": true,
+          "image": "assets/sophia-portrait-bewildered/sophia-portrait-bewildered.png"
         },
         "confident": {
           "assetId": "sophia-portrait-confident",
@@ -203,7 +209,8 @@
         },
         "moved": {
           "assetId": "sophia-portrait-moved",
-          "available": false
+          "available": true,
+          "image": "assets/sophia-portrait-moved/sophia-portrait-moved.png"
         }
       }
     },
