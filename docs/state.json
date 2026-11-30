@@ -1887,16 +1887,43 @@
         96
       ],
       "species": "human",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "sophia_walk_up_01.png",
+          "sophia_walk_up_02.png",
+          "sophia_walk_up_03.png",
+          "sophia_walk_up_04.png",
+          "sophia_walk_up_05.png",
+          "sophia_walk_up_06.png"
+        ],
+        "metadata": "sophia_walk_up_animation.json",
+        "sheet": "sophia_walk_up_sheet.png",
+        "gif": "sophia_walk_up_loop.gif",
+        "preview": "sophia_walk_up_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796066683073925977,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "9699699fca33c49265fa56110db7ff451f3e47b7f805d3129a724c2d2c12900b",
+        "visualNotes": "후면 5번의 잘못된 왼발 지지를 오른발로 바로잡았습니다. 오른쪽 소매·왼쪽으로 들린 발, 뒤에서 보이는 묶음머리·스카프·허리끈과 발 교대를 확대 및 18px 연속 GIF에서 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-11-30T19:24:43.073606+00:00"
+      },
+      "verifiedFrames": 6,
+      "timing": [
+        130,
+        120,
+        110,
+        130,
+        120,
+        110
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "sophia-static-right",
@@ -4955,16 +4982,39 @@
         96
       ],
       "species": "succubus",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "belpina_talk_01.png",
+          "belpina_talk_02.png",
+          "belpina_talk_03.png",
+          "belpina_talk_04.png"
+        ],
+        "metadata": "belpina_talk_animation.json",
+        "sheet": "belpina_talk_sheet.png",
+        "gif": "belpina_talk_loop.gif",
+        "preview": "belpina_talk_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796066683272085037,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "38b5fddc6ffa189eacb42aeae963e679adc5d538ad492bab73aa07d921b9ed57",
+        "visualNotes": "서 있는 양발 위에서 팔을 올리고 손바닥을 펴며 말을 건네고 느슨하게 돌아옵니다. 말린 뿔과 자줏빛 날개·청록색 옷·초승달 허리 장식을 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-11-30T19:24:43.271695+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        220,
+        140,
+        330,
+        190
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "belpina-clean",
@@ -6373,7 +6423,7 @@
         96
       ],
       "species": "human",
-      "status": "waiting",
+      "status": "revision",
       "files": {},
       "errors": [],
       "updated": 0,
@@ -6382,7 +6432,13 @@
         "fileCheck": "waiting",
         "visualCheck": "waiting"
       },
-      "verifiedFrames": 0
+      "verifiedFrames": 0,
+      "review": {
+        "pending": true,
+        "note": "좌향 3·6번에서 들린 종아리가 뒤에 머뭅니다. 4~6번이 어두운 먼 발로 하중을 넘기는 자세와 가슴·장갑의 반대 움직임을 다시 그립니다. 후드 내부와 보랏빛 금장은 검수된 좌향 정지와 대기를 기준으로 유지합니다.",
+        "source": "internal",
+        "at": "2026-11-30T19:24:43.551501+00:00"
+      }
     },
     {
       "id": "player-static-up",
@@ -6482,7 +6538,7 @@
         96
       ],
       "species": "human",
-      "status": "waiting",
+      "status": "revision",
       "files": {},
       "errors": [],
       "updated": 0,
@@ -6491,7 +6547,13 @@
         "fileCheck": "waiting",
         "visualCheck": "waiting"
       },
-      "verifiedFrames": 0
+      "verifiedFrames": 0,
+      "review": {
+        "pending": true,
+        "note": "후면 1~3번과 4~6번에서 같은 들린 부츠 위치를 반복합니다. 1·4번 뒤꿈치 접지, 2·5번 무릎으로 하중 받기, 3·6번 반대 발 통과를 서로 다른 실루엣과 망토 주름으로 다시 그립니다.",
+        "source": "internal",
+        "at": "2026-11-30T19:24:43.552301+00:00"
+      }
     },
     {
       "id": "player-static-right",
@@ -6591,7 +6653,7 @@
         96
       ],
       "species": "human",
-      "status": "waiting",
+      "status": "revision",
       "files": {},
       "errors": [],
       "updated": 0,
@@ -6600,7 +6662,13 @@
         "fileCheck": "waiting",
         "visualCheck": "waiting"
       },
-      "verifiedFrames": 0
+      "verifiedFrames": 0,
+      "review": {
+        "pending": true,
+        "note": "우향 3·6번의 밝고 어두운 축발 구분은 개선했습니다. 5번 앞쪽 팔과 금장이 튀며, 두 반주기에서 앞·뒤 장갑 교대가 부족합니다. 3·5·6번의 채도와 1~3번 대비 4~6번의 팔 위치를 다시 검수합니다.",
+        "source": "internal",
+        "at": "2026-11-30T19:24:43.552443+00:00"
+      }
     },
     {
       "id": "player-portrait-01",
@@ -57946,16 +58014,39 @@
       "direction": "left",
       "action": "talk",
       "species": "fox-person",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "marta_talk_01.png",
+          "marta_talk_02.png",
+          "marta_talk_03.png",
+          "marta_talk_04.png"
+        ],
+        "metadata": "marta_talk_animation.json",
+        "sheet": "marta_talk_sheet.png",
+        "gif": "marta_talk_loop.gif",
+        "preview": "marta_talk_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796066683449293566,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "edae72f2d3c2d36299ab402dc0c09b7849379c159369fab9e88f70ac92ef8eb0",
+        "visualNotes": "양쪽 부츠가 같은 위치를 받친 채 손을 들고 손바닥을 열어 설명합니다. 고개와 귀·꼬리가 작은 몸짓을 따라오며 조끼와 빛나는 꼬리 끝이 유지됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-11-30T19:24:43.448925+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        220,
+        140,
+        330,
+        190
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "marta-clean",
@@ -58089,16 +58180,43 @@
       "direction": "down",
       "action": "walk",
       "species": "demon",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "lilith_walk_down_01.png",
+          "lilith_walk_down_02.png",
+          "lilith_walk_down_03.png",
+          "lilith_walk_down_04.png",
+          "lilith_walk_down_05.png",
+          "lilith_walk_down_06.png"
+        ],
+        "metadata": "lilith_walk_down_animation.json",
+        "sheet": "lilith_walk_down_sheet.png",
+        "gif": "lilith_walk_down_loop.gif",
+        "preview": "lilith_walk_down_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796066682873362452,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "ab5109bbf9c9b515d2665f10a62763235f6a6c603a86788ebd6d140fc3b4c1e1",
+        "visualNotes": "1번에서 왼쪽 발을 디디고 오른팔을 앞에 두는 자세를 다시 그렸습니다. 어두운 뿔·날개와 신발 채도를 나머지 프레임에 맞춰 단일 프레임의 색 튐을 바로잡았습니다. 4번부터 반대쪽이 하중을 받고 18px와 GIF에서 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-11-30T19:24:42.872961+00:00"
+      },
+      "verifiedFrames": 6,
+      "timing": [
+        130,
+        120,
+        110,
+        130,
+        120,
+        110
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "lilith-static-left",
@@ -62081,16 +62199,16 @@
       "revision": 0
     },
     "공통 생활 애니메이션": {
-      "done": 89,
+      "done": 93,
       "total": 216,
-      "framesDone": 430,
+      "framesDone": 450,
       "framesTotal": 1044,
       "unscoped": 0,
-      "generated": 89,
-      "filePassed": 89,
-      "visualPassed": 89,
+      "generated": 93,
+      "filePassed": 93,
+      "visualPassed": 93,
       "failed": 0,
-      "revision": 0
+      "revision": 3
     },
     "초상화": {
       "done": 83,
@@ -62274,22 +62392,25 @@
     }
   },
   "totals": {
-    "done": 523,
+    "done": 527,
     "total": 2308,
-    "framesDone": 936,
+    "framesDone": 956,
     "framesTotal": 6379,
     "unscoped": 0,
-    "generated": 523,
-    "filePassed": 523,
-    "visualPassed": 523,
+    "generated": 527,
+    "filePassed": 527,
+    "visualPassed": 527,
     "failed": 0,
-    "revision": 0
+    "revision": 3
   },
   "briefing": {
     "active": [],
-    "revisions": [],
+    "revisions": [
+      "player-walk-left",
+      "player-walk-up",
+      "player-walk-right"
+    ],
     "remaining": [
-      "sophia-walk-up",
       "sophia-portrait-04",
       "sophia-portrait-05",
       "sophia-portrait-06",
@@ -62334,7 +62455,6 @@
       "belpina-wake",
       "belpina-carry",
       "belpina-deliver",
-      "belpina-talk",
       "belpina-clean",
       "kyle-portrait-03",
       "kyle-portrait-07",
@@ -62351,9 +62471,6 @@
       "kyle-carry",
       "kyle-deliver",
       "kyle-clean",
-      "player-walk-left",
-      "player-walk-up",
-      "player-walk-right",
       "player-portrait-02",
       "player-portrait-04",
       "player-portrait-06",
@@ -64017,9 +64134,7 @@
       "marta-wake",
       "marta-carry",
       "marta-deliver",
-      "marta-talk",
       "marta-clean",
-      "lilith-walk-down",
       "lilith-sit",
       "lilith-seated",
       "lilith-stand",
@@ -64076,14 +64191,19 @@
       "ethan-run-right"
     ],
     "next": [
-      "sophia-walk-up",
-      "lilith-walk-down",
-      "player-walk-right",
-      "player-walk-up",
       "player-walk-left",
+      "player-walk-up",
+      "player-walk-right",
+      "sophia-reception-01",
+      "bram-carry",
       "sophia-portrait-04"
     ],
     "history": [
+      {
+        "at": "2026-11-30T19:25:07.894016+00:00",
+        "title": "이번 실행 검수·배포 마감",
+        "detail": "예약 실행 신규 42개·160프레임(애니메이션 148, 정지 12). 누적 527/2308개·956/6379프레임. 기존 검수 완료 교체 2개·2프레임. 신규 대기 8동작·32프레임, 걷기 14동작·84프레임, 대화 8동작·32프레임, 초상화 8점·8프레임, 확장 소품 4점·4프레임을 검수했다. 엘레나 고민·슬픔의 기존 경로와 ID를 유지하여 교체하고 #6·#7 적용 기록에 연결했다. 관리자 좌향·후면·우향 걷기는 수정 필요로 기록했다. 실제 게임 UI 표시·가구 배치와 확장 전체 수량은 미검증 또는 미확정이다. 교체 ID elena-portrait-05, elena-portrait-08."
+      },
       {
         "at": "2026-11-30T19:22:48.601806+00:00",
         "title": "후드 관리자 정면·소피아 우향 걷기 게시",
@@ -64479,9 +64599,7 @@
             "pending": []
           },
           "walk": {
-            "missing": [
-              "up"
-            ],
+            "missing": [],
             "pending": []
           },
           "run": {
@@ -64494,7 +64612,7 @@
             "pending": []
           }
         },
-        "actionsPending": 23
+        "actionsPending": 22
       },
       "bram": {
         "directions": {
@@ -64554,7 +64672,7 @@
             "pending": []
           }
         },
-        "actionsPending": 23
+        "actionsPending": 22
       },
       "kyle": {
         "directions": {
@@ -65654,9 +65772,7 @@
             "pending": []
           },
           "talk": {
-            "missing": [
-              "left"
-            ],
+            "missing": [],
             "pending": []
           },
           "clean": {
@@ -65679,7 +65795,7 @@
             "pending": []
           }
         },
-        "actionsPending": 16
+        "actionsPending": 15
       },
       "lilith": {
         "directions": {
@@ -65692,9 +65808,7 @@
             "pending": []
           },
           "walk": {
-            "missing": [
-              "down"
-            ],
+            "missing": [],
             "pending": []
           },
           "sit": {
@@ -65781,7 +65895,7 @@
             "pending": []
           }
         },
-        "actionsPending": 16
+        "actionsPending": 15
       },
       "ethan": {
         "directions": {
@@ -65890,6 +66004,41 @@
       "registeredAssets": 24
     },
     "statusHistory": [
+      {
+        "at": "2026-11-30T19:25:50.487840+00:00",
+        "title": "소피아 후면 걷기 · 대기 → 완료",
+        "detail": "후면 5번의 잘못된 왼발 지지를 오른발로 바로잡았습니다. 오른쪽 소매·왼쪽으로 들린 발, 뒤에서 보이는 묶음머리·스카프·허리끈과 발 교대를 확대 및 18px 연속 GIF에서 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-11-30T19:25:50.487840+00:00",
+        "title": "벨피나 대화 및 손짓 · 대기 → 완료",
+        "detail": "서 있는 양발 위에서 팔을 올리고 손바닥을 펴며 말을 건네고 느슨하게 돌아옵니다. 말린 뿔과 자줏빛 날개·청록색 옷·초승달 허리 장식을 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-11-30T19:25:50.487840+00:00",
+        "title": "주인공 좌측 걷기 · 대기 → 수정 필요",
+        "detail": "좌향 3·6번에서 들린 종아리가 뒤에 머뭅니다. 4~6번이 어두운 먼 발로 하중을 넘기는 자세와 가슴·장갑의 반대 움직임을 다시 그립니다. 후드 내부와 보랏빛 금장은 검수된 좌향 정지와 대기를 기준으로 유지합니다."
+      },
+      {
+        "at": "2026-11-30T19:25:50.487840+00:00",
+        "title": "주인공 후면 걷기 · 대기 → 수정 필요",
+        "detail": "후면 1~3번과 4~6번에서 같은 들린 부츠 위치를 반복합니다. 1·4번 뒤꿈치 접지, 2·5번 무릎으로 하중 받기, 3·6번 반대 발 통과를 서로 다른 실루엣과 망토 주름으로 다시 그립니다."
+      },
+      {
+        "at": "2026-11-30T19:25:50.487840+00:00",
+        "title": "주인공 우측 걷기 · 대기 → 수정 필요",
+        "detail": "우향 3·6번의 밝고 어두운 축발 구분은 개선했습니다. 5번 앞쪽 팔과 금장이 튀며, 두 반주기에서 앞·뒤 장갑 교대가 부족합니다. 3·5·6번의 채도와 1~3번 대비 4~6번의 팔 위치를 다시 검수합니다."
+      },
+      {
+        "at": "2026-11-30T19:25:50.487840+00:00",
+        "title": "마르타 대화 및 손짓 · 대기 → 완료",
+        "detail": "양쪽 부츠가 같은 위치를 받친 채 손을 들고 손바닥을 열어 설명합니다. 고개와 귀·꼬리가 작은 몸짓을 따라오며 조끼와 빛나는 꼬리 끝이 유지됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-11-30T19:25:50.487840+00:00",
+        "title": "리리스 정면 걷기 · 대기 → 완료",
+        "detail": "1번에서 왼쪽 발을 디디고 오른팔을 앞에 두는 자세를 다시 그렸습니다. 어두운 뿔·날개와 신발 채도를 나머지 프레임에 맞춰 단일 프레임의 색 튐을 바로잡았습니다. 4번부터 반대쪽이 하중을 받고 18px와 GIF에서 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
       {
         "at": "2026-11-30T19:23:30.537199+00:00",
         "title": "소피아 우측 걷기 · 대기 → 완료",
@@ -66004,50 +66153,15 @@
         "at": "2026-11-30T19:12:05.588578+00:00",
         "title": "소피아 우측 대기 · 대기 → 완료",
         "detail": "오른쪽 얼굴과 뒷머리 각도, 낮아지는 눈꺼풀을 확인했습니다. 호흡 동안 장화와 바닥 기준이 유지되며 소매와 옷깃이 늦게 이완됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-11-30T19:12:05.588578+00:00",
-        "title": "기본 · 대기 → 완료",
-        "detail": "사용자 확정 피드백. #6 신규 그림체 및 허리까지 상반신 구도 유지. 대사 감정에 따라 눈/입만 교체하지 않고 자세, 고개, 어깨, 팔, 손, 시선까지 자연스럽게 변화. 훈계 예시: 양손 허리, 상체 약간 앞으로, 뾰루퉁한 표정으로 주인공에게 잔소리. 첨부 참고 자세는 대화에 있으며 이 이슈에는 이미지 미첨부.\n캐릭터별 성격에 맞는 표현: 불만 팔짱/고개 돌림, 당황 얼굴 가까이 손/시선 회피, 기쁨 손 모음, 자신감 가슴 펴기, 걱정 어깨 내림 등은 예시이며 획일적 포즈 금지. 기존 감정 ID와 대사 emotion 필드 우선 재사용, 필요한 pose/intent 매핑은 AI Studio와 호환 검토 후 추가. 대사 전환 시 해당 초상화 자연스럽게 교체, 누락 시 기본 초상화 fallback, 얼굴/체형/의상/그림체/앵커 일관성 유지. 모든 문장별 신규 이미지나 복잡한 실시간 애니메이션 필수 아님. 감정별 재사용 가능한 원화 우선, 기존 제작 중단 금지, #6과 함께 신규 생산 기준 적용 및 기존 일괄 검수. AI Studio는 실제 대화 UI에서 감정 전환/크롭/깜빡임 검수, 대사 담당은 상황에 맞는 감정 지정. 현재 구현 미검증."
-      },
-      {
-        "at": "2026-11-30T19:12:05.588578+00:00",
-        "title": "기쁨 · 대기 → 완료",
-        "detail": "사용자 확정 피드백. #6 신규 그림체 및 허리까지 상반신 구도 유지. 대사 감정에 따라 눈/입만 교체하지 않고 자세, 고개, 어깨, 팔, 손, 시선까지 자연스럽게 변화. 훈계 예시: 양손 허리, 상체 약간 앞으로, 뾰루퉁한 표정으로 주인공에게 잔소리. 첨부 참고 자세는 대화에 있으며 이 이슈에는 이미지 미첨부.\n캐릭터별 성격에 맞는 표현: 불만 팔짱/고개 돌림, 당황 얼굴 가까이 손/시선 회피, 기쁨 손 모음, 자신감 가슴 펴기, 걱정 어깨 내림 등은 예시이며 획일적 포즈 금지. 기존 감정 ID와 대사 emotion 필드 우선 재사용, 필요한 pose/intent 매핑은 AI Studio와 호환 검토 후 추가. 대사 전환 시 해당 초상화 자연스럽게 교체, 누락 시 기본 초상화 fallback, 얼굴/체형/의상/그림체/앵커 일관성 유지. 모든 문장별 신규 이미지나 복잡한 실시간 애니메이션 필수 아님. 감정별 재사용 가능한 원화 우선, 기존 제작 중단 금지, #6과 함께 신규 생산 기준 적용 및 기존 일괄 검수. AI Studio는 실제 대화 UI에서 감정 전환/크롭/깜빡임 검수, 대사 담당은 상황에 맞는 감정 지정. 현재 구현 미검증."
-      },
-      {
-        "at": "2026-11-30T19:12:05.588578+00:00",
-        "title": "놀람 · 대기 → 완료",
-        "detail": "사용자 확정 피드백. #6 신규 그림체 및 허리까지 상반신 구도 유지. 대사 감정에 따라 눈/입만 교체하지 않고 자세, 고개, 어깨, 팔, 손, 시선까지 자연스럽게 변화. 훈계 예시: 양손 허리, 상체 약간 앞으로, 뾰루퉁한 표정으로 주인공에게 잔소리. 첨부 참고 자세는 대화에 있으며 이 이슈에는 이미지 미첨부.\n캐릭터별 성격에 맞는 표현: 불만 팔짱/고개 돌림, 당황 얼굴 가까이 손/시선 회피, 기쁨 손 모음, 자신감 가슴 펴기, 걱정 어깨 내림 등은 예시이며 획일적 포즈 금지. 기존 감정 ID와 대사 emotion 필드 우선 재사용, 필요한 pose/intent 매핑은 AI Studio와 호환 검토 후 추가. 대사 전환 시 해당 초상화 자연스럽게 교체, 누락 시 기본 초상화 fallback, 얼굴/체형/의상/그림체/앵커 일관성 유지. 모든 문장별 신규 이미지나 복잡한 실시간 애니메이션 필수 아님. 감정별 재사용 가능한 원화 우선, 기존 제작 중단 금지, #6과 함께 신규 생산 기준 적용 및 기존 일괄 검수. AI Studio는 실제 대화 UI에서 감정 전환/크롭/깜빡임 검수, 대사 담당은 상황에 맞는 감정 지정. 현재 구현 미검증."
-      },
-      {
-        "at": "2026-11-30T19:12:05.588578+00:00",
-        "title": "브람 우측 걷기 · 대기 → 완료",
-        "detail": "4~6번 어두운 먼 발로 무게가 옮겨가고 6번 앞쪽에 보이는 가까운 무릎이 들립니다. 어깨와 팔의 반대 움직임, 스카프·조끼와 브람의 체형을 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-11-30T19:12:05.588578+00:00",
-        "title": "주인공 정면 대기 · 대기 → 완료",
-        "detail": "두 발의 접지 위에서 어깨와 흉곽이 작게 올라갔다 돌아옵니다. 검은 후드 속은 비어 보이며 황동 잠금쇠와 금장 위치를 18px와 확대 GIF에서 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-11-30T19:12:05.588578+00:00",
-        "title": "주인공 좌측 대기 · 대기 → 완료",
-        "detail": "왼쪽의 발 지지와 후드 방향을 고정합니다. 세 번째 호흡에서 망토 뒤쪽 가장자리가 들리고 옷깃이 가라앉아 시작으로 연결됩니다. 후드 내부는 모든 프레임 검게 가려집니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-11-30T19:12:05.588578+00:00",
-        "title": "주인공 후면 대기 · 대기 → 완료",
-        "detail": "정면의 잠금쇠는 보이지 않고 뒤로 내려오는 후드와 중앙 자수가 유지됩니다. 두 부츠 위 작은 어깨 움직임과 망토 가장자리의 반응을 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
       }
     ],
     "schedulerRun": {
-      "at": "2026-11-30T19:23:04.738931+00:00",
+      "at": "2026-11-30T19:25:24.646514+00:00",
       "status": "produced",
-      "detail": "예약 실행 신규 38개·140프레임(애니메이션 128, 정지 12). 누적 523/2308개·936/6379프레임. 기존 검수 완료 교체 2개·2프레임. 관리자 정면 6번에서 발 교대를 수정하고 망토의 채도를 다시 맞췄다. 소피아 우향 새 6개 포즈에서 팔과 양발 지지 교대를 확인했다. 소피아 후면의 5번과 리리스 정면의 1번은 재검수한다. 교체 ID elena-portrait-05, elena-portrait-08. 신규 ID 및 검수 프레임 animation sophia-idle-down 4, sophia-walk-down 6, sophia-idle-left 4, sophia-walk-left 6, sophia-idle-up 4, sophia-idle-right 4, sophia-walk-right 6, sophia-talk 4, bram-walk-right 6, bram-talk 4, kyle-walk-left 6, kyle-walk-right 6, kyle-talk 4, player-idle-down 4, player-walk-down 6, player-idle-left 4, player-idle-up 4, player-idle-right 4, player-talk 4, marta-walk-down 6, marta-walk-left 6, marta-walk-up 6, lilith-walk-left 6, lilith-walk-right 6, lilith-talk 4, ethan-talk 4 / portrait sophia-portrait-01 1, sophia-portrait-02 1, sophia-portrait-03 1, belpina-portrait-05 1, kyle-portrait-06 1, player-portrait-01 1, player-portrait-03 1, player-portrait-05 1 / sprite exp-dwarf-quench-trough 1, exp-leisure-weight-rack 1, exp-leisure-game-timer 1, exp-ancient-knight-armour-stand 1.",
-      "verifiedAssets": 523,
-      "verifiedFrames": 936
+      "detail": "예약 실행 신규 42개·160프레임(애니메이션 148, 정지 12). 누적 527/2308개·956/6379프레임. 기존 검수 완료 교체 2개·2프레임. 신규 대기 8동작·32프레임, 걷기 14동작·84프레임, 대화 8동작·32프레임, 초상화 8점·8프레임, 확장 소품 4점·4프레임을 검수했다. 엘레나 고민·슬픔의 기존 경로와 ID를 유지하여 교체하고 #6·#7 적용 기록에 연결했다. 관리자 좌향·후면·우향 걷기는 수정 필요로 기록했다. 실제 게임 UI 표시·가구 배치와 확장 전체 수량은 미검증 또는 미확정이다. 교체 ID elena-portrait-05, elena-portrait-08. 신규 ID 및 검수 프레임 animation sophia-idle-down 4, sophia-walk-down 6, sophia-idle-left 4, sophia-walk-left 6, sophia-idle-up 4, sophia-walk-up 6, sophia-idle-right 4, sophia-walk-right 6, sophia-talk 4, bram-walk-right 6, bram-talk 4, belpina-talk 4, kyle-walk-left 6, kyle-walk-right 6, kyle-talk 4, player-idle-down 4, player-walk-down 6, player-idle-left 4, player-idle-up 4, player-idle-right 4, player-talk 4, marta-walk-down 6, marta-walk-left 6, marta-walk-up 6, marta-talk 4, lilith-walk-down 6, lilith-walk-left 6, lilith-walk-right 6, lilith-talk 4, ethan-talk 4 / portrait sophia-portrait-01 1, sophia-portrait-02 1, sophia-portrait-03 1, belpina-portrait-05 1, kyle-portrait-06 1, player-portrait-01 1, player-portrait-03 1, player-portrait-05 1 / sprite exp-dwarf-quench-trough 1, exp-leisure-weight-rack 1, exp-leisure-game-timer 1, exp-ancient-knight-armour-stand 1.",
+      "verifiedAssets": 527,
+      "verifiedFrames": 956
     }
   },
-  "generatedAt": "2026-11-30T19:23:30.537199+00:00"
+  "generatedAt": "2026-11-30T19:25:50.487840+00:00"
 }

@@ -1,12 +1,18 @@
 {
   "next": [
-    "sophia-walk-up",
-    "lilith-walk-down",
-    "player-walk-right",
+    "player-walk-left",
     "player-walk-up",
-    "player-walk-left"
+    "player-walk-right",
+    "elena-reception-01",
+    "sophia-reception-01",
+    "bram-carry"
   ],
   "history": [
+    {
+      "at": "2026-11-30T19:25:07.894016+00:00",
+      "title": "이번 실행 검수·배포 마감",
+      "detail": "예약 실행 신규 42개·160프레임(애니메이션 148, 정지 12). 누적 527/2308개·956/6379프레임. 기존 검수 완료 교체 2개·2프레임. 신규 대기 8동작·32프레임, 걷기 14동작·84프레임, 대화 8동작·32프레임, 초상화 8점·8프레임, 확장 소품 4점·4프레임을 검수했다. 엘레나 고민·슬픔의 기존 경로와 ID를 유지하여 교체하고 #6·#7 적용 기록에 연결했다. 관리자 좌향·후면·우향 걷기는 수정 필요로 기록했다. 실제 게임 UI 표시·가구 배치와 확장 전체 수량은 미검증 또는 미확정이다. 교체 ID elena-portrait-05, elena-portrait-08."
+    },
     {
       "at": "2026-11-30T19:22:48.601806+00:00",
       "title": "후드 관리자 정면·소피아 우향 걷기 게시",
