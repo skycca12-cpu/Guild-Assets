@@ -5202,16 +5202,39 @@
         96
       ],
       "species": "succubus",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "belpina_clean_01.png",
+          "belpina_clean_02.png",
+          "belpina_clean_03.png",
+          "belpina_clean_04.png"
+        ],
+        "metadata": "belpina_clean_animation.json",
+        "sheet": "belpina_clean_sheet.png",
+        "gif": "belpina_clean_loop.gif",
+        "preview": "belpina_clean_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796068300704118871,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "7808adacfe66a62e3830fe8379c99ea1fe03b12030951fc01d56320f65bc10d4",
+        "visualNotes": "무릎과 골반을 굽히고 한 손을 낮춰 반대쪽으로 쓸어냅니다. 같은 소매와 손목이 이어지고 두 발의 하중, 뿔·날개·청록색 옷을 18px와 확대에서 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-11-30T19:51:40.703762+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        190,
+        180,
+        300,
+        220
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "kyle-static-down",
@@ -45397,13 +45420,13 @@
         "metadata": "asset.json"
       },
       "errors": [],
-      "updated": 1796067576233635485,
+      "updated": 1796068243792414134,
       "quality": {
         "filesGenerated": true,
         "fileCheck": "passed",
         "visualCheck": "passed",
         "signature": "1197f20231def339f39840ec3e9beb97586f25c69b6071ea8eb48e0f865aeefb",
-        "visualNotes": "귀와 시선을 아래로 내리고 한 손으로 반대편 팔을 잡습니다. 여우 꼬리, 이끼색 조끼와 샅샅이 남은 장식, 크림 소매와 손가락을 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualNotes": "귀와 시선을 아래로 내리고 한 손으로 반대편 팔을 잡습니다. 여우 꼬리, 이끼색 조끼와 가슴의 장식, 크림 소매와 손가락을 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
         "visualCheckedAt": "2026-11-30T19:39:30.503083+00:00"
       },
       "verifiedFrames": 1,
@@ -58518,16 +58541,39 @@
       "direction": "left",
       "action": "deliver",
       "species": "fox-person",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "marta_deliver_01.png",
+          "marta_deliver_02.png",
+          "marta_deliver_03.png",
+          "marta_deliver_04.png"
+        ],
+        "metadata": "marta_deliver_animation.json",
+        "sheet": "marta_deliver_sheet.png",
+        "gif": "marta_deliver_loop.gif",
+        "preview": "marta_deliver_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796068300915498240,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "17032b1169ecbb44962c0d50be4e616cba7bcd96a2d3edceeb9394f68db40458",
+        "visualNotes": "두 손을 모은 채 한 발을 들어 걸음을 시작하고 발이 닿을 때 상대 앞으로 두 손을 풉니다. 손이 아래로 돌아오고 귀와 꼬리, 이끼색 조끼가 이어집니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-11-30T19:51:40.915231+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        180,
+        200,
+        280,
+        240
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "marta-talk",
@@ -60479,16 +60525,39 @@
       "direction": "left",
       "action": "clean",
       "species": "human",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "ethan_clean_01.png",
+          "ethan_clean_02.png",
+          "ethan_clean_03.png",
+          "ethan_clean_04.png"
+        ],
+        "metadata": "ethan_clean_animation.json",
+        "sheet": "ethan_clean_sheet.png",
+        "gif": "ethan_clean_loop.gif",
+        "preview": "ethan_clean_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796068301085529986,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "5ce343b71bf64c92002dbb49cd5fec85997bb99dd41d1daea9a46070918d80f9",
+        "visualNotes": "2번에서 낮춘 같은 팔과 손이 3번에 앞치마를 가로질러 반대쪽을 향합니다. 발과 반대편 손의 지지를 유지하고 어깨 높이, 핀과 겹친 망토의 외곽을 확대·18px·연속 GIF에서 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-11-30T19:51:41.085178+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        190,
+        180,
+        300,
+        220
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "elena-run-down",
@@ -62821,14 +62890,14 @@
       "revision": 0
     },
     "공통 생활 애니메이션": {
-      "done": 109,
+      "done": 112,
       "total": 216,
-      "framesDone": 520,
+      "framesDone": 532,
       "framesTotal": 1044,
       "unscoped": 0,
-      "generated": 109,
-      "filePassed": 109,
-      "visualPassed": 109,
+      "generated": 112,
+      "filePassed": 112,
+      "visualPassed": 112,
       "failed": 0,
       "revision": 0
     },
@@ -63014,14 +63083,14 @@
     }
   },
   "totals": {
-    "done": 557,
+    "done": 560,
     "total": 2308,
-    "framesDone": 1046,
+    "framesDone": 1058,
     "framesTotal": 6379,
     "unscoped": 0,
-    "generated": 557,
-    "filePassed": 557,
-    "visualPassed": 557,
+    "generated": 560,
+    "filePassed": 560,
+    "visualPassed": 560,
     "failed": 0,
     "revision": 0
   },
@@ -63064,7 +63133,6 @@
       "belpina-wake",
       "belpina-carry",
       "belpina-deliver",
-      "belpina-clean",
       "kyle-portrait-03",
       "kyle-portrait-07",
       "kyle-portrait-08",
@@ -64728,7 +64796,6 @@
       "marta-drink",
       "marta-sleep",
       "marta-wake",
-      "marta-deliver",
       "lilith-sit",
       "lilith-seated",
       "lilith-stand",
@@ -64747,7 +64814,6 @@
       "ethan-drink",
       "ethan-sleep",
       "ethan-wake",
-      "ethan-clean",
       "sophia-run-down",
       "sophia-run-left",
       "sophia-run-up",
@@ -64782,14 +64848,19 @@
       "ethan-run-right"
     ],
     "next": [
-      "marta-deliver",
-      "ethan-clean",
-      "belpina-clean",
       "sophia-reception-02",
       "sophia-reception-04",
-      "sophia-portrait-09"
+      "bram-deliver",
+      "kyle-clean",
+      "sophia-portrait-09",
+      "sophia-sit"
     ],
     "history": [
+      {
+        "at": "2026-11-30T19:52:08.498394+00:00",
+        "title": "수동 재개 작업 검수와 게시 마감",
+        "detail": "수동 실행 신규 33개·102프레임(애니메이션 90, 정지 12). 누적 560/2308개·1058/6379프레임. 기존 검수 완료 교체 0개·0프레임. 후드 관리자 걷기 4방향을 모두 완료했고 벨피나 정리와 마르타 전달 동작을 게시했다. 실제 게임의 동작 트리거와 대화 UI는 미검증이다. 에단 정리 3번은 같은 팔을 가로로 쓰도록 다시 그려 검수를 통과했다. 신규 ID 및 검수 프레임 portrait sophia-portrait-04 1, sophia-portrait-05 1, sophia-portrait-06 1, sophia-portrait-07 1, sophia-portrait-08 1, kyle-portrait-moved 1, marta-portrait-sad 1, marta-portrait-shy 1, lilith-portrait-tired 1, lilith-portrait-moved 1, ethan-portrait-thoughtful 1, ethan-portrait-confident 1 / animation sophia-clean 4, bram-read 4, bram-carry 4, bram-clean 4, belpina-clean 4, kyle-read 4, kyle-carry 4, kyle-deliver 4, player-walk-left 6, player-walk-up 6, player-walk-right 6, sophia-reception-01 4, sophia-reception-03 4, marta-read 4, marta-carry 4, marta-deliver 4, marta-clean 4, ethan-read 4, ethan-carry 4, ethan-deliver 4, ethan-clean 4."
+      },
       {
         "at": "2026-11-30T19:48:52.101848+00:00",
         "title": "후드 관리자 4방향 걷기 검수 마감",
@@ -65301,7 +65372,7 @@
             "pending": []
           }
         },
-        "actionsPending": 22
+        "actionsPending": 21
       },
       "kyle": {
         "directions": {
@@ -66387,9 +66458,7 @@
             "pending": []
           },
           "deliver": {
-            "missing": [
-              "left"
-            ],
+            "missing": [],
             "pending": []
           },
           "talk": {
@@ -66414,7 +66483,7 @@
             "pending": []
           }
         },
-        "actionsPending": 12
+        "actionsPending": 11
       },
       "lilith": {
         "directions": {
@@ -66589,9 +66658,7 @@
             "pending": []
           },
           "clean": {
-            "missing": [
-              "left"
-            ],
+            "missing": [],
             "pending": []
           },
           "run": {
@@ -66608,7 +66675,7 @@
             "pending": []
           }
         },
-        "actionsPending": 12
+        "actionsPending": 11
       }
     },
     "expansionScope": {
@@ -66617,6 +66684,21 @@
       "registeredAssets": 24
     },
     "statusHistory": [
+      {
+        "at": "2026-11-30T19:52:38.887615+00:00",
+        "title": "벨피나 청소 및 정리 · 대기 → 완료",
+        "detail": "무릎과 골반을 굽히고 한 손을 낮춰 반대쪽으로 쓸어냅니다. 같은 소매와 손목이 이어지고 두 발의 하중, 뿔·날개·청록색 옷을 18px와 확대에서 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-11-30T19:52:38.887615+00:00",
+        "title": "마르타 물건 전달 · 대기 → 완료",
+        "detail": "두 손을 모은 채 한 발을 들어 걸음을 시작하고 발이 닿을 때 상대 앞으로 두 손을 풉니다. 손이 아래로 돌아오고 귀와 꼬리, 이끼색 조끼가 이어집니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-11-30T19:52:38.887615+00:00",
+        "title": "에단 청소 및 정리 · 대기 → 완료",
+        "detail": "2번에서 낮춘 같은 팔과 손이 3번에 앞치마를 가로질러 반대쪽을 향합니다. 발과 반대편 손의 지지를 유지하고 어깨 높이, 핀과 겹친 망토의 외곽을 확대·18px·연속 GIF에서 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
       {
         "at": "2026-11-30T19:49:20.540891+00:00",
         "title": "카일 운반 · 대기 → 완료",
@@ -66751,23 +66833,8 @@
         "at": "2026-11-30T19:40:27.273221+00:00",
         "title": "마르타 · 슬픔 · 대기 → 완료",
         "detail": "사용자 확정 피드백. #6 신규 그림체 및 허리까지 상반신 구도 유지. 대사 감정에 따라 눈/입만 교체하지 않고 자세, 고개, 어깨, 팔, 손, 시선까지 자연스럽게 변화. 훈계 예시: 양손 허리, 상체 약간 앞으로, 뾰루퉁한 표정으로 주인공에게 잔소리. 첨부 참고 자세는 대화에 있으며 이 이슈에는 이미지 미첨부.\n캐릭터별 성격에 맞는 표현: 불만 팔짱/고개 돌림, 당황 얼굴 가까이 손/시선 회피, 기쁨 손 모음, 자신감 가슴 펴기, 걱정 어깨 내림 등은 예시이며 획일적 포즈 금지. 기존 감정 ID와 대사 emotion 필드 우선 재사용, 필요한 pose/intent 매핑은 AI Studio와 호환 검토 후 추가. 대사 전환 시 해당 초상화 자연스럽게 교체, 누락 시 기본 초상화 fallback, 얼굴/체형/의상/그림체/앵커 일관성 유지. 모든 문장별 신규 이미지나 복잡한 실시간 애니메이션 필수 아님. 감정별 재사용 가능한 원화 우선, 기존 제작 중단 금지, #6과 함께 신규 생산 기준 적용 및 기존 일괄 검수. AI Studio는 실제 대화 UI에서 감정 전환/크롭/깜빡임 검수, 대사 담당은 상황에 맞는 감정 지정. 현재 구현 미검증."
-      },
-      {
-        "at": "2026-11-30T19:40:27.273221+00:00",
-        "title": "마르타 독서 · 대기 → 완료",
-        "detail": "손바닥을 가슴 앞으로 내고 머리를 아래로 기울이며 반대 손가락을 옮깁니다. 귀와 꼬리, 지지발은 이어지고 마지막에 눈길을 들어올립니다. 확대·18px·반복에서 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-11-30T19:40:27.273221+00:00",
-        "title": "에단 독서 · 대기 → 완료",
-        "detail": "시선을 고개와 함께 아래로 옮기고 한쪽 손바닥이 펴진 상태에서 반대 손끝을 바깥으로 움직입니다. 앞치마·핀과 고정 발 위치를 유지하며 손끝과 고개의 시선 이동을 확대·18px·GIF에서 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-11-30T19:38:34.681363+00:00",
-        "title": "브람 운반 · 대기 → 완료",
-        "detail": "브람의 넓은 어깨와 맨팔, 가죽 조끼를 기준 원화와 대조했습니다. 2번에서 무릎과 어깨를 낮추고 두 손을 받침 모양으로 냅니다. 3번 오른발이 하중을 받으며 왼발이 들리고 4번에 안정됩니다. 빈손 실루엣과 확대·18px·반복 GIF에서 운반 준비와 한 걸음이 읽힙니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
       }
     ]
   },
-  "generatedAt": "2026-11-30T19:49:20.540891+00:00"
+  "generatedAt": "2026-11-30T19:52:38.887615+00:00"
 }

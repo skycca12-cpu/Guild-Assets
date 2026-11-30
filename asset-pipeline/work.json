@@ -1,12 +1,16 @@
 {
   "next": [
-    "marta-deliver",
-    "ethan-clean",
-    "belpina-clean",
     "sophia-reception-02",
-    "sophia-reception-04"
+    "sophia-reception-04",
+    "bram-deliver",
+    "kyle-clean"
   ],
   "history": [
+    {
+      "at": "2026-11-30T19:52:08.498394+00:00",
+      "title": "수동 재개 작업 검수와 게시 마감",
+      "detail": "수동 실행 신규 33개·102프레임(애니메이션 90, 정지 12). 누적 560/2308개·1058/6379프레임. 기존 검수 완료 교체 0개·0프레임. 후드 관리자 걷기 4방향을 모두 완료했고 벨피나 정리와 마르타 전달 동작을 게시했다. 실제 게임의 동작 트리거와 대화 UI는 미검증이다. 에단 정리 3번은 같은 팔을 가로로 쓰도록 다시 그려 검수를 통과했다. 신규 ID 및 검수 프레임 portrait sophia-portrait-04 1, sophia-portrait-05 1, sophia-portrait-06 1, sophia-portrait-07 1, sophia-portrait-08 1, kyle-portrait-moved 1, marta-portrait-sad 1, marta-portrait-shy 1, lilith-portrait-tired 1, lilith-portrait-moved 1, ethan-portrait-thoughtful 1, ethan-portrait-confident 1 / animation sophia-clean 4, bram-read 4, bram-carry 4, bram-clean 4, belpina-clean 4, kyle-read 4, kyle-carry 4, kyle-deliver 4, player-walk-left 6, player-walk-up 6, player-walk-right 6, sophia-reception-01 4, sophia-reception-03 4, marta-read 4, marta-carry 4, marta-deliver 4, marta-clean 4, ethan-read 4, ethan-carry 4, ethan-deliver 4, ethan-clean 4."
+    },
     {
       "at": "2026-11-30T19:48:52.101848+00:00",
       "title": "후드 관리자 4방향 걷기 검수 마감",

@@ -1,0 +1,25 @@
+{
+  "pngs": [
+    "marta_deliver_01.png",
+    "marta_deliver_02.png",
+    "marta_deliver_03.png",
+    "marta_deliver_04.png"
+  ],
+  "durationsMs": [
+    180,
+    200,
+    280,
+    240
+  ],
+  "footAnchor": {
+    "x": 48,
+    "y": 92
+  },
+  "sheet": "marta_deliver_sheet.png",
+  "gif": "marta_deliver_loop.gif",
+  "gifLayout": "elena-review",
+  "preview": "marta_deliver_preview.png",
+  "sourceMetadata": "marta_deliver_animation.json",
+  "loop": false,
+  "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
+}
