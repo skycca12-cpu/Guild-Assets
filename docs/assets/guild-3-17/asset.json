@@ -28,8 +28,20 @@
     },
     "visibility": {
       "pivot": "bottom-center",
-      "separateOcclusionAsset": false
+      "separateOcclusionAsset": true,
+      "drawOrder": [
+        "back",
+        "actor",
+        "cover",
+        "front"
+      ],
+      "layers": {
+        "back": "guild-3-17-layer-back.png",
+        "cover": "guild-3-17-layer-cover.png",
+        "front": "guild-3-17-layer-front.png"
+      }
     },
     "integration": "draft; stage III uses the stage II placement grid; verify collision and approach in game"
-  }
+  },
+  "notes": "원본 좌표를 공유하는 가림용 PNG입니다. 캐릭터 위치와 충돌은 게임에서 미검증입니다."
 }

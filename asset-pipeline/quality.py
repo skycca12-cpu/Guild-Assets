@@ -20,6 +20,21 @@ def stamp(paths):
     return digest.hexdigest()
 
 
+def compare_layers(original, layers):
+    composite = Image.new("RGBA", original.size)
+    coverage = Image.new("L", original.size)
+    for layer in layers:
+        if layer.size != original.size:
+            raise ValueError("가림 레이어 규격 불일치")
+        alpha = layer.getchannel("A").point([0]+[255]*255)
+        if ImageChops.multiply(coverage, alpha).getbbox():
+            raise ValueError("가림 레이어에 중복 픽셀 있음")
+        coverage = ImageChops.lighter(coverage, alpha)
+        composite.alpha_composite(layer)
+    if composite.tobytes() != original.tobytes():
+        raise ValueError("가림 레이어 합성이 원본과 불일치")
+
+
 def shape_problems(image, anchor=None, isolated_allowed=False, check_ground=False, borders_allowed=False):
     width, height = image.size
     alpha = image.getchannel('A')

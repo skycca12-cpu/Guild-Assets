@@ -33878,20 +33878,24 @@
         "pngs": [
           "guild-1-03.png"
         ],
-        "metadata": "asset.json"
+        "metadata": "asset.json",
+        "layers": {
+          "back": "guild-1-03-layer-back.png",
+          "front": "guild-1-03-layer-front.png"
+        }
       },
       "errors": [],
-      "updated": 1795990201003972595,
+      "updated": 1796014981241255195,
       "quality": {
         "filesGenerated": true,
         "fileCheck": "passed",
         "visualCheck": "passed",
-        "signature": "854fa228b232d38f7a6de66e44ea273fce37c1c8930d5347458168411a3964d9",
-        "visualNotes": "48px에서 길드 문장, 상판·벨·장부와 앞쪽 판자 레이어의 윤곽이 분리됩니다.",
-        "visualCheckedAt": "2026-11-29T22:10:01.003650+00:00"
+        "signature": "5d7bb8241e61793a2b6218b17457fe17d2b20e53e0976b8374e9bebe99fd59a3",
+        "visualNotes": "접수대 후면의 장부·상판과 앞면 목재 판을 개별 PNG로 검수했습니다. 인물 삽입 합성에서 앞판이 하체를 가리고 전체 시설 픽셀은 원본으로 합쳐집니다.",
+        "visualCheckedAt": "2026-11-30T05:03:01.241051+00:00"
       },
       "verifiedFrames": 1,
-      "notes": "48px 투명 에셋. 배치·충돌·가림은 게임 연동에서 별도 검증합니다."
+      "notes": "원본 좌표를 공유하는 가림용 PNG입니다. 캐릭터 위치와 충돌은 게임에서 미검증입니다."
     },
     {
       "id": "guild-1-04",
@@ -34326,20 +34330,25 @@
         "pngs": [
           "guild-1-17.png"
         ],
-        "metadata": "asset.json"
+        "metadata": "asset.json",
+        "layers": {
+          "back": "guild-1-17-layer-back.png",
+          "cover": "guild-1-17-layer-cover.png",
+          "front": "guild-1-17-layer-front.png"
+        }
       },
       "errors": [],
-      "updated": 1795990201004717616,
+      "updated": 1796014981538267747,
       "quality": {
         "filesGenerated": true,
         "fileCheck": "passed",
         "visualCheck": "passed",
-        "signature": "39684102facd33ae16b704b7b9dbf85c0038155db36fee2827c483dec983a0e2",
-        "visualNotes": "48px에서 좁은 침대의 머리 프레임, 베개와 접힌 세이지 담요가 보입니다.",
-        "visualCheckedAt": "2026-11-29T22:10:01.004650+00:00"
+        "signature": "3aab799f80dd46607cb6bfb4d095ea3cf1c54e26c4c6807677fb654a1f82201a",
+        "visualNotes": "베개·매트리스 뒤쪽과 녹색 이불, 발치 프레임을 분리했습니다. 수면 자세를 삽입해 이불이 인물 위에 합성되는 순서를 검수했습니다.",
+        "visualCheckedAt": "2026-11-30T05:03:01.538062+00:00"
       },
       "verifiedFrames": 1,
-      "notes": "48px 투명 에셋. 배치·충돌·가림은 게임 연동에서 별도 검증합니다."
+      "notes": "원본 좌표를 공유하는 가림용 PNG입니다. 캐릭터 위치와 충돌은 게임에서 미검증입니다."
     },
     {
       "id": "guild-1-18",
@@ -34774,20 +34783,24 @@
         "pngs": [
           "guild-2-03.png"
         ],
-        "metadata": "asset.json"
+        "metadata": "asset.json",
+        "layers": {
+          "back": "guild-2-03-layer-back.png",
+          "front": "guild-2-03-layer-front.png"
+        }
       },
       "errors": [],
-      "updated": 1795990847344852876,
+      "updated": 1796014981318821467,
       "quality": {
         "filesGenerated": true,
         "fileCheck": "passed",
         "visualCheck": "passed",
-        "signature": "ba89a19fcad8b790fd69a03376601dbfafa393db5487a836206545dc524d15b0",
-        "visualNotes": "중앙 길드 휘장과 문서·깃펜의 위치가 낮은 접수대 상판에서 읽힙니다. 투명 배경에서 확대와 원본 크기를 비교했습니다.",
-        "visualCheckedAt": "2026-11-29T22:20:47.344630+00:00"
+        "signature": "69e95d1cc82dbe2f9cde6ab37ac67899abd5c6d9cc8e4b386b283c3f3062fd0c",
+        "visualNotes": "접수대 뒤쪽의 두 장부·깃펜과 앞쪽 가림판 경계를 확인했습니다. 인물을 사이에 놓았을 때 앞쪽 판이 하체를 가립니다.",
+        "visualCheckedAt": "2026-11-30T05:03:01.318617+00:00"
       },
       "verifiedFrames": 1,
-      "notes": "48px 투명 에셋. 배치·충돌·가림은 게임 연동에서 별도 검증합니다."
+      "notes": "원본 좌표를 공유하는 가림용 PNG입니다. 캐릭터 위치와 충돌은 게임에서 미검증입니다."
     },
     {
       "id": "guild-2-04",
@@ -35222,20 +35235,25 @@
         "pngs": [
           "guild-2-17.png"
         ],
-        "metadata": "asset.json"
+        "metadata": "asset.json",
+        "layers": {
+          "back": "guild-2-17-layer-back.png",
+          "cover": "guild-2-17-layer-cover.png",
+          "front": "guild-2-17-layer-front.png"
+        }
       },
       "errors": [],
-      "updated": 1795990847355470516,
+      "updated": 1796014981613951527,
       "quality": {
         "filesGenerated": true,
         "fileCheck": "passed",
         "visualCheck": "passed",
-        "signature": "780f2ab91c3b39786faf1547f08a509e88a5cc12965d3a8be80be8c068847e40",
-        "visualNotes": "녹색 이불과 흰 베개를 중심으로 높은 목재 틀이 숙소 침대를 드러냅니다. 투명 배경에서 확대와 원본 크기를 비교했습니다.",
-        "visualCheckedAt": "2026-11-29T22:20:47.355344+00:00"
+        "signature": "b105526e227df478fb6b8d6d36ea6d62918fce1d2749b4c857b2c48ac48d4dfc",
+        "visualNotes": "침대의 베개·뒤 프레임, 체크무늬 이불 및 발치 앞판을 분리했습니다. 합성 미리보기에서 이불과 앞판이 수면 스프라이트 위에 놓입니다.",
+        "visualCheckedAt": "2026-11-30T05:03:01.613724+00:00"
       },
       "verifiedFrames": 1,
-      "notes": "48px 투명 에셋. 배치·충돌·가림은 게임 연동에서 별도 검증합니다."
+      "notes": "원본 좌표를 공유하는 가림용 PNG입니다. 캐릭터 위치와 충돌은 게임에서 미검증입니다."
     },
     {
       "id": "guild-2-18",
@@ -35668,19 +35686,24 @@
         "pngs": [
           "guild-3-03.png"
         ],
-        "metadata": "asset.json"
+        "metadata": "asset.json",
+        "layers": {
+          "back": "guild-3-03-layer-back.png",
+          "front": "guild-3-03-layer-front.png"
+        }
       },
       "errors": [],
-      "updated": 1795993692097834040,
+      "updated": 1796014981392712537,
       "quality": {
         "filesGenerated": true,
         "fileCheck": "passed",
         "visualCheck": "passed",
-        "signature": "cfc239126f446fc066e176bedd487410e16ae0ca2a6077a74033e672671de987",
-        "visualNotes": "청색 길드 휘장과 상판 위 깃펜 및 장부로 의뢰 접수 위치가 읽힙니다. 원본 해상도·확대·투명 배경에서 확인했습니다.",
-        "visualCheckedAt": "2026-11-29T23:08:12.097739+00:00"
+        "signature": "7c980cf39cb783ebda688c57ca6b5e45d35153a8949852830d53446f1f315c74",
+        "visualNotes": "상판 비품과 청색 문양이 있는 앞판을 분리했습니다. 합성 예시에서 앞판이 인물보다 위에 놓이는지 검수했습니다.",
+        "visualCheckedAt": "2026-11-30T05:03:01.392501+00:00"
       },
-      "verifiedFrames": 1
+      "verifiedFrames": 1,
+      "notes": "원본 좌표를 공유하는 가림용 PNG입니다. 캐릭터 위치와 충돌은 게임에서 미검증입니다."
     },
     {
       "id": "guild-3-04",
@@ -36102,19 +36125,25 @@
         "pngs": [
           "guild-3-17.png"
         ],
-        "metadata": "asset.json"
+        "metadata": "asset.json",
+        "layers": {
+          "back": "guild-3-17-layer-back.png",
+          "cover": "guild-3-17-layer-cover.png",
+          "front": "guild-3-17-layer-front.png"
+        }
       },
       "errors": [],
-      "updated": 1795993820299338542,
+      "updated": 1796014981687797941,
       "quality": {
         "filesGenerated": true,
         "fileCheck": "passed",
         "visualCheck": "passed",
-        "signature": "e4a4abbf952708397ba344172addb73cfaecfd21480ca79a8d341c3188136ea1",
-        "visualNotes": "붉은 목재 기둥, 청색 이불과 흰 베개의 겹침을 확인했습니다. 원본 해상도·확대·투명 배경에서 확인했습니다.",
-        "visualCheckedAt": "2026-11-29T23:10:20.299193+00:00"
+        "signature": "e64ab2ca7b4170177c3db538c1fe1dc4087668d77c2a263e8dd14a203bd7fbaa",
+        "visualNotes": "청색 문장 이불, 높은 머리판, 황동 장식 발치 프레임을 원본 좌표에서 분리했습니다. 이불을 수면 포즈 위에 올려 레이어 순서를 검수했습니다.",
+        "visualCheckedAt": "2026-11-30T05:03:01.687599+00:00"
       },
-      "verifiedFrames": 1
+      "verifiedFrames": 1,
+      "notes": "원본 좌표를 공유하는 가림용 PNG입니다. 캐릭터 위치와 충돌은 게임에서 미검증입니다."
     },
     {
       "id": "guild-3-18",
@@ -36752,20 +36781,24 @@
         "pngs": [
           "monster-guild-01.png"
         ],
-        "metadata": "asset.json"
+        "metadata": "asset.json",
+        "layers": {
+          "back": "monster-guild-01-layer-back.png",
+          "front": "monster-guild-01-layer-front.png"
+        }
       },
       "errors": [],
-      "updated": 1795990587724189769,
+      "updated": 1796014981465438787,
       "quality": {
         "filesGenerated": true,
         "fileCheck": "passed",
         "visualCheck": "passed",
-        "signature": "9d4289cc14a6b5ad219ba57925b482904444e098e23ec9231835233aaaea2046",
-        "visualNotes": "출근 접수대의 휘장, 장부와 우측 종이 대리석 테두리 안쪽에 잡힙니다. 투명 배경에서 확대와 원본 크기를 비교했습니다.",
-        "visualCheckedAt": "2026-11-29T22:16:27.724070+00:00"
+        "signature": "989345a5f45b4a5e9536eee2c95c1d17ff6fdf6685a3adb7ef8ef861249a8985",
+        "visualNotes": "타원형 상판과 장부·종을 뒤쪽에 두고 어두운 목재 앞판을 별도 PNG로 확인했습니다. 인물 위에 앞판이 겹치는 테스트를 통과했습니다.",
+        "visualCheckedAt": "2026-11-30T05:03:01.465243+00:00"
       },
       "verifiedFrames": 1,
-      "notes": "48px 투명 에셋. 배치·충돌·가림은 게임 연동에서 별도 검증합니다."
+      "notes": "원본 좌표를 공유하는 가림용 PNG입니다. 캐릭터 위치와 충돌은 게임에서 미검증입니다."
     },
     {
       "id": "monster-guild-02",
@@ -43966,6 +43999,11 @@
     "next": [],
     "history": [
       {
+        "at": "2026-11-30T05:04:04.674209+00:00",
+        "title": "접수대와 침대 가림 레이어 제작·검수",
+        "detail": "신규 목록 에셋 0개·0프레임, 기존 스프라이트 교체 0프레임. 승인 시설 7개에 원본과 동일한 좌표의 가림 PNG 17장을 추가했습니다. 접수대 guild-1-03, guild-2-03, guild-3-03, monster-guild-01은 뒤쪽→인물→앞쪽, 숙소 침대 guild-1-17, guild-2-17, guild-3-17은 뒤쪽→인물→이불→앞쪽 순서입니다. 빈 픽셀·중복·규격 불일치 검사, 원본과의 픽셀 합성 대조, 시각적 합성 예시, 현황판 이미지 로딩을 검증했습니다. 실제 게임 위치·충돌은 미검증입니다. 승인 캐릭터·초상화 원화, 직업·종족별 동작 적용 및 기타 게임 데이터가 필요한 신규 항목은 대기 중입니다. Issue #1은 같은 버전의 검수 기록과 일치합니다."
+      },
+      {
         "at": "2026-11-30T04:06:37.675853+00:00",
         "title": "소 먹기 팔레트 수정 및 반복 재검수",
         "detail": "신규 에셋 0개·0프레임. 기존 교체 1개·4프레임 (animal-1491-4 소 먹기). 같은 성체의 걷기·수면·착유보다 밝고 주황색이 강했던 소 먹기의 색을 조정했습니다. 반점·굽 위치, 네 자세, PNG/GIF 실루엣과 재생 시간은 유지했고, 확대·18px·GIF 반복을 대조했습니다. 돼지 먹기·수면과 소의 다른 동작도 확인했습니다. Issue #1의 기존 4개 서명은 현재 버전과 일치하고 새 피드백이 없습니다. 바로 제작할 수 있는 새 항목은 없습니다. 다음은 승인 원화·초상화, 게임 데이터, 직업·종족별 적용 범위, 비서 목록 또는 작물 규격이 확보된 항목입니다. 실제 게임 연동은 미검증입니다."
@@ -45402,12 +45440,12 @@
       }
     ],
     "schedulerRun": {
-      "at": "2026-11-30T04:06:39.334824+00:00",
+      "at": "2026-11-30T05:04:06.383140+00:00",
       "status": "produced",
-      "detail": "신규 에셋 0개·0프레임. 기존 교체 1개·4프레임 (animal-1491-4 소 먹기). 같은 성체의 걷기·수면·착유보다 밝고 주황색이 강했던 소 먹기의 색을 조정했습니다. 반점·굽 위치, 네 자세, PNG/GIF 실루엣과 재생 시간은 유지했고, 확대·18px·GIF 반복을 대조했습니다. 돼지 먹기·수면과 소의 다른 동작도 확인했습니다. Issue #1의 기존 4개 서명은 현재 버전과 일치하고 새 피드백이 없습니다. 바로 제작할 수 있는 새 항목은 없습니다. 다음은 승인 원화·초상화, 게임 데이터, 직업·종족별 적용 범위, 비서 목록 또는 작물 규격이 확보된 항목입니다. 실제 게임 연동은 미검증입니다.",
+      "detail": "신규 목록 에셋 0개·0프레임, 기존 스프라이트 교체 0프레임. 승인 시설 7개에 원본과 동일한 좌표의 가림 PNG 17장을 추가했습니다. 접수대 guild-1-03, guild-2-03, guild-3-03, monster-guild-01은 뒤쪽→인물→앞쪽, 숙소 침대 guild-1-17, guild-2-17, guild-3-17은 뒤쪽→인물→이불→앞쪽 순서입니다. 빈 픽셀·중복·규격 불일치 검사, 원본과의 픽셀 합성 대조, 시각적 합성 예시, 현황판 이미지 로딩을 검증했습니다. 실제 게임 위치·충돌은 미검증입니다. 승인 캐릭터·초상화 원화, 직업·종족별 동작 적용 및 기타 게임 데이터가 필요한 신규 항목은 대기 중입니다. Issue #1은 같은 버전의 검수 기록과 일치합니다.",
       "verifiedAssets": 306,
       "verifiedFrames": 429
     }
   },
-  "generatedAt": "2026-11-30T04:06:43.112315+00:00"
+  "generatedAt": "2026-11-30T05:04:10.298580+00:00"
 }

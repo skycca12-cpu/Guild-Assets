@@ -146,6 +146,19 @@ function detail(item,items){
     if(!item.files[prop])continue;
     box.append(figure(label,img(asset(item,item.files[prop]),label,width)));
   }
+  if(item.files.layers){
+    const labels={back:'뒤쪽',cover:'이불',front:'앞쪽'};
+    const layers=el('div');layers.className='samples';
+    for(const role of ['back','cover','front']){
+      const file=item.files.layers[role];
+      if(!file)continue;
+      const label=labels[role], link=el('a');
+      link.href=asset(item,file);
+      link.append(img(link.href,label,(item.size?.[0]||48)*2));
+      layers.append(figure(label,link));
+    }
+    box.append(el('h2','가림 레이어'),layers);
+  }
   const related=items.filter(row=>row.status==='complete'&&row.files.pngs?.length&&row.id!==item.id&&(
     item.character&&row.character===item.character&&(row.action==='static'||row.kind==='portrait')||
     item.interaction&&row.id==='elena-static-down'

@@ -12,7 +12,7 @@ from urllib.parse import unquote, urlsplit
 from zipfile import ZipFile,ZIP_DEFLATED
 from PIL import Image
 from animation_review import RULESET, validate_motion
-from quality import visible_image,stamp,shape_problems,compare_sheet,compare_gif
+from quality import visible_image,stamp,shape_problems,compare_sheet,compare_gif,compare_layers
 
 BASE=Path(__file__).resolve().parent
 DATA=BASE/'production'
@@ -56,6 +56,24 @@ def image_check(path,modified,transparent=True):
 
 def inspect_image(path):
     return image_check(path,path.stat().st_mtime_ns)
+
+def load_occlusion(folder, visibility, base):
+    names = visibility.get('layers')
+    order = visibility.get('drawOrder')
+    if not isinstance(names, dict) or set(names) not in ({'back','front'}, {'back','cover','front'}):
+        raise ValueError('가림 레이어 역할 불일치')
+    expected = ['back','actor',*(['cover'] if 'cover' in names else []),'front']
+    if order != expected:
+        raise ValueError('가림 레이어 순서 불일치')
+    paths = [getfile(folder,names[role]) for role in expected if role != 'actor']
+    if len(set(paths)) != len(paths):
+        raise ValueError('가림 레이어 파일명 중복')
+    for path in paths:
+        if path.suffix.lower() != '.png' or inspect_image(path) != (base.size,1):
+            raise ValueError(f'{path.name} 가림 레이어 PNG 규격 불일치')
+    compare_layers(base,[visible_image(path) for path in paths])
+    return names,paths
+
 
 def report(row):
     key=row['id']
@@ -107,6 +125,12 @@ def report(row):
                     errors.append(f'{index+1}번 {error}')
             if len(names)!=required: errors.append(f'프레임 {len(names)}/{required}')
             if len(set(names))!=len(names): errors.append('중복 프레임 경로')
+            visibility=(interaction or {}).get('visibility',{})
+            if visibility.get('separateOcclusionAsset'):
+                if row['kind']!='sprite' or len(frames)!=1:
+                    raise ValueError('가림 레이어 원본 단일 PNG 필요')
+                files['layers'],occlusion_paths=load_occlusion(folder,visibility,frames[0])
+                paths.extend(occlusion_paths)
             timing=meta.get('durationsMs',[])
             valid_timing=isinstance(timing,list) and len(timing)==required and all(type(n) is int and n>0 for n in timing)
             if row['kind']=='animation':
