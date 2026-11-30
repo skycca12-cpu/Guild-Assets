@@ -1,12 +1,17 @@
 {
   "next": [
-    "lilith-walk-down",
-    "player-walk-down",
-    "player-walk-right",
     "sophia-walk-up",
-    "sophia-walk-right"
+    "lilith-walk-down",
+    "player-walk-right",
+    "player-walk-up",
+    "player-walk-left"
   ],
   "history": [
+    {
+      "at": "2026-11-30T19:22:48.601806+00:00",
+      "title": "후드 관리자 정면·소피아 우향 걷기 게시",
+      "detail": "예약 실행 신규 38개·140프레임(애니메이션 128, 정지 12). 누적 523/2308개·936/6379프레임. 기존 검수 완료 교체 2개·2프레임. 관리자 정면 6번에서 발 교대를 수정하고 망토의 채도를 다시 맞췄다. 소피아 우향 새 6개 포즈에서 팔과 양발 지지 교대를 확인했다. 소피아 후면의 5번과 리리스 정면의 1번은 재검수한다. 교체 ID elena-portrait-05, elena-portrait-08."
+    },
     {
       "at": "2026-11-30T19:20:50.325350+00:00",
       "title": "소피아 정면·좌향 걷기 재작화 게시",
