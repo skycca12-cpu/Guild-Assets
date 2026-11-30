@@ -31923,5 +31923,51 @@
     "direction": "down",
     "interaction": false,
     "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증"
+  },
+  {
+    "frames": 4,
+    "kind": "animation",
+    "id": "exp-lilith-idle-chin-rest",
+    "category": "역할별 전용 애니메이션",
+    "title": "리리스 · 고유 대기 턱 괴기",
+    "size": [
+      96,
+      96
+    ],
+    "character": "lilith",
+    "action": "chin-rest",
+    "direction": "down",
+    "interaction": false,
+    "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증"
+  },
+  {
+    "frames": 4,
+    "kind": "animation",
+    "id": "exp-belpina-idle-wave",
+    "category": "역할별 전용 애니메이션",
+    "title": "벨피나 · 고유 대기 손짓",
+    "size": [
+      96,
+      96
+    ],
+    "character": "belpina",
+    "action": "wave",
+    "direction": "down",
+    "interaction": false,
+    "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증"
+  },
+  {
+    "frames": 1,
+    "kind": "illustration",
+    "id": "exp-event-dwarf-lich-craft",
+    "category": "특별 이벤트 그래픽",
+    "title": "확장 일러스트 · 드워프와 리치의 공동 제작",
+    "size": [
+      768,
+      432
+    ],
+    "designAssumption": "임시 장면 디자인. 밝은 회색 수염의 드워프 금속공과 녹청색 후드의 해골형 리치를 역할로 표현. 정식 게임 캐릭터 ID는 미확정.",
+    "interaction": false,
+    "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증"
   }
 ]

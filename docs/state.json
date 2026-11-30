@@ -43912,16 +43912,25 @@
       "character": "lilith",
       "expression": "surprise",
       "species": "demon",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "lilith-portrait-surprise.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796030291809569341,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "ecc252fc116717ad91471e2f2c01b4d5b747b7156b63a45f2c3d966f0ada7ddb",
+        "visualNotes": "눈과 입이 열리고 어깨가 뒤로 물러서면서 날개가 안쪽으로 접힙니다. 홍채 색·검은 각진 뿔·자주 천 조끼와 같은 얼굴 크기를 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-11-30T09:18:11.809215+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "512×512 대화·비서 공용. 실제 게임 UI 연동은 미검증입니다."
     },
     {
       "id": "lilith-portrait-flustered",
@@ -59316,16 +59325,25 @@
       ],
       "interaction": false,
       "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "exp-greenhouse.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796030291035214553,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "df057d1f06b79e1efffaaf7387ef08811b057db4c51d8a436916c66898c3da19",
+        "visualNotes": "96px에서 목재 틀과 유리판 지붕, 문, 낮은 석재 하부가 명확한 온실이며 확대와 소형 미리보기에서도 외곽이 읽힙니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-11-30T09:18:11.035000+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "확장 그래픽 개별 규격. 실제 게임의 장착·맵 배치와 연결은 미검증입니다."
     },
     {
       "frames": 1,
@@ -59339,16 +59357,25 @@
       ],
       "interaction": false,
       "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "exp-livestock-heater.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796030291119711238,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "abb615562eab41308792e7ff93c47c3742769cedc78d0cffd42c70b43af7378d",
+        "visualNotes": "48px에서 굴뚝 아래 오렌지 화실, 철제 몸통과 돌받침을 확인했습니다. 축사용 난로 실루엣이 읽히고 글자가 없습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-11-30T09:18:11.119341+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "확장 그래픽 개별 규격. 실제 게임의 장착·맵 배치와 연결은 미검증입니다."
     },
     {
       "frames": 1,
@@ -59362,16 +59389,25 @@
       ],
       "interaction": false,
       "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "exp-chess-set.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796030291475791906,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "c13bc7004059bcbe37da209f7a34e46390a9d30b2e4ff68fcf70e431167cfb6b",
+        "visualNotes": "48px에서 밝고 어두운 격자와 체스 말, 입체 목재 가장자리가 구분됩니다. 게임 전술이나 초기 배치의 규칙 연동은 미검증입니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-11-30T09:18:11.475504+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "확장 그래픽 개별 규격. 실제 게임의 장착·맵 배치와 연결은 미검증입니다."
     },
     {
       "frames": 1,
@@ -59385,16 +59421,25 @@
       ],
       "interaction": false,
       "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "exp-enchantment-bench.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796030291215904492,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "4558e39e3d76cd41871f74302f2cdb9f1682b9c183625db164c7ea5b54b9db2e",
+        "visualNotes": "64px에서 받침대, 황동에 고정된 청록색 결정, 두루마리와 나무 작업대가 구분됩니다. 맵 충돌과 도구 실제 연결은 미검증입니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-11-30T09:18:11.215545+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "확장 그래픽 개별 규격. 실제 게임의 장착·맵 배치와 연결은 미검증입니다."
     },
     {
       "frames": 1,
@@ -59408,16 +59453,25 @@
       ],
       "interaction": false,
       "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "exp-village-oak.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796030291303336094,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "4473b2d8680eaf6ac0ed991067ee2434748f9354faf07a7e9d75bc56c9aad990",
+        "visualNotes": "64px에서 성목의 나뭇가지·여러 층 잎 덩어리와 뿌리의 외곽을 확인했습니다. 잎과 흙빛 줄기가 다른 크기에서도 구분됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-11-30T09:18:11.303090+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "확장 그래픽 개별 규격. 실제 게임의 장착·맵 배치와 연결은 미검증입니다."
     },
     {
       "frames": 1,
@@ -59500,16 +59554,25 @@
       ],
       "interaction": false,
       "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "exp-event-memory-icon.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796030291387718115,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "cf743a1cbf0f047be5fd4a58276b97a965668bfec6bf8bddb2bb6e6b1750a45b",
+        "visualNotes": "24px에서 핀과 작은 그림의 외곽이 있는 접힌 추억 종이가 구분됩니다. 글자 없이 양옆이 투명합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-11-30T09:18:11.387465+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "확장 그래픽 개별 규격. 실제 게임의 장착·맵 배치와 연결은 미검증입니다."
     },
     {
       "frames": 4,
@@ -59526,16 +59589,39 @@
       "direction": "down",
       "interaction": false,
       "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "kyle_adjust-glasses_01.png",
+          "kyle_adjust-glasses_02.png",
+          "kyle_adjust-glasses_03.png",
+          "kyle_adjust-glasses_04.png"
+        ],
+        "metadata": "kyle_adjust-glasses_animation.json",
+        "sheet": "kyle_adjust-glasses_sheet.png",
+        "gif": "kyle_adjust-glasses_loop.gif",
+        "preview": "kyle_adjust-glasses_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796030290920279117,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "54b747a3833adcdf1e6dce03a534145be935dd762ac4d22397c22643cb8f25a8",
+        "visualNotes": "가슴 높이에서 팔꿈치와 손목이 올라가 3번에 원형 안경의 관자놀이 쪽 테에 손끝이 닿습니다. 머리색과 깃·안경이 맞고 발을 바닥에 둔 채 4번에 손을 내립니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-11-30T09:18:10.919924+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        220,
+        140,
+        330,
+        190
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "frames": 4,
@@ -59578,16 +59664,39 @@
       "direction": "down",
       "interaction": false,
       "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "bram_flex-pose_01.png",
+          "bram_flex-pose_02.png",
+          "bram_flex-pose_03.png",
+          "bram_flex-pose_04.png"
+        ],
+        "metadata": "bram_flex-pose_animation.json",
+        "sheet": "bram_flex-pose_sheet.png",
+        "gif": "bram_flex-pose_loop.gif",
+        "preview": "bram_flex-pose_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796030290694973797,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "fecfd030c1e7e620beddb8c6bccb4c37538007c139b91d7c053ad49724db05d0",
+        "visualNotes": "준비 때 손을 펼쳤다가 자연스러운 팔꿈치 연결을 따라 위팔을 굽히고 3번에 이두와 주먹을 보여 줍니다. 어깨·긴 전완·스카프와 정렬된 부츠로 브람 체형을 유지하고 4번에 힘을 풉니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-11-30T09:18:10.694556+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        220,
+        140,
+        330,
+        190
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "frames": 4,
@@ -59637,6 +59746,82 @@
         190
       ],
       "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
+    },
+    {
+      "frames": 4,
+      "kind": "animation",
+      "id": "exp-lilith-idle-chin-rest",
+      "category": "역할별 전용 애니메이션",
+      "title": "리리스 · 고유 대기 턱 괴기",
+      "size": [
+        96,
+        96
+      ],
+      "character": "lilith",
+      "action": "chin-rest",
+      "direction": "down",
+      "interaction": false,
+      "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증",
+      "status": "waiting",
+      "files": {},
+      "errors": [],
+      "updated": 0,
+      "quality": {
+        "filesGenerated": false,
+        "fileCheck": "waiting",
+        "visualCheck": "waiting"
+      },
+      "verifiedFrames": 0
+    },
+    {
+      "frames": 4,
+      "kind": "animation",
+      "id": "exp-belpina-idle-wave",
+      "category": "역할별 전용 애니메이션",
+      "title": "벨피나 · 고유 대기 손짓",
+      "size": [
+        96,
+        96
+      ],
+      "character": "belpina",
+      "action": "wave",
+      "direction": "down",
+      "interaction": false,
+      "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증",
+      "status": "waiting",
+      "files": {},
+      "errors": [],
+      "updated": 0,
+      "quality": {
+        "filesGenerated": false,
+        "fileCheck": "waiting",
+        "visualCheck": "waiting"
+      },
+      "verifiedFrames": 0
+    },
+    {
+      "frames": 1,
+      "kind": "illustration",
+      "id": "exp-event-dwarf-lich-craft",
+      "category": "특별 이벤트 그래픽",
+      "title": "확장 일러스트 · 드워프와 리치의 공동 제작",
+      "size": [
+        768,
+        432
+      ],
+      "designAssumption": "임시 장면 디자인. 밝은 회색 수염의 드워프 금속공과 녹청색 후드의 해골형 리치를 역할로 표현. 정식 게임 캐릭터 ID는 미확정.",
+      "interaction": false,
+      "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증",
+      "status": "waiting",
+      "files": {},
+      "errors": [],
+      "updated": 0,
+      "quality": {
+        "filesGenerated": false,
+        "fileCheck": "waiting",
+        "visualCheck": "waiting"
+      },
+      "verifiedFrames": 0
     }
   ],
   "categories": {
@@ -59665,26 +59850,26 @@
       "revision": 0
     },
     "초상화": {
-      "done": 45,
+      "done": 46,
       "total": 720,
-      "framesDone": 45,
+      "framesDone": 46,
       "framesTotal": 720,
       "unscoped": 0,
-      "generated": 45,
-      "filePassed": 45,
-      "visualPassed": 45,
+      "generated": 46,
+      "filePassed": 46,
+      "visualPassed": 46,
       "failed": 0,
       "revision": 0
     },
     "역할별 전용 애니메이션": {
-      "done": 8,
-      "total": 50,
-      "framesDone": 32,
-      "framesTotal": 200,
+      "done": 10,
+      "total": 52,
+      "framesDone": 40,
+      "framesTotal": 208,
       "unscoped": 0,
-      "generated": 8,
-      "filePassed": 8,
-      "visualPassed": 8,
+      "generated": 10,
+      "filePassed": 10,
+      "visualPassed": 10,
       "failed": 0,
       "revision": 0
     },
@@ -59725,26 +59910,26 @@
       "revision": 0
     },
     "몬스터 길드 시설": {
-      "done": 20,
+      "done": 21,
       "total": 21,
-      "framesDone": 20,
+      "framesDone": 21,
       "framesTotal": 21,
       "unscoped": 0,
-      "generated": 20,
-      "filePassed": 20,
-      "visualPassed": 20,
+      "generated": 21,
+      "filePassed": 21,
+      "visualPassed": 21,
       "failed": 0,
       "revision": 0
     },
     "농장 및 목장": {
-      "done": 34,
+      "done": 36,
       "total": 36,
-      "framesDone": 34,
+      "framesDone": 36,
       "framesTotal": 36,
       "unscoped": 0,
-      "generated": 34,
-      "filePassed": 34,
-      "visualPassed": 34,
+      "generated": 36,
+      "filePassed": 36,
+      "visualPassed": 36,
       "failed": 0,
       "revision": 0
     },
@@ -59761,14 +59946,14 @@
       "revision": 0
     },
     "생산 도구": {
-      "done": 24,
+      "done": 25,
       "total": 25,
-      "framesDone": 24,
+      "framesDone": 25,
       "framesTotal": 25,
       "unscoped": 0,
-      "generated": 24,
-      "filePassed": 24,
-      "visualPassed": 24,
+      "generated": 25,
+      "filePassed": 25,
+      "visualPassed": 25,
       "failed": 0,
       "revision": 0
     },
@@ -59821,39 +60006,39 @@
       "revision": 0
     },
     "마을 및 환경": {
-      "done": 0,
+      "done": 1,
       "total": 2,
-      "framesDone": 0,
+      "framesDone": 1,
       "framesTotal": 2,
       "unscoped": 0,
-      "generated": 0,
-      "filePassed": 0,
-      "visualPassed": 0,
+      "generated": 1,
+      "filePassed": 1,
+      "visualPassed": 1,
       "failed": 0,
       "revision": 0
     },
     "특별 이벤트 그래픽": {
-      "done": 0,
-      "total": 1,
-      "framesDone": 0,
-      "framesTotal": 1,
+      "done": 1,
+      "total": 2,
+      "framesDone": 1,
+      "framesTotal": 2,
       "unscoped": 0,
-      "generated": 0,
-      "filePassed": 0,
-      "visualPassed": 0,
+      "generated": 1,
+      "filePassed": 1,
+      "visualPassed": 1,
       "failed": 0,
       "revision": 0
     }
   },
   "totals": {
-    "done": 410,
-    "total": 2297,
-    "framesDone": 627,
-    "framesTotal": 6359,
+    "done": 419,
+    "total": 2300,
+    "framesDone": 642,
+    "framesTotal": 6368,
     "unscoped": 0,
-    "generated": 410,
-    "filePassed": 410,
-    "visualPassed": 410,
+    "generated": 419,
+    "filePassed": 419,
+    "visualPassed": 419,
     "failed": 0,
     "revision": 0
   },
@@ -61187,7 +61372,6 @@
       "marta-portrait-confident",
       "marta-portrait-moved",
       "lilith-portrait-broad-laugh",
-      "lilith-portrait-surprise",
       "lilith-portrait-flustered",
       "lilith-portrait-angry",
       "lilith-portrait-dissatisfied",
@@ -61736,28 +61920,28 @@
       "ethan-run-left",
       "ethan-run-up",
       "ethan-run-right",
-      "exp-greenhouse",
-      "exp-livestock-heater",
-      "exp-chess-set",
-      "exp-enchantment-bench",
-      "exp-village-oak",
       "exp-village-waymarker",
       "exp-dungeon-ruined-wall",
       "exp-dungeon-restored-wall",
-      "exp-event-memory-icon",
-      "exp-kyle-idle-adjust-glasses",
       "exp-marta-idle-listen",
-      "exp-bram-flex-pose"
+      "exp-lilith-idle-chin-rest",
+      "exp-belpina-idle-wave",
+      "exp-event-dwarf-lich-craft"
     ],
     "next": [
       "kyle-idle-left",
-      "lilith-idle-left",
-      "lilith-idle-right",
-      "belpina-idle-up",
-      "belpina-idle-right",
-      "exp-bram-flex-pose"
+      "exp-marta-idle-listen",
+      "exp-dungeon-ruined-wall",
+      "exp-dungeon-restored-wall",
+      "exp-lilith-idle-chin-rest",
+      "exp-belpina-idle-wave"
     ],
     "history": [
+      {
+        "at": "2026-11-30T09:18:22.466251+00:00",
+        "title": "확장 시설·소품과 브람·카일 고유 대기 중간 게시",
+        "detail": "예약 실행 신규 26개·72프레임(애니메이션 60, 정지 12). 누적 419/2300개·642/6368프레임. 기존 검수 완료 교체 0개. 온실, 축사 난방기, 마법 부여 작업대, 마을 참나무, 체스판과 추억 아이콘을 실제 게임 규격 크기로 검수했습니다. 브람은 고유 근육 자랑, 카일은 안경 고쳐 쓰기를 제작했습니다. 확장 작업군 9개 아래에서 개별 등록 16개의 진행을 추적하고 전체 수량은 미확정으로 유지합니다. 던전 벽 및 나머지 직원 동작을 제작·재검수 중입니다."
+      },
       {
         "at": "2026-11-30T09:15:48.518932+00:00",
         "title": "에단 4방향 걷기와 하품, 브람 4방향 대기",
@@ -62107,13 +62291,11 @@
             "pending": []
           },
           "flex-pose": {
-            "missing": [
-              "down"
-            ],
+            "missing": [],
             "pending": []
           }
         },
-        "actionsPending": 21
+        "actionsPending": 20
       },
       "belpina": {
         "directions": {
@@ -62147,9 +62329,15 @@
               "right"
             ],
             "pending": []
+          },
+          "wave": {
+            "missing": [
+              "down"
+            ],
+            "pending": []
           }
         },
-        "actionsPending": 31
+        "actionsPending": 32
       },
       "kyle": {
         "directions": {
@@ -62182,13 +62370,11 @@
             "pending": []
           },
           "adjust-glasses": {
-            "missing": [
-              "down"
-            ],
+            "missing": [],
             "pending": []
           }
         },
-        "actionsPending": 22
+        "actionsPending": 21
       },
       "player": {
         "directions": {
@@ -63405,9 +63591,15 @@
               "right"
             ],
             "pending": []
+          },
+          "chin-rest": {
+            "missing": [
+              "down"
+            ],
+            "pending": []
           }
         },
-        "actionsPending": 22
+        "actionsPending": 23
       },
       "ethan": {
         "directions": {
@@ -63514,6 +63706,51 @@
     },
     "statusHistory": [
       {
+        "at": "2026-11-30T09:18:43.402378+00:00",
+        "title": "리리스 · 놀람 · 대기 → 완료",
+        "detail": "눈과 입이 열리고 어깨가 뒤로 물러서면서 날개가 안쪽으로 접힙니다. 홍채 색·검은 각진 뿔·자주 천 조끼와 같은 얼굴 크기를 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-11-30T09:18:43.402378+00:00",
+        "title": "확장 · 온실 외관 · 대기 → 완료",
+        "detail": "96px에서 목재 틀과 유리판 지붕, 문, 낮은 석재 하부가 명확한 온실이며 확대와 소형 미리보기에서도 외곽이 읽힙니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-11-30T09:18:43.402378+00:00",
+        "title": "확장 · 축사 난방기 · 대기 → 완료",
+        "detail": "48px에서 굴뚝 아래 오렌지 화실, 철제 몸통과 돌받침을 확인했습니다. 축사용 난로 실루엣이 읽히고 글자가 없습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-11-30T09:18:43.402378+00:00",
+        "title": "확장 · 휴게 체스판 · 대기 → 완료",
+        "detail": "48px에서 밝고 어두운 격자와 체스 말, 입체 목재 가장자리가 구분됩니다. 게임 전술이나 초기 배치의 규칙 연동은 미검증입니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-11-30T09:18:43.402378+00:00",
+        "title": "확장 · 리치 마법 부여 작업대 · 대기 → 완료",
+        "detail": "64px에서 받침대, 황동에 고정된 청록색 결정, 두루마리와 나무 작업대가 구분됩니다. 맵 충돌과 도구 실제 연결은 미검증입니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-11-30T09:18:43.402378+00:00",
+        "title": "확장 · 마을 참나무 성목 · 대기 → 완료",
+        "detail": "64px에서 성목의 나뭇가지·여러 층 잎 덩어리와 뿌리의 외곽을 확인했습니다. 잎과 흙빛 줄기가 다른 크기에서도 구분됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-11-30T09:18:43.402378+00:00",
+        "title": "확장 · 추억 보기 아이콘 · 대기 → 완료",
+        "detail": "24px에서 핀과 작은 그림의 외곽이 있는 접힌 추억 종이가 구분됩니다. 글자 없이 양옆이 투명합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-11-30T09:18:43.402378+00:00",
+        "title": "카일 · 고유 대기 안경 고쳐 쓰기 · 대기 → 완료",
+        "detail": "가슴 높이에서 팔꿈치와 손목이 올라가 3번에 원형 안경의 관자놀이 쪽 테에 손끝이 닿습니다. 머리색과 깃·안경이 맞고 발을 바닥에 둔 채 4번에 손을 내립니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-11-30T09:18:43.402378+00:00",
+        "title": "브람 · 고유 대기 한 팔 근육 자랑 · 대기 → 완료",
+        "detail": "준비 때 손을 펼쳤다가 자연스러운 팔꿈치 연결을 따라 위팔을 굽히고 3번에 이두와 주먹을 보여 줍니다. 어깨·긴 전완·스카프와 정렬된 부츠로 브람 체형을 유지하고 4번에 힘을 풉니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
         "at": "2026-11-30T09:16:12.156947+00:00",
         "title": "브람 좌측 대기 · 대기 → 완료",
         "detail": "좌측의 구리색 머리와 턱수염, 스카프와 두꺼운 위팔·전완, 허리띠 아래 손을 확인했습니다. 부츠를 바닥에 두고 3번 눈을 감았다 뜹니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
@@ -63617,60 +63854,15 @@
         "at": "2026-11-30T08:31:54.846487+00:00",
         "title": "에단 · 무표정 · 대기 → 완료",
         "detail": "중립의 둥근 눈과 다르게 윗눈꺼풀을 낮추고 입·눈썹을 편평하게 유지한 절제된 무표정입니다. 같은 머리, 얼굴형, 색상·앞치마와 붉은 망토의 구도를 확인했습니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다."
-      },
-      {
-        "at": "2026-11-30T08:31:54.846487+00:00",
-        "title": "마르타 좌측 대기 · 대기 → 완료",
-        "detail": "왼쪽 눈의 깜박임, 안정적인 부츠와 여우 귀·꼬리, 확대·18px과 실제 GIF 두 주기를 자체·독립 검수했습니다."
-      },
-      {
-        "at": "2026-11-30T08:31:54.846487+00:00",
-        "title": "마르타 후면 대기 · 대기 → 완료",
-        "detail": "후면의 다리 지지와 귀·꼬리 끝의 호흡 반응, 디자인 및 확대·18px과 실제 GIF 두 주기를 자체·독립 검수했습니다."
-      },
-      {
-        "at": "2026-11-30T08:31:54.846487+00:00",
-        "title": "마르타 우측 대기 · 대기 → 완료",
-        "detail": "오른쪽 시선·귀와 꼬리, 눈 감김·숨과 발 지지를 확대와 18px, 실제 GIF 두 순환에서 자체·독립 검수했습니다."
-      },
-      {
-        "at": "2026-11-30T08:31:54.846487+00:00",
-        "title": "에단 좌측 대기 · 대기 → 완료",
-        "detail": "좌측 의상 및 부츠 정렬, 3번 눈 감김과 호흡을 확대·18px, 실제 GIF 두 순환에서 자체·독립 검수했습니다."
-      },
-      {
-        "at": "2026-11-30T08:31:54.846487+00:00",
-        "title": "에단 후면 대기 · 대기 → 완료",
-        "detail": "후면 부츠의 동일 높이, 망토 끝과 어깨의 호흡을 확대·18px에서 관찰하고 실제 GIF 1,020ms 두 순환으로 자체·독립 검수했습니다."
-      },
-      {
-        "at": "2026-11-30T08:31:54.846487+00:00",
-        "title": "에단 우측 대기 · 대기 → 완료",
-        "detail": "우측 두 발의 지지와 몸통이 안정적이며, 눈 감김과 재개를 확대·18px과 실제 GIF 두 순환에서 자체·독립 검수했습니다."
-      },
-      {
-        "at": "2026-11-30T08:28:42.372688+00:00",
-        "title": "벨피나 · 여유로운 미소 · 대기 → 완료",
-        "detail": "기울어진 고개·내린 눈꺼풀과 손을 내린 미소가 능청 포즈와 구별됩니다. 상아색 뿔·포도주색 긴 머리와 자주색 날개, 초승달 장식이 유지됩니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다."
-      },
-      {
-        "at": "2026-11-30T08:28:42.372688+00:00",
-        "title": "브람 · 호탕한 웃음 · 대기 → 완료",
-        "detail": "고개를 가볍게 뒤로 젖히고 활짝 웃으며 가슴에 손을 얹습니다. 넓은 어깨와 자연스럽게 연결된 상완·전완, 원래 노란 스카프·수염이 유지됩니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다."
-      },
-      {
-        "at": "2026-11-30T08:28:42.372688+00:00",
-        "title": "카일 · 실수 뒤 식은땀 · 대기 → 완료",
-        "detail": "고개를 숙이고 목 뒤로 손을 올리는 자세와 화면 오른쪽 관자놀이의 옅은 파란 땀방울이 확대와 약 150px에서 읽힙니다. 안경·목 핀·재킷이 기준과 일치합니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다."
       }
     ],
     "schedulerRun": {
-      "at": "2026-11-30T09:15:58.287062+00:00",
+      "at": "2026-11-30T09:18:31.001329+00:00",
       "status": "produced",
-      "detail": "예약 실행 신규 17개·57프레임(애니메이션 52, 정지 5). 누적 410/2297개·627/6359프레임. 기존 검수 완료 교체 0개. 에단 우측 걷기 및 하품, 브람의 후면·좌측, 카일 후면, 리리스의 정면·후면 대기와 인물 표정을 검수했습니다. 카일 좌측 안경테 연결과 마르타 귀 기울이기 주변의 분리된 표시를 수정 중입니다. 시설 및 소품은 별도 검수 중입니다. 신규 ID 및 검수 프레임 animation bram-idle-down 4, bram-idle-left 4, bram-idle-up 4, bram-idle-right 4, kyle-idle-down 4, kyle-idle-up 4, kyle-idle-right 4, lilith-idle-down 4, lilith-idle-up 4, ethan-walk-left 6, ethan-walk-right 6, exp-ethan-idle-yawn 4 / portrait kyle-portrait-serious 1, marta-portrait-gentle-smile 1, marta-portrait-broad-laugh 1, marta-portrait-serious 1, lilith-portrait-gentle-smile 1.",
-      "verifiedAssets": 410,
-      "verifiedFrames": 627
+      "detail": "예약 실행 신규 26개·72프레임(애니메이션 60, 정지 12). 누적 419/2300개·642/6368프레임. 기존 검수 완료 교체 0개. 온실, 축사 난방기, 마법 부여 작업대, 마을 참나무, 체스판과 추억 아이콘을 실제 게임 규격 크기로 검수했습니다. 브람은 고유 근육 자랑, 카일은 안경 고쳐 쓰기를 제작했습니다. 확장 작업군 9개 아래에서 개별 등록 16개의 진행을 추적하고 전체 수량은 미확정으로 유지합니다. 던전 벽 및 나머지 직원 동작을 제작·재검수 중입니다. 신규 ID 및 검수 프레임 animation bram-idle-down 4, bram-idle-left 4, bram-idle-up 4, bram-idle-right 4, kyle-idle-down 4, kyle-idle-up 4, kyle-idle-right 4, lilith-idle-down 4, lilith-idle-up 4, ethan-walk-left 6, ethan-walk-right 6, exp-kyle-idle-adjust-glasses 4, exp-bram-flex-pose 4, exp-ethan-idle-yawn 4 / portrait kyle-portrait-serious 1, marta-portrait-gentle-smile 1, marta-portrait-broad-laugh 1, marta-portrait-serious 1, lilith-portrait-gentle-smile 1, lilith-portrait-surprise 1 / sprite exp-greenhouse 1, exp-livestock-heater 1, exp-chess-set 1, exp-enchantment-bench 1, exp-village-oak 1, exp-event-memory-icon 1.",
+      "verifiedAssets": 419,
+      "verifiedFrames": 642
     }
   },
-  "generatedAt": "2026-11-30T09:16:12.156947+00:00"
+  "generatedAt": "2026-11-30T09:18:43.402378+00:00"
 }

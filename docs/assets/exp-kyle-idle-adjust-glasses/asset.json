@@ -1,0 +1,25 @@
+{
+  "pngs": [
+    "kyle_adjust-glasses_01.png",
+    "kyle_adjust-glasses_02.png",
+    "kyle_adjust-glasses_03.png",
+    "kyle_adjust-glasses_04.png"
+  ],
+  "durationsMs": [
+    220,
+    140,
+    330,
+    190
+  ],
+  "footAnchor": {
+    "x": 48,
+    "y": 92
+  },
+  "sheet": "kyle_adjust-glasses_sheet.png",
+  "gif": "kyle_adjust-glasses_loop.gif",
+  "gifLayout": "elena-review",
+  "preview": "kyle_adjust-glasses_preview.png",
+  "sourceMetadata": "kyle_adjust-glasses_animation.json",
+  "loop": true,
+  "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
+}
