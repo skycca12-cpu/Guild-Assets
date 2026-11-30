@@ -8,7 +8,7 @@ import subprocess
 import time
 from datetime import datetime,timezone
 from pathlib import Path
-from server import ASSETS,BASE,ID,REVIEWS,read,report,snapshot,write
+from server import ASSETS,BASE,DATA,ID,REVIEWS,read,report,snapshot,write
 
 REPO='skycca12-cpu/Guild-Assets'
 GIT=['git','-c','credential.helper=','-c','credential.helper=!gh auth git-credential']
@@ -16,17 +16,24 @@ GIT=['git','-c','credential.helper=','-c','credential.helper=!gh auth git-creden
 def run(args,repo,check=True):
     return subprocess.run(args,cwd=repo,check=check,text=True,capture_output=True)
 
+def issue_asset_ids(issue, catalog):
+    """Resolve asset IDs from board submissions and manually identified reviews."""
+    candidates = []
+    if issue['title'].startswith('[수정 요청]'):
+        candidates.extend(re.findall(r'^Asset: ([a-z0-9-]+)[ \t]*$', issue['body'], re.M))
+    mapping = DATA/'issue-assets.json'
+    if mapping.exists():
+        candidates.extend(read(mapping).get(str(issue['number']), []))
+    return list(dict.fromkeys(key for key in candidates if ID.fullmatch(key) and key in catalog))
+
 def sync_issues(repo):
     result=run(['gh','issue','list','--repo',REPO,'--state','all','--limit','1000','--json','number,title,body,state,url,updatedAt'],repo)
     issues=json.loads(result.stdout)
     catalog={row['id']:row for row in read(BASE/'production/catalog.json')}
     per_asset={}
     for issue in issues:
-        if not issue['title'].startswith('[수정 요청]'): continue
-        match=re.search(r'^Asset: ([a-z0-9-]+)\s*$',issue['body'],re.M)
-        if not match or match[1] not in catalog or not ID.fullmatch(match[1]): continue
-        key=match[1]
-        per_asset.setdefault(key,[]).append(issue)
+        for key in issue_asset_ids(issue, catalog):
+            per_asset.setdefault(key, []).append(issue)
     for key,group in per_asset.items():
         file=REVIEWS/(key+'.json')
         old=read(file) if file.is_file() else {}
@@ -39,7 +46,7 @@ def sync_issues(repo):
             expected={'updatedAt':issue['updatedAt'],'signature':signature}
             return issue['state']=='OPEN' and (not signature or recorded.get(str(issue['number']))!=expected)
         active=next((issue for issue in latest if pending(issue)),None)
-        if not active and old.get('source')!='github': continue
+        if not active and old.get('source')!='github' and not recorded: continue
         issue=active or latest[0]
         note=issue['body'].split('수정할 내용:',1)[-1].strip()
         value=dict(pending=bool(active),note=note,at=issue['updatedAt'],source='github',url=issue['url'])
@@ -55,7 +62,7 @@ def export(repo):
     for name in known:
         payload=BASE/name
         if payload.is_file(): shutil.copyfile(payload,checkpoint/name)
-    for name in ('catalog.json','work.json','scheduler-run.json'):
+    for name in ('catalog.json','work.json','scheduler-run.json','issue-assets.json'):
         payload=BASE/'production'/name
         if payload.is_file(): shutil.copyfile(payload,checkpoint/name)
     for file in (BASE/'dist').iterdir():

@@ -21,6 +21,9 @@ production.mkdir()
 web.mkdir()
 for name in ("catalog.json","work.json"):
     copy2(payload/name,production/name)
+issue_map=payload/"issue-assets.json"
+if issue_map.is_file():
+    copy2(issue_map,production/issue_map.name)
 for name in ("index.html","board.js","style.css"):
     copy2(source/"docs"/name,web/name)
 copytree(source/"docs"/"assets",production/"assets",copy_function=copy2)
