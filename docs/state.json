@@ -15818,17 +15818,18 @@
         "metadata": "asset.json"
       },
       "errors": [],
-      "updated": 1796098721927401781,
+      "updated": 1796105734131992931,
       "quality": {
         "filesGenerated": true,
         "fileCheck": "passed",
         "visualCheck": "passed",
-        "signature": "bce35a404949c4711a9a2a9236c457155e294de80cb4b5de9e17998c82031c0c",
-        "visualNotes": "엘프 길잡이의 뾰족한 귀와 묶은 구릿빛 머리, 오른쪽 갈색 덮개와 녹색 옷이 18px 기준과 일치하는 첫 초상화입니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
-        "visualCheckedAt": "2026-12-01T04:18:41.927114+00:00"
+        "signature": "ffdf18a6eb1e8b22a48be0ae788add7c6c1e56e4fa6b3fba36f72175a630081f",
+        "visualNotes": "엘프 길잡이의 묶은 적갈색 머리, 긴 귀, 황동 버클, 올리브색 옷과 붉은 덧옷을 유지하고, 늘어뜨린 손끝 아래로 옷자락이 카드 바닥까지 이어지도록 했습니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다.",
+        "visualCheckedAt": "2026-12-01T06:15:34.131687+00:00"
       },
       "verifiedFrames": 1,
-      "notes": "엘프 길잡이의 뾰족한 귀와 묶은 구릿빛 머리, 오른쪽 갈색 덮개와 녹색 옷이 18px 기준과 일치하는 첫 초상화입니다."
+      "portraitCrop": "waist-to-bottom-edge",
+      "notes": "엘프 길잡이의 뾰족한 귀와 묶은 구릿빛 머리, 오른쪽 갈색 덮개와 녹색 옷이 18px 기준과 일치하는 첫 초상화입니다. 하단에 의상이 자연스럽게 이어지고 손이 온전히 보이도록 제작했습니다."
     },
     {
       "id": "adventurer-02-action-01",
@@ -54929,16 +54930,26 @@
       "expression": "gentle-smile",
       "species": "elf",
       "role": "route-scout",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "adventurer-02-portrait-gentle-smile.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796105734539337747,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "5262a942124124bbbf7faf13f7956b81102b66f8ccb90a3bfa8b9232db80ac56",
+        "visualNotes": "기울어진 고개와 부드러운 입꼬리, 허리 가까이 놓인 두 손으로 가벼운 미소를 표현했습니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다.",
+        "visualCheckedAt": "2026-12-01T06:15:34.538989+00:00"
+      },
+      "verifiedFrames": 1,
+      "portraitCrop": "waist-to-bottom-edge",
+      "notes": "512×512 투명 상반신 초상화. 의상이 카드 하단에 자연스럽게 이어집니다."
     },
     {
       "id": "adventurer-02-portrait-broad-laugh",
@@ -54955,16 +54966,26 @@
       "expression": "broad-laugh",
       "species": "elf",
       "role": "route-scout",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "adventurer-02-portrait-broad-laugh.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796105735084947884,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "7f1104734793fe8c28d1f56505c8549ec718410fdb8994ff1f46decaa12c99a3",
+        "visualNotes": "감긴 눈과 활짝 열린 입, 가슴과 허리의 손으로 가벼운 미소와 구분되는 웃음을 확인했습니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다.",
+        "visualCheckedAt": "2026-12-01T06:15:35.084577+00:00"
+      },
+      "verifiedFrames": 1,
+      "portraitCrop": "waist-to-bottom-edge",
+      "notes": "512×512 투명 상반신 초상화. 의상이 카드 하단에 자연스럽게 이어집니다."
     },
     {
       "id": "adventurer-02-portrait-surprise",
@@ -54981,16 +55002,26 @@
       "expression": "surprise",
       "species": "elf",
       "role": "route-scout",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "adventurer-02-portrait-surprise.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796105735981977459,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "028ec8c3c70db7c75e1f7754a867c762f4e3402dd0b5dd99d9af50812d5805db",
+        "visualNotes": "커진 눈과 열린 입, 가슴 위로 올라온 손으로 놀람을 표현합니다. 두 손과 귀가 끝까지 들어갑니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다.",
+        "visualCheckedAt": "2026-12-01T06:15:35.981496+00:00"
+      },
+      "verifiedFrames": 1,
+      "portraitCrop": "waist-to-bottom-edge",
+      "notes": "512×512 투명 상반신 초상화. 의상이 카드 하단에 자연스럽게 이어집니다."
     },
     {
       "id": "adventurer-02-portrait-flustered",
@@ -55137,16 +55168,26 @@
       "expression": "serious",
       "species": "elf",
       "role": "route-scout",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "adventurer-02-portrait-serious.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796105735561029576,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "a8440a68b95308dc8553db863b090f94dc272171658ad386069f035c7591349b",
+        "visualNotes": "정면을 향한 단정한 눈썹과 설명하듯 편 손의 윤곽이 진지함으로 읽힙니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다.",
+        "visualCheckedAt": "2026-12-01T06:15:35.560585+00:00"
+      },
+      "verifiedFrames": 1,
+      "portraitCrop": "waist-to-bottom-edge",
+      "notes": "512×512 투명 상반신 초상화. 의상이 카드 하단에 자연스럽게 이어집니다."
     },
     {
       "id": "adventurer-02-portrait-thoughtful",
@@ -55163,16 +55204,26 @@
       "expression": "thoughtful",
       "species": "elf",
       "role": "route-scout",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "adventurer-02-portrait-thoughtful.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796105736401140777,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "abe0257f13705eceee4af9ac92545bb636e04e1c443e5983cb2e603e3b6c97c3",
+        "visualNotes": "시선이 위옆으로 향하고 턱의 손을 반대 팔이 지지해 고민 동작이 읽힙니다. 올리브색 옷과 덧옷 장식이 기준과 맞습니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다.",
+        "visualCheckedAt": "2026-12-01T06:15:36.400780+00:00"
+      },
+      "verifiedFrames": 1,
+      "portraitCrop": "waist-to-bottom-edge",
+      "notes": "512×512 투명 상반신 초상화. 의상이 카드 하단에 자연스럽게 이어집니다."
     },
     {
       "id": "adventurer-02-portrait-tired",
@@ -73541,6 +73592,38 @@
       },
       "verifiedFrames": 1,
       "notes": "지도·경로 기록 담당 후보라는 제작 가정에 맞춘 방입니다. 이름 있는 직원과의 동일 인물 여부나 게임 ID는 미확정입니다."
+    },
+    {
+      "id": "adventurer-02-dialogue-background",
+      "category": "초상화",
+      "title": "모험가 2 · 엘프 길잡이 길목 쉼터 배경",
+      "frames": 1,
+      "kind": "portrait-background",
+      "size": [
+        512,
+        512
+      ],
+      "interaction": false,
+      "character": "adventurer-02",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "adventurer-02-dialogue-background.png"
+        ],
+        "metadata": "asset.json"
+      },
+      "errors": [],
+      "updated": 1796105736903008587,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "843c3886c7969dd54e6057f118ea0bf10fc346c0a8d144d7258a76dfa6e32226",
+        "visualNotes": "엘프 길잡이의 이동 경로를 가정한 길목 쉼터입니다. 바깥쪽 숲과 작은 등, 중앙의 낮은 대비 벽이 귀·손·옷을 가리지 않습니다. 원본과 176px 카드를 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T06:15:36.902648+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "숲을 오가는 길잡이의 역할을 반영한 쉼터 배경. 화면 끝에 가벼운 표식과 빛만 배치하고 인물 뒤 벽의 대비를 낮췄습니다."
     }
   ],
   "categories": {
@@ -73569,14 +73652,14 @@
       "revision": 0
     },
     "초상화": {
-      "done": 264,
-      "total": 735,
-      "framesDone": 264,
-      "framesTotal": 735,
+      "done": 270,
+      "total": 736,
+      "framesDone": 270,
+      "framesTotal": 736,
       "unscoped": 0,
-      "generated": 264,
-      "filePassed": 264,
-      "visualPassed": 264,
+      "generated": 270,
+      "filePassed": 270,
+      "visualPassed": 270,
       "failed": 0,
       "revision": 0
     },
@@ -73750,14 +73833,14 @@
     }
   },
   "totals": {
-    "done": 1019,
-    "total": 2379,
-    "framesDone": 2374,
-    "framesTotal": 6501,
+    "done": 1025,
+    "total": 2380,
+    "framesDone": 2380,
+    "framesTotal": 6502,
     "unscoped": 0,
-    "generated": 1019,
-    "filePassed": 1019,
-    "visualPassed": 1019,
+    "generated": 1025,
+    "filePassed": 1025,
+    "visualPassed": 1025,
     "failed": 0,
     "revision": 0
   },
@@ -74789,16 +74872,11 @@
       "secretary-10-portrait-bewildered",
       "secretary-10-portrait-confident",
       "secretary-10-portrait-moved",
-      "adventurer-02-portrait-gentle-smile",
-      "adventurer-02-portrait-broad-laugh",
-      "adventurer-02-portrait-surprise",
       "adventurer-02-portrait-flustered",
       "adventurer-02-portrait-angry",
       "adventurer-02-portrait-dissatisfied",
       "adventurer-02-portrait-sad",
       "adventurer-02-portrait-shy",
-      "adventurer-02-portrait-serious",
-      "adventurer-02-portrait-thoughtful",
       "adventurer-02-portrait-tired",
       "adventurer-02-portrait-bewildered",
       "adventurer-02-portrait-confident",
@@ -75135,6 +75213,11 @@
       "secretary-04-portrait-06"
     ],
     "history": [
+      {
+        "at": "2026-12-01T06:16:39.925935+00:00",
+        "title": "엘프 길잡이 기본 초상화 하단 및 첫 감정 세트",
+        "detail": "이번 실행 신규 66개·119프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 2개·2프레임. 누적 1025/2380개·2380/6502프레임. 엘프 길잡이의 기존 기본 초상화에 손끝과 옷자락이 들어오는 새 상반신 원화를 적용했습니다. 가벼운 미소·활짝 웃음·놀람·고민·진지함과 길목 쉼터 배경을 등록했습니다. 512px 투명 원본과 작은 176×192 합성에서 손과 귀, 옷의 일관성을 대조했습니다. 신규 secretary-03-portrait-01 1프레임, secretary-03-portrait-02 1프레임, secretary-03-portrait-03 1프레임, secretary-03-portrait-04 1프레임, secretary-03-portrait-05 1프레임, secretary-03-portrait-06 1프레임, secretary-03-portrait-07 1프레임, secretary-03-portrait-08 1프레임, secretary-03-portrait-09 1프레임, adventurer-04-action-01 4프레임, adventurer-04-action-10 4프레임, adventurer-04-common-471 4프레임, adventurer-04-common-472 4프레임, adventurer-04-common-473 4프레임, adventurer-04-common-474 6프레임, adventurer-04-common-475 6프레임, adventurer-04-common-476 4프레임, adventurer-04-common-477 4프레임, adventurer-04-common-478 4프레임, adventurer-04-common-479 4프레임, adventurer-04-common-480 4프레임, adventurer-04-common-481 4프레임, adventurer-04-common-482 6프레임, adventurer-04-common-483 6프레임, secretary-03-portrait-dissatisfied 1프레임, secretary-03-portrait-shy 1프레임, secretary-03-portrait-serious 1프레임, secretary-03-portrait-tired 1프레임, secretary-03-portrait-bewildered 1프레임, secretary-03-portrait-confident 1프레임, secretary-03-portrait-moved 1프레임, adventurer-02-portrait-gentle-smile 1프레임, adventurer-02-portrait-broad-laugh 1프레임, adventurer-02-portrait-surprise 1프레임, adventurer-02-portrait-serious 1프레임, adventurer-02-portrait-thoughtful 1프레임, adventurer-03-portrait-dissatisfied 1프레임, adventurer-03-portrait-shy 1프레임, adventurer-03-portrait-tired 1프레임, adventurer-03-portrait-bewildered 1프레임, adventurer-03-portrait-moved 1프레임, adventurer-04-portrait-gentle-smile 1프레임, adventurer-04-portrait-broad-laugh 1프레임, adventurer-04-portrait-surprise 1프레임, adventurer-04-portrait-flustered 1프레임, adventurer-04-portrait-angry 1프레임, adventurer-04-portrait-dissatisfied 1프레임, adventurer-04-portrait-sad 1프레임, adventurer-04-portrait-shy 1프레임, adventurer-04-portrait-serious 1프레임, adventurer-04-portrait-thoughtful 1프레임, adventurer-04-portrait-tired 1프레임, adventurer-04-portrait-bewildered 1프레임, adventurer-04-portrait-confident 1프레임, adventurer-04-portrait-moved 1프레임, adventurer-04-dialogue-background 1프레임, exp-farm-carrot-winter-field 1프레임, exp-village-orchard-apple-summer-unripe 1프레임, exp-greenhouse-seedling-tray 1프레임, exp-village-orchard-apple-blossom 1프레임, exp-farm-herb-bundle-dried 1프레임, exp-village-orchard-apple-autumn-picked 1프레임, exp-farm-herb-bundle-fresh 1프레임, exp-farm-wheat-winter-field 1프레임, secretary-03-dialogue-background 1프레임, adventurer-02-dialogue-background 1프레임. 교체 adventurer-02-portrait 1프레임, adventurer-04-portrait 1프레임."
+      },
       {
         "at": "2026-12-01T06:12:22.182386+00:00",
         "title": "토끼 수인 공통 표정 15종과 탐색 동작",
@@ -77622,6 +77705,36 @@
     },
     "statusHistory": [
       {
+        "at": "2026-12-01T06:18:34.278946+00:00",
+        "title": "모험가 2 · 가벼운 미소 · 대기 → 완료",
+        "detail": "기울어진 고개와 부드러운 입꼬리, 허리 가까이 놓인 두 손으로 가벼운 미소를 표현했습니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
+      },
+      {
+        "at": "2026-12-01T06:18:34.278946+00:00",
+        "title": "모험가 2 · 활짝 웃음 · 대기 → 완료",
+        "detail": "감긴 눈과 활짝 열린 입, 가슴과 허리의 손으로 가벼운 미소와 구분되는 웃음을 확인했습니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
+      },
+      {
+        "at": "2026-12-01T06:18:34.278946+00:00",
+        "title": "모험가 2 · 놀람 · 대기 → 완료",
+        "detail": "커진 눈과 열린 입, 가슴 위로 올라온 손으로 놀람을 표현합니다. 두 손과 귀가 끝까지 들어갑니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
+      },
+      {
+        "at": "2026-12-01T06:18:34.278946+00:00",
+        "title": "모험가 2 · 진지함 · 대기 → 완료",
+        "detail": "정면을 향한 단정한 눈썹과 설명하듯 편 손의 윤곽이 진지함으로 읽힙니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
+      },
+      {
+        "at": "2026-12-01T06:18:34.278946+00:00",
+        "title": "모험가 2 · 고민 · 대기 → 완료",
+        "detail": "시선이 위옆으로 향하고 턱의 손을 반대 팔이 지지해 고민 동작이 읽힙니다. 올리브색 옷과 덧옷 장식이 기준과 맞습니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
+      },
+      {
+        "at": "2026-12-01T06:18:34.278946+00:00",
+        "title": "모험가 2 · 엘프 길잡이 길목 쉼터 배경 · 대기 → 완료",
+        "detail": "엘프 길잡이의 이동 경로를 가정한 길목 쉼터입니다. 바깥쪽 숲과 작은 등, 중앙의 낮은 대비 벽이 귀·손·옷을 가리지 않습니다. 원본과 176px 카드를 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
         "at": "2026-12-01T06:14:11.301357+00:00",
         "title": "의뢰 게시판 열람 · 대기 → 완료",
         "detail": "발을 같은 위치에 두고 눈과 턱을 위로 듭니다. 얼굴 가까이에서 검지로 높이 있는 곳을 짚고 눈이 표식을 따라가며 손을 내립니다. 책을 갖고 앉는 독서와 구분됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
@@ -77740,45 +77853,15 @@
         "at": "2026-12-01T06:09:24.871204+00:00",
         "title": "비서 후보 3 윙크 · 대기 → 완료",
         "detail": "한쪽 눈만 감아 윙크하고 아래에서 내민 손바닥과 손목이 끝까지 보입니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
-      },
-      {
-        "at": "2026-12-01T06:09:24.871204+00:00",
-        "title": "비서 후보 3 · 불만 · 대기 → 완료",
-        "detail": "옆을 보는 눈과 눌린 입, 교차한 팔이 주먹을 쥔 화남과 구분됩니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
-      },
-      {
-        "at": "2026-12-01T06:09:24.871204+00:00",
-        "title": "비서 후보 3 · 부끄러움 · 대기 → 완료",
-        "detail": "눈을 내리고 옅게 볼을 붉히며 손끝이 허리 위에서 만납니다. 당황과 다른 조용한 몸짓입니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
-      },
-      {
-        "at": "2026-12-01T06:09:24.871204+00:00",
-        "title": "비서 후보 3 · 진지함 · 대기 → 완료",
-        "detail": "정면의 또렷한 눈과 고르게 편 한 손이 진지한 설명을 나타냅니다. 맞은편 손은 허리에 남습니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
-      },
-      {
-        "at": "2026-12-01T06:09:24.871204+00:00",
-        "title": "비서 후보 3 · 피곤함 · 대기 → 완료",
-        "detail": "관자놀이가 손에 기대고 눈꺼풀과 어깨가 내려갑니다. 한 손은 허리와 옷을 가볍게 잡으며 손끝이 보입니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
-      },
-      {
-        "at": "2026-12-01T06:09:24.871204+00:00",
-        "title": "비서 후보 3 · 어이없음 · 대기 → 완료",
-        "detail": "기울어진 고개와 비대칭 눈썹, 양옆에서 위로 향하는 두 손이 어이없음을 나타냅니다. 176px 카드의 좌우에서도 손이 온전히 보입니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
-      },
-      {
-        "at": "2026-12-01T06:09:24.871204+00:00",
-        "title": "비서 후보 3 · 자신감 · 대기 → 완료",
-        "detail": "곧게 편 어깨와 든 턱이 자신감을 나타냅니다. 허리띠의 두 손, 은빛 앞머리와 청회색 주머니가 맞습니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
       }
     ],
     "schedulerRun": {
-      "at": "2026-12-01T06:13:09.266307+00:00",
+      "at": "2026-12-01T06:17:32.446224+00:00",
       "status": "produced",
-      "detail": "이번 실행 신규 60개·113프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 1개·1프레임. 누적 1019/2379개·2374/6501프레임. 토끼 수인의 14개 추가 감정으로 공통 표정 15종을 연결했습니다. 초상화의 둥근 치맛단이 카드 안에서 닫혀 보이는 문제를 자체·독립 재검수에서 발견해 기본을 포함한 정확한 프레임 하단을 보정했습니다. 탐색의 의뢰 게시판 열람과 낮은 상자 열기는 별도 본동작으로 18px/GIF 두 주기를 검증했습니다. 이미 완료한 정면·왼쪽 걷기 및 드워프 앉기·일어서기도 유사 자세 결함을 재검수했습니다. 게임 런타임의 가구 연결은 미검증입니다. 신규 secretary-03-portrait-01 1프레임, secretary-03-portrait-02 1프레임, secretary-03-portrait-03 1프레임, secretary-03-portrait-04 1프레임, secretary-03-portrait-05 1프레임, secretary-03-portrait-06 1프레임, secretary-03-portrait-07 1프레임, secretary-03-portrait-08 1프레임, secretary-03-portrait-09 1프레임, adventurer-04-action-01 4프레임, adventurer-04-action-10 4프레임, adventurer-04-common-471 4프레임, adventurer-04-common-472 4프레임, adventurer-04-common-473 4프레임, adventurer-04-common-474 6프레임, adventurer-04-common-475 6프레임, adventurer-04-common-476 4프레임, adventurer-04-common-477 4프레임, adventurer-04-common-478 4프레임, adventurer-04-common-479 4프레임, adventurer-04-common-480 4프레임, adventurer-04-common-481 4프레임, adventurer-04-common-482 6프레임, adventurer-04-common-483 6프레임, secretary-03-portrait-dissatisfied 1프레임, secretary-03-portrait-shy 1프레임, secretary-03-portrait-serious 1프레임, secretary-03-portrait-tired 1프레임, secretary-03-portrait-bewildered 1프레임, secretary-03-portrait-confident 1프레임, secretary-03-portrait-moved 1프레임, adventurer-03-portrait-dissatisfied 1프레임, adventurer-03-portrait-shy 1프레임, adventurer-03-portrait-tired 1프레임, adventurer-03-portrait-bewildered 1프레임, adventurer-03-portrait-moved 1프레임, adventurer-04-portrait-gentle-smile 1프레임, adventurer-04-portrait-broad-laugh 1프레임, adventurer-04-portrait-surprise 1프레임, adventurer-04-portrait-flustered 1프레임, adventurer-04-portrait-angry 1프레임, adventurer-04-portrait-dissatisfied 1프레임, adventurer-04-portrait-sad 1프레임, adventurer-04-portrait-shy 1프레임, adventurer-04-portrait-serious 1프레임, adventurer-04-portrait-thoughtful 1프레임, adventurer-04-portrait-tired 1프레임, adventurer-04-portrait-bewildered 1프레임, adventurer-04-portrait-confident 1프레임, adventurer-04-portrait-moved 1프레임, adventurer-04-dialogue-background 1프레임, exp-farm-carrot-winter-field 1프레임, exp-village-orchard-apple-summer-unripe 1프레임, exp-greenhouse-seedling-tray 1프레임, exp-village-orchard-apple-blossom 1프레임, exp-farm-herb-bundle-dried 1프레임, exp-village-orchard-apple-autumn-picked 1프레임, exp-farm-herb-bundle-fresh 1프레임, exp-farm-wheat-winter-field 1프레임, secretary-03-dialogue-background 1프레임. 교체 adventurer-04-portrait 1프레임.",
-      "verifiedAssets": 1019,
-      "verifiedFrames": 2374
+      "detail": "이번 실행 신규 66개·119프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 2개·2프레임. 누적 1025/2380개·2380/6502프레임. 엘프 길잡이의 기존 기본 초상화에 손끝과 옷자락이 들어오는 새 상반신 원화를 적용했습니다. 가벼운 미소·활짝 웃음·놀람·고민·진지함과 길목 쉼터 배경을 등록했습니다. 512px 투명 원본과 작은 176×192 합성에서 손과 귀, 옷의 일관성을 대조했습니다. 신규 secretary-03-portrait-01 1프레임, secretary-03-portrait-02 1프레임, secretary-03-portrait-03 1프레임, secretary-03-portrait-04 1프레임, secretary-03-portrait-05 1프레임, secretary-03-portrait-06 1프레임, secretary-03-portrait-07 1프레임, secretary-03-portrait-08 1프레임, secretary-03-portrait-09 1프레임, adventurer-04-action-01 4프레임, adventurer-04-action-10 4프레임, adventurer-04-common-471 4프레임, adventurer-04-common-472 4프레임, adventurer-04-common-473 4프레임, adventurer-04-common-474 6프레임, adventurer-04-common-475 6프레임, adventurer-04-common-476 4프레임, adventurer-04-common-477 4프레임, adventurer-04-common-478 4프레임, adventurer-04-common-479 4프레임, adventurer-04-common-480 4프레임, adventurer-04-common-481 4프레임, adventurer-04-common-482 6프레임, adventurer-04-common-483 6프레임, secretary-03-portrait-dissatisfied 1프레임, secretary-03-portrait-shy 1프레임, secretary-03-portrait-serious 1프레임, secretary-03-portrait-tired 1프레임, secretary-03-portrait-bewildered 1프레임, secretary-03-portrait-confident 1프레임, secretary-03-portrait-moved 1프레임, adventurer-02-portrait-gentle-smile 1프레임, adventurer-02-portrait-broad-laugh 1프레임, adventurer-02-portrait-surprise 1프레임, adventurer-02-portrait-serious 1프레임, adventurer-02-portrait-thoughtful 1프레임, adventurer-03-portrait-dissatisfied 1프레임, adventurer-03-portrait-shy 1프레임, adventurer-03-portrait-tired 1프레임, adventurer-03-portrait-bewildered 1프레임, adventurer-03-portrait-moved 1프레임, adventurer-04-portrait-gentle-smile 1프레임, adventurer-04-portrait-broad-laugh 1프레임, adventurer-04-portrait-surprise 1프레임, adventurer-04-portrait-flustered 1프레임, adventurer-04-portrait-angry 1프레임, adventurer-04-portrait-dissatisfied 1프레임, adventurer-04-portrait-sad 1프레임, adventurer-04-portrait-shy 1프레임, adventurer-04-portrait-serious 1프레임, adventurer-04-portrait-thoughtful 1프레임, adventurer-04-portrait-tired 1프레임, adventurer-04-portrait-bewildered 1프레임, adventurer-04-portrait-confident 1프레임, adventurer-04-portrait-moved 1프레임, adventurer-04-dialogue-background 1프레임, exp-farm-carrot-winter-field 1프레임, exp-village-orchard-apple-summer-unripe 1프레임, exp-greenhouse-seedling-tray 1프레임, exp-village-orchard-apple-blossom 1프레임, exp-farm-herb-bundle-dried 1프레임, exp-village-orchard-apple-autumn-picked 1프레임, exp-farm-herb-bundle-fresh 1프레임, exp-farm-wheat-winter-field 1프레임, secretary-03-dialogue-background 1프레임, adventurer-02-dialogue-background 1프레임. 교체 adventurer-02-portrait 1프레임, adventurer-04-portrait 1프레임.",
+      "verifiedAssets": 1025,
+      "verifiedFrames": 2380
     }
   },
-  "generatedAt": "2026-12-01T06:14:11.301357+00:00"
+  "generatedAt": "2026-12-01T06:18:34.278946+00:00"
 }

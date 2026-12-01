@@ -1,9 +1,14 @@
 {
   "next": [
-    "엘프 길잡이 기본 초상화의 하단 보정, 작은 대화 카드용 새 감정과 길목 쉼터 배경",
-    "남은 종족별 행동·감정은 기존 카탈로그의 ID에서 계속 제작"
+    "엘프 길잡이의 남은 아홉 공통 감정 원화·검수",
+    "남은 직업별 행동·초상화는 카탈로그의 기존 ID에서 계속 진행"
   ],
   "history": [
+    {
+      "at": "2026-12-01T06:16:39.925935+00:00",
+      "title": "엘프 길잡이 기본 초상화 하단 및 첫 감정 세트",
+      "detail": "이번 실행 신규 66개·119프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 2개·2프레임. 누적 1025/2380개·2380/6502프레임. 엘프 길잡이의 기존 기본 초상화에 손끝과 옷자락이 들어오는 새 상반신 원화를 적용했습니다. 가벼운 미소·활짝 웃음·놀람·고민·진지함과 길목 쉼터 배경을 등록했습니다. 512px 투명 원본과 작은 176×192 합성에서 손과 귀, 옷의 일관성을 대조했습니다. 신규 secretary-03-portrait-01 1프레임, secretary-03-portrait-02 1프레임, secretary-03-portrait-03 1프레임, secretary-03-portrait-04 1프레임, secretary-03-portrait-05 1프레임, secretary-03-portrait-06 1프레임, secretary-03-portrait-07 1프레임, secretary-03-portrait-08 1프레임, secretary-03-portrait-09 1프레임, adventurer-04-action-01 4프레임, adventurer-04-action-10 4프레임, adventurer-04-common-471 4프레임, adventurer-04-common-472 4프레임, adventurer-04-common-473 4프레임, adventurer-04-common-474 6프레임, adventurer-04-common-475 6프레임, adventurer-04-common-476 4프레임, adventurer-04-common-477 4프레임, adventurer-04-common-478 4프레임, adventurer-04-common-479 4프레임, adventurer-04-common-480 4프레임, adventurer-04-common-481 4프레임, adventurer-04-common-482 6프레임, adventurer-04-common-483 6프레임, secretary-03-portrait-dissatisfied 1프레임, secretary-03-portrait-shy 1프레임, secretary-03-portrait-serious 1프레임, secretary-03-portrait-tired 1프레임, secretary-03-portrait-bewildered 1프레임, secretary-03-portrait-confident 1프레임, secretary-03-portrait-moved 1프레임, adventurer-02-portrait-gentle-smile 1프레임, adventurer-02-portrait-broad-laugh 1프레임, adventurer-02-portrait-surprise 1프레임, adventurer-02-portrait-serious 1프레임, adventurer-02-portrait-thoughtful 1프레임, adventurer-03-portrait-dissatisfied 1프레임, adventurer-03-portrait-shy 1프레임, adventurer-03-portrait-tired 1프레임, adventurer-03-portrait-bewildered 1프레임, adventurer-03-portrait-moved 1프레임, adventurer-04-portrait-gentle-smile 1프레임, adventurer-04-portrait-broad-laugh 1프레임, adventurer-04-portrait-surprise 1프레임, adventurer-04-portrait-flustered 1프레임, adventurer-04-portrait-angry 1프레임, adventurer-04-portrait-dissatisfied 1프레임, adventurer-04-portrait-sad 1프레임, adventurer-04-portrait-shy 1프레임, adventurer-04-portrait-serious 1프레임, adventurer-04-portrait-thoughtful 1프레임, adventurer-04-portrait-tired 1프레임, adventurer-04-portrait-bewildered 1프레임, adventurer-04-portrait-confident 1프레임, adventurer-04-portrait-moved 1프레임, adventurer-04-dialogue-background 1프레임, exp-farm-carrot-winter-field 1프레임, exp-village-orchard-apple-summer-unripe 1프레임, exp-greenhouse-seedling-tray 1프레임, exp-village-orchard-apple-blossom 1프레임, exp-farm-herb-bundle-dried 1프레임, exp-village-orchard-apple-autumn-picked 1프레임, exp-farm-herb-bundle-fresh 1프레임, exp-farm-wheat-winter-field 1프레임, secretary-03-dialogue-background 1프레임, adventurer-02-dialogue-background 1프레임. 교체 adventurer-02-portrait 1프레임, adventurer-04-portrait 1프레임."
+    },
     {
       "at": "2026-12-01T06:12:22.182386+00:00",
       "title": "토끼 수인 공통 표정 15종과 탐색 동작",

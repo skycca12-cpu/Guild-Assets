@@ -109,6 +109,7 @@ def expand_catalog(rows):
     return expanded
 
 PORTRAIT_BACKGROUNDS = {
+    "adventurer-02": "모험가 2 · 엘프 길잡이 길목 쉼터 배경",
     "secretary-03": "비서 후보 3 · 길드 경로 기록실 배경",
     "adventurer-04": "모험가 4 · 약초 건조 처마 배경",
     "adventurer-01": "모험가 1 · 길목 초소 배경",
