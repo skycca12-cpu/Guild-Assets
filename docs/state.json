@@ -6372,16 +6372,39 @@
       ],
       "species": "human",
       "direction": "left",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "kyle_sit_01.png",
+          "kyle_sit_02.png",
+          "kyle_sit_03.png",
+          "kyle_sit_04.png"
+        ],
+        "metadata": "kyle_sit_animation.json",
+        "sheet": "kyle_sit_sheet.png",
+        "gif": "kyle_sit_loop.gif",
+        "preview": "kyle_sit_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796084626359832160,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "07c7728a8ca8d85cd88097182fd7f22dc2dbe484a1be70283e5ace7edb033713",
+        "visualNotes": "양 발 위에서 무릎을 접고 상체를 조금 앞으로 두면서 골반을 뒤로 보냅니다. 마지막 허벅지와 좌향 의자의 높이를 맞추고 안경과 남색 복장을 18px에서 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T00:23:46.359463+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        200,
+        120,
+        130,
+        320
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "kyle-seated",
@@ -6398,16 +6421,39 @@
       ],
       "species": "human",
       "direction": "left",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "kyle_seated_01.png",
+          "kyle_seated_02.png",
+          "kyle_seated_03.png",
+          "kyle_seated_04.png"
+        ],
+        "metadata": "kyle_seated_animation.json",
+        "sheet": "kyle_seated_sheet.png",
+        "gif": "kyle_seated_loop.gif",
+        "preview": "kyle_seated_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796084626580192510,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "01fca5a211b4ec3dab9b929f23cd7003039142dceae7ee11392525685cb6205d",
+        "visualNotes": "착석한 골반과 부츠 위치를 유지하며 흉곽이 작게 호흡하고 눈을 잠깐 감습니다. 앉기 끝과 기립 시작 사이의 부츠 좌표 및 안경 실루엣이 이어집니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T00:23:46.579792+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        570,
+        350,
+        110,
+        300
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "kyle-stand",
@@ -6424,16 +6470,39 @@
       ],
       "species": "human",
       "direction": "left",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "kyle_stand_01.png",
+          "kyle_stand_02.png",
+          "kyle_stand_03.png",
+          "kyle_stand_04.png"
+        ],
+        "metadata": "kyle_stand_animation.json",
+        "sheet": "kyle_stand_sheet.png",
+        "gif": "kyle_stand_loop.gif",
+        "preview": "kyle_stand_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796084626739056116,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "b504cbf2066150652c9b4cdda819c1c62e0a56ff24e630e68b596ee70c6149fd",
+        "visualNotes": "앉은 골반을 들어 올리기 전에 고개와 어깨가 발 위로 이동합니다. 무릎과 허리가 펴지는 동안 부츠가 지지합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T00:23:46.738659+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        150,
+        190,
+        160,
+        260
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "kyle-eat",
@@ -6450,16 +6519,43 @@
       ],
       "species": "human",
       "direction": "left",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "kyle_eat_01.png",
+          "kyle_eat_02.png",
+          "kyle_eat_03.png",
+          "kyle_eat_04.png",
+          "kyle_eat_05.png",
+          "kyle_eat_06.png"
+        ],
+        "metadata": "kyle_eat_animation.json",
+        "sheet": "kyle_eat_sheet.png",
+        "gif": "kyle_eat_loop.gif",
+        "preview": "kyle_eat_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796084626944406873,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "c5cf3ece2ecdb2a550954ede6e67ab140cf5d90be8275f644e61a0884468ce4a",
+        "visualNotes": "손이 무릎에서 입으로 올라오고 작은 목 굽힘이 이어진 뒤 빈 손을 거둡니다. 2·3번에만 빵을 붙인 합성에서 손 위치를 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T00:23:46.944067+00:00"
+      },
+      "verifiedFrames": 6,
+      "timing": [
+        180,
+        120,
+        120,
+        220,
+        200,
+        260
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "kyle-drink",
@@ -6476,16 +6572,43 @@
       ],
       "species": "human",
       "direction": "left",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "kyle_drink_01.png",
+          "kyle_drink_02.png",
+          "kyle_drink_03.png",
+          "kyle_drink_04.png",
+          "kyle_drink_05.png",
+          "kyle_drink_06.png"
+        ],
+        "metadata": "kyle_drink_animation.json",
+        "sheet": "kyle_drink_sheet.png",
+        "gif": "kyle_drink_loop.gif",
+        "preview": "kyle_drink_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796084627127018242,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "055a2d2e89fda8b48af97b3d3ff7499c55f0d930226bd7223cc1f08d7753428f",
+        "visualNotes": "잔을 올리는 손과 고개를 뒤로 조금 기울이는 동작을 연결했습니다. 같은 부츠·좌면 위치에서 식사의 목 움직임과 구분되고 반복 재생도 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T00:23:47.126269+00:00"
+      },
+      "verifiedFrames": 6,
+      "timing": [
+        180,
+        120,
+        120,
+        220,
+        200,
+        260
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "kyle-read",
@@ -65044,14 +65167,14 @@
       "revision": 8
     },
     "공통 생활 애니메이션": {
-      "done": 152,
+      "done": 157,
       "total": 216,
-      "framesDone": 728,
+      "framesDone": 752,
       "framesTotal": 1044,
       "unscoped": 0,
-      "generated": 152,
-      "filePassed": 152,
-      "visualPassed": 152,
+      "generated": 157,
+      "filePassed": 157,
+      "visualPassed": 157,
       "failed": 0,
       "revision": 0
     },
@@ -65237,14 +65360,14 @@
     }
   },
   "totals": {
-    "done": 623,
+    "done": 628,
     "total": 2321,
-    "framesDone": 1306,
+    "framesDone": 1330,
     "framesTotal": 6406,
     "unscoped": 0,
-    "generated": 633,
-    "filePassed": 633,
-    "visualPassed": 633,
+    "generated": 638,
+    "filePassed": 638,
+    "visualPassed": 638,
     "failed": 0,
     "revision": 10
   },
@@ -65291,11 +65414,6 @@
       "kyle-portrait-07",
       "kyle-portrait-08",
       "kyle-portrait-09",
-      "kyle-sit",
-      "kyle-seated",
-      "kyle-stand",
-      "kyle-eat",
-      "kyle-drink",
       "kyle-sleep",
       "kyle-wake",
       "kyle-clean",
@@ -66962,6 +67080,11 @@
     ],
     "history": [
       {
+        "at": "2026-12-01T00:24:19.405224+00:00",
+        "title": "카일 착석 전환과 식사·음주",
+        "detail": "이번 실행 신규 31개·136프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 628/2321개·1330/6406프레임. 앉기→착석 유지→일어서기 순서와 앞·뒤로 달라지는 식사·음주 목 움직임을 18px에서도 검수했습니다. 좌향 의자와 빵·잔을 별도 합성에서 확인했습니다. 다음은 카일 수면·기상·청소 및 달리기입니다. 신규 sophia-sleep 4프레임, sophia-wake 4프레임, kyle-sit 4프레임, kyle-seated 4프레임, kyle-stand 4프레임, kyle-eat 6프레임, kyle-drink 6프레임, sophia-reception-02 4프레임, sophia-reception-04 4프레임, sophia-reception-05 4프레임, sophia-reception-06 4프레임, sophia-reception-07 4프레임, marta-portrait-tired 1프레임, marta-portrait-bewildered 1프레임, marta-sit 4프레임, marta-seated 4프레임, marta-stand 4프레임, marta-eat 6프레임, marta-drink 6프레임, marta-sleep 4프레임, marta-wake 4프레임, sophia-run-down 6프레임, sophia-run-left 6프레임, sophia-run-up 6프레임, sophia-run-right 6프레임, marta-run-down 6프레임, marta-run-left 6프레임, marta-run-up 6프레임, marta-run-right 6프레임, exp-guild-chair-down 1프레임, marta-dialogue-background 1프레임."
+      },
+      {
         "at": "2026-12-01T00:21:38.937188+00:00",
         "title": "마르타 양쪽 달리기 재작화",
         "detail": "이번 실행 신규 26개·112프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 623/2321개·1306/6406프레임. 가까운 다리와 먼 다리의 명암 및 반대쪽 팔 겹침을 새로 그렸습니다. 18px에서 접지의 양쪽 교대와 3·6번 양발 비행을 두 반복 확인했습니다. 다음은 카일의 좌향 착석과 식사·음주입니다. 신규 sophia-sleep 4프레임, sophia-wake 4프레임, sophia-reception-02 4프레임, sophia-reception-04 4프레임, sophia-reception-05 4프레임, sophia-reception-06 4프레임, sophia-reception-07 4프레임, marta-portrait-tired 1프레임, marta-portrait-bewildered 1프레임, marta-sit 4프레임, marta-seated 4프레임, marta-stand 4프레임, marta-eat 6프레임, marta-drink 6프레임, marta-sleep 4프레임, marta-wake 4프레임, sophia-run-down 6프레임, sophia-run-left 6프레임, sophia-run-up 6프레임, sophia-run-right 6프레임, marta-run-down 6프레임, marta-run-left 6프레임, marta-run-up 6프레임, marta-run-right 6프레임, exp-guild-chair-down 1프레임, marta-dialogue-background 1프레임."
@@ -67654,33 +67777,23 @@
             "pending": []
           },
           "sit": {
-            "missing": [
-              "left"
-            ],
+            "missing": [],
             "pending": []
           },
           "seated": {
-            "missing": [
-              "left"
-            ],
+            "missing": [],
             "pending": []
           },
           "stand": {
-            "missing": [
-              "left"
-            ],
+            "missing": [],
             "pending": []
           },
           "eat": {
-            "missing": [
-              "left"
-            ],
+            "missing": [],
             "pending": []
           },
           "drink": {
-            "missing": [
-              "left"
-            ],
+            "missing": [],
             "pending": []
           },
           "run": {
@@ -67697,7 +67810,7 @@
             "pending": []
           }
         },
-        "actionsPending": 12
+        "actionsPending": 7
       },
       "player": {
         "directions": {
@@ -68947,6 +69060,31 @@
     },
     "statusHistory": [
       {
+        "at": "2026-12-01T00:25:17.064055+00:00",
+        "title": "카일 앉기 · 대기 → 완료",
+        "detail": "양 발 위에서 무릎을 접고 상체를 조금 앞으로 두면서 골반을 뒤로 보냅니다. 마지막 허벅지와 좌향 의자의 높이를 맞추고 안경과 남색 복장을 18px에서 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T00:25:17.064055+00:00",
+        "title": "카일 착석 유지 · 대기 → 완료",
+        "detail": "착석한 골반과 부츠 위치를 유지하며 흉곽이 작게 호흡하고 눈을 잠깐 감습니다. 앉기 끝과 기립 시작 사이의 부츠 좌표 및 안경 실루엣이 이어집니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T00:25:17.064055+00:00",
+        "title": "카일 일어서기 · 대기 → 완료",
+        "detail": "앉은 골반을 들어 올리기 전에 고개와 어깨가 발 위로 이동합니다. 무릎과 허리가 펴지는 동안 부츠가 지지합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T00:25:17.064055+00:00",
+        "title": "카일 식사 · 대기 → 완료",
+        "detail": "손이 무릎에서 입으로 올라오고 작은 목 굽힘이 이어진 뒤 빈 손을 거둡니다. 2·3번에만 빵을 붙인 합성에서 손 위치를 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T00:25:17.064055+00:00",
+        "title": "카일 음주 · 대기 → 완료",
+        "detail": "잔을 올리는 손과 고개를 뒤로 조금 기울이는 동작을 연결했습니다. 같은 부츠·좌면 위치에서 식사의 목 움직임과 구분되고 반복 재생도 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
         "at": "2026-12-01T00:22:13.404576+00:00",
         "title": "마르타 좌측 달리기 · 대기 → 완료",
         "detail": "먼쪽과 가까운 다리의 명암을 각 자세에 맞춰 다시 그렸습니다. 1번의 밝은 앞다리와 4번의 어두운 앞다리가 교대하며 3·6번 부츠가 동시에 들립니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
@@ -69070,40 +69208,15 @@
         "at": "2026-12-01T00:16:43.509858+00:00",
         "title": "청소 및 정리 · 대기 → 완료",
         "detail": "몸의 지지를 유지하며 무릎을 굽히고 접수 위치 쪽을 낮게 쓸어내립니다. 손·어깨·무릎을 함께 움직이고 부츠를 디딘 채 일어납니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T00:16:43.509858+00:00",
-        "title": "모험가와 대화 · 대기 → 완료",
-        "detail": "듣는 동안 손을 모으고 한 손이 가슴을 지나 옆으로 열립니다. 한쪽 팔과 고개로 설명하는 동작을 18px에서 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T00:16:43.509858+00:00",
-        "title": "마르타 · 피곤함 · 대기 → 완료",
-        "detail": "사용자 확정 피드백. #6 신규 그림체 및 허리까지 상반신 구도 유지. 대사 감정에 따라 눈/입만 교체하지 않고 자세, 고개, 어깨, 팔, 손, 시선까지 자연스럽게 변화. 훈계 예시: 양손 허리, 상체 약간 앞으로, 뾰루퉁한 표정으로 주인공에게 잔소리. 첨부 참고 자세는 대화에 있으며 이 이슈에는 이미지 미첨부.\n캐릭터별 성격에 맞는 표현: 불만 팔짱/고개 돌림, 당황 얼굴 가까이 손/시선 회피, 기쁨 손 모음, 자신감 가슴 펴기, 걱정 어깨 내림 등은 예시이며 획일적 포즈 금지. 기존 감정 ID와 대사 emotion 필드 우선 재사용, 필요한 pose/intent 매핑은 AI Studio와 호환 검토 후 추가. 대사 전환 시 해당 초상화 자연스럽게 교체, 누락 시 기본 초상화 fallback, 얼굴/체형/의상/그림체/앵커 일관성 유지. 모든 문장별 신규 이미지나 복잡한 실시간 애니메이션 필수 아님. 감정별 재사용 가능한 원화 우선, 기존 제작 중단 금지, #6과 함께 신규 생산 기준 적용 및 기존 일괄 검수. AI Studio는 실제 대화 UI에서 감정 전환/크롭/깜빡임 검수, 대사 담당은 상황에 맞는 감정 지정. 현재 구현 미검증."
-      },
-      {
-        "at": "2026-12-01T00:16:43.509858+00:00",
-        "title": "마르타 · 어이없음 · 대기 → 완료",
-        "detail": "사용자 확정 피드백. #6 신규 그림체 및 허리까지 상반신 구도 유지. 대사 감정에 따라 눈/입만 교체하지 않고 자세, 고개, 어깨, 팔, 손, 시선까지 자연스럽게 변화. 훈계 예시: 양손 허리, 상체 약간 앞으로, 뾰루퉁한 표정으로 주인공에게 잔소리. 첨부 참고 자세는 대화에 있으며 이 이슈에는 이미지 미첨부.\n캐릭터별 성격에 맞는 표현: 불만 팔짱/고개 돌림, 당황 얼굴 가까이 손/시선 회피, 기쁨 손 모음, 자신감 가슴 펴기, 걱정 어깨 내림 등은 예시이며 획일적 포즈 금지. 기존 감정 ID와 대사 emotion 필드 우선 재사용, 필요한 pose/intent 매핑은 AI Studio와 호환 검토 후 추가. 대사 전환 시 해당 초상화 자연스럽게 교체, 누락 시 기본 초상화 fallback, 얼굴/체형/의상/그림체/앵커 일관성 유지. 모든 문장별 신규 이미지나 복잡한 실시간 애니메이션 필수 아님. 감정별 재사용 가능한 원화 우선, 기존 제작 중단 금지, #6과 함께 신규 생산 기준 적용 및 기존 일괄 검수. AI Studio는 실제 대화 UI에서 감정 전환/크롭/깜빡임 검수, 대사 담당은 상황에 맞는 감정 지정. 현재 구현 미검증."
-      },
-      {
-        "at": "2026-12-01T00:16:43.509858+00:00",
-        "title": "리리스 · 기본 · 완료 → 수정 필요",
-        "detail": "사용자 최신 관찰 및 결정: 소피아와 나머지 캐릭터들은 서로 비슷하나 엘레나와 새 리리스만 그림체가 다름. 기존 엘레나를 전체 기준으로 삼던 규칙을 이 범위에서 변경한다. 소피아 및 다수 기존 캐릭터의 실제 PNG/초상화/SD를 나란히 비교하여 공통 스타일을 기준으로 엘레나와 리리스만 수정. 엘레나 기존 외모/의상, 리리스 #8 승인 은발/뿔/꼬리/날개 없음 유지. 얼굴형/눈/비율/외곽선/명암/팔레트/도트 밀도/실제 18px 표시 및 렌더러 차이 검수. 초상화와 SD 각각 기준 비교, 기본 원화 먼저 검증 후 해당 감정/애니메이션에 반영. 단순 스케일 변경으로 해결하지 말고 실제 원인 확인, 렌더러 문제라면 렌더러 수정. 다른 캐릭터 전체 재제작 금지. 영향받는 두 캐릭터의 신규 파생 에셋은 기준 확립 후 제작, 다른 작업 계속. #6/#7/#8 유지. 사용자 관찰 기반이며 현재 대화에서 실제 이미지 비교는 미수행. 독립 검수에서 실제 파일 나란히 비교 및 수정 전후 증거 제출."
-      },
-      {
-        "at": "2026-12-01T00:16:43.509858+00:00",
-        "title": "리리스 정면 정지 · 완료 → 수정 필요",
-        "detail": "사용자 최신 관찰 및 결정: 소피아와 나머지 캐릭터들은 서로 비슷하나 엘레나와 새 리리스만 그림체가 다름. 기존 엘레나를 전체 기준으로 삼던 규칙을 이 범위에서 변경한다. 소피아 및 다수 기존 캐릭터의 실제 PNG/초상화/SD를 나란히 비교하여 공통 스타일을 기준으로 엘레나와 리리스만 수정. 엘레나 기존 외모/의상, 리리스 #8 승인 은발/뿔/꼬리/날개 없음 유지. 얼굴형/눈/비율/외곽선/명암/팔레트/도트 밀도/실제 18px 표시 및 렌더러 차이 검수. 초상화와 SD 각각 기준 비교, 기본 원화 먼저 검증 후 해당 감정/애니메이션에 반영. 단순 스케일 변경으로 해결하지 말고 실제 원인 확인, 렌더러 문제라면 렌더러 수정. 다른 캐릭터 전체 재제작 금지. 영향받는 두 캐릭터의 신규 파생 에셋은 기준 확립 후 제작, 다른 작업 계속. #6/#7/#8 유지. 사용자 관찰 기반이며 현재 대화에서 실제 이미지 비교는 미수행. 독립 검수에서 실제 파일 나란히 비교 및 수정 전후 증거 제출."
       }
     ],
     "schedulerRun": {
-      "at": "2026-11-30T23:23:27.041080+00:00",
+      "at": "2026-12-01T00:24:41.527385+00:00",
       "status": "produced",
-      "detail": "신규 13개·39프레임: lilith-portrait-flustered, lilith-portrait-sad, lilith-portrait-shy, lilith-portrait-serious, lilith-portrait-bewildered 각 1, lilith-clean, exp-lilith-rescue-hover, lilith-sit, lilith-seated, lilith-stand, lilith-carry, lilith-deliver 각 4, exp-lilith-rescue-ward 6. 기존 수정 필요 13개·39프레임을 다시 검수해 게시: 리리스 걷기 4방향 각 6, 대화 손짓·턱 괴기 각 4, 놀람·불만·피곤함·자신감·감동·장난·악마의 위엄 초상화 각 1. 기존 완료 교체 0. 다음은 독서·식사·음주·수면과 기상.",
-      "verifiedAssets": 579,
-      "verifiedFrames": 1109
+      "detail": "신규 검수 통과 31개·136프레임. kyle-sit 4, kyle-seated 4, kyle-stand 4, kyle-eat 6, kyle-drink 6, marta-run-left 6, marta-run-right 6, sophia-sleep 4, sophia-wake 4, sophia-reception-02 4, sophia-reception-04 4, sophia-reception-05 4, sophia-reception-06 4, sophia-reception-07 4, exp-guild-chair-down 1, sophia-run-down 6, marta-dialogue-background 1, marta-portrait-tired 1, marta-portrait-bewildered 1, sophia-run-left 6, sophia-run-up 6, sophia-run-right 6, marta-run-down 6, marta-run-up 6, marta-sit 4, marta-seated 4, marta-stand 4, marta-eat 6, marta-drink 6, marta-sleep 4, marta-wake 4. 기존 완료 교체 0. 소피아 기상의 마지막 발 위치와 보상 전달의 발 높이, 마르타 표정 크롭과 달리기 접지를 수정했습니다. 확대·18px, 실제 저장 GIF와 분리 소품 합성을 확인했습니다. 다음은 카일 수면·기상·청소 및 달리기입니다.",
+      "verifiedAssets": 628,
+      "verifiedFrames": 1330
     }
   },
-  "generatedAt": "2026-12-01T00:22:13.404576+00:00"
+  "generatedAt": "2026-12-01T00:25:17.064055+00:00"
 }

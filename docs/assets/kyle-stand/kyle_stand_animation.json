@@ -1,0 +1,85 @@
+{
+  "characterId": "kyle",
+  "action": "stand",
+  "direction": "left",
+  "frameSize": {
+    "width": 96,
+    "height": 96
+  },
+  "frameCount": 4,
+  "frameOrder": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "frameDurationsMs": [
+    150,
+    190,
+    160,
+    260
+  ],
+  "cycleDurationMs": 760,
+  "poses": [
+    "seat_rest",
+    "forward_load",
+    "extend",
+    "upright"
+  ],
+  "footAnchor": {
+    "x": 48,
+    "y": 92
+  },
+  "propAnchors": {},
+  "drawSize": 18,
+  "tileSize": 16,
+  "sampler": "nearest",
+  "loop": false,
+  "sheet": "kyle_stand_sheet.png",
+  "frames": [
+    {
+      "x": 0,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "kyle_stand_01.png"
+    },
+    {
+      "x": 96,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "kyle_stand_02.png"
+    },
+    {
+      "x": 192,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "kyle_stand_03.png"
+    },
+    {
+      "x": 288,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "kyle_stand_04.png"
+    }
+  ],
+  "seatAnchor": {
+    "x": 64,
+    "y": 76
+  },
+  "furniturePreview": {
+    "assetId": "exp-guild-chair-left",
+    "layerOrder": [
+      "chair",
+      "actor"
+    ],
+    "seatAnchor": {
+      "x": 64,
+      "y": 76
+    },
+    "gameIntegration": "미검증"
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "characterId": "kyle",
+  "action": "eat",
+  "direction": "left",
+  "frameSize": {
+    "width": 96,
+    "height": 96
+  },
+  "frameCount": 6,
+  "frameOrder": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "frameDurationsMs": [
+    180,
+    120,
+    120,
+    220,
+    200,
+    260
+  ],
+  "cycleDurationMs": 1100,
+  "poses": [
+    "rest",
+    "lift",
+    "approach",
+    "consume",
+    "lower",
+    "settle"
+  ],
+  "footAnchor": {
+    "x": 48,
+    "y": 92
+  },
+  "propAnchors": {
+    "hand": [
+      null,
+      {
+        "x": 47,
+        "y": 53
+      },
+      {
+        "x": 50,
+        "y": 47
+      },
+      null,
+      null,
+      null
+    ],
+    "convention": "96px 원점 기준의 손 접촉 좌표. 실제 게임 장착은 미검증입니다."
+  },
+  "drawSize": 18,
+  "tileSize": 16,
+  "sampler": "nearest",
+  "loop": false,
+  "sheet": "kyle_eat_sheet.png",
+  "frames": [
+    {
+      "x": 0,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "kyle_eat_01.png"
+    },
+    {
+      "x": 96,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "kyle_eat_02.png"
+    },
+    {
+      "x": 192,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "kyle_eat_03.png"
+    },
+    {
+      "x": 288,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "kyle_eat_04.png"
+    },
+    {
+      "x": 384,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "kyle_eat_05.png"
+    },
+    {
+      "x": 480,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "kyle_eat_06.png"
+    }
+  ],
+  "seatAnchor": {
+    "x": 64,
+    "y": 76
+  },
+  "furniturePreview": {
+    "assetId": "exp-guild-chair-left",
+    "layerOrder": [
+      "chair",
+      "actor"
+    ],
+    "seatAnchor": {
+      "x": 64,
+      "y": 76
+    },
+    "gameIntegration": "미검증"
+  },
+  "propBindings": {
+    "hand": {
+      "assetId": "bread-held",
+      "png": "bread-held.png",
+      "sourcePivot": {
+        "x": 14,
+        "y": 18
+      },
+      "previewSize": [
+        9,
+        9
+      ]
+    }
+  }
+}

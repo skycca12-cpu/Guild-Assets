@@ -1,12 +1,19 @@
 {
   "next": [
-    "kyle-sit",
-    "kyle-seated",
-    "kyle-stand",
-    "kyle-eat",
-    "kyle-drink"
+    "kyle-sleep",
+    "kyle-wake",
+    "kyle-clean",
+    "kyle-run-down",
+    "kyle-run-left",
+    "kyle-run-up",
+    "kyle-run-right"
   ],
   "history": [
+    {
+      "at": "2026-12-01T00:24:19.405224+00:00",
+      "title": "카일 착석 전환과 식사·음주",
+      "detail": "이번 실행 신규 31개·136프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 628/2321개·1330/6406프레임. 앉기→착석 유지→일어서기 순서와 앞·뒤로 달라지는 식사·음주 목 움직임을 18px에서도 검수했습니다. 좌향 의자와 빵·잔을 별도 합성에서 확인했습니다. 다음은 카일 수면·기상·청소 및 달리기입니다. 신규 sophia-sleep 4프레임, sophia-wake 4프레임, kyle-sit 4프레임, kyle-seated 4프레임, kyle-stand 4프레임, kyle-eat 6프레임, kyle-drink 6프레임, sophia-reception-02 4프레임, sophia-reception-04 4프레임, sophia-reception-05 4프레임, sophia-reception-06 4프레임, sophia-reception-07 4프레임, marta-portrait-tired 1프레임, marta-portrait-bewildered 1프레임, marta-sit 4프레임, marta-seated 4프레임, marta-stand 4프레임, marta-eat 6프레임, marta-drink 6프레임, marta-sleep 4프레임, marta-wake 4프레임, sophia-run-down 6프레임, sophia-run-left 6프레임, sophia-run-up 6프레임, sophia-run-right 6프레임, marta-run-down 6프레임, marta-run-left 6프레임, marta-run-up 6프레임, marta-run-right 6프레임, exp-guild-chair-down 1프레임, marta-dialogue-background 1프레임."
+    },
     {
       "at": "2026-12-01T00:21:38.937188+00:00",
       "title": "마르타 양쪽 달리기 재작화",

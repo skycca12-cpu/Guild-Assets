@@ -1,0 +1,29 @@
+{
+  "pngs": [
+    "kyle_drink_01.png",
+    "kyle_drink_02.png",
+    "kyle_drink_03.png",
+    "kyle_drink_04.png",
+    "kyle_drink_05.png",
+    "kyle_drink_06.png"
+  ],
+  "durationsMs": [
+    180,
+    120,
+    120,
+    220,
+    200,
+    260
+  ],
+  "footAnchor": {
+    "x": 48,
+    "y": 92
+  },
+  "sheet": "kyle_drink_sheet.png",
+  "gif": "kyle_drink_loop.gif",
+  "gifLayout": "elena-review",
+  "preview": "kyle_drink_preview.png",
+  "sourceMetadata": "kyle_drink_animation.json",
+  "loop": false,
+  "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
+}
