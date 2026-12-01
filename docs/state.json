@@ -6371,6 +6371,7 @@
         96
       ],
       "species": "human",
+      "direction": "left",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -6396,6 +6397,7 @@
         96
       ],
       "species": "human",
+      "direction": "left",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -6421,6 +6423,7 @@
         96
       ],
       "species": "human",
+      "direction": "left",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -6446,6 +6449,7 @@
         96
       ],
       "species": "human",
+      "direction": "left",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -6471,6 +6475,7 @@
         96
       ],
       "species": "human",
+      "direction": "left",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -62736,16 +62741,43 @@
       "action": "run",
       "species": "fox-person",
       "integration": "게임에서 달리기 속도·사용 여부 검증 필요",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "marta_run_01.png",
+          "marta_run_02.png",
+          "marta_run_03.png",
+          "marta_run_04.png",
+          "marta_run_05.png",
+          "marta_run_06.png"
+        ],
+        "metadata": "marta_run_animation.json",
+        "sheet": "marta_run_sheet.png",
+        "gif": "marta_run_loop.gif",
+        "preview": "marta_run_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796084463467524845,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "0a8d5b0a828c969d87559e10dcbefba35baff00aecfb79d10a492f8532de5d23",
+        "visualNotes": "먼쪽과 가까운 다리의 명암을 각 자세에 맞춰 다시 그렸습니다. 1번의 밝은 앞다리와 4번의 어두운 앞다리가 교대하며 3·6번 부츠가 동시에 들립니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T00:21:03.467241+00:00"
+      },
+      "verifiedFrames": 6,
+      "timing": [
+        80,
+        70,
+        60,
+        80,
+        70,
+        60
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "marta-run-up",
@@ -62817,16 +62849,43 @@
       "action": "run",
       "species": "fox-person",
       "integration": "게임에서 달리기 속도·사용 여부 검증 필요",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "marta_run_01.png",
+          "marta_run_02.png",
+          "marta_run_03.png",
+          "marta_run_04.png",
+          "marta_run_05.png",
+          "marta_run_06.png"
+        ],
+        "metadata": "marta_run_animation.json",
+        "sheet": "marta_run_sheet.png",
+        "gif": "marta_run_loop.gif",
+        "preview": "marta_run_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796084463692838706,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "9f0463eb7458b1046bd503a08020b522b48033a215211c5be4484c8cd408e266",
+        "visualNotes": "앞쪽 부츠가 밝은 첫 접지와 먼쪽이 어두운 다음 접지를 번갈아 보여줍니다. 확대와 18px에서 부츠 지면, 꼬리 연결과 비행 단계를 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T00:21:03.692356+00:00"
+      },
+      "verifiedFrames": 6,
+      "timing": [
+        80,
+        70,
+        60,
+        80,
+        70,
+        60
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "lilith-run-down",
@@ -64985,14 +65044,14 @@
       "revision": 8
     },
     "공통 생활 애니메이션": {
-      "done": 150,
+      "done": 152,
       "total": 216,
-      "framesDone": 716,
+      "framesDone": 728,
       "framesTotal": 1044,
       "unscoped": 0,
-      "generated": 150,
-      "filePassed": 150,
-      "visualPassed": 150,
+      "generated": 152,
+      "filePassed": 152,
+      "visualPassed": 152,
       "failed": 0,
       "revision": 0
     },
@@ -65178,14 +65237,14 @@
     }
   },
   "totals": {
-    "done": 621,
+    "done": 623,
     "total": 2321,
-    "framesDone": 1294,
+    "framesDone": 1306,
     "framesTotal": 6406,
     "unscoped": 0,
-    "generated": 631,
-    "filePassed": 631,
-    "visualPassed": 631,
+    "generated": 633,
+    "filePassed": 633,
+    "visualPassed": 633,
     "failed": 0,
     "revision": 10
   },
@@ -66888,8 +66947,6 @@
       "player-run-left",
       "player-run-up",
       "player-run-right",
-      "marta-run-left",
-      "marta-run-right",
       "ethan-run-down",
       "ethan-run-left",
       "ethan-run-up",
@@ -66904,6 +66961,11 @@
       "lilith-portrait-neutral"
     ],
     "history": [
+      {
+        "at": "2026-12-01T00:21:38.937188+00:00",
+        "title": "마르타 양쪽 달리기 재작화",
+        "detail": "이번 실행 신규 26개·112프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 623/2321개·1306/6406프레임. 가까운 다리와 먼 다리의 명암 및 반대쪽 팔 겹침을 새로 그렸습니다. 18px에서 접지의 양쪽 교대와 3·6번 양발 비행을 두 반복 확인했습니다. 다음은 카일의 좌향 착석과 식사·음주입니다. 신규 sophia-sleep 4프레임, sophia-wake 4프레임, sophia-reception-02 4프레임, sophia-reception-04 4프레임, sophia-reception-05 4프레임, sophia-reception-06 4프레임, sophia-reception-07 4프레임, marta-portrait-tired 1프레임, marta-portrait-bewildered 1프레임, marta-sit 4프레임, marta-seated 4프레임, marta-stand 4프레임, marta-eat 6프레임, marta-drink 6프레임, marta-sleep 4프레임, marta-wake 4프레임, sophia-run-down 6프레임, sophia-run-left 6프레임, sophia-run-up 6프레임, sophia-run-right 6프레임, marta-run-down 6프레임, marta-run-left 6프레임, marta-run-up 6프레임, marta-run-right 6프레임, exp-guild-chair-down 1프레임, marta-dialogue-background 1프레임."
+      },
       {
         "at": "2026-12-01T00:19:25.867413+00:00",
         "title": "소피아 4방향 달리기와 마르타 정·후면 달리기",
@@ -67589,6 +67651,36 @@
           },
           "walk": {
             "missing": [],
+            "pending": []
+          },
+          "sit": {
+            "missing": [
+              "left"
+            ],
+            "pending": []
+          },
+          "seated": {
+            "missing": [
+              "left"
+            ],
+            "pending": []
+          },
+          "stand": {
+            "missing": [
+              "left"
+            ],
+            "pending": []
+          },
+          "eat": {
+            "missing": [
+              "left"
+            ],
+            "pending": []
+          },
+          "drink": {
+            "missing": [
+              "left"
+            ],
             "pending": []
           },
           "run": {
@@ -68659,10 +68751,7 @@
             "pending": []
           },
           "run": {
-            "missing": [
-              "left",
-              "right"
-            ],
+            "missing": [],
             "pending": []
           },
           "listen": {
@@ -68670,7 +68759,7 @@
             "pending": []
           }
         },
-        "actionsPending": 2
+        "actionsPending": 0
       },
       "lilith": {
         "directions": {
@@ -68858,6 +68947,16 @@
     },
     "statusHistory": [
       {
+        "at": "2026-12-01T00:22:13.404576+00:00",
+        "title": "마르타 좌측 달리기 · 대기 → 완료",
+        "detail": "먼쪽과 가까운 다리의 명암을 각 자세에 맞춰 다시 그렸습니다. 1번의 밝은 앞다리와 4번의 어두운 앞다리가 교대하며 3·6번 부츠가 동시에 들립니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T00:22:13.404576+00:00",
+        "title": "마르타 우측 달리기 · 대기 → 완료",
+        "detail": "앞쪽 부츠가 밝은 첫 접지와 먼쪽이 어두운 다음 접지를 번갈아 보여줍니다. 확대와 18px에서 부츠 지면, 꼬리 연결과 비행 단계를 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
         "at": "2026-12-01T00:19:59.949272+00:00",
         "title": "소피아 좌측 달리기 · 대기 → 완료",
         "detail": "왼쪽을 보며 두 지지발을 번갈아 디딥니다. 네 번째 접지의 먼쪽 부츠와 가까운 팔을 다시 그렸고 3·6번에 양 발이 들립니다. 확대·18px 및 두 반복을 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
@@ -68996,16 +69095,6 @@
         "at": "2026-12-01T00:16:43.509858+00:00",
         "title": "리리스 정면 정지 · 완료 → 수정 필요",
         "detail": "사용자 최신 관찰 및 결정: 소피아와 나머지 캐릭터들은 서로 비슷하나 엘레나와 새 리리스만 그림체가 다름. 기존 엘레나를 전체 기준으로 삼던 규칙을 이 범위에서 변경한다. 소피아 및 다수 기존 캐릭터의 실제 PNG/초상화/SD를 나란히 비교하여 공통 스타일을 기준으로 엘레나와 리리스만 수정. 엘레나 기존 외모/의상, 리리스 #8 승인 은발/뿔/꼬리/날개 없음 유지. 얼굴형/눈/비율/외곽선/명암/팔레트/도트 밀도/실제 18px 표시 및 렌더러 차이 검수. 초상화와 SD 각각 기준 비교, 기본 원화 먼저 검증 후 해당 감정/애니메이션에 반영. 단순 스케일 변경으로 해결하지 말고 실제 원인 확인, 렌더러 문제라면 렌더러 수정. 다른 캐릭터 전체 재제작 금지. 영향받는 두 캐릭터의 신규 파생 에셋은 기준 확립 후 제작, 다른 작업 계속. #6/#7/#8 유지. 사용자 관찰 기반이며 현재 대화에서 실제 이미지 비교는 미수행. 독립 검수에서 실제 파일 나란히 비교 및 수정 전후 증거 제출."
-      },
-      {
-        "at": "2026-12-01T00:16:43.509858+00:00",
-        "title": "리리스 좌측 정지 · 완료 → 수정 필요",
-        "detail": "사용자 최신 관찰 및 결정: 소피아와 나머지 캐릭터들은 서로 비슷하나 엘레나와 새 리리스만 그림체가 다름. 기존 엘레나를 전체 기준으로 삼던 규칙을 이 범위에서 변경한다. 소피아 및 다수 기존 캐릭터의 실제 PNG/초상화/SD를 나란히 비교하여 공통 스타일을 기준으로 엘레나와 리리스만 수정. 엘레나 기존 외모/의상, 리리스 #8 승인 은발/뿔/꼬리/날개 없음 유지. 얼굴형/눈/비율/외곽선/명암/팔레트/도트 밀도/실제 18px 표시 및 렌더러 차이 검수. 초상화와 SD 각각 기준 비교, 기본 원화 먼저 검증 후 해당 감정/애니메이션에 반영. 단순 스케일 변경으로 해결하지 말고 실제 원인 확인, 렌더러 문제라면 렌더러 수정. 다른 캐릭터 전체 재제작 금지. 영향받는 두 캐릭터의 신규 파생 에셋은 기준 확립 후 제작, 다른 작업 계속. #6/#7/#8 유지. 사용자 관찰 기반이며 현재 대화에서 실제 이미지 비교는 미수행. 독립 검수에서 실제 파일 나란히 비교 및 수정 전후 증거 제출."
-      },
-      {
-        "at": "2026-12-01T00:16:43.509858+00:00",
-        "title": "리리스 후면 정지 · 완료 → 수정 필요",
-        "detail": "사용자 최신 관찰 및 결정: 소피아와 나머지 캐릭터들은 서로 비슷하나 엘레나와 새 리리스만 그림체가 다름. 기존 엘레나를 전체 기준으로 삼던 규칙을 이 범위에서 변경한다. 소피아 및 다수 기존 캐릭터의 실제 PNG/초상화/SD를 나란히 비교하여 공통 스타일을 기준으로 엘레나와 리리스만 수정. 엘레나 기존 외모/의상, 리리스 #8 승인 은발/뿔/꼬리/날개 없음 유지. 얼굴형/눈/비율/외곽선/명암/팔레트/도트 밀도/실제 18px 표시 및 렌더러 차이 검수. 초상화와 SD 각각 기준 비교, 기본 원화 먼저 검증 후 해당 감정/애니메이션에 반영. 단순 스케일 변경으로 해결하지 말고 실제 원인 확인, 렌더러 문제라면 렌더러 수정. 다른 캐릭터 전체 재제작 금지. 영향받는 두 캐릭터의 신규 파생 에셋은 기준 확립 후 제작, 다른 작업 계속. #6/#7/#8 유지. 사용자 관찰 기반이며 현재 대화에서 실제 이미지 비교는 미수행. 독립 검수에서 실제 파일 나란히 비교 및 수정 전후 증거 제출."
       }
     ],
     "schedulerRun": {
@@ -69016,5 +69105,5 @@
       "verifiedFrames": 1109
     }
   },
-  "generatedAt": "2026-12-01T00:19:59.949272+00:00"
+  "generatedAt": "2026-12-01T00:22:13.404576+00:00"
 }

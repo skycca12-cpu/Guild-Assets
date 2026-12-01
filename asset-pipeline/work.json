@@ -1,13 +1,17 @@
 {
   "next": [
-    "marta-run-left",
-    "marta-run-right",
     "kyle-sit",
     "kyle-seated",
     "kyle-stand",
-    "kyle-eat"
+    "kyle-eat",
+    "kyle-drink"
   ],
   "history": [
+    {
+      "at": "2026-12-01T00:21:38.937188+00:00",
+      "title": "마르타 양쪽 달리기 재작화",
+      "detail": "이번 실행 신규 26개·112프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 623/2321개·1306/6406프레임. 가까운 다리와 먼 다리의 명암 및 반대쪽 팔 겹침을 새로 그렸습니다. 18px에서 접지의 양쪽 교대와 3·6번 양발 비행을 두 반복 확인했습니다. 다음은 카일의 좌향 착석과 식사·음주입니다. 신규 sophia-sleep 4프레임, sophia-wake 4프레임, sophia-reception-02 4프레임, sophia-reception-04 4프레임, sophia-reception-05 4프레임, sophia-reception-06 4프레임, sophia-reception-07 4프레임, marta-portrait-tired 1프레임, marta-portrait-bewildered 1프레임, marta-sit 4프레임, marta-seated 4프레임, marta-stand 4프레임, marta-eat 6프레임, marta-drink 6프레임, marta-sleep 4프레임, marta-wake 4프레임, sophia-run-down 6프레임, sophia-run-left 6프레임, sophia-run-up 6프레임, sophia-run-right 6프레임, marta-run-down 6프레임, marta-run-left 6프레임, marta-run-up 6프레임, marta-run-right 6프레임, exp-guild-chair-down 1프레임, marta-dialogue-background 1프레임."
+    },
     {
       "at": "2026-12-01T00:19:25.867413+00:00",
       "title": "소피아 4방향 달리기와 마르타 정·후면 달리기",
