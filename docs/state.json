@@ -10277,16 +10277,26 @@
       ],
       "character": "secretary-05",
       "expression": "gentle-smile",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "secretary-05-portrait-02.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796109977933507974,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "1d2685254b3498cb00bfdc4d6a154824ada3feca507dbf2afbfa0534a224ab5d",
+        "visualNotes": "머리를 조금 기울이고 미소를 띠며 허리 위에서 두 손을 편안히 만납니다. 허리 끈과 손의 경계가 보입니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다.",
+        "visualCheckedAt": "2026-12-01T07:26:17.933258+00:00"
+      },
+      "verifiedFrames": 1,
+      "portraitCrop": "waist-to-bottom-edge",
+      "notes": "512×512 투명 상반신 초상화. 의상이 카드 하단에 자연스럽게 이어집니다."
     },
     {
       "id": "secretary-05-portrait-03",
@@ -10301,16 +10311,26 @@
       ],
       "character": "secretary-05",
       "expression": "surprise",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "secretary-05-portrait-03.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796109978368927251,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "7d65a496eef60b815efce900cfbd00582a5ecd0bc35cc4971891e123f78be8ba",
+        "visualNotes": "벌어진 눈과 입, 가슴과 옷깃 가까이 올라온 손으로 놀람이 읽힙니다. 낮은 손이 온전히 보입니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다.",
+        "visualCheckedAt": "2026-12-01T07:26:18.368652+00:00"
+      },
+      "verifiedFrames": 1,
+      "portraitCrop": "waist-to-bottom-edge",
+      "notes": "512×512 투명 상반신 초상화. 의상이 카드 하단에 자연스럽게 이어집니다."
     },
     {
       "id": "secretary-05-portrait-04",
@@ -10325,16 +10345,26 @@
       ],
       "character": "secretary-05",
       "expression": "flustered",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "secretary-05-portrait-04.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796109982101471058,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "fb24e01f0c5e1cfea7746ac9d6d167e154fe5a0e1dcbe344a87deaf2fe588ff2",
+        "visualNotes": "이마 가까이 손을 대고 시선을 비끼며 볼이 붉어집니다. 반대 손과 허리 띠가 온전히 들어옵니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다.",
+        "visualCheckedAt": "2026-12-01T07:26:22.101226+00:00"
+      },
+      "verifiedFrames": 1,
+      "portraitCrop": "waist-to-bottom-edge",
+      "notes": "512×512 투명 상반신 초상화. 의상이 카드 하단에 자연스럽게 이어집니다."
     },
     {
       "id": "secretary-05-portrait-05",
@@ -10349,16 +10379,26 @@
       ],
       "character": "secretary-05",
       "expression": "thoughtful",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "secretary-05-portrait-05.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796109978781705769,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "4eb2d8bb9b3751376fd86c1994691ac9ac6162b28c7c3c18e2f59bee7716f3eb",
+        "visualNotes": "위옆으로 향하는 눈과 턱을 받치는 손, 반대 팔의 지지가 고민으로 읽힙니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다.",
+        "visualCheckedAt": "2026-12-01T07:26:18.781362+00:00"
+      },
+      "verifiedFrames": 1,
+      "portraitCrop": "waist-to-bottom-edge",
+      "notes": "512×512 투명 상반신 초상화. 의상이 카드 하단에 자연스럽게 이어집니다."
     },
     {
       "id": "secretary-05-portrait-06",
@@ -10373,16 +10413,26 @@
       ],
       "character": "secretary-05",
       "expression": "angry",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "secretary-05-portrait-06.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796109983022712791,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "f6e075edbdcb0de58717cc7fe5ff7fe151041b137ce5d0006f64064578a86fc4",
+        "visualNotes": "아래로 모인 눈썹과 곧게 편 어깨, 앞에서 쥔 주먹이 화남으로 읽힙니다. 반대 손과 허리 띠도 온전히 보입니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다.",
+        "visualCheckedAt": "2026-12-01T07:26:23.023347+00:00"
+      },
+      "verifiedFrames": 1,
+      "portraitCrop": "waist-to-bottom-edge",
+      "notes": "512×512 투명 상반신 초상화. 의상이 카드 하단에 자연스럽게 이어집니다."
     },
     {
       "id": "secretary-05-portrait-07",
@@ -10397,16 +10447,26 @@
       ],
       "character": "secretary-05",
       "expression": "broad-laugh",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "secretary-05-portrait-07.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796109979214437975,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "b55591a32143e0dd9540093c56eddd1ac98e7c5195454c868a6386dbe79b9ca6",
+        "visualNotes": "감긴 눈과 고개가 들어 올려지며 크게 웃습니다. 한 손은 가슴, 다른 손은 아래에서 자연스럽게 움직입니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다.",
+        "visualCheckedAt": "2026-12-01T07:26:19.214185+00:00"
+      },
+      "verifiedFrames": 1,
+      "portraitCrop": "waist-to-bottom-edge",
+      "notes": "512×512 투명 상반신 초상화. 의상이 카드 하단에 자연스럽게 이어집니다."
     },
     {
       "id": "secretary-05-portrait-08",
@@ -10421,16 +10481,26 @@
       ],
       "character": "secretary-05",
       "expression": "sad",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "secretary-05-portrait-08.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796109983912324796,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "896fb05d0afc9ed8eb572c59493078494d558a899e7be010aca01257e55b895c",
+        "visualNotes": "내려간 눈과 움츠러든 어깨, 낮게 한 팔을 다른 손이 잡는 모양이 슬픔으로 읽힙니다. 두 손과 허리 장식이 온전히 보입니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다.",
+        "visualCheckedAt": "2026-12-01T07:26:23.912072+00:00"
+      },
+      "verifiedFrames": 1,
+      "portraitCrop": "waist-to-bottom-edge",
+      "notes": "512×512 투명 상반신 초상화. 의상이 카드 하단에 자연스럽게 이어집니다."
     },
     {
       "id": "secretary-05-portrait-09",
@@ -10445,16 +10515,26 @@
       ],
       "character": "secretary-05",
       "expression": "wink",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "secretary-05-portrait-09.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796109979736664083,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "f7593fb36d7c48a7d8a3b270e9dac4b9c349ece6ec580e7521ebb7d3b397b16d",
+        "visualNotes": "한쪽 눈을 감고 옆으로 손을 엽니다. 낮은 손과 손목, 사선 허리 띠는 카드 경계 위에 보입니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다.",
+        "visualCheckedAt": "2026-12-01T07:26:19.736413+00:00"
+      },
+      "verifiedFrames": 1,
+      "portraitCrop": "waist-to-bottom-edge",
+      "notes": "512×512 투명 상반신 초상화. 의상이 카드 하단에 자연스럽게 이어집니다."
     },
     {
       "id": "secretary-06-portrait-01",
@@ -54129,16 +54209,26 @@
       ],
       "character": "secretary-05",
       "expression": "dissatisfied",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "secretary-05-portrait-dissatisfied.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796109980188692128,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "0d2c71de7c5e563630ea042a06ae6d42dbcd9e24b79f6e953c61fb9a96600cc9",
+        "visualNotes": "옆으로 좁아진 눈과 닫힌 입, 가슴에 교차한 두 팔로 불만을 표현합니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다.",
+        "visualCheckedAt": "2026-12-01T07:26:20.188446+00:00"
+      },
+      "verifiedFrames": 1,
+      "portraitCrop": "waist-to-bottom-edge",
+      "notes": "512×512 투명 상반신 초상화. 의상이 카드 하단에 자연스럽게 이어집니다."
     },
     {
       "id": "secretary-05-portrait-shy",
@@ -54153,16 +54243,26 @@
       ],
       "character": "secretary-05",
       "expression": "shy",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "secretary-05-portrait-shy.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796109983490894859,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "8715807a40adadbdd020e58fc2dcd2c53c770948753e1bc22a77dd22046a0a02",
+        "visualNotes": "눈을 내리고 턱을 살짝 당기며 양손으로 손끝을 만집니다. 기본 표정의 포갠 손과 구분됩니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다.",
+        "visualCheckedAt": "2026-12-01T07:26:23.490557+00:00"
+      },
+      "verifiedFrames": 1,
+      "portraitCrop": "waist-to-bottom-edge",
+      "notes": "512×512 투명 상반신 초상화. 의상이 카드 하단에 자연스럽게 이어집니다."
     },
     {
       "id": "secretary-05-portrait-serious",
@@ -54177,16 +54277,26 @@
       ],
       "character": "secretary-05",
       "expression": "serious",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "secretary-05-portrait-serious.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796109980662336249,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "d69b130fb57a6622b08b46ebecd7fb89e65c5b432b9a73cce98589cb38f76348",
+        "visualNotes": "또렷한 정면 시선과 낮게 수평으로 펴는 손의 모양이 진지함으로 읽힙니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다.",
+        "visualCheckedAt": "2026-12-01T07:26:20.662078+00:00"
+      },
+      "verifiedFrames": 1,
+      "portraitCrop": "waist-to-bottom-edge",
+      "notes": "512×512 투명 상반신 초상화. 의상이 카드 하단에 자연스럽게 이어집니다."
     },
     {
       "id": "secretary-05-portrait-tired",
@@ -54201,16 +54311,26 @@
       ],
       "character": "secretary-05",
       "expression": "tired",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "secretary-05-portrait-tired.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796109984392930300,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "b0ff1abed45074ddd80ab332b3ef6ccfaded5fc67556fec5800b063f8366a5de",
+        "visualNotes": "반대쪽 뺨을 손으로 지탱하고 눈과 어깨가 낮아집니다. 힘이 풀린 다른 손을 허리에서 온전히 보여 머리 위를 만지는 당황과 다릅니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다.",
+        "visualCheckedAt": "2026-12-01T07:26:24.392633+00:00"
+      },
+      "verifiedFrames": 1,
+      "portraitCrop": "waist-to-bottom-edge",
+      "notes": "512×512 투명 상반신 초상화. 의상이 카드 하단에 자연스럽게 이어집니다."
     },
     {
       "id": "secretary-05-portrait-bewildered",
@@ -54225,16 +54345,26 @@
       ],
       "character": "secretary-05",
       "expression": "bewildered",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "secretary-05-portrait-bewildered.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796109982558169451,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "c65a10dc74b5b241e8764dc62f8a49c8ef94e16e45880986c51bf1fc291197e4",
+        "visualNotes": "기운 고개와 올라간 눈썹, 양옆에서 펴는 두 손바닥이 윙크나 자신감과 구분됩니다. 옷자락이 하단에 닿습니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다.",
+        "visualCheckedAt": "2026-12-01T07:26:22.557598+00:00"
+      },
+      "verifiedFrames": 1,
+      "portraitCrop": "waist-to-bottom-edge",
+      "notes": "512×512 투명 상반신 초상화. 의상이 카드 하단에 자연스럽게 이어집니다."
     },
     {
       "id": "secretary-05-portrait-confident",
@@ -54249,16 +54379,26 @@
       ],
       "character": "secretary-05",
       "expression": "confident",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "secretary-05-portrait-confident.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796109981146577886,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "3d9fac1c612d61fa01ab647633ac207d9cda4a1eda3be070420a9694a62cc8e9",
+        "visualNotes": "턱을 들고 한 손을 허리에, 다른 손을 열어 내밉니다. 두 손과 허리 끈이 프레임에 온전히 들어옵니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다.",
+        "visualCheckedAt": "2026-12-01T07:26:21.146320+00:00"
+      },
+      "verifiedFrames": 1,
+      "portraitCrop": "waist-to-bottom-edge",
+      "notes": "512×512 투명 상반신 초상화. 의상이 카드 하단에 자연스럽게 이어집니다."
     },
     {
       "id": "secretary-05-portrait-moved",
@@ -54273,16 +54413,26 @@
       ],
       "character": "secretary-05",
       "expression": "moved",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "secretary-05-portrait-moved.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796109981620041975,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "feec6be6e22d3babb1b7231ff128fc1c0a790830a02f356b6d4ddf59f7542792",
+        "visualNotes": "가슴에 손을 대고 반대 손으로 손목을 받치며 눈과 입이 부드러워져 감동으로 읽힙니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다.",
+        "visualCheckedAt": "2026-12-01T07:26:21.619693+00:00"
+      },
+      "verifiedFrames": 1,
+      "portraitCrop": "waist-to-bottom-edge",
+      "notes": "512×512 투명 상반신 초상화. 의상이 카드 하단에 자연스럽게 이어집니다."
     },
     {
       "id": "secretary-06-portrait-dissatisfied",
@@ -74719,14 +74869,14 @@
       "revision": 0
     },
     "초상화": {
-      "done": 296,
+      "done": 311,
       "total": 736,
-      "framesDone": 296,
+      "framesDone": 311,
       "framesTotal": 736,
       "unscoped": 0,
-      "generated": 296,
-      "filePassed": 296,
-      "visualPassed": 296,
+      "generated": 311,
+      "filePassed": 311,
+      "visualPassed": 311,
       "failed": 0,
       "revision": 0
     },
@@ -74900,14 +75050,14 @@
     }
   },
   "totals": {
-    "done": 1080,
+    "done": 1095,
     "total": 2388,
-    "framesDone": 2506,
+    "framesDone": 2521,
     "framesTotal": 6510,
     "unscoped": 0,
-    "generated": 1080,
-    "filePassed": 1080,
-    "visualPassed": 1080,
+    "generated": 1095,
+    "filePassed": 1095,
+    "visualPassed": 1095,
     "failed": 0,
     "revision": 0
   },
@@ -74915,14 +75065,6 @@
     "active": [],
     "revisions": [],
     "remaining": [
-      "secretary-05-portrait-02",
-      "secretary-05-portrait-03",
-      "secretary-05-portrait-04",
-      "secretary-05-portrait-05",
-      "secretary-05-portrait-06",
-      "secretary-05-portrait-07",
-      "secretary-05-portrait-08",
-      "secretary-05-portrait-09",
       "secretary-06-portrait-01",
       "secretary-06-portrait-02",
       "secretary-06-portrait-03",
@@ -75859,13 +76001,6 @@
       "monster-exclusive-01",
       "monster-exclusive-02",
       "monster-exclusive-03",
-      "secretary-05-portrait-dissatisfied",
-      "secretary-05-portrait-shy",
-      "secretary-05-portrait-serious",
-      "secretary-05-portrait-tired",
-      "secretary-05-portrait-bewildered",
-      "secretary-05-portrait-confident",
-      "secretary-05-portrait-moved",
       "secretary-06-portrait-dissatisfied",
       "secretary-06-portrait-shy",
       "secretary-06-portrait-serious",
@@ -76225,14 +76360,19 @@
       "monster-17-portrait-moved"
     ],
     "next": [
-      "secretary-05-portrait-02",
-      "secretary-05-portrait-03",
-      "secretary-05-portrait-04",
-      "secretary-05-portrait-05",
-      "secretary-05-portrait-06",
-      "secretary-05-portrait-07"
+      "secretary-06-portrait-01",
+      "secretary-06-portrait-02",
+      "secretary-06-portrait-03",
+      "secretary-06-portrait-04",
+      "secretary-06-portrait-05",
+      "secretary-06-portrait-06"
     ],
     "history": [
+      {
+        "at": "2026-12-01T07:27:34.659167+00:00",
+        "title": "캐릭터 배경 보류 상태에서 비서 후보 5 표정 완성",
+        "detail": "이번 실행 신규 58개·120프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 1095/2388개·2521/6510프레임. 비서 후보 5의 공통 표정 15종과 윙크를 기존 감정 ID로 등록했습니다. 짧은 곱슬머리와 아이보리색 앞옷, 와인색 소매의 기준 원화를 512px 투명 원본과 밝고 어두운 176×192 단색 시험 카드에서 나란히 검수했습니다. 피곤함과 당황은 다른 손 위치·고개 각도로 그려 구분했습니다. 비서 후보 4·5의 두 역할은 기존 무명 후보 ID에 가정한 역할입니다. 캐릭터별 배경이 비슷하다는 피드백과 신규 배경·재작화 보류를 제작 규정에 남겼습니다. 엘프 공통 생활 동작과 선정한 역할 동작은 18px 및 실제 GIF 두 주기, 수리·가공 소품은 투명 원본과 18px에서 검수했습니다. 실제 게임 배치·표정 전환·동작 트리거는 미검증입니다. 신규 secretary-04-portrait-01 1프레임, secretary-04-portrait-02 1프레임, secretary-04-portrait-03 1프레임, secretary-04-portrait-04 1프레임, secretary-04-portrait-05 1프레임, secretary-04-portrait-06 1프레임, secretary-04-portrait-07 1프레임, secretary-04-portrait-08 1프레임, secretary-04-portrait-09 1프레임, secretary-05-portrait-01 1프레임, secretary-05-portrait-02 1프레임, secretary-05-portrait-03 1프레임, secretary-05-portrait-04 1프레임, secretary-05-portrait-05 1프레임, secretary-05-portrait-06 1프레임, secretary-05-portrait-07 1프레임, secretary-05-portrait-08 1프레임, secretary-05-portrait-09 1프레임, adventurer-01-action-10 4프레임, adventurer-02-action-10 4프레임, adventurer-02-common-402 6프레임, adventurer-02-common-403 6프레임, adventurer-02-common-404 4프레임, adventurer-02-common-405 4프레임, adventurer-02-common-406 4프레임, adventurer-02-common-407 4프레임, adventurer-02-common-408 4프레임, adventurer-02-common-410 6프레임, adventurer-02-common-411 6프레임, adventurer-03-action-01 4프레임, adventurer-03-action-02 4프레임, adventurer-03-action-04 4프레임, adventurer-03-action-10 4프레임, adventurer-04-action-02 4프레임, adventurer-04-action-03 4프레임, adventurer-04-action-04 4프레임, secretary-04-portrait-dissatisfied 1프레임, secretary-04-portrait-shy 1프레임, secretary-04-portrait-serious 1프레임, secretary-04-portrait-tired 1프레임, secretary-04-portrait-bewildered 1프레임, secretary-04-portrait-confident 1프레임, secretary-04-portrait-moved 1프레임, secretary-05-portrait-dissatisfied 1프레임, secretary-05-portrait-shy 1프레임, secretary-05-portrait-serious 1프레임, secretary-05-portrait-tired 1프레임, secretary-05-portrait-bewildered 1프레임, secretary-05-portrait-confident 1프레임, secretary-05-portrait-moved 1프레임, exp-dwarf-charcoal-sack 1프레임, exp-repair-dressed-stone 1프레임, exp-repair-mason-trowel 1프레임, exp-repair-oak-crossbrace 1프레임, exp-lich-copper-inlay-spool 1프레임, exp-dwarf-iron-ingots 1프레임, exp-repair-bronze-hinge 1프레임, exp-workshop-screw-clamp 1프레임."
+      },
       {
         "at": "2026-12-01T07:20:54.729731+00:00",
         "title": "엘프의 남은 공통 생활 동작 및 상자·장비 동작",
@@ -78825,6 +78965,81 @@
     },
     "statusHistory": [
       {
+        "at": "2026-12-01T07:29:38.867257+00:00",
+        "title": "비서 후보 5 기쁨 · 대기 → 완료",
+        "detail": "머리를 조금 기울이고 미소를 띠며 허리 위에서 두 손을 편안히 만납니다. 허리 끈과 손의 경계가 보입니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
+      },
+      {
+        "at": "2026-12-01T07:29:38.867257+00:00",
+        "title": "비서 후보 5 놀람 · 대기 → 완료",
+        "detail": "벌어진 눈과 입, 가슴과 옷깃 가까이 올라온 손으로 놀람이 읽힙니다. 낮은 손이 온전히 보입니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
+      },
+      {
+        "at": "2026-12-01T07:29:38.867257+00:00",
+        "title": "비서 후보 5 당황 · 대기 → 완료",
+        "detail": "이마 가까이 손을 대고 시선을 비끼며 볼이 붉어집니다. 반대 손과 허리 띠가 온전히 들어옵니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
+      },
+      {
+        "at": "2026-12-01T07:29:38.867257+00:00",
+        "title": "비서 후보 5 고민 · 대기 → 완료",
+        "detail": "위옆으로 향하는 눈과 턱을 받치는 손, 반대 팔의 지지가 고민으로 읽힙니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
+      },
+      {
+        "at": "2026-12-01T07:29:38.867257+00:00",
+        "title": "비서 후보 5 분노 · 대기 → 완료",
+        "detail": "아래로 모인 눈썹과 곧게 편 어깨, 앞에서 쥔 주먹이 화남으로 읽힙니다. 반대 손과 허리 띠도 온전히 보입니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
+      },
+      {
+        "at": "2026-12-01T07:29:38.867257+00:00",
+        "title": "비서 후보 5 웃음 · 대기 → 완료",
+        "detail": "감긴 눈과 고개가 들어 올려지며 크게 웃습니다. 한 손은 가슴, 다른 손은 아래에서 자연스럽게 움직입니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
+      },
+      {
+        "at": "2026-12-01T07:29:38.867257+00:00",
+        "title": "비서 후보 5 슬픔 · 대기 → 완료",
+        "detail": "내려간 눈과 움츠러든 어깨, 낮게 한 팔을 다른 손이 잡는 모양이 슬픔으로 읽힙니다. 두 손과 허리 장식이 온전히 보입니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
+      },
+      {
+        "at": "2026-12-01T07:29:38.867257+00:00",
+        "title": "비서 후보 5 윙크 · 대기 → 완료",
+        "detail": "한쪽 눈을 감고 옆으로 손을 엽니다. 낮은 손과 손목, 사선 허리 띠는 카드 경계 위에 보입니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
+      },
+      {
+        "at": "2026-12-01T07:29:38.867257+00:00",
+        "title": "비서 후보 5 · 불만 · 대기 → 완료",
+        "detail": "옆으로 좁아진 눈과 닫힌 입, 가슴에 교차한 두 팔로 불만을 표현합니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
+      },
+      {
+        "at": "2026-12-01T07:29:38.867257+00:00",
+        "title": "비서 후보 5 · 부끄러움 · 대기 → 완료",
+        "detail": "눈을 내리고 턱을 살짝 당기며 양손으로 손끝을 만집니다. 기본 표정의 포갠 손과 구분됩니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
+      },
+      {
+        "at": "2026-12-01T07:29:38.867257+00:00",
+        "title": "비서 후보 5 · 진지함 · 대기 → 완료",
+        "detail": "또렷한 정면 시선과 낮게 수평으로 펴는 손의 모양이 진지함으로 읽힙니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
+      },
+      {
+        "at": "2026-12-01T07:29:38.867257+00:00",
+        "title": "비서 후보 5 · 피곤함 · 대기 → 완료",
+        "detail": "반대쪽 뺨을 손으로 지탱하고 눈과 어깨가 낮아집니다. 힘이 풀린 다른 손을 허리에서 온전히 보여 머리 위를 만지는 당황과 다릅니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
+      },
+      {
+        "at": "2026-12-01T07:29:38.867257+00:00",
+        "title": "비서 후보 5 · 어이없음 · 대기 → 완료",
+        "detail": "기운 고개와 올라간 눈썹, 양옆에서 펴는 두 손바닥이 윙크나 자신감과 구분됩니다. 옷자락이 하단에 닿습니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
+      },
+      {
+        "at": "2026-12-01T07:29:38.867257+00:00",
+        "title": "비서 후보 5 · 자신감 · 대기 → 완료",
+        "detail": "턱을 들고 한 손을 허리에, 다른 손을 열어 내밉니다. 두 손과 허리 끈이 프레임에 온전히 들어옵니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
+      },
+      {
+        "at": "2026-12-01T07:29:38.867257+00:00",
+        "title": "비서 후보 5 · 감동 · 대기 → 완료",
+        "detail": "가슴에 손을 대고 반대 손으로 손목을 받치며 눈과 입이 부드러워져 감동으로 읽힙니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
+      },
+      {
         "at": "2026-12-01T07:22:51.787879+00:00",
         "title": "비서 후보 5 기본 · 대기 → 완료",
         "detail": "짧은 검은 파마 머리, 아이보리색 앞옷과 와인색 소매를 입은 별도 무명 비서 후보입니다. 양손과 허리 끈 끝이 카드 안에 들어오고 아래에는 옷감만 이어집니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
@@ -78898,90 +79113,15 @@
         "at": "2026-12-01T07:15:46.694573+00:00",
         "title": "모험가 2 대화 · 대기 → 완료",
         "detail": "두 발과 허리를 유지하며 한 손바닥을 펴 위로 올렸다가 앞으로 내밉니다. 고개가 따라 움직이고 손이 다시 낮아져 대화의 질의·응답이 읽힙니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T07:15:46.694573+00:00",
-        "title": "모험가 2 쓰러지기 · 대기 → 완료",
-        "detail": "부츠에서 무릎과 손바닥으로 하중이 옮겨지고 팔꿈치와 옆구리가 차례로 낮아집니다. 마지막 머리와 어깨가 팔 위에 놓입니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T07:15:46.694573+00:00",
-        "title": "모험가 2 다시 일어서기 · 대기 → 완료",
-        "detail": "쓰러진 방향으로 머리를 들어 손바닥을 짚고 무릎과 부츠를 골반 밑으로 옮깁니다. 중심을 부츠 위로 옮긴 뒤 다리와 몸통을 폅니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T07:15:46.694573+00:00",
-        "title": "서재 독서 · 대기 → 완료",
-        "detail": "두 발로 서서 가슴 가까이에서 한 팔이 받치고 반대 손가락을 낮추며 좁은 줄을 따라갑니다. 아래쪽에서 한 손을 받치는 착석 독서와 구분됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T07:15:46.694573+00:00",
-        "title": "서재 독서 · 대기 → 완료",
-        "detail": "선 상태에서 아래 손을 고정하고 가슴 높이에서 위쪽 손가락과 시선을 몇 번 옮깁니다. 옷과 귀가 유지되고 높은 게시판 읽기·앉은 독서와 구분됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T07:15:46.694573+00:00",
-        "title": "무기 정비 · 대기 → 완료",
-        "detail": "아래 손이 먼저 받치고 반대 손목이 좁고 낮게 가로질러 닦습니다. 마지막 손이 물러나고 시선이 낮은 작업을 살핍니다. 양 발과 귀의 지지가 일관됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T07:15:46.694573+00:00",
-        "title": "방어구 정비 · 대기 → 완료",
-        "detail": "두 손이 다른 높이에서 벌어져 양쪽을 받치고 다시 몸 앞쪽으로 모입니다. 발은 고정되고 팔을 내리며 자세가 안정돼 한 손 닦기와 다르게 읽힙니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T07:15:46.694573+00:00",
-        "title": "비서 후보 4 · 불만 · 대기 → 완료",
-        "detail": "옆으로 향한 눈과 눌린 입, 가슴에 교차한 양팔이 화남과 구분됩니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
-      },
-      {
-        "at": "2026-12-01T07:15:46.694573+00:00",
-        "title": "비서 후보 4 · 부끄러움 · 대기 → 완료",
-        "detail": "눈을 낮추고 팔을 몸 가까이 둡니다. 맞닿는 손끝이 완결돼 부끄러움이 읽힙니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
-      },
-      {
-        "at": "2026-12-01T07:15:46.694573+00:00",
-        "title": "비서 후보 4 · 진지함 · 대기 → 완료",
-        "detail": "정면 시선과 낮게 고르게 편 손이 진지한 설명으로 읽히며 반대 손이 허리에 놓입니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
-      },
-      {
-        "at": "2026-12-01T07:15:46.694573+00:00",
-        "title": "비서 후보 4 · 피곤함 · 대기 → 완료",
-        "detail": "낮춘 어깨와 눈꺼풀, 관자놀이에 몸을 기대는 손이 피곤함을 표현합니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
-      },
-      {
-        "at": "2026-12-01T07:15:46.694573+00:00",
-        "title": "비서 후보 4 · 어이없음 · 대기 → 완료",
-        "detail": "한쪽으로 기울인 고개와 열린 두 손바닥이 놀람의 올린 한 손과 구분됩니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
-      },
-      {
-        "at": "2026-12-01T07:15:46.694573+00:00",
-        "title": "비서 후보 4 · 자신감 · 대기 → 완료",
-        "detail": "턱이 들리고 한 손을 허리에 댄 채 다른 손을 편안히 내미는 자세입니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
-      },
-      {
-        "at": "2026-12-01T07:15:46.694573+00:00",
-        "title": "비서 후보 4 · 감동 · 대기 → 완료",
-        "detail": "부드러운 눈빛과 가슴에 얹은 손, 반대 손의 지지가 감동을 표현합니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
-      },
-      {
-        "at": "2026-12-01T07:15:46.694573+00:00",
-        "title": "확장 · 제련 화로용 숯 자루 · 대기 → 완료",
-        "detail": "황갈색 자루 가장자리 안에 짙은 푸른빛 숯 조각이 모여 원광석과 구분됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T07:15:46.694573+00:00",
-        "title": "확장 · 복구용 다듬은 석재 · 대기 → 완료",
-        "detail": "수리 벽체와 비슷한 따뜻한 석재 면을 쓰고 모서리가 반듯한 두 블록을 투명 원본과 18px에서 구분했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
       }
     ],
     "schedulerRun": {
-      "at": "2026-12-01T07:21:46.890372+00:00",
+      "at": "2026-12-01T07:28:29.641965+00:00",
       "status": "produced",
-      "detail": "이번 실행 신규 43개·105프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 1080/2388개·2506/6510프레임. 엘프 운반은 머리·왼쪽 복장·부츠를 승인 원화에 가깝게 고친 뒤 재검수했습니다. 경비 상자 열기는 초기 머리·어깨 비율과 마지막 손목 동작을 수정했고, 엘프 상자 열기는 손이 바닥에 닿던 초안을 분리하고 두 발과 무릎만 쓰도록 다시 그렸습니다. 각각 실제 GIF 두 주기를 확인했습니다. 드워프 장비 맞추기와 비서 후보 5 기본 투명 초상화도 기존 ID에 추가했습니다. 게임의 실제 배치와 동작 연동은 미검증입니다. 신규 secretary-04-portrait-01 1프레임, secretary-04-portrait-02 1프레임, secretary-04-portrait-03 1프레임, secretary-04-portrait-04 1프레임, secretary-04-portrait-05 1프레임, secretary-04-portrait-06 1프레임, secretary-04-portrait-07 1프레임, secretary-04-portrait-08 1프레임, secretary-04-portrait-09 1프레임, secretary-05-portrait-01 1프레임, adventurer-01-action-10 4프레임, adventurer-02-action-10 4프레임, adventurer-02-common-402 6프레임, adventurer-02-common-403 6프레임, adventurer-02-common-404 4프레임, adventurer-02-common-405 4프레임, adventurer-02-common-406 4프레임, adventurer-02-common-407 4프레임, adventurer-02-common-408 4프레임, adventurer-02-common-410 6프레임, adventurer-02-common-411 6프레임, adventurer-03-action-01 4프레임, adventurer-03-action-02 4프레임, adventurer-03-action-04 4프레임, adventurer-03-action-10 4프레임, adventurer-04-action-02 4프레임, adventurer-04-action-03 4프레임, adventurer-04-action-04 4프레임, secretary-04-portrait-dissatisfied 1프레임, secretary-04-portrait-shy 1프레임, secretary-04-portrait-serious 1프레임, secretary-04-portrait-tired 1프레임, secretary-04-portrait-bewildered 1프레임, secretary-04-portrait-confident 1프레임, secretary-04-portrait-moved 1프레임, exp-dwarf-charcoal-sack 1프레임, exp-repair-dressed-stone 1프레임, exp-repair-mason-trowel 1프레임, exp-repair-oak-crossbrace 1프레임, exp-lich-copper-inlay-spool 1프레임, exp-dwarf-iron-ingots 1프레임, exp-repair-bronze-hinge 1프레임, exp-workshop-screw-clamp 1프레임.",
-      "verifiedAssets": 1080,
-      "verifiedFrames": 2506
+      "detail": "이번 실행 신규 58개·120프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 1095/2388개·2521/6510프레임. 비서 후보 5의 공통 표정 15종과 윙크를 기존 감정 ID로 등록했습니다. 짧은 곱슬머리와 아이보리색 앞옷, 와인색 소매의 기준 원화를 512px 투명 원본과 밝고 어두운 176×192 단색 시험 카드에서 나란히 검수했습니다. 피곤함과 당황은 다른 손 위치·고개 각도로 그려 구분했습니다. 비서 후보 4·5의 두 역할은 기존 무명 후보 ID에 가정한 역할입니다. 캐릭터별 배경이 비슷하다는 피드백과 신규 배경·재작화 보류를 제작 규정에 남겼습니다. 엘프 공통 생활 동작과 선정한 역할 동작은 18px 및 실제 GIF 두 주기, 수리·가공 소품은 투명 원본과 18px에서 검수했습니다. 실제 게임 배치·표정 전환·동작 트리거는 미검증입니다. 신규 secretary-04-portrait-01 1프레임, secretary-04-portrait-02 1프레임, secretary-04-portrait-03 1프레임, secretary-04-portrait-04 1프레임, secretary-04-portrait-05 1프레임, secretary-04-portrait-06 1프레임, secretary-04-portrait-07 1프레임, secretary-04-portrait-08 1프레임, secretary-04-portrait-09 1프레임, secretary-05-portrait-01 1프레임, secretary-05-portrait-02 1프레임, secretary-05-portrait-03 1프레임, secretary-05-portrait-04 1프레임, secretary-05-portrait-05 1프레임, secretary-05-portrait-06 1프레임, secretary-05-portrait-07 1프레임, secretary-05-portrait-08 1프레임, secretary-05-portrait-09 1프레임, adventurer-01-action-10 4프레임, adventurer-02-action-10 4프레임, adventurer-02-common-402 6프레임, adventurer-02-common-403 6프레임, adventurer-02-common-404 4프레임, adventurer-02-common-405 4프레임, adventurer-02-common-406 4프레임, adventurer-02-common-407 4프레임, adventurer-02-common-408 4프레임, adventurer-02-common-410 6프레임, adventurer-02-common-411 6프레임, adventurer-03-action-01 4프레임, adventurer-03-action-02 4프레임, adventurer-03-action-04 4프레임, adventurer-03-action-10 4프레임, adventurer-04-action-02 4프레임, adventurer-04-action-03 4프레임, adventurer-04-action-04 4프레임, secretary-04-portrait-dissatisfied 1프레임, secretary-04-portrait-shy 1프레임, secretary-04-portrait-serious 1프레임, secretary-04-portrait-tired 1프레임, secretary-04-portrait-bewildered 1프레임, secretary-04-portrait-confident 1프레임, secretary-04-portrait-moved 1프레임, secretary-05-portrait-dissatisfied 1프레임, secretary-05-portrait-shy 1프레임, secretary-05-portrait-serious 1프레임, secretary-05-portrait-tired 1프레임, secretary-05-portrait-bewildered 1프레임, secretary-05-portrait-confident 1프레임, secretary-05-portrait-moved 1프레임, exp-dwarf-charcoal-sack 1프레임, exp-repair-dressed-stone 1프레임, exp-repair-mason-trowel 1프레임, exp-repair-oak-crossbrace 1프레임, exp-lich-copper-inlay-spool 1프레임, exp-dwarf-iron-ingots 1프레임, exp-repair-bronze-hinge 1프레임, exp-workshop-screw-clamp 1프레임.",
+      "verifiedAssets": 1095,
+      "verifiedFrames": 2521
     }
   },
-  "generatedAt": "2026-12-01T07:22:51.787879+00:00"
+  "generatedAt": "2026-12-01T07:29:38.867257+00:00"
 }

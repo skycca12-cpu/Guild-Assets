@@ -1,10 +1,15 @@
 {
   "next": [
-    "비서 후보 5 남은 표정의 투명 원본과 밝고 어두운 단색 검수",
-    "다른 캐릭터의 역할별 소품·공통 동작은 기존 카탈로그 ID를 먼저 확인",
-    "캐릭터 배경은 사용자 재개 요청 이후 위치·시점·조명을 나란히 비교"
+    "기존 양식에서 인간 경비 서재 읽기와 엘프 장비·방어구 정비(adventurer-02-action-03·04) 등 남은 동작을 기존 ID로 검토",
+    "마을과 제작 시설 및 소품은 기준 원화와 역할 중복을 확인한 후 진행",
+    "캐릭터 배경 재개 요청 후에만 장소·시점·구도·광원의 구분 확인"
   ],
   "history": [
+    {
+      "at": "2026-12-01T07:27:34.659167+00:00",
+      "title": "캐릭터 배경 보류 상태에서 비서 후보 5 표정 완성",
+      "detail": "이번 실행 신규 58개·120프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 1095/2388개·2521/6510프레임. 비서 후보 5의 공통 표정 15종과 윙크를 기존 감정 ID로 등록했습니다. 짧은 곱슬머리와 아이보리색 앞옷, 와인색 소매의 기준 원화를 512px 투명 원본과 밝고 어두운 176×192 단색 시험 카드에서 나란히 검수했습니다. 피곤함과 당황은 다른 손 위치·고개 각도로 그려 구분했습니다. 비서 후보 4·5의 두 역할은 기존 무명 후보 ID에 가정한 역할입니다. 캐릭터별 배경이 비슷하다는 피드백과 신규 배경·재작화 보류를 제작 규정에 남겼습니다. 엘프 공통 생활 동작과 선정한 역할 동작은 18px 및 실제 GIF 두 주기, 수리·가공 소품은 투명 원본과 18px에서 검수했습니다. 실제 게임 배치·표정 전환·동작 트리거는 미검증입니다. 신규 secretary-04-portrait-01 1프레임, secretary-04-portrait-02 1프레임, secretary-04-portrait-03 1프레임, secretary-04-portrait-04 1프레임, secretary-04-portrait-05 1프레임, secretary-04-portrait-06 1프레임, secretary-04-portrait-07 1프레임, secretary-04-portrait-08 1프레임, secretary-04-portrait-09 1프레임, secretary-05-portrait-01 1프레임, secretary-05-portrait-02 1프레임, secretary-05-portrait-03 1프레임, secretary-05-portrait-04 1프레임, secretary-05-portrait-05 1프레임, secretary-05-portrait-06 1프레임, secretary-05-portrait-07 1프레임, secretary-05-portrait-08 1프레임, secretary-05-portrait-09 1프레임, adventurer-01-action-10 4프레임, adventurer-02-action-10 4프레임, adventurer-02-common-402 6프레임, adventurer-02-common-403 6프레임, adventurer-02-common-404 4프레임, adventurer-02-common-405 4프레임, adventurer-02-common-406 4프레임, adventurer-02-common-407 4프레임, adventurer-02-common-408 4프레임, adventurer-02-common-410 6프레임, adventurer-02-common-411 6프레임, adventurer-03-action-01 4프레임, adventurer-03-action-02 4프레임, adventurer-03-action-04 4프레임, adventurer-03-action-10 4프레임, adventurer-04-action-02 4프레임, adventurer-04-action-03 4프레임, adventurer-04-action-04 4프레임, secretary-04-portrait-dissatisfied 1프레임, secretary-04-portrait-shy 1프레임, secretary-04-portrait-serious 1프레임, secretary-04-portrait-tired 1프레임, secretary-04-portrait-bewildered 1프레임, secretary-04-portrait-confident 1프레임, secretary-04-portrait-moved 1프레임, secretary-05-portrait-dissatisfied 1프레임, secretary-05-portrait-shy 1프레임, secretary-05-portrait-serious 1프레임, secretary-05-portrait-tired 1프레임, secretary-05-portrait-bewildered 1프레임, secretary-05-portrait-confident 1프레임, secretary-05-portrait-moved 1프레임, exp-dwarf-charcoal-sack 1프레임, exp-repair-dressed-stone 1프레임, exp-repair-mason-trowel 1프레임, exp-repair-oak-crossbrace 1프레임, exp-lich-copper-inlay-spool 1프레임, exp-dwarf-iron-ingots 1프레임, exp-repair-bronze-hinge 1프레임, exp-workshop-screw-clamp 1프레임."
+    },
     {
       "at": "2026-12-01T07:20:54.729731+00:00",
       "title": "엘프의 남은 공통 생활 동작 및 상자·장비 동작",
