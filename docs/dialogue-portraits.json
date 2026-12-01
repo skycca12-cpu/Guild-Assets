@@ -257,11 +257,13 @@
         },
         "angry": {
           "assetId": "bram-portrait-06",
-          "available": false
+          "available": true,
+          "image": "assets/bram-portrait-06/bram-portrait-06.png"
         },
         "broad-laugh": {
           "assetId": "bram-portrait-07",
-          "available": false
+          "available": true,
+          "image": "assets/bram-portrait-07/bram-portrait-07.png"
         },
         "sad": {
           "assetId": "bram-portrait-08",
@@ -270,7 +272,8 @@
         },
         "wink": {
           "assetId": "bram-portrait-09",
-          "available": false
+          "available": true,
+          "image": "assets/bram-portrait-09/bram-portrait-09.png"
         },
         "dissatisfied": {
           "assetId": "bram-portrait-dissatisfied",
@@ -311,6 +314,18 @@
           "available": true,
           "image": "assets/bram-portrait-show-muscles/bram-portrait-show-muscles.png"
         }
+      },
+      "background": {
+        "assetId": "bram-dialogue-background",
+        "image": "assets/bram-dialogue-background/bram-dialogue-background.png",
+        "size": [
+          512,
+          512
+        ],
+        "drawOrder": [
+          "background",
+          "portrait"
+        ]
       }
     },
     "belpina": {
@@ -435,7 +450,8 @@
         },
         "surprise": {
           "assetId": "kyle-portrait-03",
-          "available": false
+          "available": true,
+          "image": "assets/kyle-portrait-03/kyle-portrait-03.png"
         },
         "flustered": {
           "assetId": "kyle-portrait-04",
@@ -454,15 +470,18 @@
         },
         "broad-laugh": {
           "assetId": "kyle-portrait-07",
-          "available": false
+          "available": true,
+          "image": "assets/kyle-portrait-07/kyle-portrait-07.png"
         },
         "sad": {
           "assetId": "kyle-portrait-08",
-          "available": false
+          "available": true,
+          "image": "assets/kyle-portrait-08/kyle-portrait-08.png"
         },
         "wink": {
           "assetId": "kyle-portrait-09",
-          "available": false
+          "available": true,
+          "image": "assets/kyle-portrait-09/kyle-portrait-09.png"
         },
         "dissatisfied": {
           "assetId": "kyle-portrait-dissatisfied",
@@ -507,6 +526,18 @@
           "available": true,
           "image": "assets/kyle-portrait-sweat-after-mistake/kyle-portrait-sweat-after-mistake.png"
         }
+      },
+      "background": {
+        "assetId": "kyle-dialogue-background",
+        "image": "assets/kyle-dialogue-background/kyle-dialogue-background.png",
+        "size": [
+          512,
+          512
+        ],
+        "drawOrder": [
+          "background",
+          "portrait"
+        ]
       }
     },
     "player": {

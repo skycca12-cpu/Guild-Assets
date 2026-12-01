@@ -32635,5 +32635,31 @@
     "interaction": false,
     "designAssumption": "국물·배식 동작 등에 합성할 수 있는 별도 빈 질그릇. 기존 평평한 접시와 깊은 식기형을 구분한다.",
     "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증"
+  },
+  {
+    "id": "bram-dialogue-background",
+    "category": "초상화",
+    "title": "브람 · 수리 작업대 배경",
+    "frames": 1,
+    "kind": "portrait-background",
+    "size": [
+      512,
+      512
+    ],
+    "interaction": false,
+    "character": "bram"
+  },
+  {
+    "id": "kyle-dialogue-background",
+    "category": "초상화",
+    "title": "카일 · 길드 기록실 배경",
+    "frames": 1,
+    "kind": "portrait-background",
+    "size": [
+      512,
+      512
+    ],
+    "interaction": false,
+    "character": "kyle"
   }
 ]

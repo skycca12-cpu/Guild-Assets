@@ -109,6 +109,8 @@ def expand_catalog(rows):
     return expanded
 
 PORTRAIT_BACKGROUNDS = {
+    "bram": "브람 · 수리 작업대 배경",
+    "kyle": "카일 · 길드 기록실 배경",
     "belpina": "벨피나 · 지하 길드 휴게실 배경",
     "elena": "엘레나 · 길드 접수대 배경",
     "lilith": "리리스 · 계약 문서고 배경",
