@@ -1,0 +1,410 @@
+{
+  "schema_version": 1,
+  "status": "draft",
+  "batch_id": "20261201-1615-h04",
+  "source": "content-pipeline/README.md; content-pipeline/EXPANSION-2026-11-30.md; asset-pipeline/staff.json; issue #11; 1515 outbox; 20261201-manual-0314 스키마 확인",
+  "integration_notes": "기존 미업로드 700개와 정규화 문장 및 제목 대조. 원격 전수 중복 및 의미 중복 검수 미완료. 신규 사건의 구현 조건과 배치 스키마 AI Studio 검수 대기. 그래픽 변경 없음.",
+  "scenes": [
+    {
+      "id": "scene_b20261201-1615-h04_salary_receipt",
+      "title": "급여 봉투 재확인 요청",
+      "category": "advice",
+      "location": "human_guild",
+      "participants": [
+        "elena",
+        "player"
+      ],
+      "required_event": "salary_receipt_observed",
+      "conditions_provisional": true,
+      "secret": false,
+      "cooldown_game_days": 7,
+      "action": "엘레나가 실제 지급 전 급여 봉투와 장부의 대상자 불일치를 발견해 주인공에게 비밀 없이 보고한다",
+      "condition_notes": "명시된 실제 행동·결과 및 발화자/상대의 현장 존재와 목격 확인 후 순서대로 출력. 각 발화 전 해당 행동 단계와 상대의 청취 가능 여부 재확인, 불충족 시 중단. 동일 사건 인스턴스 재생 금지. 인간 직원만 양쪽 길드 이동 가능; 몬스터는 인간 길드 출입 금지; 일반 모험가는 비밀 구역 출입 및 청취 금지. 역할 별칭, 장소 세부 위치, 이벤트 키, 시설 보유·상태, 쿨다운은 잠정. AI Studio 검수 전 발동 금지. 게임 수치·재고·보상은 대사만으로 변경하지 않음.",
+      "visibility": "공개 가능; 비밀 언급 금지",
+      "presentation": "direct_dialogue_provisional",
+      "lines": [
+        {
+          "id": "b20261201-1615-h04_salary_receipt_1",
+          "speaker": "elena",
+          "addressee": [
+            "player"
+          ],
+          "text": "마스터, 봉투 이름과 장부 지급 대상이 하나 다릅니다.",
+          "emotion": "집중",
+          "translation_key": "b20261201-1615-h04_salary_receipt_1",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261201-1615-h04_salary_receipt_2"
+        },
+        {
+          "id": "b20261201-1615-h04_salary_receipt_2",
+          "speaker": "player",
+          "addressee": [
+            "elena"
+          ],
+          "text": "지급은 잠시 멈추고 명단부터 대조해 주세요.",
+          "emotion": "신중",
+          "translation_key": "b20261201-1615-h04_salary_receipt_2",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261201-1615-h04_salary_receipt_3"
+        },
+        {
+          "id": "b20261201-1615-h04_salary_receipt_3",
+          "speaker": "elena",
+          "addressee": [
+            "player"
+          ],
+          "text": "확인했습니다. 봉투 두 개의 자리가 바뀌었네요.",
+          "emotion": "안도",
+          "translation_key": "b20261201-1615-h04_salary_receipt_3",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261201-1615-h04_salary_receipt_4"
+        },
+        {
+          "id": "b20261201-1615-h04_salary_receipt_4",
+          "speaker": "player",
+          "addressee": [
+            "elena"
+          ],
+          "text": "미리 발견해 주셔서 감사합니다. 다시 확인한 뒤 지급하죠.",
+          "emotion": "감사",
+          "translation_key": "b20261201-1615-h04_salary_receipt_4",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261201-1615-h04_salary_receipt_5"
+        },
+        {
+          "id": "b20261201-1615-h04_salary_receipt_5",
+          "speaker": "elena",
+          "addressee": [
+            "player"
+          ],
+          "text": "봉투가 서로 월급을 바꿔 받으려 했군요.",
+          "emotion": "장난",
+          "translation_key": "b20261201-1615-h04_salary_receipt_5",
+          "requires_present_and_event_knowledge": true
+        }
+      ]
+    },
+    {
+      "id": "scene_b20261201-1615-h04_advice_late_shift",
+      "title": "휴가 신청 겹침 조언",
+      "category": "advice",
+      "location": "human_guild",
+      "participants": [
+        "kyle",
+        "player"
+      ],
+      "required_event": "advice_late_shift_observed",
+      "conditions_provisional": true,
+      "secret": false,
+      "cooldown_game_days": 7,
+      "action": "카일이 실제 직원 휴가 요청과 근무표의 겹침을 확인하고 주인공에게 당사자와 일정 협의 필요성을 보고한다",
+      "condition_notes": "명시된 실제 행동·결과 및 발화자/상대의 현장 존재와 목격 확인 후 순서대로 출력. 각 발화 전 해당 행동 단계와 상대의 청취 가능 여부 재확인, 불충족 시 중단. 동일 사건 인스턴스 재생 금지. 인간 직원만 양쪽 길드 이동 가능; 몬스터는 인간 길드 출입 금지; 일반 모험가는 비밀 구역 출입 및 청취 금지. 역할 별칭, 장소 세부 위치, 이벤트 키, 시설 보유·상태, 쿨다운은 잠정. AI Studio 검수 전 발동 금지. 게임 수치·재고·보상은 대사만으로 변경하지 않음.",
+      "visibility": "공개 가능; 비밀 언급 금지",
+      "presentation": "direct_dialogue_provisional",
+      "lines": [
+        {
+          "id": "b20261201-1615-h04_advice_late_shift_1",
+          "speaker": "kyle",
+          "addressee": [
+            "player"
+          ],
+          "text": "마스터, 같은 시간에 쉬겠다는 신청이 겹쳤습니다.",
+          "emotion": "걱정",
+          "translation_key": "b20261201-1615-h04_advice_late_shift_1",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261201-1615-h04_advice_late_shift_2"
+        },
+        {
+          "id": "b20261201-1615-h04_advice_late_shift_2",
+          "speaker": "player",
+          "addressee": [
+            "kyle"
+          ],
+          "text": "남는 인원으로 업무를 감당할 수 있는지 먼저 봐 주세요.",
+          "emotion": "신중",
+          "translation_key": "b20261201-1615-h04_advice_late_shift_2",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261201-1615-h04_advice_late_shift_3"
+        },
+        {
+          "id": "b20261201-1615-h04_advice_late_shift_3",
+          "speaker": "kyle",
+          "addressee": [
+            "player"
+          ],
+          "text": "현재 표대로라면 접수 자리가 한동안 빕니다.",
+          "emotion": "설명",
+          "translation_key": "b20261201-1615-h04_advice_late_shift_3",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261201-1615-h04_advice_late_shift_4"
+        },
+        {
+          "id": "b20261201-1615-h04_advice_late_shift_4",
+          "speaker": "player",
+          "addressee": [
+            "kyle"
+          ],
+          "text": "당사자들과 대체 근무나 다른 일정을 상의해 보죠.",
+          "emotion": "배려",
+          "translation_key": "b20261201-1615-h04_advice_late_shift_4",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261201-1615-h04_advice_late_shift_5"
+        },
+        {
+          "id": "b20261201-1615-h04_advice_late_shift_5",
+          "speaker": "kyle",
+          "addressee": [
+            "player"
+          ],
+          "text": "알겠습니다. 의자만 출근하는 상황은 막겠습니다.",
+          "emotion": "안도",
+          "translation_key": "b20261201-1615-h04_advice_late_shift_5",
+          "requires_present_and_event_knowledge": true
+        }
+      ]
+    },
+    {
+      "id": "scene_b20261201-1615-h04_actor_whistle",
+      "title": "퇴장 신호의 다른 소리",
+      "category": "dungeon",
+      "location": "dungeon_staff_area",
+      "participants": [
+        "skeleton_actor",
+        "ethan"
+      ],
+      "required_event": "actor_whistle_observed",
+      "conditions_provisional": true,
+      "secret": true,
+      "cooldown_game_days": 7,
+      "action": "일반 모험가가 없는 직원 전용 구역에서 스켈레톤과 에단이 실제 연기 연습용 신호음과 휴식 알림이 혼동되는 현상을 확인해 구분된 신호를 시험한다",
+      "condition_notes": "명시된 실제 행동·결과 및 발화자/상대의 현장 존재와 목격 확인 후 순서대로 출력. 각 발화 전 해당 행동 단계와 상대의 청취 가능 여부 재확인, 불충족 시 중단. 동일 사건 인스턴스 재생 금지. 인간 직원만 양쪽 길드 이동 가능; 몬스터는 인간 길드 출입 금지; 일반 모험가는 비밀 구역 출입 및 청취 금지. 역할 별칭, 장소 세부 위치, 이벤트 키, 시설 보유·상태, 쿨다운은 잠정. AI Studio 검수 전 발동 금지. 게임 수치·재고·보상은 대사만으로 변경하지 않음.",
+      "visibility": "비밀 인지자만 청취; 일반 모험가 제외",
+      "presentation": "ambient_bubbles",
+      "lines": [
+        {
+          "id": "b20261201-1615-h04_actor_whistle_1",
+          "speaker": "skeleton_actor",
+          "addressee": [
+            "ethan"
+          ],
+          "text": "쓰러질 준비 했는데 다들 식탁으로 가더라.",
+          "emotion": "난감",
+          "translation_key": "b20261201-1615-h04_actor_whistle_1",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261201-1615-h04_actor_whistle_2"
+        },
+        {
+          "id": "b20261201-1615-h04_actor_whistle_2",
+          "speaker": "ethan",
+          "addressee": [
+            "skeleton_actor"
+          ],
+          "text": "연습 신호가 휴식 종이랑 비슷했어.",
+          "emotion": "설명",
+          "translation_key": "b20261201-1615-h04_actor_whistle_2",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261201-1615-h04_actor_whistle_3"
+        },
+        {
+          "id": "b20261201-1615-h04_actor_whistle_3",
+          "speaker": "skeleton_actor",
+          "addressee": [
+            "ethan"
+          ],
+          "text": "그럼 오늘 내 상대는 점심이었나 봐.",
+          "emotion": "장난",
+          "translation_key": "b20261201-1615-h04_actor_whistle_3",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261201-1615-h04_actor_whistle_4"
+        },
+        {
+          "id": "b20261201-1615-h04_actor_whistle_4",
+          "speaker": "ethan",
+          "addressee": [
+            "skeleton_actor"
+          ],
+          "text": "이번엔 신호를 다르게 해 볼게. 헷갈리는지 들어 봐.",
+          "emotion": "집중",
+          "translation_key": "b20261201-1615-h04_actor_whistle_4",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261201-1615-h04_actor_whistle_5"
+        },
+        {
+          "id": "b20261201-1615-h04_actor_whistle_5",
+          "speaker": "skeleton_actor",
+          "addressee": [
+            "ethan"
+          ],
+          "text": "좋아, 이제 배고파서 쓰러지는 거랑 구분되겠어.",
+          "emotion": "안도",
+          "translation_key": "b20261201-1615-h04_actor_whistle_5",
+          "requires_present_and_event_knowledge": true
+        }
+      ]
+    },
+    {
+      "id": "scene_b20261201-1615-h04_adventurer_map_fold",
+      "title": "공개 안내 지도 접는 방향",
+      "category": "adventurer",
+      "location": "human_guild",
+      "participants": [
+        "adventurer",
+        "sophia"
+      ],
+      "required_event": "adventurer_map_fold_observed",
+      "conditions_provisional": true,
+      "secret": false,
+      "cooldown_game_days": 7,
+      "action": "공개 접수대에서 일반 모험가가 실제 공개 지도 접힘으로 길을 잘못 읽고 소피아가 공개 통행 경로만 안내한다",
+      "condition_notes": "명시된 실제 행동·결과 및 발화자/상대의 현장 존재와 목격 확인 후 순서대로 출력. 각 발화 전 해당 행동 단계와 상대의 청취 가능 여부 재확인, 불충족 시 중단. 동일 사건 인스턴스 재생 금지. 인간 직원만 양쪽 길드 이동 가능; 몬스터는 인간 길드 출입 금지; 일반 모험가는 비밀 구역 출입 및 청취 금지. 역할 별칭, 장소 세부 위치, 이벤트 키, 시설 보유·상태, 쿨다운은 잠정. AI Studio 검수 전 발동 금지. 게임 수치·재고·보상은 대사만으로 변경하지 않음.",
+      "visibility": "공개 가능; 비밀 언급 금지",
+      "presentation": "ambient_bubbles",
+      "lines": [
+        {
+          "id": "b20261201-1615-h04_adventurer_map_fold_1",
+          "speaker": "adventurer",
+          "addressee": [
+            "sophia"
+          ],
+          "text": "길이 지도 가운데서 갑자기 사라집니다.",
+          "emotion": "당황",
+          "translation_key": "b20261201-1615-h04_adventurer_map_fold_1",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261201-1615-h04_adventurer_map_fold_2"
+        },
+        {
+          "id": "b20261201-1615-h04_adventurer_map_fold_2",
+          "speaker": "sophia",
+          "addressee": [
+            "adventurer"
+          ],
+          "text": "접힌 부분을 한 번 더 펼쳐 보세요.",
+          "emotion": "친근",
+          "translation_key": "b20261201-1615-h04_adventurer_map_fold_2",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261201-1615-h04_adventurer_map_fold_3"
+        },
+        {
+          "id": "b20261201-1615-h04_adventurer_map_fold_3",
+          "speaker": "adventurer",
+          "addressee": [
+            "sophia"
+          ],
+          "text": "아, 길이 끊긴 게 아니라 제 손이 가리고 있었군요.",
+          "emotion": "안도",
+          "translation_key": "b20261201-1615-h04_adventurer_map_fold_3",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261201-1615-h04_adventurer_map_fold_4"
+        },
+        {
+          "id": "b20261201-1615-h04_adventurer_map_fold_4",
+          "speaker": "sophia",
+          "addressee": [
+            "adventurer"
+          ],
+          "text": "필요하시면 출발 전에 공개 안내 경로를 같이 확인해 드릴게요.",
+          "emotion": "배려",
+          "translation_key": "b20261201-1615-h04_adventurer_map_fold_4",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261201-1615-h04_adventurer_map_fold_5"
+        },
+        {
+          "id": "b20261201-1615-h04_adventurer_map_fold_5",
+          "speaker": "adventurer",
+          "addressee": [
+            "sophia"
+          ],
+          "text": "제 첫 탐험은 지도 접힌 골짜기였네요.",
+          "emotion": "장난",
+          "translation_key": "b20261201-1615-h04_adventurer_map_fold_5",
+          "requires_present_and_event_knowledge": true
+        }
+      ]
+    },
+    {
+      "id": "scene_b20261201-1615-h04_dragon_cushion_tea",
+      "title": "드래곤과 직원의 조용한 차 자리",
+      "category": "social",
+      "location": "monster_guild",
+      "participants": [
+        "sophia",
+        "dragon"
+      ],
+      "required_event": "dragon_cushion_tea_observed",
+      "conditions_provisional": true,
+      "secret": true,
+      "cooldown_game_days": 7,
+      "action": "드래곤이 보유 휴게실에 몸을 안전하게 둘 수 있고 소피아가 휴식 중 차를 마시며 드래곤이 옆자리 통행을 위해 꼬리를 접는다",
+      "condition_notes": "명시된 실제 행동·결과 및 발화자/상대의 현장 존재와 목격 확인 후 순서대로 출력. 각 발화 전 해당 행동 단계와 상대의 청취 가능 여부 재확인, 불충족 시 중단. 동일 사건 인스턴스 재생 금지. 인간 직원만 양쪽 길드 이동 가능; 몬스터는 인간 길드 출입 금지; 일반 모험가는 비밀 구역 출입 및 청취 금지. 역할 별칭, 장소 세부 위치, 이벤트 키, 시설 보유·상태, 쿨다운은 잠정. AI Studio 검수 전 발동 금지. 게임 수치·재고·보상은 대사만으로 변경하지 않음.",
+      "visibility": "비밀 인지자만 청취; 일반 모험가 제외",
+      "presentation": "ambient_bubbles_and_optional_illustration",
+      "lines": [
+        {
+          "id": "b20261201-1615-h04_dragon_cushion_tea_1",
+          "speaker": "sophia",
+          "addressee": [
+            "dragon"
+          ],
+          "text": "옆에 앉아도 괜찮을까요?",
+          "emotion": "친근",
+          "translation_key": "b20261201-1615-h04_dragon_cushion_tea_1",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261201-1615-h04_dragon_cushion_tea_2"
+        },
+        {
+          "id": "b20261201-1615-h04_dragon_cushion_tea_2",
+          "speaker": "dragon",
+          "addressee": [
+            "sophia"
+          ],
+          "text": "그래. 꼬리는 이쪽으로 감아 두지.",
+          "emotion": "배려",
+          "translation_key": "b20261201-1615-h04_dragon_cushion_tea_2",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261201-1615-h04_dragon_cushion_tea_3"
+        },
+        {
+          "id": "b20261201-1615-h04_dragon_cushion_tea_3",
+          "speaker": "sophia",
+          "addressee": [
+            "dragon"
+          ],
+          "text": "고마워요. 오늘은 여기가 제일 조용하네요.",
+          "emotion": "기쁨",
+          "translation_key": "b20261201-1615-h04_dragon_cushion_tea_3",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261201-1615-h04_dragon_cushion_tea_4"
+        },
+        {
+          "id": "b20261201-1615-h04_dragon_cushion_tea_4",
+          "speaker": "dragon",
+          "addressee": [
+            "sophia"
+          ],
+          "text": "내가 하품만 하지 않으면 그렇겠지.",
+          "emotion": "장난",
+          "translation_key": "b20261201-1615-h04_dragon_cushion_tea_4",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261201-1615-h04_dragon_cushion_tea_5"
+        },
+        {
+          "id": "b20261201-1615-h04_dragon_cushion_tea_5",
+          "speaker": "sophia",
+          "addressee": [
+            "dragon"
+          ],
+          "text": "그럼 차부터 마셔요. 하품할 땐 제가 잠깐 찻잔을 내려놓을게요.",
+          "emotion": "친근",
+          "translation_key": "b20261201-1615-h04_dragon_cushion_tea_5",
+          "requires_present_and_event_knowledge": true
+        }
+      ],
+      "illustration": {
+        "trigger": "dragon_cushion_tea_observed",
+        "composition": "승인 드래곤 크기 및 외형에 맞는 지하 휴게실, 통로 확보, 완전히 착의한 소피아가 차를 마시며 드래곤과 쉬는 따뜻한 장면. 글자 없음.",
+        "delivery": "선택 아이콘으로 감상; 미감상 시 실제 행동 지속; 대사 별도 다국어; 추억 갤러리 재감상",
+        "provisional": true
+      }
+    }
+  ]
+}
