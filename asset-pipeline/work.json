@@ -10,6 +10,11 @@
   ],
   "history": [
     {
+      "at": "2026-12-01T00:32:13.766966+00:00",
+      "title": "리리스 좌향 착석·기상 이슈 #13 재검수",
+      "detail": "이번 실행 신규 31개·136프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 636/2321개·1332/6406프레임. 리리스 착석 1번과 일어서기 4번을 다시 그렸습니다. 좌향 정지, 착석 유지와 대기 연결을 96px와 18px에서 보고 실제 저장 GIF 두 주기를 확인했습니다. 이번 이슈의 다른 승인 에셋 10개는 기존 파일과 검수 서명이 일치해 새 이슈 버전에 연결했습니다. 최종 미게시 후보 0개. 접수 소품 및 가구 결합은 미리보기에서 확인했으며 실제 게임 연동은 미검증입니다. 신규 sophia-sleep 4프레임, sophia-wake 4프레임, kyle-sit 4프레임, kyle-seated 4프레임, kyle-stand 4프레임, kyle-eat 6프레임, kyle-drink 6프레임, sophia-reception-02 4프레임, sophia-reception-04 4프레임, sophia-reception-05 4프레임, sophia-reception-06 4프레임, sophia-reception-07 4프레임, marta-portrait-tired 1프레임, marta-portrait-bewildered 1프레임, marta-sit 4프레임, marta-seated 4프레임, marta-stand 4프레임, marta-eat 6프레임, marta-drink 6프레임, marta-sleep 4프레임, marta-wake 4프레임, sophia-run-down 6프레임, sophia-run-left 6프레임, sophia-run-up 6프레임, sophia-run-right 6프레임, marta-run-down 6프레임, marta-run-left 6프레임, marta-run-up 6프레임, marta-run-right 6프레임, exp-guild-chair-down 1프레임, marta-dialogue-background 1프레임."
+    },
+    {
       "at": "2026-12-01T00:24:19.405224+00:00",
       "title": "카일 착석 전환과 식사·음주",
       "detail": "이번 실행 신규 31개·136프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 628/2321개·1330/6406프레임. 앉기→착석 유지→일어서기 순서와 앞·뒤로 달라지는 식사·음주 목 움직임을 18px에서도 검수했습니다. 좌향 의자와 빵·잔을 별도 합성에서 확인했습니다. 다음은 카일 수면·기상·청소 및 달리기입니다. 신규 sophia-sleep 4프레임, sophia-wake 4프레임, kyle-sit 4프레임, kyle-seated 4프레임, kyle-stand 4프레임, kyle-eat 6프레임, kyle-drink 6프레임, sophia-reception-02 4프레임, sophia-reception-04 4프레임, sophia-reception-05 4프레임, sophia-reception-06 4프레임, sophia-reception-07 4프레임, marta-portrait-tired 1프레임, marta-portrait-bewildered 1프레임, marta-sit 4프레임, marta-seated 4프레임, marta-stand 4프레임, marta-eat 6프레임, marta-drink 6프레임, marta-sleep 4프레임, marta-wake 4프레임, sophia-run-down 6프레임, sophia-run-left 6프레임, sophia-run-up 6프레임, sophia-run-right 6프레임, marta-run-down 6프레임, marta-run-left 6프레임, marta-run-up 6프레임, marta-run-right 6프레임, exp-guild-chair-down 1프레임, marta-dialogue-background 1프레임."
