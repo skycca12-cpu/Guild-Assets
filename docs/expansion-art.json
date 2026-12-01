@@ -71,9 +71,13 @@
         "adventurer-03-static-down",
         "adventurer-03-static-left",
         "adventurer-03-static-up",
-        "adventurer-03-static-right"
+        "adventurer-03-static-right",
+        "adventurer-04-static-down",
+        "adventurer-04-static-left",
+        "adventurer-04-static-up",
+        "adventurer-04-static-right"
       ],
-      "pending": "기존 번호의 종족과 역할을 기록합니다. 모험가 1·2·3 외 미배정 종족(수인 포함), 추가 모션 수량과 실제 게임 ID는 확인이 필요합니다.",
+      "pending": "기존 모험가 1–4에 서로 다른 종족과 역할 외형을 적용했습니다. 미배정 모험가의 종족·직업 수량과 실제 게임 ID 연결은 미확정입니다.",
       "designAssumptions": [
         {
           "characterId": "adventurer-01",
@@ -92,6 +96,12 @@
           "species": "dwarf",
           "role": "craft-courier",
           "notes": "기존 모험가 3은 덩치가 낮고 두꺼운 성인 드워프 기술물품 운반인으로 가정합니다. 검붉은 짧은 수염, 푸른빛 패딩 조끼·황토색 목수건·굵은 작업화, 인물 기준 왼쪽 주머니와 오른쪽 어깨의 끈을 유지합니다. 실제 종족·직업·게임 연결은 미검증입니다."
+        },
+        {
+          "characterId": "adventurer-04",
+          "species": "rabbit-person",
+          "role": "herbalist",
+          "notes": "기존 모험가 4는 토끼 수인 순회 약초사로 가정합니다. 서로 구분되는 긴 귀와 작은 밝은 꼬리, 갈회색 머리와 털, 자주색 앞치마와 밝은 아마 깃, 허리 끈과 약초 장식을 유지합니다. 실제 게임 ID와 종족·역할 매핑은 미검증입니다."
         }
       ]
     },

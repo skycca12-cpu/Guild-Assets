@@ -1,0 +1,29 @@
+{
+  "pngs": [
+    "adventurer-01_collapse_01.png",
+    "adventurer-01_collapse_02.png",
+    "adventurer-01_collapse_03.png",
+    "adventurer-01_collapse_04.png",
+    "adventurer-01_collapse_05.png",
+    "adventurer-01_collapse_06.png"
+  ],
+  "durationsMs": [
+    210,
+    160,
+    140,
+    150,
+    190,
+    350
+  ],
+  "footAnchor": {
+    "x": 48,
+    "y": 92
+  },
+  "sheet": "adventurer-01_collapse_sheet.png",
+  "gif": "adventurer-01_collapse_loop.gif",
+  "gifLayout": "elena-review",
+  "preview": "adventurer-01_collapse_preview.png",
+  "sourceMetadata": "adventurer-01_collapse_animation.json",
+  "loop": false,
+  "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
+}

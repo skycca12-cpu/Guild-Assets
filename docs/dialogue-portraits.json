@@ -1361,35 +1361,43 @@
         },
         "gentle-smile": {
           "assetId": "adventurer-01-portrait-gentle-smile",
-          "available": false
+          "available": true,
+          "image": "assets/adventurer-01-portrait-gentle-smile/adventurer-01-portrait-gentle-smile.png"
         },
         "broad-laugh": {
           "assetId": "adventurer-01-portrait-broad-laugh",
-          "available": false
+          "available": true,
+          "image": "assets/adventurer-01-portrait-broad-laugh/adventurer-01-portrait-broad-laugh.png"
         },
         "surprise": {
           "assetId": "adventurer-01-portrait-surprise",
-          "available": false
+          "available": true,
+          "image": "assets/adventurer-01-portrait-surprise/adventurer-01-portrait-surprise.png"
         },
         "flustered": {
           "assetId": "adventurer-01-portrait-flustered",
-          "available": false
+          "available": true,
+          "image": "assets/adventurer-01-portrait-flustered/adventurer-01-portrait-flustered.png"
         },
         "angry": {
           "assetId": "adventurer-01-portrait-angry",
-          "available": false
+          "available": true,
+          "image": "assets/adventurer-01-portrait-angry/adventurer-01-portrait-angry.png"
         },
         "dissatisfied": {
           "assetId": "adventurer-01-portrait-dissatisfied",
-          "available": false
+          "available": true,
+          "image": "assets/adventurer-01-portrait-dissatisfied/adventurer-01-portrait-dissatisfied.png"
         },
         "sad": {
           "assetId": "adventurer-01-portrait-sad",
-          "available": false
+          "available": true,
+          "image": "assets/adventurer-01-portrait-sad/adventurer-01-portrait-sad.png"
         },
         "shy": {
           "assetId": "adventurer-01-portrait-shy",
-          "available": false
+          "available": true,
+          "image": "assets/adventurer-01-portrait-shy/adventurer-01-portrait-shy.png"
         },
         "serious": {
           "assetId": "adventurer-01-portrait-serious",
@@ -1554,7 +1562,8 @@
       "expressions": {
         "neutral": {
           "assetId": "adventurer-04-portrait",
-          "available": false
+          "available": true,
+          "image": "assets/adventurer-04-portrait/adventurer-04-portrait.png"
         },
         "gentle-smile": {
           "assetId": "adventurer-04-portrait-gentle-smile",

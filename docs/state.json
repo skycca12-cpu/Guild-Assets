@@ -14949,16 +14949,45 @@
       ],
       "species": "human",
       "role": "road-guard",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "action": "collapse",
+      "direction": "left",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "adventurer-01_collapse_01.png",
+          "adventurer-01_collapse_02.png",
+          "adventurer-01_collapse_03.png",
+          "adventurer-01_collapse_04.png",
+          "adventurer-01_collapse_05.png",
+          "adventurer-01_collapse_06.png"
+        ],
+        "metadata": "adventurer-01_collapse_animation.json",
+        "sheet": "adventurer-01_collapse_sheet.png",
+        "gif": "adventurer-01_collapse_loop.gif",
+        "preview": "adventurer-01_collapse_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796099601310137383,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "3690492a26c4b377f9b980b0060081e9ddd0e0c869230eea34930841a8c68507",
+        "visualNotes": "무릎이 높이를 낮추고 바닥을 짚은 두 손과 무릎에서 팔과 골반 쪽으로 하중이 옮겨가 누운 상태에 안정됩니다. 18px에서 접점의 순서를 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T04:33:21.309769+00:00"
+      },
+      "verifiedFrames": 6,
+      "timing": [
+        210,
+        160,
+        140,
+        150,
+        190,
+        350
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "adventurer-01-common-375",
@@ -14974,16 +15003,45 @@
       ],
       "species": "human",
       "role": "road-guard",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "action": "recover",
+      "direction": "left",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "adventurer-01_recover_01.png",
+          "adventurer-01_recover_02.png",
+          "adventurer-01_recover_03.png",
+          "adventurer-01_recover_04.png",
+          "adventurer-01_recover_05.png",
+          "adventurer-01_recover_06.png"
+        ],
+        "metadata": "adventurer-01_recover_animation.json",
+        "sheet": "adventurer-01_recover_sheet.png",
+        "gif": "adventurer-01_recover_loop.gif",
+        "preview": "adventurer-01_recover_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796099601559756855,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "2e0a48fe142c736b72477866b476591cb92e0270077cb79466102cdecc5a4866",
+        "visualNotes": "손과 무릎으로 상체를 세우고 앞발 위로 무게를 보내 두 발로 일어섭니다. 재작화한 4·5장의 머리 크기와 앵커 안정성을 정확히 재검수했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T04:33:21.559419+00:00"
+      },
+      "verifiedFrames": 6,
+      "timing": [
+        240,
+        180,
+        180,
+        160,
+        150,
+        360
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "adventurer-02-static-down",
@@ -17241,16 +17299,28 @@
         96,
         96
       ],
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "species": "rabbit-person",
+      "role": "herbalist",
+      "designAssumption": "기존 모험가 4는 토끼 수인 순회 약초사로 가정합니다. 서로 구분되는 긴 귀와 작은 밝은 꼬리, 갈회색 머리와 털, 자주색 앞치마와 밝은 아마 깃, 허리 끈과 약초 장식을 유지합니다. 실제 게임 ID와 종족·역할 매핑은 미검증입니다.",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "adventurer-04-static-down.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796099605568133728,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "e0d11ef6be3928c85be849c25ec3b682b6ddc5889ff95455af249ec1d21ba218",
+        "visualNotes": "서로 붙지 않은 긴 토끼 귀와 붉은 옷이 정면에서 읽히며 꼬리는 몸 뒤에 가려집니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T04:33:25.567405+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "서로 붙지 않은 긴 토끼 귀와 붉은 옷이 정면에서 읽히며 꼬리는 몸 뒤에 가려집니다."
     },
     {
       "id": "adventurer-04-idle-down",
@@ -17266,6 +17336,8 @@
         96,
         96
       ],
+      "species": "rabbit-person",
+      "role": "herbalist",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -17291,6 +17363,8 @@
         96,
         96
       ],
+      "species": "rabbit-person",
+      "role": "herbalist",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -17316,16 +17390,28 @@
         96,
         96
       ],
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "species": "rabbit-person",
+      "role": "herbalist",
+      "designAssumption": "기존 모험가 4는 토끼 수인 순회 약초사로 가정합니다. 서로 구분되는 긴 귀와 작은 밝은 꼬리, 갈회색 머리와 털, 자주색 앞치마와 밝은 아마 깃, 허리 끈과 약초 장식을 유지합니다. 실제 게임 ID와 종족·역할 매핑은 미검증입니다.",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "adventurer-04-static-left.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796099605662924056,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "09719f8df81d4315cf9ccca3d34d2a28d61da1c155dc904eec87939c39166d9d",
+        "visualNotes": "앞뒤 깊이가 다른 두 귀와 허리 뒤에 연결된 작은 꼬리가 왼쪽에서 읽힙니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T04:33:25.662525+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "앞뒤 깊이가 다른 두 귀와 허리 뒤에 연결된 작은 꼬리가 왼쪽에서 읽힙니다."
     },
     {
       "id": "adventurer-04-idle-left",
@@ -17341,6 +17427,8 @@
         96,
         96
       ],
+      "species": "rabbit-person",
+      "role": "herbalist",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -17366,6 +17454,8 @@
         96,
         96
       ],
+      "species": "rabbit-person",
+      "role": "herbalist",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -17391,16 +17481,28 @@
         96,
         96
       ],
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "species": "rabbit-person",
+      "role": "herbalist",
+      "designAssumption": "기존 모험가 4는 토끼 수인 순회 약초사로 가정합니다. 서로 구분되는 긴 귀와 작은 밝은 꼬리, 갈회색 머리와 털, 자주색 앞치마와 밝은 아마 깃, 허리 끈과 약초 장식을 유지합니다. 실제 게임 ID와 종족·역할 매핑은 미검증입니다.",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "adventurer-04-static-up.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796099605756471587,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "86217732b3b72ed23930f527aa6eb94f05d63e3b83c84044f0c766cdfec7f8a1",
+        "visualNotes": "뒤쪽 두 귀의 간격과 하얀 둥근 꼬리, 사선 끈이 명확합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T04:33:25.756163+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "뒤쪽 두 귀의 간격과 하얀 둥근 꼬리, 사선 끈이 명확합니다."
     },
     {
       "id": "adventurer-04-idle-up",
@@ -17416,6 +17518,8 @@
         96,
         96
       ],
+      "species": "rabbit-person",
+      "role": "herbalist",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -17441,6 +17545,8 @@
         96,
         96
       ],
+      "species": "rabbit-person",
+      "role": "herbalist",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -17466,16 +17572,28 @@
         96,
         96
       ],
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "species": "rabbit-person",
+      "role": "herbalist",
+      "designAssumption": "기존 모험가 4는 토끼 수인 순회 약초사로 가정합니다. 서로 구분되는 긴 귀와 작은 밝은 꼬리, 갈회색 머리와 털, 자주색 앞치마와 밝은 아마 깃, 허리 끈과 약초 장식을 유지합니다. 실제 게임 ID와 종족·역할 매핑은 미검증입니다.",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "adventurer-04-static-right.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796099605860094377,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "06551b9dd294757c4c93eb2edc4a546261f3d20b0ffc84b9afb902ee87d21e2c",
+        "visualNotes": "오른쪽 코와 얼굴, 귀의 겹침과 몸에 연결된 꼬리가 유지됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T04:33:25.859795+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "오른쪽 코와 얼굴, 귀의 겹침과 몸에 연결된 꼬리가 유지됩니다."
     },
     {
       "id": "adventurer-04-idle-right",
@@ -17491,6 +17609,8 @@
         96,
         96
       ],
+      "species": "rabbit-person",
+      "role": "herbalist",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -17516,6 +17636,8 @@
         96,
         96
       ],
+      "species": "rabbit-person",
+      "role": "herbalist",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -17540,16 +17662,28 @@
         512
       ],
       "expression": "neutral",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "species": "rabbit-person",
+      "role": "herbalist",
+      "designAssumption": "기존 모험가 4는 토끼 수인 순회 약초사로 가정합니다. 서로 구분되는 긴 귀와 작은 밝은 꼬리, 갈회색 머리와 털, 자주색 앞치마와 밝은 아마 깃, 허리 끈과 약초 장식을 유지합니다. 실제 게임 ID와 종족·역할 매핑은 미검증입니다.",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "adventurer-04-portrait.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796099605397371774,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "0cbab4357c2eafd7ced64961321b6da5ddb6a3c60ed04328d5aeb18262f9b04f",
+        "visualNotes": "토끼 귀와 갈회색 털, 포갠 손, 버건디 상의와 약초 잎 핀이 SD와 일치합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T04:33:25.396858+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "토끼 귀와 갈회색 털, 포갠 손, 버건디 상의와 약초 잎 핀이 SD와 일치합니다."
     },
     {
       "id": "adventurer-04-action-01",
@@ -17563,6 +17697,8 @@
         96,
         96
       ],
+      "species": "rabbit-person",
+      "role": "herbalist",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -17586,6 +17722,8 @@
         96,
         96
       ],
+      "species": "rabbit-person",
+      "role": "herbalist",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -17609,6 +17747,8 @@
         96,
         96
       ],
+      "species": "rabbit-person",
+      "role": "herbalist",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -17632,6 +17772,8 @@
         96,
         96
       ],
+      "species": "rabbit-person",
+      "role": "herbalist",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -17655,6 +17797,8 @@
         96,
         96
       ],
+      "species": "rabbit-person",
+      "role": "herbalist",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -17678,6 +17822,8 @@
         96,
         96
       ],
+      "species": "rabbit-person",
+      "role": "herbalist",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -17701,6 +17847,8 @@
         96,
         96
       ],
+      "species": "rabbit-person",
+      "role": "herbalist",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -17724,6 +17872,8 @@
         96,
         96
       ],
+      "species": "rabbit-person",
+      "role": "herbalist",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -17747,6 +17897,8 @@
         96,
         96
       ],
+      "species": "rabbit-person",
+      "role": "herbalist",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -17770,6 +17922,8 @@
         96,
         96
       ],
+      "species": "rabbit-person",
+      "role": "herbalist",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -17793,6 +17947,8 @@
         96,
         96
       ],
+      "species": "rabbit-person",
+      "role": "herbalist",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -17816,6 +17972,8 @@
         96,
         96
       ],
+      "species": "rabbit-person",
+      "role": "herbalist",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -17839,6 +17997,8 @@
         96,
         96
       ],
+      "species": "rabbit-person",
+      "role": "herbalist",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -17862,6 +18022,8 @@
         96,
         96
       ],
+      "species": "rabbit-person",
+      "role": "herbalist",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -17885,6 +18047,8 @@
         96,
         96
       ],
+      "species": "rabbit-person",
+      "role": "herbalist",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -17908,6 +18072,8 @@
         96,
         96
       ],
+      "species": "rabbit-person",
+      "role": "herbalist",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -17931,6 +18097,8 @@
         96,
         96
       ],
+      "species": "rabbit-person",
+      "role": "herbalist",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -17954,6 +18122,8 @@
         96,
         96
       ],
+      "species": "rabbit-person",
+      "role": "herbalist",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -17977,6 +18147,8 @@
         96,
         96
       ],
+      "species": "rabbit-person",
+      "role": "herbalist",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -18000,6 +18172,8 @@
         96,
         96
       ],
+      "species": "rabbit-person",
+      "role": "herbalist",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -18023,6 +18197,8 @@
         96,
         96
       ],
+      "species": "rabbit-person",
+      "role": "herbalist",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -18046,6 +18222,8 @@
         96,
         96
       ],
+      "species": "rabbit-person",
+      "role": "herbalist",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -18069,6 +18247,8 @@
         96,
         96
       ],
+      "species": "rabbit-person",
+      "role": "herbalist",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -52791,16 +52971,25 @@
       "expression": "gentle-smile",
       "species": "human",
       "role": "road-guard",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "adventurer-01-portrait-gentle-smile.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796099602138192313,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "52b9ff6dbadd55527254ea36ba4bff45fb04403f365c80d6c63930de08c387a5",
+        "visualNotes": "편안한 어깨와 작은 미소, 바깥쪽으로 높게 드는 인사 손이 읽힙니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T04:33:22.137529+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "편안한 어깨와 작은 미소, 바깥쪽으로 높게 드는 인사 손이 읽힙니다."
     },
     {
       "id": "adventurer-01-portrait-broad-laugh",
@@ -52817,16 +53006,25 @@
       "expression": "broad-laugh",
       "species": "human",
       "role": "road-guard",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "adventurer-01-portrait-broad-laugh.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796099602601007846,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "257f24f2e147f2d56c8f3ff66517ff9311aabf205fa99e9c48dc26a329e3a4dc",
+        "visualNotes": "눈과 입, 고개가 젖는 자세와 배에 얹은 손으로 웃음을 표현합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T04:33:22.599448+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "눈과 입, 고개가 젖는 자세와 배에 얹은 손으로 웃음을 표현합니다."
     },
     {
       "id": "adventurer-01-portrait-surprise",
@@ -52843,16 +53041,25 @@
       "expression": "surprise",
       "species": "human",
       "role": "road-guard",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "adventurer-01-portrait-surprise.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796099603029399434,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "ba702c0079f2a5b9d16ef409c9fd4942efd7db25e8da4db2bf11a9e4a285c9ad",
+        "visualNotes": "손바닥을 가슴 쪽에 가까이 대고 움찔하며 입과 눈이 커집니다. 밖으로 인사하는 미소와 구분됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T04:33:23.029040+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "손바닥을 가슴 쪽에 가까이 대고 움찔하며 입과 눈이 커집니다. 밖으로 인사하는 미소와 구분됩니다."
     },
     {
       "id": "adventurer-01-portrait-flustered",
@@ -52869,16 +53076,25 @@
       "expression": "flustered",
       "species": "human",
       "role": "road-guard",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "adventurer-01-portrait-flustered.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796099603453448690,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "64561c5cec5ce9d10535a180733916c0dd0611d07914fbe62dbd87e99fa89ab1",
+        "visualNotes": "머리 뒤에 손을 올리고 반대 손을 벨트에 두며 뺨과 눈썹으로 당황을 드러냅니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T04:33:23.453094+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "머리 뒤에 손을 올리고 반대 손을 벨트에 두며 뺨과 눈썹으로 당황을 드러냅니다."
     },
     {
       "id": "adventurer-01-portrait-angry",
@@ -52895,16 +53111,25 @@
       "expression": "angry",
       "species": "human",
       "role": "road-guard",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "adventurer-01-portrait-angry.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796099603868507036,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "9ac4eb0b948ef4d7f9ad0ddef8dfabdf818a5b6820c26db6834a27123fb0bd0c",
+        "visualNotes": "굳은 눈썹과 위로 쥔 주먹, 직접적인 시선과 입매가 화남을 표현합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T04:33:23.868114+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "굳은 눈썹과 위로 쥔 주먹, 직접적인 시선과 입매가 화남을 표현합니다."
     },
     {
       "id": "adventurer-01-portrait-dissatisfied",
@@ -52921,16 +53146,25 @@
       "expression": "dissatisfied",
       "species": "human",
       "role": "road-guard",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "adventurer-01-portrait-dissatisfied.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796099604249468269,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "72e4f2d7aff000b32dc162ac4099fd5be664c0993865684a86e887a07b23c6a1",
+        "visualNotes": "두 팔을 교차하고 시선을 비켜 굳은 입매로 불만을 표현합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T04:33:24.249116+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "두 팔을 교차하고 시선을 비켜 굳은 입매로 불만을 표현합니다."
     },
     {
       "id": "adventurer-01-portrait-sad",
@@ -52947,16 +53181,25 @@
       "expression": "sad",
       "species": "human",
       "role": "road-guard",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "adventurer-01-portrait-sad.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796099604624029644,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "79a7ff81f9acd2e0cabb84a4be0f812ee4ea59417ae2acb2ea513c1da218f912",
+        "visualNotes": "눈과 고개를 내리고 낮은 위치에서 손목을 감싸 슬픔의 자세를 보입니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T04:33:24.623425+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "눈과 고개를 내리고 낮은 위치에서 손목을 감싸 슬픔의 자세를 보입니다."
     },
     {
       "id": "adventurer-01-portrait-shy",
@@ -52973,16 +53216,25 @@
       "expression": "shy",
       "species": "human",
       "role": "road-guard",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "adventurer-01-portrait-shy.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796099605020780283,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "3a9d18b89bf162cf5c694c5c640d5c29f8c08c9f5ffcdfc05c5b5512dc7d6cd0",
+        "visualNotes": "비킨 시선과 홍조, 가볍게 망토를 쥔 손끝으로 부끄러움이 읽힙니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T04:33:25.020422+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "비킨 시선과 홍조, 가볍게 망토를 쥔 손끝으로 부끄러움이 읽힙니다."
     },
     {
       "id": "adventurer-01-portrait-serious",
@@ -53881,6 +54133,8 @@
       ],
       "character": "adventurer-04",
       "expression": "gentle-smile",
+      "species": "rabbit-person",
+      "role": "herbalist",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -53905,6 +54159,8 @@
       ],
       "character": "adventurer-04",
       "expression": "broad-laugh",
+      "species": "rabbit-person",
+      "role": "herbalist",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -53929,6 +54185,8 @@
       ],
       "character": "adventurer-04",
       "expression": "surprise",
+      "species": "rabbit-person",
+      "role": "herbalist",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -53953,6 +54211,8 @@
       ],
       "character": "adventurer-04",
       "expression": "flustered",
+      "species": "rabbit-person",
+      "role": "herbalist",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -53977,6 +54237,8 @@
       ],
       "character": "adventurer-04",
       "expression": "angry",
+      "species": "rabbit-person",
+      "role": "herbalist",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -54001,6 +54263,8 @@
       ],
       "character": "adventurer-04",
       "expression": "dissatisfied",
+      "species": "rabbit-person",
+      "role": "herbalist",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -54025,6 +54289,8 @@
       ],
       "character": "adventurer-04",
       "expression": "sad",
+      "species": "rabbit-person",
+      "role": "herbalist",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -54049,6 +54315,8 @@
       ],
       "character": "adventurer-04",
       "expression": "shy",
+      "species": "rabbit-person",
+      "role": "herbalist",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -54073,6 +54341,8 @@
       ],
       "character": "adventurer-04",
       "expression": "serious",
+      "species": "rabbit-person",
+      "role": "herbalist",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -54097,6 +54367,8 @@
       ],
       "character": "adventurer-04",
       "expression": "thoughtful",
+      "species": "rabbit-person",
+      "role": "herbalist",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -54121,6 +54393,8 @@
       ],
       "character": "adventurer-04",
       "expression": "tired",
+      "species": "rabbit-person",
+      "role": "herbalist",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -54145,6 +54419,8 @@
       ],
       "character": "adventurer-04",
       "expression": "bewildered",
+      "species": "rabbit-person",
+      "role": "herbalist",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -54169,6 +54445,8 @@
       ],
       "character": "adventurer-04",
       "expression": "confident",
+      "species": "rabbit-person",
+      "role": "herbalist",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -54193,6 +54471,8 @@
       ],
       "character": "adventurer-04",
       "expression": "moved",
+      "species": "rabbit-person",
+      "role": "herbalist",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -70525,14 +70805,14 @@
       "revision": 0
     },
     "초상화": {
-      "done": 183,
+      "done": 192,
       "total": 729,
-      "framesDone": 183,
+      "framesDone": 192,
       "framesTotal": 729,
       "unscoped": 0,
-      "generated": 183,
-      "filePassed": 183,
-      "visualPassed": 183,
+      "generated": 192,
+      "filePassed": 192,
+      "visualPassed": 192,
       "failed": 0,
       "revision": 0
     },
@@ -70549,14 +70829,14 @@
       "revision": 0
     },
     "모험가 10직업": {
-      "done": 44,
+      "done": 50,
       "total": 350,
-      "framesDone": 160,
+      "framesDone": 176,
       "framesTotal": 1440,
       "unscoped": 0,
-      "generated": 44,
-      "filePassed": 44,
-      "visualPassed": 44,
+      "generated": 50,
+      "filePassed": 50,
+      "visualPassed": 50,
       "failed": 0,
       "revision": 0
     },
@@ -70706,14 +70986,14 @@
     }
   },
   "totals": {
-    "done": 869,
+    "done": 884,
     "total": 2353,
-    "framesDone": 2028,
+    "framesDone": 2053,
     "framesTotal": 6450,
     "unscoped": 0,
-    "generated": 869,
-    "filePassed": 869,
-    "visualPassed": 869,
+    "generated": 884,
+    "filePassed": 884,
+    "visualPassed": 884,
     "failed": 0,
     "revision": 0
   },
@@ -70811,8 +71091,6 @@
       "adventurer-01-action-08",
       "adventurer-01-action-09",
       "adventurer-01-action-10",
-      "adventurer-01-common-374",
-      "adventurer-01-common-375",
       "adventurer-02-action-01",
       "adventurer-02-action-02",
       "adventurer-02-action-03",
@@ -70863,19 +71141,14 @@
       "adventurer-03-common-445",
       "adventurer-03-common-446",
       "adventurer-03-common-447",
-      "adventurer-04-static-down",
       "adventurer-04-idle-down",
       "adventurer-04-walk-down",
-      "adventurer-04-static-left",
       "adventurer-04-idle-left",
       "adventurer-04-walk-left",
-      "adventurer-04-static-up",
       "adventurer-04-idle-up",
       "adventurer-04-walk-up",
-      "adventurer-04-static-right",
       "adventurer-04-idle-right",
       "adventurer-04-walk-right",
-      "adventurer-04-portrait",
       "adventurer-04-action-01",
       "adventurer-04-action-02",
       "adventurer-04-action-03",
@@ -71827,14 +72100,6 @@
       "secretary-10-portrait-bewildered",
       "secretary-10-portrait-confident",
       "secretary-10-portrait-moved",
-      "adventurer-01-portrait-gentle-smile",
-      "adventurer-01-portrait-broad-laugh",
-      "adventurer-01-portrait-surprise",
-      "adventurer-01-portrait-flustered",
-      "adventurer-01-portrait-angry",
-      "adventurer-01-portrait-dissatisfied",
-      "adventurer-01-portrait-sad",
-      "adventurer-01-portrait-shy",
       "adventurer-01-portrait-serious",
       "adventurer-01-portrait-thoughtful",
       "adventurer-01-portrait-tired",
@@ -72207,14 +72472,19 @@
       "monster-17-portrait-moved"
     ],
     "next": [
-      "adventurer-01-common-374",
-      "adventurer-01-common-375",
-      "adventurer-01-portrait-gentle-smile",
+      "adventurer-04-idle-down",
+      "adventurer-02-action-01",
+      "adventurer-01-portrait-serious",
       "secretary-02-portrait-01",
       "secretary-02-portrait-02",
       "secretary-02-portrait-03"
     ],
     "history": [
+      {
+        "at": "2026-12-01T04:34:22.759365+00:00",
+        "title": "호위병 바닥 동작과 토끼 수인 방향 기준 게시",
+        "detail": "이번 실행 신규 95개·224프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 884/2353개·2053/6450프레임. 바닥에 내려앉기와 다시 서기를 검수했습니다. 중간 일어섬 머리 크기를 재작화해 발과 무릎 지지, 18px 기준과 두 GIF 주기를 다시 확인했습니다. 에단·브람 좌향 걷기와 주인공 우향 달리기에서 같은 발 반복과 머리 윤곽을 재검수했으며 기존 그림 수정은 없었습니다. 호위병 공통 감정의 첫 여덟 종을 등록하고, 기존 모험가 4에 토끼 수인 약초사 방향 기준과 초상화를 적용했습니다. 가구·직업·게임 UI 연동은 미검증입니다. 신규 secretary-01-portrait-01 1프레임, secretary-01-portrait-02 1프레임, secretary-01-portrait-03 1프레임, secretary-01-portrait-04 1프레임, secretary-01-portrait-05 1프레임, secretary-01-portrait-06 1프레임, secretary-01-portrait-07 1프레임, secretary-01-portrait-08 1프레임, secretary-01-portrait-09 1프레임, adventurer-01-static-down 1프레임, adventurer-01-idle-down 4프레임, adventurer-01-walk-down 6프레임, adventurer-01-static-left 1프레임, adventurer-01-idle-left 4프레임, adventurer-01-walk-left 6프레임, adventurer-01-static-up 1프레임, adventurer-01-idle-up 4프레임, adventurer-01-walk-up 6프레임, adventurer-01-static-right 1프레임, adventurer-01-idle-right 4프레임, adventurer-01-walk-right 6프레임, adventurer-01-portrait 1프레임, adventurer-01-action-01 4프레임, adventurer-01-common-363 4프레임, adventurer-01-common-364 4프레임, adventurer-01-common-365 4프레임, adventurer-01-common-366 6프레임, adventurer-01-common-367 6프레임, adventurer-01-common-368 4프레임, adventurer-01-common-369 4프레임, adventurer-01-common-370 4프레임, adventurer-01-common-371 4프레임, adventurer-01-common-372 4프레임, adventurer-01-common-373 4프레임, adventurer-01-common-374 6프레임, adventurer-01-common-375 6프레임, adventurer-02-static-down 1프레임, adventurer-02-idle-down 4프레임, adventurer-02-walk-down 6프레임, adventurer-02-static-left 1프레임, adventurer-02-idle-left 4프레임, adventurer-02-walk-left 6프레임, adventurer-02-static-up 1프레임, adventurer-02-idle-up 4프레임, adventurer-02-walk-up 6프레임, adventurer-02-static-right 1프레임, adventurer-02-idle-right 4프레임, adventurer-02-walk-right 6프레임, adventurer-02-portrait 1프레임, adventurer-03-static-down 1프레임, adventurer-03-idle-down 4프레임, adventurer-03-static-left 1프레임, adventurer-03-idle-left 4프레임, adventurer-03-static-up 1프레임, adventurer-03-idle-up 4프레임, adventurer-03-static-right 1프레임, adventurer-03-idle-right 4프레임, adventurer-03-portrait 1프레임, adventurer-04-static-down 1프레임, adventurer-04-static-left 1프레임, adventurer-04-static-up 1프레임, adventurer-04-static-right 1프레임, adventurer-04-portrait 1프레임, ethan-portrait-broad-laugh 1프레임, ethan-portrait-surprise 1프레임, ethan-portrait-flustered 1프레임, ethan-portrait-angry 1프레임, ethan-portrait-dissatisfied 1프레임, ethan-portrait-sad 1프레임, ethan-portrait-shy 1프레임, ethan-portrait-moved 1프레임, secretary-01-portrait-dissatisfied 1프레임, secretary-01-portrait-shy 1프레임, secretary-01-portrait-serious 1프레임, secretary-01-portrait-tired 1프레임, secretary-01-portrait-bewildered 1프레임, secretary-01-portrait-confident 1프레임, secretary-01-portrait-moved 1프레임, adventurer-01-portrait-gentle-smile 1프레임, adventurer-01-portrait-broad-laugh 1프레임, adventurer-01-portrait-surprise 1프레임, adventurer-01-portrait-flustered 1프레임, adventurer-01-portrait-angry 1프레임, adventurer-01-portrait-dissatisfied 1프레임, adventurer-01-portrait-sad 1프레임, adventurer-01-portrait-shy 1프레임, ethan-dialogue-background 1프레임, exp-village-orchard-autumn-apple 1프레임, exp-village-oak-stump 1프레임, exp-village-orchard-fallen-apples 1프레임, exp-light-candle-wick-flicker 4프레임, exp-village-garden-edging-straight 1프레임, exp-village-garden-edging-corner 1프레임, exp-village-garden-edging-depth 1프레임, exp-weather-after-rain-puddle 1프레임."
+      },
       {
         "at": "2026-12-01T04:28:14.668010+00:00",
         "title": "엘프 걷기와 드워프 대기·호위병 식사와 휴식 게시",
@@ -73415,9 +73685,17 @@
           "deliver": {
             "missing": [],
             "pending": []
+          },
+          "collapse": {
+            "missing": [],
+            "pending": []
+          },
+          "recover": {
+            "missing": [],
+            "pending": []
           }
         },
-        "actionsPending": 11
+        "actionsPending": 9
       },
       "adventurer-02": {
         "directions": {
@@ -73461,12 +73739,7 @@
       "adventurer-04": {
         "directions": {
           "static": {
-            "missing": [
-              "down",
-              "left",
-              "up",
-              "right"
-            ],
+            "missing": [],
             "pending": []
           },
           "idle": {
@@ -74516,6 +74789,81 @@
     },
     "statusHistory": [
       {
+        "at": "2026-12-01T04:35:48.623306+00:00",
+        "title": "모험가 1 쓰러지기 · 대기 → 완료",
+        "detail": "무릎이 높이를 낮추고 바닥을 짚은 두 손과 무릎에서 팔과 골반 쪽으로 하중이 옮겨가 누운 상태에 안정됩니다. 18px에서 접점의 순서를 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T04:35:48.623306+00:00",
+        "title": "모험가 1 다시 일어서기 · 대기 → 완료",
+        "detail": "손과 무릎으로 상체를 세우고 앞발 위로 무게를 보내 두 발로 일어섭니다. 재작화한 4·5장의 머리 크기와 앵커 안정성을 정확히 재검수했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T04:35:48.623306+00:00",
+        "title": "모험가 4 정면 정지 · 대기 → 완료",
+        "detail": "서로 붙지 않은 긴 토끼 귀와 붉은 옷이 정면에서 읽히며 꼬리는 몸 뒤에 가려집니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T04:35:48.623306+00:00",
+        "title": "모험가 4 좌측 정지 · 대기 → 완료",
+        "detail": "앞뒤 깊이가 다른 두 귀와 허리 뒤에 연결된 작은 꼬리가 왼쪽에서 읽힙니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T04:35:48.623306+00:00",
+        "title": "모험가 4 후면 정지 · 대기 → 완료",
+        "detail": "뒤쪽 두 귀의 간격과 하얀 둥근 꼬리, 사선 끈이 명확합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T04:35:48.623306+00:00",
+        "title": "모험가 4 우측 정지 · 대기 → 완료",
+        "detail": "오른쪽 코와 얼굴, 귀의 겹침과 몸에 연결된 꼬리가 유지됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T04:35:48.623306+00:00",
+        "title": "모험가 4 기본 초상화 · 대기 → 완료",
+        "detail": "토끼 귀와 갈회색 털, 포갠 손, 버건디 상의와 약초 잎 핀이 SD와 일치합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T04:35:48.623306+00:00",
+        "title": "모험가 1 · 가벼운 미소 · 대기 → 완료",
+        "detail": "편안한 어깨와 작은 미소, 바깥쪽으로 높게 드는 인사 손이 읽힙니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T04:35:48.623306+00:00",
+        "title": "모험가 1 · 활짝 웃음 · 대기 → 완료",
+        "detail": "눈과 입, 고개가 젖는 자세와 배에 얹은 손으로 웃음을 표현합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T04:35:48.623306+00:00",
+        "title": "모험가 1 · 놀람 · 대기 → 완료",
+        "detail": "손바닥을 가슴 쪽에 가까이 대고 움찔하며 입과 눈이 커집니다. 밖으로 인사하는 미소와 구분됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T04:35:48.623306+00:00",
+        "title": "모험가 1 · 당황 · 대기 → 완료",
+        "detail": "머리 뒤에 손을 올리고 반대 손을 벨트에 두며 뺨과 눈썹으로 당황을 드러냅니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T04:35:48.623306+00:00",
+        "title": "모험가 1 · 화남 · 대기 → 완료",
+        "detail": "굳은 눈썹과 위로 쥔 주먹, 직접적인 시선과 입매가 화남을 표현합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T04:35:48.623306+00:00",
+        "title": "모험가 1 · 불만 · 대기 → 완료",
+        "detail": "두 팔을 교차하고 시선을 비켜 굳은 입매로 불만을 표현합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T04:35:48.623306+00:00",
+        "title": "모험가 1 · 슬픔 · 대기 → 완료",
+        "detail": "눈과 고개를 내리고 낮은 위치에서 손목을 감싸 슬픔의 자세를 보입니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T04:35:48.623306+00:00",
+        "title": "모험가 1 · 부끄러움 · 대기 → 완료",
+        "detail": "비킨 시선과 홍조, 가볍게 망토를 쥔 손끝으로 부끄러움이 읽힙니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
         "at": "2026-12-01T04:29:38.000325+00:00",
         "title": "모험가 1 식사 · 대기 → 완료",
         "detail": "무릎과 부츠를 지지한 채 손이 입으로 올라오고 턱은 앞으로 숙습니다. 한입 먹고 손을 내립니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
@@ -74589,90 +74937,15 @@
         "at": "2026-12-01T04:25:48.162021+00:00",
         "title": "비서 후보 1 당황 · 대기 → 완료",
         "detail": "경사진 시선과 올라간 눈썹, 목 쪽 천을 잡는 손이 당황을 나타냅니다. 핀과 땋은 머리를 유지합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T04:25:48.162021+00:00",
-        "title": "모험가 1 정면 걷기 · 대기 → 완료",
-        "detail": "첫 세 장의 화면 왼쪽 지지에서 후반 오른쪽 지지로 옮깁니다. 반대쪽 팔의 전진과 머리 높이를 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T04:25:48.162021+00:00",
-        "title": "모험가 1 좌측 걷기 · 대기 → 완료",
-        "detail": "재작화한 여섯 번째 장에서 어두운 뒤쪽 부츠가 하중을 받고 밝은 가까운 부츠는 공중에서 지나갑니다. 두 주기의 교대를 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T04:25:48.162021+00:00",
-        "title": "모험가 1 후면 걷기 · 대기 → 완료",
-        "detail": "후면 양발의 지지가 번갈아 나타나며 마지막 장에 오른쪽 발 지지가 유지됩니다. 청동 견갑과 청록 반망토가 정지 원화와 같은 쪽에 있습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T04:25:48.162021+00:00",
-        "title": "모험가 1 우측 걷기 · 대기 → 완료",
-        "detail": "세 번째에서 네 번째 장 사이 반대 팔과 지지 발이 교대하고 마지막에 먼 쪽 발이 하중을 유지합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T04:25:48.162021+00:00",
-        "title": "모험가 1 기본 초상화 · 대기 → 완료",
-        "detail": "청동 견갑이 인물 오른쪽, 청록 반망토는 왼쪽에 보입니다. 머리와 사슬옷이 SD와 맞고 에단의 앞치마와 적갈색 망토와 구분됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T04:25:48.162021+00:00",
-        "title": "의뢰 게시판 열람 · 대기 → 완료",
-        "detail": "시선을 위로 보내고 게시판 높이에서 손가락을 짚은 뒤 턱을 끄덕입니다. 낮은 손의 대화 동작과 구분됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T04:25:48.162021+00:00",
-        "title": "모험가 1 앉기 · 대기 → 완료",
-        "detail": "두 발의 지지 위에서 골반이 뒤로 하강하고 무릎과 발목이 접힙니다. 의자 없이 착석 자세를 읽을 수 있습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T04:25:48.162021+00:00",
-        "title": "모험가 1 착석 유지 · 대기 → 완료",
-        "detail": "허벅지와 부츠의 지지를 고정하고 가슴과 어깨가 미세하게 올라갔다 내려옵니다. 눈과 옷깃이 자연스럽게 움직입니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T04:25:48.162021+00:00",
-        "title": "모험가 1 일어서기 · 대기 → 완료",
-        "detail": "두 발 위로 상체가 먼저 기운 뒤 무릎과 골반이 펴집니다. 일어선 끝에서 몸과 팔이 안정됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T04:25:48.162021+00:00",
-        "title": "모험가 1 대화 · 대기 → 완료",
-        "detail": "허리 높이에서 손바닥을 들어 설명하고 다시 내립니다. 어깨와 말의 제스처가 18px에서도 읽힙니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T04:25:48.162021+00:00",
-        "title": "모험가 1 운반 · 대기 → 완료",
-        "detail": "받치는 두 손의 높이를 유지하며 한 발을 들어 앞으로 놓고 균형을 되찾습니다. 게임 메타데이터는 한 번의 짧은 걸음입니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T04:25:48.162021+00:00",
-        "title": "모험가 1 물건 전달 · 대기 → 완료",
-        "detail": "가슴 앞에서 받친 손을 내밀어 펼치고 양팔을 내립니다. 두 부츠는 바닥을 계속 지지합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T04:25:48.162021+00:00",
-        "title": "모험가 3 정면 정지 · 대기 → 완료",
-        "detail": "짧고 넓은 체형, 두꺼운 부츠와 수염, 황토색 목수건과 왼쪽 주머니가 정면에서 읽힙니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T04:25:48.162021+00:00",
-        "title": "모험가 3 좌측 정지 · 대기 → 완료",
-        "detail": "왼쪽으로 향한 수염과 가까운 왼쪽 주머니, 낮은 체형이 18px에서 보입니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T04:25:48.162021+00:00",
-        "title": "모험가 3 후면 정지 · 대기 → 완료",
-        "detail": "후면의 어깨 끈은 오른쪽 위에서 왼쪽 주머니로 이어집니다. 얼굴은 보이지 않습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
       }
     ],
     "schedulerRun": {
-      "at": "2026-12-01T04:28:49.840417+00:00",
+      "at": "2026-12-01T04:34:59.056440+00:00",
       "status": "produced",
-      "detail": "이번 실행 신규 80개·199프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 869/2353개·2028/6450프레임. 엘프 네 방향 걷기에서 양쪽 지지발을 교대하고 정면 반대 어깨 덮개 색을 수정했습니다. 드워프 네 방향 대기와 기준 초상화를 검수했습니다. 호위병 독서는 낮은 받침 손과 페이지를 넘기는 손을 다시 그려 읽힘을 해결했습니다. 식사·음주·수면·기상을 소품 없이 18px와 GIF로 자체·독립 검수했으며 기존 발 지지·의상 기준을 유지했습니다. 실제 동작 선택·침대·식기의 상호작용은 미검증입니다. 신규 secretary-01-portrait-01 1프레임, secretary-01-portrait-02 1프레임, secretary-01-portrait-03 1프레임, secretary-01-portrait-04 1프레임, secretary-01-portrait-05 1프레임, secretary-01-portrait-06 1프레임, secretary-01-portrait-07 1프레임, secretary-01-portrait-08 1프레임, secretary-01-portrait-09 1프레임, adventurer-01-static-down 1프레임, adventurer-01-idle-down 4프레임, adventurer-01-walk-down 6프레임, adventurer-01-static-left 1프레임, adventurer-01-idle-left 4프레임, adventurer-01-walk-left 6프레임, adventurer-01-static-up 1프레임, adventurer-01-idle-up 4프레임, adventurer-01-walk-up 6프레임, adventurer-01-static-right 1프레임, adventurer-01-idle-right 4프레임, adventurer-01-walk-right 6프레임, adventurer-01-portrait 1프레임, adventurer-01-action-01 4프레임, adventurer-01-common-363 4프레임, adventurer-01-common-364 4프레임, adventurer-01-common-365 4프레임, adventurer-01-common-366 6프레임, adventurer-01-common-367 6프레임, adventurer-01-common-368 4프레임, adventurer-01-common-369 4프레임, adventurer-01-common-370 4프레임, adventurer-01-common-371 4프레임, adventurer-01-common-372 4프레임, adventurer-01-common-373 4프레임, adventurer-02-static-down 1프레임, adventurer-02-idle-down 4프레임, adventurer-02-walk-down 6프레임, adventurer-02-static-left 1프레임, adventurer-02-idle-left 4프레임, adventurer-02-walk-left 6프레임, adventurer-02-static-up 1프레임, adventurer-02-idle-up 4프레임, adventurer-02-walk-up 6프레임, adventurer-02-static-right 1프레임, adventurer-02-idle-right 4프레임, adventurer-02-walk-right 6프레임, adventurer-02-portrait 1프레임, adventurer-03-static-down 1프레임, adventurer-03-idle-down 4프레임, adventurer-03-static-left 1프레임, adventurer-03-idle-left 4프레임, adventurer-03-static-up 1프레임, adventurer-03-idle-up 4프레임, adventurer-03-static-right 1프레임, adventurer-03-idle-right 4프레임, adventurer-03-portrait 1프레임, ethan-portrait-broad-laugh 1프레임, ethan-portrait-surprise 1프레임, ethan-portrait-flustered 1프레임, ethan-portrait-angry 1프레임, ethan-portrait-dissatisfied 1프레임, ethan-portrait-sad 1프레임, ethan-portrait-shy 1프레임, ethan-portrait-moved 1프레임, secretary-01-portrait-dissatisfied 1프레임, secretary-01-portrait-shy 1프레임, secretary-01-portrait-serious 1프레임, secretary-01-portrait-tired 1프레임, secretary-01-portrait-bewildered 1프레임, secretary-01-portrait-confident 1프레임, secretary-01-portrait-moved 1프레임, ethan-dialogue-background 1프레임, exp-village-orchard-autumn-apple 1프레임, exp-village-oak-stump 1프레임, exp-village-orchard-fallen-apples 1프레임, exp-light-candle-wick-flicker 4프레임, exp-village-garden-edging-straight 1프레임, exp-village-garden-edging-corner 1프레임, exp-village-garden-edging-depth 1프레임, exp-weather-after-rain-puddle 1프레임.",
-      "verifiedAssets": 869,
-      "verifiedFrames": 2028
+      "detail": "이번 실행 신규 95개·224프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 884/2353개·2053/6450프레임. 바닥에 내려앉기와 다시 서기를 검수했습니다. 중간 일어섬 머리 크기를 재작화해 발과 무릎 지지, 18px 기준과 두 GIF 주기를 다시 확인했습니다. 에단·브람 좌향 걷기와 주인공 우향 달리기에서 같은 발 반복과 머리 윤곽을 재검수했으며 기존 그림 수정은 없었습니다. 호위병 공통 감정의 첫 여덟 종을 등록하고, 기존 모험가 4에 토끼 수인 약초사 방향 기준과 초상화를 적용했습니다. 가구·직업·게임 UI 연동은 미검증입니다. 신규 secretary-01-portrait-01 1프레임, secretary-01-portrait-02 1프레임, secretary-01-portrait-03 1프레임, secretary-01-portrait-04 1프레임, secretary-01-portrait-05 1프레임, secretary-01-portrait-06 1프레임, secretary-01-portrait-07 1프레임, secretary-01-portrait-08 1프레임, secretary-01-portrait-09 1프레임, adventurer-01-static-down 1프레임, adventurer-01-idle-down 4프레임, adventurer-01-walk-down 6프레임, adventurer-01-static-left 1프레임, adventurer-01-idle-left 4프레임, adventurer-01-walk-left 6프레임, adventurer-01-static-up 1프레임, adventurer-01-idle-up 4프레임, adventurer-01-walk-up 6프레임, adventurer-01-static-right 1프레임, adventurer-01-idle-right 4프레임, adventurer-01-walk-right 6프레임, adventurer-01-portrait 1프레임, adventurer-01-action-01 4프레임, adventurer-01-common-363 4프레임, adventurer-01-common-364 4프레임, adventurer-01-common-365 4프레임, adventurer-01-common-366 6프레임, adventurer-01-common-367 6프레임, adventurer-01-common-368 4프레임, adventurer-01-common-369 4프레임, adventurer-01-common-370 4프레임, adventurer-01-common-371 4프레임, adventurer-01-common-372 4프레임, adventurer-01-common-373 4프레임, adventurer-01-common-374 6프레임, adventurer-01-common-375 6프레임, adventurer-02-static-down 1프레임, adventurer-02-idle-down 4프레임, adventurer-02-walk-down 6프레임, adventurer-02-static-left 1프레임, adventurer-02-idle-left 4프레임, adventurer-02-walk-left 6프레임, adventurer-02-static-up 1프레임, adventurer-02-idle-up 4프레임, adventurer-02-walk-up 6프레임, adventurer-02-static-right 1프레임, adventurer-02-idle-right 4프레임, adventurer-02-walk-right 6프레임, adventurer-02-portrait 1프레임, adventurer-03-static-down 1프레임, adventurer-03-idle-down 4프레임, adventurer-03-static-left 1프레임, adventurer-03-idle-left 4프레임, adventurer-03-static-up 1프레임, adventurer-03-idle-up 4프레임, adventurer-03-static-right 1프레임, adventurer-03-idle-right 4프레임, adventurer-03-portrait 1프레임, adventurer-04-static-down 1프레임, adventurer-04-static-left 1프레임, adventurer-04-static-up 1프레임, adventurer-04-static-right 1프레임, adventurer-04-portrait 1프레임, ethan-portrait-broad-laugh 1프레임, ethan-portrait-surprise 1프레임, ethan-portrait-flustered 1프레임, ethan-portrait-angry 1프레임, ethan-portrait-dissatisfied 1프레임, ethan-portrait-sad 1프레임, ethan-portrait-shy 1프레임, ethan-portrait-moved 1프레임, secretary-01-portrait-dissatisfied 1프레임, secretary-01-portrait-shy 1프레임, secretary-01-portrait-serious 1프레임, secretary-01-portrait-tired 1프레임, secretary-01-portrait-bewildered 1프레임, secretary-01-portrait-confident 1프레임, secretary-01-portrait-moved 1프레임, adventurer-01-portrait-gentle-smile 1프레임, adventurer-01-portrait-broad-laugh 1프레임, adventurer-01-portrait-surprise 1프레임, adventurer-01-portrait-flustered 1프레임, adventurer-01-portrait-angry 1프레임, adventurer-01-portrait-dissatisfied 1프레임, adventurer-01-portrait-sad 1프레임, adventurer-01-portrait-shy 1프레임, ethan-dialogue-background 1프레임, exp-village-orchard-autumn-apple 1프레임, exp-village-oak-stump 1프레임, exp-village-orchard-fallen-apples 1프레임, exp-light-candle-wick-flicker 4프레임, exp-village-garden-edging-straight 1프레임, exp-village-garden-edging-corner 1프레임, exp-village-garden-edging-depth 1프레임, exp-weather-after-rain-puddle 1프레임.",
+      "verifiedAssets": 884,
+      "verifiedFrames": 2053
     }
   },
-  "generatedAt": "2026-12-01T04:29:38.000325+00:00"
+  "generatedAt": "2026-12-01T04:35:48.623306+00:00"
 }

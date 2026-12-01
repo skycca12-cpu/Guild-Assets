@@ -5674,7 +5674,9 @@
       96
     ],
     "species": "human",
-    "role": "road-guard"
+    "role": "road-guard",
+    "action": "collapse",
+    "direction": "left"
   },
   {
     "id": "adventurer-01-common-375",
@@ -5689,7 +5691,9 @@
       96
     ],
     "species": "human",
-    "role": "road-guard"
+    "role": "road-guard",
+    "action": "recover",
+    "direction": "left"
   },
   {
     "id": "adventurer-02-static-down",
@@ -6844,7 +6848,10 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "rabbit-person",
+    "role": "herbalist",
+    "designAssumption": "기존 모험가 4는 토끼 수인 순회 약초사로 가정합니다. 서로 구분되는 긴 귀와 작은 밝은 꼬리, 갈회색 머리와 털, 자주색 앞치마와 밝은 아마 깃, 허리 끈과 약초 장식을 유지합니다. 실제 게임 ID와 종족·역할 매핑은 미검증입니다."
   },
   {
     "id": "adventurer-04-idle-down",
@@ -6859,7 +6866,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "rabbit-person",
+    "role": "herbalist"
   },
   {
     "id": "adventurer-04-walk-down",
@@ -6874,7 +6883,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "rabbit-person",
+    "role": "herbalist"
   },
   {
     "id": "adventurer-04-static-left",
@@ -6889,7 +6900,10 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "rabbit-person",
+    "role": "herbalist",
+    "designAssumption": "기존 모험가 4는 토끼 수인 순회 약초사로 가정합니다. 서로 구분되는 긴 귀와 작은 밝은 꼬리, 갈회색 머리와 털, 자주색 앞치마와 밝은 아마 깃, 허리 끈과 약초 장식을 유지합니다. 실제 게임 ID와 종족·역할 매핑은 미검증입니다."
   },
   {
     "id": "adventurer-04-idle-left",
@@ -6904,7 +6918,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "rabbit-person",
+    "role": "herbalist"
   },
   {
     "id": "adventurer-04-walk-left",
@@ -6919,7 +6935,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "rabbit-person",
+    "role": "herbalist"
   },
   {
     "id": "adventurer-04-static-up",
@@ -6934,7 +6952,10 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "rabbit-person",
+    "role": "herbalist",
+    "designAssumption": "기존 모험가 4는 토끼 수인 순회 약초사로 가정합니다. 서로 구분되는 긴 귀와 작은 밝은 꼬리, 갈회색 머리와 털, 자주색 앞치마와 밝은 아마 깃, 허리 끈과 약초 장식을 유지합니다. 실제 게임 ID와 종족·역할 매핑은 미검증입니다."
   },
   {
     "id": "adventurer-04-idle-up",
@@ -6949,7 +6970,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "rabbit-person",
+    "role": "herbalist"
   },
   {
     "id": "adventurer-04-walk-up",
@@ -6964,7 +6987,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "rabbit-person",
+    "role": "herbalist"
   },
   {
     "id": "adventurer-04-static-right",
@@ -6979,7 +7004,10 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "rabbit-person",
+    "role": "herbalist",
+    "designAssumption": "기존 모험가 4는 토끼 수인 순회 약초사로 가정합니다. 서로 구분되는 긴 귀와 작은 밝은 꼬리, 갈회색 머리와 털, 자주색 앞치마와 밝은 아마 깃, 허리 끈과 약초 장식을 유지합니다. 실제 게임 ID와 종족·역할 매핑은 미검증입니다."
   },
   {
     "id": "adventurer-04-idle-right",
@@ -6994,7 +7022,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "rabbit-person",
+    "role": "herbalist"
   },
   {
     "id": "adventurer-04-walk-right",
@@ -7009,7 +7039,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "rabbit-person",
+    "role": "herbalist"
   },
   {
     "id": "adventurer-04-portrait",
@@ -7023,7 +7055,10 @@
       512,
       512
     ],
-    "expression": "neutral"
+    "expression": "neutral",
+    "species": "rabbit-person",
+    "role": "herbalist",
+    "designAssumption": "기존 모험가 4는 토끼 수인 순회 약초사로 가정합니다. 서로 구분되는 긴 귀와 작은 밝은 꼬리, 갈회색 머리와 털, 자주색 앞치마와 밝은 아마 깃, 허리 끈과 약초 장식을 유지합니다. 실제 게임 ID와 종족·역할 매핑은 미검증입니다."
   },
   {
     "id": "adventurer-04-action-01",
@@ -7036,7 +7071,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "rabbit-person",
+    "role": "herbalist"
   },
   {
     "id": "adventurer-04-action-02",
@@ -7049,7 +7086,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "rabbit-person",
+    "role": "herbalist"
   },
   {
     "id": "adventurer-04-action-03",
@@ -7062,7 +7101,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "rabbit-person",
+    "role": "herbalist"
   },
   {
     "id": "adventurer-04-action-04",
@@ -7075,7 +7116,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "rabbit-person",
+    "role": "herbalist"
   },
   {
     "id": "adventurer-04-action-05",
@@ -7088,7 +7131,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "rabbit-person",
+    "role": "herbalist"
   },
   {
     "id": "adventurer-04-action-06",
@@ -7101,7 +7146,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "rabbit-person",
+    "role": "herbalist"
   },
   {
     "id": "adventurer-04-action-07",
@@ -7114,7 +7161,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "rabbit-person",
+    "role": "herbalist"
   },
   {
     "id": "adventurer-04-action-08",
@@ -7127,7 +7176,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "rabbit-person",
+    "role": "herbalist"
   },
   {
     "id": "adventurer-04-action-09",
@@ -7140,7 +7191,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "rabbit-person",
+    "role": "herbalist"
   },
   {
     "id": "adventurer-04-action-10",
@@ -7153,7 +7206,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "rabbit-person",
+    "role": "herbalist"
   },
   {
     "id": "adventurer-04-common-471",
@@ -7166,7 +7221,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "rabbit-person",
+    "role": "herbalist"
   },
   {
     "id": "adventurer-04-common-472",
@@ -7179,7 +7236,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "rabbit-person",
+    "role": "herbalist"
   },
   {
     "id": "adventurer-04-common-473",
@@ -7192,7 +7251,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "rabbit-person",
+    "role": "herbalist"
   },
   {
     "id": "adventurer-04-common-474",
@@ -7205,7 +7266,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "rabbit-person",
+    "role": "herbalist"
   },
   {
     "id": "adventurer-04-common-475",
@@ -7218,7 +7281,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "rabbit-person",
+    "role": "herbalist"
   },
   {
     "id": "adventurer-04-common-476",
@@ -7231,7 +7296,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "rabbit-person",
+    "role": "herbalist"
   },
   {
     "id": "adventurer-04-common-477",
@@ -7244,7 +7311,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "rabbit-person",
+    "role": "herbalist"
   },
   {
     "id": "adventurer-04-common-478",
@@ -7257,7 +7326,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "rabbit-person",
+    "role": "herbalist"
   },
   {
     "id": "adventurer-04-common-479",
@@ -7270,7 +7341,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "rabbit-person",
+    "role": "herbalist"
   },
   {
     "id": "adventurer-04-common-480",
@@ -7283,7 +7356,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "rabbit-person",
+    "role": "herbalist"
   },
   {
     "id": "adventurer-04-common-481",
@@ -7296,7 +7371,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "rabbit-person",
+    "role": "herbalist"
   },
   {
     "id": "adventurer-04-common-482",
@@ -7309,7 +7386,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "rabbit-person",
+    "role": "herbalist"
   },
   {
     "id": "adventurer-04-common-483",
@@ -7322,7 +7401,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "rabbit-person",
+    "role": "herbalist"
   },
   {
     "id": "adventurer-05-static-down",
@@ -25623,7 +25704,9 @@
       512
     ],
     "character": "adventurer-04",
-    "expression": "gentle-smile"
+    "expression": "gentle-smile",
+    "species": "rabbit-person",
+    "role": "herbalist"
   },
   {
     "id": "adventurer-04-portrait-broad-laugh",
@@ -25637,7 +25720,9 @@
       512
     ],
     "character": "adventurer-04",
-    "expression": "broad-laugh"
+    "expression": "broad-laugh",
+    "species": "rabbit-person",
+    "role": "herbalist"
   },
   {
     "id": "adventurer-04-portrait-surprise",
@@ -25651,7 +25736,9 @@
       512
     ],
     "character": "adventurer-04",
-    "expression": "surprise"
+    "expression": "surprise",
+    "species": "rabbit-person",
+    "role": "herbalist"
   },
   {
     "id": "adventurer-04-portrait-flustered",
@@ -25665,7 +25752,9 @@
       512
     ],
     "character": "adventurer-04",
-    "expression": "flustered"
+    "expression": "flustered",
+    "species": "rabbit-person",
+    "role": "herbalist"
   },
   {
     "id": "adventurer-04-portrait-angry",
@@ -25679,7 +25768,9 @@
       512
     ],
     "character": "adventurer-04",
-    "expression": "angry"
+    "expression": "angry",
+    "species": "rabbit-person",
+    "role": "herbalist"
   },
   {
     "id": "adventurer-04-portrait-dissatisfied",
@@ -25693,7 +25784,9 @@
       512
     ],
     "character": "adventurer-04",
-    "expression": "dissatisfied"
+    "expression": "dissatisfied",
+    "species": "rabbit-person",
+    "role": "herbalist"
   },
   {
     "id": "adventurer-04-portrait-sad",
@@ -25707,7 +25800,9 @@
       512
     ],
     "character": "adventurer-04",
-    "expression": "sad"
+    "expression": "sad",
+    "species": "rabbit-person",
+    "role": "herbalist"
   },
   {
     "id": "adventurer-04-portrait-shy",
@@ -25721,7 +25816,9 @@
       512
     ],
     "character": "adventurer-04",
-    "expression": "shy"
+    "expression": "shy",
+    "species": "rabbit-person",
+    "role": "herbalist"
   },
   {
     "id": "adventurer-04-portrait-serious",
@@ -25735,7 +25832,9 @@
       512
     ],
     "character": "adventurer-04",
-    "expression": "serious"
+    "expression": "serious",
+    "species": "rabbit-person",
+    "role": "herbalist"
   },
   {
     "id": "adventurer-04-portrait-thoughtful",
@@ -25749,7 +25848,9 @@
       512
     ],
     "character": "adventurer-04",
-    "expression": "thoughtful"
+    "expression": "thoughtful",
+    "species": "rabbit-person",
+    "role": "herbalist"
   },
   {
     "id": "adventurer-04-portrait-tired",
@@ -25763,7 +25864,9 @@
       512
     ],
     "character": "adventurer-04",
-    "expression": "tired"
+    "expression": "tired",
+    "species": "rabbit-person",
+    "role": "herbalist"
   },
   {
     "id": "adventurer-04-portrait-bewildered",
@@ -25777,7 +25880,9 @@
       512
     ],
     "character": "adventurer-04",
-    "expression": "bewildered"
+    "expression": "bewildered",
+    "species": "rabbit-person",
+    "role": "herbalist"
   },
   {
     "id": "adventurer-04-portrait-confident",
@@ -25791,7 +25896,9 @@
       512
     ],
     "character": "adventurer-04",
-    "expression": "confident"
+    "expression": "confident",
+    "species": "rabbit-person",
+    "role": "herbalist"
   },
   {
     "id": "adventurer-04-portrait-moved",
@@ -25805,7 +25912,9 @@
       512
     ],
     "character": "adventurer-04",
-    "expression": "moved"
+    "expression": "moved",
+    "species": "rabbit-person",
+    "role": "herbalist"
   },
   {
     "id": "adventurer-05-portrait-gentle-smile",
