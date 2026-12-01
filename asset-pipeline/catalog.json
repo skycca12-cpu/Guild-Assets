@@ -6089,7 +6089,9 @@
       96
     ],
     "species": "elf",
-    "role": "route-scout"
+    "role": "route-scout",
+    "action": "sit",
+    "direction": "left"
   },
   {
     "id": "adventurer-02-common-400",
@@ -6104,7 +6106,9 @@
       96
     ],
     "species": "elf",
-    "role": "route-scout"
+    "role": "route-scout",
+    "action": "seated",
+    "direction": "left"
   },
   {
     "id": "adventurer-02-common-401",
@@ -6119,7 +6123,9 @@
       96
     ],
     "species": "elf",
-    "role": "route-scout"
+    "role": "route-scout",
+    "action": "stand",
+    "direction": "left"
   },
   {
     "id": "adventurer-02-common-402",
