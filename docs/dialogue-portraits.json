@@ -1395,7 +1395,8 @@
         "flustered": {
           "assetId": "adventurer-01-portrait-flustered",
           "available": true,
-          "image": "assets/adventurer-01-portrait-flustered/adventurer-01-portrait-flustered.png"
+          "image": "assets/adventurer-01-portrait-flustered/adventurer-01-portrait-flustered.png",
+          "crop": "waist-to-bottom-edge"
         },
         "angry": {
           "assetId": "adventurer-01-portrait-angry",
@@ -1418,37 +1419,44 @@
         "shy": {
           "assetId": "adventurer-01-portrait-shy",
           "available": true,
-          "image": "assets/adventurer-01-portrait-shy/adventurer-01-portrait-shy.png"
+          "image": "assets/adventurer-01-portrait-shy/adventurer-01-portrait-shy.png",
+          "crop": "waist-to-bottom-edge"
         },
         "serious": {
           "assetId": "adventurer-01-portrait-serious",
           "available": true,
-          "image": "assets/adventurer-01-portrait-serious/adventurer-01-portrait-serious.png"
+          "image": "assets/adventurer-01-portrait-serious/adventurer-01-portrait-serious.png",
+          "crop": "waist-to-bottom-edge"
         },
         "thoughtful": {
           "assetId": "adventurer-01-portrait-thoughtful",
           "available": true,
-          "image": "assets/adventurer-01-portrait-thoughtful/adventurer-01-portrait-thoughtful.png"
+          "image": "assets/adventurer-01-portrait-thoughtful/adventurer-01-portrait-thoughtful.png",
+          "crop": "waist-to-bottom-edge"
         },
         "tired": {
           "assetId": "adventurer-01-portrait-tired",
           "available": true,
-          "image": "assets/adventurer-01-portrait-tired/adventurer-01-portrait-tired.png"
+          "image": "assets/adventurer-01-portrait-tired/adventurer-01-portrait-tired.png",
+          "crop": "waist-to-bottom-edge"
         },
         "bewildered": {
           "assetId": "adventurer-01-portrait-bewildered",
           "available": true,
-          "image": "assets/adventurer-01-portrait-bewildered/adventurer-01-portrait-bewildered.png"
+          "image": "assets/adventurer-01-portrait-bewildered/adventurer-01-portrait-bewildered.png",
+          "crop": "waist-to-bottom-edge"
         },
         "confident": {
           "assetId": "adventurer-01-portrait-confident",
           "available": true,
-          "image": "assets/adventurer-01-portrait-confident/adventurer-01-portrait-confident.png"
+          "image": "assets/adventurer-01-portrait-confident/adventurer-01-portrait-confident.png",
+          "crop": "waist-to-bottom-edge"
         },
         "moved": {
           "assetId": "adventurer-01-portrait-moved",
           "available": true,
-          "image": "assets/adventurer-01-portrait-moved/adventurer-01-portrait-moved.png"
+          "image": "assets/adventurer-01-portrait-moved/adventurer-01-portrait-moved.png",
+          "crop": "waist-to-bottom-edge"
         }
       },
       "background": {
