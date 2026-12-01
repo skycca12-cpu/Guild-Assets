@@ -728,6 +728,18 @@
           "available": true,
           "image": "assets/secretary-01-portrait-moved/secretary-01-portrait-moved.png"
         }
+      },
+      "background": {
+        "assetId": "secretary-01-dialogue-background",
+        "image": "assets/secretary-01-dialogue-background/secretary-01-dialogue-background.png",
+        "size": [
+          512,
+          512
+        ],
+        "drawOrder": [
+          "background",
+          "portrait"
+        ]
       }
     },
     "secretary-02": {
@@ -1401,28 +1413,46 @@
         },
         "serious": {
           "assetId": "adventurer-01-portrait-serious",
-          "available": false
+          "available": true,
+          "image": "assets/adventurer-01-portrait-serious/adventurer-01-portrait-serious.png"
         },
         "thoughtful": {
           "assetId": "adventurer-01-portrait-thoughtful",
-          "available": false
+          "available": true,
+          "image": "assets/adventurer-01-portrait-thoughtful/adventurer-01-portrait-thoughtful.png"
         },
         "tired": {
           "assetId": "adventurer-01-portrait-tired",
-          "available": false
+          "available": true,
+          "image": "assets/adventurer-01-portrait-tired/adventurer-01-portrait-tired.png"
         },
         "bewildered": {
           "assetId": "adventurer-01-portrait-bewildered",
-          "available": false
+          "available": true,
+          "image": "assets/adventurer-01-portrait-bewildered/adventurer-01-portrait-bewildered.png"
         },
         "confident": {
           "assetId": "adventurer-01-portrait-confident",
-          "available": false
+          "available": true,
+          "image": "assets/adventurer-01-portrait-confident/adventurer-01-portrait-confident.png"
         },
         "moved": {
           "assetId": "adventurer-01-portrait-moved",
-          "available": false
+          "available": true,
+          "image": "assets/adventurer-01-portrait-moved/adventurer-01-portrait-moved.png"
         }
+      },
+      "background": {
+        "assetId": "adventurer-01-dialogue-background",
+        "image": "assets/adventurer-01-dialogue-background/adventurer-01-dialogue-background.png",
+        "size": [
+          512,
+          512
+        ],
+        "drawOrder": [
+          "background",
+          "portrait"
+        ]
       }
     },
     "adventurer-02": {

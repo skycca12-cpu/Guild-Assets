@@ -5933,7 +5933,9 @@
       96
     ],
     "species": "elf",
-    "role": "route-scout"
+    "role": "route-scout",
+    "action": "board-read",
+    "direction": "left"
   },
   {
     "id": "adventurer-02-action-02",
@@ -5948,7 +5950,9 @@
       96
     ],
     "species": "elf",
-    "role": "route-scout"
+    "role": "route-scout",
+    "action": "read",
+    "direction": "left"
   },
   {
     "id": "adventurer-02-action-03",
@@ -6233,7 +6237,9 @@
       96
     ],
     "species": "elf",
-    "role": "route-scout"
+    "role": "route-scout",
+    "action": "deliver",
+    "direction": "left"
   },
   {
     "id": "adventurer-02-common-410",
@@ -33339,5 +33345,31 @@
     "interaction": false,
     "designAssumption": "비가 잦아든 다음용 얕은 지면 레이어. 빗방울 충돌과 원형 물결 효과를 유지하고 별도로 쓴다.",
     "integration": "별도 PNG 또는 효과 레이어 규격입니다. 실제 타일·점등·배치는 미검증입니다."
+  },
+  {
+    "id": "adventurer-01-dialogue-background",
+    "category": "초상화",
+    "title": "모험가 1 · 길목 초소 배경",
+    "frames": 1,
+    "kind": "portrait-background",
+    "size": [
+      512,
+      512
+    ],
+    "interaction": false,
+    "character": "adventurer-01"
+  },
+  {
+    "id": "secretary-01-dialogue-background",
+    "category": "초상화",
+    "title": "비서 후보 1 · 길드 면담실 배경",
+    "frames": 1,
+    "kind": "portrait-background",
+    "size": [
+      512,
+      512
+    ],
+    "interaction": false,
+    "character": "secretary-01"
   }
 ]
