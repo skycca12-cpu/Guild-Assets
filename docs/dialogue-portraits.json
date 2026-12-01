@@ -1082,7 +1082,9 @@
       "expressions": {
         "neutral": {
           "assetId": "secretary-05-portrait-01",
-          "available": false
+          "available": true,
+          "image": "assets/secretary-05-portrait-01/secretary-05-portrait-01.png",
+          "crop": "waist-to-bottom-edge"
         },
         "gentle-smile": {
           "assetId": "secretary-05-portrait-02",

@@ -1,0 +1,57 @@
+{
+  "ruleset": "motion-v1",
+  "reference": "production/assets/adventurer-02-static-left/adventurer-02-static-left.png",
+  "mechanics": "Balanced supported steps beneath an invisible load held between both arms at waist height. The opposed legs alternate stance and pass while load height stays steady.",
+  "criterion": "Show F1–2 near/light support and F3–4 far/dark support, different passing limbs, knees bend and hands remain braced throughout.",
+  "redraw": "Every full pose redrawn independently, with separate silhouette, mesh of fabric folds and limb angles, intentional overlaps and fresh shading. Only whole-cel isotropic resampling/positioning for delivery.",
+  "phases": [
+    {
+      "phase": "preparation",
+      "frames": [
+        1
+      ],
+      "notes": "Near foot takes contact with both hands braced"
+    },
+    {
+      "phase": "action",
+      "frames": [
+        2,
+        3
+      ],
+      "notes": "The near sole supports as raised far foot passes / Far darker sole receives load and light near trails"
+    },
+    {
+      "phase": "completion",
+      "frames": [
+        4
+      ],
+      "notes": "Far sole remains down and light near passes in front"
+    }
+  ],
+  "checks": {
+    "anatomy": {
+      "passed": true,
+      "notes": "왼쪽 승인 외형에 맞춰 머리와 갈색 부츠를 다시 그렸습니다. 두 팔이 허리 높이를 유지한 채 지지발이 바뀌어 양손으로 짐을 든 걸음이 읽힙니다."
+    },
+    "identity": {
+      "passed": true,
+      "notes": "왼쪽 승인 외형에 맞춰 머리와 갈색 부츠를 다시 그렸습니다. 두 팔이 허리 높이를 유지한 채 지지발이 바뀌어 양손으로 짐을 든 걸음이 읽힙니다."
+    },
+    "propFree": {
+      "passed": true,
+      "notes": "추가 배경 및 배치 요소 없이 원본 프레임에서 동작을 확인했습니다. 왼쪽 승인 외형에 맞춰 머리와 갈색 부츠를 다시 그렸습니다. 두 팔이 허리 높이를 유지한 채 지지발이 바뀌어 양손으로 짐을 든 걸음이 읽힙니다."
+    },
+    "zoomed": {
+      "passed": true,
+      "notes": "실제 프레임 확대에서 자세, 팔·다리 겹침, 머리·의상 외곽을 확인했습니다. 왼쪽 승인 외형에 맞춰 머리와 갈색 부츠를 다시 그렸습니다. 두 팔이 허리 높이를 유지한 채 지지발이 바뀌어 양손으로 짐을 든 걸음이 읽힙니다."
+    },
+    "native": {
+      "passed": true,
+      "notes": "원본과 18px에서 동작 읽힘을 확인했습니다. 왼쪽 승인 외형에 맞춰 머리와 갈색 부츠를 다시 그렸습니다. 두 팔이 허리 높이를 유지한 채 지지발이 바뀌어 양손으로 짐을 든 걸음이 읽힙니다."
+    },
+    "gif": {
+      "passed": true,
+      "notes": "실제 GIF 두 주기를 디코딩·재생하면서 고유 포즈 순서와 재생 시간·연결을 자체 및 독립 검수했습니다."
+    }
+  }
+}

@@ -3620,7 +3620,8 @@
       512
     ],
     "character": "secretary-05",
-    "expression": "neutral"
+    "expression": "neutral",
+    "designAssumption": "비서 후보 5는 별도 무명 성인 인간 여성으로, 접수 면담과 중재 업무를 가정했습니다. 실제 게임 ID와 이름 있는 직원과의 연결은 미확정입니다."
   },
   {
     "id": "secretary-05-portrait-02",
@@ -5475,7 +5476,9 @@
       96
     ],
     "species": "human",
-    "role": "road-guard"
+    "role": "road-guard",
+    "action": "open-chest",
+    "direction": "left"
   },
   {
     "id": "adventurer-01-common-363",
@@ -6075,7 +6078,9 @@
       96
     ],
     "species": "elf",
-    "role": "route-scout"
+    "role": "route-scout",
+    "action": "open-chest",
+    "direction": "left"
   },
   {
     "id": "adventurer-02-common-399",
@@ -6243,7 +6248,9 @@
       96
     ],
     "species": "elf",
-    "role": "route-scout"
+    "role": "route-scout",
+    "action": "carry",
+    "direction": "left"
   },
   {
     "id": "adventurer-02-common-409",
@@ -6583,7 +6590,9 @@
       96
     ],
     "species": "dwarf",
-    "role": "craft-courier"
+    "role": "craft-courier",
+    "action": "armor-check",
+    "direction": "left"
   },
   {
     "id": "adventurer-03-action-05",

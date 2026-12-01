@@ -10242,16 +10242,27 @@
       ],
       "character": "secretary-05",
       "expression": "neutral",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "designAssumption": "비서 후보 5는 별도 무명 성인 인간 여성으로, 접수 면담과 중재 업무를 가정했습니다. 실제 게임 ID와 이름 있는 직원과의 연결은 미확정입니다.",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "secretary-05-portrait-01.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796109589014271452,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "37c2cdc1d43c85cebe519ca57626e578bb269cd1813923a7b01e9e826dcbfe47",
+        "visualNotes": "짧은 검은 파마 머리, 아이보리색 앞옷과 와인색 소매를 입은 별도 무명 비서 후보입니다. 양손과 허리 끈 끝이 카드 안에 들어오고 아래에는 옷감만 이어집니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다.",
+        "visualCheckedAt": "2026-12-01T07:19:49.014012+00:00"
+      },
+      "verifiedFrames": 1,
+      "portraitCrop": "waist-to-bottom-edge",
+      "notes": "512×512 투명 상반신 초상화. 의상이 카드 하단에 자연스럽게 이어집니다."
     },
     {
       "id": "secretary-05-portrait-02",
@@ -14644,16 +14655,41 @@
       ],
       "species": "human",
       "role": "road-guard",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "action": "open-chest",
+      "direction": "left",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "adventurer-01_open-chest_01.png",
+          "adventurer-01_open-chest_02.png",
+          "adventurer-01_open-chest_03.png",
+          "adventurer-01_open-chest_04.png"
+        ],
+        "metadata": "adventurer-01_open-chest_animation.json",
+        "sheet": "adventurer-01_open-chest_sheet.png",
+        "gif": "adventurer-01_open-chest_loop.gif",
+        "preview": "adventurer-01_open-chest_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796109589756831814,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "c846bd5c6e00b864f86e70c2e74451045abd546c2badc59431c40f1f85407d19",
+        "visualNotes": "승인 경비의 넓은 머리·어깨와 갈색 부츠로 다시 그렸습니다. 낮게 웅크려 양손이 다른 높이에 놓이고 가까운 손목이 가슴 높이로 올라갑니다. 같은 다리 지지의 마지막 두 자세에서 뚜껑을 올리는 손이 보입니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T07:19:49.756526+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        260,
+        200,
+        250,
+        340
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "adventurer-01-common-363",
@@ -16211,16 +16247,41 @@
       ],
       "species": "elf",
       "role": "route-scout",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "action": "open-chest",
+      "direction": "left",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "adventurer-02_open-chest_01.png",
+          "adventurer-02_open-chest_02.png",
+          "adventurer-02_open-chest_03.png",
+          "adventurer-02_open-chest_04.png"
+        ],
+        "metadata": "adventurer-02_open-chest_animation.json",
+        "sheet": "adventurer-02_open-chest_sheet.png",
+        "gif": "adventurer-02_open-chest_loop.gif",
+        "preview": "adventurer-02_open-chest_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796109590120484236,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "a02d109ce9d9c5d470e05faa78c7ebfe0e336ec6292eb39ebb8bfa529fe38e10",
+        "visualNotes": "무릎을 굽혀 두 발 사이의 폭을 넓히고 두 손을 무릎 위에 둡니다. 낮게 받친 손과 높이 올라가는 손목의 차이로 상자를 여는 동작이 보입니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T07:19:50.120289+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        230,
+        190,
+        220,
+        330
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "adventurer-02-common-399",
@@ -16694,16 +16755,41 @@
       ],
       "species": "elf",
       "role": "route-scout",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "action": "carry",
+      "direction": "left",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "adventurer-02_carry_01.png",
+          "adventurer-02_carry_02.png",
+          "adventurer-02_carry_03.png",
+          "adventurer-02_carry_04.png"
+        ],
+        "metadata": "adventurer-02_carry_animation.json",
+        "sheet": "adventurer-02_carry_sheet.png",
+        "gif": "adventurer-02_carry_loop.gif",
+        "preview": "adventurer-02_carry_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796109589577652738,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "bf17fdb4aad36f1721484dc4dc2cce43f98d8c5468bc9aaa5ea4659183583d23",
+        "visualNotes": "왼쪽 승인 외형에 맞춰 머리와 갈색 부츠를 다시 그렸습니다. 두 팔이 허리 높이를 유지한 채 지지발이 바뀌어 양손으로 짐을 든 걸음이 읽힙니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T07:19:49.577444+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        180,
+        150,
+        180,
+        190
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "adventurer-02-common-409",
@@ -17603,16 +17689,41 @@
       ],
       "species": "dwarf",
       "role": "craft-courier",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "action": "armor-check",
+      "direction": "left",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "adventurer-03_armor-check_01.png",
+          "adventurer-03_armor-check_02.png",
+          "adventurer-03_armor-check_03.png",
+          "adventurer-03_armor-check_04.png"
+        ],
+        "metadata": "adventurer-03_armor-check_animation.json",
+        "sheet": "adventurer-03_armor-check_sheet.png",
+        "gif": "adventurer-03_armor-check_loop.gif",
+        "preview": "adventurer-03_armor-check_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796109589940798903,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "940704b5eaf939bcbfb59dfe66ab3e8dec55c5716afc9a136f97f7c1cf22b71d",
+        "visualNotes": "드워프의 두 팔꿈치가 벌어지고 두 손이 서로 다른 높이에서 받칩니다. 가슴 높이로 모았다가 내리는 둘의 움직임이 한 손 대화·닦기와 다릅니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T07:19:49.940602+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        230,
+        180,
+        310,
+        230
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "adventurer-03-action-05",
@@ -74608,14 +74719,14 @@
       "revision": 0
     },
     "초상화": {
-      "done": 295,
+      "done": 296,
       "total": 736,
-      "framesDone": 295,
+      "framesDone": 296,
       "framesTotal": 736,
       "unscoped": 0,
-      "generated": 295,
-      "filePassed": 295,
-      "visualPassed": 295,
+      "generated": 296,
+      "filePassed": 296,
+      "visualPassed": 296,
       "failed": 0,
       "revision": 0
     },
@@ -74632,14 +74743,14 @@
       "revision": 0
     },
     "모험가 10직업": {
-      "done": 114,
+      "done": 118,
       "total": 354,
-      "framesDone": 480,
+      "framesDone": 496,
       "framesTotal": 1464,
       "unscoped": 0,
-      "generated": 114,
-      "filePassed": 114,
-      "visualPassed": 114,
+      "generated": 118,
+      "filePassed": 118,
+      "visualPassed": 118,
       "failed": 0,
       "revision": 0
     },
@@ -74789,14 +74900,14 @@
     }
   },
   "totals": {
-    "done": 1075,
+    "done": 1080,
     "total": 2388,
-    "framesDone": 2489,
+    "framesDone": 2506,
     "framesTotal": 6510,
     "unscoped": 0,
-    "generated": 1075,
-    "filePassed": 1075,
-    "visualPassed": 1075,
+    "generated": 1080,
+    "filePassed": 1080,
+    "visualPassed": 1080,
     "failed": 0,
     "revision": 0
   },
@@ -74804,7 +74915,6 @@
     "active": [],
     "revisions": [],
     "remaining": [
-      "secretary-05-portrait-01",
       "secretary-05-portrait-02",
       "secretary-05-portrait-03",
       "secretary-05-portrait-04",
@@ -74866,7 +74976,6 @@
       "adventurer-01-action-07",
       "adventurer-01-action-08",
       "adventurer-01-action-09",
-      "adventurer-01-action-10",
       "adventurer-02-action-03",
       "adventurer-02-action-04",
       "adventurer-02-action-05",
@@ -74874,10 +74983,7 @@
       "adventurer-02-action-07",
       "adventurer-02-action-08",
       "adventurer-02-action-09",
-      "adventurer-02-action-10",
-      "adventurer-02-common-408",
       "adventurer-03-action-03",
-      "adventurer-03-action-04",
       "adventurer-03-action-05",
       "adventurer-03-action-06",
       "adventurer-03-action-07",
@@ -76119,14 +76225,19 @@
       "monster-17-portrait-moved"
     ],
     "next": [
-      "secretary-05-portrait-01",
       "secretary-05-portrait-02",
       "secretary-05-portrait-03",
       "secretary-05-portrait-04",
       "secretary-05-portrait-05",
-      "secretary-05-portrait-06"
+      "secretary-05-portrait-06",
+      "secretary-05-portrait-07"
     ],
     "history": [
+      {
+        "at": "2026-12-01T07:20:54.729731+00:00",
+        "title": "엘프의 남은 공통 생활 동작 및 상자·장비 동작",
+        "detail": "이번 실행 신규 43개·105프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 1080/2388개·2506/6510프레임. 엘프 운반은 머리·왼쪽 복장·부츠를 승인 원화에 가깝게 고친 뒤 재검수했습니다. 경비 상자 열기는 초기 머리·어깨 비율과 마지막 손목 동작을 수정했고, 엘프 상자 열기는 손이 바닥에 닿던 초안을 분리하고 두 발과 무릎만 쓰도록 다시 그렸습니다. 각각 실제 GIF 두 주기를 확인했습니다. 드워프 장비 맞추기와 비서 후보 5 기본 투명 초상화도 기존 ID에 추가했습니다. 게임의 실제 배치와 동작 연동은 미검증입니다. 신규 secretary-04-portrait-01 1프레임, secretary-04-portrait-02 1프레임, secretary-04-portrait-03 1프레임, secretary-04-portrait-04 1프레임, secretary-04-portrait-05 1프레임, secretary-04-portrait-06 1프레임, secretary-04-portrait-07 1프레임, secretary-04-portrait-08 1프레임, secretary-04-portrait-09 1프레임, secretary-05-portrait-01 1프레임, adventurer-01-action-10 4프레임, adventurer-02-action-10 4프레임, adventurer-02-common-402 6프레임, adventurer-02-common-403 6프레임, adventurer-02-common-404 4프레임, adventurer-02-common-405 4프레임, adventurer-02-common-406 4프레임, adventurer-02-common-407 4프레임, adventurer-02-common-408 4프레임, adventurer-02-common-410 6프레임, adventurer-02-common-411 6프레임, adventurer-03-action-01 4프레임, adventurer-03-action-02 4프레임, adventurer-03-action-04 4프레임, adventurer-03-action-10 4프레임, adventurer-04-action-02 4프레임, adventurer-04-action-03 4프레임, adventurer-04-action-04 4프레임, secretary-04-portrait-dissatisfied 1프레임, secretary-04-portrait-shy 1프레임, secretary-04-portrait-serious 1프레임, secretary-04-portrait-tired 1프레임, secretary-04-portrait-bewildered 1프레임, secretary-04-portrait-confident 1프레임, secretary-04-portrait-moved 1프레임, exp-dwarf-charcoal-sack 1프레임, exp-repair-dressed-stone 1프레임, exp-repair-mason-trowel 1프레임, exp-repair-oak-crossbrace 1프레임, exp-lich-copper-inlay-spool 1프레임, exp-dwarf-iron-ingots 1프레임, exp-repair-bronze-hinge 1프레임, exp-workshop-screw-clamp 1프레임."
+      },
       {
         "at": "2026-12-01T07:13:39.107420+00:00",
         "title": "비서 후보 4 표정 및 역할별 동작·제작 소품",
@@ -77374,6 +77485,10 @@
             "missing": [],
             "pending": []
           },
+          "open-chest": {
+            "missing": [],
+            "pending": []
+          },
           "sit": {
             "missing": [],
             "pending": []
@@ -77427,7 +77542,7 @@
             "pending": []
           }
         },
-        "actionsPending": 9
+        "actionsPending": 8
       },
       "adventurer-02": {
         "directions": {
@@ -77448,6 +77563,10 @@
             "pending": []
           },
           "read": {
+            "missing": [],
+            "pending": []
+          },
+          "open-chest": {
             "missing": [],
             "pending": []
           },
@@ -77483,6 +77602,10 @@
             "missing": [],
             "pending": []
           },
+          "carry": {
+            "missing": [],
+            "pending": []
+          },
           "deliver": {
             "missing": [],
             "pending": []
@@ -77496,7 +77619,7 @@
             "pending": []
           }
         },
-        "actionsPending": 9
+        "actionsPending": 7
       },
       "adventurer-03": {
         "directions": {
@@ -77517,6 +77640,10 @@
             "pending": []
           },
           "archive-read": {
+            "missing": [],
+            "pending": []
+          },
+          "armor-check": {
             "missing": [],
             "pending": []
           },
@@ -77577,7 +77704,7 @@
             "pending": []
           }
         },
-        "actionsPending": 7
+        "actionsPending": 6
       },
       "adventurer-04": {
         "directions": {
@@ -78698,6 +78825,31 @@
     },
     "statusHistory": [
       {
+        "at": "2026-12-01T07:22:51.787879+00:00",
+        "title": "비서 후보 5 기본 · 대기 → 완료",
+        "detail": "짧은 검은 파마 머리, 아이보리색 앞옷과 와인색 소매를 입은 별도 무명 비서 후보입니다. 양손과 허리 끈 끝이 카드 안에 들어오고 아래에는 옷감만 이어집니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
+      },
+      {
+        "at": "2026-12-01T07:22:51.787879+00:00",
+        "title": "보물상자 열기 · 대기 → 완료",
+        "detail": "승인 경비의 넓은 머리·어깨와 갈색 부츠로 다시 그렸습니다. 낮게 웅크려 양손이 다른 높이에 놓이고 가까운 손목이 가슴 높이로 올라갑니다. 같은 다리 지지의 마지막 두 자세에서 뚜껑을 올리는 손이 보입니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T07:22:51.787879+00:00",
+        "title": "보물상자 열기 · 대기 → 완료",
+        "detail": "무릎을 굽혀 두 발 사이의 폭을 넓히고 두 손을 무릎 위에 둡니다. 낮게 받친 손과 높이 올라가는 손목의 차이로 상자를 여는 동작이 보입니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T07:22:51.787879+00:00",
+        "title": "모험가 2 운반 · 대기 → 완료",
+        "detail": "왼쪽 승인 외형에 맞춰 머리와 갈색 부츠를 다시 그렸습니다. 두 팔이 허리 높이를 유지한 채 지지발이 바뀌어 양손으로 짐을 든 걸음이 읽힙니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T07:22:51.787879+00:00",
+        "title": "방어구 정비 · 대기 → 완료",
+        "detail": "드워프의 두 팔꿈치가 벌어지고 두 손이 서로 다른 높이에서 받칩니다. 가슴 높이로 모았다가 내리는 둘의 움직임이 한 손 대화·닦기와 다릅니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
         "at": "2026-12-01T07:15:46.694573+00:00",
         "title": "비서 후보 4 기쁨 · 대기 → 완료",
         "detail": "고개를 조금 기울이고 입꼬리가 부드럽게 올라와 있습니다. 허리 근처 양손이 자연스럽습니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
@@ -78821,40 +78973,15 @@
         "at": "2026-12-01T07:15:46.694573+00:00",
         "title": "확장 · 복구용 다듬은 석재 · 대기 → 완료",
         "detail": "수리 벽체와 비슷한 따뜻한 석재 면을 쓰고 모서리가 반듯한 두 블록을 투명 원본과 18px에서 구분했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T07:15:46.694573+00:00",
-        "title": "확장 · 석공용 흙손 · 대기 → 완료",
-        "detail": "짧은 손잡이에서 둥근 금속 날로 이어지는 윤곽이 18px에서 보입니다. 배경과 가장자리 잔여 픽셀을 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T07:15:46.694573+00:00",
-        "title": "확장 · 참나무 지지 가새 · 대기 → 완료",
-        "detail": "밝은 나뭇결과 서로 맞닿는 삼각 가새 세 변이 벌목 통나무와 달리 차지하는 윤곽을 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T07:15:46.694573+00:00",
-        "title": "확장 · 마법 부여 작업용 구리선 감개 · 대기 → 완료",
-        "detail": "짙은 목재 평면과 밝은 구릿빛 감긴 부분을 봤습니다. 작업대와 별도로 놓이는 작은 재료입니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T07:15:46.694573+00:00",
-        "title": "확장 · 드워프 제련 철 주괴 · 대기 → 완료",
-        "detail": "밝은 윗면과 어두운 옆면이 겹쳐 보입니다. 울퉁불퉁한 원광석과 달리 반듯한 주괴의 모양입니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T07:15:46.694573+00:00",
-        "title": "확장 · 청동 문 경첩 · 대기 → 완료",
-        "detail": "두 판 사이에 붙은 연결 원통과 벌린 윤곽이 있어 24px와 18px에서 단일 금속 파편과 구분됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
       }
     ],
     "schedulerRun": {
-      "at": "2026-12-01T07:14:34.634407+00:00",
+      "at": "2026-12-01T07:21:46.890372+00:00",
       "status": "produced",
-      "detail": "이번 실행 신규 38개·88프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 1075/2388개·2489/6510프레임. 비서 후보 4의 공통 표정 15종과 윙크가 기존 ID에서 사용 가능하며 투명 원본과 밝고 어두운 176×192 단색 시험 카드로 검수했습니다. 엘프 좌정 독서·대화·쓰러짐·회복, 드워프 서재 읽기, 토끼 수인 서재 읽기·장비 닦기·방어구 맞추기가 18px와 실제 두 주기를 통과했습니다. 수리·제작 소품 8종을 등록했습니다. 캐릭터 배경 제작은 보류했습니다. 신규 secretary-04-portrait-01 1프레임, secretary-04-portrait-02 1프레임, secretary-04-portrait-03 1프레임, secretary-04-portrait-04 1프레임, secretary-04-portrait-05 1프레임, secretary-04-portrait-06 1프레임, secretary-04-portrait-07 1프레임, secretary-04-portrait-08 1프레임, secretary-04-portrait-09 1프레임, adventurer-02-common-402 6프레임, adventurer-02-common-403 6프레임, adventurer-02-common-404 4프레임, adventurer-02-common-405 4프레임, adventurer-02-common-406 4프레임, adventurer-02-common-407 4프레임, adventurer-02-common-410 6프레임, adventurer-02-common-411 6프레임, adventurer-03-action-01 4프레임, adventurer-03-action-02 4프레임, adventurer-03-action-10 4프레임, adventurer-04-action-02 4프레임, adventurer-04-action-03 4프레임, adventurer-04-action-04 4프레임, secretary-04-portrait-dissatisfied 1프레임, secretary-04-portrait-shy 1프레임, secretary-04-portrait-serious 1프레임, secretary-04-portrait-tired 1프레임, secretary-04-portrait-bewildered 1프레임, secretary-04-portrait-confident 1프레임, secretary-04-portrait-moved 1프레임, exp-dwarf-charcoal-sack 1프레임, exp-repair-dressed-stone 1프레임, exp-repair-mason-trowel 1프레임, exp-repair-oak-crossbrace 1프레임, exp-lich-copper-inlay-spool 1프레임, exp-dwarf-iron-ingots 1프레임, exp-repair-bronze-hinge 1프레임, exp-workshop-screw-clamp 1프레임.",
-      "verifiedAssets": 1075,
-      "verifiedFrames": 2489
+      "detail": "이번 실행 신규 43개·105프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 1080/2388개·2506/6510프레임. 엘프 운반은 머리·왼쪽 복장·부츠를 승인 원화에 가깝게 고친 뒤 재검수했습니다. 경비 상자 열기는 초기 머리·어깨 비율과 마지막 손목 동작을 수정했고, 엘프 상자 열기는 손이 바닥에 닿던 초안을 분리하고 두 발과 무릎만 쓰도록 다시 그렸습니다. 각각 실제 GIF 두 주기를 확인했습니다. 드워프 장비 맞추기와 비서 후보 5 기본 투명 초상화도 기존 ID에 추가했습니다. 게임의 실제 배치와 동작 연동은 미검증입니다. 신규 secretary-04-portrait-01 1프레임, secretary-04-portrait-02 1프레임, secretary-04-portrait-03 1프레임, secretary-04-portrait-04 1프레임, secretary-04-portrait-05 1프레임, secretary-04-portrait-06 1프레임, secretary-04-portrait-07 1프레임, secretary-04-portrait-08 1프레임, secretary-04-portrait-09 1프레임, secretary-05-portrait-01 1프레임, adventurer-01-action-10 4프레임, adventurer-02-action-10 4프레임, adventurer-02-common-402 6프레임, adventurer-02-common-403 6프레임, adventurer-02-common-404 4프레임, adventurer-02-common-405 4프레임, adventurer-02-common-406 4프레임, adventurer-02-common-407 4프레임, adventurer-02-common-408 4프레임, adventurer-02-common-410 6프레임, adventurer-02-common-411 6프레임, adventurer-03-action-01 4프레임, adventurer-03-action-02 4프레임, adventurer-03-action-04 4프레임, adventurer-03-action-10 4프레임, adventurer-04-action-02 4프레임, adventurer-04-action-03 4프레임, adventurer-04-action-04 4프레임, secretary-04-portrait-dissatisfied 1프레임, secretary-04-portrait-shy 1프레임, secretary-04-portrait-serious 1프레임, secretary-04-portrait-tired 1프레임, secretary-04-portrait-bewildered 1프레임, secretary-04-portrait-confident 1프레임, secretary-04-portrait-moved 1프레임, exp-dwarf-charcoal-sack 1프레임, exp-repair-dressed-stone 1프레임, exp-repair-mason-trowel 1프레임, exp-repair-oak-crossbrace 1프레임, exp-lich-copper-inlay-spool 1프레임, exp-dwarf-iron-ingots 1프레임, exp-repair-bronze-hinge 1프레임, exp-workshop-screw-clamp 1프레임.",
+      "verifiedAssets": 1080,
+      "verifiedFrames": 2506
     }
   },
-  "generatedAt": "2026-12-01T07:15:46.694573+00:00"
+  "generatedAt": "2026-12-01T07:22:51.787879+00:00"
 }
