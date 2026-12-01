@@ -1,0 +1,29 @@
+{
+  "pngs": [
+    "marta_eat_01.png",
+    "marta_eat_02.png",
+    "marta_eat_03.png",
+    "marta_eat_04.png",
+    "marta_eat_05.png",
+    "marta_eat_06.png"
+  ],
+  "durationsMs": [
+    180,
+    120,
+    120,
+    220,
+    200,
+    260
+  ],
+  "footAnchor": {
+    "x": 48,
+    "y": 92
+  },
+  "sheet": "marta_eat_sheet.png",
+  "gif": "marta_eat_loop.gif",
+  "gifLayout": "elena-review",
+  "preview": "marta_eat_preview.png",
+  "sourceMetadata": "marta_eat_animation.json",
+  "loop": false,
+  "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
+}

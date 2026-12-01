@@ -58934,16 +58934,39 @@
       "direction": "left",
       "action": "sit",
       "species": "fox-person",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "marta_sit_01.png",
+          "marta_sit_02.png",
+          "marta_sit_03.png",
+          "marta_sit_04.png"
+        ],
+        "metadata": "marta_sit_animation.json",
+        "sheet": "marta_sit_sheet.png",
+        "gif": "marta_sit_loop.gif",
+        "preview": "marta_sit_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796084243258372330,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "424b112e869792f3253e36e34952ce562ed1a2c31cbb00e1a143ece7a511e158",
+        "visualNotes": "부츠를 디딘 채 골반이 뒤로 내려가고 무릎과 발목이 굽습니다. 끝 자세의 허벅지와 꼬리는 좌향 의자의 자리와 맞았고 18px에서 허리가 멈추는 지점이 구분됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T00:17:23.258063+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        200,
+        120,
+        130,
+        320
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "marta-seated",
@@ -58960,16 +58983,39 @@
       "direction": "left",
       "action": "seated",
       "species": "fox-person",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "marta_seated_01.png",
+          "marta_seated_02.png",
+          "marta_seated_03.png",
+          "marta_seated_04.png"
+        ],
+        "metadata": "marta_seated_animation.json",
+        "sheet": "marta_seated_sheet.png",
+        "gif": "marta_seated_loop.gif",
+        "preview": "marta_seated_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796084243408594966,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "1c4cd4c07c7b4126a95e0ea9c906e3425cfa10ebfca72fc8a8cd23004b325a94",
+        "visualNotes": "앉은 골반과 부츠 위치를 유지하며 호흡에 맞춰 어깨와 귀를 작게 움직이고 한 번 눈을 감습니다. 꼬리의 연결과 기립 직전 높이를 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T00:17:23.408311+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        570,
+        350,
+        110,
+        300
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "marta-stand",
@@ -58986,16 +59032,39 @@
       "direction": "left",
       "action": "stand",
       "species": "fox-person",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "marta_stand_01.png",
+          "marta_stand_02.png",
+          "marta_stand_03.png",
+          "marta_stand_04.png"
+        ],
+        "metadata": "marta_stand_animation.json",
+        "sheet": "marta_stand_sheet.png",
+        "gif": "marta_stand_loop.gif",
+        "preview": "marta_stand_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796084243560401023,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "5e2e44b48dd38ebc487d831ed81aa1fb669dd665b40306914d80fd081c5b8d59",
+        "visualNotes": "처음에 상체가 발 위로 이동하고 무릎과 골반이 차례로 펴집니다. 부츠는 지면 y92에 붙고 꼬리는 허리의 균형을 따라갑니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T00:17:23.560118+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        150,
+        190,
+        160,
+        260
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "marta-eat",
@@ -59012,16 +59081,43 @@
       "direction": "left",
       "action": "eat",
       "species": "fox-person",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "marta_eat_01.png",
+          "marta_eat_02.png",
+          "marta_eat_03.png",
+          "marta_eat_04.png",
+          "marta_eat_05.png",
+          "marta_eat_06.png"
+        ],
+        "metadata": "marta_eat_animation.json",
+        "sheet": "marta_eat_sheet.png",
+        "gif": "marta_eat_loop.gif",
+        "preview": "marta_eat_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796084243779381392,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "cf7497ca36e7768bc3be6b92a15bf526c58c05fad5443911bb2b0f15c5a5e0bf",
+        "visualNotes": "한 손이 음식을 향해 올라가고 손가락이 입으로 향하면 목이 살짝 숙습니다. 합성에서 작은 빵은 2·3번에만 들려 있고 이후 팔이 낮아집니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T00:17:23.779084+00:00"
+      },
+      "verifiedFrames": 6,
+      "timing": [
+        180,
+        120,
+        120,
+        220,
+        200,
+        260
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "marta-drink",
@@ -59038,16 +59134,43 @@
       "direction": "left",
       "action": "drink",
       "species": "fox-person",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "marta_drink_01.png",
+          "marta_drink_02.png",
+          "marta_drink_03.png",
+          "marta_drink_04.png",
+          "marta_drink_05.png",
+          "marta_drink_06.png"
+        ],
+        "metadata": "marta_drink_animation.json",
+        "sheet": "marta_drink_sheet.png",
+        "gif": "marta_drink_loop.gif",
+        "preview": "marta_drink_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796084243976397426,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "6dffdca472a489bb5fc95984a32853b190a609bd1e66f559c78140870fb54ffc",
+        "visualNotes": "잔을 든 손을 입까지 올리고 턱을 뒤로 기울여 한 모금 마신 다음 팔을 내립니다. 식사와 다른 목과 손 높이를 소품 없는 포즈 및 합성에서 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T00:17:23.975760+00:00"
+      },
+      "verifiedFrames": 6,
+      "timing": [
+        180,
+        120,
+        120,
+        220,
+        200,
+        260
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "marta-read",
@@ -59113,16 +59236,39 @@
       "direction": "left",
       "action": "sleep",
       "species": "fox-person",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "marta_sleep_01.png",
+          "marta_sleep_02.png",
+          "marta_sleep_03.png",
+          "marta_sleep_04.png"
+        ],
+        "metadata": "marta_sleep_animation.json",
+        "sheet": "marta_sleep_sheet.png",
+        "gif": "marta_sleep_loop.gif",
+        "preview": "marta_sleep_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796084244144378863,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "33c56d2208bf91aed6cc82ec9b9f4a82af6e6c3c80280fd864e72a61c9fcee2b",
+        "visualNotes": "감은 눈, 접은 팔과 골반이 매트리스 y76에 놓인 상태로 귀와 몸통이 작게 호흡합니다. 여우 꼬리가 옆면에서 안정적입니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T00:17:24.144079+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        600,
+        420,
+        520,
+        440
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "marta-wake",
@@ -59139,16 +59285,39 @@
       "direction": "left",
       "action": "wake",
       "species": "fox-person",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "marta_wake_01.png",
+          "marta_wake_02.png",
+          "marta_wake_03.png",
+          "marta_wake_04.png"
+        ],
+        "metadata": "marta_wake_animation.json",
+        "sheet": "marta_wake_sheet.png",
+        "gif": "marta_wake_loop.gif",
+        "preview": "marta_wake_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796084244302622434,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "803ba6b9e6f785bd61dbfd914278c9b42c9c4b70ce92a48fb8014685329cb42c",
+        "visualNotes": "매트리스에서 팔로 상체를 들고 무릎을 아래로 돌린 뒤 손으로 바닥을 받치며 일어앉습니다. 꼬리 뿌리와 몸의 회전, 매트리스에서 바닥으로 이어지는 발 위치를 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T00:17:24.302343+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        300,
+        240,
+        220,
+        320
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "marta-carry",
@@ -64681,14 +64850,14 @@
       "revision": 8
     },
     "공통 생활 애니메이션": {
-      "done": 138,
+      "done": 145,
       "total": 216,
-      "framesDone": 654,
+      "framesDone": 686,
       "framesTotal": 1044,
       "unscoped": 0,
-      "generated": 138,
-      "filePassed": 138,
-      "visualPassed": 138,
+      "generated": 145,
+      "filePassed": 145,
+      "visualPassed": 145,
       "failed": 0,
       "revision": 0
     },
@@ -64874,14 +65043,14 @@
     }
   },
   "totals": {
-    "done": 609,
+    "done": 616,
     "total": 2321,
-    "framesDone": 1232,
+    "framesDone": 1264,
     "framesTotal": 6406,
     "unscoped": 0,
-    "generated": 619,
-    "filePassed": 619,
-    "visualPassed": 619,
+    "generated": 626,
+    "filePassed": 626,
+    "visualPassed": 626,
     "failed": 0,
     "revision": 10
   },
@@ -66561,13 +66730,6 @@
       "monster-17-portrait-bewildered",
       "monster-17-portrait-confident",
       "monster-17-portrait-moved",
-      "marta-sit",
-      "marta-seated",
-      "marta-stand",
-      "marta-eat",
-      "marta-drink",
-      "marta-sleep",
-      "marta-wake",
       "ethan-sit",
       "ethan-seated",
       "ethan-stand",
@@ -66612,6 +66774,11 @@
       "lilith-portrait-neutral"
     ],
     "history": [
+      {
+        "at": "2026-12-01T00:17:56.399330+00:00",
+        "title": "마르타 착석·식사·음주·수면·기상 7종",
+        "detail": "이번 실행 신규 19개·70프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 616/2321개·1264/6406프레임. 앉기부터 기립까지 좌면과 발의 정렬을 검수했고, 식사와 음주는 손과 목 자세를 구분했습니다. 수면·기상은 매트리스에서 바닥으로 체중을 옮깁니다. 좌향 의자와 침대, 빵과 잔을 넣은 확대·18px 합성을 확인했습니다. 신규 sophia-sleep 4프레임, sophia-wake 4프레임, sophia-reception-02 4프레임, sophia-reception-04 4프레임, sophia-reception-05 4프레임, sophia-reception-06 4프레임, sophia-reception-07 4프레임, marta-portrait-tired 1프레임, marta-portrait-bewildered 1프레임, marta-sit 4프레임, marta-seated 4프레임, marta-stand 4프레임, marta-eat 6프레임, marta-drink 6프레임, marta-sleep 4프레임, marta-wake 4프레임, sophia-run-down 6프레임, exp-guild-chair-down 1프레임, marta-dialogue-background 1프레임."
+      },
       {
         "at": "2026-12-01T00:16:09.916152+00:00",
         "title": "소피아 접수·수면·기상과 정면 달리기, 정면 의자, 마르타 대화 카드",
@@ -68313,33 +68480,23 @@
             "pending": []
           },
           "sit": {
-            "missing": [
-              "left"
-            ],
+            "missing": [],
             "pending": []
           },
           "seated": {
-            "missing": [
-              "left"
-            ],
+            "missing": [],
             "pending": []
           },
           "stand": {
-            "missing": [
-              "left"
-            ],
+            "missing": [],
             "pending": []
           },
           "eat": {
-            "missing": [
-              "left"
-            ],
+            "missing": [],
             "pending": []
           },
           "drink": {
-            "missing": [
-              "left"
-            ],
+            "missing": [],
             "pending": []
           },
           "read": {
@@ -68347,15 +68504,11 @@
             "pending": []
           },
           "sleep": {
-            "missing": [
-              "left"
-            ],
+            "missing": [],
             "pending": []
           },
           "wake": {
-            "missing": [
-              "left"
-            ],
+            "missing": [],
             "pending": []
           },
           "carry": {
@@ -68388,7 +68541,7 @@
             "pending": []
           }
         },
-        "actionsPending": 11
+        "actionsPending": 4
       },
       "lilith": {
         "directions": {
@@ -68576,6 +68729,41 @@
     },
     "statusHistory": [
       {
+        "at": "2026-12-01T00:18:28.987457+00:00",
+        "title": "마르타 앉기 · 대기 → 완료",
+        "detail": "부츠를 디딘 채 골반이 뒤로 내려가고 무릎과 발목이 굽습니다. 끝 자세의 허벅지와 꼬리는 좌향 의자의 자리와 맞았고 18px에서 허리가 멈추는 지점이 구분됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T00:18:28.987457+00:00",
+        "title": "마르타 착석 유지 · 대기 → 완료",
+        "detail": "앉은 골반과 부츠 위치를 유지하며 호흡에 맞춰 어깨와 귀를 작게 움직이고 한 번 눈을 감습니다. 꼬리의 연결과 기립 직전 높이를 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T00:18:28.987457+00:00",
+        "title": "마르타 일어서기 · 대기 → 완료",
+        "detail": "처음에 상체가 발 위로 이동하고 무릎과 골반이 차례로 펴집니다. 부츠는 지면 y92에 붙고 꼬리는 허리의 균형을 따라갑니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T00:18:28.987457+00:00",
+        "title": "마르타 식사 · 대기 → 완료",
+        "detail": "한 손이 음식을 향해 올라가고 손가락이 입으로 향하면 목이 살짝 숙습니다. 합성에서 작은 빵은 2·3번에만 들려 있고 이후 팔이 낮아집니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T00:18:28.987457+00:00",
+        "title": "마르타 음주 · 대기 → 완료",
+        "detail": "잔을 든 손을 입까지 올리고 턱을 뒤로 기울여 한 모금 마신 다음 팔을 내립니다. 식사와 다른 목과 손 높이를 소품 없는 포즈 및 합성에서 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T00:18:28.987457+00:00",
+        "title": "마르타 수면 · 대기 → 완료",
+        "detail": "감은 눈, 접은 팔과 골반이 매트리스 y76에 놓인 상태로 귀와 몸통이 작게 호흡합니다. 여우 꼬리가 옆면에서 안정적입니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T00:18:28.987457+00:00",
+        "title": "마르타 기상 · 대기 → 완료",
+        "detail": "매트리스에서 팔로 상체를 들고 무릎을 아래로 돌린 뒤 손으로 바닥을 받치며 일어앉습니다. 꼬리 뿌리와 몸의 회전, 매트리스에서 바닥으로 이어지는 발 위치를 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
         "at": "2026-12-01T00:16:43.509858+00:00",
         "title": "엘레나 정면 정지 · 완료 → 수정 필요",
         "detail": "사용자 최신 관찰 및 결정: 소피아와 나머지 캐릭터들은 서로 비슷하나 엘레나와 새 리리스만 그림체가 다름. 기존 엘레나를 전체 기준으로 삼던 규칙을 이 범위에서 변경한다. 소피아 및 다수 기존 캐릭터의 실제 PNG/초상화/SD를 나란히 비교하여 공통 스타일을 기준으로 엘레나와 리리스만 수정. 엘레나 기존 외모/의상, 리리스 #8 승인 은발/뿔/꼬리/날개 없음 유지. 얼굴형/눈/비율/외곽선/명암/팔레트/도트 밀도/실제 18px 표시 및 렌더러 차이 검수. 초상화와 SD 각각 기준 비교, 기본 원화 먼저 검증 후 해당 감정/애니메이션에 반영. 단순 스케일 변경으로 해결하지 말고 실제 원인 확인, 렌더러 문제라면 렌더러 수정. 다른 캐릭터 전체 재제작 금지. 영향받는 두 캐릭터의 신규 파생 에셋은 기준 확립 후 제작, 다른 작업 계속. #6/#7/#8 유지. 사용자 관찰 기반이며 현재 대화에서 실제 이미지 비교는 미수행. 독립 검수에서 실제 파일 나란히 비교 및 수정 전후 증거 제출."
@@ -68689,41 +68877,6 @@
         "at": "2026-11-30T23:45:52.152072+00:00",
         "title": "소피아 앉기 · 대기 → 완료",
         "detail": "양 부츠로 지지하며 무릎이 굽고 골반이 뒤로 내려갑니다. 마지막에 허벅지가 수평이 되고 손을 무릎 가까이 둡니다. 18px와 좌향 의자 합성에서 좌면에 자연스럽게 닿습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-11-30T23:45:52.152072+00:00",
-        "title": "소피아 착석 유지 · 대기 → 완료",
-        "detail": "골반과 두 발을 안정시키고 상체가 작게 호흡하며 눈을 잠깐 감습니다. 앉기 다음에 이어지는 허벅지·부츠 위치와 의자 좌면을 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-11-30T23:45:52.152072+00:00",
-        "title": "소피아 일어서기 · 대기 → 완료",
-        "detail": "앉은 상태에서 어깨를 먼저 발 위로 이동한 뒤 무릎을 펴고 골반을 들어 올립니다. 발 지지가 유지되며 18px에서 일어서는 순서가 읽힙니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-11-30T23:45:52.152072+00:00",
-        "title": "소피아 식사 · 대기 → 완료",
-        "detail": "의자 자세를 잡고 손을 무릎에서 입으로 가져왔다가 씹고 내립니다. 빵이 손에 있던 두 단계와 빈 손이 내려오는 단계가 18px에서 구분됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-11-30T23:45:52.152072+00:00",
-        "title": "소피아 음주 · 대기 → 완료",
-        "detail": "잔을 든 손목과 팔꿈치가 올라오고 턱을 뒤로 들어 한 모금 마신 뒤 내려옵니다. 의자 합성에서 발과 좌면을 맞췄고 음식 동작과 다른 목의 움직임을 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-11-30T23:45:52.152072+00:00",
-        "title": "소피아 독서 · 대기 → 완료",
-        "detail": "발을 딛고 내려다보며 한 손으로 공간을 받치고 다른 손으로 페이지를 넘깁니다. 펼친 장부 소품을 합성해 책과 손 기준점을 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-11-30T23:44:19.688981+00:00",
-        "title": "소피아 운반 · 대기 → 완료",
-        "detail": "발을 디딘 채 골반과 무릎을 접어 양손을 무게 아래로 보내고, 몸에 가까이 받치며 올라옵니다. 두 손의 높이 변화와 깊은 굽힘이 18px와 GIF에서 읽힙니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-11-30T23:44:19.688981+00:00",
-        "title": "소피아 물건 전달 · 대기 → 완료",
-        "detail": "지면 지지를 유지하면서 앞에 모은 두 손을 앞으로 펴 물건을 건네는 자세입니다. 어깨와 팔의 움직임, 두 손이 내밀어지고 되돌아오는 순서가 들어 올리기와 구분됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
       }
     ],
     "schedulerRun": {
@@ -68734,5 +68887,5 @@
       "verifiedFrames": 1109
     }
   },
-  "generatedAt": "2026-12-01T00:16:43.509858+00:00"
+  "generatedAt": "2026-12-01T00:18:28.987457+00:00"
 }
