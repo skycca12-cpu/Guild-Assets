@@ -21630,16 +21630,16 @@
         "preview": "adventurer-05_board-read_preview.png"
       },
       "errors": [],
-      "updated": 1796114244731724127,
+      "updated": 1796148920899356426,
       "quality": {
         "filesGenerated": true,
         "fileCheck": "passed",
         "visualCheck": "passed",
         "motionRuleset": "motion-v1",
         "motionFindings": [],
-        "signature": "b4d410f109a376764b7abd7236961ecf31ed2a9127b46a9d45ed8b2d391a5f8e",
-        "visualNotes": "정지 원화의 둥근 곱슬머리와 겹쳐진 회청색 망토를 살리도록 외곽과 명암을 수정했습니다. 높이 든 팔을 앞으로 뻗어 글줄을 짚고 거두는 실루엣과 두 발의 지지를 96px·18px와 두 주기의 실제 GIF에서 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
-        "visualCheckedAt": "2026-12-01T08:37:24.731460+00:00"
+        "signature": "1952c2c9e1feb1481080dcc0fce18140af6edef13d03e76e3559582d94704e6d",
+        "visualNotes": "정지·대기 좌측과 같은 굵은 열린 컬, 앞쪽 반사광, 밝은 눈과 부드러운 턱, 회청 망토 높이를 확인. 중립과 낮춘 머리 모두 동일 인물로 읽힌다. 독립 검수: F2의 손과 손목은 18px에서 연결되고 턱과 분리되며, F3에 팔이 수평으로 글줄을 따라간다. 제작자와 독립 검수자가 실제 저장 GIF 두 주기와 PNG·시트·프레임 시간을 확인. GIF SHA-256 0064709999e63715cbe3c05fb8cac8f99ada5aa267dafad672bbce1f7df15b59.",
+        "visualCheckedAt": "2026-12-01T18:15:19.993841+00:00"
       },
       "verifiedFrames": 4,
       "timing": [
@@ -21648,7 +21648,14 @@
         260,
         320
       ],
-      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다.",
+      "review": {
+        "pending": false,
+        "note": "2026-12-01 독립 QA / R09 / 기준 main 커밋 `673ad9a21487b5922856a57da2b0cd994b36aa63`. 전체 이슈 목록 및 `adventurer-05` 검색에서 동일 대상 이슈 없음.\n\n## 실제 관찰\n기준 `docs/assets/adventurer-05-static-left/adventurer-05-static-left.png`, `docs/assets/adventurer-05-idle-left/adventurer-05_idle_left_sheet.png` 및 `docs/assets/adventurer-05-walk-left/adventurer-05_walk_left_sheet.png` 실제 PNG를 아래 4개 실제 시트와 비교했다. 방향은 모든 애니메이션 JSON에서 `left`.\n\n- `docs/assets/adventurer-05-action-01/adventurer-05_board-read_sheet.png` F1–4 (특히 중립 F1/F4).\n- `docs/assets/adventurer-05-action-02/adventurer-05_archive-read_sheet.png` F1–4.\n- `docs/assets/adventurer-05-action-04/adventurer-05_armor-check_sheet.png` F1–4 (개별 `adventurer-05_armor-check_01.png` 직접 확인, 중립 F1/F4).\n- `docs/assets/adventurer-05-action-10/adventurer-05_open-chest_sheet.png` F1–4 (개별 `adventurer-05_open-chest_04.png` 직접 확인, 중립 F1).\n\n기준의 짙은 곱슬머리에는 밝은 테두리와 굵은 물결형 컬이 있으며 큰 눈 및 밝은 얼굴 명암이 특징이다. 위 4개 행동에서는 머리 전체가 작은 둥근 덩어리 패턴으로 바뀌고 컬 하이라이트·외곽이 다르며 눈과 코/볼 윤곽, 망토의 접힘/명암도 달라진다. 확대 프리뷰(01/04/10)와 하단 18px 예시에서 확인. 고개 회전이나 굽힘이 없는 중립 F1에서도 나타나므로 단순 원근·자연스러운 머리카락 움직임으로 설명되지 않는다. 실제 골격의 길이 변화는 측정하지 않았으므로 단정하지 않는다. 비교용 `docs/assets/adventurer-05-action-03/adventurer-05_gear-wipe_sheet.png` 및 06–09의 시트는 기준과 유사한 굵은 컬/얼굴을 보존하고 있다. 4개 대상의 animation-review.json은 identity=true로 기록돼 있어 재검수가 필요하다.\n\n## 수정/합격 기준\n좌측 정지 및 대기 기준의 눈·얼굴 윤곽·곱슬머리 컬 크기와 밝은 테두리·머리 볼륨·망토/의상 명암을 유지하고, 해당 4개 동작의 필요한 프레임만 재작화. 중립 F1/F4(해당 시)부터 기준과 일치시킨 후 중간 프레임의 자연스러운 손/무릎 움직임 및 겹침은 보존. 다른 정상 동작/종족 전체 재작업 금지. PNG/시트/GIF/JSON과 확대 및 18px, 실제 재생에서 수정 전후를 나란히 확인하고 identity 검수 근거를 갱신. GIF 4개는 현재 각 4프레임 및 프레임별 시간 JSON 일치(실제 GIF의 블록 파싱); GIF 픽셀 및 연속 재생, 실제 게임 검수는 독립 QA 미검증. GIF는 프리뷰 무한 반복이므로 게임 JSON의 loop=false와 차이 자체를 결함으로 등록하지 않음.\n\n원본 및 main은 독립 QA가 수정하지 않았다.",
+        "at": "2026-12-01T08:52:03Z",
+        "source": "github",
+        "url": "https://github.com/skycca12-cpu/Guild-Assets/issues/15"
+      }
     },
     {
       "id": "adventurer-05-action-02",
@@ -21680,16 +21687,16 @@
         "preview": "adventurer-05_archive-read_preview.png"
       },
       "errors": [],
-      "updated": 1796114497205250724,
+      "updated": 1796148921833301864,
       "quality": {
         "filesGenerated": true,
         "fileCheck": "passed",
         "visualCheck": "passed",
         "motionRuleset": "motion-v1",
         "motionFindings": [],
-        "signature": "17bbad7611cd7c332f2118d8aa494fbf028ae6d18ac95c27e36f779c946e7ef2",
-        "visualNotes": "F3 손을 얼굴 아래의 낮은 수평선에서 넘기도록 다시 그렸습니다. 고정된 받침 손과 글을 따라 아래를 보는 고개, 같은 바닥선이 96px와 18px에서 읽혔습니다. 실제 GIF 두 주기의 넘김과 정착을 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
-        "visualCheckedAt": "2026-12-01T08:41:37.205023+00:00"
+        "signature": "b3c30e59903dba41174627d664766b6292e80b27a943badf7a1f8d0c302753a6",
+        "visualNotes": "정지·대기 좌측과 같은 굵은 열린 컬, 앞쪽 반사광, 밝은 눈과 부드러운 턱, 회청 망토 높이를 확인. 중립과 낮춘 머리 모두 동일 인물로 읽힌다. 독립 검수: F1–2 아래 손이 받치고 F3 위 손이 얼굴 아래에서 분리돼 움직인다. 제작자와 독립 검수자가 실제 저장 GIF 두 주기와 PNG·시트·프레임 시간을 확인. GIF SHA-256 4a2746a6614acd066feddca74bae34a67769d5107cab1d320349223a6024edab.",
+        "visualCheckedAt": "2026-12-01T18:15:21.024714+00:00"
       },
       "verifiedFrames": 4,
       "timing": [
@@ -21701,9 +21708,10 @@
       "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다.",
       "review": {
         "pending": false,
-        "source": "internal",
-        "at": "2026-12-01T08:41:37.218121+00:00",
-        "note": "F3 손을 얼굴 아래의 낮은 수평선에서 넘기도록 다시 그렸습니다. 고정된 받침 손과 글을 따라 아래를 보는 고개, 같은 바닥선이 96px와 18px에서 읽혔습니다. 실제 GIF 두 주기의 넘김과 정착을 확인했습니다."
+        "note": "2026-12-01 독립 QA / R09 / 기준 main 커밋 `673ad9a21487b5922856a57da2b0cd994b36aa63`. 전체 이슈 목록 및 `adventurer-05` 검색에서 동일 대상 이슈 없음.\n\n## 실제 관찰\n기준 `docs/assets/adventurer-05-static-left/adventurer-05-static-left.png`, `docs/assets/adventurer-05-idle-left/adventurer-05_idle_left_sheet.png` 및 `docs/assets/adventurer-05-walk-left/adventurer-05_walk_left_sheet.png` 실제 PNG를 아래 4개 실제 시트와 비교했다. 방향은 모든 애니메이션 JSON에서 `left`.\n\n- `docs/assets/adventurer-05-action-01/adventurer-05_board-read_sheet.png` F1–4 (특히 중립 F1/F4).\n- `docs/assets/adventurer-05-action-02/adventurer-05_archive-read_sheet.png` F1–4.\n- `docs/assets/adventurer-05-action-04/adventurer-05_armor-check_sheet.png` F1–4 (개별 `adventurer-05_armor-check_01.png` 직접 확인, 중립 F1/F4).\n- `docs/assets/adventurer-05-action-10/adventurer-05_open-chest_sheet.png` F1–4 (개별 `adventurer-05_open-chest_04.png` 직접 확인, 중립 F1).\n\n기준의 짙은 곱슬머리에는 밝은 테두리와 굵은 물결형 컬이 있으며 큰 눈 및 밝은 얼굴 명암이 특징이다. 위 4개 행동에서는 머리 전체가 작은 둥근 덩어리 패턴으로 바뀌고 컬 하이라이트·외곽이 다르며 눈과 코/볼 윤곽, 망토의 접힘/명암도 달라진다. 확대 프리뷰(01/04/10)와 하단 18px 예시에서 확인. 고개 회전이나 굽힘이 없는 중립 F1에서도 나타나므로 단순 원근·자연스러운 머리카락 움직임으로 설명되지 않는다. 실제 골격의 길이 변화는 측정하지 않았으므로 단정하지 않는다. 비교용 `docs/assets/adventurer-05-action-03/adventurer-05_gear-wipe_sheet.png` 및 06–09의 시트는 기준과 유사한 굵은 컬/얼굴을 보존하고 있다. 4개 대상의 animation-review.json은 identity=true로 기록돼 있어 재검수가 필요하다.\n\n## 수정/합격 기준\n좌측 정지 및 대기 기준의 눈·얼굴 윤곽·곱슬머리 컬 크기와 밝은 테두리·머리 볼륨·망토/의상 명암을 유지하고, 해당 4개 동작의 필요한 프레임만 재작화. 중립 F1/F4(해당 시)부터 기준과 일치시킨 후 중간 프레임의 자연스러운 손/무릎 움직임 및 겹침은 보존. 다른 정상 동작/종족 전체 재작업 금지. PNG/시트/GIF/JSON과 확대 및 18px, 실제 재생에서 수정 전후를 나란히 확인하고 identity 검수 근거를 갱신. GIF 4개는 현재 각 4프레임 및 프레임별 시간 JSON 일치(실제 GIF의 블록 파싱); GIF 픽셀 및 연속 재생, 실제 게임 검수는 독립 QA 미검증. GIF는 프리뷰 무한 반복이므로 게임 JSON의 loop=false와 차이 자체를 결함으로 등록하지 않음.\n\n원본 및 main은 독립 QA가 수정하지 않았다.",
+        "at": "2026-12-01T08:52:03Z",
+        "source": "github",
+        "url": "https://github.com/skycca12-cpu/Guild-Assets/issues/15"
       }
     },
     {
@@ -21786,16 +21794,16 @@
         "preview": "adventurer-05_armor-check_preview.png"
       },
       "errors": [],
-      "updated": 1796114497388348273,
+      "updated": 1796148922716158766,
       "quality": {
         "filesGenerated": true,
         "fileCheck": "passed",
         "visualCheck": "passed",
         "motionRuleset": "motion-v1",
         "motionFindings": [],
-        "signature": "023342c342dc54a95e4907d371252714b230de13e96c8298a025dbf889a6113f",
-        "visualNotes": "소매를 드러내는 F2와 반대 손이 손목까지 건너가는 F3를 다시 그렸습니다. 몸 앞에서 나뉜 높이와 복장, 발 지지를 96px·18px와 실제 GIF 두 주기에서 재검수했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
-        "visualCheckedAt": "2026-12-01T08:41:37.388152+00:00"
+        "signature": "fa5a38fceda1fbff227df2ffd36c24fea7574f5d2ec7ec396559703b472a24c5",
+        "visualNotes": "정지·대기 좌측과 같은 굵은 열린 컬, 앞쪽 반사광, 밝은 눈과 부드러운 턱, 회청 망토 높이를 확인. 중립과 낮춘 머리 모두 동일 인물로 읽힌다. 독립 검수: F2 내민 전완과 F3 소매를 당기는 반대 손이 겹치지 않고 F4에서 내려온다. 제작자와 독립 검수자가 실제 저장 GIF 두 주기와 PNG·시트·프레임 시간을 확인. GIF SHA-256 226144a312523bb43e3f734a29982ffbd859a3c6386ef54b6c7b099cfa85e46d.",
+        "visualCheckedAt": "2026-12-01T18:15:21.941317+00:00"
       },
       "verifiedFrames": 4,
       "timing": [
@@ -21807,9 +21815,10 @@
       "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다.",
       "review": {
         "pending": false,
-        "source": "internal",
-        "at": "2026-12-01T08:41:37.400653+00:00",
-        "note": "소매를 드러내는 F2와 반대 손이 손목까지 건너가는 F3를 다시 그렸습니다. 몸 앞에서 나뉜 높이와 복장, 발 지지를 96px·18px와 실제 GIF 두 주기에서 재검수했습니다."
+        "note": "2026-12-01 독립 QA / R09 / 기준 main 커밋 `673ad9a21487b5922856a57da2b0cd994b36aa63`. 전체 이슈 목록 및 `adventurer-05` 검색에서 동일 대상 이슈 없음.\n\n## 실제 관찰\n기준 `docs/assets/adventurer-05-static-left/adventurer-05-static-left.png`, `docs/assets/adventurer-05-idle-left/adventurer-05_idle_left_sheet.png` 및 `docs/assets/adventurer-05-walk-left/adventurer-05_walk_left_sheet.png` 실제 PNG를 아래 4개 실제 시트와 비교했다. 방향은 모든 애니메이션 JSON에서 `left`.\n\n- `docs/assets/adventurer-05-action-01/adventurer-05_board-read_sheet.png` F1–4 (특히 중립 F1/F4).\n- `docs/assets/adventurer-05-action-02/adventurer-05_archive-read_sheet.png` F1–4.\n- `docs/assets/adventurer-05-action-04/adventurer-05_armor-check_sheet.png` F1–4 (개별 `adventurer-05_armor-check_01.png` 직접 확인, 중립 F1/F4).\n- `docs/assets/adventurer-05-action-10/adventurer-05_open-chest_sheet.png` F1–4 (개별 `adventurer-05_open-chest_04.png` 직접 확인, 중립 F1).\n\n기준의 짙은 곱슬머리에는 밝은 테두리와 굵은 물결형 컬이 있으며 큰 눈 및 밝은 얼굴 명암이 특징이다. 위 4개 행동에서는 머리 전체가 작은 둥근 덩어리 패턴으로 바뀌고 컬 하이라이트·외곽이 다르며 눈과 코/볼 윤곽, 망토의 접힘/명암도 달라진다. 확대 프리뷰(01/04/10)와 하단 18px 예시에서 확인. 고개 회전이나 굽힘이 없는 중립 F1에서도 나타나므로 단순 원근·자연스러운 머리카락 움직임으로 설명되지 않는다. 실제 골격의 길이 변화는 측정하지 않았으므로 단정하지 않는다. 비교용 `docs/assets/adventurer-05-action-03/adventurer-05_gear-wipe_sheet.png` 및 06–09의 시트는 기준과 유사한 굵은 컬/얼굴을 보존하고 있다. 4개 대상의 animation-review.json은 identity=true로 기록돼 있어 재검수가 필요하다.\n\n## 수정/합격 기준\n좌측 정지 및 대기 기준의 눈·얼굴 윤곽·곱슬머리 컬 크기와 밝은 테두리·머리 볼륨·망토/의상 명암을 유지하고, 해당 4개 동작의 필요한 프레임만 재작화. 중립 F1/F4(해당 시)부터 기준과 일치시킨 후 중간 프레임의 자연스러운 손/무릎 움직임 및 겹침은 보존. 다른 정상 동작/종족 전체 재작업 금지. PNG/시트/GIF/JSON과 확대 및 18px, 실제 재생에서 수정 전후를 나란히 확인하고 identity 검수 근거를 갱신. GIF 4개는 현재 각 4프레임 및 프레임별 시간 JSON 일치(실제 GIF의 블록 파싱); GIF 픽셀 및 연속 재생, 실제 게임 검수는 독립 QA 미검증. GIF는 프리뷰 무한 반복이므로 게임 JSON의 loop=false와 차이 자체를 결함으로 등록하지 않음.\n\n원본 및 main은 독립 QA가 수정하지 않았다.",
+        "at": "2026-12-01T08:52:03Z",
+        "source": "github",
+        "url": "https://github.com/skycca12-cpu/Guild-Assets/issues/15"
       }
     },
     {
@@ -21826,16 +21835,41 @@
       ],
       "species": "human",
       "role": "trail-guide",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "action": "attack",
+      "direction": "left",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "adventurer-05_attack_01.png",
+          "adventurer-05_attack_02.png",
+          "adventurer-05_attack_03.png",
+          "adventurer-05_attack_04.png"
+        ],
+        "metadata": "adventurer-05_attack_animation.json",
+        "sheet": "adventurer-05_attack_sheet.png",
+        "gif": "adventurer-05_attack_loop.gif",
+        "preview": "adventurer-05_attack_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796148979840045857,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "27cff5646ad9c334545a15ee0607bba384bbc74b5d1a47fcd34b442397512c0c",
+        "visualNotes": "굽힌 무릎과 모은 팔에서 F2 빈손을 빠르게 뻗고 F3 낮게 따라간 뒤 회복한다. 뒤 장화의 y91 접지를 유지한다. 별도 검수자가 같은 GIF 두 주기, PNG·시트·타이밍을 확인했다. SHA-256 dc16ddea326e3fff6c63468418815446bafa8f145b27b805b92da0f211af1411.",
+        "visualCheckedAt": "2026-12-01T18:16:19.839794+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        150,
+        90,
+        120,
+        180
+      ],
+      "notes": "승인된 좌측 원화 기준입니다. 실제 게임에서 캐릭터와 소품의 배치, 앵커 및 전환은 미검증입니다. GIF는 검수용 반복입니다."
     },
     {
       "id": "adventurer-05-action-06",
@@ -22067,16 +22101,16 @@
         "preview": "adventurer-05_open-chest_preview.png"
       },
       "errors": [],
-      "updated": 1796114497585718510,
+      "updated": 1796148923678489695,
       "quality": {
         "filesGenerated": true,
         "fileCheck": "passed",
         "visualCheck": "passed",
         "motionRuleset": "motion-v1",
         "motionFindings": [],
-        "signature": "2fab595fd50add0a8bad9fd586924fa0585a3093e8f147919b230d49a11dd713",
-        "visualNotes": "F2–3 무릎과 골반의 굽힘을 유지하고 F4 위 손목의 실루엣을 다시 그렸습니다. 18px에서 받치는 손과 위로 드는 손이 구분되고 소매·손의 연결이 이어졌습니다. 원본과 실제 GIF 두 주기를 재검수했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
-        "visualCheckedAt": "2026-12-01T08:41:37.585515+00:00"
+        "signature": "c8e06383e3ec79cafad80fcc5e363e6193daaba320190987500239836598a285",
+        "visualNotes": "정지·대기 좌측과 같은 굵은 열린 컬, 앞쪽 반사광, 밝은 눈과 부드러운 턱, 회청 망토 높이를 확인. 중립과 낮춘 머리 모두 동일 인물로 읽힌다. 독립 검수: F2–3 낮아진 골반과 굽힌 무릎에서도 부츠가 고정되고 F4 들어 올리는 손이 연결된다. 제작자와 독립 검수자가 실제 저장 GIF 두 주기와 PNG·시트·프레임 시간을 확인. GIF SHA-256 36d8345c3d4fdd5240c628c6fcc159d8cfb84a55742b83d9db90ec2f97160f94.",
+        "visualCheckedAt": "2026-12-01T18:15:22.837251+00:00"
       },
       "verifiedFrames": 4,
       "timing": [
@@ -22088,9 +22122,10 @@
       "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다.",
       "review": {
         "pending": false,
-        "source": "internal",
-        "at": "2026-12-01T08:41:37.597711+00:00",
-        "note": "F2–3 무릎과 골반의 굽힘을 유지하고 F4 위 손목의 실루엣을 다시 그렸습니다. 18px에서 받치는 손과 위로 드는 손이 구분되고 소매·손의 연결이 이어졌습니다. 원본과 실제 GIF 두 주기를 재검수했습니다."
+        "note": "2026-12-01 독립 QA / R09 / 기준 main 커밋 `673ad9a21487b5922856a57da2b0cd994b36aa63`. 전체 이슈 목록 및 `adventurer-05` 검색에서 동일 대상 이슈 없음.\n\n## 실제 관찰\n기준 `docs/assets/adventurer-05-static-left/adventurer-05-static-left.png`, `docs/assets/adventurer-05-idle-left/adventurer-05_idle_left_sheet.png` 및 `docs/assets/adventurer-05-walk-left/adventurer-05_walk_left_sheet.png` 실제 PNG를 아래 4개 실제 시트와 비교했다. 방향은 모든 애니메이션 JSON에서 `left`.\n\n- `docs/assets/adventurer-05-action-01/adventurer-05_board-read_sheet.png` F1–4 (특히 중립 F1/F4).\n- `docs/assets/adventurer-05-action-02/adventurer-05_archive-read_sheet.png` F1–4.\n- `docs/assets/adventurer-05-action-04/adventurer-05_armor-check_sheet.png` F1–4 (개별 `adventurer-05_armor-check_01.png` 직접 확인, 중립 F1/F4).\n- `docs/assets/adventurer-05-action-10/adventurer-05_open-chest_sheet.png` F1–4 (개별 `adventurer-05_open-chest_04.png` 직접 확인, 중립 F1).\n\n기준의 짙은 곱슬머리에는 밝은 테두리와 굵은 물결형 컬이 있으며 큰 눈 및 밝은 얼굴 명암이 특징이다. 위 4개 행동에서는 머리 전체가 작은 둥근 덩어리 패턴으로 바뀌고 컬 하이라이트·외곽이 다르며 눈과 코/볼 윤곽, 망토의 접힘/명암도 달라진다. 확대 프리뷰(01/04/10)와 하단 18px 예시에서 확인. 고개 회전이나 굽힘이 없는 중립 F1에서도 나타나므로 단순 원근·자연스러운 머리카락 움직임으로 설명되지 않는다. 실제 골격의 길이 변화는 측정하지 않았으므로 단정하지 않는다. 비교용 `docs/assets/adventurer-05-action-03/adventurer-05_gear-wipe_sheet.png` 및 06–09의 시트는 기준과 유사한 굵은 컬/얼굴을 보존하고 있다. 4개 대상의 animation-review.json은 identity=true로 기록돼 있어 재검수가 필요하다.\n\n## 수정/합격 기준\n좌측 정지 및 대기 기준의 눈·얼굴 윤곽·곱슬머리 컬 크기와 밝은 테두리·머리 볼륨·망토/의상 명암을 유지하고, 해당 4개 동작의 필요한 프레임만 재작화. 중립 F1/F4(해당 시)부터 기준과 일치시킨 후 중간 프레임의 자연스러운 손/무릎 움직임 및 겹침은 보존. 다른 정상 동작/종족 전체 재작업 금지. PNG/시트/GIF/JSON과 확대 및 18px, 실제 재생에서 수정 전후를 나란히 확인하고 identity 검수 근거를 갱신. GIF 4개는 현재 각 4프레임 및 프레임별 시간 JSON 일치(실제 GIF의 블록 파싱); GIF 픽셀 및 연속 재생, 실제 게임 검수는 독립 QA 미검증. GIF는 프리뷰 무한 반복이므로 게임 JSON의 loop=false와 차이 자체를 결함으로 등록하지 않음.\n\n원본 및 main은 독립 QA가 수정하지 않았다.",
+        "at": "2026-12-01T08:52:03Z",
+        "source": "github",
+        "url": "https://github.com/skycca12-cpu/Guild-Assets/issues/15"
       }
     },
     {
@@ -22182,16 +22217,45 @@
       ],
       "species": "human",
       "role": "trail-guide",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "action": "eat",
+      "direction": "left",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "adventurer-05_eat_01.png",
+          "adventurer-05_eat_02.png",
+          "adventurer-05_eat_03.png",
+          "adventurer-05_eat_04.png",
+          "adventurer-05_eat_05.png",
+          "adventurer-05_eat_06.png"
+        ],
+        "metadata": "adventurer-05_eat_animation.json",
+        "sheet": "adventurer-05_eat_sheet.png",
+        "gif": "adventurer-05_eat_loop.gif",
+        "preview": "adventurer-05_eat_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796148979969612498,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "e518940c95413e9eff34761557c08df75e1a279d52d23a7415df9b14ee56f802",
+        "visualNotes": "F3 턱과 손끝이 입 앞으로 모였다가 F4 입을 닫고 손을 떼며 F5–6 손이 허벅지로 돌아온다. 접지부는 남는다. 별도 검수자가 같은 GIF 두 주기, PNG·시트·타이밍을 확인했다. SHA-256 dbcfd1a7d62effad6d8dd15ad6271df8d905eab3f84dc6db61cd9081dda3cfd5.",
+        "visualCheckedAt": "2026-12-01T18:16:19.969412+00:00"
+      },
+      "verifiedFrames": 6,
+      "timing": [
+        140,
+        110,
+        170,
+        140,
+        110,
+        160
+      ],
+      "notes": "승인된 좌측 원화 기준입니다. 실제 게임에서 캐릭터와 소품의 배치, 앵커 및 전환은 미검증입니다. GIF는 검수용 반복입니다."
     },
     {
       "id": "adventurer-05-common-511",
@@ -22207,16 +22271,45 @@
       ],
       "species": "human",
       "role": "trail-guide",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "action": "drink",
+      "direction": "left",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "adventurer-05_drink_01.png",
+          "adventurer-05_drink_02.png",
+          "adventurer-05_drink_03.png",
+          "adventurer-05_drink_04.png",
+          "adventurer-05_drink_05.png",
+          "adventurer-05_drink_06.png"
+        ],
+        "metadata": "adventurer-05_drink_animation.json",
+        "sheet": "adventurer-05_drink_sheet.png",
+        "gif": "adventurer-05_drink_loop.gif",
+        "preview": "adventurer-05_drink_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796148980099362871,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "35bc6f73679e7f149baf046226af700d160e4ca384c5eb506959ded1e92687e2",
+        "visualNotes": "팔꿈치와 턱이 들리고 F4 고개가 뒤로 젖혀져 식사와 구별된다. 골반과 y91 부츠가 유지된다. 별도 검수자가 같은 GIF 두 주기, PNG·시트·타이밍을 확인했다. SHA-256 c356d73af11e49b1c161ad8559731482419fa65783a7656ecf8f9b7826173a75.",
+        "visualCheckedAt": "2026-12-01T18:16:20.099152+00:00"
+      },
+      "verifiedFrames": 6,
+      "timing": [
+        140,
+        100,
+        120,
+        190,
+        120,
+        140
+      ],
+      "notes": "승인된 좌측 원화 기준입니다. 실제 게임에서 캐릭터와 소품의 배치, 앵커 및 전환은 미검증입니다. GIF는 검수용 반복입니다."
     },
     {
       "id": "adventurer-05-common-512",
@@ -77428,14 +77521,14 @@
       "revision": 0
     },
     "모험가 10직업": {
-      "done": 161,
+      "done": 164,
       "total": 354,
-      "framesDone": 664,
+      "framesDone": 680,
       "framesTotal": 1464,
       "unscoped": 0,
-      "generated": 161,
-      "filePassed": 161,
-      "visualPassed": 161,
+      "generated": 164,
+      "filePassed": 164,
+      "visualPassed": 164,
       "failed": 0,
       "revision": 0
     },
@@ -77609,14 +77702,14 @@
     }
   },
   "totals": {
-    "done": 1191,
+    "done": 1194,
     "total": 2420,
-    "framesDone": 2762,
+    "framesDone": 2778,
     "framesTotal": 6562,
     "unscoped": 0,
-    "generated": 1191,
-    "filePassed": 1191,
-    "visualPassed": 1191,
+    "generated": 1194,
+    "filePassed": 1194,
+    "visualPassed": 1194,
     "failed": 0,
     "revision": 0
   },
@@ -77628,12 +77721,9 @@
       "adventurer-02-action-05",
       "adventurer-03-action-05",
       "adventurer-04-action-05",
-      "adventurer-05-action-05",
       "adventurer-05-common-507",
       "adventurer-05-common-508",
       "adventurer-05-common-509",
-      "adventurer-05-common-510",
-      "adventurer-05-common-511",
       "adventurer-05-common-512",
       "adventurer-05-common-513",
       "adventurer-05-common-514",
@@ -78855,12 +78945,12 @@
       "secretary-10-portrait-moved"
     ],
     "next": [
-      "adventurer-05-action-05",
       "adventurer-05-common-507",
       "adventurer-05-common-508",
       "adventurer-05-common-509",
-      "adventurer-05-common-510",
-      "adventurer-05-common-511"
+      "adventurer-06-static-down",
+      "adventurer-01-action-05",
+      "adventurer-02-action-05"
     ],
     "history": [
       {
@@ -80602,6 +80692,10 @@
             "missing": [],
             "pending": []
           },
+          "attack": {
+            "missing": [],
+            "pending": []
+          },
           "cast": {
             "missing": [],
             "pending": []
@@ -80621,9 +80715,17 @@
           "open-chest": {
             "missing": [],
             "pending": []
+          },
+          "eat": {
+            "missing": [],
+            "pending": []
+          },
+          "drink": {
+            "missing": [],
+            "pending": []
           }
         },
-        "actionsPending": 14
+        "actionsPending": 11
       },
       "adventurer-06": {
         "directions": {
@@ -81619,6 +81721,21 @@
     },
     "statusHistory": [
       {
+        "at": "2026-12-01T18:18:46.502225+00:00",
+        "title": "직업별 공격 · 대기 → 완료",
+        "detail": "굽힌 무릎과 모은 팔에서 F2 빈손을 빠르게 뻗고 F3 낮게 따라간 뒤 회복한다. 뒤 장화의 y91 접지를 유지한다. 별도 검수자가 같은 GIF 두 주기, PNG·시트·타이밍을 확인했다. SHA-256 dc16ddea326e3fff6c63468418815446bafa8f145b27b805b92da0f211af1411."
+      },
+      {
+        "at": "2026-12-01T18:18:46.502225+00:00",
+        "title": "모험가 5 식사 · 대기 → 완료",
+        "detail": "F3 턱과 손끝이 입 앞으로 모였다가 F4 입을 닫고 손을 떼며 F5–6 손이 허벅지로 돌아온다. 접지부는 남는다. 별도 검수자가 같은 GIF 두 주기, PNG·시트·타이밍을 확인했다. SHA-256 dbcfd1a7d62effad6d8dd15ad6271df8d905eab3f84dc6db61cd9081dda3cfd5."
+      },
+      {
+        "at": "2026-12-01T18:18:46.502225+00:00",
+        "title": "모험가 5 음주 · 대기 → 완료",
+        "detail": "팔꿈치와 턱이 들리고 F4 고개가 뒤로 젖혀져 식사와 구별된다. 골반과 y91 부츠가 유지된다. 별도 검수자가 같은 GIF 두 주기, PNG·시트·타이밍을 확인했다. SHA-256 c356d73af11e49b1c161ad8559731482419fa65783a7656ecf8f9b7826173a75."
+      },
+      {
         "at": "2026-12-01T08:44:59.540136+00:00",
         "title": "서재 독서 · 수정 필요 → 완료",
         "detail": "F3 손을 얼굴 아래의 낮은 수평선에서 넘기도록 다시 그렸습니다. 고정된 받침 손과 글을 따라 아래를 보는 고개, 같은 바닥선이 96px와 18px에서 읽혔습니다. 실제 GIF 두 주기의 넘김과 정착을 확인했습니다."
@@ -81752,30 +81869,15 @@
         "at": "2026-12-01T08:34:16.672692+00:00",
         "title": "확장 · 유리 모종 덮개 · 대기 → 완료",
         "detail": "차가운 유리 반사와 둥근 고리, 평평한 받침이 96px와 18px에서 읽혔습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T08:34:16.672692+00:00",
-        "title": "확장 · 목제 씨앗 구멍 송곳 · 대기 → 완료",
-        "detail": "짧은 나무 가로 그립과 길게 이어진 축, 작고 연결된 금속 끝을 96px와 18px에서 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T08:34:16.672692+00:00",
-        "title": "확장 · 토기 화분의 어린 모종 · 대기 → 완료",
-        "detail": "작은 토기 화분의 몸체와 어린 잎 두 장이 96px와 18px에서 이어집니다. 기존 여러 칸 모종 트레이와 구분됐습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T08:34:16.672692+00:00",
-        "title": "확장 · 손잡이 달린 버들 수확 바구니 · 대기 → 완료",
-        "detail": "높은 열린 아치 손잡이와 깊은 버들 그릇의 테가 96px와 18px에서 확인됐습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
       }
     ],
     "schedulerRun": {
-      "at": "2026-12-01T08:43:47.100766+00:00",
+      "at": "2026-12-01T18:17:32.629908+00:00",
       "status": "produced",
-      "detail": "이번 실행 신규 37개·104프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 1191/2420개·2762/6562프레임. 장비 손질을 추가했고 독서 F3, 방어구 정비 F2–3, 상자 열기 F4의 수정본을 원본·18px·실제 GIF 두 주기에서 독립 재검수했습니다. 승인된 다른 프레임을 보존했습니다. 비서는 기존 캐릭터에 부여하는 역할로 반영해 별도 후보 초상화 제작 슬롯 60개를 보류했습니다. 실제 게임 배치와 전환은 이후 확인합니다. 신규 adventurer-05-walk-down 6프레임, adventurer-05-walk-left 6프레임, adventurer-05-walk-up 6프레임, adventurer-05-walk-right 6프레임, adventurer-05-action-01 4프레임, adventurer-05-action-02 4프레임, adventurer-05-action-03 4프레임, adventurer-05-action-04 4프레임, adventurer-05-action-06 4프레임, adventurer-05-action-07 4프레임, adventurer-05-action-08 4프레임, adventurer-05-action-09 4프레임, adventurer-05-action-10 4프레임, exp-kitchen-wooden-balloon-whisk 1프레임, exp-kitchen-carved-stirring-spoon 1프레임, exp-kitchen-handheld-flour-sieve 1프레임, exp-kitchen-wooden-hotpot-trivet 1프레임, exp-kitchen-dough-proofing-basket 1프레임, exp-kitchen-bench-dough-scraper 1프레임, exp-kitchen-bread-oven-wooden-peel 1프레임, exp-kitchen-lidded-clay-salt-jar 1프레임, exp-cartography-straightedge 1프레임, exp-cartography-folded-map-packet 1프레임, exp-cartography-instrument-case 1프레임, exp-cartography-blank-route-slate 1프레임, exp-cartography-pocket-compass 1프레임, exp-cartography-plumb-line 1프레임, exp-garden-copper-watering-can 1프레임, exp-garden-glass-cloche 1프레임, exp-garden-wooden-seed-dibber 1프레임, exp-garden-potted-single-seedling 1프레임, exp-garden-willow-harvest-basket 1프레임, exp-garden-three-tine-hand-fork 1프레임, exp-weather-roof-thaw-drop 6프레임, exp-weather-single-snow-drift 6프레임, exp-greenhouse-glass-sun-glint 6프레임, exp-garden-seedbed-soil-puff 6프레임.",
-      "verifiedAssets": 1191,
-      "verifiedFrames": 2762
+      "detail": "중간 게시. 신규 adventurer-05-action-05 직업 공격 4프레임, adventurer-05-common-510 식사 6프레임, adventurer-05-common-511 음주 6프레임. 신규 합계 3개·16프레임. 기존 완료 교체 이슈 #15 adventurer-05-action-01/02/04/10 각 4프레임, 합계 4개·16프레임. 네 동작의 모형 일관성을 다시 그렸으며 01 F2의 손목을 18px에서 팔에 연결한 뒤 다시 검수. #14의 변경 없는 적용 완료 기록을 유지. 다음은 착석 전환 재검수와 환경 효과 4종 개별 등록. 실제 게임 연동 미검증.",
+      "verifiedAssets": 1194,
+      "verifiedFrames": 2778
     }
   },
-  "generatedAt": "2026-12-01T08:44:59.540136+00:00"
+  "generatedAt": "2026-12-01T18:18:46.502225+00:00"
 }

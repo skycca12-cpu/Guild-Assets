@@ -7894,7 +7894,9 @@
       96
     ],
     "species": "human",
-    "role": "trail-guide"
+    "role": "trail-guide",
+    "action": "attack",
+    "direction": "left"
   },
   {
     "id": "adventurer-05-action-06",
@@ -8039,7 +8041,9 @@
       96
     ],
     "species": "human",
-    "role": "trail-guide"
+    "role": "trail-guide",
+    "action": "eat",
+    "direction": "left"
   },
   {
     "id": "adventurer-05-common-511",
@@ -8054,7 +8058,9 @@
       96
     ],
     "species": "human",
-    "role": "trail-guide"
+    "role": "trail-guide",
+    "action": "drink",
+    "direction": "left"
   },
   {
     "id": "adventurer-05-common-512",
