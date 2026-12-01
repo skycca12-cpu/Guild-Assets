@@ -149,6 +149,8 @@ def dialogue_manifest(items):
         value = {"assetId": item["id"], "available": available}
         if available:
             value["image"] = f"assets/{item['id']}/{item['files']['pngs'][0]}"
+            if item.get("portraitCrop"):
+                value["crop"] = item["portraitCrop"]
         expressions[expression] = value
     for item in items:
         if item["kind"] != "portrait-background" or item["status"] != "complete":

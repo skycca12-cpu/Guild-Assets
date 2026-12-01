@@ -141,6 +141,12 @@ def report(row):
             interaction=meta.get('interaction')
             if row['interaction'] and not isinstance(interaction,dict): errors.append('상호작용 메타데이터 누락')
             backdrop=row['kind']=='portrait-background'
+            crop=meta.get('portraitCrop')
+            bottom_bleed=row['kind']=='portrait' and crop=='waist-to-bottom-edge'
+            if crop is not None and not bottom_bleed:
+                errors.append('초상화 구도 메타데이터 불일치')
+            if bottom_bleed:
+                item['portraitCrop']=crop
             for index in range(required):
                 try:
                     if index>=len(names): raise ValueError('프레임 누락')
@@ -154,7 +160,8 @@ def report(row):
                         problems=[] if frame.getchannel('A').getextrema()==(255,255) else ['초상화 배경은 불투명해야 합니다']
                     else:
                         problems=shape_problems(frame,anchor or (interaction or {}).get('anchor'),
-                            row.get('separateParticles',False),row.get('action') in ('static','idle'),row.get('edgeTile',False))
+                            row.get('separateParticles',False),row.get('action') in ('static','idle'),row.get('edgeTile',False),
+                            bottom_bleed=bottom_bleed)
                     errors.extend(f'{index+1}번 {message}' for message in problems)
                     if not problems: item['verifiedFrames']+=1
                     frames.append(frame)

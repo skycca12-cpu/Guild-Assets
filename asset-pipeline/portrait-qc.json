@@ -670,5 +670,55 @@
       "status": "신규 검수 완료",
       "note": "눈썹을 들고 고개를 옆으로 기울이며 손바닥을 펴 어이없음을 표현합니다. 귀·땋은 머리·꼬리와 허리 구도를 유지합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
     }
+  },
+  "lowerEdgeReviews": {
+    "adventurer-01-portrait": {
+      "beforeSha256": "79ef3935dbe8790202e1d27906497196b57abcb13e3db0d5fb9a3269acbe1f81",
+      "approvedSha256": "cc33b83ee0a97c29340e623922f7c05d4952ef99f4a04895a8b17f6d4061bb92",
+      "crop": "waist-to-bottom-edge",
+      "note": "벨트 아래 겹쳐지는 옷과 주름을 이어 그려 카드의 하단에 닿게 했습니다. 허리 양옆의 손과 손끝이 온전히 보입니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
+    },
+    "adventurer-01-portrait-gentle-smile": {
+      "beforeSha256": "c6380c40247faf4c18439dd160070fb0adb195709c6abbb6f048271562ce81ee",
+      "approvedSha256": "06111e91a22ff6a08acf21e61af82c058119bcae1945d11be12caee978f0806c",
+      "crop": "waist-to-bottom-edge",
+      "note": "흔드는 손가락과 허리 쪽 손이 모두 온전하며 자연스럽게 퍼지는 옷자락이 카드 하단으로 이어집니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
+    },
+    "adventurer-01-portrait-broad-laugh": {
+      "beforeSha256": "9eae1d75a87dec2580e2e6b577d9c1483355aff7b7c152f3b690b21b777f2ddb",
+      "approvedSha256": "6bbc48186b93ac81c07ff4cf762da413ec9a22516d295b5707623167a64c95d0",
+      "crop": "waist-to-bottom-edge",
+      "note": "웃는 얼굴과 배에 얹은 손을 유지하며 옆 옷자락을 펴고 아래쪽 손끝이 남도록 그렸습니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
+    },
+    "adventurer-01-portrait-surprise": {
+      "beforeSha256": "cc626e697f81bd907dd70a96facdd17b90593d3f977ca7735b85a297fb878b1c",
+      "approvedSha256": "d469963cf8a4201dafbbafef1f5296f41fd7a9c6bb2626d2f12d45104162257d",
+      "crop": "waist-to-bottom-edge",
+      "note": "반사적으로 든 손과 허리 손을 그대로 살리고 벨트 아래 의상이 두 손 밑으로 이어집니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
+    },
+    "adventurer-01-portrait-angry": {
+      "beforeSha256": "aee4296abffaf3b11053e88dc44d29962f31a42d73c8fef4ff7aa4e2631c9ac7",
+      "approvedSha256": "d710d7f3338534fafaa396f344cfff9fc90d4e7c698ed9cff47a0bcf1538ae21",
+      "crop": "waist-to-bottom-edge",
+      "note": "찌푸린 눈썹과 쥔 주먹을 유지했습니다. 내린 주먹 아래에 여유를 두고 원단은 카드 하단까지 이어집니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
+    },
+    "adventurer-01-portrait-dissatisfied": {
+      "beforeSha256": "45566324b9e34b46ce70f1e51834a37bfad41bc1d5cf49958fc8263711fce135",
+      "approvedSha256": "7c7a2e68fa4182cef2cefe74ab788b95c72fa846805f9930de635fcb3535ba60",
+      "crop": "waist-to-bottom-edge",
+      "note": "팔짱과 양쪽 견갑 및 망토 모습을 유지합니다. 겹치는 아래 옷자락이 배경과 자연스럽게 맞닿습니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
+    },
+    "adventurer-01-portrait-sad": {
+      "beforeSha256": "4862ac6cc5287443343c1f0b13a8364dd574e85dd3b83e7b213537f9cd7981c5",
+      "approvedSha256": "8bace41a33fb26ca74112cdfa3df7263985e150765a416ad201e84c30b1dd124",
+      "crop": "waist-to-bottom-edge",
+      "note": "내려 보는 시선과 손목을 감싼 자세에 맞춰 옷 주름을 이어 그리고 아래로 늘어진 손가락을 모두 살렸습니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
+    },
+    "secretary-02-portrait-01": {
+      "beforeSha256": null,
+      "approvedSha256": "2bb6745e51c112b8e8e7412912f4126fb446d1779fae557197e8ca52d4bc56ee",
+      "crop": "waist-to-bottom-edge",
+      "note": "비서 후보 2의 어두운 곱슬머리와 벽돌색 의상을 가정했습니다. 어깨 잠금쇠, 포갠 손과 원단의 주름을 구분했습니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
+    }
   }
 }

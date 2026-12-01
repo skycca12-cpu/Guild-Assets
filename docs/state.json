@@ -9317,16 +9317,26 @@
       ],
       "character": "secretary-02",
       "expression": "neutral",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "secretary-02-portrait-01.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796101391550911917,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "a6ecbb886e1c2e61d91ef8d9b12aece7ba80fd67186f159f352946a1fc4893bc",
+        "visualNotes": "비서 후보 2의 어두운 곱슬머리와 벽돌색 의상을 가정했습니다. 어깨 잠금쇠, 포갠 손과 원단의 주름을 구분했습니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다.",
+        "visualCheckedAt": "2026-12-01T05:03:11.550603+00:00"
+      },
+      "verifiedFrames": 1,
+      "portraitCrop": "waist-to-bottom-edge",
+      "notes": "512×512 투명 상반신 초상화. 의상이 카드 하단에 자연스럽게 이어집니다."
     },
     {
       "id": "secretary-02-portrait-02",
@@ -14090,17 +14100,18 @@
         "metadata": "asset.json"
       },
       "errors": [],
-      "updated": 1796099009868246041,
+      "updated": 1796101388048480620,
       "quality": {
         "filesGenerated": true,
         "fileCheck": "passed",
         "visualCheck": "passed",
-        "signature": "9fe79502c2713dce27297a7b033c046638949711bb4c0f06731c05048af327e0",
-        "visualNotes": "청동 견갑이 인물 오른쪽, 청록 반망토는 왼쪽에 보입니다. 머리와 사슬옷이 SD와 맞고 에단의 앞치마와 적갈색 망토와 구분됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
-        "visualCheckedAt": "2026-12-01T04:23:29.867717+00:00"
+        "signature": "e9e858ab225aa84119779f542f84022650b4d31fc249be6a7f675283baeaa768",
+        "visualNotes": "벨트 아래 겹쳐지는 옷과 주름을 이어 그려 카드의 하단에 닿게 했습니다. 허리 양옆의 손과 손끝이 온전히 보입니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다.",
+        "visualCheckedAt": "2026-12-01T05:03:08.048209+00:00"
       },
       "verifiedFrames": 1,
-      "notes": "청동 견갑이 인물 오른쪽, 청록 반망토는 왼쪽에 보입니다. 머리와 사슬옷이 SD와 맞고 에단의 앞치마와 적갈색 망토와 구분됩니다."
+      "portraitCrop": "waist-to-bottom-edge",
+      "notes": "청동 견갑이 인물 오른쪽, 청록 반망토는 왼쪽에 보입니다. 머리와 사슬옷이 SD와 맞고 에단의 앞치마와 적갈색 망토와 구분됩니다. 하단에 의상이 자연스럽게 이어지고 손이 온전히 보이도록 제작했습니다."
     },
     {
       "id": "adventurer-01-action-01",
@@ -53254,17 +53265,18 @@
         "metadata": "asset.json"
       },
       "errors": [],
-      "updated": 1796099602138192313,
+      "updated": 1796101388579736423,
       "quality": {
         "filesGenerated": true,
         "fileCheck": "passed",
         "visualCheck": "passed",
-        "signature": "52b9ff6dbadd55527254ea36ba4bff45fb04403f365c80d6c63930de08c387a5",
-        "visualNotes": "편안한 어깨와 작은 미소, 바깥쪽으로 높게 드는 인사 손이 읽힙니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
-        "visualCheckedAt": "2026-12-01T04:33:22.137529+00:00"
+        "signature": "4060b4140886957ec8d7f5c9688a4342be440b1f0804942dfc614ff755b25dad",
+        "visualNotes": "흔드는 손가락과 허리 쪽 손이 모두 온전하며 자연스럽게 퍼지는 옷자락이 카드 하단으로 이어집니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다.",
+        "visualCheckedAt": "2026-12-01T05:03:08.579415+00:00"
       },
       "verifiedFrames": 1,
-      "notes": "편안한 어깨와 작은 미소, 바깥쪽으로 높게 드는 인사 손이 읽힙니다."
+      "portraitCrop": "waist-to-bottom-edge",
+      "notes": "편안한 어깨와 작은 미소, 바깥쪽으로 높게 드는 인사 손이 읽힙니다. 하단에 의상이 자연스럽게 이어지고 손이 온전히 보이도록 제작했습니다."
     },
     {
       "id": "adventurer-01-portrait-broad-laugh",
@@ -53289,17 +53301,18 @@
         "metadata": "asset.json"
       },
       "errors": [],
-      "updated": 1796099602601007846,
+      "updated": 1796101389068828392,
       "quality": {
         "filesGenerated": true,
         "fileCheck": "passed",
         "visualCheck": "passed",
-        "signature": "257f24f2e147f2d56c8f3ff66517ff9311aabf205fa99e9c48dc26a329e3a4dc",
-        "visualNotes": "눈과 입, 고개가 젖는 자세와 배에 얹은 손으로 웃음을 표현합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
-        "visualCheckedAt": "2026-12-01T04:33:22.599448+00:00"
+        "signature": "7889e0b019c95e9f73b0195b7a60d1bc863a00ea631982d2e11f75b351b8b01d",
+        "visualNotes": "웃는 얼굴과 배에 얹은 손을 유지하며 옆 옷자락을 펴고 아래쪽 손끝이 남도록 그렸습니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다.",
+        "visualCheckedAt": "2026-12-01T05:03:09.068361+00:00"
       },
       "verifiedFrames": 1,
-      "notes": "눈과 입, 고개가 젖는 자세와 배에 얹은 손으로 웃음을 표현합니다."
+      "portraitCrop": "waist-to-bottom-edge",
+      "notes": "눈과 입, 고개가 젖는 자세와 배에 얹은 손으로 웃음을 표현합니다. 하단에 의상이 자연스럽게 이어지고 손이 온전히 보이도록 제작했습니다."
     },
     {
       "id": "adventurer-01-portrait-surprise",
@@ -53324,17 +53337,18 @@
         "metadata": "asset.json"
       },
       "errors": [],
-      "updated": 1796099603029399434,
+      "updated": 1796101389586558882,
       "quality": {
         "filesGenerated": true,
         "fileCheck": "passed",
         "visualCheck": "passed",
-        "signature": "ba702c0079f2a5b9d16ef409c9fd4942efd7db25e8da4db2bf11a9e4a285c9ad",
-        "visualNotes": "손바닥을 가슴 쪽에 가까이 대고 움찔하며 입과 눈이 커집니다. 밖으로 인사하는 미소와 구분됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
-        "visualCheckedAt": "2026-12-01T04:33:23.029040+00:00"
+        "signature": "61c51d93a8d5ac1de91f423169f4f6816a3625f476de3d63681d571e8d47f6a2",
+        "visualNotes": "반사적으로 든 손과 허리 손을 그대로 살리고 벨트 아래 의상이 두 손 밑으로 이어집니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다.",
+        "visualCheckedAt": "2026-12-01T05:03:09.586290+00:00"
       },
       "verifiedFrames": 1,
-      "notes": "손바닥을 가슴 쪽에 가까이 대고 움찔하며 입과 눈이 커집니다. 밖으로 인사하는 미소와 구분됩니다."
+      "portraitCrop": "waist-to-bottom-edge",
+      "notes": "손바닥을 가슴 쪽에 가까이 대고 움찔하며 입과 눈이 커집니다. 밖으로 인사하는 미소와 구분됩니다. 하단에 의상이 자연스럽게 이어지고 손이 온전히 보이도록 제작했습니다."
     },
     {
       "id": "adventurer-01-portrait-flustered",
@@ -53394,17 +53408,18 @@
         "metadata": "asset.json"
       },
       "errors": [],
-      "updated": 1796099603868507036,
+      "updated": 1796101390101783350,
       "quality": {
         "filesGenerated": true,
         "fileCheck": "passed",
         "visualCheck": "passed",
-        "signature": "9ac4eb0b948ef4d7f9ad0ddef8dfabdf818a5b6820c26db6834a27123fb0bd0c",
-        "visualNotes": "굳은 눈썹과 위로 쥔 주먹, 직접적인 시선과 입매가 화남을 표현합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
-        "visualCheckedAt": "2026-12-01T04:33:23.868114+00:00"
+        "signature": "9b34b0376a7c4f86a3cacee3558bfc2b25384e9c3f19b1f455e5e64bdcde48bb",
+        "visualNotes": "찌푸린 눈썹과 쥔 주먹을 유지했습니다. 내린 주먹 아래에 여유를 두고 원단은 카드 하단까지 이어집니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다.",
+        "visualCheckedAt": "2026-12-01T05:03:10.101487+00:00"
       },
       "verifiedFrames": 1,
-      "notes": "굳은 눈썹과 위로 쥔 주먹, 직접적인 시선과 입매가 화남을 표현합니다."
+      "portraitCrop": "waist-to-bottom-edge",
+      "notes": "굳은 눈썹과 위로 쥔 주먹, 직접적인 시선과 입매가 화남을 표현합니다. 하단에 의상이 자연스럽게 이어지고 손이 온전히 보이도록 제작했습니다."
     },
     {
       "id": "adventurer-01-portrait-dissatisfied",
@@ -53429,17 +53444,18 @@
         "metadata": "asset.json"
       },
       "errors": [],
-      "updated": 1796099604249468269,
+      "updated": 1796101390549291620,
       "quality": {
         "filesGenerated": true,
         "fileCheck": "passed",
         "visualCheck": "passed",
-        "signature": "72e4f2d7aff000b32dc162ac4099fd5be664c0993865684a86e887a07b23c6a1",
-        "visualNotes": "두 팔을 교차하고 시선을 비켜 굳은 입매로 불만을 표현합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
-        "visualCheckedAt": "2026-12-01T04:33:24.249116+00:00"
+        "signature": "b8c3119d7dcb5b49680cdbe1d6244a8f460a3715c8f68f2ba2708b9015d116f6",
+        "visualNotes": "팔짱과 양쪽 견갑 및 망토 모습을 유지합니다. 겹치는 아래 옷자락이 배경과 자연스럽게 맞닿습니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다.",
+        "visualCheckedAt": "2026-12-01T05:03:10.549011+00:00"
       },
       "verifiedFrames": 1,
-      "notes": "두 팔을 교차하고 시선을 비켜 굳은 입매로 불만을 표현합니다."
+      "portraitCrop": "waist-to-bottom-edge",
+      "notes": "두 팔을 교차하고 시선을 비켜 굳은 입매로 불만을 표현합니다. 하단에 의상이 자연스럽게 이어지고 손이 온전히 보이도록 제작했습니다."
     },
     {
       "id": "adventurer-01-portrait-sad",
@@ -53464,17 +53480,18 @@
         "metadata": "asset.json"
       },
       "errors": [],
-      "updated": 1796099604624029644,
+      "updated": 1796101391026987187,
       "quality": {
         "filesGenerated": true,
         "fileCheck": "passed",
         "visualCheck": "passed",
-        "signature": "79a7ff81f9acd2e0cabb84a4be0f812ee4ea59417ae2acb2ea513c1da218f912",
-        "visualNotes": "눈과 고개를 내리고 낮은 위치에서 손목을 감싸 슬픔의 자세를 보입니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
-        "visualCheckedAt": "2026-12-01T04:33:24.623425+00:00"
+        "signature": "7e47400a6f83c45fc2b17a43ba7e0e2b5551108185bdb68dcc0e670d7fcfcb53",
+        "visualNotes": "내려 보는 시선과 손목을 감싼 자세에 맞춰 옷 주름을 이어 그리고 아래로 늘어진 손가락을 모두 살렸습니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다.",
+        "visualCheckedAt": "2026-12-01T05:03:11.026337+00:00"
       },
       "verifiedFrames": 1,
-      "notes": "눈과 고개를 내리고 낮은 위치에서 손목을 감싸 슬픔의 자세를 보입니다."
+      "portraitCrop": "waist-to-bottom-edge",
+      "notes": "눈과 고개를 내리고 낮은 위치에서 손목을 감싸 슬픔의 자세를 보입니다. 하단에 의상이 자연스럽게 이어지고 손이 온전히 보이도록 제작했습니다."
     },
     {
       "id": "adventurer-01-portrait-shy",
@@ -71198,14 +71215,14 @@
       "revision": 0
     },
     "초상화": {
-      "done": 200,
+      "done": 201,
       "total": 731,
-      "framesDone": 200,
+      "framesDone": 201,
       "framesTotal": 731,
       "unscoped": 0,
-      "generated": 200,
-      "filePassed": 200,
-      "visualPassed": 200,
+      "generated": 201,
+      "filePassed": 201,
+      "visualPassed": 201,
       "failed": 0,
       "revision": 0
     },
@@ -71379,14 +71396,14 @@
     }
   },
   "totals": {
-    "done": 903,
+    "done": 904,
     "total": 2355,
-    "framesDone": 2113,
+    "framesDone": 2114,
     "framesTotal": 6452,
     "unscoped": 0,
-    "generated": 903,
-    "filePassed": 903,
-    "visualPassed": 903,
+    "generated": 904,
+    "filePassed": 904,
+    "visualPassed": 904,
     "failed": 0,
     "revision": 0
   },
@@ -71394,7 +71411,6 @@
     "active": [],
     "revisions": [],
     "remaining": [
-      "secretary-02-portrait-01",
       "secretary-02-portrait-02",
       "secretary-02-portrait-03",
       "secretary-02-portrait-04",
@@ -72849,13 +72865,18 @@
     ],
     "next": [
       "adventurer-04-walk-down",
-      "adventurer-04-walk-left",
-      "adventurer-04-walk-up",
-      "adventurer-04-walk-right",
-      "secretary-02-portrait-01",
-      "secretary-02-portrait-02"
+      "secretary-02-portrait-02",
+      "secretary-02-portrait-03",
+      "secretary-02-portrait-04",
+      "secretary-02-portrait-05",
+      "secretary-02-portrait-06"
     ],
     "history": [
+      {
+        "at": "2026-12-01T05:04:07.017388+00:00",
+        "title": "허리에서 끊겨 보이던 초상화 1차 수정",
+        "detail": "이번 실행 신규 1개·1프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 7개·7프레임. 누적 904/2355개·2114/6452프레임. 사용자 피드백에 따라 옷자락이 배경 중간에서 끊기던 모험가 1의 기본과 감정 6종을 수정했습니다. 허리 아래 의상만 자연스럽게 이어 그리고 손가락과 소매 윤곽을 원본과 176×192에서 다시 확인했습니다. 기존 ID를 유지했습니다. 이후 제작 규정에 추가하고, 비서 후보 2 기본을 신규 등록했습니다. 여기서 종족·직책과 실제 게임 표시 연결은 미검증입니다. 신규 secretary-02-portrait-01 1프레임. 교체 adventurer-01-portrait 1프레임, adventurer-01-portrait-gentle-smile 1프레임, adventurer-01-portrait-broad-laugh 1프레임, adventurer-01-portrait-surprise 1프레임, adventurer-01-portrait-angry 1프레임, adventurer-01-portrait-dissatisfied 1프레임, adventurer-01-portrait-sad 1프레임."
+      },
       {
         "at": "2026-12-01T04:42:04.520205+00:00",
         "title": "드워프 걷기 네 방향 및 예약 실행 실측 집계",
@@ -75177,6 +75198,11 @@
     },
     "statusHistory": [
       {
+        "at": "2026-12-01T05:05:36.120265+00:00",
+        "title": "비서 후보 2 기본 · 대기 → 완료",
+        "detail": "비서 후보 2의 어두운 곱슬머리와 벽돌색 의상을 가정했습니다. 어깨 잠금쇠, 포갠 손과 원단의 주름을 구분했습니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
+      },
+      {
         "at": "2026-12-01T04:43:32.663123+00:00",
         "title": "모험가 3 정면 걷기 · 대기 → 완료",
         "detail": "앞뒤 두 박자의 지지 부츠가 번갈아 나타나며 반대팔과 파우치가 작게 반응합니다. 낮고 넓은 체형을 유지합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
@@ -75320,20 +75346,15 @@
         "at": "2026-12-01T04:35:48.623306+00:00",
         "title": "모험가 1 · 놀람 · 대기 → 완료",
         "detail": "손바닥을 가슴 쪽에 가까이 대고 움찔하며 입과 눈이 커집니다. 밖으로 인사하는 미소와 구분됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T04:35:48.623306+00:00",
-        "title": "모험가 1 · 당황 · 대기 → 완료",
-        "detail": "머리 뒤에 손을 올리고 반대 손을 벨트에 두며 뺨과 눈썹으로 당황을 드러냅니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
       }
     ],
     "schedulerRun": {
-      "at": "2026-12-01T04:42:42.321054+00:00",
+      "at": "2026-12-01T05:04:45.619281+00:00",
       "status": "produced",
-      "detail": "이번 실행 신규 114개·284프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 903/2355개·2113/6452프레임. 드워프 네 방향 걷기를 검수했습니다. 좌·우 3번의 공중발이 몸 아래로 지나도록 다시 그리고 96px 원본, 18px와 GIF 두 주기를 대조했습니다. 이번 실행에서 호위병·엘프·드워프·토끼 수인의 기본 초상화와 정지·대기를 완성했으며 호위병과 엘프·드워프의 걷기, 호위병 공통 생활 동작 및 엘프의 업무 세 동작을 게시했습니다. 에단, 비서 후보 1, 인간 호위병의 공통 감정 15종과 별도 배경을 기존 대화·비서 경로에 연결했습니다. 오래된 에단·브람 좌향 걷기와 주인공 우향 달리기는 같은 발 반복과 머리 외곽을 재검수해 유지했습니다. 초기 교체 후보와 시각 보류 버전은 집계에서 제외했고 기존 완료 그림 교체는 0입니다. 최종 미게시 검수 후보 0입니다. 실제 게임 종족·직업 ID, 소품·가구 배치와 점등·충돌·UI 호출은 미검증입니다. 신규 secretary-01-portrait-01 1프레임, secretary-01-portrait-02 1프레임, secretary-01-portrait-03 1프레임, secretary-01-portrait-04 1프레임, secretary-01-portrait-05 1프레임, secretary-01-portrait-06 1프레임, secretary-01-portrait-07 1프레임, secretary-01-portrait-08 1프레임, secretary-01-portrait-09 1프레임, adventurer-01-static-down 1프레임, adventurer-01-idle-down 4프레임, adventurer-01-walk-down 6프레임, adventurer-01-static-left 1프레임, adventurer-01-idle-left 4프레임, adventurer-01-walk-left 6프레임, adventurer-01-static-up 1프레임, adventurer-01-idle-up 4프레임, adventurer-01-walk-up 6프레임, adventurer-01-static-right 1프레임, adventurer-01-idle-right 4프레임, adventurer-01-walk-right 6프레임, adventurer-01-portrait 1프레임, adventurer-01-action-01 4프레임, adventurer-01-common-363 4프레임, adventurer-01-common-364 4프레임, adventurer-01-common-365 4프레임, adventurer-01-common-366 6프레임, adventurer-01-common-367 6프레임, adventurer-01-common-368 4프레임, adventurer-01-common-369 4프레임, adventurer-01-common-370 4프레임, adventurer-01-common-371 4프레임, adventurer-01-common-372 4프레임, adventurer-01-common-373 4프레임, adventurer-01-common-374 6프레임, adventurer-01-common-375 6프레임, adventurer-02-static-down 1프레임, adventurer-02-idle-down 4프레임, adventurer-02-walk-down 6프레임, adventurer-02-static-left 1프레임, adventurer-02-idle-left 4프레임, adventurer-02-walk-left 6프레임, adventurer-02-static-up 1프레임, adventurer-02-idle-up 4프레임, adventurer-02-walk-up 6프레임, adventurer-02-static-right 1프레임, adventurer-02-idle-right 4프레임, adventurer-02-walk-right 6프레임, adventurer-02-portrait 1프레임, adventurer-02-action-01 4프레임, adventurer-02-action-02 4프레임, adventurer-02-common-409 4프레임, adventurer-03-static-down 1프레임, adventurer-03-idle-down 4프레임, adventurer-03-walk-down 6프레임, adventurer-03-static-left 1프레임, adventurer-03-idle-left 4프레임, adventurer-03-walk-left 6프레임, adventurer-03-static-up 1프레임, adventurer-03-idle-up 4프레임, adventurer-03-walk-up 6프레임, adventurer-03-static-right 1프레임, adventurer-03-idle-right 4프레임, adventurer-03-walk-right 6프레임, adventurer-03-portrait 1프레임, adventurer-04-static-down 1프레임, adventurer-04-idle-down 4프레임, adventurer-04-static-left 1프레임, adventurer-04-idle-left 4프레임, adventurer-04-static-up 1프레임, adventurer-04-idle-up 4프레임, adventurer-04-static-right 1프레임, adventurer-04-idle-right 4프레임, adventurer-04-portrait 1프레임, ethan-portrait-broad-laugh 1프레임, ethan-portrait-surprise 1프레임, ethan-portrait-flustered 1프레임, ethan-portrait-angry 1프레임, ethan-portrait-dissatisfied 1프레임, ethan-portrait-sad 1프레임, ethan-portrait-shy 1프레임, ethan-portrait-moved 1프레임, secretary-01-portrait-dissatisfied 1프레임, secretary-01-portrait-shy 1프레임, secretary-01-portrait-serious 1프레임, secretary-01-portrait-tired 1프레임, secretary-01-portrait-bewildered 1프레임, secretary-01-portrait-confident 1프레임, secretary-01-portrait-moved 1프레임, adventurer-01-portrait-gentle-smile 1프레임, adventurer-01-portrait-broad-laugh 1프레임, adventurer-01-portrait-surprise 1프레임, adventurer-01-portrait-flustered 1프레임, adventurer-01-portrait-angry 1프레임, adventurer-01-portrait-dissatisfied 1프레임, adventurer-01-portrait-sad 1프레임, adventurer-01-portrait-shy 1프레임, adventurer-01-portrait-serious 1프레임, adventurer-01-portrait-thoughtful 1프레임, adventurer-01-portrait-tired 1프레임, adventurer-01-portrait-bewildered 1프레임, adventurer-01-portrait-confident 1프레임, adventurer-01-portrait-moved 1프레임, ethan-dialogue-background 1프레임, exp-village-orchard-autumn-apple 1프레임, exp-village-oak-stump 1프레임, exp-village-orchard-fallen-apples 1프레임, exp-light-candle-wick-flicker 4프레임, exp-village-garden-edging-straight 1프레임, exp-village-garden-edging-corner 1프레임, exp-village-garden-edging-depth 1프레임, exp-weather-after-rain-puddle 1프레임, adventurer-01-dialogue-background 1프레임, secretary-01-dialogue-background 1프레임.",
-      "verifiedAssets": 903,
-      "verifiedFrames": 2113
+      "detail": "이번 실행 신규 1개·1프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 7개·7프레임. 누적 904/2355개·2114/6452프레임. 사용자 피드백에 따라 옷자락이 배경 중간에서 끊기던 모험가 1의 기본과 감정 6종을 수정했습니다. 허리 아래 의상만 자연스럽게 이어 그리고 손가락과 소매 윤곽을 원본과 176×192에서 다시 확인했습니다. 기존 ID를 유지했습니다. 이후 제작 규정에 추가하고, 비서 후보 2 기본을 신규 등록했습니다. 여기서 종족·직책과 실제 게임 표시 연결은 미검증입니다. 신규 secretary-02-portrait-01 1프레임. 교체 adventurer-01-portrait 1프레임, adventurer-01-portrait-gentle-smile 1프레임, adventurer-01-portrait-broad-laugh 1프레임, adventurer-01-portrait-surprise 1프레임, adventurer-01-portrait-angry 1프레임, adventurer-01-portrait-dissatisfied 1프레임, adventurer-01-portrait-sad 1프레임.",
+      "verifiedAssets": 904,
+      "verifiedFrames": 2114
     }
   },
-  "generatedAt": "2026-12-01T04:43:32.663123+00:00"
+  "generatedAt": "2026-12-01T05:05:36.120265+00:00"
 }

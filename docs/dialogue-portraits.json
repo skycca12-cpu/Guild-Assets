@@ -747,7 +747,9 @@
       "expressions": {
         "neutral": {
           "assetId": "secretary-02-portrait-01",
-          "available": false
+          "available": true,
+          "image": "assets/secretary-02-portrait-01/secretary-02-portrait-01.png",
+          "crop": "waist-to-bottom-edge"
         },
         "gentle-smile": {
           "assetId": "secretary-02-portrait-02",
@@ -1369,22 +1371,26 @@
         "neutral": {
           "assetId": "adventurer-01-portrait",
           "available": true,
-          "image": "assets/adventurer-01-portrait/adventurer-01-portrait.png"
+          "image": "assets/adventurer-01-portrait/adventurer-01-portrait.png",
+          "crop": "waist-to-bottom-edge"
         },
         "gentle-smile": {
           "assetId": "adventurer-01-portrait-gentle-smile",
           "available": true,
-          "image": "assets/adventurer-01-portrait-gentle-smile/adventurer-01-portrait-gentle-smile.png"
+          "image": "assets/adventurer-01-portrait-gentle-smile/adventurer-01-portrait-gentle-smile.png",
+          "crop": "waist-to-bottom-edge"
         },
         "broad-laugh": {
           "assetId": "adventurer-01-portrait-broad-laugh",
           "available": true,
-          "image": "assets/adventurer-01-portrait-broad-laugh/adventurer-01-portrait-broad-laugh.png"
+          "image": "assets/adventurer-01-portrait-broad-laugh/adventurer-01-portrait-broad-laugh.png",
+          "crop": "waist-to-bottom-edge"
         },
         "surprise": {
           "assetId": "adventurer-01-portrait-surprise",
           "available": true,
-          "image": "assets/adventurer-01-portrait-surprise/adventurer-01-portrait-surprise.png"
+          "image": "assets/adventurer-01-portrait-surprise/adventurer-01-portrait-surprise.png",
+          "crop": "waist-to-bottom-edge"
         },
         "flustered": {
           "assetId": "adventurer-01-portrait-flustered",
@@ -1394,17 +1400,20 @@
         "angry": {
           "assetId": "adventurer-01-portrait-angry",
           "available": true,
-          "image": "assets/adventurer-01-portrait-angry/adventurer-01-portrait-angry.png"
+          "image": "assets/adventurer-01-portrait-angry/adventurer-01-portrait-angry.png",
+          "crop": "waist-to-bottom-edge"
         },
         "dissatisfied": {
           "assetId": "adventurer-01-portrait-dissatisfied",
           "available": true,
-          "image": "assets/adventurer-01-portrait-dissatisfied/adventurer-01-portrait-dissatisfied.png"
+          "image": "assets/adventurer-01-portrait-dissatisfied/adventurer-01-portrait-dissatisfied.png",
+          "crop": "waist-to-bottom-edge"
         },
         "sad": {
           "assetId": "adventurer-01-portrait-sad",
           "available": true,
-          "image": "assets/adventurer-01-portrait-sad/adventurer-01-portrait-sad.png"
+          "image": "assets/adventurer-01-portrait-sad/adventurer-01-portrait-sad.png",
+          "crop": "waist-to-bottom-edge"
         },
         "shy": {
           "assetId": "adventurer-01-portrait-shy",

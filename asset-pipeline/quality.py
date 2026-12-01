@@ -35,15 +35,21 @@ def compare_layers(original, layers):
         raise ValueError("가림 레이어 합성이 원본과 불일치")
 
 
-def shape_problems(image, anchor=None, isolated_allowed=False, check_ground=False, borders_allowed=False):
+def shape_problems(image, anchor=None, isolated_allowed=False, check_ground=False, borders_allowed=False, *, bottom_bleed=False):
     width, height = image.size
     alpha = image.getchannel('A')
     box = alpha.getbbox()
     errors = []
     if box is None:
         return ['빈 프레임']
-    if not borders_allowed and (box[0] == 0 or box[1] == 0 or box[2] == width or box[3] == height):
-        errors.append('프레임 가장자리 접촉 · 잘림 가능성')
+    if not borders_allowed:
+        touches_top_or_side = box[0] == 0 or box[1] == 0 or box[2] == width
+        if touches_top_or_side or (box[3] == height and not bottom_bleed):
+            errors.append('프레임 가장자리 접촉 · 잘림 가능성')
+    if bottom_bleed:
+        hem = alpha.crop((width // 3, height - 1, width - width // 3, height))
+        if hem.getextrema()[1] < 128:
+            errors.append('초상화 중앙 의상이 카드 하단에 이어져야 합니다')
     if anchor:
         x, y = anchor.get('x'), anchor.get('y')
         if type(x) is not int or type(y) is not int or not (0 <= x < width and 0 < y <= height):
