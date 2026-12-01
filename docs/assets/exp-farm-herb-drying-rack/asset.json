@@ -1,0 +1,16 @@
+{
+  "pngs": [
+    "exp-farm-herb-drying-rack.png"
+  ],
+  "notes": "농장에서 수확한 약초를 묶어 거꾸로 말리는 소형 거치대. 길드 치료대와는 별개의 식물 가공 소품이다.",
+  "previewScale": 1,
+  "placementPreview": {
+    "anchor": {
+      "x": 24,
+      "y": 45
+    },
+    "state": "herbs-drying",
+    "visualReferences": [],
+    "integration": "스프라이트 미리보기 기준점. 실제 시즌 전환, 게임 충돌, 타일 배치, 수확량과 상호작용은 미검증."
+  }
+}

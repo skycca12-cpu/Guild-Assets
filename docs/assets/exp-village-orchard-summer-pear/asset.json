@@ -1,0 +1,19 @@
+{
+  "pngs": [
+    "exp-village-orchard-summer-pear.png"
+  ],
+  "notes": "낮고 둥근 가을 사과나무와 구분되는 직립형 여름 배나무. 가지 사이에 황록색 열매를 둔다.",
+  "previewScale": 1,
+  "placementPreview": {
+    "anchor": {
+      "x": 24,
+      "y": 46
+    },
+    "state": "summer-fruiting",
+    "visualReferences": [
+      "exp-village-orchard-autumn-apple",
+      "exp-village-orchard-fallen-pears"
+    ],
+    "integration": "스프라이트 미리보기 기준점. 실제 시즌 전환, 게임 충돌, 타일 배치, 수확량과 상호작용은 미검증."
+  }
+}

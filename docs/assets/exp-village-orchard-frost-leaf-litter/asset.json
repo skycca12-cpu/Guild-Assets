@@ -1,0 +1,18 @@
+{
+  "pngs": [
+    "exp-village-orchard-frost-leaf-litter.png"
+  ],
+  "notes": "기존 가을 낙엽 형태를 유지한다. 겹친 참나무 잎 네 장의 위쪽 가장자리와 잎맥 일부에 서리가 남아 있음을 18px에서도 구분한다.",
+  "previewScale": 1,
+  "placementPreview": {
+    "anchor": {
+      "x": 16,
+      "y": 22
+    },
+    "state": "early-winter",
+    "visualReferences": [
+      "exp-village-oak-winter"
+    ],
+    "integration": "스프라이트 미리보기 기준점. 실제 시즌 전환, 게임 충돌, 타일 배치, 수확량과 상호작용은 미검증."
+  }
+}

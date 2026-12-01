@@ -9321,6 +9321,7 @@
       ],
       "character": "secretary-02",
       "expression": "neutral",
+      "designAssumption": "기존 익명 인간 성인 후보 ID에 따뜻한 갈색 피부, 짧은 곱슬, 적벽돌색 겉 조끼와 회색 리넨을 입은 서류·물류 담당 후보로 설정. 기존 이름 있는 직원과 연결하지 않음.",
       "status": "complete",
       "files": {
         "pngs": [
@@ -9355,16 +9356,26 @@
       ],
       "character": "secretary-02",
       "expression": "gentle-smile",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "secretary-02-portrait-02.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796102064777821665,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "2a90551c4347eade30faa342de137c92ffd9757a2bef1075013d784abdc19db5",
+        "visualNotes": "편한 눈과 작은 미소, 고개 기울임이 기본 표정과 구분되고 포갠 손이 완전합니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다.",
+        "visualCheckedAt": "2026-12-01T05:14:24.776985+00:00"
+      },
+      "verifiedFrames": 1,
+      "portraitCrop": "waist-to-bottom-edge",
+      "notes": "512×512 투명 상반신 초상화. 의상이 카드 하단에 자연스럽게 이어집니다."
     },
     {
       "id": "secretary-02-portrait-03",
@@ -9379,16 +9390,26 @@
       ],
       "character": "secretary-02",
       "expression": "surprise",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "secretary-02-portrait-03.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796102065285808872,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "1bb6db0ff997b2332dbdb425f180149e010d8d038f921dc06ae8f04e449f6169",
+        "visualNotes": "동그랗게 커진 눈과 가슴 가까이 든 손바닥이 놀람을 읽히게 합니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다.",
+        "visualCheckedAt": "2026-12-01T05:14:25.285208+00:00"
+      },
+      "verifiedFrames": 1,
+      "portraitCrop": "waist-to-bottom-edge",
+      "notes": "512×512 투명 상반신 초상화. 의상이 카드 하단에 자연스럽게 이어집니다."
     },
     {
       "id": "secretary-02-portrait-04",
@@ -9403,16 +9424,26 @@
       ],
       "character": "secretary-02",
       "expression": "flustered",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "secretary-02-portrait-04.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796102065801108180,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "c27b9e7dcfb3847a3171a04cb9ad247a8a92e615bb62a8808983eb5c6a453b57",
+        "visualNotes": "옆을 보는 눈과 머리 옆에 올라간 손이 걱정과 당황을 드러냅니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다.",
+        "visualCheckedAt": "2026-12-01T05:14:25.800765+00:00"
+      },
+      "verifiedFrames": 1,
+      "portraitCrop": "waist-to-bottom-edge",
+      "notes": "512×512 투명 상반신 초상화. 의상이 카드 하단에 자연스럽게 이어집니다."
     },
     {
       "id": "secretary-02-portrait-05",
@@ -9427,16 +9458,26 @@
       ],
       "character": "secretary-02",
       "expression": "thoughtful",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "secretary-02-portrait-05.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796102066320862843,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "131167d9ffafbbd9cdccdcf45eee8f33d32b1e077db237a0e72e1a5d67a462cb",
+        "visualNotes": "턱에 대는 손과 옆으로 향하는 눈으로 고민을 표현합니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다.",
+        "visualCheckedAt": "2026-12-01T05:14:26.320561+00:00"
+      },
+      "verifiedFrames": 1,
+      "portraitCrop": "waist-to-bottom-edge",
+      "notes": "512×512 투명 상반신 초상화. 의상이 카드 하단에 자연스럽게 이어집니다."
     },
     {
       "id": "secretary-02-portrait-06",
@@ -9451,16 +9492,26 @@
       ],
       "character": "secretary-02",
       "expression": "angry",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "secretary-02-portrait-06.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796102066853535227,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "7498f8c17c39bf97d53ce6c4608895b5faf6519bdaf4af00d0bd76a7e94dc661",
+        "visualNotes": "흐트러지지 않는 직접 시선과 쥔 주먹으로 화남을 표현합니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다.",
+        "visualCheckedAt": "2026-12-01T05:14:26.853230+00:00"
+      },
+      "verifiedFrames": 1,
+      "portraitCrop": "waist-to-bottom-edge",
+      "notes": "512×512 투명 상반신 초상화. 의상이 카드 하단에 자연스럽게 이어집니다."
     },
     {
       "id": "secretary-02-portrait-07",
@@ -9475,16 +9526,26 @@
       ],
       "character": "secretary-02",
       "expression": "broad-laugh",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "secretary-02-portrait-07.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796102067459027715,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "98b48308712f9ba2fb70b94ffd96119054346a8bc0cc903649c0d3180bd8f13b",
+        "visualNotes": "감은 눈과 크게 웃는 입, 배를 짚고 든 손의 손가락이 분명합니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다.",
+        "visualCheckedAt": "2026-12-01T05:14:27.458622+00:00"
+      },
+      "verifiedFrames": 1,
+      "portraitCrop": "waist-to-bottom-edge",
+      "notes": "512×512 투명 상반신 초상화. 의상이 카드 하단에 자연스럽게 이어집니다."
     },
     {
       "id": "secretary-02-portrait-08",
@@ -9499,16 +9560,26 @@
       ],
       "character": "secretary-02",
       "expression": "sad",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "secretary-02-portrait-08.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796102067955179040,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "5e7336e797b3d64dba32e4f64cd82f29f2b700999ff2b046d04dbb8df3bf3d64",
+        "visualNotes": "어깨를 모으고 시선을 내립니다. 끝을 안으로 올린 손목과 손이 하단과 닿지 않습니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다.",
+        "visualCheckedAt": "2026-12-01T05:14:27.955090+00:00"
+      },
+      "verifiedFrames": 1,
+      "portraitCrop": "waist-to-bottom-edge",
+      "notes": "512×512 투명 상반신 초상화. 의상이 카드 하단에 자연스럽게 이어집니다."
     },
     {
       "id": "secretary-02-portrait-09",
@@ -9523,16 +9594,26 @@
       ],
       "character": "secretary-02",
       "expression": "wink",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "secretary-02-portrait-09.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796102068475768667,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "eee38d8a2dba9a923dca4372966ba1b092a9ff656420dc11a558b1e0c18557c3",
+        "visualNotes": "한쪽 눈을 감고 앞으로 내민 손을 완전히 그렸습니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다.",
+        "visualCheckedAt": "2026-12-01T05:14:28.475423+00:00"
+      },
+      "verifiedFrames": 1,
+      "portraitCrop": "waist-to-bottom-edge",
+      "notes": "512×512 투명 상반신 초상화. 의상이 카드 하단에 자연스럽게 이어집니다."
     },
     {
       "id": "secretary-03-portrait-01",
@@ -17322,16 +17403,45 @@
       ],
       "species": "dwarf",
       "role": "craft-courier",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "action": "eat",
+      "direction": "left",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "adventurer-03_eat_01.png",
+          "adventurer-03_eat_02.png",
+          "adventurer-03_eat_03.png",
+          "adventurer-03_eat_04.png",
+          "adventurer-03_eat_05.png",
+          "adventurer-03_eat_06.png"
+        ],
+        "metadata": "adventurer-03_eat_animation.json",
+        "sheet": "adventurer-03_eat_sheet.png",
+        "gif": "adventurer-03_eat_loop.gif",
+        "preview": "adventurer-03_eat_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796102063428246478,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "56d1263d4f10ecce772bdbbe468d7aba90fbefbc3e9bcbee52d126a2c6bd9c45",
+        "visualNotes": "지지 발과 앉은 골반을 유지하며 좁게 집은 손을 올리고 턱을 앞으로 낮춰 먹고 내립니다. 빈 손이어도 식사의 움직임이 읽힙니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T05:14:23.427994+00:00"
+      },
+      "verifiedFrames": 6,
+      "timing": [
+        210,
+        180,
+        160,
+        310,
+        210,
+        280
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "adventurer-03-common-439",
@@ -17347,16 +17457,45 @@
       ],
       "species": "dwarf",
       "role": "craft-courier",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "action": "drink",
+      "direction": "left",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "adventurer-03_drink_01.png",
+          "adventurer-03_drink_02.png",
+          "adventurer-03_drink_03.png",
+          "adventurer-03_drink_04.png",
+          "adventurer-03_drink_05.png",
+          "adventurer-03_drink_06.png"
+        ],
+        "metadata": "adventurer-03_drink_animation.json",
+        "sheet": "adventurer-03_drink_sheet.png",
+        "gif": "adventurer-03_drink_loop.gif",
+        "preview": "adventurer-03_drink_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796102063632898696,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "ba06dda3c502fe3a037f91f2c4dc3fd926a2f851f185fe4a29ab252e2c373759",
+        "visualNotes": "착석과 지지 발을 유지한 채 굽힌 손과 팔꿈치가 올라오고 턱이 위뒤로 기울어 마시기임이 읽힙니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T05:14:23.632628+00:00"
+      },
+      "verifiedFrames": 6,
+      "timing": [
+        210,
+        170,
+        150,
+        300,
+        200,
+        270
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "adventurer-03-common-440",
@@ -52008,16 +52147,26 @@
       ],
       "character": "secretary-02",
       "expression": "dissatisfied",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "secretary-02-portrait-dissatisfied.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796102069009908262,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "0cf9831766eec0c14c28b3439982e9e9efee3d06ca9d3224944cbfc71df27c75",
+        "visualNotes": "접은 팔과 돌아간 눈, 두 어깨의 잠금쇠를 살렸습니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다.",
+        "visualCheckedAt": "2026-12-01T05:14:29.009565+00:00"
+      },
+      "verifiedFrames": 1,
+      "portraitCrop": "waist-to-bottom-edge",
+      "notes": "512×512 투명 상반신 초상화. 의상이 카드 하단에 자연스럽게 이어집니다."
     },
     {
       "id": "secretary-02-portrait-shy",
@@ -52032,16 +52181,26 @@
       ],
       "character": "secretary-02",
       "expression": "shy",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "secretary-02-portrait-shy.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796102069528850182,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "50d311e020f9ea6b131133fa74105eed5b1fc398f1ae9cfb19da71b438449e04",
+        "visualNotes": "얼굴을 비키고 붉어진 표정, 온전한 두 손의 손끝이 맞닿습니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다.",
+        "visualCheckedAt": "2026-12-01T05:14:29.528494+00:00"
+      },
+      "verifiedFrames": 1,
+      "portraitCrop": "waist-to-bottom-edge",
+      "notes": "512×512 투명 상반신 초상화. 의상이 카드 하단에 자연스럽게 이어집니다."
     },
     {
       "id": "secretary-02-portrait-serious",
@@ -52056,16 +52215,26 @@
       ],
       "character": "secretary-02",
       "expression": "serious",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "secretary-02-portrait-serious.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796102070082198908,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "1911ec46ef3cb76bd08a28df9d67c447486b6b63cfa767c9bf62dcf5062dd273",
+        "visualNotes": "정면을 향한 눈과 아래로 편 손바닥이 진지한 느낌과 고유 복장을 유지합니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다.",
+        "visualCheckedAt": "2026-12-01T05:14:30.081264+00:00"
+      },
+      "verifiedFrames": 1,
+      "portraitCrop": "waist-to-bottom-edge",
+      "notes": "512×512 투명 상반신 초상화. 의상이 카드 하단에 자연스럽게 이어집니다."
     },
     {
       "id": "secretary-02-portrait-tired",
@@ -52080,16 +52249,26 @@
       ],
       "character": "secretary-02",
       "expression": "tired",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "secretary-02-portrait-tired.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796102070552167351,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "b65e540bed2712bbac496183d0c5dbd3d6da47510ba7282d361cd89484468c1b",
+        "visualNotes": "눈꺼풀과 어깨가 내려가고 손바닥이 고개를 지지해 피곤함이 읽힙니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다.",
+        "visualCheckedAt": "2026-12-01T05:14:30.551712+00:00"
+      },
+      "verifiedFrames": 1,
+      "portraitCrop": "waist-to-bottom-edge",
+      "notes": "512×512 투명 상반신 초상화. 의상이 카드 하단에 자연스럽게 이어집니다."
     },
     {
       "id": "secretary-02-portrait-bewildered",
@@ -52104,16 +52283,26 @@
       ],
       "character": "secretary-02",
       "expression": "bewildered",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "secretary-02-portrait-bewildered.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796102071061615961,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "2576a089c1427e7302605e6f8e9f7c8feb13e558dd2b34f1e38a0f4871fc2bd2",
+        "visualNotes": "엇갈린 눈썹과 몸 앞 낮은 두 손바닥이 놀람과 구분되는 당황스러운 시선을 만듭니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다.",
+        "visualCheckedAt": "2026-12-01T05:14:31.061319+00:00"
+      },
+      "verifiedFrames": 1,
+      "portraitCrop": "waist-to-bottom-edge",
+      "notes": "512×512 투명 상반신 초상화. 의상이 카드 하단에 자연스럽게 이어집니다."
     },
     {
       "id": "secretary-02-portrait-confident",
@@ -52128,16 +52317,26 @@
       ],
       "character": "secretary-02",
       "expression": "confident",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "secretary-02-portrait-confident.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796102071610123867,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "b31d73d9414e221591c0f2d0ce4e45c245c37ca80b810fc45ed67e5459c78d7e",
+        "visualNotes": "곧게 선 어깨와 허리에 댄 손이 자신감 있는 자세를 만듭니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다.",
+        "visualCheckedAt": "2026-12-01T05:14:31.609809+00:00"
+      },
+      "verifiedFrames": 1,
+      "portraitCrop": "waist-to-bottom-edge",
+      "notes": "512×512 투명 상반신 초상화. 의상이 카드 하단에 자연스럽게 이어집니다."
     },
     {
       "id": "secretary-02-portrait-moved",
@@ -52152,16 +52351,26 @@
       ],
       "character": "secretary-02",
       "expression": "moved",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "secretary-02-portrait-moved.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796102072144465718,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "d1d6ed06d3a1ccc8e00a8ba20ef462cc3005b91b37892b90b0b299c66998c794",
+        "visualNotes": "부드러운 눈과 가슴에 얹은 손으로 감동을 표현하며 아래 손가락도 완전히 그렸습니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다.",
+        "visualCheckedAt": "2026-12-01T05:14:32.143832+00:00"
+      },
+      "verifiedFrames": 1,
+      "portraitCrop": "waist-to-bottom-edge",
+      "notes": "512×512 투명 상반신 초상화. 의상이 카드 하단에 자연스럽게 이어집니다."
     },
     {
       "id": "secretary-03-portrait-dissatisfied",
@@ -71460,6 +71669,400 @@
       },
       "verifiedFrames": 1,
       "notes": "낮은 책상과 옷장, 한쪽의 등불을 배치해 후보 면담실을 표현합니다. 머리와 숄, 겹친 손이 잘 읽힙니다."
+    },
+    {
+      "frames": 1,
+      "kind": "sprite",
+      "interaction": false,
+      "id": "exp-village-oak-felled-log",
+      "category": "마을 및 환경",
+      "title": "확장 · 벌목한 참나무 통나무",
+      "size": [
+        48,
+        48
+      ],
+      "designAssumption": "참나무 그루터기와 한 쌍인 옆으로 쓰러진 통나무. 벌목 직후의 색을 따오고 원형 단면과 나무껍질을 그렸다.",
+      "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "exp-village-oak-felled-log.png"
+        ],
+        "metadata": "asset.json"
+      },
+      "errors": [],
+      "updated": 1796102062401004673,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "fc8355e84378d01d6c9384230d70ea419ef7696d5c67f3b9e2665a548147288e",
+        "visualNotes": "원형 단면의 나이테와 어두운 껍질이 그루터기와 같은 참나무로 읽히며 배경이 투명합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T05:14:22.400746+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "참나무 그루터기와 한 쌍인 옆으로 쓰러진 통나무. 벌목 직후의 색을 따오고 원형 단면과 나무껍질을 그렸다."
+    },
+    {
+      "frames": 1,
+      "kind": "sprite",
+      "interaction": false,
+      "id": "exp-village-orchard-summer-pear",
+      "category": "마을 및 환경",
+      "title": "확장 · 여름 배나무 열매 상태",
+      "size": [
+        48,
+        48
+      ],
+      "designAssumption": "낮고 둥근 가을 사과나무와 구분되는 직립형 여름 배나무. 가지 사이에 황록색 열매를 둔다.",
+      "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "exp-village-orchard-summer-pear.png"
+        ],
+        "metadata": "asset.json"
+      },
+      "errors": [],
+      "updated": 1796102062486268299,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "522023a0db5873b320537d51266e515483879db4cb83c72f80f48452617046f4",
+        "visualNotes": "직립 수관과 황록색 열매가 기존 가을 사과나무에서 구분됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T05:14:22.486048+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "낮고 둥근 가을 사과나무와 구분되는 직립형 여름 배나무. 가지 사이에 황록색 열매를 둔다."
+    },
+    {
+      "frames": 1,
+      "kind": "sprite",
+      "interaction": false,
+      "id": "exp-village-orchard-fallen-pears",
+      "category": "마을 및 환경",
+      "title": "확장 · 과수원에 떨어진 배",
+      "size": [
+        24,
+        24
+      ],
+      "designAssumption": "배나무 주변에 놓을 수 있는 낙과 두 개. 사과와 달리 좁은 목과 넓은 아랫부분을 유지한다.",
+      "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "exp-village-orchard-fallen-pears.png"
+        ],
+        "metadata": "asset.json"
+      },
+      "errors": [],
+      "updated": 1796102062569086140,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "02b7894aa6e1201f808ba1069fc35bf8a0d1ec5de4590b2d36fd8836b18276ab",
+        "visualNotes": "24px와 확대본에서 두 열매의 좁은 목과 둥근 아랫부분이 읽힙니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T05:14:22.568796+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "배나무 주변에 놓을 수 있는 낙과 두 개. 사과와 달리 좁은 목과 넓은 아랫부분을 유지한다."
+    },
+    {
+      "frames": 6,
+      "kind": "animation",
+      "interaction": false,
+      "id": "exp-weather-oak-leaf-fall",
+      "category": "소품 및 이펙트",
+      "title": "확장 · 참나무 잎 낙하",
+      "size": [
+        24,
+        24
+      ],
+      "designAssumption": "가을 참나무 한 잎이 공중에서 비틀리고 떨어진 뒤 한 번 지면에 붙는 레이어. 비·떨리는 생가지와 기능을 구분해 별도로 그렸다.",
+      "action": "oak-leaf-fall",
+      "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "exp-weather-oak-leaf-fall-01.png",
+          "exp-weather-oak-leaf-fall-02.png",
+          "exp-weather-oak-leaf-fall-03.png",
+          "exp-weather-oak-leaf-fall-04.png",
+          "exp-weather-oak-leaf-fall-05.png",
+          "exp-weather-oak-leaf-fall-06.png"
+        ],
+        "metadata": "asset.json",
+        "sheet": "exp-weather-oak-leaf-fall-sheet.png",
+        "gif": "exp-weather-oak-leaf-fall-loop.gif"
+      },
+      "errors": [],
+      "updated": 1796102063049094960,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "0e51f0659fd48de54e2030b9bdad449fe5be0f07a196d276a94277b12a2430c1",
+        "visualNotes": "한 잎이 진행하면서 넓은 면에서 얇은 모서리와 뒷면으로 돌아가고 아래에서 끝이 닿은 뒤 펼쳐져 멈춥니다. 실제 게임 메타데이터는 1회 동작입니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T05:14:23.048816+00:00"
+      },
+      "verifiedFrames": 6,
+      "timing": [
+        90,
+        100,
+        90,
+        110,
+        110,
+        280
+      ],
+      "notes": "가을 참나무 한 잎이 공중에서 비틀리고 떨어진 뒤 한 번 지면에 붙는 레이어. 비·떨리는 생가지와 기능을 구분해 별도로 그렸다."
+    },
+    {
+      "frames": 1,
+      "kind": "sprite",
+      "interaction": false,
+      "id": "exp-village-oak-sapling",
+      "category": "마을 및 환경",
+      "title": "확장 · 봄 참나무 어린나무",
+      "size": [
+        32,
+        32
+      ],
+      "designAssumption": "기존 참나무 성목의 어린 성장 상태. 작은 갈색 갈래 줄기, 뿌리와 녹황색 새잎을 지닌다. 조경용 성장 단계의 표시는 임시 가정이다.",
+      "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "exp-village-oak-sapling.png"
+        ],
+        "metadata": "asset.json"
+      },
+      "errors": [],
+      "updated": 1796102062662747251,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "7817bc0980cfa177761a7887a0c00d931429e5f87749f4efd98b312da45c27e4",
+        "visualNotes": "뿌리와 갈래가 32px에서 읽히며 성목과 다른 어린 형태를 유지합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T05:14:22.662536+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "기존 참나무 성목의 어린 성장 상태. 작은 갈색 갈래 줄기, 뿌리와 녹황색 새잎을 지닌다. 조경용 성장 단계의 표시는 임시 가정이다."
+    },
+    {
+      "frames": 1,
+      "kind": "sprite",
+      "interaction": false,
+      "id": "exp-village-orchard-frost-leaf-litter",
+      "category": "마을 및 환경",
+      "title": "확장 · 과수원 서리 낙엽 더미",
+      "size": [
+        32,
+        32
+      ],
+      "designAssumption": "겨울 초의 정원 지면용으로 그린 바싹 떨어진 참나무 낙엽. 얇은 서리는 잎에 붙이고 지면은 투명 처리했다.",
+      "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "exp-village-orchard-frost-leaf-litter.png"
+        ],
+        "metadata": "asset.json"
+      },
+      "errors": [],
+      "updated": 1796102062743221697,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "518f16618be6f45239333a1dc45f57523d64e7c7c191de826faf4a708024ee7f",
+        "visualNotes": "서리로 읽히도록 붉은 낙엽 윗부분 몇 군데에 밝고 차가운 가장자리를 그려 32px·18px에서 재검수했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T05:14:22.743283+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "기존 가을 낙엽 형태를 유지한다. 겹친 참나무 잎 네 장의 위쪽 가장자리와 잎맥 일부에 서리가 남아 있음을 18px에서도 구분한다."
+    },
+    {
+      "frames": 1,
+      "kind": "sprite",
+      "interaction": false,
+      "id": "exp-village-oak-winter",
+      "category": "마을 및 환경",
+      "title": "확장 · 겨울 참나무 성목",
+      "size": [
+        64,
+        64
+      ],
+      "designAssumption": "기존 마을 참나무 성목과 같은 64×64 캔버스와 뿌리 기준점을 쓰는 겨울 외형. 가지가 드러나고 가지 위 눈 서리만 남긴다.",
+      "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "exp-village-oak-winter.png"
+        ],
+        "metadata": "asset.json"
+      },
+      "errors": [],
+      "updated": 1796102062824864308,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "805341fdc5da35b04efddcf141346235196fb0ed8dd93d90d1ab8804c9650ea1",
+        "visualNotes": "여름과 같은 참나무 실루엣과 뿌리 위치를 쓰며 잎이 사라지고 가지 윗면에 서리가 남습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T05:14:22.824629+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "기존 마을 참나무 성목과 같은 64×64 캔버스와 뿌리 기준점을 쓰는 겨울 외형. 가지가 드러나고 가지 위 눈 서리만 남긴다."
+    },
+    {
+      "frames": 1,
+      "kind": "sprite",
+      "interaction": false,
+      "id": "exp-farm-herb-drying-rack",
+      "category": "농장 및 목장",
+      "title": "확장 · 허브 건조대",
+      "size": [
+        48,
+        48
+      ],
+      "designAssumption": "농장에서 수확한 약초를 묶어 거꾸로 말리는 소형 거치대. 길드 치료대와는 별개의 식물 가공 소품이다.",
+      "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "exp-farm-herb-drying-rack.png"
+        ],
+        "metadata": "asset.json"
+      },
+      "errors": [],
+      "updated": 1796102062904513998,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "96bbc5e82f42fe4fcacc995c65e0d768beedb4f2677c787dffbb71216a78848e",
+        "visualNotes": "묶어 말리는 허브와 가로대·지지 기둥이 48px에서 구분됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T05:14:22.904309+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "농장에서 수확한 약초를 묶어 거꾸로 말리는 소형 거치대. 길드 치료대와는 별개의 식물 가공 소품이다."
+    },
+    {
+      "frames": 6,
+      "kind": "animation",
+      "interaction": false,
+      "id": "adventurer-04-run-right",
+      "category": "모험가 10직업",
+      "title": "모험가 4 우측 달리기",
+      "character": "adventurer-04",
+      "direction": "right",
+      "action": "run",
+      "size": [
+        96,
+        96
+      ],
+      "species": "rabbit-person",
+      "role": "herbalist",
+      "designAssumption": "토끼 수인 약초사의 짧은 질주. 현재 정지·걷기 외형과 발 기준점을 사용합니다.",
+      "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "adventurer-04_run_01.png",
+          "adventurer-04_run_02.png",
+          "adventurer-04_run_03.png",
+          "adventurer-04_run_04.png",
+          "adventurer-04_run_05.png",
+          "adventurer-04_run_06.png"
+        ],
+        "metadata": "adventurer-04_run_animation.json",
+        "sheet": "adventurer-04_run_sheet.png",
+        "gif": "adventurer-04_run_loop.gif",
+        "preview": "adventurer-04_run_preview.png"
+      },
+      "errors": [],
+      "updated": 1796102064024052132,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "899e749a85909e65417891228ac3c093e46b3f3a972a3bcc5dd54a57c195d714",
+        "visualNotes": "먼쪽과 가까운 부츠가 하중을 교대하고 대응하는 반대 팔이 움직입니다. 세 번째와 여섯 번째에 두 발이 떠 걷기와 구분되며 귀와 꼬리 디자인이 유지됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T05:14:24.023775+00:00"
+      },
+      "verifiedFrames": 6,
+      "timing": [
+        100,
+        90,
+        80,
+        100,
+        90,
+        80
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
+    },
+    {
+      "frames": 6,
+      "kind": "animation",
+      "interaction": false,
+      "id": "adventurer-04-run-up",
+      "category": "모험가 10직업",
+      "title": "모험가 4 후면 달리기",
+      "character": "adventurer-04",
+      "direction": "up",
+      "action": "run",
+      "size": [
+        96,
+        96
+      ],
+      "species": "rabbit-person",
+      "role": "herbalist",
+      "designAssumption": "토끼 수인 약초사의 짧은 질주. 현재 정지·걷기 외형과 발 기준점을 사용합니다.",
+      "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "adventurer-04_run_01.png",
+          "adventurer-04_run_02.png",
+          "adventurer-04_run_03.png",
+          "adventurer-04_run_04.png",
+          "adventurer-04_run_05.png",
+          "adventurer-04_run_06.png"
+        ],
+        "metadata": "adventurer-04_run_animation.json",
+        "sheet": "adventurer-04_run_sheet.png",
+        "gif": "adventurer-04_run_loop.gif",
+        "preview": "adventurer-04_run_preview.png"
+      },
+      "errors": [],
+      "updated": 1796102064215481678,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "3c40edc3cc7c5544ecbcd8585a6c6b2de07d61ed4909d5a79351d4e0a43298aa",
+        "visualNotes": "왼발과 오른발이 차례로 지면을 밀고 두 발이 드는 순간이 두 차례 나타납니다. 등 뒤의 밝은 꼬리, 귀, 어깨 장식이 계속 붙어 있습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T05:14:24.215069+00:00"
+      },
+      "verifiedFrames": 6,
+      "timing": [
+        100,
+        90,
+        80,
+        100,
+        90,
+        80
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     }
   ],
   "categories": {
@@ -71488,14 +72091,14 @@
       "revision": 0
     },
     "초상화": {
-      "done": 201,
+      "done": 216,
       "total": 731,
-      "framesDone": 201,
+      "framesDone": 216,
       "framesTotal": 731,
       "unscoped": 0,
-      "generated": 201,
-      "filePassed": 201,
-      "visualPassed": 201,
+      "generated": 216,
+      "filePassed": 216,
+      "visualPassed": 216,
       "failed": 0,
       "revision": 0
     },
@@ -71512,14 +72115,14 @@
       "revision": 0
     },
     "모험가 10직업": {
-      "done": 71,
-      "total": 350,
-      "framesDone": 274,
-      "framesTotal": 1440,
+      "done": 75,
+      "total": 352,
+      "framesDone": 298,
+      "framesTotal": 1452,
       "unscoped": 0,
-      "generated": 71,
-      "filePassed": 71,
-      "visualPassed": 71,
+      "generated": 75,
+      "filePassed": 75,
+      "visualPassed": 75,
       "failed": 0,
       "revision": 0
     },
@@ -71560,14 +72163,14 @@
       "revision": 0
     },
     "농장 및 목장": {
-      "done": 40,
-      "total": 40,
-      "framesDone": 40,
-      "framesTotal": 40,
+      "done": 41,
+      "total": 41,
+      "framesDone": 41,
+      "framesTotal": 41,
       "unscoped": 0,
-      "generated": 40,
-      "filePassed": 40,
-      "visualPassed": 40,
+      "generated": 41,
+      "filePassed": 41,
+      "visualPassed": 41,
       "failed": 0,
       "revision": 0
     },
@@ -71632,26 +72235,26 @@
       "revision": 0
     },
     "소품 및 이펙트": {
-      "done": 26,
-      "total": 26,
-      "framesDone": 46,
-      "framesTotal": 46,
+      "done": 27,
+      "total": 27,
+      "framesDone": 52,
+      "framesTotal": 52,
       "unscoped": 0,
-      "generated": 26,
-      "filePassed": 26,
-      "visualPassed": 26,
+      "generated": 27,
+      "filePassed": 27,
+      "visualPassed": 27,
       "failed": 0,
       "revision": 0
     },
     "마을 및 환경": {
-      "done": 10,
-      "total": 10,
-      "framesDone": 13,
-      "framesTotal": 13,
+      "done": 16,
+      "total": 16,
+      "framesDone": 19,
+      "framesTotal": 19,
       "unscoped": 0,
-      "generated": 10,
-      "filePassed": 10,
-      "visualPassed": 10,
+      "generated": 16,
+      "filePassed": 16,
+      "visualPassed": 16,
       "failed": 0,
       "revision": 0
     },
@@ -71669,14 +72272,14 @@
     }
   },
   "totals": {
-    "done": 914,
-    "total": 2355,
-    "framesDone": 2160,
-    "framesTotal": 6452,
+    "done": 941,
+    "total": 2365,
+    "framesDone": 2212,
+    "framesTotal": 6477,
     "unscoped": 0,
-    "generated": 914,
-    "filePassed": 914,
-    "visualPassed": 914,
+    "generated": 941,
+    "filePassed": 941,
+    "visualPassed": 941,
     "failed": 0,
     "revision": 0
   },
@@ -71684,14 +72287,6 @@
     "active": [],
     "revisions": [],
     "remaining": [
-      "secretary-02-portrait-02",
-      "secretary-02-portrait-03",
-      "secretary-02-portrait-04",
-      "secretary-02-portrait-05",
-      "secretary-02-portrait-06",
-      "secretary-02-portrait-07",
-      "secretary-02-portrait-08",
-      "secretary-02-portrait-09",
       "secretary-03-portrait-01",
       "secretary-03-portrait-02",
       "secretary-03-portrait-03",
@@ -71803,8 +72398,6 @@
       "adventurer-03-action-08",
       "adventurer-03-action-09",
       "adventurer-03-action-10",
-      "adventurer-03-common-438",
-      "adventurer-03-common-439",
       "adventurer-03-common-441",
       "adventurer-03-common-442",
       "adventurer-03-common-446",
@@ -72698,13 +73291,6 @@
       "monster-exclusive-01",
       "monster-exclusive-02",
       "monster-exclusive-03",
-      "secretary-02-portrait-dissatisfied",
-      "secretary-02-portrait-shy",
-      "secretary-02-portrait-serious",
-      "secretary-02-portrait-tired",
-      "secretary-02-portrait-bewildered",
-      "secretary-02-portrait-confident",
-      "secretary-02-portrait-moved",
       "secretary-03-portrait-dissatisfied",
       "secretary-03-portrait-shy",
       "secretary-03-portrait-serious",
@@ -73127,14 +73713,19 @@
       "monster-17-portrait-moved"
     ],
     "next": [
-      "secretary-02-portrait-02",
-      "secretary-02-portrait-03",
-      "secretary-02-portrait-04",
-      "secretary-02-portrait-05",
-      "secretary-02-portrait-06",
-      "secretary-02-portrait-07"
+      "secretary-03-portrait-01",
+      "secretary-03-portrait-02",
+      "secretary-03-portrait-03",
+      "secretary-03-portrait-04",
+      "secretary-03-portrait-05",
+      "secretary-03-portrait-06"
     ],
     "history": [
+      {
+        "at": "2026-12-01T05:15:37.265276+00:00",
+        "title": "비서 후보 2 전 표정, 드워프 식사·음주 및 확장 환경 에셋",
+        "detail": "이번 실행 신규 38개·99프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 24개·24프레임. 누적 941/2365개·2212/6477프레임. 비서 후보 2 기본과 감정 15종을 기존 ID에 연결했습니다. 토끼 수인 뒤와 오른쪽 달리기, 드워프 식사·음주, 재검수한 낙엽 등 확장 환경 8개를 게시합니다. 신규 secretary-02-portrait-01 1프레임, secretary-02-portrait-02 1프레임, secretary-02-portrait-03 1프레임, secretary-02-portrait-04 1프레임, secretary-02-portrait-05 1프레임, secretary-02-portrait-06 1프레임, secretary-02-portrait-07 1프레임, secretary-02-portrait-08 1프레임, secretary-02-portrait-09 1프레임, adventurer-03-common-435 4프레임, adventurer-03-common-436 4프레임, adventurer-03-common-437 4프레임, adventurer-03-common-438 6프레임, adventurer-03-common-439 6프레임, adventurer-03-common-440 4프레임, adventurer-03-common-443 4프레임, adventurer-03-common-444 4프레임, adventurer-03-common-445 4프레임, adventurer-04-walk-left 6프레임, adventurer-04-walk-up 6프레임, adventurer-04-walk-right 6프레임, secretary-02-portrait-dissatisfied 1프레임, secretary-02-portrait-shy 1프레임, secretary-02-portrait-serious 1프레임, secretary-02-portrait-tired 1프레임, secretary-02-portrait-bewildered 1프레임, secretary-02-portrait-confident 1프레임, secretary-02-portrait-moved 1프레임, exp-village-oak-felled-log 1프레임, exp-village-orchard-summer-pear 1프레임, exp-village-orchard-fallen-pears 1프레임, exp-weather-oak-leaf-fall 6프레임, exp-village-oak-sapling 1프레임, exp-village-orchard-frost-leaf-litter 1프레임, exp-village-oak-winter 1프레임, exp-farm-herb-drying-rack 1프레임, adventurer-04-run-right 6프레임, adventurer-04-run-up 6프레임. 교체 kyle-portrait-01 1프레임, kyle-portrait-02 1프레임, kyle-portrait-05 1프레임, secretary-01-portrait-08 1프레임, adventurer-01-portrait 1프레임, kyle-portrait-serious 1프레임, kyle-portrait-adjust-glasses 1프레임, ethan-portrait-neutral 1프레임, ethan-portrait-confident 1프레임, secretary-01-portrait-confident 1프레임, adventurer-01-portrait-gentle-smile 1프레임, adventurer-01-portrait-broad-laugh 1프레임, adventurer-01-portrait-surprise 1프레임, adventurer-01-portrait-flustered 1프레임, adventurer-01-portrait-angry 1프레임, adventurer-01-portrait-dissatisfied 1프레임, adventurer-01-portrait-sad 1프레임, adventurer-01-portrait-shy 1프레임, adventurer-01-portrait-serious 1프레임, adventurer-01-portrait-thoughtful 1프레임, adventurer-01-portrait-tired 1프레임, adventurer-01-portrait-bewildered 1프레임, adventurer-01-portrait-confident 1프레임, adventurer-01-portrait-moved 1프레임."
+      },
       {
         "at": "2026-12-01T05:12:20.430641+00:00",
         "title": "카일·에단·비서 후보 초상화 및 드워프 생활·계절 에셋",
@@ -74432,6 +75023,14 @@
             "missing": [],
             "pending": []
           },
+          "eat": {
+            "missing": [],
+            "pending": []
+          },
+          "drink": {
+            "missing": [],
+            "pending": []
+          },
           "read": {
             "missing": [],
             "pending": []
@@ -74449,7 +75048,7 @@
             "pending": []
           }
         },
-        "actionsPending": 16
+        "actionsPending": 14
       },
       "adventurer-04": {
         "directions": {
@@ -74465,6 +75064,10 @@
             "missing": [
               "down"
             ],
+            "pending": []
+          },
+          "run": {
+            "missing": [],
             "pending": []
           }
         },
@@ -75492,9 +76095,144 @@
     "expansionScope": {
       "status": "partial",
       "totalAssets": null,
-      "registeredAssets": 68
+      "registeredAssets": 70
     },
     "statusHistory": [
+      {
+        "at": "2026-12-01T05:17:15.256071+00:00",
+        "title": "비서 후보 2 기쁨 · 대기 → 완료",
+        "detail": "편한 눈과 작은 미소, 고개 기울임이 기본 표정과 구분되고 포갠 손이 완전합니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
+      },
+      {
+        "at": "2026-12-01T05:17:15.256071+00:00",
+        "title": "비서 후보 2 놀람 · 대기 → 완료",
+        "detail": "동그랗게 커진 눈과 가슴 가까이 든 손바닥이 놀람을 읽히게 합니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
+      },
+      {
+        "at": "2026-12-01T05:17:15.256071+00:00",
+        "title": "비서 후보 2 당황 · 대기 → 완료",
+        "detail": "옆을 보는 눈과 머리 옆에 올라간 손이 걱정과 당황을 드러냅니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
+      },
+      {
+        "at": "2026-12-01T05:17:15.256071+00:00",
+        "title": "비서 후보 2 고민 · 대기 → 완료",
+        "detail": "턱에 대는 손과 옆으로 향하는 눈으로 고민을 표현합니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
+      },
+      {
+        "at": "2026-12-01T05:17:15.256071+00:00",
+        "title": "비서 후보 2 분노 · 대기 → 완료",
+        "detail": "흐트러지지 않는 직접 시선과 쥔 주먹으로 화남을 표현합니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
+      },
+      {
+        "at": "2026-12-01T05:17:15.256071+00:00",
+        "title": "비서 후보 2 웃음 · 대기 → 완료",
+        "detail": "감은 눈과 크게 웃는 입, 배를 짚고 든 손의 손가락이 분명합니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
+      },
+      {
+        "at": "2026-12-01T05:17:15.256071+00:00",
+        "title": "비서 후보 2 슬픔 · 대기 → 완료",
+        "detail": "어깨를 모으고 시선을 내립니다. 끝을 안으로 올린 손목과 손이 하단과 닿지 않습니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
+      },
+      {
+        "at": "2026-12-01T05:17:15.256071+00:00",
+        "title": "비서 후보 2 윙크 · 대기 → 완료",
+        "detail": "한쪽 눈을 감고 앞으로 내민 손을 완전히 그렸습니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
+      },
+      {
+        "at": "2026-12-01T05:17:15.256071+00:00",
+        "title": "모험가 3 식사 · 대기 → 완료",
+        "detail": "지지 발과 앉은 골반을 유지하며 좁게 집은 손을 올리고 턱을 앞으로 낮춰 먹고 내립니다. 빈 손이어도 식사의 움직임이 읽힙니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T05:17:15.256071+00:00",
+        "title": "모험가 3 음주 · 대기 → 완료",
+        "detail": "착석과 지지 발을 유지한 채 굽힌 손과 팔꿈치가 올라오고 턱이 위뒤로 기울어 마시기임이 읽힙니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T05:17:15.256071+00:00",
+        "title": "비서 후보 2 · 불만 · 대기 → 완료",
+        "detail": "접은 팔과 돌아간 눈, 두 어깨의 잠금쇠를 살렸습니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
+      },
+      {
+        "at": "2026-12-01T05:17:15.256071+00:00",
+        "title": "비서 후보 2 · 부끄러움 · 대기 → 완료",
+        "detail": "얼굴을 비키고 붉어진 표정, 온전한 두 손의 손끝이 맞닿습니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
+      },
+      {
+        "at": "2026-12-01T05:17:15.256071+00:00",
+        "title": "비서 후보 2 · 진지함 · 대기 → 완료",
+        "detail": "정면을 향한 눈과 아래로 편 손바닥이 진지한 느낌과 고유 복장을 유지합니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
+      },
+      {
+        "at": "2026-12-01T05:17:15.256071+00:00",
+        "title": "비서 후보 2 · 피곤함 · 대기 → 완료",
+        "detail": "눈꺼풀과 어깨가 내려가고 손바닥이 고개를 지지해 피곤함이 읽힙니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
+      },
+      {
+        "at": "2026-12-01T05:17:15.256071+00:00",
+        "title": "비서 후보 2 · 어이없음 · 대기 → 완료",
+        "detail": "엇갈린 눈썹과 몸 앞 낮은 두 손바닥이 놀람과 구분되는 당황스러운 시선을 만듭니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
+      },
+      {
+        "at": "2026-12-01T05:17:15.256071+00:00",
+        "title": "비서 후보 2 · 자신감 · 대기 → 완료",
+        "detail": "곧게 선 어깨와 허리에 댄 손이 자신감 있는 자세를 만듭니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
+      },
+      {
+        "at": "2026-12-01T05:17:15.256071+00:00",
+        "title": "비서 후보 2 · 감동 · 대기 → 완료",
+        "detail": "부드러운 눈과 가슴에 얹은 손으로 감동을 표현하며 아래 손가락도 완전히 그렸습니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
+      },
+      {
+        "at": "2026-12-01T05:17:15.256071+00:00",
+        "title": "확장 · 벌목한 참나무 통나무 · 대기 → 완료",
+        "detail": "원형 단면의 나이테와 어두운 껍질이 그루터기와 같은 참나무로 읽히며 배경이 투명합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T05:17:15.256071+00:00",
+        "title": "확장 · 여름 배나무 열매 상태 · 대기 → 완료",
+        "detail": "직립 수관과 황록색 열매가 기존 가을 사과나무에서 구분됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T05:17:15.256071+00:00",
+        "title": "확장 · 과수원에 떨어진 배 · 대기 → 완료",
+        "detail": "24px와 확대본에서 두 열매의 좁은 목과 둥근 아랫부분이 읽힙니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T05:17:15.256071+00:00",
+        "title": "확장 · 참나무 잎 낙하 · 대기 → 완료",
+        "detail": "한 잎이 진행하면서 넓은 면에서 얇은 모서리와 뒷면으로 돌아가고 아래에서 끝이 닿은 뒤 펼쳐져 멈춥니다. 실제 게임 메타데이터는 1회 동작입니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T05:17:15.256071+00:00",
+        "title": "확장 · 봄 참나무 어린나무 · 대기 → 완료",
+        "detail": "뿌리와 갈래가 32px에서 읽히며 성목과 다른 어린 형태를 유지합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T05:17:15.256071+00:00",
+        "title": "확장 · 과수원 서리 낙엽 더미 · 대기 → 완료",
+        "detail": "서리로 읽히도록 붉은 낙엽 윗부분 몇 군데에 밝고 차가운 가장자리를 그려 32px·18px에서 재검수했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T05:17:15.256071+00:00",
+        "title": "확장 · 겨울 참나무 성목 · 대기 → 완료",
+        "detail": "여름과 같은 참나무 실루엣과 뿌리 위치를 쓰며 잎이 사라지고 가지 윗면에 서리가 남습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T05:17:15.256071+00:00",
+        "title": "확장 · 허브 건조대 · 대기 → 완료",
+        "detail": "묶어 말리는 허브와 가로대·지지 기둥이 48px에서 구분됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T05:17:15.256071+00:00",
+        "title": "모험가 4 우측 달리기 · 대기 → 완료",
+        "detail": "먼쪽과 가까운 부츠가 하중을 교대하고 대응하는 반대 팔이 움직입니다. 세 번째와 여섯 번째에 두 발이 떠 걷기와 구분되며 귀와 꼬리 디자인이 유지됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T05:17:15.256071+00:00",
+        "title": "모험가 4 후면 달리기 · 대기 → 완료",
+        "detail": "왼발과 오른발이 차례로 지면을 밀고 두 발이 드는 순간이 두 차례 나타납니다. 등 뒤의 밝은 꼬리, 귀, 어깨 장식이 계속 붙어 있습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
       {
         "at": "2026-12-01T05:13:55.210136+00:00",
         "title": "모험가 3 착석 유지 · 대기 → 완료",
@@ -75509,150 +76247,15 @@
         "at": "2026-12-01T05:13:55.210136+00:00",
         "title": "모험가 3 독서 · 대기 → 완료",
         "detail": "소품을 빼도 낮은 받침 손과 페이지를 잡는 윗손의 위치, 아래로 향하는 시선이 구분됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T05:10:32.135198+00:00",
-        "title": "모험가 3 앉기 · 대기 → 완료",
-        "detail": "발이 바닥에 남은 상태에서 골반이 뒤로 내려가고 무릎이 굽으며 허벅지와 정강이로 앉기가 읽힙니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T05:10:32.135198+00:00",
-        "title": "모험가 3 대화 · 대기 → 완료",
-        "detail": "한 손을 펼쳐 내밀면서 턱이 움직이고 반대 팔과 두 발은 제자리를 유지해 대화 제스처가 읽힙니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T05:10:32.135198+00:00",
-        "title": "모험가 3 운반 · 대기 → 완료",
-        "detail": "두 팔이 짐을 감싸는 형태를 유지하며 선행 발 접지 후 뒤 발이 밀고 돌아와 짧은 운반 동작으로 읽힙니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T05:10:32.135198+00:00",
-        "title": "모험가 3 물건 전달 · 대기 → 완료",
-        "detail": "두 손을 모아 몸 가까이 준비한 뒤 고정된 발 위에서 손목과 손바닥을 앞으로 펴서 넘기는 동작으로 읽힙니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T05:10:32.135198+00:00",
-        "title": "모험가 4 좌측 걷기 · 대기 → 완료",
-        "detail": "접지하는 발과 반대 팔이 앞서고 들린 발이 지지 발을 지납니다. 귀와 꼬리가 기존 토끼 수인 정체성을 유지합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T05:10:32.135198+00:00",
-        "title": "모험가 4 후면 걷기 · 대기 → 완료",
-        "detail": "뒷모습에서 왼발에서 오른발로 지지가 바뀌고 반대 발이 들리며 등 뒤 꼬리와 두 귀가 안정적입니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T05:10:32.135198+00:00",
-        "title": "모험가 4 우측 걷기 · 대기 → 완료",
-        "detail": "반대 방향에서도 팔과 다리의 교차 및 지지 발 전환을 구분할 수 있고 토끼 귀와 꼬리가 일정합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T05:05:36.120265+00:00",
-        "title": "비서 후보 2 기본 · 대기 → 완료",
-        "detail": "비서 후보 2의 어두운 곱슬머리와 벽돌색 의상을 가정했습니다. 어깨 잠금쇠, 포갠 손과 원단의 주름을 구분했습니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
-      },
-      {
-        "at": "2026-12-01T04:43:32.663123+00:00",
-        "title": "모험가 3 정면 걷기 · 대기 → 완료",
-        "detail": "앞뒤 두 박자의 지지 부츠가 번갈아 나타나며 반대팔과 파우치가 작게 반응합니다. 낮고 넓은 체형을 유지합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T04:43:32.663123+00:00",
-        "title": "모험가 3 좌측 걷기 · 대기 → 완료",
-        "detail": "세 번째 장을 재작화해 먼 쪽 부츠가 지지발을 지나고 다음 접지까지 자연스럽게 이어집니다. 머리 높이·수염·허리 주머니와 GIF 두 주기를 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T04:43:32.663123+00:00",
-        "title": "모험가 3 후면 걷기 · 대기 → 완료",
-        "detail": "뒷모습 두 부츠의 바닥 지지가 한 박자씩 교대합니다. 허리 주머니와 오른 어깨 끈이 확대·18px에서 유지됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T04:43:32.663123+00:00",
-        "title": "모험가 3 우측 걷기 · 대기 → 완료",
-        "detail": "세 번째 장에서 가까운 발이 하중을 받고 먼 쪽 어두운 부츠는 골반 아래로 지나갑니다. 18px의 발끝 한 픽셀은 원본의 접지와 구분해 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T04:39:26.528521+00:00",
-        "title": "의뢰 게시판 열람 · 대기 → 완료",
-        "detail": "고개가 높게 향하고 손가락이 눈 근처에서 글줄을 따라가다 내려옵니다. 바닥 지지와 헤어·귀를 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T04:39:26.528521+00:00",
-        "title": "서재 독서 · 대기 → 완료",
-        "detail": "고개를 내린 채 허리의 열린 손을 유지하고 위 손의 손가락이 페이지 방향으로 움직입니다. 게시판 행위와 구분됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T04:39:26.528521+00:00",
-        "title": "모험가 2 물건 전달 · 대기 → 완료",
-        "detail": "물건을 받치는 두 손이 몸 가까이 있다가 무릎을 굽혀 펴고 양손을 엽니다. 제자리 회수 동작과 머리 높이를 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T04:39:26.528521+00:00",
-        "title": "모험가 4 정면 대기 · 대기 → 완료",
-        "detail": "18px에서 양 귀 사이 한 픽셀의 투명 간격이 유지됩니다. 부츠를 고정하고 호흡과 눈꺼풀이 돌아옵니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T04:39:26.528521+00:00",
-        "title": "모험가 4 좌측 대기 · 대기 → 완료",
-        "detail": "왼쪽으로 귀가 겹치는 원근을 유지하고 몸에 붙은 꼬리와 고정 부츠가 호흡에서 움직이지 않습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T04:39:26.528521+00:00",
-        "title": "모험가 4 후면 대기 · 대기 → 완료",
-        "detail": "후면에서 사선 끈과 몸에 붙은 꼬리, 두 귀 사이 간격을 유지합니다. 부츠가 고정되고 어깨와 옷깃의 호흡이 반복됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T04:39:26.528521+00:00",
-        "title": "모험가 4 우측 대기 · 대기 → 완료",
-        "detail": "가까운 귀는 밝고 넓으며 먼 귀는 어둡게 가려집니다. 꼬리·발이 고정되고 눈과 옷깃이 미세하게 움직입니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T04:39:26.528521+00:00",
-        "title": "모험가 1 · 진지함 · 대기 → 완료",
-        "detail": "시선을 바로 두고 낮게 평평한 손바닥으로 집중된 표정을 표현합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T04:39:26.528521+00:00",
-        "title": "모험가 1 · 고민 · 대기 → 완료",
-        "detail": "턱에 손을 대고 반대 팔이 팔꿈치를 받치며 고개와 시선이 생각을 따라갑니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T04:39:26.528521+00:00",
-        "title": "모험가 1 · 피곤함 · 대기 → 완료",
-        "detail": "관자놀이에 머리를 기대고 눈을 조금 감으며 반대 손과 어깨를 낮춥니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T04:39:26.528521+00:00",
-        "title": "모험가 1 · 어이없음 · 대기 → 완료",
-        "detail": "고개를 기울이고 양손을 낮게 열어 의아함을 표현합니다. 가슴 쪽 손을 올리는 놀람과 구분됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T04:39:26.528521+00:00",
-        "title": "모험가 1 · 자신감 · 대기 → 완료",
-        "detail": "가슴을 펴고 한 손을 허리에 놓으며 입매와 시선을 안정시킵니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T04:39:26.528521+00:00",
-        "title": "모험가 1 · 감동 · 대기 → 완료",
-        "detail": "시선을 낮추고 손을 가슴에 대고 반대 손으로 받칩니다. 손목을 낮게 포개는 슬픔과 구분됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T04:39:26.528521+00:00",
-        "title": "모험가 1 · 길목 초소 배경 · 대기 → 완료",
-        "detail": "희미한 안개와 돌 아치, 화면 가장자리의 밧줄과 상자로 길 위의 작은 초소를 표현합니다. 초상화 머리와 어깨 대비가 확보됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T04:39:26.528521+00:00",
-        "title": "비서 후보 1 · 길드 면담실 배경 · 대기 → 완료",
-        "detail": "낮은 책상과 옷장, 한쪽의 등불을 배치해 후보 면담실을 표현합니다. 머리와 숄, 겹친 손이 잘 읽힙니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
       }
     ],
     "schedulerRun": {
-      "at": "2026-12-01T05:13:01.041103+00:00",
+      "at": "2026-12-01T05:16:20.940553+00:00",
       "status": "produced",
-      "detail": "이번 실행 신규 11개·47프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 24개·24프레임. 누적 914/2355개·2160/6452프레임. 카일 5종·에단 2종·비서 후보 1 초상화 2종 하단을 교체했습니다. 드워프 좌정·일어서기·읽기와 계절·농장 에셋을 추가했고 서리 낙엽은 표시 크기에서 읽히도록 수정 후 재검수했습니다. 신규 secretary-02-portrait-01 1프레임, adventurer-03-common-435 4프레임, adventurer-03-common-436 4프레임, adventurer-03-common-437 4프레임, adventurer-03-common-440 4프레임, adventurer-03-common-443 4프레임, adventurer-03-common-444 4프레임, adventurer-03-common-445 4프레임, adventurer-04-walk-left 6프레임, adventurer-04-walk-up 6프레임, adventurer-04-walk-right 6프레임. 교체 kyle-portrait-01 1프레임, kyle-portrait-02 1프레임, kyle-portrait-05 1프레임, secretary-01-portrait-08 1프레임, adventurer-01-portrait 1프레임, kyle-portrait-serious 1프레임, kyle-portrait-adjust-glasses 1프레임, ethan-portrait-neutral 1프레임, ethan-portrait-confident 1프레임, secretary-01-portrait-confident 1프레임, adventurer-01-portrait-gentle-smile 1프레임, adventurer-01-portrait-broad-laugh 1프레임, adventurer-01-portrait-surprise 1프레임, adventurer-01-portrait-flustered 1프레임, adventurer-01-portrait-angry 1프레임, adventurer-01-portrait-dissatisfied 1프레임, adventurer-01-portrait-sad 1프레임, adventurer-01-portrait-shy 1프레임, adventurer-01-portrait-serious 1프레임, adventurer-01-portrait-thoughtful 1프레임, adventurer-01-portrait-tired 1프레임, adventurer-01-portrait-bewildered 1프레임, adventurer-01-portrait-confident 1프레임, adventurer-01-portrait-moved 1프레임.",
-      "verifiedAssets": 914,
-      "verifiedFrames": 2160
+      "detail": "이번 실행 신규 38개·99프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 24개·24프레임. 누적 941/2365개·2212/6477프레임. 비서 후보 2 기본과 감정 15종을 기존 ID에 연결했습니다. 토끼 수인 뒤와 오른쪽 달리기, 드워프 식사·음주, 재검수한 낙엽 등 확장 환경 8개를 게시합니다. 신규 secretary-02-portrait-01 1프레임, secretary-02-portrait-02 1프레임, secretary-02-portrait-03 1프레임, secretary-02-portrait-04 1프레임, secretary-02-portrait-05 1프레임, secretary-02-portrait-06 1프레임, secretary-02-portrait-07 1프레임, secretary-02-portrait-08 1프레임, secretary-02-portrait-09 1프레임, adventurer-03-common-435 4프레임, adventurer-03-common-436 4프레임, adventurer-03-common-437 4프레임, adventurer-03-common-438 6프레임, adventurer-03-common-439 6프레임, adventurer-03-common-440 4프레임, adventurer-03-common-443 4프레임, adventurer-03-common-444 4프레임, adventurer-03-common-445 4프레임, adventurer-04-walk-left 6프레임, adventurer-04-walk-up 6프레임, adventurer-04-walk-right 6프레임, secretary-02-portrait-dissatisfied 1프레임, secretary-02-portrait-shy 1프레임, secretary-02-portrait-serious 1프레임, secretary-02-portrait-tired 1프레임, secretary-02-portrait-bewildered 1프레임, secretary-02-portrait-confident 1프레임, secretary-02-portrait-moved 1프레임, exp-village-oak-felled-log 1프레임, exp-village-orchard-summer-pear 1프레임, exp-village-orchard-fallen-pears 1프레임, exp-weather-oak-leaf-fall 6프레임, exp-village-oak-sapling 1프레임, exp-village-orchard-frost-leaf-litter 1프레임, exp-village-oak-winter 1프레임, exp-farm-herb-drying-rack 1프레임, adventurer-04-run-right 6프레임, adventurer-04-run-up 6프레임. 교체 kyle-portrait-01 1프레임, kyle-portrait-02 1프레임, kyle-portrait-05 1프레임, secretary-01-portrait-08 1프레임, adventurer-01-portrait 1프레임, kyle-portrait-serious 1프레임, kyle-portrait-adjust-glasses 1프레임, ethan-portrait-neutral 1프레임, ethan-portrait-confident 1프레임, secretary-01-portrait-confident 1프레임, adventurer-01-portrait-gentle-smile 1프레임, adventurer-01-portrait-broad-laugh 1프레임, adventurer-01-portrait-surprise 1프레임, adventurer-01-portrait-flustered 1프레임, adventurer-01-portrait-angry 1프레임, adventurer-01-portrait-dissatisfied 1프레임, adventurer-01-portrait-sad 1프레임, adventurer-01-portrait-shy 1프레임, adventurer-01-portrait-serious 1프레임, adventurer-01-portrait-thoughtful 1프레임, adventurer-01-portrait-tired 1프레임, adventurer-01-portrait-bewildered 1프레임, adventurer-01-portrait-confident 1프레임, adventurer-01-portrait-moved 1프레임.",
+      "verifiedAssets": 941,
+      "verifiedFrames": 2212
     }
   },
-  "generatedAt": "2026-12-01T05:13:55.210136+00:00"
+  "generatedAt": "2026-12-01T05:17:15.256071+00:00"
 }

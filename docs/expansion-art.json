@@ -111,6 +111,10 @@
           "role": "herbalist",
           "notes": "기존 모험가 4는 토끼 수인 순회 약초사로 가정합니다. 서로 구분되는 긴 귀와 작은 밝은 꼬리, 갈회색 머리와 털, 자주색 앞치마와 밝은 아마 깃, 허리 끈과 약초 장식을 유지합니다. 실제 게임 ID와 종족·역할 매핑은 미검증입니다."
         }
+      ],
+      "registered": [
+        "adventurer-04-run-right",
+        "adventurer-04-run-up"
       ]
     },
     {
@@ -1077,6 +1081,42 @@
       ],
       "interaction": false,
       "designAssumption": "농장에서 수확한 약초를 묶어 거꾸로 말리는 소형 거치대. 길드 치료대와는 별개의 식물 가공 소품이다."
+    },
+    {
+      "id": "adventurer-04-run-right",
+      "category": "모험가 10직업",
+      "title": "모험가 4 우측 달리기",
+      "frames": 6,
+      "kind": "animation",
+      "interaction": false,
+      "character": "adventurer-04",
+      "direction": "right",
+      "action": "run",
+      "size": [
+        96,
+        96
+      ],
+      "species": "rabbit-person",
+      "role": "herbalist",
+      "designAssumption": "토끼 수인 약초사의 짧은 질주. 현재 정지·걷기 외형과 발 기준점을 사용합니다."
+    },
+    {
+      "id": "adventurer-04-run-up",
+      "category": "모험가 10직업",
+      "title": "모험가 4 후면 달리기",
+      "frames": 6,
+      "kind": "animation",
+      "interaction": false,
+      "character": "adventurer-04",
+      "direction": "up",
+      "action": "run",
+      "size": [
+        96,
+        96
+      ],
+      "species": "rabbit-person",
+      "role": "herbalist",
+      "designAssumption": "토끼 수인 약초사의 짧은 질주. 현재 정지·걷기 외형과 발 기준점을 사용합니다."
     }
   ],
   "integrationPreflight": {

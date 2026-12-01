@@ -3239,7 +3239,8 @@
       512
     ],
     "character": "secretary-02",
-    "expression": "neutral"
+    "expression": "neutral",
+    "designAssumption": "기존 익명 인간 성인 후보 ID에 따뜻한 갈색 피부, 짧은 곱슬, 적벽돌색 겉 조끼와 회색 리넨을 입은 서류·물류 담당 후보로 설정. 기존 이름 있는 직원과 연결하지 않음."
   },
   {
     "id": "secretary-02-portrait-02",
@@ -6710,7 +6711,9 @@
       96
     ],
     "species": "dwarf",
-    "role": "craft-courier"
+    "role": "craft-courier",
+    "action": "eat",
+    "direction": "left"
   },
   {
     "id": "adventurer-03-common-439",
@@ -6725,7 +6728,9 @@
       96
     ],
     "species": "dwarf",
-    "role": "craft-courier"
+    "role": "craft-courier",
+    "action": "drink",
+    "direction": "left"
   },
   {
     "id": "adventurer-03-common-440",
@@ -33385,5 +33390,156 @@
     ],
     "interaction": false,
     "character": "secretary-01"
+  },
+  {
+    "frames": 1,
+    "kind": "sprite",
+    "interaction": false,
+    "id": "exp-village-oak-felled-log",
+    "category": "마을 및 환경",
+    "title": "확장 · 벌목한 참나무 통나무",
+    "size": [
+      48,
+      48
+    ],
+    "designAssumption": "참나무 그루터기와 한 쌍인 옆으로 쓰러진 통나무. 벌목 직후의 색을 따오고 원형 단면과 나무껍질을 그렸다.",
+    "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증"
+  },
+  {
+    "frames": 1,
+    "kind": "sprite",
+    "interaction": false,
+    "id": "exp-village-orchard-summer-pear",
+    "category": "마을 및 환경",
+    "title": "확장 · 여름 배나무 열매 상태",
+    "size": [
+      48,
+      48
+    ],
+    "designAssumption": "낮고 둥근 가을 사과나무와 구분되는 직립형 여름 배나무. 가지 사이에 황록색 열매를 둔다.",
+    "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증"
+  },
+  {
+    "frames": 1,
+    "kind": "sprite",
+    "interaction": false,
+    "id": "exp-village-orchard-fallen-pears",
+    "category": "마을 및 환경",
+    "title": "확장 · 과수원에 떨어진 배",
+    "size": [
+      24,
+      24
+    ],
+    "designAssumption": "배나무 주변에 놓을 수 있는 낙과 두 개. 사과와 달리 좁은 목과 넓은 아랫부분을 유지한다.",
+    "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증"
+  },
+  {
+    "frames": 6,
+    "kind": "animation",
+    "interaction": false,
+    "id": "exp-weather-oak-leaf-fall",
+    "category": "소품 및 이펙트",
+    "title": "확장 · 참나무 잎 낙하",
+    "size": [
+      24,
+      24
+    ],
+    "designAssumption": "가을 참나무 한 잎이 공중에서 비틀리고 떨어진 뒤 한 번 지면에 붙는 레이어. 비·떨리는 생가지와 기능을 구분해 별도로 그렸다.",
+    "action": "oak-leaf-fall",
+    "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증"
+  },
+  {
+    "frames": 1,
+    "kind": "sprite",
+    "interaction": false,
+    "id": "exp-village-oak-sapling",
+    "category": "마을 및 환경",
+    "title": "확장 · 봄 참나무 어린나무",
+    "size": [
+      32,
+      32
+    ],
+    "designAssumption": "기존 참나무 성목의 어린 성장 상태. 작은 갈색 갈래 줄기, 뿌리와 녹황색 새잎을 지닌다. 조경용 성장 단계의 표시는 임시 가정이다.",
+    "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증"
+  },
+  {
+    "frames": 1,
+    "kind": "sprite",
+    "interaction": false,
+    "id": "exp-village-orchard-frost-leaf-litter",
+    "category": "마을 및 환경",
+    "title": "확장 · 과수원 서리 낙엽 더미",
+    "size": [
+      32,
+      32
+    ],
+    "designAssumption": "겨울 초의 정원 지면용으로 그린 바싹 떨어진 참나무 낙엽. 얇은 서리는 잎에 붙이고 지면은 투명 처리했다.",
+    "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증"
+  },
+  {
+    "frames": 1,
+    "kind": "sprite",
+    "interaction": false,
+    "id": "exp-village-oak-winter",
+    "category": "마을 및 환경",
+    "title": "확장 · 겨울 참나무 성목",
+    "size": [
+      64,
+      64
+    ],
+    "designAssumption": "기존 마을 참나무 성목과 같은 64×64 캔버스와 뿌리 기준점을 쓰는 겨울 외형. 가지가 드러나고 가지 위 눈 서리만 남긴다.",
+    "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증"
+  },
+  {
+    "frames": 1,
+    "kind": "sprite",
+    "interaction": false,
+    "id": "exp-farm-herb-drying-rack",
+    "category": "농장 및 목장",
+    "title": "확장 · 허브 건조대",
+    "size": [
+      48,
+      48
+    ],
+    "designAssumption": "농장에서 수확한 약초를 묶어 거꾸로 말리는 소형 거치대. 길드 치료대와는 별개의 식물 가공 소품이다.",
+    "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증"
+  },
+  {
+    "frames": 6,
+    "kind": "animation",
+    "interaction": false,
+    "id": "adventurer-04-run-right",
+    "category": "모험가 10직업",
+    "title": "모험가 4 우측 달리기",
+    "character": "adventurer-04",
+    "direction": "right",
+    "action": "run",
+    "size": [
+      96,
+      96
+    ],
+    "species": "rabbit-person",
+    "role": "herbalist",
+    "designAssumption": "토끼 수인 약초사의 짧은 질주. 현재 정지·걷기 외형과 발 기준점을 사용합니다.",
+    "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증"
+  },
+  {
+    "frames": 6,
+    "kind": "animation",
+    "interaction": false,
+    "id": "adventurer-04-run-up",
+    "category": "모험가 10직업",
+    "title": "모험가 4 후면 달리기",
+    "character": "adventurer-04",
+    "direction": "up",
+    "action": "run",
+    "size": [
+      96,
+      96
+    ],
+    "species": "rabbit-person",
+    "role": "herbalist",
+    "designAssumption": "토끼 수인 약초사의 짧은 질주. 현재 정지·걷기 외형과 발 기준점을 사용합니다.",
+    "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증"
   }
 ]

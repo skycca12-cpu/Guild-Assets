@@ -1,0 +1,42 @@
+{
+  "pngs": [
+    "exp-weather-oak-leaf-fall-01.png",
+    "exp-weather-oak-leaf-fall-02.png",
+    "exp-weather-oak-leaf-fall-03.png",
+    "exp-weather-oak-leaf-fall-04.png",
+    "exp-weather-oak-leaf-fall-05.png",
+    "exp-weather-oak-leaf-fall-06.png"
+  ],
+  "durationsMs": [
+    90,
+    100,
+    90,
+    110,
+    110,
+    280
+  ],
+  "sheet": "exp-weather-oak-leaf-fall-sheet.png",
+  "gif": "exp-weather-oak-leaf-fall-loop.gif",
+  "gifLayout": "elena-review",
+  "loop": false,
+  "notes": "가을 참나무 한 잎이 공중에서 비틀리고 떨어진 뒤 한 번 지면에 붙는 레이어. 비·떨리는 생가지와 기능을 구분해 별도로 그렸다.",
+  "poses": [
+    "broad-release",
+    "diagonal-roll",
+    "edge-on",
+    "open-underside",
+    "tip-contact",
+    "rest"
+  ],
+  "placementPreview": {
+    "anchor": {
+      "x": 12,
+      "y": 20
+    },
+    "visualReferences": [
+      "exp-village-oak",
+      "exp-village-oak-breeze"
+    ],
+    "integration": "잎이 닿는 표시 위치와 한 번 재생 가정. 낙엽 배치 빈도와 날씨 트리거는 게임 미검증."
+  }
+}

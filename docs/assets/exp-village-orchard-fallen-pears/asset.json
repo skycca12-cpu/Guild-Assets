@@ -1,0 +1,18 @@
+{
+  "pngs": [
+    "exp-village-orchard-fallen-pears.png"
+  ],
+  "notes": "배나무 주변에 놓을 수 있는 낙과 두 개. 사과와 달리 좁은 목과 넓은 아랫부분을 유지한다.",
+  "previewScale": 1,
+  "placementPreview": {
+    "anchor": {
+      "x": 12,
+      "y": 21
+    },
+    "state": "windfall",
+    "visualReferences": [
+      "exp-village-orchard-summer-pear"
+    ],
+    "integration": "스프라이트 미리보기 기준점. 실제 시즌 전환, 게임 충돌, 타일 배치, 수확량과 상호작용은 미검증."
+  }
+}

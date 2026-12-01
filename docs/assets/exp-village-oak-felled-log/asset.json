@@ -1,0 +1,19 @@
+{
+  "pngs": [
+    "exp-village-oak-felled-log.png"
+  ],
+  "notes": "참나무 그루터기와 한 쌍인 옆으로 쓰러진 통나무. 벌목 직후의 색을 따오고 원형 단면과 나무껍질을 그렸다.",
+  "previewScale": 1,
+  "placementPreview": {
+    "anchor": {
+      "x": 24,
+      "y": 42
+    },
+    "state": "felled-log",
+    "visualReferences": [
+      "exp-village-oak",
+      "exp-village-oak-stump"
+    ],
+    "integration": "스프라이트 미리보기 기준점. 실제 시즌 전환, 게임 충돌, 타일 배치, 수확량과 상호작용은 미검증."
+  }
+}

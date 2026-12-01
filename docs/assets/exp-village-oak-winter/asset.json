@@ -1,0 +1,18 @@
+{
+  "pngs": [
+    "exp-village-oak-winter.png"
+  ],
+  "notes": "기존 마을 참나무 성목과 같은 64×64 캔버스와 뿌리 기준점을 쓰는 겨울 외형. 가지가 드러나고 가지 위 눈 서리만 남긴다.",
+  "previewScale": 1,
+  "placementPreview": {
+    "anchor": {
+      "x": 32,
+      "y": 62
+    },
+    "state": "winter",
+    "visualReferences": [
+      "exp-village-oak"
+    ],
+    "integration": "스프라이트 미리보기 기준점. 실제 시즌 전환, 게임 충돌, 타일 배치, 수확량과 상호작용은 미검증."
+  }
+}
