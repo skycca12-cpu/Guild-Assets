@@ -1,0 +1,19 @@
+{
+  "pngs": [
+    "exp-farm-carrot-winter-field.png"
+  ],
+  "notes": "기존 성장기 당근 타일의 겨울 외형. 낮게 뭉친 가는 잎과 흙에 닿은 옅은 구릿빛 뿌리 윗부분, 찬 서리 가장자리가 보인다.",
+  "previewScale": 1,
+  "placementPreview": {
+    "anchor": {
+      "x": 16,
+      "y": 30
+    },
+    "state": "winter-covered",
+    "visualReferences": [
+      "crop-carrot-growing",
+      "exp-village-orchard-frost-leaf-litter"
+    ],
+    "integration": "그림의 미리보기 위치. 실제 시즌 전환, 작업 기간, 수확량, 타일·상호작용 연동은 미검증입니다."
+  }
+}

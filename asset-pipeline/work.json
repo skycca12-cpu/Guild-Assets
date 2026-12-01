@@ -1,10 +1,15 @@
 {
   "next": [
-    "토끼 수인 식사·음주·수면·기상, 운반·전달·붕괴·회복 검수",
-    "토끼 수인 추가 표정과 비서 후보 3 표정 및 지도 작업실 배경 준비",
-    "계절 작물과 건조·육묘 소품 파일 및 독립 시각 검수"
+    "비서 후보 3 공통 표정 및 윙크 전체의 합성·독립 검수",
+    "토끼 수인 추가 표정 실물·카드 검수",
+    "토끼 수인 의뢰 게시판 열람 및 약초사 역할 동작을 이후 기존 카탈로그 ID에서 진행"
   ],
   "history": [
+    {
+      "at": "2026-12-01T06:03:44.142554+00:00",
+      "title": "토끼 수인 공통 생활 동작 13종 및 계절·재배 에셋",
+      "detail": "이번 실행 신규 29개·76프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 1개·1프레임. 누적 988/2379개·2337/6501프레임. 토끼 수인의 남은 8개 공통 생활 동작을 가구 없이 96px·18px와 실제 미리보기 GIF 두 주기에서 확인했습니다. 식사와 수면은 별도의 가구 합성에서도 지지점을 확인했습니다. 사과나무·겨울 작물·허브·육묘 8개는 기준 스프라이트와 직접 대조했습니다. 비서 후보 3 기본 초상화와 경로 기록실 배경을 기존 인물 ID에 붙였습니다. 실제 게임 배치와 트리거는 미검증입니다. 신규 secretary-03-portrait-01 1프레임, adventurer-04-common-471 4프레임, adventurer-04-common-472 4프레임, adventurer-04-common-473 4프레임, adventurer-04-common-474 6프레임, adventurer-04-common-475 6프레임, adventurer-04-common-476 4프레임, adventurer-04-common-477 4프레임, adventurer-04-common-478 4프레임, adventurer-04-common-479 4프레임, adventurer-04-common-480 4프레임, adventurer-04-common-481 4프레임, adventurer-04-common-482 6프레임, adventurer-04-common-483 6프레임, adventurer-03-portrait-dissatisfied 1프레임, adventurer-03-portrait-shy 1프레임, adventurer-03-portrait-tired 1프레임, adventurer-03-portrait-bewildered 1프레임, adventurer-03-portrait-moved 1프레임, adventurer-04-dialogue-background 1프레임, exp-farm-carrot-winter-field 1프레임, exp-village-orchard-apple-summer-unripe 1프레임, exp-greenhouse-seedling-tray 1프레임, exp-village-orchard-apple-blossom 1프레임, exp-farm-herb-bundle-dried 1프레임, exp-village-orchard-apple-autumn-picked 1프레임, exp-farm-herb-bundle-fresh 1프레임, exp-farm-wheat-winter-field 1프레임, secretary-03-dialogue-background 1프레임. 교체 adventurer-04-portrait 1프레임."
+    },
     {
       "at": "2026-12-01T05:58:58.220133+00:00",
       "title": "드워프 공통 표정 완성 및 토끼 모험가 생활 동작",

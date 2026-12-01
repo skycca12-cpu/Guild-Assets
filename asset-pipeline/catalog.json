@@ -3366,7 +3366,8 @@
       512
     ],
     "character": "secretary-03",
-    "expression": "neutral"
+    "expression": "neutral",
+    "designAssumption": "기존 비서 후보 3은 인간 성인 여성인 무명의 경로·지도 기록 담당으로 가정했습니다. 이름 있는 직원과 병합하지 않으며 실제 게임 ID는 미검증입니다."
   },
   {
     "id": "secretary-03-portrait-02",
@@ -7307,7 +7308,9 @@
       96
     ],
     "species": "rabbit-person",
-    "role": "herbalist"
+    "role": "herbalist",
+    "action": "eat",
+    "direction": "left"
   },
   {
     "id": "adventurer-04-common-475",
@@ -7322,7 +7325,9 @@
       96
     ],
     "species": "rabbit-person",
-    "role": "herbalist"
+    "role": "herbalist",
+    "action": "drink",
+    "direction": "left"
   },
   {
     "id": "adventurer-04-common-476",
@@ -7354,7 +7359,9 @@
       96
     ],
     "species": "rabbit-person",
-    "role": "herbalist"
+    "role": "herbalist",
+    "action": "sleep",
+    "direction": "left"
   },
   {
     "id": "adventurer-04-common-478",
@@ -7369,7 +7376,9 @@
       96
     ],
     "species": "rabbit-person",
-    "role": "herbalist"
+    "role": "herbalist",
+    "action": "wake",
+    "direction": "left"
   },
   {
     "id": "adventurer-04-common-479",
@@ -7401,7 +7410,9 @@
       96
     ],
     "species": "rabbit-person",
-    "role": "herbalist"
+    "role": "herbalist",
+    "action": "carry",
+    "direction": "left"
   },
   {
     "id": "adventurer-04-common-481",
@@ -7416,7 +7427,9 @@
       96
     ],
     "species": "rabbit-person",
-    "role": "herbalist"
+    "role": "herbalist",
+    "action": "deliver",
+    "direction": "left"
   },
   {
     "id": "adventurer-04-common-482",
@@ -7431,7 +7444,9 @@
       96
     ],
     "species": "rabbit-person",
-    "role": "herbalist"
+    "role": "herbalist",
+    "action": "collapse",
+    "direction": "left"
   },
   {
     "id": "adventurer-04-common-483",
@@ -7446,7 +7461,9 @@
       96
     ],
     "species": "rabbit-person",
-    "role": "herbalist"
+    "role": "herbalist",
+    "action": "recover",
+    "direction": "left"
   },
   {
     "id": "adventurer-05-static-down",
@@ -33636,5 +33653,130 @@
     ],
     "interaction": false,
     "character": "adventurer-04"
+  },
+  {
+    "frames": 1,
+    "kind": "sprite",
+    "interaction": false,
+    "id": "exp-farm-carrot-winter-field",
+    "category": "농장 및 목장",
+    "title": "확장 · 서리 내린 겨울 당근밭",
+    "size": [
+      32,
+      32
+    ],
+    "designAssumption": "기존 성장기 당근 타일의 겨울 외형. 낮게 뭉친 가는 잎과 흙에 닿은 옅은 구릿빛 뿌리 윗부분, 찬 서리 가장자리가 보인다.",
+    "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증"
+  },
+  {
+    "frames": 1,
+    "kind": "sprite",
+    "interaction": false,
+    "id": "exp-village-orchard-apple-summer-unripe",
+    "category": "마을 및 환경",
+    "title": "확장 · 여름 사과나무 풋열매",
+    "size": [
+      48,
+      48
+    ],
+    "designAssumption": "같은 사과나무에 여름철 풋열매가 든 상태. 짙은 초록색 수관과 옅은 녹황색 열매를 가지 끝에 맞춰 그렸다.",
+    "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증"
+  },
+  {
+    "frames": 1,
+    "kind": "sprite",
+    "interaction": false,
+    "id": "exp-greenhouse-seedling-tray",
+    "category": "농장 및 목장",
+    "title": "확장 · 온실 모종 트레이",
+    "size": [
+      40,
+      40
+    ],
+    "designAssumption": "기존 온실의 목재 색과 같은 색으로 만든 사각 모종 트레이. 분리된 흙 칸 네 곳에 어린 모종이 올라 있다.",
+    "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증"
+  },
+  {
+    "frames": 1,
+    "kind": "sprite",
+    "interaction": false,
+    "id": "exp-village-orchard-apple-blossom",
+    "category": "마을 및 환경",
+    "title": "확장 · 봄 사과나무 꽃",
+    "size": [
+      48,
+      48
+    ],
+    "designAssumption": "기존 사과나무의 붉은 Y자 줄기와 작은 둥근 수관을 유지한다. 봄에는 밝은 연녹색 잎 사이에 분홍빛 아이보리 꽃을 둔다.",
+    "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증"
+  },
+  {
+    "frames": 1,
+    "kind": "sprite",
+    "interaction": false,
+    "id": "exp-farm-herb-bundle-dried",
+    "category": "농장 및 목장",
+    "title": "확장 · 마른 허브 묶음",
+    "size": [
+      24,
+      24
+    ],
+    "designAssumption": "건조대에서 내려놓은 마른 허브. 오그라든 잎과 가느다란 갈색 줄기, 진한 보라색 꽃봉오리와 매끈한 마른 끈을 표현했다.",
+    "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증"
+  },
+  {
+    "frames": 1,
+    "kind": "sprite",
+    "interaction": false,
+    "id": "exp-village-orchard-apple-autumn-picked",
+    "category": "마을 및 환경",
+    "title": "확장 · 사과나무 수확 이후",
+    "size": [
+      48,
+      48
+    ],
+    "designAssumption": "같은 사과나무에서 가을 사과를 거둔 상태. 잎 사이에 드러나는 빈 자리와 연결된 잔가지를 그렸으며 줄기와 기준점은 동일하게 둔다.",
+    "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증"
+  },
+  {
+    "frames": 1,
+    "kind": "sprite",
+    "interaction": false,
+    "id": "exp-farm-herb-bundle-fresh",
+    "category": "농장 및 목장",
+    "title": "확장 · 생허브 묶음",
+    "size": [
+      24,
+      24
+    ],
+    "designAssumption": "건조대에 걸기 전 줄기를 묶은 생허브. 넓고 녹색이 살아 있는 잎과 연한 보라색 꽃봉오리가 보인다.",
+    "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증"
+  },
+  {
+    "frames": 1,
+    "kind": "sprite",
+    "interaction": false,
+    "id": "exp-farm-wheat-winter-field",
+    "category": "농장 및 목장",
+    "title": "확장 · 서리 내린 겨울 밀밭",
+    "size": [
+      32,
+      32
+    ],
+    "designAssumption": "기존 성장기 밀과 같은 타일의 겨울 상태. 잎이 짧아지고 아래로 굽으며 흙 가장자리에 옅은 회청색 서리가 붙는다.",
+    "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증"
+  },
+  {
+    "id": "secretary-03-dialogue-background",
+    "category": "초상화",
+    "title": "비서 후보 3 · 길드 경로 기록실 배경",
+    "frames": 1,
+    "kind": "portrait-background",
+    "size": [
+      512,
+      512
+    ],
+    "interaction": false,
+    "character": "secretary-03"
   }
 ]

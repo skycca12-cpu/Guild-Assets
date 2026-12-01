@@ -9628,16 +9628,27 @@
       ],
       "character": "secretary-03",
       "expression": "neutral",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "designAssumption": "기존 비서 후보 3은 인간 성인 여성인 무명의 경로·지도 기록 담당으로 가정했습니다. 이름 있는 직원과 병합하지 않으며 실제 게임 ID는 미검증입니다.",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "secretary-03-portrait-01.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796104962738911234,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "e32904c9be98558b2fa0f682f8d3cd17434c9c2750f13689ea768e8be58037f6",
+        "visualNotes": "짧은 검은 물결 머리의 한쪽 은빛 머리, 세 잠금쇠의 자주색 조끼, 남청 소매와 청회색 문서 주머니로 새 일반 비서 후보의 외형을 설정했습니다. 두 손과 주머니가 하단보다 위에 놓입니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다.",
+        "visualCheckedAt": "2026-12-01T06:02:42.738347+00:00"
+      },
+      "verifiedFrames": 1,
+      "portraitCrop": "waist-to-bottom-edge",
+      "notes": "512×512 투명 상반신 초상화. 의상이 카드 하단에 자연스럽게 이어집니다."
     },
     {
       "id": "secretary-03-portrait-02",
@@ -18921,16 +18932,45 @@
       ],
       "species": "rabbit-person",
       "role": "herbalist",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "action": "eat",
+      "direction": "left",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "adventurer-04_eat_01.png",
+          "adventurer-04_eat_02.png",
+          "adventurer-04_eat_03.png",
+          "adventurer-04_eat_04.png",
+          "adventurer-04_eat_05.png",
+          "adventurer-04_eat_06.png"
+        ],
+        "metadata": "adventurer-04_eat_animation.json",
+        "sheet": "adventurer-04_eat_sheet.png",
+        "gif": "adventurer-04_eat_loop.gif",
+        "preview": "adventurer-04_eat_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796104963644651894,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "cb3bd177918047220c16b3543dc0e2ec0a238941fc6b926a4a6662cc4e7e4b50",
+        "visualNotes": "착석한 골반과 두 부츠가 고정된 상태에서 손이 집은 것을 입으로 옮깁니다. 숙인 턱과 씹고 내리는 동작으로 식사임을 구분할 수 있습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T06:02:43.644393+00:00"
+      },
+      "verifiedFrames": 6,
+      "timing": [
+        210,
+        180,
+        160,
+        310,
+        210,
+        280
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "adventurer-04-common-475",
@@ -18946,16 +18986,45 @@
       ],
       "species": "rabbit-person",
       "role": "herbalist",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "action": "drink",
+      "direction": "left",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "adventurer-04_drink_01.png",
+          "adventurer-04_drink_02.png",
+          "adventurer-04_drink_03.png",
+          "adventurer-04_drink_04.png",
+          "adventurer-04_drink_05.png",
+          "adventurer-04_drink_06.png"
+        ],
+        "metadata": "adventurer-04_drink_animation.json",
+        "sheet": "adventurer-04_drink_sheet.png",
+        "gif": "adventurer-04_drink_loop.gif",
+        "preview": "adventurer-04_drink_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796104963841347095,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "1aec0494de59374c844f4761b6d0d5981240eb8dbc218de65a3d8fcb6d79f9fe",
+        "visualNotes": "골반과 발이 의자 없이도 안정적으로 보이며 굽힌 손목이 입에 가까워지고 턱이 위뒤로 움직입니다. 식사 자세와 구분됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T06:02:43.841098+00:00"
+      },
+      "verifiedFrames": 6,
+      "timing": [
+        210,
+        170,
+        150,
+        300,
+        200,
+        270
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "adventurer-04-common-476",
@@ -19021,16 +19090,41 @@
       ],
       "species": "rabbit-person",
       "role": "herbalist",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "action": "sleep",
+      "direction": "left",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "adventurer-04_sleep_01.png",
+          "adventurer-04_sleep_02.png",
+          "adventurer-04_sleep_03.png",
+          "adventurer-04_sleep_04.png"
+        ],
+        "metadata": "adventurer-04_sleep_animation.json",
+        "sheet": "adventurer-04_sleep_sheet.png",
+        "gif": "adventurer-04_sleep_loop.gif",
+        "preview": "adventurer-04_sleep_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796104964032753530,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "0d529e15734bc62ab5bf1a9f1e572154a761a4bc1ab901a0e3bba9c083834b35",
+        "visualNotes": "옆으로 누운 몸이 팔에 머리를 기대고 흉곽과 옷이 작게 움직입니다. 골반과 몸 아래 지지를 유지해 18px에서도 눈감은 수면 자세가 읽힙니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T06:02:44.032508+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        560,
+        430,
+        520,
+        440
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "adventurer-04-common-478",
@@ -19046,16 +19140,41 @@
       ],
       "species": "rabbit-person",
       "role": "herbalist",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "action": "wake",
+      "direction": "left",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "adventurer-04_wake_01.png",
+          "adventurer-04_wake_02.png",
+          "adventurer-04_wake_03.png",
+          "adventurer-04_wake_04.png"
+        ],
+        "metadata": "adventurer-04_wake_animation.json",
+        "sheet": "adventurer-04_wake_sheet.png",
+        "gif": "adventurer-04_wake_loop.gif",
+        "preview": "adventurer-04_wake_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796104964209918414,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "a9ce79c46425f33a84e676ac88369165ec94a7bcf8913d6491f793a74393c911",
+        "visualNotes": "수면 마지막과 같은 높이에서 팔이 먼저 가슴을 지지한 뒤 부츠가 내려가며 앉은 자세로 안정됩니다. 가구 없는 상태와 승인 침대에 합성한 미리보기에서 지지점을 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T06:02:44.209591+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        240,
+        180,
+        190,
+        380
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "adventurer-04-common-479",
@@ -19121,16 +19240,41 @@
       ],
       "species": "rabbit-person",
       "role": "herbalist",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "action": "carry",
+      "direction": "left",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "adventurer-04_carry_01.png",
+          "adventurer-04_carry_02.png",
+          "adventurer-04_carry_03.png",
+          "adventurer-04_carry_04.png"
+        ],
+        "metadata": "adventurer-04_carry_animation.json",
+        "sheet": "adventurer-04_carry_sheet.png",
+        "gif": "adventurer-04_carry_loop.gif",
+        "preview": "adventurer-04_carry_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796104964373606217,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "e361bf97c46d38e5970bd358b42d842da443c8e95dffa2cd920b60a17e8b3a15",
+        "visualNotes": "가슴 앞에서 짐을 받드는 손의 높이가 유지되고 앞부츠가 짧게 이동한 뒤 반대쪽이 뒤따릅니다. 발이 무게를 순차적으로 받습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T06:02:44.373341+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        180,
+        140,
+        180,
+        280
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "adventurer-04-common-481",
@@ -19146,16 +19290,41 @@
       ],
       "species": "rabbit-person",
       "role": "herbalist",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "action": "deliver",
+      "direction": "left",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "adventurer-04_deliver_01.png",
+          "adventurer-04_deliver_02.png",
+          "adventurer-04_deliver_03.png",
+          "adventurer-04_deliver_04.png"
+        ],
+        "metadata": "adventurer-04_deliver_animation.json",
+        "sheet": "adventurer-04_deliver_sheet.png",
+        "gif": "adventurer-04_deliver_loop.gif",
+        "preview": "adventurer-04_deliver_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796104964528729653,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "9dd9b9bc0d25674c0a4bfcfad93321f74c6fffad694754245eedc320c016b910",
+        "visualNotes": "고정된 두 발 위에서 골반과 몸통이 가볍게 기울고 두 손을 벌려 앞으로 건네며 나중에 손이 돌아옵니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T06:02:44.528397+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        220,
+        170,
+        310,
+        260
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "adventurer-04-common-482",
@@ -19171,16 +19340,45 @@
       ],
       "species": "rabbit-person",
       "role": "herbalist",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "action": "collapse",
+      "direction": "left",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "adventurer-04_collapse_01.png",
+          "adventurer-04_collapse_02.png",
+          "adventurer-04_collapse_03.png",
+          "adventurer-04_collapse_04.png",
+          "adventurer-04_collapse_05.png",
+          "adventurer-04_collapse_06.png"
+        ],
+        "metadata": "adventurer-04_collapse_animation.json",
+        "sheet": "adventurer-04_collapse_sheet.png",
+        "gif": "adventurer-04_collapse_loop.gif",
+        "preview": "adventurer-04_collapse_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796104964712657647,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "930feab540f2331df9f80425724b0dd12c1cc9297748c7afdfeb07db0ac09ebc",
+        "visualNotes": "머리와 몸통이 앞으로 기울고 굽는 무릎과 손으로 하중이 넘어갑니다. 이어 팔꿈치와 옆구리로 낮아지며 마지막 자세의 머리가 팔에 놓입니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T06:02:44.712382+00:00"
+      },
+      "verifiedFrames": 6,
+      "timing": [
+        210,
+        160,
+        140,
+        150,
+        190,
+        350
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "adventurer-04-common-483",
@@ -19196,16 +19394,45 @@
       ],
       "species": "rabbit-person",
       "role": "herbalist",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "action": "recover",
+      "direction": "left",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "adventurer-04_recover_01.png",
+          "adventurer-04_recover_02.png",
+          "adventurer-04_recover_03.png",
+          "adventurer-04_recover_04.png",
+          "adventurer-04_recover_05.png",
+          "adventurer-04_recover_06.png"
+        ],
+        "metadata": "adventurer-04_recover_animation.json",
+        "sheet": "adventurer-04_recover_sheet.png",
+        "gif": "adventurer-04_recover_loop.gif",
+        "preview": "adventurer-04_recover_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796104964911835666,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "b9806002b4589c2b49704d6ead8952c9b68c72b4650c9eafb87adbb7d3e09efc",
+        "visualNotes": "쓰러지기 마지막에서 머리를 들고 손과 무릎을 차례로 지지합니다. 한 부츠를 몸 아래로 가져오고 가슴을 그 위로 옮긴 뒤 두 발로 섭니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T06:02:44.911512+00:00"
+      },
+      "verifiedFrames": 6,
+      "timing": [
+        240,
+        190,
+        170,
+        180,
+        180,
+        300
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "adventurer-05-static-down",
@@ -72678,6 +72905,302 @@
       },
       "verifiedFrames": 1,
       "notes": "토끼 수인 약초사의 임시 역할을 반영한 열린 마을 처마. 인물과 가리는 소품 없이 중앙 대비를 낮췄습니다."
+    },
+    {
+      "frames": 1,
+      "kind": "sprite",
+      "interaction": false,
+      "id": "exp-farm-carrot-winter-field",
+      "category": "농장 및 목장",
+      "title": "확장 · 서리 내린 겨울 당근밭",
+      "size": [
+        32,
+        32
+      ],
+      "designAssumption": "기존 성장기 당근 타일의 겨울 외형. 낮게 뭉친 가는 잎과 흙에 닿은 옅은 구릿빛 뿌리 윗부분, 찬 서리 가장자리가 보인다.",
+      "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "exp-farm-carrot-winter-field.png"
+        ],
+        "metadata": "asset.json"
+      },
+      "errors": [],
+      "updated": 1796104961552094129,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "690f99d42cb49c27ca9c03803a26674b430bceb0e7acc5128ba8407bba49da1d",
+        "visualNotes": "기존 성장기의 받침 흙 크기와 뿌리 색을 대조했습니다. 내려앉은 가는 잎과 양옆 서리, 주황빛 뿌리가 원본과 18px에서 읽힙니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T06:02:41.551765+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "기존 성장기 당근 타일의 겨울 외형. 낮게 뭉친 가는 잎과 흙에 닿은 옅은 구릿빛 뿌리 윗부분, 찬 서리 가장자리가 보인다."
+    },
+    {
+      "frames": 1,
+      "kind": "sprite",
+      "interaction": false,
+      "id": "exp-village-orchard-apple-summer-unripe",
+      "category": "마을 및 환경",
+      "title": "확장 · 여름 사과나무 풋열매",
+      "size": [
+        48,
+        48
+      ],
+      "designAssumption": "같은 사과나무에 여름철 풋열매가 든 상태. 짙은 초록색 수관과 옅은 녹황색 열매를 가지 끝에 맞춰 그렸다.",
+      "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "exp-village-orchard-apple-summer-unripe.png"
+        ],
+        "metadata": "asset.json"
+      },
+      "errors": [],
+      "updated": 1796104961703199340,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "f690fcdd1e187c7c48d716f1a4b4439229ae5d5943ddabf188c418353a7c5aa1",
+        "visualNotes": "기존 사과나무와 같은 갈래 줄기와 뿌리를 쓰고 세 연녹색 열매가 잎보다 밝아 성장 단계가 보입니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T06:02:41.702825+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "같은 사과나무에 여름철 풋열매가 든 상태. 짙은 초록색 수관과 옅은 녹황색 열매를 가지 끝에 맞춰 그렸다."
+    },
+    {
+      "frames": 1,
+      "kind": "sprite",
+      "interaction": false,
+      "id": "exp-greenhouse-seedling-tray",
+      "category": "농장 및 목장",
+      "title": "확장 · 온실 모종 트레이",
+      "size": [
+        40,
+        40
+      ],
+      "designAssumption": "기존 온실의 목재 색과 같은 색으로 만든 사각 모종 트레이. 분리된 흙 칸 네 곳에 어린 모종이 올라 있다.",
+      "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "exp-greenhouse-seedling-tray.png"
+        ],
+        "metadata": "asset.json"
+      },
+      "errors": [],
+      "updated": 1796104961789363215,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "9a0156681b6e94d9a339010229e669f022d8515c2a28b619181917895141943e",
+        "visualNotes": "외관 에셋과 구분되는 실내 육묘용 얕은 나무 상자입니다. 네 칸의 나무 경계와 다른 모종이 40px·18px에서 구분됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T06:02:41.789107+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "기존 온실의 목재 색과 같은 색으로 만든 사각 모종 트레이. 분리된 흙 칸 네 곳에 어린 모종이 올라 있다."
+    },
+    {
+      "frames": 1,
+      "kind": "sprite",
+      "interaction": false,
+      "id": "exp-village-orchard-apple-blossom",
+      "category": "마을 및 환경",
+      "title": "확장 · 봄 사과나무 꽃",
+      "size": [
+        48,
+        48
+      ],
+      "designAssumption": "기존 사과나무의 붉은 Y자 줄기와 작은 둥근 수관을 유지한다. 봄에는 밝은 연녹색 잎 사이에 분홍빛 아이보리 꽃을 둔다.",
+      "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "exp-village-orchard-apple-blossom.png"
+        ],
+        "metadata": "asset.json"
+      },
+      "errors": [],
+      "updated": 1796104961871425927,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "7ac20894b5d87f3aebd6b5b87ec376968e9fd65a657134adb7da21b944033242",
+        "visualNotes": "기존 사과나무의 굽은 갈래를 유지하고 열린 옅은 꽃 무리가 잎 사이에 붙어 봄 모양이 읽힙니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T06:02:41.871288+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "기존 사과나무의 붉은 Y자 줄기와 작은 둥근 수관을 유지한다. 봄에는 밝은 연녹색 잎 사이에 분홍빛 아이보리 꽃을 둔다."
+    },
+    {
+      "frames": 1,
+      "kind": "sprite",
+      "interaction": false,
+      "id": "exp-farm-herb-bundle-dried",
+      "category": "농장 및 목장",
+      "title": "확장 · 마른 허브 묶음",
+      "size": [
+        24,
+        24
+      ],
+      "designAssumption": "건조대에서 내려놓은 마른 허브. 오그라든 잎과 가느다란 갈색 줄기, 진한 보라색 꽃봉오리와 매끈한 마른 끈을 표현했다.",
+      "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "exp-farm-herb-bundle-dried.png"
+        ],
+        "metadata": "asset.json"
+      },
+      "errors": [],
+      "updated": 1796104961954592655,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "bac9b45fb065584a18b85a705ff23621128dc733e0b0ae0be271261848d4633b",
+        "visualNotes": "동일한 묶음 방향에서 어두워진 가는 꽃잎과 적갈색 줄기가 원본에서 보이고 18에서 생허브와 구분됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T06:02:41.954329+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "건조대에서 내려놓은 마른 허브. 오그라든 잎과 가느다란 갈색 줄기, 진한 보라색 꽃봉오리와 매끈한 마른 끈을 표현했다."
+    },
+    {
+      "frames": 1,
+      "kind": "sprite",
+      "interaction": false,
+      "id": "exp-village-orchard-apple-autumn-picked",
+      "category": "마을 및 환경",
+      "title": "확장 · 사과나무 수확 이후",
+      "size": [
+        48,
+        48
+      ],
+      "designAssumption": "같은 사과나무에서 가을 사과를 거둔 상태. 잎 사이에 드러나는 빈 자리와 연결된 잔가지를 그렸으며 줄기와 기준점은 동일하게 둔다.",
+      "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "exp-village-orchard-apple-autumn-picked.png"
+        ],
+        "metadata": "asset.json"
+      },
+      "errors": [],
+      "updated": 1796104962076288995,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "cce1007184453783bd58ee0d1ce436f19de35ada6cf735241b651adc5f07f877",
+        "visualNotes": "수확 전 주황 수관과 줄기의 실루엣을 유지하면서 빨간 열매가 있던 영역을 잎으로 채웠습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T06:02:42.075972+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "같은 사과나무에서 가을 사과를 거둔 상태. 잎 사이에 드러나는 빈 자리와 연결된 잔가지를 그렸으며 줄기와 기준점은 동일하게 둔다."
+    },
+    {
+      "frames": 1,
+      "kind": "sprite",
+      "interaction": false,
+      "id": "exp-farm-herb-bundle-fresh",
+      "category": "농장 및 목장",
+      "title": "확장 · 생허브 묶음",
+      "size": [
+        24,
+        24
+      ],
+      "designAssumption": "건조대에 걸기 전 줄기를 묶은 생허브. 넓고 녹색이 살아 있는 잎과 연한 보라색 꽃봉오리가 보인다.",
+      "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "exp-farm-herb-bundle-fresh.png"
+        ],
+        "metadata": "asset.json"
+      },
+      "errors": [],
+      "updated": 1796104962170376885,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "6cb051782db0dde87570b3ae049ca7cc6f5c9920660308a86f4f83ccc919b903",
+        "visualNotes": "청록을 띠는 잎과 보라색 꽃의 넓은 외형, 노끈을 대조해 마른 묶음과 구분했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T06:02:42.170113+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "건조대에 걸기 전 줄기를 묶은 생허브. 넓고 녹색이 살아 있는 잎과 연한 보라색 꽃봉오리가 보인다."
+    },
+    {
+      "frames": 1,
+      "kind": "sprite",
+      "interaction": false,
+      "id": "exp-farm-wheat-winter-field",
+      "category": "농장 및 목장",
+      "title": "확장 · 서리 내린 겨울 밀밭",
+      "size": [
+        32,
+        32
+      ],
+      "designAssumption": "기존 성장기 밀과 같은 타일의 겨울 상태. 잎이 짧아지고 아래로 굽으며 흙 가장자리에 옅은 회청색 서리가 붙는다.",
+      "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "exp-farm-wheat-winter-field.png"
+        ],
+        "metadata": "asset.json"
+      },
+      "errors": [],
+      "updated": 1796104962256765056,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "bae47e170d4366fda6875322c3dc5ae477036661afadedf36c81e62d52734a90",
+        "visualNotes": "성장기 밭의 흙 위치에 숙인 줄기와 가장자리 서리가 붙어 있습니다. 당근과 다른 긴 잎이 18에서도 읽힙니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T06:02:42.256498+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "기존 성장기 밀과 같은 타일의 겨울 상태. 잎이 짧아지고 아래로 굽으며 흙 가장자리에 옅은 회청색 서리가 붙는다."
+    },
+    {
+      "id": "secretary-03-dialogue-background",
+      "category": "초상화",
+      "title": "비서 후보 3 · 길드 경로 기록실 배경",
+      "frames": 1,
+      "kind": "portrait-background",
+      "size": [
+        512,
+        512
+      ],
+      "interaction": false,
+      "character": "secretary-03",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "secretary-03-dialogue-background.png"
+        ],
+        "metadata": "asset.json"
+      },
+      "errors": [],
+      "updated": 1796104963170146040,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "848c063680dee2c5717c01ffb616f077f7b24d4093a7372076d3a0713ad563a0",
+        "visualNotes": "지도 경로 기록을 가정한 조용한 작업실입니다. 주변에 서랍과 감긴 종이를 두고 중앙 벽을 낮은 대비로 유지해 작은 카드에서도 얼굴과 손이 읽힙니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T06:02:43.169893+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "지도·경로 기록 담당 후보라는 제작 가정에 맞춘 방입니다. 이름 있는 직원과의 동일 인물 여부나 게임 ID는 미확정입니다."
     }
   ],
   "categories": {
@@ -72706,14 +73229,14 @@
       "revision": 0
     },
     "초상화": {
-      "done": 233,
-      "total": 734,
-      "framesDone": 233,
-      "framesTotal": 734,
+      "done": 235,
+      "total": 735,
+      "framesDone": 235,
+      "framesTotal": 735,
       "unscoped": 0,
-      "generated": 233,
-      "filePassed": 233,
-      "visualPassed": 233,
+      "generated": 235,
+      "filePassed": 235,
+      "visualPassed": 235,
       "failed": 0,
       "revision": 0
     },
@@ -72730,14 +73253,14 @@
       "revision": 0
     },
     "모험가 10직업": {
-      "done": 87,
+      "done": 95,
       "total": 354,
-      "framesDone": 356,
+      "framesDone": 396,
       "framesTotal": 1464,
       "unscoped": 0,
-      "generated": 87,
-      "filePassed": 87,
-      "visualPassed": 87,
+      "generated": 95,
+      "filePassed": 95,
+      "visualPassed": 95,
       "failed": 0,
       "revision": 0
     },
@@ -72778,14 +73301,14 @@
       "revision": 0
     },
     "농장 및 목장": {
-      "done": 41,
-      "total": 41,
-      "framesDone": 41,
-      "framesTotal": 41,
+      "done": 46,
+      "total": 46,
+      "framesDone": 46,
+      "framesTotal": 46,
       "unscoped": 0,
-      "generated": 41,
-      "filePassed": 41,
-      "visualPassed": 41,
+      "generated": 46,
+      "filePassed": 46,
+      "visualPassed": 46,
       "failed": 0,
       "revision": 0
     },
@@ -72862,14 +73385,14 @@
       "revision": 0
     },
     "마을 및 환경": {
-      "done": 16,
-      "total": 16,
-      "framesDone": 19,
-      "framesTotal": 19,
+      "done": 19,
+      "total": 19,
+      "framesDone": 22,
+      "framesTotal": 22,
       "unscoped": 0,
-      "generated": 16,
-      "filePassed": 16,
-      "visualPassed": 16,
+      "generated": 19,
+      "filePassed": 19,
+      "visualPassed": 19,
       "failed": 0,
       "revision": 0
     },
@@ -72887,14 +73410,14 @@
     }
   },
   "totals": {
-    "done": 970,
-    "total": 2370,
-    "framesDone": 2287,
-    "framesTotal": 6492,
+    "done": 988,
+    "total": 2379,
+    "framesDone": 2337,
+    "framesTotal": 6501,
     "unscoped": 0,
-    "generated": 970,
-    "filePassed": 970,
-    "visualPassed": 970,
+    "generated": 988,
+    "filePassed": 988,
+    "visualPassed": 988,
     "failed": 0,
     "revision": 0
   },
@@ -72902,7 +73425,6 @@
     "active": [],
     "revisions": [],
     "remaining": [
-      "secretary-03-portrait-01",
       "secretary-03-portrait-02",
       "secretary-03-portrait-03",
       "secretary-03-portrait-04",
@@ -73023,14 +73545,6 @@
       "adventurer-04-action-08",
       "adventurer-04-action-09",
       "adventurer-04-action-10",
-      "adventurer-04-common-474",
-      "adventurer-04-common-475",
-      "adventurer-04-common-477",
-      "adventurer-04-common-478",
-      "adventurer-04-common-480",
-      "adventurer-04-common-481",
-      "adventurer-04-common-482",
-      "adventurer-04-common-483",
       "adventurer-05-static-down",
       "adventurer-05-idle-down",
       "adventurer-05-walk-down",
@@ -74304,14 +74818,19 @@
       "monster-17-portrait-moved"
     ],
     "next": [
-      "secretary-03-portrait-01",
       "secretary-03-portrait-02",
       "secretary-03-portrait-03",
       "secretary-03-portrait-04",
       "secretary-03-portrait-05",
-      "secretary-03-portrait-06"
+      "secretary-03-portrait-06",
+      "secretary-03-portrait-07"
     ],
     "history": [
+      {
+        "at": "2026-12-01T06:03:44.142554+00:00",
+        "title": "토끼 수인 공통 생활 동작 13종 및 계절·재배 에셋",
+        "detail": "이번 실행 신규 29개·76프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 1개·1프레임. 누적 988/2379개·2337/6501프레임. 토끼 수인의 남은 8개 공통 생활 동작을 가구 없이 96px·18px와 실제 미리보기 GIF 두 주기에서 확인했습니다. 식사와 수면은 별도의 가구 합성에서도 지지점을 확인했습니다. 사과나무·겨울 작물·허브·육묘 8개는 기준 스프라이트와 직접 대조했습니다. 비서 후보 3 기본 초상화와 경로 기록실 배경을 기존 인물 ID에 붙였습니다. 실제 게임 배치와 트리거는 미검증입니다. 신규 secretary-03-portrait-01 1프레임, adventurer-04-common-471 4프레임, adventurer-04-common-472 4프레임, adventurer-04-common-473 4프레임, adventurer-04-common-474 6프레임, adventurer-04-common-475 6프레임, adventurer-04-common-476 4프레임, adventurer-04-common-477 4프레임, adventurer-04-common-478 4프레임, adventurer-04-common-479 4프레임, adventurer-04-common-480 4프레임, adventurer-04-common-481 4프레임, adventurer-04-common-482 6프레임, adventurer-04-common-483 6프레임, adventurer-03-portrait-dissatisfied 1프레임, adventurer-03-portrait-shy 1프레임, adventurer-03-portrait-tired 1프레임, adventurer-03-portrait-bewildered 1프레임, adventurer-03-portrait-moved 1프레임, adventurer-04-dialogue-background 1프레임, exp-farm-carrot-winter-field 1프레임, exp-village-orchard-apple-summer-unripe 1프레임, exp-greenhouse-seedling-tray 1프레임, exp-village-orchard-apple-blossom 1프레임, exp-farm-herb-bundle-dried 1프레임, exp-village-orchard-apple-autumn-picked 1프레임, exp-farm-herb-bundle-fresh 1프레임, exp-farm-wheat-winter-field 1프레임, secretary-03-dialogue-background 1프레임. 교체 adventurer-04-portrait 1프레임."
+      },
       {
         "at": "2026-12-01T05:58:58.220133+00:00",
         "title": "드워프 공통 표정 완성 및 토끼 모험가 생활 동작",
@@ -75703,11 +76222,43 @@
             "missing": [],
             "pending": []
           },
+          "eat": {
+            "missing": [],
+            "pending": []
+          },
+          "drink": {
+            "missing": [],
+            "pending": []
+          },
           "read": {
             "missing": [],
             "pending": []
           },
+          "sleep": {
+            "missing": [],
+            "pending": []
+          },
+          "wake": {
+            "missing": [],
+            "pending": []
+          },
           "talk": {
+            "missing": [],
+            "pending": []
+          },
+          "carry": {
+            "missing": [],
+            "pending": []
+          },
+          "deliver": {
+            "missing": [],
+            "pending": []
+          },
+          "collapse": {
+            "missing": [],
+            "pending": []
+          },
+          "recover": {
             "missing": [],
             "pending": []
           },
@@ -75716,7 +76267,7 @@
             "pending": []
           }
         },
-        "actionsPending": 18
+        "actionsPending": 10
       },
       "adventurer-05": {
         "directions": {
@@ -76740,9 +77291,99 @@
     "expansionScope": {
       "status": "partial",
       "totalAssets": null,
-      "registeredAssets": 72
+      "registeredAssets": 80
     },
     "statusHistory": [
+      {
+        "at": "2026-12-01T06:05:24.440480+00:00",
+        "title": "비서 후보 3 기본 · 대기 → 완료",
+        "detail": "짧은 검은 물결 머리의 한쪽 은빛 머리, 세 잠금쇠의 자주색 조끼, 남청 소매와 청회색 문서 주머니로 새 일반 비서 후보의 외형을 설정했습니다. 두 손과 주머니가 하단보다 위에 놓입니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
+      },
+      {
+        "at": "2026-12-01T06:05:24.440480+00:00",
+        "title": "모험가 4 식사 · 대기 → 완료",
+        "detail": "착석한 골반과 두 부츠가 고정된 상태에서 손이 집은 것을 입으로 옮깁니다. 숙인 턱과 씹고 내리는 동작으로 식사임을 구분할 수 있습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T06:05:24.440480+00:00",
+        "title": "모험가 4 음주 · 대기 → 완료",
+        "detail": "골반과 발이 의자 없이도 안정적으로 보이며 굽힌 손목이 입에 가까워지고 턱이 위뒤로 움직입니다. 식사 자세와 구분됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T06:05:24.440480+00:00",
+        "title": "모험가 4 수면 · 대기 → 완료",
+        "detail": "옆으로 누운 몸이 팔에 머리를 기대고 흉곽과 옷이 작게 움직입니다. 골반과 몸 아래 지지를 유지해 18px에서도 눈감은 수면 자세가 읽힙니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T06:05:24.440480+00:00",
+        "title": "모험가 4 기상 · 대기 → 완료",
+        "detail": "수면 마지막과 같은 높이에서 팔이 먼저 가슴을 지지한 뒤 부츠가 내려가며 앉은 자세로 안정됩니다. 가구 없는 상태와 승인 침대에 합성한 미리보기에서 지지점을 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T06:05:24.440480+00:00",
+        "title": "모험가 4 운반 · 대기 → 완료",
+        "detail": "가슴 앞에서 짐을 받드는 손의 높이가 유지되고 앞부츠가 짧게 이동한 뒤 반대쪽이 뒤따릅니다. 발이 무게를 순차적으로 받습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T06:05:24.440480+00:00",
+        "title": "모험가 4 물건 전달 · 대기 → 완료",
+        "detail": "고정된 두 발 위에서 골반과 몸통이 가볍게 기울고 두 손을 벌려 앞으로 건네며 나중에 손이 돌아옵니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T06:05:24.440480+00:00",
+        "title": "모험가 4 쓰러지기 · 대기 → 완료",
+        "detail": "머리와 몸통이 앞으로 기울고 굽는 무릎과 손으로 하중이 넘어갑니다. 이어 팔꿈치와 옆구리로 낮아지며 마지막 자세의 머리가 팔에 놓입니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T06:05:24.440480+00:00",
+        "title": "모험가 4 다시 일어서기 · 대기 → 완료",
+        "detail": "쓰러지기 마지막에서 머리를 들고 손과 무릎을 차례로 지지합니다. 한 부츠를 몸 아래로 가져오고 가슴을 그 위로 옮긴 뒤 두 발로 섭니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T06:05:24.440480+00:00",
+        "title": "확장 · 서리 내린 겨울 당근밭 · 대기 → 완료",
+        "detail": "기존 성장기의 받침 흙 크기와 뿌리 색을 대조했습니다. 내려앉은 가는 잎과 양옆 서리, 주황빛 뿌리가 원본과 18px에서 읽힙니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T06:05:24.440480+00:00",
+        "title": "확장 · 여름 사과나무 풋열매 · 대기 → 완료",
+        "detail": "기존 사과나무와 같은 갈래 줄기와 뿌리를 쓰고 세 연녹색 열매가 잎보다 밝아 성장 단계가 보입니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T06:05:24.440480+00:00",
+        "title": "확장 · 온실 모종 트레이 · 대기 → 완료",
+        "detail": "외관 에셋과 구분되는 실내 육묘용 얕은 나무 상자입니다. 네 칸의 나무 경계와 다른 모종이 40px·18px에서 구분됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T06:05:24.440480+00:00",
+        "title": "확장 · 봄 사과나무 꽃 · 대기 → 완료",
+        "detail": "기존 사과나무의 굽은 갈래를 유지하고 열린 옅은 꽃 무리가 잎 사이에 붙어 봄 모양이 읽힙니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T06:05:24.440480+00:00",
+        "title": "확장 · 마른 허브 묶음 · 대기 → 완료",
+        "detail": "동일한 묶음 방향에서 어두워진 가는 꽃잎과 적갈색 줄기가 원본에서 보이고 18에서 생허브와 구분됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T06:05:24.440480+00:00",
+        "title": "확장 · 사과나무 수확 이후 · 대기 → 완료",
+        "detail": "수확 전 주황 수관과 줄기의 실루엣을 유지하면서 빨간 열매가 있던 영역을 잎으로 채웠습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T06:05:24.440480+00:00",
+        "title": "확장 · 생허브 묶음 · 대기 → 완료",
+        "detail": "청록을 띠는 잎과 보라색 꽃의 넓은 외형, 노끈을 대조해 마른 묶음과 구분했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T06:05:24.440480+00:00",
+        "title": "확장 · 서리 내린 겨울 밀밭 · 대기 → 완료",
+        "detail": "성장기 밭의 흙 위치에 숙인 줄기와 가장자리 서리가 붙어 있습니다. 당근과 다른 긴 잎이 18에서도 읽힙니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T06:05:24.440480+00:00",
+        "title": "비서 후보 3 · 길드 경로 기록실 배경 · 대기 → 완료",
+        "detail": "지도 경로 기록을 가정한 조용한 작업실입니다. 주변에 서랍과 감긴 종이를 두고 중앙 벽을 낮은 대비로 유지해 작은 카드에서도 얼굴과 손이 읽힙니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
       {
         "at": "2026-12-01T06:00:41.767074+00:00",
         "title": "모험가 4 앉기 · 대기 → 완료",
@@ -76802,105 +77443,15 @@
         "at": "2026-12-01T05:30:37.979671+00:00",
         "title": "모험가 3 · 놀람 · 대기 → 완료",
         "detail": "눈과 입이 커지고 반사적으로 든 손바닥의 다섯 손가락이 보입니다. 낮은 손과 가방은 배경에 떠 보이지 않습니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
-      },
-      {
-        "at": "2026-12-01T05:30:37.979671+00:00",
-        "title": "모험가 3 · 당황 · 대기 → 완료",
-        "detail": "비낀 눈길과 붉어진 뺨, 머리 근처의 손으로 당황을 드러냅니다. 낮은 손과 가방에는 프레임 아래와 여백이 남습니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
-      },
-      {
-        "at": "2026-12-01T05:30:37.979671+00:00",
-        "title": "모험가 3 · 화남 · 대기 → 완료",
-        "detail": "찡그린 눈썹과 움켜쥔 아래 손이 진지함과 구분됩니다. 손과 허리 가방은 온전히 보이고 작업복은 하단까지 이어집니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
-      },
-      {
-        "at": "2026-12-01T05:30:37.979671+00:00",
-        "title": "모험가 3 · 슬픔 · 대기 → 완료",
-        "detail": "시선과 어깨가 내려가고 아래 손목을 구부려 손가락과 가방의 밑면을 하단보다 위에서 완결했습니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
-      },
-      {
-        "at": "2026-12-01T05:26:19.104313+00:00",
-        "title": "모험가 3 수면 · 대기 → 완료",
-        "detail": "옆으로 누워 팔과 엉덩이가 지지를 유지합니다. 닫힌 눈과 가슴·목수건의 작은 움직임으로 수면 호흡이 읽힙니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T05:26:19.104313+00:00",
-        "title": "모험가 3 기상 · 대기 → 완료",
-        "detail": "옆누워 있다가 손으로 몸통을 밀어 올리고 골반을 지지한 채 부츠를 내립니다. 마지막 두 다리는 앉은 자세로 무게를 받으며 모의 침대에서 접점을 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T05:26:19.104313+00:00",
-        "title": "모험가 3 쓰러지기 · 대기 → 완료",
-        "detail": "무릎과 손이 순서대로 땅을 짚고 체중이 팔과 옆구리에 실립니다. 머리는 팔 위에 안정되며 효과 없이 자세의 이동이 읽힙니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T05:26:19.104313+00:00",
-        "title": "모험가 3 다시 일어서기 · 대기 → 완료",
-        "detail": "쓰러진 마지막 자세에서 손을 짚어 몸을 띄우고 한 발을 골반 아래 놓아 체중을 옮긴 뒤 다리와 몸통을 폅니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T05:26:19.104313+00:00",
-        "title": "모험가 3 · 가벼운 미소 · 대기 → 완료",
-        "detail": "고개를 조금 기울이고 편 손을 낮게 둡니다. 작은 미소와 손, 가방이 카드에 온전히 들어갑니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
-      },
-      {
-        "at": "2026-12-01T05:26:19.104313+00:00",
-        "title": "모험가 3 · 활짝 웃음 · 대기 → 완료",
-        "detail": "웃는 표정과 몸짓을 살리고 자주색 가방의 둥근 하단과 손끝을 카드 안에서 완결했습니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
-      },
-      {
-        "at": "2026-12-01T05:26:19.104313+00:00",
-        "title": "모험가 3 · 진지함 · 대기 → 완료",
-        "detail": "단호한 눈과 손 위치, 옷의 칼라를 유지하면서 가방 하단과 손을 끝까지 보이게 했습니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
-      },
-      {
-        "at": "2026-12-01T05:26:19.104313+00:00",
-        "title": "모험가 3 · 고민 · 대기 → 완료",
-        "detail": "수염에 댄 손이 반대 팔의 지지를 받고, 시선을 올립니다. 가방 하단은 작업복 위에서 끝납니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
-      },
-      {
-        "at": "2026-12-01T05:26:19.104313+00:00",
-        "title": "모험가 3 · 자신감 · 대기 → 완료",
-        "detail": "곧은 자세와 들린 턱, 끈을 쥔 손을 그렸습니다. 손과 허리 가방이 프레임 안에 놓입니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
-      },
-      {
-        "at": "2026-12-01T05:26:19.104313+00:00",
-        "title": "모험가 4 정면 달리기 · 대기 → 완료",
-        "detail": "5프레임에서 두 팔이 허리 높이를 지나는 중간 자세를 거치며 반대 팔의 힘이 6프레임으로 이어집니다. 디딤발 위치가 유지되고 3번과 6번은 양발이 떠서 달리기가 화면에서 읽힙니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T05:26:19.104313+00:00",
-        "title": "모험가 3 · 작업 물품 전달소 배경 · 대기 → 완료",
-        "detail": "잎과 낮은 가림 요소가 양 가장자리를 차지해 드워프의 얼굴과 수염, 황토색 목수건과 손이 명확합니다. 원본과 실제 카드 합성을 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T05:20:21.581334+00:00",
-        "title": "모험가 4 정면 걷기 · 대기 → 완료",
-        "detail": "두 발 디딤이 교대하며 2프레임에서 지지 다리의 반대 팔이 앞섭니다. 2프레임의 얼굴과 귀·의상 색을 앞뒤 원화와 조정해 밝기가 튀지 않습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T05:20:21.581334+00:00",
-        "title": "모험가 4 좌측 달리기 · 대기 → 완료",
-        "detail": "두 차례 발이 땅에서 떨어지고 밝은 가까운 부츠와 먼 어두운 부츠가 하중을 번갈아 받습니다. 팔과 다리가 반대로 움직이며 귀와 꼬리가 이어집니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T05:20:21.581334+00:00",
-        "title": "비서 후보 2 · 길드 물품 기록실 배경 · 대기 → 완료",
-        "detail": "인물이 없는 장부·기록실의 어두운 양옆과 은은한 등을 그렸습니다. 비서의 전체 표정 16종을 합성해 작은 카드에서도 얼굴·손·옷자락의 대비를 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T05:17:15.256071+00:00",
-        "title": "비서 후보 2 기쁨 · 대기 → 완료",
-        "detail": "편한 눈과 작은 미소, 고개 기울임이 기본 표정과 구분되고 포갠 손이 완전합니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
       }
     ],
     "schedulerRun": {
-      "at": "2026-12-01T05:59:44.231422+00:00",
+      "at": "2026-12-01T06:04:27.018055+00:00",
       "status": "produced",
-      "detail": "이번 실행 신규 11개·26프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 1개·1프레임. 누적 970/2370개·2287/6492프레임. 드워프의 마지막 감정 5종을 기존 ID에 등록했으며 공통 감정 15종을 모두 사용할 수 있습니다. 토끼 모험가의 기본 초상화 옷자락과 손을 검수해 교체했고 약초 건조 처마 배경을 추가했습니다. 좌향 앉기·착석·일어서기·독서·대화 5종은 원본·18px 및 GIF 두 주기와 가구 없는 실루엣을 확인했습니다. 신규 adventurer-04-common-471 4프레임, adventurer-04-common-472 4프레임, adventurer-04-common-473 4프레임, adventurer-04-common-476 4프레임, adventurer-04-common-479 4프레임, adventurer-03-portrait-dissatisfied 1프레임, adventurer-03-portrait-shy 1프레임, adventurer-03-portrait-tired 1프레임, adventurer-03-portrait-bewildered 1프레임, adventurer-03-portrait-moved 1프레임, adventurer-04-dialogue-background 1프레임. 교체 adventurer-04-portrait 1프레임.",
-      "verifiedAssets": 970,
-      "verifiedFrames": 2287
+      "detail": "이번 실행 신규 29개·76프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 1개·1프레임. 누적 988/2379개·2337/6501프레임. 토끼 수인의 남은 8개 공통 생활 동작을 가구 없이 96px·18px와 실제 미리보기 GIF 두 주기에서 확인했습니다. 식사와 수면은 별도의 가구 합성에서도 지지점을 확인했습니다. 사과나무·겨울 작물·허브·육묘 8개는 기준 스프라이트와 직접 대조했습니다. 비서 후보 3 기본 초상화와 경로 기록실 배경을 기존 인물 ID에 붙였습니다. 실제 게임 배치와 트리거는 미검증입니다. 신규 secretary-03-portrait-01 1프레임, adventurer-04-common-471 4프레임, adventurer-04-common-472 4프레임, adventurer-04-common-473 4프레임, adventurer-04-common-474 6프레임, adventurer-04-common-475 6프레임, adventurer-04-common-476 4프레임, adventurer-04-common-477 4프레임, adventurer-04-common-478 4프레임, adventurer-04-common-479 4프레임, adventurer-04-common-480 4프레임, adventurer-04-common-481 4프레임, adventurer-04-common-482 6프레임, adventurer-04-common-483 6프레임, adventurer-03-portrait-dissatisfied 1프레임, adventurer-03-portrait-shy 1프레임, adventurer-03-portrait-tired 1프레임, adventurer-03-portrait-bewildered 1프레임, adventurer-03-portrait-moved 1프레임, adventurer-04-dialogue-background 1프레임, exp-farm-carrot-winter-field 1프레임, exp-village-orchard-apple-summer-unripe 1프레임, exp-greenhouse-seedling-tray 1프레임, exp-village-orchard-apple-blossom 1프레임, exp-farm-herb-bundle-dried 1프레임, exp-village-orchard-apple-autumn-picked 1프레임, exp-farm-herb-bundle-fresh 1프레임, exp-farm-wheat-winter-field 1프레임, secretary-03-dialogue-background 1프레임. 교체 adventurer-04-portrait 1프레임.",
+      "verifiedAssets": 988,
+      "verifiedFrames": 2337
     }
   },
-  "generatedAt": "2026-12-01T06:00:41.767074+00:00"
+  "generatedAt": "2026-12-01T06:05:24.440480+00:00"
 }

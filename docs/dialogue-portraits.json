@@ -868,7 +868,9 @@
       "expressions": {
         "neutral": {
           "assetId": "secretary-03-portrait-01",
-          "available": false
+          "available": true,
+          "image": "assets/secretary-03-portrait-01/secretary-03-portrait-01.png",
+          "crop": "waist-to-bottom-edge"
         },
         "gentle-smile": {
           "assetId": "secretary-03-portrait-02",
@@ -930,6 +932,18 @@
           "assetId": "secretary-03-portrait-moved",
           "available": false
         }
+      },
+      "background": {
+        "assetId": "secretary-03-dialogue-background",
+        "image": "assets/secretary-03-dialogue-background/secretary-03-dialogue-background.png",
+        "size": [
+          512,
+          512
+        ],
+        "drawOrder": [
+          "background",
+          "portrait"
+        ]
       }
     },
     "secretary-04": {

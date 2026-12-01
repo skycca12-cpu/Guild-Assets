@@ -60,7 +60,15 @@
         "exp-village-oak-sapling",
         "exp-village-orchard-frost-leaf-litter",
         "exp-village-oak-winter",
-        "exp-farm-herb-drying-rack"
+        "exp-farm-herb-drying-rack",
+        "exp-farm-carrot-winter-field",
+        "exp-village-orchard-apple-summer-unripe",
+        "exp-greenhouse-seedling-tray",
+        "exp-village-orchard-apple-blossom",
+        "exp-farm-herb-bundle-dried",
+        "exp-village-orchard-apple-autumn-picked",
+        "exp-farm-herb-bundle-fresh",
+        "exp-farm-wheat-winter-field"
       ]
     },
     {
@@ -1155,6 +1163,110 @@
       "species": "rabbit-person",
       "role": "herbalist",
       "designAssumption": "토끼 수인 약초사의 짧은 질주. 현재 정지·걷기 외형과 발 기준점을 사용합니다."
+    },
+    {
+      "id": "exp-farm-carrot-winter-field",
+      "category": "농장 및 목장",
+      "title": "확장 · 서리 내린 겨울 당근밭",
+      "kind": "sprite",
+      "frames": 1,
+      "size": [
+        32,
+        32
+      ],
+      "interaction": false,
+      "designAssumption": "기존 성장기 당근 타일의 겨울 외형. 낮게 뭉친 가는 잎과 흙에 닿은 옅은 구릿빛 뿌리 윗부분, 찬 서리 가장자리가 보인다."
+    },
+    {
+      "id": "exp-village-orchard-apple-summer-unripe",
+      "category": "마을 및 환경",
+      "title": "확장 · 여름 사과나무 풋열매",
+      "kind": "sprite",
+      "frames": 1,
+      "size": [
+        48,
+        48
+      ],
+      "interaction": false,
+      "designAssumption": "같은 사과나무에 여름철 풋열매가 든 상태. 짙은 초록색 수관과 옅은 녹황색 열매를 가지 끝에 맞춰 그렸다."
+    },
+    {
+      "id": "exp-greenhouse-seedling-tray",
+      "category": "농장 및 목장",
+      "title": "확장 · 온실 모종 트레이",
+      "kind": "sprite",
+      "frames": 1,
+      "size": [
+        40,
+        40
+      ],
+      "interaction": false,
+      "designAssumption": "기존 온실의 목재 색과 같은 색으로 만든 사각 모종 트레이. 분리된 흙 칸 네 곳에 어린 모종이 올라 있다."
+    },
+    {
+      "id": "exp-village-orchard-apple-blossom",
+      "category": "마을 및 환경",
+      "title": "확장 · 봄 사과나무 꽃",
+      "kind": "sprite",
+      "frames": 1,
+      "size": [
+        48,
+        48
+      ],
+      "interaction": false,
+      "designAssumption": "기존 사과나무의 붉은 Y자 줄기와 작은 둥근 수관을 유지한다. 봄에는 밝은 연녹색 잎 사이에 분홍빛 아이보리 꽃을 둔다."
+    },
+    {
+      "id": "exp-farm-herb-bundle-dried",
+      "category": "농장 및 목장",
+      "title": "확장 · 마른 허브 묶음",
+      "kind": "sprite",
+      "frames": 1,
+      "size": [
+        24,
+        24
+      ],
+      "interaction": false,
+      "designAssumption": "건조대에서 내려놓은 마른 허브. 오그라든 잎과 가느다란 갈색 줄기, 진한 보라색 꽃봉오리와 매끈한 마른 끈을 표현했다."
+    },
+    {
+      "id": "exp-village-orchard-apple-autumn-picked",
+      "category": "마을 및 환경",
+      "title": "확장 · 사과나무 수확 이후",
+      "kind": "sprite",
+      "frames": 1,
+      "size": [
+        48,
+        48
+      ],
+      "interaction": false,
+      "designAssumption": "같은 사과나무에서 가을 사과를 거둔 상태. 잎 사이에 드러나는 빈 자리와 연결된 잔가지를 그렸으며 줄기와 기준점은 동일하게 둔다."
+    },
+    {
+      "id": "exp-farm-herb-bundle-fresh",
+      "category": "농장 및 목장",
+      "title": "확장 · 생허브 묶음",
+      "kind": "sprite",
+      "frames": 1,
+      "size": [
+        24,
+        24
+      ],
+      "interaction": false,
+      "designAssumption": "건조대에 걸기 전 줄기를 묶은 생허브. 넓고 녹색이 살아 있는 잎과 연한 보라색 꽃봉오리가 보인다."
+    },
+    {
+      "id": "exp-farm-wheat-winter-field",
+      "category": "농장 및 목장",
+      "title": "확장 · 서리 내린 겨울 밀밭",
+      "kind": "sprite",
+      "frames": 1,
+      "size": [
+        32,
+        32
+      ],
+      "interaction": false,
+      "designAssumption": "기존 성장기 밀과 같은 타일의 겨울 상태. 잎이 짧아지고 아래로 굽으며 흙 가장자리에 옅은 회청색 서리가 붙는다."
     }
   ],
   "integrationPreflight": {

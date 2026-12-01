@@ -1,0 +1,19 @@
+{
+  "pngs": [
+    "exp-farm-herb-bundle-dried.png"
+  ],
+  "notes": "건조대에서 내려놓은 마른 허브. 오그라든 잎과 가느다란 갈색 줄기, 진한 보라색 꽃봉오리와 매끈한 마른 끈을 표현했다.",
+  "previewScale": 1,
+  "placementPreview": {
+    "anchor": {
+      "x": 12,
+      "y": 20
+    },
+    "state": "dried",
+    "visualReferences": [
+      "exp-farm-herb-drying-rack",
+      "exp-farm-herb-bundle-fresh"
+    ],
+    "integration": "그림의 미리보기 위치. 실제 시즌 전환, 작업 기간, 수확량, 타일·상호작용 연동은 미검증입니다."
+  }
+}

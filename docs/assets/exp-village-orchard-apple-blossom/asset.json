@@ -1,0 +1,18 @@
+{
+  "pngs": [
+    "exp-village-orchard-apple-blossom.png"
+  ],
+  "notes": "기존 사과나무의 붉은 Y자 줄기와 작은 둥근 수관을 유지한다. 봄에는 밝은 연녹색 잎 사이에 분홍빛 아이보리 꽃을 둔다.",
+  "previewScale": 1,
+  "placementPreview": {
+    "anchor": {
+      "x": 24,
+      "y": 46
+    },
+    "state": "spring-blossom",
+    "visualReferences": [
+      "exp-village-orchard-autumn-apple"
+    ],
+    "integration": "그림의 미리보기 위치. 실제 시즌 전환, 작업 기간, 수확량, 타일·상호작용 연동은 미검증입니다."
+  }
+}

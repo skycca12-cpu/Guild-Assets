@@ -1,0 +1,18 @@
+{
+  "pngs": [
+    "exp-village-orchard-apple-autumn-picked.png"
+  ],
+  "notes": "같은 사과나무에서 가을 사과를 거둔 상태. 잎 사이에 드러나는 빈 자리와 연결된 잔가지를 그렸으며 줄기와 기준점은 동일하게 둔다.",
+  "previewScale": 1,
+  "placementPreview": {
+    "anchor": {
+      "x": 24,
+      "y": 46
+    },
+    "state": "autumn-picked",
+    "visualReferences": [
+      "exp-village-orchard-autumn-apple"
+    ],
+    "integration": "그림의 미리보기 위치. 실제 시즌 전환, 작업 기간, 수확량, 타일·상호작용 연동은 미검증입니다."
+  }
+}

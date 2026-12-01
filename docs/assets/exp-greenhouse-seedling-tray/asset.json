@@ -1,0 +1,18 @@
+{
+  "pngs": [
+    "exp-greenhouse-seedling-tray.png"
+  ],
+  "notes": "기존 온실의 목재 색과 같은 색으로 만든 사각 모종 트레이. 분리된 흙 칸 네 곳에 어린 모종이 올라 있다.",
+  "previewScale": 1,
+  "placementPreview": {
+    "anchor": {
+      "x": 20,
+      "y": 35
+    },
+    "state": "nursery-seedlings",
+    "visualReferences": [
+      "exp-greenhouse"
+    ],
+    "integration": "그림의 미리보기 위치. 실제 시즌 전환, 작업 기간, 수확량, 타일·상호작용 연동은 미검증입니다."
+  }
+}

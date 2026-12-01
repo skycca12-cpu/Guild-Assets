@@ -1,0 +1,18 @@
+{
+  "pngs": [
+    "exp-farm-herb-bundle-fresh.png"
+  ],
+  "notes": "건조대에 걸기 전 줄기를 묶은 생허브. 넓고 녹색이 살아 있는 잎과 연한 보라색 꽃봉오리가 보인다.",
+  "previewScale": 1,
+  "placementPreview": {
+    "anchor": {
+      "x": 12,
+      "y": 20
+    },
+    "state": "fresh",
+    "visualReferences": [
+      "exp-farm-herb-drying-rack"
+    ],
+    "integration": "그림의 미리보기 위치. 실제 시즌 전환, 작업 기간, 수확량, 타일·상호작용 연동은 미검증입니다."
+  }
+}

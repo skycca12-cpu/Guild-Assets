@@ -1,0 +1,19 @@
+{
+  "pngs": [
+    "exp-farm-wheat-winter-field.png"
+  ],
+  "notes": "기존 성장기 밀과 같은 타일의 겨울 상태. 잎이 짧아지고 아래로 굽으며 흙 가장자리에 옅은 회청색 서리가 붙는다.",
+  "previewScale": 1,
+  "placementPreview": {
+    "anchor": {
+      "x": 15,
+      "y": 30
+    },
+    "state": "winter-dormant",
+    "visualReferences": [
+      "crop-wheat-growing",
+      "exp-village-orchard-frost-leaf-litter"
+    ],
+    "integration": "그림의 미리보기 위치. 실제 시즌 전환, 작업 기간, 수확량, 타일·상호작용 연동은 미검증입니다."
+  }
+}
