@@ -4,20 +4,17 @@
     "adventurer-05-walk-left",
     "adventurer-05-walk-up",
     "adventurer-05-walk-right",
-    "secretary-07-portrait-05",
-    "secretary-07-portrait-06",
-    "secretary-07-portrait-07",
-    "secretary-07-portrait-08",
-    "secretary-07-portrait-09",
-    "secretary-07-portrait-dissatisfied",
-    "secretary-07-portrait-shy",
-    "secretary-07-portrait-serious",
-    "secretary-07-portrait-tired",
-    "secretary-07-portrait-bewildered",
-    "secretary-07-portrait-confident",
-    "secretary-07-portrait-moved"
+    "adventurer-05-action-01",
+    "adventurer-05-action-02",
+    "adventurer-05-action-04",
+    "adventurer-05-action-10"
   ],
   "history": [
+    {
+      "at": "2026-12-01T08:18:46.510686+00:00",
+      "title": "별도 비서 후보 제작 보류",
+      "detail": "비서를 리리스 등 기존 캐릭터에 부여하는 역할로 반영했습니다. 별도 후보 7~10의 미완성 초상화 60개를 제작 보류하고, 모험가 5의 걷기와 생활 동작을 우선합니다."
+    },
     {
       "at": "2026-12-01T08:07:07.982700+00:00",
       "title": "모험가 5 후면·우측 대기와 다음 제작 지점",
