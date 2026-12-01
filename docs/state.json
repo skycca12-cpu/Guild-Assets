@@ -62927,16 +62927,43 @@
       "action": "run",
       "species": "human",
       "integration": "게임에서 달리기 속도·사용 여부 검증 필요",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "bram_run_01.png",
+          "bram_run_02.png",
+          "bram_run_03.png",
+          "bram_run_04.png",
+          "bram_run_05.png",
+          "bram_run_06.png"
+        ],
+        "metadata": "bram_run_animation.json",
+        "sheet": "bram_run_sheet.png",
+        "gif": "bram_run_loop.gif",
+        "preview": "bram_run_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796088955727969612,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "29dfe379ea84d0e49766ef3bd72db3193b2f64a8c0254ef8411fa604e8413d89",
+        "visualNotes": "3~5번을 다시 그려 전반에는 화면 왼쪽 발과 오른쪽 팔, 후반에는 화면 오른쪽 발과 왼쪽 팔이 하중을 받습니다. 양쪽 팔의 두께, 노란 스카프와 부츠를 유지하고 두 비행을 18px에서 검수했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T01:35:55.727687+00:00"
+      },
+      "verifiedFrames": 6,
+      "timing": [
+        100,
+        90,
+        80,
+        100,
+        90,
+        80
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "bram-run-left",
@@ -62954,16 +62981,43 @@
       "action": "run",
       "species": "human",
       "integration": "게임에서 달리기 속도·사용 여부 검증 필요",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "bram_run_01.png",
+          "bram_run_02.png",
+          "bram_run_03.png",
+          "bram_run_04.png",
+          "bram_run_05.png",
+          "bram_run_06.png"
+        ],
+        "metadata": "bram_run_animation.json",
+        "sheet": "bram_run_sheet.png",
+        "gif": "bram_run_loop.gif",
+        "preview": "bram_run_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796088956160372731,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "ff10e24c210d44117e7d025f1b37e87829e224c2281ebcd001a4247c2bbaba2a",
+        "visualNotes": "접지에서 밝은 가까운 상완·주먹과 부츠의 앞뒤가 바뀝니다. 원본에서 뒤꿈치가 떠 있고 3·6번의 표시 지면에도 여백이 있습니다. 승인 수염·조끼와 넓은 어깨를 유지합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T01:35:56.159917+00:00"
+      },
+      "verifiedFrames": 6,
+      "timing": [
+        100,
+        90,
+        80,
+        100,
+        90,
+        80
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "bram-run-up",
@@ -62981,16 +63035,43 @@
       "action": "run",
       "species": "human",
       "integration": "게임에서 달리기 속도·사용 여부 검증 필요",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "bram_run_01.png",
+          "bram_run_02.png",
+          "bram_run_03.png",
+          "bram_run_04.png",
+          "bram_run_05.png",
+          "bram_run_06.png"
+        ],
+        "metadata": "bram_run_animation.json",
+        "sheet": "bram_run_sheet.png",
+        "gif": "bram_run_loop.gif",
+        "preview": "bram_run_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796088955932202910,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "32a22790470bee652246c21b2a1e8f5358ce3238a1b1699c9ba0187551896375",
+        "visualNotes": "접지 반주기마다 지지발과 뒤로 보이는 팔이 바뀌고 하중 구간에서 팔이 되튀지 않습니다. 넓은 등, 두꺼운 팔과 노란 스카프가 같은 체형을 유지합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T01:35:55.931946+00:00"
+      },
+      "verifiedFrames": 6,
+      "timing": [
+        100,
+        90,
+        80,
+        100,
+        90,
+        80
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "bram-run-right",
@@ -63008,16 +63089,43 @@
       "action": "run",
       "species": "human",
       "integration": "게임에서 달리기 속도·사용 여부 검증 필요",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "bram_run_01.png",
+          "bram_run_02.png",
+          "bram_run_03.png",
+          "bram_run_04.png",
+          "bram_run_05.png",
+          "bram_run_06.png"
+        ],
+        "metadata": "bram_run_animation.json",
+        "sheet": "bram_run_sheet.png",
+        "gif": "bram_run_loop.gif",
+        "preview": "bram_run_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796088956373955290,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "72a3358ed1760b4254af9455f1c5315d8dd0d827ceef1209cbd651dc7c57dce9",
+        "visualNotes": "반주기 후 밝은 가까운 주먹이 앞에 오고 가까운 부츠는 뒤로 갑니다. 양발이 뜨는 두 프레임과 근육질 어깨를 원본 및 18px에서 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T01:35:56.373666+00:00"
+      },
+      "verifiedFrames": 6,
+      "timing": [
+        100,
+        90,
+        80,
+        100,
+        90,
+        80
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "kyle-run-down",
@@ -66080,14 +66188,14 @@
       "revision": 0
     },
     "공통 생활 애니메이션": {
-      "done": 183,
+      "done": 187,
       "total": 216,
-      "framesDone": 880,
+      "framesDone": 904,
       "framesTotal": 1044,
       "unscoped": 0,
-      "generated": 183,
-      "filePassed": 183,
-      "visualPassed": 183,
+      "generated": 187,
+      "filePassed": 187,
+      "visualPassed": 187,
       "failed": 0,
       "revision": 0
     },
@@ -66273,14 +66381,14 @@
     }
   },
   "totals": {
-    "done": 670,
+    "done": 674,
     "total": 2327,
-    "framesDone": 1480,
+    "framesDone": 1504,
     "framesTotal": 6418,
     "unscoped": 0,
-    "generated": 670,
-    "filePassed": 670,
-    "visualPassed": 670,
+    "generated": 674,
+    "filePassed": 674,
+    "visualPassed": 674,
     "failed": 0,
     "revision": 0
   },
@@ -67937,24 +68045,25 @@
       "belpina-run-left",
       "belpina-run-up",
       "belpina-run-right",
-      "bram-run-down",
-      "bram-run-left",
-      "bram-run-up",
-      "bram-run-right",
       "player-run-down",
       "player-run-left",
       "player-run-up",
       "player-run-right"
     ],
     "next": [
-      "bram-run-down",
-      "bram-run-up",
-      "bram-run-left",
-      "bram-run-right",
-      "bram-portrait-06",
-      "bram-portrait-07"
+      "belpina-sit",
+      "belpina-seated",
+      "belpina-stand",
+      "belpina-eat",
+      "belpina-drink",
+      "belpina-sleep"
     ],
     "history": [
+      {
+        "at": "2026-12-01T01:36:29.205404+00:00",
+        "title": "브람 4방향 달리기와 예약 실행 완료 기록",
+        "detail": "이번 실행 신규 36개·164프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 674/2327개·1504/6418프레임. 브람의 정면 3~5장을 다시 그려 팔과 다리가 서로 반대편에서 하중을 받도록 수정했고, 네 방향에서 넓은 어깨와 두꺼운 팔·조끼·스카프를 실제 PNG와 두 주기 GIF로 확인했습니다. 카일 후향 2/5장과 우향 4~6장 초기 후보, 에단 식사 손 픽셀 초기 후보, 브람 정면 초기 후보는 최종 교체 후 통과했습니다. 신규 합계에는 게시한 최종 파일만 포함했습니다. 기존 완료 에셋 교체 없음, 최종 미게시 후보 0개. #4의 칸막이 좌·후·우와 #5의 지면 빗방울 튐을 해당 이슈 버전에 연결했습니다. 배치, 충돌, 소품 장착과 날씨 트리거는 실제 게임 검증이 남았습니다. 다음 묶음은 벨피나의 착석과 생활 동작입니다. 신규 bram-sit 4프레임, bram-seated 4프레임, bram-stand 4프레임, bram-eat 6프레임, bram-drink 6프레임, bram-sleep 4프레임, bram-wake 4프레임, bram-deliver 4프레임, kyle-sleep 4프레임, kyle-wake 4프레임, kyle-clean 4프레임, ethan-sit 4프레임, ethan-seated 4프레임, ethan-stand 4프레임, ethan-eat 6프레임, ethan-drink 6프레임, ethan-sleep 4프레임, ethan-wake 4프레임, bram-run-down 6프레임, bram-run-left 6프레임, bram-run-up 6프레임, bram-run-right 6프레임, kyle-run-down 6프레임, kyle-run-left 6프레임, kyle-run-up 6프레임, kyle-run-right 6프레임, ethan-run-down 6프레임, ethan-run-left 6프레임, ethan-run-up 6프레임, ethan-run-right 6프레임, exp-guild-partition-left 1프레임, exp-guild-partition-up 1프레임, exp-guild-partition-right 1프레임, exp-village-lantern-post 1프레임, exp-weather-rain-splash 4프레임, exp-ancient-knight-mana-wisp 4프레임."
+      },
       {
         "at": "2026-12-01T01:33:39.990962+00:00",
         "title": "브람과 에단의 착석 유지·생활 동작",
@@ -68640,12 +68749,7 @@
             "pending": []
           },
           "run": {
-            "missing": [
-              "down",
-              "left",
-              "up",
-              "right"
-            ],
+            "missing": [],
             "pending": []
           },
           "flex-pose": {
@@ -68653,7 +68757,7 @@
             "pending": []
           }
         },
-        "actionsPending": 4
+        "actionsPending": 0
       },
       "belpina": {
         "directions": {
@@ -69966,6 +70070,26 @@
     },
     "statusHistory": [
       {
+        "at": "2026-12-01T01:37:27.752082+00:00",
+        "title": "브람 정면 달리기 · 대기 → 완료",
+        "detail": "3~5번을 다시 그려 전반에는 화면 왼쪽 발과 오른쪽 팔, 후반에는 화면 오른쪽 발과 왼쪽 팔이 하중을 받습니다. 양쪽 팔의 두께, 노란 스카프와 부츠를 유지하고 두 비행을 18px에서 검수했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T01:37:27.752082+00:00",
+        "title": "브람 좌측 달리기 · 대기 → 완료",
+        "detail": "접지에서 밝은 가까운 상완·주먹과 부츠의 앞뒤가 바뀝니다. 원본에서 뒤꿈치가 떠 있고 3·6번의 표시 지면에도 여백이 있습니다. 승인 수염·조끼와 넓은 어깨를 유지합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T01:37:27.752082+00:00",
+        "title": "브람 후면 달리기 · 대기 → 완료",
+        "detail": "접지 반주기마다 지지발과 뒤로 보이는 팔이 바뀌고 하중 구간에서 팔이 되튀지 않습니다. 넓은 등, 두꺼운 팔과 노란 스카프가 같은 체형을 유지합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T01:37:27.752082+00:00",
+        "title": "브람 우측 달리기 · 대기 → 완료",
+        "detail": "반주기 후 밝은 가까운 주먹이 앞에 오고 가까운 부츠는 뒤로 갑니다. 양발이 뜨는 두 프레임과 근육질 어깨를 원본 및 18px에서 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
         "at": "2026-12-01T01:34:37.915079+00:00",
         "title": "브람 착석 유지 · 대기 → 완료",
         "detail": "좌면 위 골반과 부츠의 지지를 유지하면서 넓은 가슴·어깨가 호흡에 맞춰 소폭 올라가고 천천히 이완됩니다. 두꺼운 위팔과 아래팔이 유지됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
@@ -70094,35 +70218,15 @@
         "at": "2026-12-01T01:21:45.205738+00:00",
         "title": "카일 좌측 달리기 · 대기 → 완료",
         "detail": "1장과 4장에서 앞 주먹과 부츠의 명암·겹침이 바뀌어 지지발과 반대 팔이 교대합니다. 3/6장에서 두 발이 뜨며 안경과 옷이 유지됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T01:21:45.205738+00:00",
-        "title": "확장 · 1단계 천 칸막이 좌향 · 대기 → 완료",
-        "detail": "사용자 확정 2026-11-30. 현재 인게임 가림막/가구가 길게 늘어나 보이고 의자 방향이 동일함. 원본 또는 렌더링 문제인지 확인 필요.\n\n- 건설 모드 정사각형 격자 표시, 평상시 숨김. 벽/문/바닥/울타리/농장/목장/가구/장식 동일 그리드 스냅. 배치 가능/불가 초록/빨강, 이동/철거/재배치.\n- 가구별 정수 타일 footprint와 그림 크기/앵커 분리, 원본 비율 유지(비균일 확대 금지). 1x1 의자, 2x2 원형 테이블 등은 예시이며 실제 규격 검수 후 결정.\n- 90도 4방향 회전, 방향별 원화/충돌/접근점/착석점/가림 순서 일치. 의자 착석/기립/식사/대화 방향 일치. 단순 이미지 회전으로 원근 왜곡 금지.\n- 이동/철거 시 예약 해제 및 경로 재계산, 저장/로드 및 협동 동기화 검수.\n- AI Studio 담당: 배치/렌더링/상호작용 구현 및 실제 스크린샷/영상 검수. 그래픽 담당: 필요한 방향별 원화와 footprint/anchor 메타데이터. 독립 검수: 4방향 실제 플레이 확인.\n- 공통 규격 오류는 대량 생산 전 수정, 개별 미관은 일괄 수정. 현재 미검증 상태. AI Studio 재개 시 이 이슈를 읽고 반영해야 함."
-      },
-      {
-        "at": "2026-12-01T01:21:45.205738+00:00",
-        "title": "확장 · 1단계 천 칸막이 후향 · 대기 → 완료",
-        "detail": "사용자 확정 2026-11-30. 현재 인게임 가림막/가구가 길게 늘어나 보이고 의자 방향이 동일함. 원본 또는 렌더링 문제인지 확인 필요.\n\n- 건설 모드 정사각형 격자 표시, 평상시 숨김. 벽/문/바닥/울타리/농장/목장/가구/장식 동일 그리드 스냅. 배치 가능/불가 초록/빨강, 이동/철거/재배치.\n- 가구별 정수 타일 footprint와 그림 크기/앵커 분리, 원본 비율 유지(비균일 확대 금지). 1x1 의자, 2x2 원형 테이블 등은 예시이며 실제 규격 검수 후 결정.\n- 90도 4방향 회전, 방향별 원화/충돌/접근점/착석점/가림 순서 일치. 의자 착석/기립/식사/대화 방향 일치. 단순 이미지 회전으로 원근 왜곡 금지.\n- 이동/철거 시 예약 해제 및 경로 재계산, 저장/로드 및 협동 동기화 검수.\n- AI Studio 담당: 배치/렌더링/상호작용 구현 및 실제 스크린샷/영상 검수. 그래픽 담당: 필요한 방향별 원화와 footprint/anchor 메타데이터. 독립 검수: 4방향 실제 플레이 확인.\n- 공통 규격 오류는 대량 생산 전 수정, 개별 미관은 일괄 수정. 현재 미검증 상태. AI Studio 재개 시 이 이슈를 읽고 반영해야 함."
-      },
-      {
-        "at": "2026-12-01T01:21:45.205738+00:00",
-        "title": "확장 · 1단계 천 칸막이 우향 · 대기 → 완료",
-        "detail": "사용자 확정 2026-11-30. 현재 인게임 가림막/가구가 길게 늘어나 보이고 의자 방향이 동일함. 원본 또는 렌더링 문제인지 확인 필요.\n\n- 건설 모드 정사각형 격자 표시, 평상시 숨김. 벽/문/바닥/울타리/농장/목장/가구/장식 동일 그리드 스냅. 배치 가능/불가 초록/빨강, 이동/철거/재배치.\n- 가구별 정수 타일 footprint와 그림 크기/앵커 분리, 원본 비율 유지(비균일 확대 금지). 1x1 의자, 2x2 원형 테이블 등은 예시이며 실제 규격 검수 후 결정.\n- 90도 4방향 회전, 방향별 원화/충돌/접근점/착석점/가림 순서 일치. 의자 착석/기립/식사/대화 방향 일치. 단순 이미지 회전으로 원근 왜곡 금지.\n- 이동/철거 시 예약 해제 및 경로 재계산, 저장/로드 및 협동 동기화 검수.\n- AI Studio 담당: 배치/렌더링/상호작용 구현 및 실제 스크린샷/영상 검수. 그래픽 담당: 필요한 방향별 원화와 footprint/anchor 메타데이터. 독립 검수: 4방향 실제 플레이 확인.\n- 공통 규격 오류는 대량 생산 전 수정, 개별 미관은 일괄 수정. 현재 미검증 상태. AI Studio 재개 시 이 이슈를 읽고 반영해야 함."
-      },
-      {
-        "at": "2026-12-01T01:21:45.205738+00:00",
-        "title": "확장 · 마을 길목 등불 기둥 · 대기 → 완료",
-        "detail": "호박색 발광부, 금속 기둥과 질감이 다른 돌 받침, 투명 배경을 48px 및 실제 축소에서 확인했습니다. 외부 길목 단독 배치 시안입니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
       }
     ],
     "schedulerRun": {
-      "at": "2026-12-01T01:34:01.984958+00:00",
+      "at": "2026-12-01T01:36:51.534303+00:00",
       "status": "produced",
-      "detail": "이번 실행 신규 32개·140프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 670/2327개·1480/6418프레임. 브람 기상·착석·전달·식사·음주와 에단 착석·식사·음주를 게시했습니다. 브람의 두꺼운 위팔과 어깨, 에단의 크림 소매과 녹색 앞치마를 원화와 매 프레임 대조했습니다. 착석 위치와 침대·빵·잔의 합성은 96px·18px 미리보기에서 확인했습니다. 후보 상태의 브람 달리기 중 정면 3~5번의 반대편 팔과 착지 신발, 다른 세 방향은 검수 중입니다. 신규 bram-sit 4프레임, bram-seated 4프레임, bram-stand 4프레임, bram-eat 6프레임, bram-drink 6프레임, bram-sleep 4프레임, bram-wake 4프레임, bram-deliver 4프레임, kyle-sleep 4프레임, kyle-wake 4프레임, kyle-clean 4프레임, ethan-sit 4프레임, ethan-seated 4프레임, ethan-stand 4프레임, ethan-eat 6프레임, ethan-drink 6프레임, ethan-sleep 4프레임, ethan-wake 4프레임, kyle-run-down 6프레임, kyle-run-left 6프레임, kyle-run-up 6프레임, kyle-run-right 6프레임, ethan-run-down 6프레임, ethan-run-left 6프레임, ethan-run-up 6프레임, ethan-run-right 6프레임, exp-guild-partition-left 1프레임, exp-guild-partition-up 1프레임, exp-guild-partition-right 1프레임, exp-village-lantern-post 1프레임, exp-weather-rain-splash 4프레임, exp-ancient-knight-mana-wisp 4프레임.",
-      "verifiedAssets": 670,
-      "verifiedFrames": 1480
+      "detail": "이번 실행 신규 36개·164프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 674/2327개·1504/6418프레임. 브람의 정면 3~5장을 다시 그려 팔과 다리가 서로 반대편에서 하중을 받도록 수정했고, 네 방향에서 넓은 어깨와 두꺼운 팔·조끼·스카프를 실제 PNG와 두 주기 GIF로 확인했습니다. 카일 후향 2/5장과 우향 4~6장 초기 후보, 에단 식사 손 픽셀 초기 후보, 브람 정면 초기 후보는 최종 교체 후 통과했습니다. 신규 합계에는 게시한 최종 파일만 포함했습니다. 기존 완료 에셋 교체 없음, 최종 미게시 후보 0개. #4의 칸막이 좌·후·우와 #5의 지면 빗방울 튐을 해당 이슈 버전에 연결했습니다. 배치, 충돌, 소품 장착과 날씨 트리거는 실제 게임 검증이 남았습니다. 다음 묶음은 벨피나의 착석과 생활 동작입니다. 신규 bram-sit 4프레임, bram-seated 4프레임, bram-stand 4프레임, bram-eat 6프레임, bram-drink 6프레임, bram-sleep 4프레임, bram-wake 4프레임, bram-deliver 4프레임, kyle-sleep 4프레임, kyle-wake 4프레임, kyle-clean 4프레임, ethan-sit 4프레임, ethan-seated 4프레임, ethan-stand 4프레임, ethan-eat 6프레임, ethan-drink 6프레임, ethan-sleep 4프레임, ethan-wake 4프레임, bram-run-down 6프레임, bram-run-left 6프레임, bram-run-up 6프레임, bram-run-right 6프레임, kyle-run-down 6프레임, kyle-run-left 6프레임, kyle-run-up 6프레임, kyle-run-right 6프레임, ethan-run-down 6프레임, ethan-run-left 6프레임, ethan-run-up 6프레임, ethan-run-right 6프레임, exp-guild-partition-left 1프레임, exp-guild-partition-up 1프레임, exp-guild-partition-right 1프레임, exp-village-lantern-post 1프레임, exp-weather-rain-splash 4프레임, exp-ancient-knight-mana-wisp 4프레임.",
+      "verifiedAssets": 674,
+      "verifiedFrames": 1504
     }
   },
-  "generatedAt": "2026-12-01T01:34:37.915079+00:00"
+  "generatedAt": "2026-12-01T01:37:27.752082+00:00"
 }
