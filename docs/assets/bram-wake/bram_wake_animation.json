@@ -1,0 +1,88 @@
+{
+  "characterId": "bram",
+  "action": "wake",
+  "direction": "left",
+  "frameSize": {
+    "width": 96,
+    "height": 96
+  },
+  "frameCount": 4,
+  "frameOrder": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "frameDurationsMs": [
+    240,
+    180,
+    190,
+    380
+  ],
+  "cycleDurationMs": 990,
+  "poses": [
+    "rouse",
+    "elbow-brace",
+    "legs-down",
+    "seat"
+  ],
+  "footAnchor": {
+    "x": 48,
+    "y": 92
+  },
+  "propAnchors": {},
+  "drawSize": 18,
+  "tileSize": 16,
+  "sampler": "nearest",
+  "loop": false,
+  "sheet": "bram_wake_sheet.png",
+  "frames": [
+    {
+      "x": 0,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "bram_wake_01.png"
+    },
+    {
+      "x": 96,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "bram_wake_02.png"
+    },
+    {
+      "x": 192,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "bram_wake_03.png"
+    },
+    {
+      "x": 288,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "bram_wake_04.png"
+    }
+  ],
+  "bedAnchor": {
+    "x": 48,
+    "y": 76
+  },
+  "furniturePreview": {
+    "assetId": "exp-guild-bed-left",
+    "layerOrder": [
+      "bed",
+      "actor"
+    ],
+    "mattressY": 76,
+    "gameIntegration": "미검증"
+  },
+  "supportSequence": [
+    "bed",
+    "bed",
+    "bed-edge",
+    "floor"
+  ]
+}

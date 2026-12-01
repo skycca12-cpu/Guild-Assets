@@ -1,0 +1,25 @@
+{
+  "pngs": [
+    "ethan_seated_01.png",
+    "ethan_seated_02.png",
+    "ethan_seated_03.png",
+    "ethan_seated_04.png"
+  ],
+  "durationsMs": [
+    440,
+    360,
+    300,
+    420
+  ],
+  "footAnchor": {
+    "x": 48,
+    "y": 92
+  },
+  "sheet": "ethan_seated_sheet.png",
+  "gif": "ethan_seated_loop.gif",
+  "gifLayout": "elena-review",
+  "preview": "ethan_seated_preview.png",
+  "sourceMetadata": "ethan_seated_animation.json",
+  "loop": true,
+  "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
+}

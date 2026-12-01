@@ -1,0 +1,85 @@
+{
+  "characterId": "bram",
+  "action": "seated",
+  "direction": "left",
+  "frameSize": {
+    "width": 96,
+    "height": 96
+  },
+  "frameCount": 4,
+  "frameOrder": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "frameDurationsMs": [
+    440,
+    360,
+    300,
+    420
+  ],
+  "cycleDurationMs": 1520,
+  "poses": [
+    "rest",
+    "inhale",
+    "blink-exhale",
+    "settle"
+  ],
+  "footAnchor": {
+    "x": 48,
+    "y": 92
+  },
+  "propAnchors": {},
+  "drawSize": 18,
+  "tileSize": 16,
+  "sampler": "nearest",
+  "loop": true,
+  "sheet": "bram_seated_sheet.png",
+  "frames": [
+    {
+      "x": 0,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "bram_seated_01.png"
+    },
+    {
+      "x": 96,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "bram_seated_02.png"
+    },
+    {
+      "x": 192,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "bram_seated_03.png"
+    },
+    {
+      "x": 288,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "bram_seated_04.png"
+    }
+  ],
+  "seatAnchor": {
+    "x": 71,
+    "y": 76
+  },
+  "furniturePreview": {
+    "assetId": "exp-guild-chair-left",
+    "layerOrder": [
+      "chair",
+      "actor"
+    ],
+    "seatAnchor": {
+      "x": 71,
+      "y": 76
+    },
+    "gameIntegration": "미검증"
+  }
+}

@@ -1,0 +1,141 @@
+{
+  "characterId": "bram",
+  "action": "drink",
+  "direction": "left",
+  "frameSize": {
+    "width": 96,
+    "height": 96
+  },
+  "frameCount": 6,
+  "frameOrder": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "frameDurationsMs": [
+    210,
+    170,
+    150,
+    300,
+    200,
+    270
+  ],
+  "cycleDurationMs": 1300,
+  "poses": [
+    "rest",
+    "reach-grip",
+    "raise",
+    "tip",
+    "lower",
+    "settle"
+  ],
+  "footAnchor": {
+    "x": 48,
+    "y": 92
+  },
+  "propAnchors": {
+    "hand": [
+      null,
+      {
+        "x": 40,
+        "y": 59
+      },
+      {
+        "x": 43,
+        "y": 47
+      },
+      {
+        "x": 42,
+        "y": 44
+      },
+      {
+        "x": 40,
+        "y": 53
+      },
+      null
+    ],
+    "convention": "96px 프레임 기준 손 접촉 좌표입니다. 실제 게임 장착은 미검증입니다."
+  },
+  "drawSize": 18,
+  "tileSize": 16,
+  "sampler": "nearest",
+  "loop": true,
+  "sheet": "bram_drink_sheet.png",
+  "frames": [
+    {
+      "x": 0,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "bram_drink_01.png"
+    },
+    {
+      "x": 96,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "bram_drink_02.png"
+    },
+    {
+      "x": 192,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "bram_drink_03.png"
+    },
+    {
+      "x": 288,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "bram_drink_04.png"
+    },
+    {
+      "x": 384,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "bram_drink_05.png"
+    },
+    {
+      "x": 480,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "bram_drink_06.png"
+    }
+  ],
+  "seatAnchor": {
+    "x": 71,
+    "y": 76
+  },
+  "furniturePreview": {
+    "assetId": "exp-guild-chair-left",
+    "layerOrder": [
+      "chair",
+      "actor"
+    ],
+    "seatAnchor": {
+      "x": 71,
+      "y": 76
+    },
+    "gameIntegration": "미검증"
+  },
+  "propBindings": {
+    "hand": {
+      "assetId": "effects-08",
+      "png": "effects-08.png",
+      "sourcePivot": {
+        "x": 12,
+        "y": 14
+      },
+      "previewSize": [
+        12,
+        12
+      ]
+    }
+  }
+}

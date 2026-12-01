@@ -4003,16 +4003,39 @@
       ],
       "species": "human",
       "direction": "left",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "bram_seated_01.png",
+          "bram_seated_02.png",
+          "bram_seated_03.png",
+          "bram_seated_04.png"
+        ],
+        "metadata": "bram_seated_animation.json",
+        "sheet": "bram_seated_sheet.png",
+        "gif": "bram_seated_loop.gif",
+        "preview": "bram_seated_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796088783733279398,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "3dc954ef519663b53e733e9959412ed56a483a46386f16fad075bff2e81cd03c",
+        "visualNotes": "좌면 위 골반과 부츠의 지지를 유지하면서 넓은 가슴·어깨가 호흡에 맞춰 소폭 올라가고 천천히 이완됩니다. 두꺼운 위팔과 아래팔이 유지됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T01:33:03.732762+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        440,
+        360,
+        300,
+        420
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "bram-stand",
@@ -4078,16 +4101,43 @@
       ],
       "species": "human",
       "direction": "left",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "bram_eat_01.png",
+          "bram_eat_02.png",
+          "bram_eat_03.png",
+          "bram_eat_04.png",
+          "bram_eat_05.png",
+          "bram_eat_06.png"
+        ],
+        "metadata": "bram_eat_animation.json",
+        "sheet": "bram_eat_sheet.png",
+        "gif": "bram_eat_loop.gif",
+        "preview": "bram_eat_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796088784097771571,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "2ede3335766f00f0dcba4bd5662535f4af83f94a30313ee7340e9c992b2789a2",
+        "visualNotes": "팔꿈치를 굽혀 양손과 발을 안정시킵니다. 입 쪽에 손을 올리고 고개를 앞쪽으로 숙이는 씹기 박자가 별도 빵을 빼도 읽힙니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T01:33:04.097437+00:00"
+      },
+      "verifiedFrames": 6,
+      "timing": [
+        210,
+        180,
+        160,
+        310,
+        210,
+        280
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "bram-drink",
@@ -4104,16 +4154,43 @@
       ],
       "species": "human",
       "direction": "left",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "bram_drink_01.png",
+          "bram_drink_02.png",
+          "bram_drink_03.png",
+          "bram_drink_04.png",
+          "bram_drink_05.png",
+          "bram_drink_06.png"
+        ],
+        "metadata": "bram_drink_animation.json",
+        "sheet": "bram_drink_sheet.png",
+        "gif": "bram_drink_loop.gif",
+        "preview": "bram_drink_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796088784320787203,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "e94d3e77fc454f8d200ba40cfd8b8aa458231f0992c74cc654c620009c477a56",
+        "visualNotes": "손을 올리고 목을 뒤로 젖히는 한 모금을 확인했습니다. 좌면과 두 발, 두꺼운 팔의 비율을 유지했고 그림 밖의 잔을 합성했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T01:33:04.320469+00:00"
+      },
+      "verifiedFrames": 6,
+      "timing": [
+        210,
+        170,
+        150,
+        300,
+        200,
+        270
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "bram-read",
@@ -4227,16 +4304,39 @@
       ],
       "species": "human",
       "direction": "left",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "bram_wake_01.png",
+          "bram_wake_02.png",
+          "bram_wake_03.png",
+          "bram_wake_04.png"
+        ],
+        "metadata": "bram_wake_animation.json",
+        "sheet": "bram_wake_sheet.png",
+        "gif": "bram_wake_loop.gif",
+        "preview": "bram_wake_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796088783562956608,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "48a2335a12bd6099dab732a3152e3e5f238ffadfc18db346e3aef18f4fb53566",
+        "visualNotes": "누운 y76의 머리·등에서 팔꿈치에 체중을 옮겨 넓은 어깨를 세웁니다. 마지막 두 장에서 신발이 바닥 가까이 내려오고 상체가 안정됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T01:33:03.562657+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        240,
+        180,
+        190,
+        380
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "bram-carry",
@@ -4301,16 +4401,39 @@
       ],
       "species": "human",
       "direction": "left",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "bram_deliver_01.png",
+          "bram_deliver_02.png",
+          "bram_deliver_03.png",
+          "bram_deliver_04.png"
+        ],
+        "metadata": "bram_deliver_animation.json",
+        "sheet": "bram_deliver_sheet.png",
+        "gif": "bram_deliver_loop.gif",
+        "preview": "bram_deliver_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796088783903696150,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "1da335a806d42118e041b62f4b9d2cae459d9bf01720f1ff0a70b079fae3ef0c",
+        "visualNotes": "양손을 가까이 대 하중을 받치고 무릎·골반에 지지한 채 팔꿈치를 펴 넘깁니다. 넓은 어깨와 두꺼운 팔이 끝까지 유지되고 손을 자연스럽게 내립니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T01:33:03.903421+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        220,
+        170,
+        290,
+        260
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "bram-talk",
@@ -61716,16 +61839,39 @@
       "direction": "left",
       "action": "seated",
       "species": "human",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "ethan_seated_01.png",
+          "ethan_seated_02.png",
+          "ethan_seated_03.png",
+          "ethan_seated_04.png"
+        ],
+        "metadata": "ethan_seated_animation.json",
+        "sheet": "ethan_seated_sheet.png",
+        "gif": "ethan_seated_loop.gif",
+        "preview": "ethan_seated_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796088784497526708,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "1a3020208e9ef88735c7fe63446734981ecbce71a2fb3f882517c2337d733162",
+        "visualNotes": "갈색 짧은 망토와 크림 소매, 회녹색 앞치마가 유지됩니다. 눈을 감으며 흉곽이 이완되어도 허벅지와 발은 같은 높이에 고정됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T01:33:04.497179+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        440,
+        360,
+        300,
+        420
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "ethan-stand",
@@ -61791,16 +61937,43 @@
       "direction": "left",
       "action": "eat",
       "species": "human",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "ethan_eat_01.png",
+          "ethan_eat_02.png",
+          "ethan_eat_03.png",
+          "ethan_eat_04.png",
+          "ethan_eat_05.png",
+          "ethan_eat_06.png"
+        ],
+        "metadata": "ethan_eat_animation.json",
+        "sheet": "ethan_eat_sheet.png",
+        "gif": "ethan_eat_loop.gif",
+        "preview": "ethan_eat_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796088784683325606,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "0b1c5bf088b522238b3416eb915b8dca75118ff86788134773cd615d7fe4b6cc",
+        "visualNotes": "손의 작은 빵 픽셀을 제거해 엄지와 손 외곽을 새로 칠했습니다. 고개를 앞쪽으로 숙인 한입이 18px에서 읽히고 별도 빵이 손에 맞습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T01:33:04.682938+00:00"
+      },
+      "verifiedFrames": 6,
+      "timing": [
+        210,
+        180,
+        160,
+        310,
+        210,
+        280
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "ethan-drink",
@@ -61817,16 +61990,43 @@
       "direction": "left",
       "action": "drink",
       "species": "human",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "ethan_drink_01.png",
+          "ethan_drink_02.png",
+          "ethan_drink_03.png",
+          "ethan_drink_04.png",
+          "ethan_drink_05.png",
+          "ethan_drink_06.png"
+        ],
+        "metadata": "ethan_drink_animation.json",
+        "sheet": "ethan_drink_sheet.png",
+        "gif": "ethan_drink_loop.gif",
+        "preview": "ethan_drink_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796088784870577922,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "ba6101f8f7d8fb779db3e2024be67228c64f37f44e67442ae0313c8a9d0a8148",
+        "visualNotes": "식사와 달리 입 앞까지 들어 올린 다음 목을 뒤로 젖힙니다. 별도 잔과 손을 원본·18px에서 대조하고 두 발 접지를 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T01:33:04.870345+00:00"
+      },
+      "verifiedFrames": 6,
+      "timing": [
+        210,
+        170,
+        150,
+        300,
+        200,
+        270
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "ethan-read",
@@ -65880,14 +66080,14 @@
       "revision": 0
     },
     "공통 생활 애니메이션": {
-      "done": 175,
+      "done": 183,
       "total": 216,
-      "framesDone": 840,
+      "framesDone": 880,
       "framesTotal": 1044,
       "unscoped": 0,
-      "generated": 175,
-      "filePassed": 175,
-      "visualPassed": 175,
+      "generated": 183,
+      "filePassed": 183,
+      "visualPassed": 183,
       "failed": 0,
       "revision": 0
     },
@@ -66073,14 +66273,14 @@
     }
   },
   "totals": {
-    "done": 662,
+    "done": 670,
     "total": 2327,
-    "framesDone": 1440,
+    "framesDone": 1480,
     "framesTotal": 6418,
     "unscoped": 0,
-    "generated": 662,
-    "filePassed": 662,
-    "visualPassed": 662,
+    "generated": 670,
+    "filePassed": 670,
+    "visualPassed": 670,
     "failed": 0,
     "revision": 0
   },
@@ -66091,11 +66291,6 @@
       "bram-portrait-06",
       "bram-portrait-07",
       "bram-portrait-09",
-      "bram-seated",
-      "bram-eat",
-      "bram-drink",
-      "bram-wake",
-      "bram-deliver",
       "belpina-portrait-06",
       "belpina-portrait-07",
       "belpina-portrait-08",
@@ -67738,9 +67933,6 @@
       "monster-17-portrait-bewildered",
       "monster-17-portrait-confident",
       "monster-17-portrait-moved",
-      "ethan-seated",
-      "ethan-eat",
-      "ethan-drink",
       "belpina-run-down",
       "belpina-run-left",
       "belpina-run-up",
@@ -67755,14 +67947,19 @@
       "player-run-right"
     ],
     "next": [
-      "bram-wake",
-      "bram-seated",
-      "bram-deliver",
-      "bram-eat",
-      "bram-drink",
-      "ethan-seated"
+      "bram-run-down",
+      "bram-run-up",
+      "bram-run-left",
+      "bram-run-right",
+      "bram-portrait-06",
+      "bram-portrait-07"
     ],
     "history": [
+      {
+        "at": "2026-12-01T01:33:39.990962+00:00",
+        "title": "브람과 에단의 착석 유지·생활 동작",
+        "detail": "이번 실행 신규 32개·140프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 670/2327개·1480/6418프레임. 브람 기상·착석·전달·식사·음주와 에단 착석·식사·음주를 게시했습니다. 브람의 두꺼운 위팔과 어깨, 에단의 크림 소매과 녹색 앞치마를 원화와 매 프레임 대조했습니다. 착석 위치와 침대·빵·잔의 합성은 96px·18px 미리보기에서 확인했습니다. 후보 상태의 브람 달리기 중 정면 3~5번의 반대편 팔과 착지 신발, 다른 세 방향은 검수 중입니다. 신규 bram-sit 4프레임, bram-seated 4프레임, bram-stand 4프레임, bram-eat 6프레임, bram-drink 6프레임, bram-sleep 4프레임, bram-wake 4프레임, bram-deliver 4프레임, kyle-sleep 4프레임, kyle-wake 4프레임, kyle-clean 4프레임, ethan-sit 4프레임, ethan-seated 4프레임, ethan-stand 4프레임, ethan-eat 6프레임, ethan-drink 6프레임, ethan-sleep 4프레임, ethan-wake 4프레임, kyle-run-down 6프레임, kyle-run-left 6프레임, kyle-run-up 6프레임, kyle-run-right 6프레임, ethan-run-down 6프레임, ethan-run-left 6프레임, ethan-run-up 6프레임, ethan-run-right 6프레임, exp-guild-partition-left 1프레임, exp-guild-partition-up 1프레임, exp-guild-partition-right 1프레임, exp-village-lantern-post 1프레임, exp-weather-rain-splash 4프레임, exp-ancient-knight-mana-wisp 4프레임."
+      },
       {
         "at": "2026-12-01T01:28:45.977051+00:00",
         "title": "카일·에단 4방향 달리기",
@@ -68415,9 +68612,7 @@
             "pending": []
           },
           "seated": {
-            "missing": [
-              "left"
-            ],
+            "missing": [],
             "pending": []
           },
           "stand": {
@@ -68425,15 +68620,11 @@
             "pending": []
           },
           "eat": {
-            "missing": [
-              "left"
-            ],
+            "missing": [],
             "pending": []
           },
           "drink": {
-            "missing": [
-              "left"
-            ],
+            "missing": [],
             "pending": []
           },
           "sleep": {
@@ -68441,15 +68632,11 @@
             "pending": []
           },
           "wake": {
-            "missing": [
-              "left"
-            ],
+            "missing": [],
             "pending": []
           },
           "deliver": {
-            "missing": [
-              "left"
-            ],
+            "missing": [],
             "pending": []
           },
           "run": {
@@ -68466,7 +68653,7 @@
             "pending": []
           }
         },
-        "actionsPending": 9
+        "actionsPending": 4
       },
       "belpina": {
         "directions": {
@@ -69717,9 +69904,7 @@
             "pending": []
           },
           "seated": {
-            "missing": [
-              "left"
-            ],
+            "missing": [],
             "pending": []
           },
           "stand": {
@@ -69727,15 +69912,11 @@
             "pending": []
           },
           "eat": {
-            "missing": [
-              "left"
-            ],
+            "missing": [],
             "pending": []
           },
           "drink": {
-            "missing": [
-              "left"
-            ],
+            "missing": [],
             "pending": []
           },
           "read": {
@@ -69775,7 +69956,7 @@
             "pending": []
           }
         },
-        "actionsPending": 3
+        "actionsPending": 0
       }
     },
     "expansionScope": {
@@ -69784,6 +69965,46 @@
       "registeredAssets": 39
     },
     "statusHistory": [
+      {
+        "at": "2026-12-01T01:34:37.915079+00:00",
+        "title": "브람 착석 유지 · 대기 → 완료",
+        "detail": "좌면 위 골반과 부츠의 지지를 유지하면서 넓은 가슴·어깨가 호흡에 맞춰 소폭 올라가고 천천히 이완됩니다. 두꺼운 위팔과 아래팔이 유지됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T01:34:37.915079+00:00",
+        "title": "브람 식사 · 대기 → 완료",
+        "detail": "팔꿈치를 굽혀 양손과 발을 안정시킵니다. 입 쪽에 손을 올리고 고개를 앞쪽으로 숙이는 씹기 박자가 별도 빵을 빼도 읽힙니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T01:34:37.915079+00:00",
+        "title": "브람 음주 · 대기 → 완료",
+        "detail": "손을 올리고 목을 뒤로 젖히는 한 모금을 확인했습니다. 좌면과 두 발, 두꺼운 팔의 비율을 유지했고 그림 밖의 잔을 합성했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T01:34:37.915079+00:00",
+        "title": "브람 기상 · 대기 → 완료",
+        "detail": "누운 y76의 머리·등에서 팔꿈치에 체중을 옮겨 넓은 어깨를 세웁니다. 마지막 두 장에서 신발이 바닥 가까이 내려오고 상체가 안정됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T01:34:37.915079+00:00",
+        "title": "브람 물건 전달 · 대기 → 완료",
+        "detail": "양손을 가까이 대 하중을 받치고 무릎·골반에 지지한 채 팔꿈치를 펴 넘깁니다. 넓은 어깨와 두꺼운 팔이 끝까지 유지되고 손을 자연스럽게 내립니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T01:34:37.915079+00:00",
+        "title": "에단 착석 유지 · 대기 → 완료",
+        "detail": "갈색 짧은 망토와 크림 소매, 회녹색 앞치마가 유지됩니다. 눈을 감으며 흉곽이 이완되어도 허벅지와 발은 같은 높이에 고정됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T01:34:37.915079+00:00",
+        "title": "에단 식사 · 대기 → 완료",
+        "detail": "손의 작은 빵 픽셀을 제거해 엄지와 손 외곽을 새로 칠했습니다. 고개를 앞쪽으로 숙인 한입이 18px에서 읽히고 별도 빵이 손에 맞습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T01:34:37.915079+00:00",
+        "title": "에단 음주 · 대기 → 완료",
+        "detail": "식사와 달리 입 앞까지 들어 올린 다음 목을 뒤로 젖힙니다. 별도 잔과 손을 원본·18px에서 대조하고 두 발 접지를 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
       {
         "at": "2026-12-01T01:29:44.486651+00:00",
         "title": "카일 후면 달리기 · 대기 → 완료",
@@ -69893,55 +70114,15 @@
         "at": "2026-12-01T01:21:45.205738+00:00",
         "title": "확장 · 마을 길목 등불 기둥 · 대기 → 완료",
         "detail": "호박색 발광부, 금속 기둥과 질감이 다른 돌 받침, 투명 배경을 48px 및 실제 축소에서 확인했습니다. 외부 길목 단독 배치 시안입니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T01:21:45.205738+00:00",
-        "title": "확장 · 지면 빗방울 튐 · 대기 → 완료",
-        "detail": "2026-11-30 사용자 플레이 피드백. 기존 4차 개발 작업을 중단하거나 덮어쓰지 말 것. 재개 후 현재 구현과 적용된 에셋, 기존 작업 목록을 먼저 대조하고 이미 해결된 항목은 증거 확인 후 중복 작업하지 않는다. 미적용 에셋 때문에 생긴 문제는 통합 후 재검수. #4 타일 건설 규격과 연계.\n1. 건축: 주인공이 배치 지정 위치에 인접해 직접 설치하는 짧은 동작/효과음/먼지 연출. 원거리 즉시 생성 방지, 연속 배치 편의, 접근 불가/취소/재료 차감/협동 충돌 검수. 구체 시간 및 조작은 미확정.\n2. 나무: 사용자 관찰상 움직임 부자연스러움. 줄기 고정, 잎/가지 중심 미세 흔들림, 바람 세기 연동. 비/눈/폭풍 환경 연출은 기존 날씨 시스템을 먼저 확인하고 확장. 스타듀밸리 등 유사 게임의 자연스러운 연출 참고하되 복제 금지.\n3. 축사: 스크린샷상 가축 대비 건물이 작아 보임. 원본 에셋/렌더링/임시 리소스 여부 확인. 캐릭터 규격을 건물에 강제하지 않고 가축 수용량, 타일 footprint, 실제 그림 비율, 입구/이동/상호작용 기준으로 결정. 구체 칸수 미확정.\n4. 검수: 기존 작업 완료 및 실제 에셋 통합 후 스크린샷/영상으로 비교. 공통 규격 오류가 확인되면 확산 방지 우선, 개별 미관은 일괄 수정. 현 상태는 사용자 관찰이며 원인 미검증. 기존 정상 기능 삭제 금지. 변경 전 충돌 여부 기록, 수정 후 회귀 검수."
-      },
-      {
-        "at": "2026-12-01T01:21:45.205738+00:00",
-        "title": "확장 · 고대기사 갑옷 밖 마력체 · 대기 → 완료",
-        "detail": "작은 투구형 눈과 청록색 핵은 높이만 소폭 이동하며 하단 꼬리가 늦게 굽습니다. 확대와 18px의 실제 4프레임 GIF 200/170/180/220ms를 두 주기 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T00:34:53.857436+00:00",
-        "title": "리리스 앉기 · 수정 필요 → 완료",
-        "detail": "사용자 최신 관찰 및 결정: 소피아와 나머지 캐릭터들은 서로 비슷하나 엘레나와 새 리리스만 그림체가 다름. 기존 엘레나를 전체 기준으로 삼던 규칙을 이 범위에서 변경한다. 소피아 및 다수 기존 캐릭터의 실제 PNG/초상화/SD를 나란히 비교하여 공통 스타일을 기준으로 엘레나와 리리스만 수정. 엘레나 기존 외모/의상, 리리스 #8 승인 은발/뿔/꼬리/날개 없음 유지. 얼굴형/눈/비율/외곽선/명암/팔레트/도트 밀도/실제 18px 표시 및 렌더러 차이 검수. 초상화와 SD 각각 기준 비교, 기본 원화 먼저 검증 후 해당 감정/애니메이션에 반영. 단순 스케일 변경으로 해결하지 말고 실제 원인 확인, 렌더러 문제라면 렌더러 수정. 다른 캐릭터 전체 재제작 금지. 영향받는 두 캐릭터의 신규 파생 에셋은 기준 확립 후 제작, 다른 작업 계속. #6/#7/#8 유지. 사용자 관찰 기반이며 현재 대화에서 실제 이미지 비교는 미수행. 독립 검수에서 실제 파일 나란히 비교 및 수정 전후 증거 제출."
-      },
-      {
-        "at": "2026-12-01T00:34:53.857436+00:00",
-        "title": "리리스 일어서기 · 수정 필요 → 완료",
-        "detail": "사용자 최신 관찰 및 결정: 소피아와 나머지 캐릭터들은 서로 비슷하나 엘레나와 새 리리스만 그림체가 다름. 기존 엘레나를 전체 기준으로 삼던 규칙을 이 범위에서 변경한다. 소피아 및 다수 기존 캐릭터의 실제 PNG/초상화/SD를 나란히 비교하여 공통 스타일을 기준으로 엘레나와 리리스만 수정. 엘레나 기존 외모/의상, 리리스 #8 승인 은발/뿔/꼬리/날개 없음 유지. 얼굴형/눈/비율/외곽선/명암/팔레트/도트 밀도/실제 18px 표시 및 렌더러 차이 검수. 초상화와 SD 각각 기준 비교, 기본 원화 먼저 검증 후 해당 감정/애니메이션에 반영. 단순 스케일 변경으로 해결하지 말고 실제 원인 확인, 렌더러 문제라면 렌더러 수정. 다른 캐릭터 전체 재제작 금지. 영향받는 두 캐릭터의 신규 파생 에셋은 기준 확립 후 제작, 다른 작업 계속. #6/#7/#8 유지. 사용자 관찰 기반이며 현재 대화에서 실제 이미지 비교는 미수행. 독립 검수에서 실제 파일 나란히 비교 및 수정 전후 증거 제출."
-      },
-      {
-        "at": "2026-12-01T00:33:10.914400+00:00",
-        "title": "엘레나 정면 정지 · 수정 필요 → 완료",
-        "detail": "사용자 최신 관찰 및 결정: 소피아와 나머지 캐릭터들은 서로 비슷하나 엘레나와 새 리리스만 그림체가 다름. 기존 엘레나를 전체 기준으로 삼던 규칙을 이 범위에서 변경한다. 소피아 및 다수 기존 캐릭터의 실제 PNG/초상화/SD를 나란히 비교하여 공통 스타일을 기준으로 엘레나와 리리스만 수정. 엘레나 기존 외모/의상, 리리스 #8 승인 은발/뿔/꼬리/날개 없음 유지. 얼굴형/눈/비율/외곽선/명암/팔레트/도트 밀도/실제 18px 표시 및 렌더러 차이 검수. 초상화와 SD 각각 기준 비교, 기본 원화 먼저 검증 후 해당 감정/애니메이션에 반영. 단순 스케일 변경으로 해결하지 말고 실제 원인 확인, 렌더러 문제라면 렌더러 수정. 다른 캐릭터 전체 재제작 금지. 영향받는 두 캐릭터의 신규 파생 에셋은 기준 확립 후 제작, 다른 작업 계속. #6/#7/#8 유지. 사용자 관찰 기반이며 현재 대화에서 실제 이미지 비교는 미수행. 독립 검수에서 실제 파일 나란히 비교 및 수정 전후 증거 제출."
-      },
-      {
-        "at": "2026-12-01T00:33:10.914400+00:00",
-        "title": "엘레나 좌측 정지 · 수정 필요 → 완료",
-        "detail": "사용자 최신 관찰 및 결정: 소피아와 나머지 캐릭터들은 서로 비슷하나 엘레나와 새 리리스만 그림체가 다름. 기존 엘레나를 전체 기준으로 삼던 규칙을 이 범위에서 변경한다. 소피아 및 다수 기존 캐릭터의 실제 PNG/초상화/SD를 나란히 비교하여 공통 스타일을 기준으로 엘레나와 리리스만 수정. 엘레나 기존 외모/의상, 리리스 #8 승인 은발/뿔/꼬리/날개 없음 유지. 얼굴형/눈/비율/외곽선/명암/팔레트/도트 밀도/실제 18px 표시 및 렌더러 차이 검수. 초상화와 SD 각각 기준 비교, 기본 원화 먼저 검증 후 해당 감정/애니메이션에 반영. 단순 스케일 변경으로 해결하지 말고 실제 원인 확인, 렌더러 문제라면 렌더러 수정. 다른 캐릭터 전체 재제작 금지. 영향받는 두 캐릭터의 신규 파생 에셋은 기준 확립 후 제작, 다른 작업 계속. #6/#7/#8 유지. 사용자 관찰 기반이며 현재 대화에서 실제 이미지 비교는 미수행. 독립 검수에서 실제 파일 나란히 비교 및 수정 전후 증거 제출."
-      },
-      {
-        "at": "2026-12-01T00:33:10.914400+00:00",
-        "title": "엘레나 후면 정지 · 수정 필요 → 완료",
-        "detail": "사용자 최신 관찰 및 결정: 소피아와 나머지 캐릭터들은 서로 비슷하나 엘레나와 새 리리스만 그림체가 다름. 기존 엘레나를 전체 기준으로 삼던 규칙을 이 범위에서 변경한다. 소피아 및 다수 기존 캐릭터의 실제 PNG/초상화/SD를 나란히 비교하여 공통 스타일을 기준으로 엘레나와 리리스만 수정. 엘레나 기존 외모/의상, 리리스 #8 승인 은발/뿔/꼬리/날개 없음 유지. 얼굴형/눈/비율/외곽선/명암/팔레트/도트 밀도/실제 18px 표시 및 렌더러 차이 검수. 초상화와 SD 각각 기준 비교, 기본 원화 먼저 검증 후 해당 감정/애니메이션에 반영. 단순 스케일 변경으로 해결하지 말고 실제 원인 확인, 렌더러 문제라면 렌더러 수정. 다른 캐릭터 전체 재제작 금지. 영향받는 두 캐릭터의 신규 파생 에셋은 기준 확립 후 제작, 다른 작업 계속. #6/#7/#8 유지. 사용자 관찰 기반이며 현재 대화에서 실제 이미지 비교는 미수행. 독립 검수에서 실제 파일 나란히 비교 및 수정 전후 증거 제출."
-      },
-      {
-        "at": "2026-12-01T00:33:10.914400+00:00",
-        "title": "엘레나 우측 정지 · 수정 필요 → 완료",
-        "detail": "사용자 최신 관찰 및 결정: 소피아와 나머지 캐릭터들은 서로 비슷하나 엘레나와 새 리리스만 그림체가 다름. 기존 엘레나를 전체 기준으로 삼던 규칙을 이 범위에서 변경한다. 소피아 및 다수 기존 캐릭터의 실제 PNG/초상화/SD를 나란히 비교하여 공통 스타일을 기준으로 엘레나와 리리스만 수정. 엘레나 기존 외모/의상, 리리스 #8 승인 은발/뿔/꼬리/날개 없음 유지. 얼굴형/눈/비율/외곽선/명암/팔레트/도트 밀도/실제 18px 표시 및 렌더러 차이 검수. 초상화와 SD 각각 기준 비교, 기본 원화 먼저 검증 후 해당 감정/애니메이션에 반영. 단순 스케일 변경으로 해결하지 말고 실제 원인 확인, 렌더러 문제라면 렌더러 수정. 다른 캐릭터 전체 재제작 금지. 영향받는 두 캐릭터의 신규 파생 에셋은 기준 확립 후 제작, 다른 작업 계속. #6/#7/#8 유지. 사용자 관찰 기반이며 현재 대화에서 실제 이미지 비교는 미수행. 독립 검수에서 실제 파일 나란히 비교 및 수정 전후 증거 제출."
       }
     ],
     "schedulerRun": {
-      "at": "2026-12-01T01:29:08.803985+00:00",
+      "at": "2026-12-01T01:34:01.984958+00:00",
       "status": "produced",
-      "detail": "이번 실행 신규 24개·100프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 662/2327개·1440/6418프레임. 카일 후향 팔 스윙 2/5번과 우향 반대 발 4~6번 수정본이 통과했습니다. 에단 4방향은 각 6프레임으로 접지·하중·비행과 어깨 망토 일관성을 독립 검수했습니다. 브람 기상·착석 유지·전달·식사·음주와 에단 착석 유지·식사·음주는 검수 중입니다. 신규 bram-sit 4프레임, bram-stand 4프레임, bram-sleep 4프레임, kyle-sleep 4프레임, kyle-wake 4프레임, kyle-clean 4프레임, ethan-sit 4프레임, ethan-stand 4프레임, ethan-sleep 4프레임, ethan-wake 4프레임, kyle-run-down 6프레임, kyle-run-left 6프레임, kyle-run-up 6프레임, kyle-run-right 6프레임, ethan-run-down 6프레임, ethan-run-left 6프레임, ethan-run-up 6프레임, ethan-run-right 6프레임, exp-guild-partition-left 1프레임, exp-guild-partition-up 1프레임, exp-guild-partition-right 1프레임, exp-village-lantern-post 1프레임, exp-weather-rain-splash 4프레임, exp-ancient-knight-mana-wisp 4프레임.",
-      "verifiedAssets": 662,
-      "verifiedFrames": 1440
+      "detail": "이번 실행 신규 32개·140프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 670/2327개·1480/6418프레임. 브람 기상·착석·전달·식사·음주와 에단 착석·식사·음주를 게시했습니다. 브람의 두꺼운 위팔과 어깨, 에단의 크림 소매과 녹색 앞치마를 원화와 매 프레임 대조했습니다. 착석 위치와 침대·빵·잔의 합성은 96px·18px 미리보기에서 확인했습니다. 후보 상태의 브람 달리기 중 정면 3~5번의 반대편 팔과 착지 신발, 다른 세 방향은 검수 중입니다. 신규 bram-sit 4프레임, bram-seated 4프레임, bram-stand 4프레임, bram-eat 6프레임, bram-drink 6프레임, bram-sleep 4프레임, bram-wake 4프레임, bram-deliver 4프레임, kyle-sleep 4프레임, kyle-wake 4프레임, kyle-clean 4프레임, ethan-sit 4프레임, ethan-seated 4프레임, ethan-stand 4프레임, ethan-eat 6프레임, ethan-drink 6프레임, ethan-sleep 4프레임, ethan-wake 4프레임, kyle-run-down 6프레임, kyle-run-left 6프레임, kyle-run-up 6프레임, kyle-run-right 6프레임, ethan-run-down 6프레임, ethan-run-left 6프레임, ethan-run-up 6프레임, ethan-run-right 6프레임, exp-guild-partition-left 1프레임, exp-guild-partition-up 1프레임, exp-guild-partition-right 1프레임, exp-village-lantern-post 1프레임, exp-weather-rain-splash 4프레임, exp-ancient-knight-mana-wisp 4프레임.",
+      "verifiedAssets": 670,
+      "verifiedFrames": 1480
     }
   },
-  "generatedAt": "2026-12-01T01:29:44.486651+00:00"
+  "generatedAt": "2026-12-01T01:34:37.915079+00:00"
 }

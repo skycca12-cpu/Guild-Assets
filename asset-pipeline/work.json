@@ -1,15 +1,16 @@
 {
   "next": [
-    "bram-wake",
-    "bram-seated",
-    "bram-deliver",
-    "bram-eat",
-    "bram-drink",
-    "ethan-seated",
-    "ethan-eat",
-    "ethan-drink"
+    "bram-run-down",
+    "bram-run-up",
+    "bram-run-left",
+    "bram-run-right"
   ],
   "history": [
+    {
+      "at": "2026-12-01T01:33:39.990962+00:00",
+      "title": "브람과 에단의 착석 유지·생활 동작",
+      "detail": "이번 실행 신규 32개·140프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 670/2327개·1480/6418프레임. 브람 기상·착석·전달·식사·음주와 에단 착석·식사·음주를 게시했습니다. 브람의 두꺼운 위팔과 어깨, 에단의 크림 소매과 녹색 앞치마를 원화와 매 프레임 대조했습니다. 착석 위치와 침대·빵·잔의 합성은 96px·18px 미리보기에서 확인했습니다. 후보 상태의 브람 달리기 중 정면 3~5번의 반대편 팔과 착지 신발, 다른 세 방향은 검수 중입니다. 신규 bram-sit 4프레임, bram-seated 4프레임, bram-stand 4프레임, bram-eat 6프레임, bram-drink 6프레임, bram-sleep 4프레임, bram-wake 4프레임, bram-deliver 4프레임, kyle-sleep 4프레임, kyle-wake 4프레임, kyle-clean 4프레임, ethan-sit 4프레임, ethan-seated 4프레임, ethan-stand 4프레임, ethan-eat 6프레임, ethan-drink 6프레임, ethan-sleep 4프레임, ethan-wake 4프레임, kyle-run-down 6프레임, kyle-run-left 6프레임, kyle-run-up 6프레임, kyle-run-right 6프레임, ethan-run-down 6프레임, ethan-run-left 6프레임, ethan-run-up 6프레임, ethan-run-right 6프레임, exp-guild-partition-left 1프레임, exp-guild-partition-up 1프레임, exp-guild-partition-right 1프레임, exp-village-lantern-post 1프레임, exp-weather-rain-splash 4프레임, exp-ancient-knight-mana-wisp 4프레임."
+    },
     {
       "at": "2026-12-01T01:28:45.977051+00:00",
       "title": "카일·에단 4방향 달리기",

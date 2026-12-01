@@ -1,0 +1,25 @@
+{
+  "pngs": [
+    "bram_deliver_01.png",
+    "bram_deliver_02.png",
+    "bram_deliver_03.png",
+    "bram_deliver_04.png"
+  ],
+  "durationsMs": [
+    220,
+    170,
+    290,
+    260
+  ],
+  "footAnchor": {
+    "x": 48,
+    "y": 92
+  },
+  "sheet": "bram_deliver_sheet.png",
+  "gif": "bram_deliver_loop.gif",
+  "gifLayout": "elena-review",
+  "preview": "bram_deliver_preview.png",
+  "sourceMetadata": "bram_deliver_animation.json",
+  "loop": false,
+  "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
+}
