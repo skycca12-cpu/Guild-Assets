@@ -1,0 +1,119 @@
+{
+  "characterId": "player",
+  "action": "read",
+  "direction": "left",
+  "frameSize": {
+    "width": 96,
+    "height": 96
+  },
+  "frameCount": 4,
+  "frameOrder": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "frameDurationsMs": [
+    280,
+    220,
+    270,
+    350
+  ],
+  "cycleDurationMs": 1120,
+  "poses": [
+    "ready",
+    "read",
+    "page-turn",
+    "settle"
+  ],
+  "footAnchor": {
+    "x": 48,
+    "y": 92
+  },
+  "propAnchors": {
+    "hand": [
+      {
+        "x": 43,
+        "y": 57
+      },
+      {
+        "x": 42,
+        "y": 57
+      },
+      {
+        "x": 44,
+        "y": 55
+      },
+      {
+        "x": 42,
+        "y": 58
+      }
+    ],
+    "convention": "96px 프레임 기준 손 접촉 좌표입니다. 실제 게임 장착은 미검증입니다."
+  },
+  "drawSize": 18,
+  "tileSize": 16,
+  "sampler": "nearest",
+  "loop": true,
+  "sheet": "player_read_sheet.png",
+  "frames": [
+    {
+      "x": 0,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "player_read_01.png"
+    },
+    {
+      "x": 96,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "player_read_02.png"
+    },
+    {
+      "x": 192,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "player_read_03.png"
+    },
+    {
+      "x": 288,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "player_read_04.png"
+    }
+  ],
+  "seatAnchor": {
+    "x": 71,
+    "y": 76
+  },
+  "furniturePreview": {
+    "assetId": "exp-guild-chair-left",
+    "layerOrder": [
+      "chair",
+      "actor"
+    ],
+    "seatAnchor": {
+      "x": 71,
+      "y": 76
+    },
+    "gameIntegration": "미검증"
+  },
+  "propBindings": {
+    "hand": {
+      "assetId": "exp-open-ledger",
+      "png": "exp-open-ledger.png",
+      "sourcePivot": {
+        "x": 12,
+        "y": 14
+      },
+      "previewSize": [
+        21,
+        19
+      ]
+    }
+  }
+}

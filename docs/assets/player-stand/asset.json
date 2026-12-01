@@ -1,0 +1,25 @@
+{
+  "pngs": [
+    "player_stand_01.png",
+    "player_stand_02.png",
+    "player_stand_03.png",
+    "player_stand_04.png"
+  ],
+  "durationsMs": [
+    160,
+    170,
+    160,
+    270
+  ],
+  "footAnchor": {
+    "x": 48,
+    "y": 92
+  },
+  "sheet": "player_stand_sheet.png",
+  "gif": "player_stand_loop.gif",
+  "gifLayout": "elena-review",
+  "preview": "player_stand_preview.png",
+  "sourceMetadata": "player_stand_animation.json",
+  "loop": false,
+  "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
+}

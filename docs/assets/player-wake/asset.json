@@ -1,0 +1,25 @@
+{
+  "pngs": [
+    "player_wake_01.png",
+    "player_wake_02.png",
+    "player_wake_03.png",
+    "player_wake_04.png"
+  ],
+  "durationsMs": [
+    240,
+    180,
+    190,
+    380
+  ],
+  "footAnchor": {
+    "x": 48,
+    "y": 92
+  },
+  "sheet": "player_wake_sheet.png",
+  "gif": "player_wake_loop.gif",
+  "gifLayout": "elena-review",
+  "preview": "player_wake_preview.png",
+  "sourceMetadata": "player_wake_animation.json",
+  "loop": false,
+  "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
+}

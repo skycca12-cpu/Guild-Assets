@@ -1,15 +1,21 @@
 {
   "next": [
-    "player-sit",
-    "player-seated",
-    "player-stand",
-    "player-sleep",
-    "player-wake",
-    "player-read",
-    "player-carry",
-    "player-deliver"
+    "player-eat",
+    "player-drink",
+    "player-clean",
+    "belpina-portrait-06",
+    "belpina-portrait-07",
+    "belpina-portrait-08",
+    "belpina-portrait-shy",
+    "belpina-portrait-tired",
+    "belpina-portrait-bewildered"
   ],
   "history": [
+    {
+      "at": "2026-12-01T02:26:52.800128+00:00",
+      "title": "주인공 생활 동작과 벨피나 대화 배경",
+      "detail": "이번 실행 신규 37개·136프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 5개·24프레임. 누적 711/2332개·1640/6423프레임. 주인공 착석 3개·수면/기상·독서·운반·전달을 확정된 얼굴 없는 후드와 같은 부츠·망토로 제작했습니다. 검수 증빙에서 눈 설명을 후드와 흉곽의 실제 움직임으로 고쳤습니다. 벨피나 배경은 지하 휴게실 시안으로, 검수한 표정 4개와 대화·비서 공용 레이어 순서를 확인했습니다. 주인공 식사·음주·청소를 이어서 제작합니다. 신규 belpina-sit 4프레임, belpina-seated 4프레임, belpina-stand 4프레임, belpina-eat 6프레임, belpina-drink 6프레임, belpina-read 4프레임, belpina-sleep 4프레임, belpina-wake 4프레임, belpina-carry 4프레임, belpina-deliver 4프레임, player-sit 4프레임, player-seated 4프레임, player-stand 4프레임, player-read 4프레임, player-sleep 4프레임, player-wake 4프레임, player-carry 4프레임, player-deliver 4프레임, belpina-reception-01 4프레임, belpina-reception-02 4프레임, belpina-reception-03 4프레임, belpina-reception-04 4프레임, belpina-reception-05 4프레임, belpina-reception-06 4프레임, belpina-reception-07 4프레임, belpina-portrait-dissatisfied 1프레임, belpina-portrait-confident 1프레임, belpina-portrait-moved 1프레임, belpina-run-down 6프레임, belpina-run-left 6프레임, belpina-run-up 6프레임, belpina-run-right 6프레임, exp-livestock-shelter-wide-down 1프레임, exp-livestock-shelter-wide-left 1프레임, exp-livestock-shelter-wide-up 1프레임, exp-livestock-shelter-wide-right 1프레임, belpina-dialogue-background 1프레임. 교체 bram-sit 4프레임, bram-seated 4프레임, bram-stand 4프레임, bram-eat 6프레임, bram-drink 6프레임."
+    },
     {
       "at": "2026-12-01T02:22:51.718599+00:00",
       "title": "벨피나 접수·음주·표정과 넓은 축사 시안",

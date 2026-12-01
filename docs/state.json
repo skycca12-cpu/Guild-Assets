@@ -8282,16 +8282,39 @@
       ],
       "species": "human",
       "direction": "left",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "player_sit_01.png",
+          "player_sit_02.png",
+          "player_sit_03.png",
+          "player_sit_04.png"
+        ],
+        "metadata": "player_sit_animation.json",
+        "sheet": "player_sit_sheet.png",
+        "gif": "player_sit_loop.gif",
+        "preview": "player_sit_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796091975470176559,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "43d6c74cc72c58c5004bc75b02c6ba543c4ddb2bfdfa1d3d30fe9ee16bf77f22",
+        "visualNotes": "후드 안을 검게 유지합니다. 골반이 뒤로 낮아지고 무릎과 발목이 굽으며 망토가 좌면까지 따라옵니다. 착석 유지와 같은 부츠 접지를 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T02:26:15.469863+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        180,
+        130,
+        140,
+        340
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "player-seated",
@@ -8308,16 +8331,39 @@
       ],
       "species": "human",
       "direction": "left",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "player_seated_01.png",
+          "player_seated_02.png",
+          "player_seated_03.png",
+          "player_seated_04.png"
+        ],
+        "metadata": "player_seated_animation.json",
+        "sheet": "player_seated_sheet.png",
+        "gif": "player_seated_loop.gif",
+        "preview": "player_seated_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796091975641990811,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "5ae0fa3ef107db728ea778c7a612073ee9b5fa19389617d2ab76694102f93dcd",
+        "visualNotes": "앉은 골반과 부츠 위치를 유지하고 후드와 어깨가 호흡에 맞춰 조금 움직입니다. 후드 안은 전 구간 가려집니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T02:26:15.643318+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        440,
+        360,
+        300,
+        420
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "player-stand",
@@ -8334,16 +8380,39 @@
       ],
       "species": "human",
       "direction": "left",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "player_stand_01.png",
+          "player_stand_02.png",
+          "player_stand_03.png",
+          "player_stand_04.png"
+        ],
+        "metadata": "player_stand_animation.json",
+        "sheet": "player_stand_sheet.png",
+        "gif": "player_stand_loop.gif",
+        "preview": "player_stand_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796091975826213077,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "3c1e0aac7b82b08968771831a04b3100939f05157d7dcbaf1c7c62068157d8d2",
+        "visualNotes": "상체를 발 앞으로 먼저 보내고 체중을 실은 후 무릎·골반이 펴집니다. 금테 망토가 자세 변화에 반응하고 검은 후드 내부를 유지합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T02:26:15.825933+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        160,
+        170,
+        160,
+        270
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "player-eat",
@@ -8410,16 +8479,39 @@
       ],
       "species": "human",
       "direction": "left",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "player_read_01.png",
+          "player_read_02.png",
+          "player_read_03.png",
+          "player_read_04.png"
+        ],
+        "metadata": "player_read_animation.json",
+        "sheet": "player_read_sheet.png",
+        "gif": "player_read_loop.gif",
+        "preview": "player_read_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796091976386151211,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "c551c1ea3dbb5a43dca4a68d275278e1b2298a8346508012e97eccfc200adb45",
+        "visualNotes": "장갑으로 책을 받치고 고개를 숙입니다. 페이지 쪽 손이 잠깐 올라왔다 돌아오며, 승인 장부와 손의 접점을 원본·18px 합성에서 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T02:26:16.385730+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        280,
+        220,
+        270,
+        350
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "player-sleep",
@@ -8436,16 +8528,39 @@
       ],
       "species": "human",
       "direction": "left",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "player_sleep_01.png",
+          "player_sleep_02.png",
+          "player_sleep_03.png",
+          "player_sleep_04.png"
+        ],
+        "metadata": "player_sleep_animation.json",
+        "sheet": "player_sleep_sheet.png",
+        "gif": "player_sleep_loop.gif",
+        "preview": "player_sleep_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796091976055053476,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "8d6478758e9b317d6950d477377664628864973810a0fd5f35b9a581f7ac9af7",
+        "visualNotes": "옆으로 누운 후드가 장갑 낀 팔뚝을 받침으로 사용하고 부츠가 매트리스에 놓입니다. 망토의 가슴·어깨 쪽 접힘이 호흡에 따라 조금 움직입니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T02:26:16.054742+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        560,
+        430,
+        520,
+        440
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "player-wake",
@@ -8462,16 +8577,39 @@
       ],
       "species": "human",
       "direction": "left",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "player_wake_01.png",
+          "player_wake_02.png",
+          "player_wake_03.png",
+          "player_wake_04.png"
+        ],
+        "metadata": "player_wake_animation.json",
+        "sheet": "player_wake_sheet.png",
+        "gif": "player_wake_loop.gif",
+        "preview": "player_wake_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796091976224434281,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "3e4c4403cd0385a67cace0979abbd0f6c9d05823c81761459260822c40c069bd",
+        "visualNotes": "팔꿈치를 짚으며 몸통과 후드가 함께 올라가고, 침대 가장자리에서 다리를 내린 뒤 두 발을 디뎁니다. 망토가 뒤에서 몸통을 따라옵니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T02:26:16.224189+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        240,
+        180,
+        190,
+        380
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "player-carry",
@@ -8488,16 +8626,39 @@
       ],
       "species": "human",
       "direction": "left",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "player_carry_01.png",
+          "player_carry_02.png",
+          "player_carry_03.png",
+          "player_carry_04.png"
+        ],
+        "metadata": "player_carry_animation.json",
+        "sheet": "player_carry_sheet.png",
+        "gif": "player_carry_loop.gif",
+        "preview": "player_carry_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796091976553666684,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "3919940b1fcc19ce4b5dff9889dd5255f4e0d12b58d9f1eed0b57d79adbad71e",
+        "visualNotes": "어깨 아래 가까운 두 장갑이 짐을 받치는 실루엣을 만들고 망토와 신발이 양쪽 지지발을 따라 이동합니다. 소품 없이 보폭 교대를 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T02:26:16.553159+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        170,
+        190,
+        190,
+        160
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "player-deliver",
@@ -8514,16 +8675,39 @@
       ],
       "species": "human",
       "direction": "left",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "player_deliver_01.png",
+          "player_deliver_02.png",
+          "player_deliver_03.png",
+          "player_deliver_04.png"
+        ],
+        "metadata": "player_deliver_animation.json",
+        "sheet": "player_deliver_sheet.png",
+        "gif": "player_deliver_loop.gif",
+        "preview": "player_deliver_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796091976729421673,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "7a0c06a777f56d58eab1e989c8a3188bda08d507f0147dbe17b46d2bba5c5575",
+        "visualNotes": "가슴을 앞으로 보내며 양 팔꿈치를 펴고 손바닥으로 물건을 건넨 뒤 팔을 내립니다. 운반과 다른 어깨·팔의 움직임과 두 부츠 지지를 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T02:26:16.729157+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        220,
+        170,
+        290,
+        260
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "player-talk",
@@ -66941,6 +67125,38 @@
         "source": "github",
         "url": "https://github.com/skycca12-cpu/Guild-Assets/issues/5"
       }
+    },
+    {
+      "id": "belpina-dialogue-background",
+      "category": "초상화",
+      "title": "벨피나 · 지하 길드 휴게실 배경",
+      "frames": 1,
+      "kind": "portrait-background",
+      "size": [
+        512,
+        512
+      ],
+      "interaction": false,
+      "character": "belpina",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "belpina-dialogue-background.png"
+        ],
+        "metadata": "asset.json"
+      },
+      "errors": [],
+      "updated": 1796091976876747620,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "7ff7490ccb6bfd0800d272c4f0db3c20c123e645148ffc2dec6716744fbca3c9",
+        "visualNotes": "512×512 불투명 지하 휴게실입니다. 어두운 석재 중앙과 화면 가장자리의 등불·책이 얼굴·손·날개를 가리지 않는지 기본 및 새 표정 3종을 176×192로 합성해 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T02:26:16.876254+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "지하 몬스터 길드 휴게실 시안. 512×512 고정 배경, 대화 및 비서 공용. 게임 배치와 연동 미검증."
     }
   ],
   "categories": {
@@ -66957,26 +67173,26 @@
       "revision": 0
     },
     "공통 생활 애니메이션": {
-      "done": 201,
+      "done": 209,
       "total": 216,
-      "framesDone": 972,
+      "framesDone": 1004,
       "framesTotal": 1044,
       "unscoped": 0,
-      "generated": 201,
-      "filePassed": 201,
-      "visualPassed": 201,
+      "generated": 209,
+      "filePassed": 209,
+      "visualPassed": 209,
       "failed": 0,
       "revision": 0
     },
     "초상화": {
-      "done": 117,
-      "total": 724,
-      "framesDone": 117,
-      "framesTotal": 724,
+      "done": 118,
+      "total": 725,
+      "framesDone": 118,
+      "framesTotal": 725,
       "unscoped": 0,
-      "generated": 117,
-      "filePassed": 117,
-      "visualPassed": 117,
+      "generated": 118,
+      "filePassed": 118,
+      "visualPassed": 118,
       "failed": 0,
       "revision": 0
     },
@@ -67150,14 +67366,14 @@
     }
   },
   "totals": {
-    "done": 702,
-    "total": 2331,
-    "framesDone": 1607,
-    "framesTotal": 6422,
+    "done": 711,
+    "total": 2332,
+    "framesDone": 1640,
+    "framesTotal": 6423,
     "unscoped": 0,
-    "generated": 702,
-    "filePassed": 702,
-    "visualPassed": 702,
+    "generated": 711,
+    "filePassed": 711,
+    "visualPassed": 711,
     "failed": 0,
     "revision": 0
   },
@@ -67181,16 +67397,8 @@
       "player-portrait-07",
       "player-portrait-08",
       "player-portrait-09",
-      "player-sit",
-      "player-seated",
-      "player-stand",
       "player-eat",
       "player-drink",
-      "player-read",
-      "player-sleep",
-      "player-wake",
-      "player-carry",
-      "player-deliver",
       "player-clean",
       "secretary-01-portrait-01",
       "secretary-01-portrait-02",
@@ -68796,14 +69004,19 @@
       "player-run-right"
     ],
     "next": [
-      "player-sit",
-      "player-seated",
-      "player-stand",
-      "player-sleep",
-      "player-wake",
-      "player-read"
+      "player-eat",
+      "player-drink",
+      "player-clean",
+      "belpina-portrait-06",
+      "belpina-portrait-07",
+      "belpina-portrait-08"
     ],
     "history": [
+      {
+        "at": "2026-12-01T02:26:52.800128+00:00",
+        "title": "주인공 생활 동작과 벨피나 대화 배경",
+        "detail": "이번 실행 신규 37개·136프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 5개·24프레임. 누적 711/2332개·1640/6423프레임. 주인공 착석 3개·수면/기상·독서·운반·전달을 확정된 얼굴 없는 후드와 같은 부츠·망토로 제작했습니다. 검수 증빙에서 눈 설명을 후드와 흉곽의 실제 움직임으로 고쳤습니다. 벨피나 배경은 지하 휴게실 시안으로, 검수한 표정 4개와 대화·비서 공용 레이어 순서를 확인했습니다. 주인공 식사·음주·청소를 이어서 제작합니다. 신규 belpina-sit 4프레임, belpina-seated 4프레임, belpina-stand 4프레임, belpina-eat 6프레임, belpina-drink 6프레임, belpina-read 4프레임, belpina-sleep 4프레임, belpina-wake 4프레임, belpina-carry 4프레임, belpina-deliver 4프레임, player-sit 4프레임, player-seated 4프레임, player-stand 4프레임, player-read 4프레임, player-sleep 4프레임, player-wake 4프레임, player-carry 4프레임, player-deliver 4프레임, belpina-reception-01 4프레임, belpina-reception-02 4프레임, belpina-reception-03 4프레임, belpina-reception-04 4프레임, belpina-reception-05 4프레임, belpina-reception-06 4프레임, belpina-reception-07 4프레임, belpina-portrait-dissatisfied 1프레임, belpina-portrait-confident 1프레임, belpina-portrait-moved 1프레임, belpina-run-down 6프레임, belpina-run-left 6프레임, belpina-run-up 6프레임, belpina-run-right 6프레임, exp-livestock-shelter-wide-down 1프레임, exp-livestock-shelter-wide-left 1프레임, exp-livestock-shelter-wide-up 1프레임, exp-livestock-shelter-wide-right 1프레임, belpina-dialogue-background 1프레임. 교체 bram-sit 4프레임, bram-seated 4프레임, bram-stand 4프레임, bram-eat 6프레임, bram-drink 6프레임."
+      },
       {
         "at": "2026-12-01T02:22:51.718599+00:00",
         "title": "벨피나 접수·음주·표정과 넓은 축사 시안",
@@ -69679,51 +69892,35 @@
             "pending": []
           },
           "sit": {
-            "missing": [
-              "left"
-            ],
+            "missing": [],
             "pending": []
           },
           "seated": {
-            "missing": [
-              "left"
-            ],
+            "missing": [],
             "pending": []
           },
           "stand": {
-            "missing": [
-              "left"
-            ],
+            "missing": [],
             "pending": []
           },
           "read": {
-            "missing": [
-              "left"
-            ],
+            "missing": [],
             "pending": []
           },
           "sleep": {
-            "missing": [
-              "left"
-            ],
+            "missing": [],
             "pending": []
           },
           "wake": {
-            "missing": [
-              "left"
-            ],
+            "missing": [],
             "pending": []
           },
           "carry": {
-            "missing": [
-              "left"
-            ],
+            "missing": [],
             "pending": []
           },
           "deliver": {
-            "missing": [
-              "left"
-            ],
+            "missing": [],
             "pending": []
           },
           "run": {
@@ -69736,7 +69933,7 @@
             "pending": []
           }
         },
-        "actionsPending": 34
+        "actionsPending": 26
       },
       "secretary-01": {
         "directions": {},
@@ -70936,6 +71133,51 @@
     },
     "statusHistory": [
       {
+        "at": "2026-12-01T02:27:54.683444+00:00",
+        "title": "주인공 앉기 · 대기 → 완료",
+        "detail": "후드 안을 검게 유지합니다. 골반이 뒤로 낮아지고 무릎과 발목이 굽으며 망토가 좌면까지 따라옵니다. 착석 유지와 같은 부츠 접지를 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T02:27:54.683444+00:00",
+        "title": "주인공 착석 유지 · 대기 → 완료",
+        "detail": "앉은 골반과 부츠 위치를 유지하고 후드와 어깨가 호흡에 맞춰 조금 움직입니다. 후드 안은 전 구간 가려집니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T02:27:54.683444+00:00",
+        "title": "주인공 일어서기 · 대기 → 완료",
+        "detail": "상체를 발 앞으로 먼저 보내고 체중을 실은 후 무릎·골반이 펴집니다. 금테 망토가 자세 변화에 반응하고 검은 후드 내부를 유지합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T02:27:54.683444+00:00",
+        "title": "주인공 독서 · 대기 → 완료",
+        "detail": "장갑으로 책을 받치고 고개를 숙입니다. 페이지 쪽 손이 잠깐 올라왔다 돌아오며, 승인 장부와 손의 접점을 원본·18px 합성에서 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T02:27:54.683444+00:00",
+        "title": "주인공 수면 · 대기 → 완료",
+        "detail": "옆으로 누운 후드가 장갑 낀 팔뚝을 받침으로 사용하고 부츠가 매트리스에 놓입니다. 망토의 가슴·어깨 쪽 접힘이 호흡에 따라 조금 움직입니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T02:27:54.683444+00:00",
+        "title": "주인공 기상 · 대기 → 완료",
+        "detail": "팔꿈치를 짚으며 몸통과 후드가 함께 올라가고, 침대 가장자리에서 다리를 내린 뒤 두 발을 디뎁니다. 망토가 뒤에서 몸통을 따라옵니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T02:27:54.683444+00:00",
+        "title": "주인공 운반 · 대기 → 완료",
+        "detail": "어깨 아래 가까운 두 장갑이 짐을 받치는 실루엣을 만들고 망토와 신발이 양쪽 지지발을 따라 이동합니다. 소품 없이 보폭 교대를 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T02:27:54.683444+00:00",
+        "title": "주인공 물건 전달 · 대기 → 완료",
+        "detail": "가슴을 앞으로 보내며 양 팔꿈치를 펴고 손바닥으로 물건을 건넨 뒤 팔을 내립니다. 운반과 다른 어깨·팔의 움직임과 두 부츠 지지를 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T02:27:54.683444+00:00",
+        "title": "벨피나 · 지하 길드 휴게실 배경 · 대기 → 완료",
+        "detail": "512×512 불투명 지하 휴게실입니다. 어두운 석재 중앙과 화면 가장자리의 등불·책이 얼굴·손·날개를 가리지 않는지 기본 및 새 표정 3종을 176×192로 합성해 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
         "at": "2026-12-01T02:23:52.644397+00:00",
         "title": "벨피나 음주 · 대기 → 완료",
         "detail": "4번을 다시 그려 입과 턱이 확실히 위로 움직이고 가슴이 뒤로 기웁니다. 팔꿈치와 그립이 올라가며 손을 내리면 원래 좌향 착석으로 돌아옵니다. 회전한 잔이 입 가까이에 닿는 합성을 확대·18px로 검수했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
@@ -71039,60 +71281,15 @@
         "at": "2026-12-01T02:16:05.186606+00:00",
         "title": "벨피나 수면 · 대기 → 완료",
         "detail": "눈을 감은 옆 자세에서 팔뚝으로 얼굴을 받치고 몸과 신발이 같은 매트리스에 놓입니다. 위쪽 어깨와 접힌 날개가 늦게 움직이며 차분하게 돌아옵니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T02:16:05.186606+00:00",
-        "title": "벨피나 기상 · 대기 → 완료",
-        "detail": "수면에서 이어지는 옆 자세로 시작해 팔을 받치고 상체를 일으킨 뒤 발을 매트리스 아래로 내립니다. 머리카락·날개의 뒤따름과 마지막 걸터앉는 자세를 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T02:16:05.186606+00:00",
-        "title": "벨피나 운반 · 대기 → 완료",
-        "detail": "배 가까이 모은 두 손을 유지하고 짧은 보폭으로 체중을 옮깁니다. 긴 치마 아래 신발이 교대하고 날개는 등 쪽에 머뭅니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T02:16:05.186606+00:00",
-        "title": "벨피나 물건 전달 · 대기 → 완료",
-        "detail": "몸 앞의 그립에서 두 손을 펴면서 가슴과 체중이 앞쪽으로 갑니다. 손을 펴 건넨 뒤 자세를 회복합니다. 원화와 소품을 제거한 실루엣을 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T02:16:05.186606+00:00",
-        "title": "벨피나 정면 달리기 · 대기 → 완료",
-        "detail": "화면 왼발과 오른발이 반 주기마다 지지하고 반대편 팔이 앞에 옵니다. 양발이 뜨는 두 구간에서 날개는 접힌 상태입니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T02:16:05.186606+00:00",
-        "title": "벨피나 좌측 달리기 · 대기 → 완료",
-        "detail": "가까운 연보라 소매와 부츠의 밝기가 반 주기마다 앞뒤로 바뀌며 두 차례 비행에서 지면과 여백이 생깁니다. 날개를 펴지 않고 두 발로 추진합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T02:16:05.186606+00:00",
-        "title": "벨피나 후면 달리기 · 대기 → 완료",
-        "detail": "후향에서 양발의 접지와 반대편 팔이 하중 구간을 따라 교대합니다. 머리 레이어와 날개, 어두운 청록색 치맛단을 유지합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T02:16:05.186606+00:00",
-        "title": "벨피나 우측 달리기 · 대기 → 완료",
-        "detail": "가까운 소매가 후반에 앞으로 나오고 가까운 부츠는 뒤로 갑니다. 뿔·긴 머리·날개 윗선과 접지·비행을 모두 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T01:37:27.752082+00:00",
-        "title": "브람 정면 달리기 · 대기 → 완료",
-        "detail": "3~5번을 다시 그려 전반에는 화면 왼쪽 발과 오른쪽 팔, 후반에는 화면 오른쪽 발과 왼쪽 팔이 하중을 받습니다. 양쪽 팔의 두께, 노란 스카프와 부츠를 유지하고 두 비행을 18px에서 검수했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T01:37:27.752082+00:00",
-        "title": "브람 좌측 달리기 · 대기 → 완료",
-        "detail": "접지에서 밝은 가까운 상완·주먹과 부츠의 앞뒤가 바뀝니다. 원본에서 뒤꿈치가 떠 있고 3·6번의 표시 지면에도 여백이 있습니다. 승인 수염·조끼와 넓은 어깨를 유지합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
       }
     ],
     "schedulerRun": {
-      "at": "2026-12-01T02:23:15.666130+00:00",
+      "at": "2026-12-01T02:27:17.660741+00:00",
       "status": "produced",
-      "detail": "이번 실행 신규 28개·103프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 5개·24프레임. 누적 702/2331개·1607/6422프레임. 벨피나 접수 7개를 순서·높이·손의 펼침으로 구분했습니다. 음주는 4번 몸을 뒤로 젖히는 포즈를 다시 그렸으며 손 그립을 중심으로 기울인 잔을 합성해 검수했습니다. 불만·자신감·감동을 기존 초상화 ID로 연결했습니다. 기존 축사는 보존하고 #5의 시각 문제에 대응하는 네 방향 확대 시안을 게시했습니다. 실제 가축의 진입·가림·수용량과 접수 소품은 게임에서 검증해야 합니다. 신규 belpina-sit 4프레임, belpina-seated 4프레임, belpina-stand 4프레임, belpina-eat 6프레임, belpina-drink 6프레임, belpina-read 4프레임, belpina-sleep 4프레임, belpina-wake 4프레임, belpina-carry 4프레임, belpina-deliver 4프레임, belpina-reception-01 4프레임, belpina-reception-02 4프레임, belpina-reception-03 4프레임, belpina-reception-04 4프레임, belpina-reception-05 4프레임, belpina-reception-06 4프레임, belpina-reception-07 4프레임, belpina-portrait-dissatisfied 1프레임, belpina-portrait-confident 1프레임, belpina-portrait-moved 1프레임, belpina-run-down 6프레임, belpina-run-left 6프레임, belpina-run-up 6프레임, belpina-run-right 6프레임, exp-livestock-shelter-wide-down 1프레임, exp-livestock-shelter-wide-left 1프레임, exp-livestock-shelter-wide-up 1프레임, exp-livestock-shelter-wide-right 1프레임. 교체 bram-sit 4프레임, bram-seated 4프레임, bram-stand 4프레임, bram-eat 6프레임, bram-drink 6프레임.",
-      "verifiedAssets": 702,
-      "verifiedFrames": 1607
+      "detail": "이번 실행 신규 37개·136프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 5개·24프레임. 누적 711/2332개·1640/6423프레임. 주인공 착석 3개·수면/기상·독서·운반·전달을 확정된 얼굴 없는 후드와 같은 부츠·망토로 제작했습니다. 검수 증빙에서 눈 설명을 후드와 흉곽의 실제 움직임으로 고쳤습니다. 벨피나 배경은 지하 휴게실 시안으로, 검수한 표정 4개와 대화·비서 공용 레이어 순서를 확인했습니다. 주인공 식사·음주·청소를 이어서 제작합니다. 신규 belpina-sit 4프레임, belpina-seated 4프레임, belpina-stand 4프레임, belpina-eat 6프레임, belpina-drink 6프레임, belpina-read 4프레임, belpina-sleep 4프레임, belpina-wake 4프레임, belpina-carry 4프레임, belpina-deliver 4프레임, player-sit 4프레임, player-seated 4프레임, player-stand 4프레임, player-read 4프레임, player-sleep 4프레임, player-wake 4프레임, player-carry 4프레임, player-deliver 4프레임, belpina-reception-01 4프레임, belpina-reception-02 4프레임, belpina-reception-03 4프레임, belpina-reception-04 4프레임, belpina-reception-05 4프레임, belpina-reception-06 4프레임, belpina-reception-07 4프레임, belpina-portrait-dissatisfied 1프레임, belpina-portrait-confident 1프레임, belpina-portrait-moved 1프레임, belpina-run-down 6프레임, belpina-run-left 6프레임, belpina-run-up 6프레임, belpina-run-right 6프레임, exp-livestock-shelter-wide-down 1프레임, exp-livestock-shelter-wide-left 1프레임, exp-livestock-shelter-wide-up 1프레임, exp-livestock-shelter-wide-right 1프레임, belpina-dialogue-background 1프레임. 교체 bram-sit 4프레임, bram-seated 4프레임, bram-stand 4프레임, bram-eat 6프레임, bram-drink 6프레임.",
+      "verifiedAssets": 711,
+      "verifiedFrames": 1640
     }
   },
-  "generatedAt": "2026-12-01T02:23:52.644397+00:00"
+  "generatedAt": "2026-12-01T02:27:54.683444+00:00"
 }

@@ -400,6 +400,18 @@
           "available": true,
           "image": "assets/belpina-portrait-teasing/belpina-portrait-teasing.png"
         }
+      },
+      "background": {
+        "assetId": "belpina-dialogue-background",
+        "image": "assets/belpina-dialogue-background/belpina-dialogue-background.png",
+        "size": [
+          512,
+          512
+        ],
+        "drawOrder": [
+          "background",
+          "portrait"
+        ]
       }
     },
     "kyle": {

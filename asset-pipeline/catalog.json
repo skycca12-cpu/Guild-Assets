@@ -32509,5 +32509,18 @@
     "designAssumption": "붉은 기와와 짙은 목재, 아이보리 박공을 지닌 두 칸형 외관. 기존 축사의 별도 확장 시안이다.",
     "variantOf": "farm-11",
     "integration": "배치, 충돌·가축 진입 및 수용량은 게임에서 검증해야 함."
+  },
+  {
+    "id": "belpina-dialogue-background",
+    "category": "초상화",
+    "title": "벨피나 · 지하 길드 휴게실 배경",
+    "frames": 1,
+    "kind": "portrait-background",
+    "size": [
+      512,
+      512
+    ],
+    "interaction": false,
+    "character": "belpina"
   }
 ]

@@ -1,0 +1,25 @@
+{
+  "pngs": [
+    "player_deliver_01.png",
+    "player_deliver_02.png",
+    "player_deliver_03.png",
+    "player_deliver_04.png"
+  ],
+  "durationsMs": [
+    220,
+    170,
+    290,
+    260
+  ],
+  "footAnchor": {
+    "x": 48,
+    "y": 92
+  },
+  "sheet": "player_deliver_sheet.png",
+  "gif": "player_deliver_loop.gif",
+  "gifLayout": "elena-review",
+  "preview": "player_deliver_preview.png",
+  "sourceMetadata": "player_deliver_animation.json",
+  "loop": false,
+  "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
+}
