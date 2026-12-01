@@ -1,10 +1,14 @@
 {
   "next": [
-    "토끼 수인 추가 표정 14종의 외형·귀·손·의상 하단 합성 검수",
-    "토끼 수인 의뢰 게시판·보물상자 전용 동작 후보 다듬기",
-    "실제 게임 배치와 트리거는 연동 단계에서 확인"
+    "엘프 길잡이 기본 초상화의 하단 보정, 작은 대화 카드용 새 감정과 길목 쉼터 배경",
+    "남은 종족별 행동·감정은 기존 카탈로그의 ID에서 계속 제작"
   ],
   "history": [
+    {
+      "at": "2026-12-01T06:12:22.182386+00:00",
+      "title": "토끼 수인 공통 표정 15종과 탐색 동작",
+      "detail": "이번 실행 신규 60개·113프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 1개·1프레임. 누적 1019/2379개·2374/6501프레임. 토끼 수인의 14개 추가 감정으로 공통 표정 15종을 연결했습니다. 초상화의 둥근 치맛단이 카드 안에서 닫혀 보이는 문제를 자체·독립 재검수에서 발견해 기본을 포함한 정확한 프레임 하단을 보정했습니다. 탐색의 의뢰 게시판 열람과 낮은 상자 열기는 별도 본동작으로 18px/GIF 두 주기를 검증했습니다. 이미 완료한 정면·왼쪽 걷기 및 드워프 앉기·일어서기도 유사 자세 결함을 재검수했습니다. 게임 런타임의 가구 연결은 미검증입니다. 신규 secretary-03-portrait-01 1프레임, secretary-03-portrait-02 1프레임, secretary-03-portrait-03 1프레임, secretary-03-portrait-04 1프레임, secretary-03-portrait-05 1프레임, secretary-03-portrait-06 1프레임, secretary-03-portrait-07 1프레임, secretary-03-portrait-08 1프레임, secretary-03-portrait-09 1프레임, adventurer-04-action-01 4프레임, adventurer-04-action-10 4프레임, adventurer-04-common-471 4프레임, adventurer-04-common-472 4프레임, adventurer-04-common-473 4프레임, adventurer-04-common-474 6프레임, adventurer-04-common-475 6프레임, adventurer-04-common-476 4프레임, adventurer-04-common-477 4프레임, adventurer-04-common-478 4프레임, adventurer-04-common-479 4프레임, adventurer-04-common-480 4프레임, adventurer-04-common-481 4프레임, adventurer-04-common-482 6프레임, adventurer-04-common-483 6프레임, secretary-03-portrait-dissatisfied 1프레임, secretary-03-portrait-shy 1프레임, secretary-03-portrait-serious 1프레임, secretary-03-portrait-tired 1프레임, secretary-03-portrait-bewildered 1프레임, secretary-03-portrait-confident 1프레임, secretary-03-portrait-moved 1프레임, adventurer-03-portrait-dissatisfied 1프레임, adventurer-03-portrait-shy 1프레임, adventurer-03-portrait-tired 1프레임, adventurer-03-portrait-bewildered 1프레임, adventurer-03-portrait-moved 1프레임, adventurer-04-portrait-gentle-smile 1프레임, adventurer-04-portrait-broad-laugh 1프레임, adventurer-04-portrait-surprise 1프레임, adventurer-04-portrait-flustered 1프레임, adventurer-04-portrait-angry 1프레임, adventurer-04-portrait-dissatisfied 1프레임, adventurer-04-portrait-sad 1프레임, adventurer-04-portrait-shy 1프레임, adventurer-04-portrait-serious 1프레임, adventurer-04-portrait-thoughtful 1프레임, adventurer-04-portrait-tired 1프레임, adventurer-04-portrait-bewildered 1프레임, adventurer-04-portrait-confident 1프레임, adventurer-04-portrait-moved 1프레임, adventurer-04-dialogue-background 1프레임, exp-farm-carrot-winter-field 1프레임, exp-village-orchard-apple-summer-unripe 1프레임, exp-greenhouse-seedling-tray 1프레임, exp-village-orchard-apple-blossom 1프레임, exp-farm-herb-bundle-dried 1프레임, exp-village-orchard-apple-autumn-picked 1프레임, exp-farm-herb-bundle-fresh 1프레임, exp-farm-wheat-winter-field 1프레임, secretary-03-dialogue-background 1프레임. 교체 adventurer-04-portrait 1프레임."
+    },
     {
       "at": "2026-12-01T06:07:40.227973+00:00",
       "title": "비서 후보 3 공통 표정 15종과 윙크",

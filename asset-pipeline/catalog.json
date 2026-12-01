@@ -7107,7 +7107,9 @@
       96
     ],
     "species": "rabbit-person",
-    "role": "herbalist"
+    "role": "herbalist",
+    "action": "board-read",
+    "direction": "left"
   },
   {
     "id": "adventurer-04-action-02",
@@ -7242,7 +7244,9 @@
       96
     ],
     "species": "rabbit-person",
-    "role": "herbalist"
+    "role": "herbalist",
+    "action": "open-chest",
+    "direction": "left"
   },
   {
     "id": "adventurer-04-common-471",

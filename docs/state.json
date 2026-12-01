@@ -18585,14 +18585,14 @@
         "metadata": "asset.json"
       },
       "errors": [],
-      "updated": 1796104674104032991,
+      "updated": 1796105466274183974,
       "quality": {
         "filesGenerated": true,
         "fileCheck": "passed",
         "visualCheck": "passed",
-        "signature": "e66f0467c523603b2f09d1c2de85771ca4e8c15d98ed42d66312f80c0f07294a",
-        "visualNotes": "두 귀와 짧은 잿빛 머리, 대각 여밈 의상과 잎 장식을 기존 기준과 대조했습니다. 손목과 깍지 낀 손 아래의 붉은 옷자락을 카드 하단까지 이어 그렸습니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다.",
-        "visualCheckedAt": "2026-12-01T05:57:54.103724+00:00"
+        "signature": "16ec28646af6ddeaf833f4770a083b60e261ff356912516c40045b8d61bbbdae",
+        "visualNotes": "처음 게시한 새 구도를 다시 대조해 둥근 옷 끝이 카드 안에서 닫혀 보이던 부분을 바로잡았습니다. 손이 완성된 아래의 붉은 옷감 전체가 화면 아래까지 계속됩니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다.",
+        "visualCheckedAt": "2026-12-01T06:11:06.273724+00:00"
       },
       "verifiedFrames": 1,
       "portraitCrop": "waist-to-bottom-edge",
@@ -18612,16 +18612,41 @@
       ],
       "species": "rabbit-person",
       "role": "herbalist",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "action": "board-read",
+      "direction": "left",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "adventurer-04_board-read_01.png",
+          "adventurer-04_board-read_02.png",
+          "adventurer-04_board-read_03.png",
+          "adventurer-04_board-read_04.png"
+        ],
+        "metadata": "adventurer-04_board-read_animation.json",
+        "sheet": "adventurer-04_board-read_sheet.png",
+        "gif": "adventurer-04_board-read_loop.gif",
+        "preview": "adventurer-04_board-read_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796105473621073925,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "386b0776d16009eeaf8704957d9ddf8cfa962b9bc43983d635092918cc33977a",
+        "visualNotes": "발을 같은 위치에 두고 눈과 턱을 위로 듭니다. 얼굴 가까이에서 검지로 높이 있는 곳을 짚고 눈이 표식을 따라가며 손을 내립니다. 책을 갖고 앉는 독서와 구분됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T06:11:13.620752+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        290,
+        210,
+        350,
+        290
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "adventurer-04-action-02",
@@ -18837,16 +18862,41 @@
       ],
       "species": "rabbit-person",
       "role": "herbalist",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "action": "open-chest",
+      "direction": "left",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "adventurer-04_open-chest_01.png",
+          "adventurer-04_open-chest_02.png",
+          "adventurer-04_open-chest_03.png",
+          "adventurer-04_open-chest_04.png"
+        ],
+        "metadata": "adventurer-04_open-chest_animation.json",
+        "sheet": "adventurer-04_open-chest_sheet.png",
+        "gif": "adventurer-04_open-chest_loop.gif",
+        "preview": "adventurer-04_open-chest_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796105473836747897,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "02292efa55a96ae245aeb0d2d31bda4a0d1912fe2cd8327fa0b6cad190d33f90",
+        "visualNotes": "발과 굽힌 무릎이 지지하고 몸통 균형이 유지됩니다. 한 손과 다른 손이 낮은 곳을 찾은 뒤 손목 하나의 호가 위로 이어집니다. 상자 없는 원본 및 승인 상자를 겹친 활짝 열기 미리보기에서 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T06:11:13.836255+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        260,
+        200,
+        250,
+        340
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "adventurer-04-common-471",
@@ -55747,16 +55797,26 @@
       "expression": "gentle-smile",
       "species": "rabbit-person",
       "role": "herbalist",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "adventurer-04-portrait-gentle-smile.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796105466714203467,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "d5e0f87446b847d3dee515cd115e93de02eaa75b87908a72ca30af526c349617",
+        "visualNotes": "고개를 기울이고 작은 미소를 띠며 허리 쪽 손이 자연스럽게 내려옵니다. 작은 잎과 두 귀 외곽은 온전히 보입니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다.",
+        "visualCheckedAt": "2026-12-01T06:11:06.713822+00:00"
+      },
+      "verifiedFrames": 1,
+      "portraitCrop": "waist-to-bottom-edge",
+      "notes": "512×512 투명 상반신 초상화. 의상이 카드 하단에 자연스럽게 이어집니다."
     },
     {
       "id": "adventurer-04-portrait-broad-laugh",
@@ -55773,16 +55833,26 @@
       "expression": "broad-laugh",
       "species": "rabbit-person",
       "role": "herbalist",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "adventurer-04-portrait-broad-laugh.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796105467181628590,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "e3aa5175e928866fea9884975581729f8088ec135a28cb1cc3da00486c0ee74d",
+        "visualNotes": "가슴에 한 손을 얹고 눈이 반달로 닫히고 입이 열리며 웃습니다. 뒤로 향한 두 귀와 반대 손의 실루엣이 읽힙니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다.",
+        "visualCheckedAt": "2026-12-01T06:11:07.181178+00:00"
+      },
+      "verifiedFrames": 1,
+      "portraitCrop": "waist-to-bottom-edge",
+      "notes": "512×512 투명 상반신 초상화. 의상이 카드 하단에 자연스럽게 이어집니다."
     },
     {
       "id": "adventurer-04-portrait-surprise",
@@ -55799,16 +55869,26 @@
       "expression": "surprise",
       "species": "rabbit-person",
       "role": "herbalist",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "adventurer-04-portrait-surprise.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796105467725436996,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "632fe693e0f8b8c9587f5e60aaa170e76422cbfc0b67a2ecb1c50b379a119c2b",
+        "visualNotes": "넓어진 눈과 올라간 한 손바닥, 열린 다섯 손가락이 긴장한 자세를 나타냅니다. 양쪽 귀와 손은 카드 안에 들어옵니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다.",
+        "visualCheckedAt": "2026-12-01T06:11:07.725124+00:00"
+      },
+      "verifiedFrames": 1,
+      "portraitCrop": "waist-to-bottom-edge",
+      "notes": "512×512 투명 상반신 초상화. 의상이 카드 하단에 자연스럽게 이어집니다."
     },
     {
       "id": "adventurer-04-portrait-flustered",
@@ -55825,16 +55905,26 @@
       "expression": "flustered",
       "species": "rabbit-person",
       "role": "herbalist",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "adventurer-04-portrait-flustered.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796105470430329342,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "1844726766b17d2ba827f53cadaf684d6cf768f30f005f16bc14716d343f76e7",
+        "visualNotes": "붉어진 볼과 옆으로 비낀 눈, 귀 아래 머리 가까이 든 손이 당황을 표현합니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다.",
+        "visualCheckedAt": "2026-12-01T06:11:10.429729+00:00"
+      },
+      "verifiedFrames": 1,
+      "portraitCrop": "waist-to-bottom-edge",
+      "notes": "512×512 투명 상반신 초상화. 의상이 카드 하단에 자연스럽게 이어집니다."
     },
     {
       "id": "adventurer-04-portrait-angry",
@@ -55851,16 +55941,26 @@
       "expression": "angry",
       "species": "rabbit-person",
       "role": "herbalist",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "adventurer-04-portrait-angry.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796105470935224682,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "dfcce73f99be8f11d23561af93c31b069953e909a0299c2ba4ca85009df41436",
+        "visualNotes": "강한 눈썹과 허리에 붙인 주먹, 각진 어깨로 화남이 읽힙니다. 손과 귀의 외곽이 온전합니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다.",
+        "visualCheckedAt": "2026-12-01T06:11:10.935041+00:00"
+      },
+      "verifiedFrames": 1,
+      "portraitCrop": "waist-to-bottom-edge",
+      "notes": "512×512 투명 상반신 초상화. 의상이 카드 하단에 자연스럽게 이어집니다."
     },
     {
       "id": "adventurer-04-portrait-dissatisfied",
@@ -55877,16 +55977,26 @@
       "expression": "dissatisfied",
       "species": "rabbit-person",
       "role": "herbalist",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "adventurer-04-portrait-dissatisfied.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796105471430445108,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "cb52de39720c659ced77e8bb35ec498508c002b6165d9be1cdf204dcb1a0ea0e",
+        "visualNotes": "비스듬한 눈과 눌린 입, 교차한 팔이 화남과 구분됩니다. 손과 귀가 경계에 닿지 않습니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다.",
+        "visualCheckedAt": "2026-12-01T06:11:11.428530+00:00"
+      },
+      "verifiedFrames": 1,
+      "portraitCrop": "waist-to-bottom-edge",
+      "notes": "512×512 투명 상반신 초상화. 의상이 카드 하단에 자연스럽게 이어집니다."
     },
     {
       "id": "adventurer-04-portrait-sad",
@@ -55903,16 +56013,26 @@
       "expression": "sad",
       "species": "rabbit-person",
       "role": "herbalist",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "adventurer-04-portrait-sad.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796105471910007829,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "76beaf7aacb4908ed52b69747d8182f4190a0cb6aca865a8435b14c2ce47a94d",
+        "visualNotes": "고개와 눈이 내려가고 한 손이 다른 팔목을 잡습니다. 늘어진 손가락 아래로 옷감이 보입니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다.",
+        "visualCheckedAt": "2026-12-01T06:11:11.909538+00:00"
+      },
+      "verifiedFrames": 1,
+      "portraitCrop": "waist-to-bottom-edge",
+      "notes": "512×512 투명 상반신 초상화. 의상이 카드 하단에 자연스럽게 이어집니다."
     },
     {
       "id": "adventurer-04-portrait-shy",
@@ -55929,16 +56049,26 @@
       "expression": "shy",
       "species": "rabbit-person",
       "role": "herbalist",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "adventurer-04-portrait-shy.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796105472332192632,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "ba20c11a875839a767948d57286ef333edd2374dc6de30bdcba9460857a73d6d",
+        "visualNotes": "시선을 낮추고 볼이 붉어지며 양손이 가슴 가까이에서 조심스럽게 만납니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다.",
+        "visualCheckedAt": "2026-12-01T06:11:12.331733+00:00"
+      },
+      "verifiedFrames": 1,
+      "portraitCrop": "waist-to-bottom-edge",
+      "notes": "512×512 투명 상반신 초상화. 의상이 카드 하단에 자연스럽게 이어집니다."
     },
     {
       "id": "adventurer-04-portrait-serious",
@@ -55955,16 +56085,26 @@
       "expression": "serious",
       "species": "rabbit-person",
       "role": "herbalist",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "adventurer-04-portrait-serious.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796105468165524205,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "f29586124a22283047b498ab6c377b800d400d5895f497569c6de02692dbc15a",
+        "visualNotes": "정면을 보고 설명하듯 손 하나를 펴며 반대 손은 허리에서 지지합니다. 옷자락의 넓은 면이 카드 가장자리까지 자연스럽게 이어집니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다.",
+        "visualCheckedAt": "2026-12-01T06:11:08.165223+00:00"
+      },
+      "verifiedFrames": 1,
+      "portraitCrop": "waist-to-bottom-edge",
+      "notes": "512×512 투명 상반신 초상화. 의상이 카드 하단에 자연스럽게 이어집니다."
     },
     {
       "id": "adventurer-04-portrait-thoughtful",
@@ -55981,16 +56121,26 @@
       "expression": "thoughtful",
       "species": "rabbit-person",
       "role": "herbalist",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "adventurer-04-portrait-thoughtful.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796105468555738346,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "a1b8287a6536c3612d25fcca8d2ae87f6c72c2acfc0bb5ca91adf433488a78ad",
+        "visualNotes": "턱에 댄 손이 반대 팔에 지지되고 시선이 위옆으로 향해 고민이 읽힙니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다.",
+        "visualCheckedAt": "2026-12-01T06:11:08.555186+00:00"
+      },
+      "verifiedFrames": 1,
+      "portraitCrop": "waist-to-bottom-edge",
+      "notes": "512×512 투명 상반신 초상화. 의상이 카드 하단에 자연스럽게 이어집니다."
     },
     {
       "id": "adventurer-04-portrait-tired",
@@ -56007,16 +56157,26 @@
       "expression": "tired",
       "species": "rabbit-person",
       "role": "herbalist",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "adventurer-04-portrait-tired.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796105469502419970,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "9aed44bc6eff6ec5728d4b59123243c151f31bde299eab19cad4f7b9da465608",
+        "visualNotes": "어깨와 눈이 내려가고 한 손으로 뺨을 지탱합니다. 귀가 머리와 연결된 상태에서 끝이 처집니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다.",
+        "visualCheckedAt": "2026-12-01T06:11:09.501601+00:00"
+      },
+      "verifiedFrames": 1,
+      "portraitCrop": "waist-to-bottom-edge",
+      "notes": "512×512 투명 상반신 초상화. 의상이 카드 하단에 자연스럽게 이어집니다."
     },
     {
       "id": "adventurer-04-portrait-bewildered",
@@ -56033,16 +56193,26 @@
       "expression": "bewildered",
       "species": "rabbit-person",
       "role": "herbalist",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "adventurer-04-portrait-bewildered.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796105472940091736,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "73b36c229c5c4b5830b5a820f4bf46a52fd1877933cbff6949d471f8c7a33f12",
+        "visualNotes": "옆으로 기울인 얼굴과 허리 높이에 편 손이 강한 놀람 몸짓과 다릅니다. 밖으로 뻗은 손가락도 카드 안에 보입니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다.",
+        "visualCheckedAt": "2026-12-01T06:11:12.939712+00:00"
+      },
+      "verifiedFrames": 1,
+      "portraitCrop": "waist-to-bottom-edge",
+      "notes": "512×512 투명 상반신 초상화. 의상이 카드 하단에 자연스럽게 이어집니다."
     },
     {
       "id": "adventurer-04-portrait-confident",
@@ -56059,16 +56229,26 @@
       "expression": "confident",
       "species": "rabbit-person",
       "role": "herbalist",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "adventurer-04-portrait-confident.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796105469027390718,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "75a894628b796d8261c91beda067352507fae46468b0a61b88668e3c85679335",
+        "visualNotes": "어깨를 펴고 턱을 약간 들며 두 손으로 허리를 잡습니다. 옷 여밈과 잎 장식이 선명합니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다.",
+        "visualCheckedAt": "2026-12-01T06:11:09.027077+00:00"
+      },
+      "verifiedFrames": 1,
+      "portraitCrop": "waist-to-bottom-edge",
+      "notes": "512×512 투명 상반신 초상화. 의상이 카드 하단에 자연스럽게 이어집니다."
     },
     {
       "id": "adventurer-04-portrait-moved",
@@ -56085,16 +56265,26 @@
       "expression": "moved",
       "species": "rabbit-person",
       "role": "herbalist",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "adventurer-04-portrait-moved.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796105469981427436,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "763f6a3236d9ba7e67d6a657ce574d18bb862ae92e42a40abd5096c102766609",
+        "visualNotes": "가슴 근처로 두 손을 가져오며 눈빛과 입이 부드러워집니다. 원래 귀와 의상 무늬를 유지합니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다.",
+        "visualCheckedAt": "2026-12-01T06:11:09.981098+00:00"
+      },
+      "verifiedFrames": 1,
+      "portraitCrop": "waist-to-bottom-edge",
+      "notes": "512×512 투명 상반신 초상화. 의상이 카드 하단에 자연스럽게 이어집니다."
     },
     {
       "id": "adventurer-05-portrait-gentle-smile",
@@ -73379,14 +73569,14 @@
       "revision": 0
     },
     "초상화": {
-      "done": 250,
+      "done": 264,
       "total": 735,
-      "framesDone": 250,
+      "framesDone": 264,
       "framesTotal": 735,
       "unscoped": 0,
-      "generated": 250,
-      "filePassed": 250,
-      "visualPassed": 250,
+      "generated": 264,
+      "filePassed": 264,
+      "visualPassed": 264,
       "failed": 0,
       "revision": 0
     },
@@ -73403,14 +73593,14 @@
       "revision": 0
     },
     "모험가 10직업": {
-      "done": 95,
+      "done": 97,
       "total": 354,
-      "framesDone": 396,
+      "framesDone": 404,
       "framesTotal": 1464,
       "unscoped": 0,
-      "generated": 95,
-      "filePassed": 95,
-      "visualPassed": 95,
+      "generated": 97,
+      "filePassed": 97,
+      "visualPassed": 97,
       "failed": 0,
       "revision": 0
     },
@@ -73560,14 +73750,14 @@
     }
   },
   "totals": {
-    "done": 1003,
+    "done": 1019,
     "total": 2379,
-    "framesDone": 2352,
+    "framesDone": 2374,
     "framesTotal": 6501,
     "unscoped": 0,
-    "generated": 1003,
-    "filePassed": 1003,
-    "visualPassed": 1003,
+    "generated": 1019,
+    "filePassed": 1019,
+    "visualPassed": 1019,
     "failed": 0,
     "revision": 0
   },
@@ -73677,7 +73867,6 @@
       "adventurer-03-action-08",
       "adventurer-03-action-09",
       "adventurer-03-action-10",
-      "adventurer-04-action-01",
       "adventurer-04-action-02",
       "adventurer-04-action-03",
       "adventurer-04-action-04",
@@ -73686,7 +73875,6 @@
       "adventurer-04-action-07",
       "adventurer-04-action-08",
       "adventurer-04-action-09",
-      "adventurer-04-action-10",
       "adventurer-05-static-down",
       "adventurer-05-idle-down",
       "adventurer-05-walk-down",
@@ -74615,20 +74803,6 @@
       "adventurer-02-portrait-bewildered",
       "adventurer-02-portrait-confident",
       "adventurer-02-portrait-moved",
-      "adventurer-04-portrait-gentle-smile",
-      "adventurer-04-portrait-broad-laugh",
-      "adventurer-04-portrait-surprise",
-      "adventurer-04-portrait-flustered",
-      "adventurer-04-portrait-angry",
-      "adventurer-04-portrait-dissatisfied",
-      "adventurer-04-portrait-sad",
-      "adventurer-04-portrait-shy",
-      "adventurer-04-portrait-serious",
-      "adventurer-04-portrait-thoughtful",
-      "adventurer-04-portrait-tired",
-      "adventurer-04-portrait-bewildered",
-      "adventurer-04-portrait-confident",
-      "adventurer-04-portrait-moved",
       "adventurer-05-portrait-gentle-smile",
       "adventurer-05-portrait-broad-laugh",
       "adventurer-05-portrait-surprise",
@@ -74961,6 +75135,11 @@
       "secretary-04-portrait-06"
     ],
     "history": [
+      {
+        "at": "2026-12-01T06:12:22.182386+00:00",
+        "title": "토끼 수인 공통 표정 15종과 탐색 동작",
+        "detail": "이번 실행 신규 60개·113프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 1개·1프레임. 누적 1019/2379개·2374/6501프레임. 토끼 수인의 14개 추가 감정으로 공통 표정 15종을 연결했습니다. 초상화의 둥근 치맛단이 카드 안에서 닫혀 보이는 문제를 자체·독립 재검수에서 발견해 기본을 포함한 정확한 프레임 하단을 보정했습니다. 탐색의 의뢰 게시판 열람과 낮은 상자 열기는 별도 본동작으로 18px/GIF 두 주기를 검증했습니다. 이미 완료한 정면·왼쪽 걷기 및 드워프 앉기·일어서기도 유사 자세 결함을 재검수했습니다. 게임 런타임의 가구 연결은 미검증입니다. 신규 secretary-03-portrait-01 1프레임, secretary-03-portrait-02 1프레임, secretary-03-portrait-03 1프레임, secretary-03-portrait-04 1프레임, secretary-03-portrait-05 1프레임, secretary-03-portrait-06 1프레임, secretary-03-portrait-07 1프레임, secretary-03-portrait-08 1프레임, secretary-03-portrait-09 1프레임, adventurer-04-action-01 4프레임, adventurer-04-action-10 4프레임, adventurer-04-common-471 4프레임, adventurer-04-common-472 4프레임, adventurer-04-common-473 4프레임, adventurer-04-common-474 6프레임, adventurer-04-common-475 6프레임, adventurer-04-common-476 4프레임, adventurer-04-common-477 4프레임, adventurer-04-common-478 4프레임, adventurer-04-common-479 4프레임, adventurer-04-common-480 4프레임, adventurer-04-common-481 4프레임, adventurer-04-common-482 6프레임, adventurer-04-common-483 6프레임, secretary-03-portrait-dissatisfied 1프레임, secretary-03-portrait-shy 1프레임, secretary-03-portrait-serious 1프레임, secretary-03-portrait-tired 1프레임, secretary-03-portrait-bewildered 1프레임, secretary-03-portrait-confident 1프레임, secretary-03-portrait-moved 1프레임, adventurer-03-portrait-dissatisfied 1프레임, adventurer-03-portrait-shy 1프레임, adventurer-03-portrait-tired 1프레임, adventurer-03-portrait-bewildered 1프레임, adventurer-03-portrait-moved 1프레임, adventurer-04-portrait-gentle-smile 1프레임, adventurer-04-portrait-broad-laugh 1프레임, adventurer-04-portrait-surprise 1프레임, adventurer-04-portrait-flustered 1프레임, adventurer-04-portrait-angry 1프레임, adventurer-04-portrait-dissatisfied 1프레임, adventurer-04-portrait-sad 1프레임, adventurer-04-portrait-shy 1프레임, adventurer-04-portrait-serious 1프레임, adventurer-04-portrait-thoughtful 1프레임, adventurer-04-portrait-tired 1프레임, adventurer-04-portrait-bewildered 1프레임, adventurer-04-portrait-confident 1프레임, adventurer-04-portrait-moved 1프레임, adventurer-04-dialogue-background 1프레임, exp-farm-carrot-winter-field 1프레임, exp-village-orchard-apple-summer-unripe 1프레임, exp-greenhouse-seedling-tray 1프레임, exp-village-orchard-apple-blossom 1프레임, exp-farm-herb-bundle-dried 1프레임, exp-village-orchard-apple-autumn-picked 1프레임, exp-farm-herb-bundle-fresh 1프레임, exp-farm-wheat-winter-field 1프레임, secretary-03-dialogue-background 1프레임. 교체 adventurer-04-portrait 1프레임."
+      },
       {
         "at": "2026-12-01T06:07:40.227973+00:00",
         "title": "비서 후보 3 공통 표정 15종과 윙크",
@@ -76350,6 +76529,14 @@
             "missing": [],
             "pending": []
           },
+          "board-read": {
+            "missing": [],
+            "pending": []
+          },
+          "open-chest": {
+            "missing": [],
+            "pending": []
+          },
           "sit": {
             "missing": [],
             "pending": []
@@ -76407,7 +76594,7 @@
             "pending": []
           }
         },
-        "actionsPending": 10
+        "actionsPending": 8
       },
       "adventurer-05": {
         "directions": {
@@ -77435,6 +77622,86 @@
     },
     "statusHistory": [
       {
+        "at": "2026-12-01T06:14:11.301357+00:00",
+        "title": "의뢰 게시판 열람 · 대기 → 완료",
+        "detail": "발을 같은 위치에 두고 눈과 턱을 위로 듭니다. 얼굴 가까이에서 검지로 높이 있는 곳을 짚고 눈이 표식을 따라가며 손을 내립니다. 책을 갖고 앉는 독서와 구분됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T06:14:11.301357+00:00",
+        "title": "보물상자 열기 · 대기 → 완료",
+        "detail": "발과 굽힌 무릎이 지지하고 몸통 균형이 유지됩니다. 한 손과 다른 손이 낮은 곳을 찾은 뒤 손목 하나의 호가 위로 이어집니다. 상자 없는 원본 및 승인 상자를 겹친 활짝 열기 미리보기에서 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T06:14:11.301357+00:00",
+        "title": "모험가 4 · 가벼운 미소 · 대기 → 완료",
+        "detail": "고개를 기울이고 작은 미소를 띠며 허리 쪽 손이 자연스럽게 내려옵니다. 작은 잎과 두 귀 외곽은 온전히 보입니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
+      },
+      {
+        "at": "2026-12-01T06:14:11.301357+00:00",
+        "title": "모험가 4 · 활짝 웃음 · 대기 → 완료",
+        "detail": "가슴에 한 손을 얹고 눈이 반달로 닫히고 입이 열리며 웃습니다. 뒤로 향한 두 귀와 반대 손의 실루엣이 읽힙니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
+      },
+      {
+        "at": "2026-12-01T06:14:11.301357+00:00",
+        "title": "모험가 4 · 놀람 · 대기 → 완료",
+        "detail": "넓어진 눈과 올라간 한 손바닥, 열린 다섯 손가락이 긴장한 자세를 나타냅니다. 양쪽 귀와 손은 카드 안에 들어옵니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
+      },
+      {
+        "at": "2026-12-01T06:14:11.301357+00:00",
+        "title": "모험가 4 · 당황 · 대기 → 완료",
+        "detail": "붉어진 볼과 옆으로 비낀 눈, 귀 아래 머리 가까이 든 손이 당황을 표현합니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
+      },
+      {
+        "at": "2026-12-01T06:14:11.301357+00:00",
+        "title": "모험가 4 · 화남 · 대기 → 완료",
+        "detail": "강한 눈썹과 허리에 붙인 주먹, 각진 어깨로 화남이 읽힙니다. 손과 귀의 외곽이 온전합니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
+      },
+      {
+        "at": "2026-12-01T06:14:11.301357+00:00",
+        "title": "모험가 4 · 불만 · 대기 → 완료",
+        "detail": "비스듬한 눈과 눌린 입, 교차한 팔이 화남과 구분됩니다. 손과 귀가 경계에 닿지 않습니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
+      },
+      {
+        "at": "2026-12-01T06:14:11.301357+00:00",
+        "title": "모험가 4 · 슬픔 · 대기 → 완료",
+        "detail": "고개와 눈이 내려가고 한 손이 다른 팔목을 잡습니다. 늘어진 손가락 아래로 옷감이 보입니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
+      },
+      {
+        "at": "2026-12-01T06:14:11.301357+00:00",
+        "title": "모험가 4 · 부끄러움 · 대기 → 완료",
+        "detail": "시선을 낮추고 볼이 붉어지며 양손이 가슴 가까이에서 조심스럽게 만납니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
+      },
+      {
+        "at": "2026-12-01T06:14:11.301357+00:00",
+        "title": "모험가 4 · 진지함 · 대기 → 완료",
+        "detail": "정면을 보고 설명하듯 손 하나를 펴며 반대 손은 허리에서 지지합니다. 옷자락의 넓은 면이 카드 가장자리까지 자연스럽게 이어집니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
+      },
+      {
+        "at": "2026-12-01T06:14:11.301357+00:00",
+        "title": "모험가 4 · 고민 · 대기 → 완료",
+        "detail": "턱에 댄 손이 반대 팔에 지지되고 시선이 위옆으로 향해 고민이 읽힙니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
+      },
+      {
+        "at": "2026-12-01T06:14:11.301357+00:00",
+        "title": "모험가 4 · 피곤함 · 대기 → 완료",
+        "detail": "어깨와 눈이 내려가고 한 손으로 뺨을 지탱합니다. 귀가 머리와 연결된 상태에서 끝이 처집니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
+      },
+      {
+        "at": "2026-12-01T06:14:11.301357+00:00",
+        "title": "모험가 4 · 어이없음 · 대기 → 완료",
+        "detail": "옆으로 기울인 얼굴과 허리 높이에 편 손이 강한 놀람 몸짓과 다릅니다. 밖으로 뻗은 손가락도 카드 안에 보입니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
+      },
+      {
+        "at": "2026-12-01T06:14:11.301357+00:00",
+        "title": "모험가 4 · 자신감 · 대기 → 완료",
+        "detail": "어깨를 펴고 턱을 약간 들며 두 손으로 허리를 잡습니다. 옷 여밈과 잎 장식이 선명합니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
+      },
+      {
+        "at": "2026-12-01T06:14:11.301357+00:00",
+        "title": "모험가 4 · 감동 · 대기 → 완료",
+        "detail": "가슴 근처로 두 손을 가져오며 눈빛과 입이 부드러워집니다. 원래 귀와 의상 무늬를 유지합니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
+      },
+      {
         "at": "2026-12-01T06:09:24.871204+00:00",
         "title": "비서 후보 3 기쁨 · 대기 → 완료",
         "detail": "고개를 살짝 기울이고 부드럽게 올린 입꼬리로 가벼운 미소를 표현합니다. 두 손과 문서주머니 외곽이 온전히 보입니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
@@ -77503,95 +77770,15 @@
         "at": "2026-12-01T06:09:24.871204+00:00",
         "title": "비서 후보 3 · 자신감 · 대기 → 완료",
         "detail": "곧게 편 어깨와 든 턱이 자신감을 나타냅니다. 허리띠의 두 손, 은빛 앞머리와 청회색 주머니가 맞습니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
-      },
-      {
-        "at": "2026-12-01T06:09:24.871204+00:00",
-        "title": "비서 후보 3 · 감동 · 대기 → 완료",
-        "detail": "부드러운 눈빛과 가슴에 얹은 손, 반대팔의 지지로 감동을 표현합니다. 허리 가방과 양손은 전부 카드 안에 있습니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
-      },
-      {
-        "at": "2026-12-01T06:05:24.440480+00:00",
-        "title": "비서 후보 3 기본 · 대기 → 완료",
-        "detail": "짧은 검은 물결 머리의 한쪽 은빛 머리, 세 잠금쇠의 자주색 조끼, 남청 소매와 청회색 문서 주머니로 새 일반 비서 후보의 외형을 설정했습니다. 두 손과 주머니가 하단보다 위에 놓입니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
-      },
-      {
-        "at": "2026-12-01T06:05:24.440480+00:00",
-        "title": "모험가 4 식사 · 대기 → 완료",
-        "detail": "착석한 골반과 두 부츠가 고정된 상태에서 손이 집은 것을 입으로 옮깁니다. 숙인 턱과 씹고 내리는 동작으로 식사임을 구분할 수 있습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T06:05:24.440480+00:00",
-        "title": "모험가 4 음주 · 대기 → 완료",
-        "detail": "골반과 발이 의자 없이도 안정적으로 보이며 굽힌 손목이 입에 가까워지고 턱이 위뒤로 움직입니다. 식사 자세와 구분됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T06:05:24.440480+00:00",
-        "title": "모험가 4 수면 · 대기 → 완료",
-        "detail": "옆으로 누운 몸이 팔에 머리를 기대고 흉곽과 옷이 작게 움직입니다. 골반과 몸 아래 지지를 유지해 18px에서도 눈감은 수면 자세가 읽힙니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T06:05:24.440480+00:00",
-        "title": "모험가 4 기상 · 대기 → 완료",
-        "detail": "수면 마지막과 같은 높이에서 팔이 먼저 가슴을 지지한 뒤 부츠가 내려가며 앉은 자세로 안정됩니다. 가구 없는 상태와 승인 침대에 합성한 미리보기에서 지지점을 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T06:05:24.440480+00:00",
-        "title": "모험가 4 운반 · 대기 → 완료",
-        "detail": "가슴 앞에서 짐을 받드는 손의 높이가 유지되고 앞부츠가 짧게 이동한 뒤 반대쪽이 뒤따릅니다. 발이 무게를 순차적으로 받습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T06:05:24.440480+00:00",
-        "title": "모험가 4 물건 전달 · 대기 → 완료",
-        "detail": "고정된 두 발 위에서 골반과 몸통이 가볍게 기울고 두 손을 벌려 앞으로 건네며 나중에 손이 돌아옵니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T06:05:24.440480+00:00",
-        "title": "모험가 4 쓰러지기 · 대기 → 완료",
-        "detail": "머리와 몸통이 앞으로 기울고 굽는 무릎과 손으로 하중이 넘어갑니다. 이어 팔꿈치와 옆구리로 낮아지며 마지막 자세의 머리가 팔에 놓입니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T06:05:24.440480+00:00",
-        "title": "모험가 4 다시 일어서기 · 대기 → 완료",
-        "detail": "쓰러지기 마지막에서 머리를 들고 손과 무릎을 차례로 지지합니다. 한 부츠를 몸 아래로 가져오고 가슴을 그 위로 옮긴 뒤 두 발로 섭니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T06:05:24.440480+00:00",
-        "title": "확장 · 서리 내린 겨울 당근밭 · 대기 → 완료",
-        "detail": "기존 성장기의 받침 흙 크기와 뿌리 색을 대조했습니다. 내려앉은 가는 잎과 양옆 서리, 주황빛 뿌리가 원본과 18px에서 읽힙니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T06:05:24.440480+00:00",
-        "title": "확장 · 여름 사과나무 풋열매 · 대기 → 완료",
-        "detail": "기존 사과나무와 같은 갈래 줄기와 뿌리를 쓰고 세 연녹색 열매가 잎보다 밝아 성장 단계가 보입니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T06:05:24.440480+00:00",
-        "title": "확장 · 온실 모종 트레이 · 대기 → 완료",
-        "detail": "외관 에셋과 구분되는 실내 육묘용 얕은 나무 상자입니다. 네 칸의 나무 경계와 다른 모종이 40px·18px에서 구분됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T06:05:24.440480+00:00",
-        "title": "확장 · 봄 사과나무 꽃 · 대기 → 완료",
-        "detail": "기존 사과나무의 굽은 갈래를 유지하고 열린 옅은 꽃 무리가 잎 사이에 붙어 봄 모양이 읽힙니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T06:05:24.440480+00:00",
-        "title": "확장 · 마른 허브 묶음 · 대기 → 완료",
-        "detail": "동일한 묶음 방향에서 어두워진 가는 꽃잎과 적갈색 줄기가 원본에서 보이고 18에서 생허브와 구분됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T06:05:24.440480+00:00",
-        "title": "확장 · 사과나무 수확 이후 · 대기 → 완료",
-        "detail": "수확 전 주황 수관과 줄기의 실루엣을 유지하면서 빨간 열매가 있던 영역을 잎으로 채웠습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
       }
     ],
     "schedulerRun": {
-      "at": "2026-12-01T06:08:25.908893+00:00",
+      "at": "2026-12-01T06:13:09.266307+00:00",
       "status": "produced",
-      "detail": "이번 실행 신규 44개·91프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 1개·1프레임. 누적 1003/2379개·2352/6501프레임. 비서 후보 3의 나머지 표정 15종을 기존 감정 ID에 붙였습니다. 기본과 공통 감정 15종, 추가 윙크까지 경로 기록실 배경의 176×192 카드와 512px 투명 원본에서 표정과 손짓, 은빛 머리, 의상·허리 가방, 카드 아래 연결을 확인했습니다. 이름 있는 직원과 동일 인물이라는 가정을 두지 않았습니다. 신규 secretary-03-portrait-01 1프레임, secretary-03-portrait-02 1프레임, secretary-03-portrait-03 1프레임, secretary-03-portrait-04 1프레임, secretary-03-portrait-05 1프레임, secretary-03-portrait-06 1프레임, secretary-03-portrait-07 1프레임, secretary-03-portrait-08 1프레임, secretary-03-portrait-09 1프레임, adventurer-04-common-471 4프레임, adventurer-04-common-472 4프레임, adventurer-04-common-473 4프레임, adventurer-04-common-474 6프레임, adventurer-04-common-475 6프레임, adventurer-04-common-476 4프레임, adventurer-04-common-477 4프레임, adventurer-04-common-478 4프레임, adventurer-04-common-479 4프레임, adventurer-04-common-480 4프레임, adventurer-04-common-481 4프레임, adventurer-04-common-482 6프레임, adventurer-04-common-483 6프레임, secretary-03-portrait-dissatisfied 1프레임, secretary-03-portrait-shy 1프레임, secretary-03-portrait-serious 1프레임, secretary-03-portrait-tired 1프레임, secretary-03-portrait-bewildered 1프레임, secretary-03-portrait-confident 1프레임, secretary-03-portrait-moved 1프레임, adventurer-03-portrait-dissatisfied 1프레임, adventurer-03-portrait-shy 1프레임, adventurer-03-portrait-tired 1프레임, adventurer-03-portrait-bewildered 1프레임, adventurer-03-portrait-moved 1프레임, adventurer-04-dialogue-background 1프레임, exp-farm-carrot-winter-field 1프레임, exp-village-orchard-apple-summer-unripe 1프레임, exp-greenhouse-seedling-tray 1프레임, exp-village-orchard-apple-blossom 1프레임, exp-farm-herb-bundle-dried 1프레임, exp-village-orchard-apple-autumn-picked 1프레임, exp-farm-herb-bundle-fresh 1프레임, exp-farm-wheat-winter-field 1프레임, secretary-03-dialogue-background 1프레임. 교체 adventurer-04-portrait 1프레임.",
-      "verifiedAssets": 1003,
-      "verifiedFrames": 2352
+      "detail": "이번 실행 신규 60개·113프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 1개·1프레임. 누적 1019/2379개·2374/6501프레임. 토끼 수인의 14개 추가 감정으로 공통 표정 15종을 연결했습니다. 초상화의 둥근 치맛단이 카드 안에서 닫혀 보이는 문제를 자체·독립 재검수에서 발견해 기본을 포함한 정확한 프레임 하단을 보정했습니다. 탐색의 의뢰 게시판 열람과 낮은 상자 열기는 별도 본동작으로 18px/GIF 두 주기를 검증했습니다. 이미 완료한 정면·왼쪽 걷기 및 드워프 앉기·일어서기도 유사 자세 결함을 재검수했습니다. 게임 런타임의 가구 연결은 미검증입니다. 신규 secretary-03-portrait-01 1프레임, secretary-03-portrait-02 1프레임, secretary-03-portrait-03 1프레임, secretary-03-portrait-04 1프레임, secretary-03-portrait-05 1프레임, secretary-03-portrait-06 1프레임, secretary-03-portrait-07 1프레임, secretary-03-portrait-08 1프레임, secretary-03-portrait-09 1프레임, adventurer-04-action-01 4프레임, adventurer-04-action-10 4프레임, adventurer-04-common-471 4프레임, adventurer-04-common-472 4프레임, adventurer-04-common-473 4프레임, adventurer-04-common-474 6프레임, adventurer-04-common-475 6프레임, adventurer-04-common-476 4프레임, adventurer-04-common-477 4프레임, adventurer-04-common-478 4프레임, adventurer-04-common-479 4프레임, adventurer-04-common-480 4프레임, adventurer-04-common-481 4프레임, adventurer-04-common-482 6프레임, adventurer-04-common-483 6프레임, secretary-03-portrait-dissatisfied 1프레임, secretary-03-portrait-shy 1프레임, secretary-03-portrait-serious 1프레임, secretary-03-portrait-tired 1프레임, secretary-03-portrait-bewildered 1프레임, secretary-03-portrait-confident 1프레임, secretary-03-portrait-moved 1프레임, adventurer-03-portrait-dissatisfied 1프레임, adventurer-03-portrait-shy 1프레임, adventurer-03-portrait-tired 1프레임, adventurer-03-portrait-bewildered 1프레임, adventurer-03-portrait-moved 1프레임, adventurer-04-portrait-gentle-smile 1프레임, adventurer-04-portrait-broad-laugh 1프레임, adventurer-04-portrait-surprise 1프레임, adventurer-04-portrait-flustered 1프레임, adventurer-04-portrait-angry 1프레임, adventurer-04-portrait-dissatisfied 1프레임, adventurer-04-portrait-sad 1프레임, adventurer-04-portrait-shy 1프레임, adventurer-04-portrait-serious 1프레임, adventurer-04-portrait-thoughtful 1프레임, adventurer-04-portrait-tired 1프레임, adventurer-04-portrait-bewildered 1프레임, adventurer-04-portrait-confident 1프레임, adventurer-04-portrait-moved 1프레임, adventurer-04-dialogue-background 1프레임, exp-farm-carrot-winter-field 1프레임, exp-village-orchard-apple-summer-unripe 1프레임, exp-greenhouse-seedling-tray 1프레임, exp-village-orchard-apple-blossom 1프레임, exp-farm-herb-bundle-dried 1프레임, exp-village-orchard-apple-autumn-picked 1프레임, exp-farm-herb-bundle-fresh 1프레임, exp-farm-wheat-winter-field 1프레임, secretary-03-dialogue-background 1프레임. 교체 adventurer-04-portrait 1프레임.",
+      "verifiedAssets": 1019,
+      "verifiedFrames": 2374
     }
   },
-  "generatedAt": "2026-12-01T06:09:24.871204+00:00"
+  "generatedAt": "2026-12-01T06:14:11.301357+00:00"
 }

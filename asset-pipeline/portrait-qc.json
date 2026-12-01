@@ -1028,9 +1028,10 @@
     },
     "adventurer-04-portrait": {
       "beforeSha256": "161eb00e7aa3daf10774aecaa2c07ce5a4501aec57a21d28a1227550eba295f1",
-      "approvedSha256": "b7b13c673ea81e873d2cd78dbe39fce1ba9a370b7edec9690e309073bba47e51",
+      "approvedSha256": "ab0dbca3b699e22485158441d4ffd816380c26024cc4ded0810f3dca0b7f38e3",
       "crop": "waist-to-bottom-edge",
-      "note": "두 귀와 짧은 잿빛 머리, 대각 여밈 의상과 잎 장식을 기존 기준과 대조했습니다. 손목과 깍지 낀 손 아래의 붉은 옷자락을 카드 하단까지 이어 그렸습니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
+      "note": "처음 게시한 새 구도를 다시 대조해 둥근 옷 끝이 카드 안에서 닫혀 보이던 부분을 바로잡았습니다. 손이 완성된 아래의 붉은 옷감 전체가 화면 아래까지 계속됩니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다.",
+      "supersededSha256": "b7b13c673ea81e873d2cd78dbe39fce1ba9a370b7edec9690e309073bba47e51"
     },
     "adventurer-03-portrait-bewildered": {
       "beforeSha256": null,
@@ -1133,6 +1134,90 @@
       "approvedSha256": "9b021bad4eeb7dddfe452485b2ca72f6561e5aa7241553daa05f0b0eb5cf7d93",
       "crop": "waist-to-bottom-edge",
       "note": "부드러운 눈빛과 가슴에 얹은 손, 반대팔의 지지로 감동을 표현합니다. 허리 가방과 양손은 전부 카드 안에 있습니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
+    },
+    "adventurer-04-portrait-gentle-smile": {
+      "beforeSha256": null,
+      "approvedSha256": "bf6a40a097418301c365c8d87e15c9f910ca88d4df9d72f05637fc7ca622b12a",
+      "crop": "waist-to-bottom-edge",
+      "note": "고개를 기울이고 작은 미소를 띠며 허리 쪽 손이 자연스럽게 내려옵니다. 작은 잎과 두 귀 외곽은 온전히 보입니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
+    },
+    "adventurer-04-portrait-broad-laugh": {
+      "beforeSha256": null,
+      "approvedSha256": "adb114180b1c2fe232f16cf61f587bdaae352e4ea20557bca77337a15963fe80",
+      "crop": "waist-to-bottom-edge",
+      "note": "가슴에 한 손을 얹고 눈이 반달로 닫히고 입이 열리며 웃습니다. 뒤로 향한 두 귀와 반대 손의 실루엣이 읽힙니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
+    },
+    "adventurer-04-portrait-surprise": {
+      "beforeSha256": null,
+      "approvedSha256": "54f14b58e426cfbb3124248ffdffee952ad243e80f45392c234c60da68e4d5ff",
+      "crop": "waist-to-bottom-edge",
+      "note": "넓어진 눈과 올라간 한 손바닥, 열린 다섯 손가락이 긴장한 자세를 나타냅니다. 양쪽 귀와 손은 카드 안에 들어옵니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
+    },
+    "adventurer-04-portrait-serious": {
+      "beforeSha256": null,
+      "approvedSha256": "94cd7312a67012ca807ebb48743fe03398b4842ded8080480111ccab23057cdf",
+      "crop": "waist-to-bottom-edge",
+      "note": "정면을 보고 설명하듯 손 하나를 펴며 반대 손은 허리에서 지지합니다. 옷자락의 넓은 면이 카드 가장자리까지 자연스럽게 이어집니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
+    },
+    "adventurer-04-portrait-thoughtful": {
+      "beforeSha256": null,
+      "approvedSha256": "5a834e924844d385655d875b31f0634e9ffe5d5db0146524f078c1f54aee1048",
+      "crop": "waist-to-bottom-edge",
+      "note": "턱에 댄 손이 반대 팔에 지지되고 시선이 위옆으로 향해 고민이 읽힙니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
+    },
+    "adventurer-04-portrait-confident": {
+      "beforeSha256": null,
+      "approvedSha256": "05862613744ba36bc5f65566d5bddfcbcf9bf0f5f13df52dfca38c6332baec86",
+      "crop": "waist-to-bottom-edge",
+      "note": "어깨를 펴고 턱을 약간 들며 두 손으로 허리를 잡습니다. 옷 여밈과 잎 장식이 선명합니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
+    },
+    "adventurer-04-portrait-tired": {
+      "beforeSha256": null,
+      "approvedSha256": "45387522a9b3257e13b100f32acb022d01a3e6ce40043d01121e03cb2301b871",
+      "crop": "waist-to-bottom-edge",
+      "note": "어깨와 눈이 내려가고 한 손으로 뺨을 지탱합니다. 귀가 머리와 연결된 상태에서 끝이 처집니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
+    },
+    "adventurer-04-portrait-moved": {
+      "beforeSha256": null,
+      "approvedSha256": "36ef838d5f81a5553f6c24785cbcbbf69307af04d018d2ab1380f30af3bd4fde",
+      "crop": "waist-to-bottom-edge",
+      "note": "가슴 근처로 두 손을 가져오며 눈빛과 입이 부드러워집니다. 원래 귀와 의상 무늬를 유지합니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
+    },
+    "adventurer-04-portrait-flustered": {
+      "beforeSha256": null,
+      "approvedSha256": "55219de585aaa13398d0576ff7a3177bca8710bcfa3aab4a7d9dcd59dd8b008b",
+      "crop": "waist-to-bottom-edge",
+      "note": "붉어진 볼과 옆으로 비낀 눈, 귀 아래 머리 가까이 든 손이 당황을 표현합니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
+    },
+    "adventurer-04-portrait-angry": {
+      "beforeSha256": null,
+      "approvedSha256": "2a870459be6b96e639bf6ee1dba46283238c8124cf7875e20200280ad987d6ee",
+      "crop": "waist-to-bottom-edge",
+      "note": "강한 눈썹과 허리에 붙인 주먹, 각진 어깨로 화남이 읽힙니다. 손과 귀의 외곽이 온전합니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
+    },
+    "adventurer-04-portrait-dissatisfied": {
+      "beforeSha256": null,
+      "approvedSha256": "54f9f90fb78e56227d5400b3aa1dcde3663d17afeeb231ef019c08fddc133a59",
+      "crop": "waist-to-bottom-edge",
+      "note": "비스듬한 눈과 눌린 입, 교차한 팔이 화남과 구분됩니다. 손과 귀가 경계에 닿지 않습니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
+    },
+    "adventurer-04-portrait-sad": {
+      "beforeSha256": null,
+      "approvedSha256": "eb685406b89dffaf4020c71003cb06a31abde21e3cae733b081e422db4cca021",
+      "crop": "waist-to-bottom-edge",
+      "note": "고개와 눈이 내려가고 한 손이 다른 팔목을 잡습니다. 늘어진 손가락 아래로 옷감이 보입니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
+    },
+    "adventurer-04-portrait-shy": {
+      "beforeSha256": null,
+      "approvedSha256": "fae33e8b7931b55be6acd021918f69d9f7c0c27b5e7fe39de9ae14fdcc4efa8a",
+      "crop": "waist-to-bottom-edge",
+      "note": "시선을 낮추고 볼이 붉어지며 양손이 가슴 가까이에서 조심스럽게 만납니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
+    },
+    "adventurer-04-portrait-bewildered": {
+      "beforeSha256": null,
+      "approvedSha256": "3ae740b3ec2eaf9a50b11398a255ffd731e72f57aee58da681422c46675f0a51",
+      "crop": "waist-to-bottom-edge",
+      "note": "옆으로 기울인 얼굴과 허리 높이에 편 손이 강한 놀람 몸짓과 다릅니다. 밖으로 뻗은 손가락도 카드 안에 보입니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
     }
   }
 }

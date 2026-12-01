@@ -1750,59 +1750,87 @@
         },
         "gentle-smile": {
           "assetId": "adventurer-04-portrait-gentle-smile",
-          "available": false
+          "available": true,
+          "image": "assets/adventurer-04-portrait-gentle-smile/adventurer-04-portrait-gentle-smile.png",
+          "crop": "waist-to-bottom-edge"
         },
         "broad-laugh": {
           "assetId": "adventurer-04-portrait-broad-laugh",
-          "available": false
+          "available": true,
+          "image": "assets/adventurer-04-portrait-broad-laugh/adventurer-04-portrait-broad-laugh.png",
+          "crop": "waist-to-bottom-edge"
         },
         "surprise": {
           "assetId": "adventurer-04-portrait-surprise",
-          "available": false
+          "available": true,
+          "image": "assets/adventurer-04-portrait-surprise/adventurer-04-portrait-surprise.png",
+          "crop": "waist-to-bottom-edge"
         },
         "flustered": {
           "assetId": "adventurer-04-portrait-flustered",
-          "available": false
+          "available": true,
+          "image": "assets/adventurer-04-portrait-flustered/adventurer-04-portrait-flustered.png",
+          "crop": "waist-to-bottom-edge"
         },
         "angry": {
           "assetId": "adventurer-04-portrait-angry",
-          "available": false
+          "available": true,
+          "image": "assets/adventurer-04-portrait-angry/adventurer-04-portrait-angry.png",
+          "crop": "waist-to-bottom-edge"
         },
         "dissatisfied": {
           "assetId": "adventurer-04-portrait-dissatisfied",
-          "available": false
+          "available": true,
+          "image": "assets/adventurer-04-portrait-dissatisfied/adventurer-04-portrait-dissatisfied.png",
+          "crop": "waist-to-bottom-edge"
         },
         "sad": {
           "assetId": "adventurer-04-portrait-sad",
-          "available": false
+          "available": true,
+          "image": "assets/adventurer-04-portrait-sad/adventurer-04-portrait-sad.png",
+          "crop": "waist-to-bottom-edge"
         },
         "shy": {
           "assetId": "adventurer-04-portrait-shy",
-          "available": false
+          "available": true,
+          "image": "assets/adventurer-04-portrait-shy/adventurer-04-portrait-shy.png",
+          "crop": "waist-to-bottom-edge"
         },
         "serious": {
           "assetId": "adventurer-04-portrait-serious",
-          "available": false
+          "available": true,
+          "image": "assets/adventurer-04-portrait-serious/adventurer-04-portrait-serious.png",
+          "crop": "waist-to-bottom-edge"
         },
         "thoughtful": {
           "assetId": "adventurer-04-portrait-thoughtful",
-          "available": false
+          "available": true,
+          "image": "assets/adventurer-04-portrait-thoughtful/adventurer-04-portrait-thoughtful.png",
+          "crop": "waist-to-bottom-edge"
         },
         "tired": {
           "assetId": "adventurer-04-portrait-tired",
-          "available": false
+          "available": true,
+          "image": "assets/adventurer-04-portrait-tired/adventurer-04-portrait-tired.png",
+          "crop": "waist-to-bottom-edge"
         },
         "bewildered": {
           "assetId": "adventurer-04-portrait-bewildered",
-          "available": false
+          "available": true,
+          "image": "assets/adventurer-04-portrait-bewildered/adventurer-04-portrait-bewildered.png",
+          "crop": "waist-to-bottom-edge"
         },
         "confident": {
           "assetId": "adventurer-04-portrait-confident",
-          "available": false
+          "available": true,
+          "image": "assets/adventurer-04-portrait-confident/adventurer-04-portrait-confident.png",
+          "crop": "waist-to-bottom-edge"
         },
         "moved": {
           "assetId": "adventurer-04-portrait-moved",
-          "available": false
+          "available": true,
+          "image": "assets/adventurer-04-portrait-moved/adventurer-04-portrait-moved.png",
+          "crop": "waist-to-bottom-edge"
         }
       },
       "background": {
