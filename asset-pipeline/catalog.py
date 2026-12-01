@@ -35,13 +35,18 @@ for person,name in outcomes.items():
                            ('talk','대화 및 손짓',4),('clean','청소 및 정리',4)]:
         add('공통 생활 애니메이션',f'{person}-{action}',f'{name} {label}',n,'animation',[96,96],
             None if person=='elena' else missing,character=person,action=action,
-            **({'direction':'left'} if person=='elena' or (person=='sophia' and action in ('sit','seated','stand','eat','drink','read','carry','deliver')) else {}))
+            **({'direction':'left'} if person=='elena' or (person=='sophia' and action in ('sit','seated','stand','eat','drink','read','sleep','wake','carry','deliver')) else {}))
     add('공통 생활 애니메이션',f'{person}-run-review',f'{name} 달리기 적용 확인',None,'review',hold='실제 게임에서 사용 여부 확인 필요')
 for i in range(1,11):
     for mood,title in enumerate(split(feelings),1):
         add('초상화',f'secretary-{i:02}-portrait-{mood:02}',f'비서 후보 {i} {title}',kind='portrait',dimensions=[512,512],hold='비서 명단 및 주요 직원 중복 확인 필요')
 for char in ['elena','sophia','belpina']:
-    add_set('역할별 전용 애니메이션',char+'-reception','장부 작성|깃펜 필기|의뢰서 전달|보상 전달|접수 업무|청소 및 정리|모험가와 대화',count=4,kind='animation',dimensions=[96,96],character=char,hold=None if char=='elena' else missing)
+    reception_actions = ('ledger','quill','quest','reward','checkin','tidy','explain')
+    reception_titles = split('장부 작성|깃펜 필기|의뢰서 전달|보상 전달|접수 업무|청소 및 정리|모험가와 대화')
+    for index,(title,action) in enumerate(zip(reception_titles,reception_actions),1):
+        details = {'action':f'reception-{action}','direction':'down'} if char=='sophia' else {}
+        add('역할별 전용 애니메이션',f'{char}-reception-{index:02}',title,4,'animation',[96,96],
+            None if char in ('elena','sophia') else missing,character=char,**details)
 for char in ['cook','player']:
     add_set('역할별 전용 애니메이션',char+'-cooking','조리대 요리|프라이팬 사용|국자 젓기|접시 운반|음식 전달|배식 및 서빙',count=4,kind='animation',dimensions=[96,96],character=char,hold=missing)
 add_set('역할별 전용 애니메이션','player-work','괭이질|씨앗 심기|물주기|작물 수확|낚싯대 투척|낚시 대기|물고기 낚아올리기|가축 먹이주기|가축 쓰다듬기|착유|생산물 수확|비밀 책장 열기|집무실 장부 결재',count=4,kind='animation',dimensions=[96,96],character='player',hold=missing)

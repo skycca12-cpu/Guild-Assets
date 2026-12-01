@@ -112,6 +112,7 @@ PORTRAIT_BACKGROUNDS = {
     "elena": "엘레나 · 길드 접수대 배경",
     "lilith": "리리스 · 계약 문서고 배경",
     "sophia": "소피아 · 안내 접수처 배경",
+    "marta": "마르타 · 숲길 창가 게시대 배경",
 }
 
 

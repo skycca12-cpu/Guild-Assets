@@ -1,0 +1,25 @@
+{
+  "pngs": [
+    "sophia_wake_01.png",
+    "sophia_wake_02.png",
+    "sophia_wake_03.png",
+    "sophia_wake_04.png"
+  ],
+  "durationsMs": [
+    300,
+    240,
+    220,
+    320
+  ],
+  "footAnchor": {
+    "x": 48,
+    "y": 92
+  },
+  "sheet": "sophia_wake_sheet.png",
+  "gif": "sophia_wake_loop.gif",
+  "gifLayout": "elena-review",
+  "preview": "sophia_wake_preview.png",
+  "sourceMetadata": "sophia_wake_animation.json",
+  "loop": false,
+  "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
+}

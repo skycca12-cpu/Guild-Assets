@@ -1,0 +1,88 @@
+{
+  "characterId": "sophia",
+  "action": "wake",
+  "direction": "left",
+  "frameSize": {
+    "width": 96,
+    "height": 96
+  },
+  "frameCount": 4,
+  "frameOrder": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "frameDurationsMs": [
+    300,
+    240,
+    220,
+    320
+  ],
+  "cycleDurationMs": 1080,
+  "poses": [
+    "sleep",
+    "elbow-push",
+    "hand-push",
+    "floor-seat"
+  ],
+  "footAnchor": {
+    "x": 48,
+    "y": 92
+  },
+  "propAnchors": {},
+  "drawSize": 18,
+  "tileSize": 16,
+  "sampler": "nearest",
+  "loop": false,
+  "sheet": "sophia_wake_sheet.png",
+  "frames": [
+    {
+      "x": 0,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "sophia_wake_01.png"
+    },
+    {
+      "x": 96,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "sophia_wake_02.png"
+    },
+    {
+      "x": 192,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "sophia_wake_03.png"
+    },
+    {
+      "x": 288,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "sophia_wake_04.png"
+    }
+  ],
+  "bedAnchor": {
+    "x": 48,
+    "y": 76
+  },
+  "furniturePreview": {
+    "assetId": "exp-guild-bed-left",
+    "layerOrder": [
+      "bed",
+      "actor"
+    ],
+    "mattressY": 76,
+    "gameIntegration": "미검증"
+  },
+  "supportSequence": [
+    "bed",
+    "bed",
+    "floor",
+    "floor"
+  ]
+}

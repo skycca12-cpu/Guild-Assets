@@ -490,6 +490,17 @@
       ],
       "interaction": true,
       "designAssumption": "기존 목재 숙소 침대의 좌향 측면. 수면 자세를 앞에 합성할 수 있는 낮은 틀과 베개."
+    },
+    {
+      "id": "exp-guild-chair-down",
+      "category": "모험가 길드 시설",
+      "title": "확장 · 1단계 목재 의자 정면",
+      "size": [
+        32,
+        32
+      ],
+      "interaction": true,
+      "designAssumption": "기존 좌향·후향·우향 의자와 같은 1칸 목재 의자를 정면에서 별도로 그립니다."
     }
   ],
   "integrationPreflight": {

@@ -1,13 +1,19 @@
 {
   "next": [
-    "sophia-sleep",
-    "sophia-wake",
-    "sophia-reception-02",
-    "sophia-reception-04",
-    "sophia-reception-05",
-    "sophia-reception-06"
+    "marta-sit",
+    "marta-seated",
+    "marta-stand",
+    "marta-eat",
+    "marta-drink",
+    "marta-sleep",
+    "marta-wake"
   ],
   "history": [
+    {
+      "at": "2026-12-01T00:16:09.916152+00:00",
+      "title": "소피아 접수·수면·기상과 정면 달리기, 정면 의자, 마르타 대화 카드",
+      "detail": "이번 실행 신규 12개·38프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 609/2321개·1232/6406프레임. 소피아 기상 마지막 발 위치와 보상 전달의 발 기준을 수정하고 재검수했습니다. 정면 목재 의자를 이슈 #4에 연결했고 마르타 표정 두 종과 숲길 창가 배경을 검수했습니다. 마르타 생활 동작과 남은 달리기 방향을 검수 중입니다. 신규 sophia-sleep 4프레임, sophia-wake 4프레임, sophia-reception-02 4프레임, sophia-reception-04 4프레임, sophia-reception-05 4프레임, sophia-reception-06 4프레임, sophia-reception-07 4프레임, marta-portrait-tired 1프레임, marta-portrait-bewildered 1프레임, sophia-run-down 6프레임, exp-guild-chair-down 1프레임, marta-dialogue-background 1프레임."
+    },
     {
       "at": "2026-11-30T23:45:18.831138+00:00",
       "title": "소피아 착석·독서·식사·음주 묶음",

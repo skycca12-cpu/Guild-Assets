@@ -954,7 +954,8 @@
       96,
       96
     ],
-    "species": "human"
+    "species": "human",
+    "direction": "left"
   },
   {
     "id": "sophia-wake",
@@ -969,7 +970,8 @@
       96,
       96
     ],
-    "species": "human"
+    "species": "human",
+    "direction": "left"
   },
   {
     "id": "sophia-carry",
@@ -4461,7 +4463,9 @@
       96,
       96
     ],
-    "species": "human"
+    "species": "human",
+    "action": "reception-quill",
+    "direction": "down"
   },
   {
     "id": "sophia-reception-03",
@@ -4491,7 +4495,9 @@
       96,
       96
     ],
-    "species": "human"
+    "species": "human",
+    "action": "reception-reward",
+    "direction": "down"
   },
   {
     "id": "sophia-reception-05",
@@ -4505,7 +4511,9 @@
       96,
       96
     ],
-    "species": "human"
+    "species": "human",
+    "action": "reception-checkin",
+    "direction": "down"
   },
   {
     "id": "sophia-reception-06",
@@ -4519,7 +4527,9 @@
       96,
       96
     ],
-    "species": "human"
+    "species": "human",
+    "action": "reception-tidy",
+    "direction": "down"
   },
   {
     "id": "sophia-reception-07",
@@ -4533,7 +4543,9 @@
       96,
       96
     ],
-    "species": "human"
+    "species": "human",
+    "action": "reception-explain",
+    "direction": "down"
   },
   {
     "id": "belpina-reception-01",
@@ -32260,5 +32272,32 @@
     ],
     "interaction": false,
     "character": "sophia"
+  },
+  {
+    "frames": 1,
+    "kind": "sprite",
+    "id": "exp-guild-chair-down",
+    "category": "모험가 길드 시설",
+    "title": "확장 · 1단계 목재 의자 정면",
+    "size": [
+      32,
+      32
+    ],
+    "interaction": true,
+    "designAssumption": "기존 좌향·후향·우향 의자와 같은 1칸 목재 의자를 정면에서 별도로 그립니다.",
+    "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증"
+  },
+  {
+    "id": "marta-dialogue-background",
+    "category": "초상화",
+    "title": "마르타 · 숲길 창가 게시대 배경",
+    "frames": 1,
+    "kind": "portrait-background",
+    "size": [
+      512,
+      512
+    ],
+    "interaction": false,
+    "character": "marta"
   }
 ]

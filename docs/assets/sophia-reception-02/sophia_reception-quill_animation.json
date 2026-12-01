@@ -1,0 +1,103 @@
+{
+  "characterId": "sophia",
+  "action": "reception-quill",
+  "direction": "down",
+  "frameSize": {
+    "width": 96,
+    "height": 96
+  },
+  "frameCount": 4,
+  "frameOrder": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "frameDurationsMs": [
+    220,
+    160,
+    170,
+    260
+  ],
+  "cycleDurationMs": 810,
+  "poses": [
+    "ready",
+    "aim",
+    "stroke",
+    "lift"
+  ],
+  "footAnchor": {
+    "x": 48,
+    "y": 92
+  },
+  "propAnchors": {
+    "quill": [
+      {
+        "x": 40,
+        "y": 48
+      },
+      {
+        "x": 39,
+        "y": 47
+      },
+      {
+        "x": 43,
+        "y": 52
+      },
+      {
+        "x": 35,
+        "y": 45
+      }
+    ],
+    "convention": "96px 원점 기준 손 접촉 위치. 엔진 장착과 가림은 미검증입니다."
+  },
+  "drawSize": 18,
+  "tileSize": 16,
+  "sampler": "nearest",
+  "loop": false,
+  "sheet": "sophia_reception-quill_sheet.png",
+  "frames": [
+    {
+      "x": 0,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "sophia_reception-quill_01.png"
+    },
+    {
+      "x": 96,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "sophia_reception-quill_02.png"
+    },
+    {
+      "x": 192,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "sophia_reception-quill_03.png"
+    },
+    {
+      "x": 288,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "sophia_reception-quill_04.png"
+    }
+  ],
+  "propBindings": {
+    "quill": {
+      "assetId": "effects-01",
+      "png": "effects-01.png",
+      "sourcePivot": {
+        "x": 7,
+        "y": 17
+      },
+      "previewSize": [
+        17,
+        17
+      ]
+    }
+  }
+}

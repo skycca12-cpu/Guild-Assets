@@ -38,8 +38,7 @@
       "expressions": {
         "neutral": {
           "assetId": "elena-portrait-01",
-          "available": true,
-          "image": "assets/elena-portrait-01/elena_portrait_01.png"
+          "available": false
         },
         "gentle-smile": {
           "assetId": "elena-portrait-02",
@@ -3065,11 +3064,13 @@
         },
         "tired": {
           "assetId": "marta-portrait-tired",
-          "available": false
+          "available": true,
+          "image": "assets/marta-portrait-tired/marta-portrait-tired.png"
         },
         "bewildered": {
           "assetId": "marta-portrait-bewildered",
-          "available": false
+          "available": true,
+          "image": "assets/marta-portrait-bewildered/marta-portrait-bewildered.png"
         },
         "confident": {
           "assetId": "marta-portrait-confident",
@@ -3091,6 +3092,18 @@
           "available": true,
           "image": "assets/marta-portrait-ears-down/marta-portrait-ears-down.png"
         }
+      },
+      "background": {
+        "assetId": "marta-dialogue-background",
+        "image": "assets/marta-dialogue-background/marta-dialogue-background.png",
+        "size": [
+          512,
+          512
+        ],
+        "drawOrder": [
+          "background",
+          "portrait"
+        ]
       }
     },
     "lilith": {
@@ -3098,8 +3111,7 @@
       "expressions": {
         "neutral": {
           "assetId": "lilith-portrait-neutral",
-          "available": true,
-          "image": "assets/lilith-portrait-neutral/lilith-portrait-neutral.png"
+          "available": false
         },
         "gentle-smile": {
           "assetId": "lilith-portrait-gentle-smile",

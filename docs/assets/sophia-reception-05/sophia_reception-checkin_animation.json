@@ -1,0 +1,69 @@
+{
+  "characterId": "sophia",
+  "action": "reception-checkin",
+  "direction": "down",
+  "frameSize": {
+    "width": 96,
+    "height": 96
+  },
+  "frameCount": 4,
+  "frameOrder": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "frameDurationsMs": [
+    240,
+    160,
+    240,
+    230
+  ],
+  "cycleDurationMs": 870,
+  "poses": [
+    "neutral",
+    "open-hand",
+    "bow",
+    "reset"
+  ],
+  "footAnchor": {
+    "x": 48,
+    "y": 92
+  },
+  "propAnchors": {},
+  "drawSize": 18,
+  "tileSize": 16,
+  "sampler": "nearest",
+  "loop": false,
+  "sheet": "sophia_reception-checkin_sheet.png",
+  "frames": [
+    {
+      "x": 0,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "sophia_reception-checkin_01.png"
+    },
+    {
+      "x": 96,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "sophia_reception-checkin_02.png"
+    },
+    {
+      "x": 192,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "sophia_reception-checkin_03.png"
+    },
+    {
+      "x": 288,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "sophia_reception-checkin_04.png"
+    }
+  ]
+}

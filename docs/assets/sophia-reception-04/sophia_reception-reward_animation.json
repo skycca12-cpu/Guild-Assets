@@ -1,0 +1,100 @@
+{
+  "characterId": "sophia",
+  "action": "reception-reward",
+  "direction": "down",
+  "frameSize": {
+    "width": 96,
+    "height": 96
+  },
+  "frameCount": 4,
+  "frameOrder": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "frameDurationsMs": [
+    210,
+    160,
+    240,
+    230
+  ],
+  "cycleDurationMs": 840,
+  "poses": [
+    "cradle",
+    "raise",
+    "offer",
+    "return"
+  ],
+  "footAnchor": {
+    "x": 48,
+    "y": 92
+  },
+  "propAnchors": {
+    "grip": [
+      {
+        "x": 45,
+        "y": 57
+      },
+      {
+        "x": 47,
+        "y": 53
+      },
+      {
+        "x": 48,
+        "y": 49
+      },
+      null
+    ],
+    "convention": "96px 원점 기준 손 접촉 위치. 엔진 장착과 가림은 미검증입니다."
+  },
+  "drawSize": 18,
+  "tileSize": 16,
+  "sampler": "nearest",
+  "loop": false,
+  "sheet": "sophia_reception-reward_sheet.png",
+  "frames": [
+    {
+      "x": 0,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "sophia_reception-reward_01.png"
+    },
+    {
+      "x": 96,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "sophia_reception-reward_02.png"
+    },
+    {
+      "x": 192,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "sophia_reception-reward_03.png"
+    },
+    {
+      "x": 288,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "sophia_reception-reward_04.png"
+    }
+  ],
+  "propBindings": {
+    "grip": {
+      "assetId": "effects-04",
+      "png": "effects-04.png",
+      "sourcePivot": {
+        "x": 11,
+        "y": 19
+      },
+      "previewSize": [
+        16,
+        16
+      ]
+    }
+  }
+}
