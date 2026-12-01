@@ -447,12 +447,14 @@
         "neutral": {
           "assetId": "kyle-portrait-01",
           "available": true,
-          "image": "assets/kyle-portrait-01/kyle-portrait-01.png"
+          "image": "assets/kyle-portrait-01/kyle-portrait-01.png",
+          "crop": "waist-to-bottom-edge"
         },
         "gentle-smile": {
           "assetId": "kyle-portrait-02",
           "available": true,
-          "image": "assets/kyle-portrait-02/kyle-portrait-02.png"
+          "image": "assets/kyle-portrait-02/kyle-portrait-02.png",
+          "crop": "waist-to-bottom-edge"
         },
         "surprise": {
           "assetId": "kyle-portrait-03",
@@ -467,7 +469,8 @@
         "thoughtful": {
           "assetId": "kyle-portrait-05",
           "available": true,
-          "image": "assets/kyle-portrait-05/kyle-portrait-05.png"
+          "image": "assets/kyle-portrait-05/kyle-portrait-05.png",
+          "crop": "waist-to-bottom-edge"
         },
         "angry": {
           "assetId": "kyle-portrait-06",
@@ -502,7 +505,8 @@
         "serious": {
           "assetId": "kyle-portrait-serious",
           "available": true,
-          "image": "assets/kyle-portrait-serious/kyle-portrait-serious.png"
+          "image": "assets/kyle-portrait-serious/kyle-portrait-serious.png",
+          "crop": "waist-to-bottom-edge"
         },
         "tired": {
           "assetId": "kyle-portrait-tired",
@@ -527,7 +531,8 @@
         "adjust-glasses": {
           "assetId": "kyle-portrait-adjust-glasses",
           "available": true,
-          "image": "assets/kyle-portrait-adjust-glasses/kyle-portrait-adjust-glasses.png"
+          "image": "assets/kyle-portrait-adjust-glasses/kyle-portrait-adjust-glasses.png",
+          "crop": "waist-to-bottom-edge"
         },
         "sweat-after-mistake": {
           "assetId": "kyle-portrait-sweat-after-mistake",
@@ -686,7 +691,8 @@
         "sad": {
           "assetId": "secretary-01-portrait-08",
           "available": true,
-          "image": "assets/secretary-01-portrait-08/secretary-01-portrait-08.png"
+          "image": "assets/secretary-01-portrait-08/secretary-01-portrait-08.png",
+          "crop": "waist-to-bottom-edge"
         },
         "wink": {
           "assetId": "secretary-01-portrait-09",
@@ -721,7 +727,8 @@
         "confident": {
           "assetId": "secretary-01-portrait-confident",
           "available": true,
-          "image": "assets/secretary-01-portrait-confident/secretary-01-portrait-confident.png"
+          "image": "assets/secretary-01-portrait-confident/secretary-01-portrait-confident.png",
+          "crop": "waist-to-bottom-edge"
         },
         "moved": {
           "assetId": "secretary-01-portrait-moved",
@@ -3375,7 +3382,8 @@
         "neutral": {
           "assetId": "ethan-portrait-neutral",
           "available": true,
-          "image": "assets/ethan-portrait-neutral/ethan-portrait-neutral.png"
+          "image": "assets/ethan-portrait-neutral/ethan-portrait-neutral.png",
+          "crop": "waist-to-bottom-edge"
         },
         "gentle-smile": {
           "assetId": "ethan-portrait-gentle-smile",
@@ -3440,7 +3448,8 @@
         "confident": {
           "assetId": "ethan-portrait-confident",
           "available": true,
-          "image": "assets/ethan-portrait-confident/ethan-portrait-confident.png"
+          "image": "assets/ethan-portrait-confident/ethan-portrait-confident.png",
+          "crop": "waist-to-bottom-edge"
         },
         "moved": {
           "assetId": "ethan-portrait-moved",

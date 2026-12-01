@@ -1,11 +1,15 @@
 {
   "next": [
-    "카일·에단·비서 후보 1의 대화 카드 하단 수정 검수",
-    "토끼 수인 정면 걷기 2프레임 팔 교차 수정 및 4방향 달리기",
-    "드워프 생활 동작 잔여 후보 및 비서 후보 2 표정",
-    "확장 환경 후보 실제 표시 검수"
+    "에단 4종과 카일 식은땀 표정의 손 위치 수정 및 재검수",
+    "비서 후보 2 표정, 토끼 수인 정면 걷기 및 달리기 계속",
+    "드워프 식사·음료 동작 후보 검수"
   ],
   "history": [
+    {
+      "at": "2026-12-01T05:12:20.430641+00:00",
+      "title": "카일·에단·비서 후보 초상화 및 드워프 생활·계절 에셋",
+      "detail": "이번 실행 신규 11개·47프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 24개·24프레임. 누적 914/2355개·2160/6452프레임. 카일 5종·에단 2종·비서 후보 1 초상화 2종 하단을 교체했습니다. 드워프 좌정·일어서기·읽기와 계절·농장 에셋을 추가했고 서리 낙엽은 표시 크기에서 읽히도록 수정 후 재검수했습니다. 신규 secretary-02-portrait-01 1프레임, adventurer-03-common-435 4프레임, adventurer-03-common-436 4프레임, adventurer-03-common-437 4프레임, adventurer-03-common-440 4프레임, adventurer-03-common-443 4프레임, adventurer-03-common-444 4프레임, adventurer-03-common-445 4프레임, adventurer-04-walk-left 6프레임, adventurer-04-walk-up 6프레임, adventurer-04-walk-right 6프레임. 교체 kyle-portrait-01 1프레임, kyle-portrait-02 1프레임, kyle-portrait-05 1프레임, secretary-01-portrait-08 1프레임, adventurer-01-portrait 1프레임, kyle-portrait-serious 1프레임, kyle-portrait-adjust-glasses 1프레임, ethan-portrait-neutral 1프레임, ethan-portrait-confident 1프레임, secretary-01-portrait-confident 1프레임, adventurer-01-portrait-gentle-smile 1프레임, adventurer-01-portrait-broad-laugh 1프레임, adventurer-01-portrait-surprise 1프레임, adventurer-01-portrait-flustered 1프레임, adventurer-01-portrait-angry 1프레임, adventurer-01-portrait-dissatisfied 1프레임, adventurer-01-portrait-sad 1프레임, adventurer-01-portrait-shy 1프레임, adventurer-01-portrait-serious 1프레임, adventurer-01-portrait-thoughtful 1프레임, adventurer-01-portrait-tired 1프레임, adventurer-01-portrait-bewildered 1프레임, adventurer-01-portrait-confident 1프레임, adventurer-01-portrait-moved 1프레임."
+    },
     {
       "at": "2026-12-01T05:08:58.494124+00:00",
       "title": "모험가 1 대화 초상화 15종 하단 수정 및 이동·생활 동작",

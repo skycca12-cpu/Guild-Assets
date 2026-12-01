@@ -6676,7 +6676,9 @@
       96
     ],
     "species": "dwarf",
-    "role": "craft-courier"
+    "role": "craft-courier",
+    "action": "seated",
+    "direction": "left"
   },
   {
     "id": "adventurer-03-common-437",
@@ -6691,7 +6693,9 @@
       96
     ],
     "species": "dwarf",
-    "role": "craft-courier"
+    "role": "craft-courier",
+    "action": "stand",
+    "direction": "left"
   },
   {
     "id": "adventurer-03-common-438",
@@ -6736,7 +6740,9 @@
       96
     ],
     "species": "dwarf",
-    "role": "craft-courier"
+    "role": "craft-courier",
+    "action": "read",
+    "direction": "left"
   },
   {
     "id": "adventurer-03-common-441",
