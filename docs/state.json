@@ -5636,16 +5636,43 @@
       ],
       "species": "succubus",
       "direction": "left",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "belpina_drink_01.png",
+          "belpina_drink_02.png",
+          "belpina_drink_03.png",
+          "belpina_drink_04.png",
+          "belpina_drink_05.png",
+          "belpina_drink_06.png"
+        ],
+        "metadata": "belpina_drink_animation.json",
+        "sheet": "belpina_drink_sheet.png",
+        "gif": "belpina_drink_loop.gif",
+        "preview": "belpina_drink_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796091728150029706,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "fcc5936726656f54e19760bbc760e5bd09c09529b63beeefc032d51df62f9539",
+        "visualNotes": "4번을 다시 그려 입과 턱이 확실히 위로 움직이고 가슴이 뒤로 기웁니다. 팔꿈치와 그립이 올라가며 손을 내리면 원래 좌향 착석으로 돌아옵니다. 회전한 잔이 입 가까이에 닿는 합성을 확대·18px로 검수했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T02:22:08.149548+00:00"
+      },
+      "verifiedFrames": 6,
+      "timing": [
+        210,
+        170,
+        150,
+        300,
+        200,
+        270
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "belpina-read",
@@ -8254,6 +8281,7 @@
         96
       ],
       "species": "human",
+      "direction": "left",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -8279,6 +8307,7 @@
         96
       ],
       "species": "human",
+      "direction": "left",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -8304,6 +8333,7 @@
         96
       ],
       "species": "human",
+      "direction": "left",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -8379,6 +8409,7 @@
         96
       ],
       "species": "human",
+      "direction": "left",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -8404,6 +8435,7 @@
         96
       ],
       "species": "human",
+      "direction": "left",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -8429,6 +8461,7 @@
         96
       ],
       "species": "human",
+      "direction": "left",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -8454,6 +8487,7 @@
         96
       ],
       "species": "human",
+      "direction": "left",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -8479,6 +8513,7 @@
         96
       ],
       "species": "human",
+      "direction": "left",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -11422,16 +11457,41 @@
         96
       ],
       "species": "succubus",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "action": "reception-ledger",
+      "direction": "down",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "belpina_reception-ledger_01.png",
+          "belpina_reception-ledger_02.png",
+          "belpina_reception-ledger_03.png",
+          "belpina_reception-ledger_04.png"
+        ],
+        "metadata": "belpina_reception-ledger_animation.json",
+        "sheet": "belpina_reception-ledger_sheet.png",
+        "gif": "belpina_reception-ledger_loop.gif",
+        "preview": "belpina_reception-ledger_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796091728352351145,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "d4180c09fecc7b5ab1d993e42267f718e83f36026b0a3c4f55c910f074f18ac4",
+        "visualNotes": "한 손으로 받치고 반대 손을 왼쪽으로 크게 열어 페이지를 넘긴 뒤 두 손이 표면에 닿습니다. 필기의 좁은 손목 움직임과 구분됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T02:22:08.352062+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        190,
+        200,
+        220,
+        280
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "belpina-reception-02",
@@ -11446,16 +11506,41 @@
         96
       ],
       "species": "succubus",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "action": "reception-quill",
+      "direction": "down",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "belpina_reception-quill_01.png",
+          "belpina_reception-quill_02.png",
+          "belpina_reception-quill_03.png",
+          "belpina_reception-quill_04.png"
+        ],
+        "metadata": "belpina_reception-quill_animation.json",
+        "sheet": "belpina_reception-quill_sheet.png",
+        "gif": "belpina_reception-quill_loop.gif",
+        "preview": "belpina_reception-quill_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796091728536034134,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "78ad31167b6efca4db07f1130527ee5531582b236ca4e60e62a7e98bd30f3a44",
+        "visualNotes": "왼손으로 받치며 좁게 모은 반대 손가락과 손목이 기록면으로 내려왔다 올라옵니다. 큰 장부 열기와 실루엣 차이를 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T02:22:08.539316+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        160,
+        200,
+        300,
+        190
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "belpina-reception-03",
@@ -11470,16 +11555,41 @@
         96
       ],
       "species": "succubus",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "action": "reception-form",
+      "direction": "down",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "belpina_reception-form_01.png",
+          "belpina_reception-form_02.png",
+          "belpina_reception-form_03.png",
+          "belpina_reception-form_04.png"
+        ],
+        "metadata": "belpina_reception-form_animation.json",
+        "sheet": "belpina_reception-form_sheet.png",
+        "gif": "belpina_reception-form_loop.gif",
+        "preview": "belpina_reception-form_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796091728720718775,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "a5145acb5003c1bd6e1b56ddaa438c8835495c12940c12c5920cb588955784bb",
+        "visualNotes": "넓은 간격의 두 손을 들어 몸 앞쪽으로 의뢰서를 내미는 넓이와 높이가 구분됩니다. 마지막 두 손을 풀고 발은 바닥에 남습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T02:22:08.720452+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        170,
+        170,
+        320,
+        230
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "belpina-reception-04",
@@ -11494,16 +11604,41 @@
         96
       ],
       "species": "succubus",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "action": "reception-reward",
+      "direction": "down",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "belpina_reception-reward_01.png",
+          "belpina_reception-reward_02.png",
+          "belpina_reception-reward_03.png",
+          "belpina_reception-reward_04.png"
+        ],
+        "metadata": "belpina_reception-reward_animation.json",
+        "sheet": "belpina_reception-reward_sheet.png",
+        "gif": "belpina_reception-reward_loop.gif",
+        "preview": "belpina_reception-reward_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796091728911546567,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "2229ef9504e8547faa25cddf3b5ff916c12994fd7f749da113d4cc969afc3158",
+        "visualNotes": "가깝게 모은 두 손으로 무게를 가슴 쪽에 들었다 앞에 내민 후 손을 펼칩니다. 밝은 소매와 손 사이를 18px에서 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T02:22:08.911273+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        170,
+        180,
+        340,
+        210
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "belpina-reception-05",
@@ -11518,16 +11653,41 @@
         96
       ],
       "species": "succubus",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "action": "reception-checkin",
+      "direction": "down",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "belpina_reception-checkin_01.png",
+          "belpina_reception-checkin_02.png",
+          "belpina_reception-checkin_03.png",
+          "belpina_reception-checkin_04.png"
+        ],
+        "metadata": "belpina_reception-checkin_animation.json",
+        "sheet": "belpina_reception-checkin_sheet.png",
+        "gif": "belpina_reception-checkin_loop.gif",
+        "preview": "belpina_reception-checkin_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796091729111722984,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "a010a81f08f5169ced0ab0bf9a6edbe5be38fce1fa7111c168865cb60e652d6c",
+        "visualNotes": "손바닥을 들고 반대 손 쪽으로 안내한 뒤 고개를 들어 올립니다. 두 뿔과 날개의 정면 실루엣을 유지합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T02:22:09.111340+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        210,
+        200,
+        250,
+        220
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "belpina-reception-06",
@@ -11542,16 +11702,41 @@
         96
       ],
       "species": "succubus",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "action": "reception-tidy",
+      "direction": "down",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "belpina_reception-tidy_01.png",
+          "belpina_reception-tidy_02.png",
+          "belpina_reception-tidy_03.png",
+          "belpina_reception-tidy_04.png"
+        ],
+        "metadata": "belpina_reception-tidy_animation.json",
+        "sheet": "belpina_reception-tidy_sheet.png",
+        "gif": "belpina_reception-tidy_loop.gif",
+        "preview": "belpina_reception-tidy_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796091729303703860,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "eba17f0c0bcbdeabca1725bca389233b7de4875c2f00342924b8469aec85333e",
+        "visualNotes": "낮은 손 경로를 왼쪽에서 오른쪽으로 옮기고 양발 사이에서 몸통이 기웁니다. 망토·날개를 정면 기준과 대조했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T02:22:09.303383+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        200,
+        220,
+        250,
+        200
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "belpina-reception-07",
@@ -11566,16 +11751,41 @@
         96
       ],
       "species": "succubus",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "action": "reception-explain",
+      "direction": "down",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "belpina_reception-explain_01.png",
+          "belpina_reception-explain_02.png",
+          "belpina_reception-explain_03.png",
+          "belpina_reception-explain_04.png"
+        ],
+        "metadata": "belpina_reception-explain_animation.json",
+        "sheet": "belpina_reception-explain_sheet.png",
+        "gif": "belpina_reception-explain_loop.gif",
+        "preview": "belpina_reception-explain_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796091729499511471,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "0883b79e47e45ac913f7f970626a3294ddbe4096b5daea6fef717e83be9c2bc9",
+        "visualNotes": "같은 손바닥을 계속 열고 말할 때 고개와 입이 함께 움직인 후 끄덕입니다. 인사의 반대 손 전환과 구분했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T02:22:09.499199+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        220,
+        210,
+        340,
+        230
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "cook-cooking-01",
@@ -45333,16 +45543,25 @@
       "character": "belpina",
       "expression": "dissatisfied",
       "species": "succubus",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "belpina-portrait-dissatisfied.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796091730377003074,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "714bcded9996859b230deecb36daf2a73f889326f6bd2cf7277a274ab1509a10",
+        "visualNotes": "승인 원본의 보라색 눈·뿔과 의상을 유지했습니다. 약간 돌아간 턱·좁아진 눈·팔짱을 176×192에서 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T02:22:10.376454+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "512px 투명 원화 및 대화·비서 공용 감정 항목. 게임의 실제 교체는 미검증."
     },
     {
       "id": "belpina-portrait-shy",
@@ -45467,16 +45686,25 @@
       "character": "belpina",
       "expression": "confident",
       "species": "succubus",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "belpina-portrait-confident.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796091730906719563,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "5d3dc356e90e504b44799800aa1f326a051702b66f9892a7dcfe3df26f865b93",
+        "visualNotes": "정면에 가까운 시선과 들어 올린 턱, 허리의 손으로 자신감을 표현합니다. 여유로운 미소와 자세를 구분하고 장신구의 일관성을 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T02:22:10.906330+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "512px 투명 원화 및 대화·비서 공용 감정 항목. 게임의 실제 교체는 미검증."
     },
     {
       "id": "belpina-portrait-moved",
@@ -45492,16 +45720,25 @@
       "character": "belpina",
       "expression": "moved",
       "species": "succubus",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "belpina-portrait-moved.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796091731407141422,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "579193f36291fe78e79bf1c96b8ed3958266eb1cc5b1f35544907cde388d5986",
+        "visualNotes": "눈썹과 고개가 부드러워지고 한 손이 가슴에 올라가며 감동이 읽힙니다. 아이보리 뿔과 포도주색 머리, 의상이 기본·진지함과 연결됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T02:22:11.406731+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "512px 투명 원화 및 대화·비서 공용 감정 항목. 게임의 실제 교체는 미검증."
     },
     {
       "id": "belpina-portrait-relaxed-smile",
@@ -66536,6 +66773,174 @@
         180,
         220
       ]
+    },
+    {
+      "id": "exp-livestock-shelter-wide-down",
+      "category": "농장 및 목장",
+      "title": "확장 · 넓은 가축 축사 정면",
+      "size": [
+        96,
+        96
+      ],
+      "kind": "sprite",
+      "frames": 1,
+      "interaction": true,
+      "direction": "down",
+      "furnitureSet": "livestock-shelter-wide",
+      "designAssumption": "붉은 기와와 짙은 목재, 아이보리 박공을 지닌 두 칸형 외관. 기존 축사의 별도 확장 시안이다.",
+      "variantOf": "farm-11",
+      "integration": "배치, 충돌·가축 진입 및 수용량은 게임에서 검증해야 함.",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "exp-livestock-shelter-wide-down.png"
+        ],
+        "metadata": "asset.json"
+      },
+      "errors": [],
+      "updated": 1796091732254117157,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "294d9c14a4ad2aa9907331b2d22e1716d63e54f2387c1e024b405e83a4031171",
+        "visualNotes": "정면 96px 원본에서 두 기둥 사이 어두운 입구를 확대했습니다. 기존 축사 및 성체 가축과 같은 픽셀 배율로 비교했으며 입구의 실제 진입과 수용량은 게임 미검증입니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T02:22:09.622410+00:00"
+      },
+      "verifiedFrames": 1,
+      "review": {
+        "pending": false,
+        "note": "2026-11-30 사용자 플레이 피드백. 기존 4차 개발 작업을 중단하거나 덮어쓰지 말 것. 재개 후 현재 구현과 적용된 에셋, 기존 작업 목록을 먼저 대조하고 이미 해결된 항목은 증거 확인 후 중복 작업하지 않는다. 미적용 에셋 때문에 생긴 문제는 통합 후 재검수. #4 타일 건설 규격과 연계.\n1. 건축: 주인공이 배치 지정 위치에 인접해 직접 설치하는 짧은 동작/효과음/먼지 연출. 원거리 즉시 생성 방지, 연속 배치 편의, 접근 불가/취소/재료 차감/협동 충돌 검수. 구체 시간 및 조작은 미확정.\n2. 나무: 사용자 관찰상 움직임 부자연스러움. 줄기 고정, 잎/가지 중심 미세 흔들림, 바람 세기 연동. 비/눈/폭풍 환경 연출은 기존 날씨 시스템을 먼저 확인하고 확장. 스타듀밸리 등 유사 게임의 자연스러운 연출 참고하되 복제 금지.\n3. 축사: 스크린샷상 가축 대비 건물이 작아 보임. 원본 에셋/렌더링/임시 리소스 여부 확인. 캐릭터 규격을 건물에 강제하지 않고 가축 수용량, 타일 footprint, 실제 그림 비율, 입구/이동/상호작용 기준으로 결정. 구체 칸수 미확정.\n4. 검수: 기존 작업 완료 및 실제 에셋 통합 후 스크린샷/영상으로 비교. 공통 규격 오류가 확인되면 확산 방지 우선, 개별 미관은 일괄 수정. 현 상태는 사용자 관찰이며 원인 미검증. 기존 정상 기능 삭제 금지. 변경 전 충돌 여부 기록, 수정 후 회귀 검수.",
+        "at": "2026-11-30T13:16:18Z",
+        "source": "github",
+        "url": "https://github.com/skycca12-cpu/Guild-Assets/issues/5"
+      }
+    },
+    {
+      "id": "exp-livestock-shelter-wide-left",
+      "category": "농장 및 목장",
+      "title": "확장 · 넓은 가축 축사 좌향",
+      "size": [
+        96,
+        96
+      ],
+      "kind": "sprite",
+      "frames": 1,
+      "interaction": true,
+      "direction": "left",
+      "furnitureSet": "livestock-shelter-wide",
+      "designAssumption": "붉은 기와와 짙은 목재, 아이보리 박공을 지닌 두 칸형 외관. 기존 축사의 별도 확장 시안이다.",
+      "variantOf": "farm-11",
+      "integration": "배치, 충돌·가축 진입 및 수용량은 게임에서 검증해야 함.",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "exp-livestock-shelter-wide-left.png"
+        ],
+        "metadata": "asset.json"
+      },
+      "errors": [],
+      "updated": 1796091732999996909,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "7ae2d03890d592b25e5d9e4c8b148732b8dac744f8101ab23c3184c783331af2",
+        "visualNotes": "붉은 기와와 목재 기둥의 투영을 실제 좌향으로 그렸습니다. 입구와 발 기준 y94를 정면과 대조했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T02:22:09.723184+00:00"
+      },
+      "verifiedFrames": 1,
+      "review": {
+        "pending": false,
+        "note": "2026-11-30 사용자 플레이 피드백. 기존 4차 개발 작업을 중단하거나 덮어쓰지 말 것. 재개 후 현재 구현과 적용된 에셋, 기존 작업 목록을 먼저 대조하고 이미 해결된 항목은 증거 확인 후 중복 작업하지 않는다. 미적용 에셋 때문에 생긴 문제는 통합 후 재검수. #4 타일 건설 규격과 연계.\n1. 건축: 주인공이 배치 지정 위치에 인접해 직접 설치하는 짧은 동작/효과음/먼지 연출. 원거리 즉시 생성 방지, 연속 배치 편의, 접근 불가/취소/재료 차감/협동 충돌 검수. 구체 시간 및 조작은 미확정.\n2. 나무: 사용자 관찰상 움직임 부자연스러움. 줄기 고정, 잎/가지 중심 미세 흔들림, 바람 세기 연동. 비/눈/폭풍 환경 연출은 기존 날씨 시스템을 먼저 확인하고 확장. 스타듀밸리 등 유사 게임의 자연스러운 연출 참고하되 복제 금지.\n3. 축사: 스크린샷상 가축 대비 건물이 작아 보임. 원본 에셋/렌더링/임시 리소스 여부 확인. 캐릭터 규격을 건물에 강제하지 않고 가축 수용량, 타일 footprint, 실제 그림 비율, 입구/이동/상호작용 기준으로 결정. 구체 칸수 미확정.\n4. 검수: 기존 작업 완료 및 실제 에셋 통합 후 스크린샷/영상으로 비교. 공통 규격 오류가 확인되면 확산 방지 우선, 개별 미관은 일괄 수정. 현 상태는 사용자 관찰이며 원인 미검증. 기존 정상 기능 삭제 금지. 변경 전 충돌 여부 기록, 수정 후 회귀 검수.",
+        "at": "2026-11-30T13:16:18Z",
+        "source": "github",
+        "url": "https://github.com/skycca12-cpu/Guild-Assets/issues/5"
+      }
+    },
+    {
+      "id": "exp-livestock-shelter-wide-up",
+      "category": "농장 및 목장",
+      "title": "확장 · 넓은 가축 축사 후면",
+      "size": [
+        96,
+        96
+      ],
+      "kind": "sprite",
+      "frames": 1,
+      "interaction": true,
+      "direction": "up",
+      "furnitureSet": "livestock-shelter-wide",
+      "designAssumption": "붉은 기와와 짙은 목재, 아이보리 박공을 지닌 두 칸형 외관. 기존 축사의 별도 확장 시안이다.",
+      "variantOf": "farm-11",
+      "integration": "배치, 충돌·가축 진입 및 수용량은 게임에서 검증해야 함.",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "exp-livestock-shelter-wide-up.png"
+        ],
+        "metadata": "asset.json"
+      },
+      "errors": [],
+      "updated": 1796091733453630202,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "b06d2c4ebc55f7e4e3e4a144b94c8de3efaf77e0bdb2953d638260a54267e60e",
+        "visualNotes": "후향의 단단한 벽·기와 마루·통풍창이 구분됩니다. 뒷면에는 출입구와 접근 앵커를 두지 않았습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T02:22:09.830020+00:00"
+      },
+      "verifiedFrames": 1,
+      "review": {
+        "pending": false,
+        "note": "2026-11-30 사용자 플레이 피드백. 기존 4차 개발 작업을 중단하거나 덮어쓰지 말 것. 재개 후 현재 구현과 적용된 에셋, 기존 작업 목록을 먼저 대조하고 이미 해결된 항목은 증거 확인 후 중복 작업하지 않는다. 미적용 에셋 때문에 생긴 문제는 통합 후 재검수. #4 타일 건설 규격과 연계.\n1. 건축: 주인공이 배치 지정 위치에 인접해 직접 설치하는 짧은 동작/효과음/먼지 연출. 원거리 즉시 생성 방지, 연속 배치 편의, 접근 불가/취소/재료 차감/협동 충돌 검수. 구체 시간 및 조작은 미확정.\n2. 나무: 사용자 관찰상 움직임 부자연스러움. 줄기 고정, 잎/가지 중심 미세 흔들림, 바람 세기 연동. 비/눈/폭풍 환경 연출은 기존 날씨 시스템을 먼저 확인하고 확장. 스타듀밸리 등 유사 게임의 자연스러운 연출 참고하되 복제 금지.\n3. 축사: 스크린샷상 가축 대비 건물이 작아 보임. 원본 에셋/렌더링/임시 리소스 여부 확인. 캐릭터 규격을 건물에 강제하지 않고 가축 수용량, 타일 footprint, 실제 그림 비율, 입구/이동/상호작용 기준으로 결정. 구체 칸수 미확정.\n4. 검수: 기존 작업 완료 및 실제 에셋 통합 후 스크린샷/영상으로 비교. 공통 규격 오류가 확인되면 확산 방지 우선, 개별 미관은 일괄 수정. 현 상태는 사용자 관찰이며 원인 미검증. 기존 정상 기능 삭제 금지. 변경 전 충돌 여부 기록, 수정 후 회귀 검수.",
+        "at": "2026-11-30T13:16:18Z",
+        "source": "github",
+        "url": "https://github.com/skycca12-cpu/Guild-Assets/issues/5"
+      }
+    },
+    {
+      "id": "exp-livestock-shelter-wide-right",
+      "category": "농장 및 목장",
+      "title": "확장 · 넓은 가축 축사 우향",
+      "size": [
+        96,
+        96
+      ],
+      "kind": "sprite",
+      "frames": 1,
+      "interaction": true,
+      "direction": "right",
+      "furnitureSet": "livestock-shelter-wide",
+      "designAssumption": "붉은 기와와 짙은 목재, 아이보리 박공을 지닌 두 칸형 외관. 기존 축사의 별도 확장 시안이다.",
+      "variantOf": "farm-11",
+      "integration": "배치, 충돌·가축 진입 및 수용량은 게임에서 검증해야 함.",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "exp-livestock-shelter-wide-right.png"
+        ],
+        "metadata": "asset.json"
+      },
+      "errors": [],
+      "updated": 1796091734319248438,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "2a606bd7702940141d1729fbe4544ec9a7319bfa8f142bb331b9e161050b7e3e",
+        "visualNotes": "반대 방향의 지붕과 입구 투영, 하단 경계를 확인했습니다. 우향 출입구 앵커 (75,89)를 실제 어두운 문턱 픽셀과 대조했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T02:22:09.935289+00:00"
+      },
+      "verifiedFrames": 1,
+      "review": {
+        "pending": false,
+        "note": "2026-11-30 사용자 플레이 피드백. 기존 4차 개발 작업을 중단하거나 덮어쓰지 말 것. 재개 후 현재 구현과 적용된 에셋, 기존 작업 목록을 먼저 대조하고 이미 해결된 항목은 증거 확인 후 중복 작업하지 않는다. 미적용 에셋 때문에 생긴 문제는 통합 후 재검수. #4 타일 건설 규격과 연계.\n1. 건축: 주인공이 배치 지정 위치에 인접해 직접 설치하는 짧은 동작/효과음/먼지 연출. 원거리 즉시 생성 방지, 연속 배치 편의, 접근 불가/취소/재료 차감/협동 충돌 검수. 구체 시간 및 조작은 미확정.\n2. 나무: 사용자 관찰상 움직임 부자연스러움. 줄기 고정, 잎/가지 중심 미세 흔들림, 바람 세기 연동. 비/눈/폭풍 환경 연출은 기존 날씨 시스템을 먼저 확인하고 확장. 스타듀밸리 등 유사 게임의 자연스러운 연출 참고하되 복제 금지.\n3. 축사: 스크린샷상 가축 대비 건물이 작아 보임. 원본 에셋/렌더링/임시 리소스 여부 확인. 캐릭터 규격을 건물에 강제하지 않고 가축 수용량, 타일 footprint, 실제 그림 비율, 입구/이동/상호작용 기준으로 결정. 구체 칸수 미확정.\n4. 검수: 기존 작업 완료 및 실제 에셋 통합 후 스크린샷/영상으로 비교. 공통 규격 오류가 확인되면 확산 방지 우선, 개별 미관은 일괄 수정. 현 상태는 사용자 관찰이며 원인 미검증. 기존 정상 기능 삭제 금지. 변경 전 충돌 여부 기록, 수정 후 회귀 검수.",
+        "at": "2026-11-30T13:16:18Z",
+        "source": "github",
+        "url": "https://github.com/skycca12-cpu/Guild-Assets/issues/5"
+      }
     }
   ],
   "categories": {
@@ -66552,38 +66957,38 @@
       "revision": 0
     },
     "공통 생활 애니메이션": {
-      "done": 200,
+      "done": 201,
       "total": 216,
-      "framesDone": 966,
+      "framesDone": 972,
       "framesTotal": 1044,
       "unscoped": 0,
-      "generated": 200,
-      "filePassed": 200,
-      "visualPassed": 200,
+      "generated": 201,
+      "filePassed": 201,
+      "visualPassed": 201,
       "failed": 0,
       "revision": 0
     },
     "초상화": {
-      "done": 114,
+      "done": 117,
       "total": 724,
-      "framesDone": 114,
+      "framesDone": 117,
       "framesTotal": 724,
       "unscoped": 0,
-      "generated": 114,
-      "filePassed": 114,
-      "visualPassed": 114,
+      "generated": 117,
+      "filePassed": 117,
+      "visualPassed": 117,
       "failed": 0,
       "revision": 0
     },
     "역할별 전용 애니메이션": {
-      "done": 22,
+      "done": 29,
       "total": 54,
-      "framesDone": 88,
+      "framesDone": 116,
       "framesTotal": 216,
       "unscoped": 0,
-      "generated": 22,
-      "filePassed": 22,
-      "visualPassed": 22,
+      "generated": 29,
+      "filePassed": 29,
+      "visualPassed": 29,
       "failed": 0,
       "revision": 0
     },
@@ -66636,14 +67041,14 @@
       "revision": 0
     },
     "농장 및 목장": {
-      "done": 36,
-      "total": 36,
-      "framesDone": 36,
-      "framesTotal": 36,
+      "done": 40,
+      "total": 40,
+      "framesDone": 40,
+      "framesTotal": 40,
       "unscoped": 0,
-      "generated": 36,
-      "filePassed": 36,
-      "visualPassed": 36,
+      "generated": 40,
+      "filePassed": 40,
+      "visualPassed": 40,
       "failed": 0,
       "revision": 0
     },
@@ -66745,14 +67150,14 @@
     }
   },
   "totals": {
-    "done": 687,
-    "total": 2327,
-    "framesDone": 1566,
-    "framesTotal": 6418,
+    "done": 702,
+    "total": 2331,
+    "framesDone": 1607,
+    "framesTotal": 6422,
     "unscoped": 0,
-    "generated": 687,
-    "filePassed": 687,
-    "visualPassed": 687,
+    "generated": 702,
+    "filePassed": 702,
+    "visualPassed": 702,
     "failed": 0,
     "revision": 0
   },
@@ -66766,7 +67171,6 @@
       "belpina-portrait-06",
       "belpina-portrait-07",
       "belpina-portrait-08",
-      "belpina-drink",
       "kyle-portrait-03",
       "kyle-portrait-07",
       "kyle-portrait-08",
@@ -66878,13 +67282,6 @@
       "secretary-10-portrait-07",
       "secretary-10-portrait-08",
       "secretary-10-portrait-09",
-      "belpina-reception-01",
-      "belpina-reception-02",
-      "belpina-reception-03",
-      "belpina-reception-04",
-      "belpina-reception-05",
-      "belpina-reception-06",
-      "belpina-reception-07",
       "cook-cooking-01",
       "cook-cooking-02",
       "cook-cooking-03",
@@ -67919,12 +68316,9 @@
       "monster-exclusive-01",
       "monster-exclusive-02",
       "monster-exclusive-03",
-      "belpina-portrait-dissatisfied",
       "belpina-portrait-shy",
       "belpina-portrait-tired",
       "belpina-portrait-bewildered",
-      "belpina-portrait-confident",
-      "belpina-portrait-moved",
       "bram-portrait-dissatisfied",
       "bram-portrait-shy",
       "bram-portrait-serious",
@@ -68402,14 +68796,19 @@
       "player-run-right"
     ],
     "next": [
-      "belpina-drink",
-      "belpina-reception-01",
-      "belpina-reception-02",
-      "belpina-reception-03",
-      "belpina-reception-04",
-      "belpina-reception-05"
+      "player-sit",
+      "player-seated",
+      "player-stand",
+      "player-sleep",
+      "player-wake",
+      "player-read"
     ],
     "history": [
+      {
+        "at": "2026-12-01T02:22:51.718599+00:00",
+        "title": "벨피나 접수·음주·표정과 넓은 축사 시안",
+        "detail": "이번 실행 신규 28개·103프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 5개·24프레임. 누적 702/2331개·1607/6422프레임. 벨피나 접수 7개를 순서·높이·손의 펼침으로 구분했습니다. 음주는 4번 몸을 뒤로 젖히는 포즈를 다시 그렸으며 손 그립을 중심으로 기울인 잔을 합성해 검수했습니다. 불만·자신감·감동을 기존 초상화 ID로 연결했습니다. 기존 축사는 보존하고 #5의 시각 문제에 대응하는 네 방향 확대 시안을 게시했습니다. 실제 가축의 진입·가림·수용량과 접수 소품은 게임에서 검증해야 합니다. 신규 belpina-sit 4프레임, belpina-seated 4프레임, belpina-stand 4프레임, belpina-eat 6프레임, belpina-drink 6프레임, belpina-read 4프레임, belpina-sleep 4프레임, belpina-wake 4프레임, belpina-carry 4프레임, belpina-deliver 4프레임, belpina-reception-01 4프레임, belpina-reception-02 4프레임, belpina-reception-03 4프레임, belpina-reception-04 4프레임, belpina-reception-05 4프레임, belpina-reception-06 4프레임, belpina-reception-07 4프레임, belpina-portrait-dissatisfied 1프레임, belpina-portrait-confident 1프레임, belpina-portrait-moved 1프레임, belpina-run-down 6프레임, belpina-run-left 6프레임, belpina-run-up 6프레임, belpina-run-right 6프레임, exp-livestock-shelter-wide-down 1프레임, exp-livestock-shelter-wide-left 1프레임, exp-livestock-shelter-wide-up 1프레임, exp-livestock-shelter-wide-right 1프레임. 교체 bram-sit 4프레임, bram-seated 4프레임, bram-stand 4프레임, bram-eat 6프레임, bram-drink 6프레임."
+      },
       {
         "at": "2026-12-01T02:15:02.424020+00:00",
         "title": "브람 이슈 #2 수정과 벨피나 생활·달리기 검수",
@@ -69146,9 +69545,7 @@
             "pending": []
           },
           "drink": {
-            "missing": [
-              "left"
-            ],
+            "missing": [],
             "pending": []
           },
           "read": {
@@ -69171,6 +69568,34 @@
             "missing": [],
             "pending": []
           },
+          "reception-ledger": {
+            "missing": [],
+            "pending": []
+          },
+          "reception-quill": {
+            "missing": [],
+            "pending": []
+          },
+          "reception-form": {
+            "missing": [],
+            "pending": []
+          },
+          "reception-reward": {
+            "missing": [],
+            "pending": []
+          },
+          "reception-checkin": {
+            "missing": [],
+            "pending": []
+          },
+          "reception-tidy": {
+            "missing": [],
+            "pending": []
+          },
+          "reception-explain": {
+            "missing": [],
+            "pending": []
+          },
           "run": {
             "missing": [],
             "pending": []
@@ -69180,7 +69605,7 @@
             "pending": []
           }
         },
-        "actionsPending": 8
+        "actionsPending": 0
       },
       "kyle": {
         "directions": {
@@ -69251,6 +69676,54 @@
           },
           "walk": {
             "missing": [],
+            "pending": []
+          },
+          "sit": {
+            "missing": [
+              "left"
+            ],
+            "pending": []
+          },
+          "seated": {
+            "missing": [
+              "left"
+            ],
+            "pending": []
+          },
+          "stand": {
+            "missing": [
+              "left"
+            ],
+            "pending": []
+          },
+          "read": {
+            "missing": [
+              "left"
+            ],
+            "pending": []
+          },
+          "sleep": {
+            "missing": [
+              "left"
+            ],
+            "pending": []
+          },
+          "wake": {
+            "missing": [
+              "left"
+            ],
+            "pending": []
+          },
+          "carry": {
+            "missing": [
+              "left"
+            ],
+            "pending": []
+          },
+          "deliver": {
+            "missing": [
+              "left"
+            ],
             "pending": []
           },
           "run": {
@@ -70459,9 +70932,84 @@
     "expansionScope": {
       "status": "partial",
       "totalAssets": null,
-      "registeredAssets": 39
+      "registeredAssets": 43
     },
     "statusHistory": [
+      {
+        "at": "2026-12-01T02:23:52.644397+00:00",
+        "title": "벨피나 음주 · 대기 → 완료",
+        "detail": "4번을 다시 그려 입과 턱이 확실히 위로 움직이고 가슴이 뒤로 기웁니다. 팔꿈치와 그립이 올라가며 손을 내리면 원래 좌향 착석으로 돌아옵니다. 회전한 잔이 입 가까이에 닿는 합성을 확대·18px로 검수했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T02:23:52.644397+00:00",
+        "title": "장부 작성 · 대기 → 완료",
+        "detail": "한 손으로 받치고 반대 손을 왼쪽으로 크게 열어 페이지를 넘긴 뒤 두 손이 표면에 닿습니다. 필기의 좁은 손목 움직임과 구분됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T02:23:52.644397+00:00",
+        "title": "깃펜 필기 · 대기 → 완료",
+        "detail": "왼손으로 받치며 좁게 모은 반대 손가락과 손목이 기록면으로 내려왔다 올라옵니다. 큰 장부 열기와 실루엣 차이를 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T02:23:52.644397+00:00",
+        "title": "의뢰서 전달 · 대기 → 완료",
+        "detail": "넓은 간격의 두 손을 들어 몸 앞쪽으로 의뢰서를 내미는 넓이와 높이가 구분됩니다. 마지막 두 손을 풀고 발은 바닥에 남습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T02:23:52.644397+00:00",
+        "title": "보상 전달 · 대기 → 완료",
+        "detail": "가깝게 모은 두 손으로 무게를 가슴 쪽에 들었다 앞에 내민 후 손을 펼칩니다. 밝은 소매와 손 사이를 18px에서 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T02:23:52.644397+00:00",
+        "title": "접수 업무 · 대기 → 완료",
+        "detail": "손바닥을 들고 반대 손 쪽으로 안내한 뒤 고개를 들어 올립니다. 두 뿔과 날개의 정면 실루엣을 유지합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T02:23:52.644397+00:00",
+        "title": "청소 및 정리 · 대기 → 완료",
+        "detail": "낮은 손 경로를 왼쪽에서 오른쪽으로 옮기고 양발 사이에서 몸통이 기웁니다. 망토·날개를 정면 기준과 대조했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T02:23:52.644397+00:00",
+        "title": "모험가와 대화 · 대기 → 완료",
+        "detail": "같은 손바닥을 계속 열고 말할 때 고개와 입이 함께 움직인 후 끄덕입니다. 인사의 반대 손 전환과 구분했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T02:23:52.644397+00:00",
+        "title": "벨피나 · 불만 · 대기 → 완료",
+        "detail": "승인 원본의 보라색 눈·뿔과 의상을 유지했습니다. 약간 돌아간 턱·좁아진 눈·팔짱을 176×192에서 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T02:23:52.644397+00:00",
+        "title": "벨피나 · 자신감 · 대기 → 완료",
+        "detail": "정면에 가까운 시선과 들어 올린 턱, 허리의 손으로 자신감을 표현합니다. 여유로운 미소와 자세를 구분하고 장신구의 일관성을 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T02:23:52.644397+00:00",
+        "title": "벨피나 · 감동 · 대기 → 완료",
+        "detail": "눈썹과 고개가 부드러워지고 한 손이 가슴에 올라가며 감동이 읽힙니다. 아이보리 뿔과 포도주색 머리, 의상이 기본·진지함과 연결됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T02:23:52.644397+00:00",
+        "title": "확장 · 넓은 가축 축사 정면 · 대기 → 완료",
+        "detail": "2026-11-30 사용자 플레이 피드백. 기존 4차 개발 작업을 중단하거나 덮어쓰지 말 것. 재개 후 현재 구현과 적용된 에셋, 기존 작업 목록을 먼저 대조하고 이미 해결된 항목은 증거 확인 후 중복 작업하지 않는다. 미적용 에셋 때문에 생긴 문제는 통합 후 재검수. #4 타일 건설 규격과 연계.\n1. 건축: 주인공이 배치 지정 위치에 인접해 직접 설치하는 짧은 동작/효과음/먼지 연출. 원거리 즉시 생성 방지, 연속 배치 편의, 접근 불가/취소/재료 차감/협동 충돌 검수. 구체 시간 및 조작은 미확정.\n2. 나무: 사용자 관찰상 움직임 부자연스러움. 줄기 고정, 잎/가지 중심 미세 흔들림, 바람 세기 연동. 비/눈/폭풍 환경 연출은 기존 날씨 시스템을 먼저 확인하고 확장. 스타듀밸리 등 유사 게임의 자연스러운 연출 참고하되 복제 금지.\n3. 축사: 스크린샷상 가축 대비 건물이 작아 보임. 원본 에셋/렌더링/임시 리소스 여부 확인. 캐릭터 규격을 건물에 강제하지 않고 가축 수용량, 타일 footprint, 실제 그림 비율, 입구/이동/상호작용 기준으로 결정. 구체 칸수 미확정.\n4. 검수: 기존 작업 완료 및 실제 에셋 통합 후 스크린샷/영상으로 비교. 공통 규격 오류가 확인되면 확산 방지 우선, 개별 미관은 일괄 수정. 현 상태는 사용자 관찰이며 원인 미검증. 기존 정상 기능 삭제 금지. 변경 전 충돌 여부 기록, 수정 후 회귀 검수."
+      },
+      {
+        "at": "2026-12-01T02:23:52.644397+00:00",
+        "title": "확장 · 넓은 가축 축사 좌향 · 대기 → 완료",
+        "detail": "2026-11-30 사용자 플레이 피드백. 기존 4차 개발 작업을 중단하거나 덮어쓰지 말 것. 재개 후 현재 구현과 적용된 에셋, 기존 작업 목록을 먼저 대조하고 이미 해결된 항목은 증거 확인 후 중복 작업하지 않는다. 미적용 에셋 때문에 생긴 문제는 통합 후 재검수. #4 타일 건설 규격과 연계.\n1. 건축: 주인공이 배치 지정 위치에 인접해 직접 설치하는 짧은 동작/효과음/먼지 연출. 원거리 즉시 생성 방지, 연속 배치 편의, 접근 불가/취소/재료 차감/협동 충돌 검수. 구체 시간 및 조작은 미확정.\n2. 나무: 사용자 관찰상 움직임 부자연스러움. 줄기 고정, 잎/가지 중심 미세 흔들림, 바람 세기 연동. 비/눈/폭풍 환경 연출은 기존 날씨 시스템을 먼저 확인하고 확장. 스타듀밸리 등 유사 게임의 자연스러운 연출 참고하되 복제 금지.\n3. 축사: 스크린샷상 가축 대비 건물이 작아 보임. 원본 에셋/렌더링/임시 리소스 여부 확인. 캐릭터 규격을 건물에 강제하지 않고 가축 수용량, 타일 footprint, 실제 그림 비율, 입구/이동/상호작용 기준으로 결정. 구체 칸수 미확정.\n4. 검수: 기존 작업 완료 및 실제 에셋 통합 후 스크린샷/영상으로 비교. 공통 규격 오류가 확인되면 확산 방지 우선, 개별 미관은 일괄 수정. 현 상태는 사용자 관찰이며 원인 미검증. 기존 정상 기능 삭제 금지. 변경 전 충돌 여부 기록, 수정 후 회귀 검수."
+      },
+      {
+        "at": "2026-12-01T02:23:52.644397+00:00",
+        "title": "확장 · 넓은 가축 축사 후면 · 대기 → 완료",
+        "detail": "2026-11-30 사용자 플레이 피드백. 기존 4차 개발 작업을 중단하거나 덮어쓰지 말 것. 재개 후 현재 구현과 적용된 에셋, 기존 작업 목록을 먼저 대조하고 이미 해결된 항목은 증거 확인 후 중복 작업하지 않는다. 미적용 에셋 때문에 생긴 문제는 통합 후 재검수. #4 타일 건설 규격과 연계.\n1. 건축: 주인공이 배치 지정 위치에 인접해 직접 설치하는 짧은 동작/효과음/먼지 연출. 원거리 즉시 생성 방지, 연속 배치 편의, 접근 불가/취소/재료 차감/협동 충돌 검수. 구체 시간 및 조작은 미확정.\n2. 나무: 사용자 관찰상 움직임 부자연스러움. 줄기 고정, 잎/가지 중심 미세 흔들림, 바람 세기 연동. 비/눈/폭풍 환경 연출은 기존 날씨 시스템을 먼저 확인하고 확장. 스타듀밸리 등 유사 게임의 자연스러운 연출 참고하되 복제 금지.\n3. 축사: 스크린샷상 가축 대비 건물이 작아 보임. 원본 에셋/렌더링/임시 리소스 여부 확인. 캐릭터 규격을 건물에 강제하지 않고 가축 수용량, 타일 footprint, 실제 그림 비율, 입구/이동/상호작용 기준으로 결정. 구체 칸수 미확정.\n4. 검수: 기존 작업 완료 및 실제 에셋 통합 후 스크린샷/영상으로 비교. 공통 규격 오류가 확인되면 확산 방지 우선, 개별 미관은 일괄 수정. 현 상태는 사용자 관찰이며 원인 미검증. 기존 정상 기능 삭제 금지. 변경 전 충돌 여부 기록, 수정 후 회귀 검수."
+      },
+      {
+        "at": "2026-12-01T02:23:52.644397+00:00",
+        "title": "확장 · 넓은 가축 축사 우향 · 대기 → 완료",
+        "detail": "2026-11-30 사용자 플레이 피드백. 기존 4차 개발 작업을 중단하거나 덮어쓰지 말 것. 재개 후 현재 구현과 적용된 에셋, 기존 작업 목록을 먼저 대조하고 이미 해결된 항목은 증거 확인 후 중복 작업하지 않는다. 미적용 에셋 때문에 생긴 문제는 통합 후 재검수. #4 타일 건설 규격과 연계.\n1. 건축: 주인공이 배치 지정 위치에 인접해 직접 설치하는 짧은 동작/효과음/먼지 연출. 원거리 즉시 생성 방지, 연속 배치 편의, 접근 불가/취소/재료 차감/협동 충돌 검수. 구체 시간 및 조작은 미확정.\n2. 나무: 사용자 관찰상 움직임 부자연스러움. 줄기 고정, 잎/가지 중심 미세 흔들림, 바람 세기 연동. 비/눈/폭풍 환경 연출은 기존 날씨 시스템을 먼저 확인하고 확장. 스타듀밸리 등 유사 게임의 자연스러운 연출 참고하되 복제 금지.\n3. 축사: 스크린샷상 가축 대비 건물이 작아 보임. 원본 에셋/렌더링/임시 리소스 여부 확인. 캐릭터 규격을 건물에 강제하지 않고 가축 수용량, 타일 footprint, 실제 그림 비율, 입구/이동/상호작용 기준으로 결정. 구체 칸수 미확정.\n4. 검수: 기존 작업 완료 및 실제 에셋 통합 후 스크린샷/영상으로 비교. 공통 규격 오류가 확인되면 확산 방지 우선, 개별 미관은 일괄 수정. 현 상태는 사용자 관찰이며 원인 미검증. 기존 정상 기능 삭제 금지. 변경 전 충돌 여부 기록, 수정 후 회귀 검수."
+      },
       {
         "at": "2026-12-01T02:16:05.186606+00:00",
         "title": "벨피나 앉기 · 대기 → 완료",
@@ -70536,90 +71084,15 @@
         "at": "2026-12-01T01:37:27.752082+00:00",
         "title": "브람 좌측 달리기 · 대기 → 완료",
         "detail": "접지에서 밝은 가까운 상완·주먹과 부츠의 앞뒤가 바뀝니다. 원본에서 뒤꿈치가 떠 있고 3·6번의 표시 지면에도 여백이 있습니다. 승인 수염·조끼와 넓은 어깨를 유지합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T01:37:27.752082+00:00",
-        "title": "브람 후면 달리기 · 대기 → 완료",
-        "detail": "접지 반주기마다 지지발과 뒤로 보이는 팔이 바뀌고 하중 구간에서 팔이 되튀지 않습니다. 넓은 등, 두꺼운 팔과 노란 스카프가 같은 체형을 유지합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T01:37:27.752082+00:00",
-        "title": "브람 우측 달리기 · 대기 → 완료",
-        "detail": "반주기 후 밝은 가까운 주먹이 앞에 오고 가까운 부츠는 뒤로 갑니다. 양발이 뜨는 두 프레임과 근육질 어깨를 원본 및 18px에서 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T01:34:37.915079+00:00",
-        "title": "브람 착석 유지 · 대기 → 완료",
-        "detail": "좌면 위 골반과 부츠의 지지를 유지하면서 넓은 가슴·어깨가 호흡에 맞춰 소폭 올라가고 천천히 이완됩니다. 두꺼운 위팔과 아래팔이 유지됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T01:34:37.915079+00:00",
-        "title": "브람 식사 · 대기 → 완료",
-        "detail": "팔꿈치를 굽혀 양손과 발을 안정시킵니다. 입 쪽에 손을 올리고 고개를 앞쪽으로 숙이는 씹기 박자가 별도 빵을 빼도 읽힙니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T01:34:37.915079+00:00",
-        "title": "브람 음주 · 대기 → 완료",
-        "detail": "손을 올리고 목을 뒤로 젖히는 한 모금을 확인했습니다. 좌면과 두 발, 두꺼운 팔의 비율을 유지했고 그림 밖의 잔을 합성했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T01:34:37.915079+00:00",
-        "title": "브람 기상 · 대기 → 완료",
-        "detail": "누운 y76의 머리·등에서 팔꿈치에 체중을 옮겨 넓은 어깨를 세웁니다. 마지막 두 장에서 신발이 바닥 가까이 내려오고 상체가 안정됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T01:34:37.915079+00:00",
-        "title": "브람 물건 전달 · 대기 → 완료",
-        "detail": "양손을 가까이 대 하중을 받치고 무릎·골반에 지지한 채 팔꿈치를 펴 넘깁니다. 넓은 어깨와 두꺼운 팔이 끝까지 유지되고 손을 자연스럽게 내립니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T01:34:37.915079+00:00",
-        "title": "에단 착석 유지 · 대기 → 완료",
-        "detail": "갈색 짧은 망토와 크림 소매, 회녹색 앞치마가 유지됩니다. 눈을 감으며 흉곽이 이완되어도 허벅지와 발은 같은 높이에 고정됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T01:34:37.915079+00:00",
-        "title": "에단 식사 · 대기 → 완료",
-        "detail": "손의 작은 빵 픽셀을 제거해 엄지와 손 외곽을 새로 칠했습니다. 고개를 앞쪽으로 숙인 한입이 18px에서 읽히고 별도 빵이 손에 맞습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T01:34:37.915079+00:00",
-        "title": "에단 음주 · 대기 → 완료",
-        "detail": "식사와 달리 입 앞까지 들어 올린 다음 목을 뒤로 젖힙니다. 별도 잔과 손을 원본·18px에서 대조하고 두 발 접지를 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T01:29:44.486651+00:00",
-        "title": "카일 후면 달리기 · 대기 → 완료",
-        "detail": "2장과 5장을 다시 그려 접지 뒤 중간 하중에서 팔이 제자리로 튀는 현상을 제거했습니다. 방금 디딘 발 반대편의 팔이 앞으로 흐르고 두 비행이 y92보다 높으며 안경은 뒷모습에서 가려집니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T01:29:44.486651+00:00",
-        "title": "카일 우측 달리기 · 대기 → 완료",
-        "detail": "4~6장을 다시 그렸습니다. 두 번째 접지에 앞선 발과 가까운 소매가 뒤로 교대하고 어두운 발이 하중을 받습니다. 두 반주기의 가까운 부츠와 밝은 주먹 차이를 18px에서 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T01:29:44.486651+00:00",
-        "title": "에단 정면 달리기 · 대기 → 완료",
-        "detail": "정면에서 반주기마다 좌우 지지발을 교대하며 반대 팔이 앞에 옵니다. 3·6번 두 부츠가 공중에 뜨고 어깨 망토와 올리브 앞치마가 자세에 따라 읽힙니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T01:29:44.486651+00:00",
-        "title": "에단 좌측 달리기 · 대기 → 완료",
-        "detail": "좌향에서 반주기마다 크림 소매와 갈색 부츠의 앞뒤 겹침이 바뀌며 3·6장에는 지면을 뗍니다. 승인 머리와 올리브 앞치마를 유지했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T01:29:44.486651+00:00",
-        "title": "에단 후면 달리기 · 대기 → 완료",
-        "detail": "후향에서는 부츠 지지와 팔 스윙을 유지하며 반대발의 하중으로 이어집니다. 망토와 머리 외형을 유지했고 3·6장에 공중 높이가 읽힙니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
       }
     ],
     "schedulerRun": {
-      "at": "2026-12-01T02:15:26.819146+00:00",
+      "at": "2026-12-01T02:23:15.666130+00:00",
       "status": "produced",
-      "detail": "이번 실행 신규 13개·62프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 5개·24프레임. 누적 687/2327개·1566/6418프레임. 브람 착석·일어서기 경계뿐 아니라 착석 유지·식사·음주의 머리와 어깨·팔을 함께 재작화했습니다. 출발 시점과 비교해 기존 5개 교체분 24프레임을 신규에서 제외했습니다. 이슈 #2의 나머지 12개는 기존 원본·서명이 일치하는 것을 확인했습니다. 벨피나의 좌향 생활 행동 9개와 4방향 달리기를 검수했습니다. 벨피나 음주 4번의 고개·그립, 접수 업무와 축사 후보를 재검수합니다. 신규 belpina-sit 4프레임, belpina-seated 4프레임, belpina-stand 4프레임, belpina-eat 6프레임, belpina-read 4프레임, belpina-sleep 4프레임, belpina-wake 4프레임, belpina-carry 4프레임, belpina-deliver 4프레임, belpina-run-down 6프레임, belpina-run-left 6프레임, belpina-run-up 6프레임, belpina-run-right 6프레임. 교체 bram-sit 4프레임, bram-seated 4프레임, bram-stand 4프레임, bram-eat 6프레임, bram-drink 6프레임.",
-      "verifiedAssets": 687,
-      "verifiedFrames": 1566
+      "detail": "이번 실행 신규 28개·103프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 5개·24프레임. 누적 702/2331개·1607/6422프레임. 벨피나 접수 7개를 순서·높이·손의 펼침으로 구분했습니다. 음주는 4번 몸을 뒤로 젖히는 포즈를 다시 그렸으며 손 그립을 중심으로 기울인 잔을 합성해 검수했습니다. 불만·자신감·감동을 기존 초상화 ID로 연결했습니다. 기존 축사는 보존하고 #5의 시각 문제에 대응하는 네 방향 확대 시안을 게시했습니다. 실제 가축의 진입·가림·수용량과 접수 소품은 게임에서 검증해야 합니다. 신규 belpina-sit 4프레임, belpina-seated 4프레임, belpina-stand 4프레임, belpina-eat 6프레임, belpina-drink 6프레임, belpina-read 4프레임, belpina-sleep 4프레임, belpina-wake 4프레임, belpina-carry 4프레임, belpina-deliver 4프레임, belpina-reception-01 4프레임, belpina-reception-02 4프레임, belpina-reception-03 4프레임, belpina-reception-04 4프레임, belpina-reception-05 4프레임, belpina-reception-06 4프레임, belpina-reception-07 4프레임, belpina-portrait-dissatisfied 1프레임, belpina-portrait-confident 1프레임, belpina-portrait-moved 1프레임, belpina-run-down 6프레임, belpina-run-left 6프레임, belpina-run-up 6프레임, belpina-run-right 6프레임, exp-livestock-shelter-wide-down 1프레임, exp-livestock-shelter-wide-left 1프레임, exp-livestock-shelter-wide-up 1프레임, exp-livestock-shelter-wide-right 1프레임. 교체 bram-sit 4프레임, bram-seated 4프레임, bram-stand 4프레임, bram-eat 6프레임, bram-drink 6프레임.",
+      "verifiedAssets": 702,
+      "verifiedFrames": 1607
     }
   },
-  "generatedAt": "2026-12-01T02:16:05.186606+00:00"
+  "generatedAt": "2026-12-01T02:23:52.644397+00:00"
 }

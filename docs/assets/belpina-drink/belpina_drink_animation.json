@@ -1,0 +1,155 @@
+{
+  "characterId": "belpina",
+  "action": "drink",
+  "direction": "left",
+  "frameSize": {
+    "width": 96,
+    "height": 96
+  },
+  "frameCount": 6,
+  "frameOrder": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "frameDurationsMs": [
+    210,
+    170,
+    150,
+    300,
+    200,
+    270
+  ],
+  "cycleDurationMs": 1300,
+  "poses": [
+    "rest",
+    "reach-grip",
+    "raise",
+    "tip",
+    "lower",
+    "settle"
+  ],
+  "footAnchor": {
+    "x": 48,
+    "y": 92
+  },
+  "propAnchors": {
+    "hand": [
+      null,
+      {
+        "x": 34,
+        "y": 63
+      },
+      {
+        "x": 38,
+        "y": 57
+      },
+      {
+        "x": 49,
+        "y": 36
+      },
+      {
+        "x": 35,
+        "y": 63
+      },
+      null
+    ],
+    "convention": "96px 프레임 기준 손 접촉 좌표입니다. 실제 게임 장착은 미검증입니다."
+  },
+  "drawSize": 18,
+  "tileSize": 16,
+  "sampler": "nearest",
+  "loop": true,
+  "sheet": "belpina_drink_sheet.png",
+  "frames": [
+    {
+      "x": 0,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "belpina_drink_01.png"
+    },
+    {
+      "x": 96,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "belpina_drink_02.png"
+    },
+    {
+      "x": 192,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "belpina_drink_03.png"
+    },
+    {
+      "x": 288,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "belpina_drink_04.png"
+    },
+    {
+      "x": 384,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "belpina_drink_05.png"
+    },
+    {
+      "x": 480,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "belpina_drink_06.png"
+    }
+  ],
+  "seatAnchor": {
+    "x": 67,
+    "y": 76
+  },
+  "furniturePreview": {
+    "assetId": "exp-guild-chair-left",
+    "layerOrder": [
+      "chair",
+      "actor"
+    ],
+    "seatAnchor": {
+      "x": 67,
+      "y": 76
+    },
+    "gameIntegration": "미검증"
+  },
+  "propBindings": {
+    "hand": {
+      "assetId": "effects-08",
+      "png": "effects-08.png",
+      "sourcePivot": {
+        "x": 12,
+        "y": 14
+      },
+      "previewSize": [
+        11,
+        11
+      ]
+    }
+  },
+  "propTransformsPreview": {
+    "hand": [
+      null,
+      null,
+      null,
+      {
+        "rotateDegrees": -37,
+        "layer": "foreground"
+      },
+      null,
+      null
+    ],
+    "convention": "4번은 손 그립을 중심으로 시계 방향으로 37도 기울이는 합성 시안이며 실제 게임은 미검증"
+  }
+}

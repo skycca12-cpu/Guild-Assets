@@ -1,0 +1,57 @@
+{
+  "pngs": [
+    "exp-livestock-shelter-wide-down.png"
+  ],
+  "interaction": {
+    "size": {
+      "width": 96,
+      "height": 96
+    },
+    "anchor": {
+      "x": 48,
+      "y": 94
+    },
+    "placement": "floor",
+    "footprintTiles": [
+      3,
+      2
+    ],
+    "collision": {
+      "draftTiles": [
+        3,
+        2
+      ]
+    },
+    "approach": {
+      "side": "down",
+      "distanceTiles": 1
+    },
+    "facing": "down",
+    "visibility": {
+      "pivot": "bottom-center",
+      "separateOcclusionAsset": false
+    },
+    "integration": "시각·배치 시안. 실제 게임의 가축 수용량과 이동·진입·가림 순서는 별도 검증이 필요하다.",
+    "entranceAnchor": {
+      "x": 48,
+      "y": 91
+    },
+    "footprintStatus": "proposed"
+  },
+  "directionSet": {
+    "down": "exp-livestock-shelter-wide-down",
+    "left": "exp-livestock-shelter-wide-left",
+    "up": "exp-livestock-shelter-wide-up",
+    "right": "exp-livestock-shelter-wide-right"
+  },
+  "visualPreviewShape": {
+    "opaqueBoundsPx": [
+      3,
+      14,
+      93,
+      94
+    ],
+    "visuallyEstimatedOpeningWidthPx": 42,
+    "visuallyEstimatedOpeningHeightPx": 45
+  }
+}

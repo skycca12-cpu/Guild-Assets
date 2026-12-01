@@ -360,7 +360,8 @@
         },
         "dissatisfied": {
           "assetId": "belpina-portrait-dissatisfied",
-          "available": false
+          "available": true,
+          "image": "assets/belpina-portrait-dissatisfied/belpina-portrait-dissatisfied.png"
         },
         "shy": {
           "assetId": "belpina-portrait-shy",
@@ -381,11 +382,13 @@
         },
         "confident": {
           "assetId": "belpina-portrait-confident",
-          "available": false
+          "available": true,
+          "image": "assets/belpina-portrait-confident/belpina-portrait-confident.png"
         },
         "moved": {
           "assetId": "belpina-portrait-moved",
-          "available": false
+          "available": true,
+          "image": "assets/belpina-portrait-moved/belpina-portrait-moved.png"
         },
         "relaxed-smile": {
           "assetId": "belpina-portrait-relaxed-smile",

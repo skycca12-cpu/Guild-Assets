@@ -1,15 +1,20 @@
 {
   "next": [
-    "belpina-drink",
-    "belpina-reception-01",
-    "belpina-reception-02",
-    "belpina-reception-03",
-    "belpina-reception-04",
-    "belpina-reception-05",
-    "belpina-reception-06",
-    "belpina-reception-07"
+    "player-sit",
+    "player-seated",
+    "player-stand",
+    "player-sleep",
+    "player-wake",
+    "player-read",
+    "player-carry",
+    "player-deliver"
   ],
   "history": [
+    {
+      "at": "2026-12-01T02:22:51.718599+00:00",
+      "title": "벨피나 접수·음주·표정과 넓은 축사 시안",
+      "detail": "이번 실행 신규 28개·103프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 5개·24프레임. 누적 702/2331개·1607/6422프레임. 벨피나 접수 7개를 순서·높이·손의 펼침으로 구분했습니다. 음주는 4번 몸을 뒤로 젖히는 포즈를 다시 그렸으며 손 그립을 중심으로 기울인 잔을 합성해 검수했습니다. 불만·자신감·감동을 기존 초상화 ID로 연결했습니다. 기존 축사는 보존하고 #5의 시각 문제에 대응하는 네 방향 확대 시안을 게시했습니다. 실제 가축의 진입·가림·수용량과 접수 소품은 게임에서 검증해야 합니다. 신규 belpina-sit 4프레임, belpina-seated 4프레임, belpina-stand 4프레임, belpina-eat 6프레임, belpina-drink 6프레임, belpina-read 4프레임, belpina-sleep 4프레임, belpina-wake 4프레임, belpina-carry 4프레임, belpina-deliver 4프레임, belpina-reception-01 4프레임, belpina-reception-02 4프레임, belpina-reception-03 4프레임, belpina-reception-04 4프레임, belpina-reception-05 4프레임, belpina-reception-06 4프레임, belpina-reception-07 4프레임, belpina-portrait-dissatisfied 1프레임, belpina-portrait-confident 1프레임, belpina-portrait-moved 1프레임, belpina-run-down 6프레임, belpina-run-left 6프레임, belpina-run-up 6프레임, belpina-run-right 6프레임, exp-livestock-shelter-wide-down 1프레임, exp-livestock-shelter-wide-left 1프레임, exp-livestock-shelter-wide-up 1프레임, exp-livestock-shelter-wide-right 1프레임. 교체 bram-sit 4프레임, bram-seated 4프레임, bram-stand 4프레임, bram-eat 6프레임, bram-drink 6프레임."
+    },
     {
       "at": "2026-12-01T02:15:02.424020+00:00",
       "title": "브람 이슈 #2 수정과 벨피나 생활·달리기 검수",

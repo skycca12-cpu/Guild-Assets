@@ -2922,7 +2922,8 @@
       96,
       96
     ],
-    "species": "human"
+    "species": "human",
+    "direction": "left"
   },
   {
     "id": "player-seated",
@@ -2937,7 +2938,8 @@
       96,
       96
     ],
-    "species": "human"
+    "species": "human",
+    "direction": "left"
   },
   {
     "id": "player-stand",
@@ -2952,7 +2954,8 @@
       96,
       96
     ],
-    "species": "human"
+    "species": "human",
+    "direction": "left"
   },
   {
     "id": "player-eat",
@@ -2997,7 +3000,8 @@
       96,
       96
     ],
-    "species": "human"
+    "species": "human",
+    "direction": "left"
   },
   {
     "id": "player-sleep",
@@ -3012,7 +3016,8 @@
       96,
       96
     ],
-    "species": "human"
+    "species": "human",
+    "direction": "left"
   },
   {
     "id": "player-wake",
@@ -3027,7 +3032,8 @@
       96,
       96
     ],
-    "species": "human"
+    "species": "human",
+    "direction": "left"
   },
   {
     "id": "player-carry",
@@ -3042,7 +3048,8 @@
       96,
       96
     ],
-    "species": "human"
+    "species": "human",
+    "direction": "left"
   },
   {
     "id": "player-deliver",
@@ -3057,7 +3064,8 @@
       96,
       96
     ],
-    "species": "human"
+    "species": "human",
+    "direction": "left"
   },
   {
     "id": "player-talk",
@@ -4585,7 +4593,9 @@
       96,
       96
     ],
-    "species": "succubus"
+    "species": "succubus",
+    "action": "reception-ledger",
+    "direction": "down"
   },
   {
     "id": "belpina-reception-02",
@@ -4599,7 +4609,9 @@
       96,
       96
     ],
-    "species": "succubus"
+    "species": "succubus",
+    "action": "reception-quill",
+    "direction": "down"
   },
   {
     "id": "belpina-reception-03",
@@ -4613,7 +4625,9 @@
       96,
       96
     ],
-    "species": "succubus"
+    "species": "succubus",
+    "action": "reception-form",
+    "direction": "down"
   },
   {
     "id": "belpina-reception-04",
@@ -4627,7 +4641,9 @@
       96,
       96
     ],
-    "species": "succubus"
+    "species": "succubus",
+    "action": "reception-reward",
+    "direction": "down"
   },
   {
     "id": "belpina-reception-05",
@@ -4641,7 +4657,9 @@
       96,
       96
     ],
-    "species": "succubus"
+    "species": "succubus",
+    "action": "reception-checkin",
+    "direction": "down"
   },
   {
     "id": "belpina-reception-06",
@@ -4655,7 +4673,9 @@
       96,
       96
     ],
-    "species": "succubus"
+    "species": "succubus",
+    "action": "reception-tidy",
+    "direction": "down"
   },
   {
     "id": "belpina-reception-07",
@@ -4669,7 +4689,9 @@
       96,
       96
     ],
-    "species": "succubus"
+    "species": "succubus",
+    "action": "reception-explain",
+    "direction": "down"
   },
   {
     "id": "cook-cooking-01",
@@ -32419,5 +32441,73 @@
     "separateParticles": true,
     "designAssumption": "갑옷을 벗은 고대기사의 작은 마력체 대기를 표현합니다. 실제 몬스터 ID, 갑옷 탈착 트리거, 장면 연결은 미확정입니다.",
     "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증"
+  },
+  {
+    "id": "exp-livestock-shelter-wide-down",
+    "category": "농장 및 목장",
+    "title": "확장 · 넓은 가축 축사 정면",
+    "size": [
+      96,
+      96
+    ],
+    "kind": "sprite",
+    "frames": 1,
+    "interaction": true,
+    "direction": "down",
+    "furnitureSet": "livestock-shelter-wide",
+    "designAssumption": "붉은 기와와 짙은 목재, 아이보리 박공을 지닌 두 칸형 외관. 기존 축사의 별도 확장 시안이다.",
+    "variantOf": "farm-11",
+    "integration": "배치, 충돌·가축 진입 및 수용량은 게임에서 검증해야 함."
+  },
+  {
+    "id": "exp-livestock-shelter-wide-left",
+    "category": "농장 및 목장",
+    "title": "확장 · 넓은 가축 축사 좌향",
+    "size": [
+      96,
+      96
+    ],
+    "kind": "sprite",
+    "frames": 1,
+    "interaction": true,
+    "direction": "left",
+    "furnitureSet": "livestock-shelter-wide",
+    "designAssumption": "붉은 기와와 짙은 목재, 아이보리 박공을 지닌 두 칸형 외관. 기존 축사의 별도 확장 시안이다.",
+    "variantOf": "farm-11",
+    "integration": "배치, 충돌·가축 진입 및 수용량은 게임에서 검증해야 함."
+  },
+  {
+    "id": "exp-livestock-shelter-wide-up",
+    "category": "농장 및 목장",
+    "title": "확장 · 넓은 가축 축사 후면",
+    "size": [
+      96,
+      96
+    ],
+    "kind": "sprite",
+    "frames": 1,
+    "interaction": true,
+    "direction": "up",
+    "furnitureSet": "livestock-shelter-wide",
+    "designAssumption": "붉은 기와와 짙은 목재, 아이보리 박공을 지닌 두 칸형 외관. 기존 축사의 별도 확장 시안이다.",
+    "variantOf": "farm-11",
+    "integration": "배치, 충돌·가축 진입 및 수용량은 게임에서 검증해야 함."
+  },
+  {
+    "id": "exp-livestock-shelter-wide-right",
+    "category": "농장 및 목장",
+    "title": "확장 · 넓은 가축 축사 우향",
+    "size": [
+      96,
+      96
+    ],
+    "kind": "sprite",
+    "frames": 1,
+    "interaction": true,
+    "direction": "right",
+    "furnitureSet": "livestock-shelter-wide",
+    "designAssumption": "붉은 기와와 짙은 목재, 아이보리 박공을 지닌 두 칸형 외관. 기존 축사의 별도 확장 시안이다.",
+    "variantOf": "farm-11",
+    "integration": "배치, 충돌·가축 진입 및 수용량은 게임에서 검증해야 함."
   }
 ]

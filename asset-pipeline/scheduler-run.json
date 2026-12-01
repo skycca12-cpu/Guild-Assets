@@ -1,7 +1,7 @@
 {
-  "at": "2026-12-01T02:15:26.819146+00:00",
+  "at": "2026-12-01T02:23:15.666130+00:00",
   "status": "produced",
-  "detail": "이번 실행 신규 13개·62프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 5개·24프레임. 누적 687/2327개·1566/6418프레임. 브람 착석·일어서기 경계뿐 아니라 착석 유지·식사·음주의 머리와 어깨·팔을 함께 재작화했습니다. 출발 시점과 비교해 기존 5개 교체분 24프레임을 신규에서 제외했습니다. 이슈 #2의 나머지 12개는 기존 원본·서명이 일치하는 것을 확인했습니다. 벨피나의 좌향 생활 행동 9개와 4방향 달리기를 검수했습니다. 벨피나 음주 4번의 고개·그립, 접수 업무와 축사 후보를 재검수합니다. 신규 belpina-sit 4프레임, belpina-seated 4프레임, belpina-stand 4프레임, belpina-eat 6프레임, belpina-read 4프레임, belpina-sleep 4프레임, belpina-wake 4프레임, belpina-carry 4프레임, belpina-deliver 4프레임, belpina-run-down 6프레임, belpina-run-left 6프레임, belpina-run-up 6프레임, belpina-run-right 6프레임. 교체 bram-sit 4프레임, bram-seated 4프레임, bram-stand 4프레임, bram-eat 6프레임, bram-drink 6프레임.",
-  "verifiedAssets": 687,
-  "verifiedFrames": 1566
+  "detail": "이번 실행 신규 28개·103프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 5개·24프레임. 누적 702/2331개·1607/6422프레임. 벨피나 접수 7개를 순서·높이·손의 펼침으로 구분했습니다. 음주는 4번 몸을 뒤로 젖히는 포즈를 다시 그렸으며 손 그립을 중심으로 기울인 잔을 합성해 검수했습니다. 불만·자신감·감동을 기존 초상화 ID로 연결했습니다. 기존 축사는 보존하고 #5의 시각 문제에 대응하는 네 방향 확대 시안을 게시했습니다. 실제 가축의 진입·가림·수용량과 접수 소품은 게임에서 검증해야 합니다. 신규 belpina-sit 4프레임, belpina-seated 4프레임, belpina-stand 4프레임, belpina-eat 6프레임, belpina-drink 6프레임, belpina-read 4프레임, belpina-sleep 4프레임, belpina-wake 4프레임, belpina-carry 4프레임, belpina-deliver 4프레임, belpina-reception-01 4프레임, belpina-reception-02 4프레임, belpina-reception-03 4프레임, belpina-reception-04 4프레임, belpina-reception-05 4프레임, belpina-reception-06 4프레임, belpina-reception-07 4프레임, belpina-portrait-dissatisfied 1프레임, belpina-portrait-confident 1프레임, belpina-portrait-moved 1프레임, belpina-run-down 6프레임, belpina-run-left 6프레임, belpina-run-up 6프레임, belpina-run-right 6프레임, exp-livestock-shelter-wide-down 1프레임, exp-livestock-shelter-wide-left 1프레임, exp-livestock-shelter-wide-up 1프레임, exp-livestock-shelter-wide-right 1프레임. 교체 bram-sit 4프레임, bram-seated 4프레임, bram-stand 4프레임, bram-eat 6프레임, bram-drink 6프레임.",
+  "verifiedAssets": 702,
+  "verifiedFrames": 1607
 }

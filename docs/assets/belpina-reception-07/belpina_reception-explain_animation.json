@@ -1,0 +1,69 @@
+{
+  "characterId": "belpina",
+  "action": "reception-explain",
+  "direction": "down",
+  "frameSize": {
+    "width": 96,
+    "height": 96
+  },
+  "frameCount": 4,
+  "frameOrder": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "frameDurationsMs": [
+    220,
+    210,
+    340,
+    230
+  ],
+  "cycleDurationMs": 1000,
+  "poses": [
+    "listen",
+    "palm-up",
+    "explain",
+    "nod"
+  ],
+  "footAnchor": {
+    "x": 48,
+    "y": 92
+  },
+  "propAnchors": {},
+  "drawSize": 18,
+  "tileSize": 16,
+  "sampler": "nearest",
+  "loop": false,
+  "sheet": "belpina_reception-explain_sheet.png",
+  "frames": [
+    {
+      "x": 0,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "belpina_reception-explain_01.png"
+    },
+    {
+      "x": 96,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "belpina_reception-explain_02.png"
+    },
+    {
+      "x": 192,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "belpina_reception-explain_03.png"
+    },
+    {
+      "x": 288,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "belpina_reception-explain_04.png"
+    }
+  ]
+}

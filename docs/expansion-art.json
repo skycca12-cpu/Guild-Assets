@@ -584,6 +584,70 @@
       "action": "mana-hover",
       "separateParticles": true,
       "designAssumption": "갑옷을 벗은 고대기사의 작은 마력체 대기를 표현합니다. 실제 몬스터 ID, 갑옷 탈착 트리거, 장면 연결은 미확정입니다."
+    },
+    {
+      "id": "exp-livestock-shelter-wide-down",
+      "category": "농장 및 목장",
+      "title": "확장 · 넓은 가축 축사 정면",
+      "size": [
+        96,
+        96
+      ],
+      "kind": "sprite",
+      "frames": 1,
+      "interaction": true,
+      "direction": "down",
+      "furnitureSet": "livestock-shelter-wide",
+      "designAssumption": "붉은 기와와 짙은 목재, 아이보리 박공을 지닌 두 칸형 외관. 기존 축사의 별도 확장 시안이다.",
+      "variantOf": "farm-11"
+    },
+    {
+      "id": "exp-livestock-shelter-wide-left",
+      "category": "농장 및 목장",
+      "title": "확장 · 넓은 가축 축사 좌향",
+      "size": [
+        96,
+        96
+      ],
+      "kind": "sprite",
+      "frames": 1,
+      "interaction": true,
+      "direction": "left",
+      "furnitureSet": "livestock-shelter-wide",
+      "designAssumption": "붉은 기와와 짙은 목재, 아이보리 박공을 지닌 두 칸형 외관. 기존 축사의 별도 확장 시안이다.",
+      "variantOf": "farm-11"
+    },
+    {
+      "id": "exp-livestock-shelter-wide-up",
+      "category": "농장 및 목장",
+      "title": "확장 · 넓은 가축 축사 후면",
+      "size": [
+        96,
+        96
+      ],
+      "kind": "sprite",
+      "frames": 1,
+      "interaction": true,
+      "direction": "up",
+      "furnitureSet": "livestock-shelter-wide",
+      "designAssumption": "붉은 기와와 짙은 목재, 아이보리 박공을 지닌 두 칸형 외관. 기존 축사의 별도 확장 시안이다.",
+      "variantOf": "farm-11"
+    },
+    {
+      "id": "exp-livestock-shelter-wide-right",
+      "category": "농장 및 목장",
+      "title": "확장 · 넓은 가축 축사 우향",
+      "size": [
+        96,
+        96
+      ],
+      "kind": "sprite",
+      "frames": 1,
+      "interaction": true,
+      "direction": "right",
+      "furnitureSet": "livestock-shelter-wide",
+      "designAssumption": "붉은 기와와 짙은 목재, 아이보리 박공을 지닌 두 칸형 외관. 기존 축사의 별도 확장 시안이다.",
+      "variantOf": "farm-11"
     }
   ],
   "integrationPreflight": {
