@@ -1,0 +1,404 @@
+{
+  "schema_version": 1,
+  "status": "draft",
+  "batch_id": "20261201-1812-j03",
+  "source": "content-pipeline/README.md; content-pipeline/EXPANSION-2026-11-30.md; 최신 검수 이슈; 1717 outbox의 v1 스키마",
+  "integration_notes": "게임 데이터 미확정. 이전 900개 보존분과 정확 문장·ID·번역 키·제목·이벤트 키 대조. 원격 전수 및 의미 중복 검수 미완료. 기존 사건 목표에 자동 합산하지 않음. 그래픽 변경 없음.",
+  "scenes": [
+    {
+      "id": "scene_b20261201-1812-j03_checkers_piece",
+      "title": "게임 말 색깔 오해",
+      "category": "social",
+      "location": "monster_guild",
+      "participants": [
+        "belpina",
+        "ethan"
+      ],
+      "required_event": "checkers_piece_observed",
+      "conditions_provisional": true,
+      "secret": true,
+      "cooldown_game_days": 7,
+      "action": "보드게임 시작 전 벨피나와 에단이 같은 색 말을 집은 것을 보고 서로 다른 색으로 다시 배정한다.",
+      "condition_notes": "명시된 실제 행동과 그 결과, 각 발화 단계의 목격 및 발화자·상대 현장 존재/청취 여부 재확인. 조건 불충족 시 해당 연결 중단. 같은 사건 인스턴스 재생 금지. 몬스터는 인간 길드 출입 금지, 일반 모험가는 비밀 구역 출입·청취 금지. 시설 보유, NPC 상태, 역할 별칭, 장소 세부 위치, 이벤트 키, 반복 제한은 잠정. AI Studio 연동·게임 검수 전 발동 금지. 대사로 재고·보상·급여·가격·승패를 변경하지 않음. ",
+      "visibility": "비밀 인지자만 청취; 일반 모험가 제외",
+      "presentation": "ambient_bubbles",
+      "lines": [
+        {
+          "id": "b20261201-1812-j03_checkers_piece_1",
+          "speaker": "belpina",
+          "addressee": [
+            "ethan"
+          ],
+          "text": "우리 둘 다 같은 편을 골랐네. 벌써 동맹이야?",
+          "emotion": "장난",
+          "translation_key": "b20261201-1812-j03_checkers_piece_1",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261201-1812-j03_checkers_piece_2"
+        },
+        {
+          "id": "b20261201-1812-j03_checkers_piece_2",
+          "speaker": "ethan",
+          "addressee": [
+            "belpina"
+          ],
+          "text": "상대가 없는 게임은 처음이군요.",
+          "emotion": "당황",
+          "translation_key": "b20261201-1812-j03_checkers_piece_2",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261201-1812-j03_checkers_piece_3"
+        },
+        {
+          "id": "b20261201-1812-j03_checkers_piece_3",
+          "speaker": "belpina",
+          "addressee": [
+            "ethan"
+          ],
+          "text": "그럼 내가 다른 색으로 바꿀게.",
+          "emotion": "미소",
+          "translation_key": "b20261201-1812-j03_checkers_piece_3",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261201-1812-j03_checkers_piece_4"
+        },
+        {
+          "id": "b20261201-1812-j03_checkers_piece_4",
+          "speaker": "ethan",
+          "addressee": [
+            "belpina"
+          ],
+          "text": "이제 어느 말을 잡아야 할지 알겠습니다.",
+          "emotion": "안도",
+          "translation_key": "b20261201-1812-j03_checkers_piece_4",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261201-1812-j03_checkers_piece_5"
+        },
+        {
+          "id": "b20261201-1812-j03_checkers_piece_5",
+          "speaker": "belpina",
+          "addressee": [
+            "ethan"
+          ],
+          "text": "내 말 잡기 전에 간식부터 하나 잡아 봐.",
+          "emotion": "장난",
+          "translation_key": "b20261201-1812-j03_checkers_piece_5",
+          "requires_present_and_event_knowledge": true
+        }
+      ]
+    },
+    {
+      "id": "scene_b20261201-1812-j03_book_light",
+      "title": "책에 드리운 날개 그림자",
+      "category": "social",
+      "location": "monster_guild",
+      "participants": [
+        "marta",
+        "belpina"
+      ],
+      "required_event": "book_light_observed",
+      "conditions_provisional": true,
+      "secret": true,
+      "cooldown_game_days": 7,
+      "action": "벨피나의 날개 그림자가 마르타의 책 위에 드리워진 것을 둘이 보고 벨피나가 옆자리로 이동한다.",
+      "condition_notes": "명시된 실제 행동과 그 결과, 각 발화 단계의 목격 및 발화자·상대 현장 존재/청취 여부 재확인. 조건 불충족 시 해당 연결 중단. 같은 사건 인스턴스 재생 금지. 몬스터는 인간 길드 출입 금지, 일반 모험가는 비밀 구역 출입·청취 금지. 시설 보유, NPC 상태, 역할 별칭, 장소 세부 위치, 이벤트 키, 반복 제한은 잠정. AI Studio 연동·게임 검수 전 발동 금지. 대사로 재고·보상·급여·가격·승패를 변경하지 않음. ",
+      "visibility": "비밀 인지자만 청취; 일반 모험가 제외",
+      "presentation": "ambient_bubbles",
+      "lines": [
+        {
+          "id": "b20261201-1812-j03_book_light_1",
+          "speaker": "marta",
+          "addressee": [
+            "belpina"
+          ],
+          "text": "어라, 방금 책에 밤이 왔어.",
+          "emotion": "당황",
+          "translation_key": "b20261201-1812-j03_book_light_1",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261201-1812-j03_book_light_2"
+        },
+        {
+          "id": "b20261201-1812-j03_book_light_2",
+          "speaker": "belpina",
+          "addressee": [
+            "marta"
+          ],
+          "text": "내 날개 때문이구나. 이쪽으로 갈게.",
+          "emotion": "놀람",
+          "translation_key": "b20261201-1812-j03_book_light_2",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261201-1812-j03_book_light_3"
+        },
+        {
+          "id": "b20261201-1812-j03_book_light_3",
+          "speaker": "marta",
+          "addressee": [
+            "belpina"
+          ],
+          "text": "이제 다시 낮이네! 덕분에 페이지 찾았어.",
+          "emotion": "미소",
+          "translation_key": "b20261201-1812-j03_book_light_3",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261201-1812-j03_book_light_4"
+        },
+        {
+          "id": "b20261201-1812-j03_book_light_4",
+          "speaker": "belpina",
+          "addressee": [
+            "marta"
+          ],
+          "text": "원하면 한 번 더 일몰을 보여 줄까?",
+          "emotion": "장난",
+          "translation_key": "b20261201-1812-j03_book_light_4",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261201-1812-j03_book_light_5"
+        },
+        {
+          "id": "b20261201-1812-j03_book_light_5",
+          "speaker": "marta",
+          "addressee": [
+            "belpina"
+          ],
+          "text": "해는 다 읽고 나서 지게 해 줘.",
+          "emotion": "웃음",
+          "translation_key": "b20261201-1812-j03_book_light_5",
+          "requires_present_and_event_knowledge": true
+        }
+      ]
+    },
+    {
+      "id": "scene_b20261201-1812-j03_quiet_knock",
+      "title": "휴식 중 문 두드리기",
+      "category": "social",
+      "location": "monster_guild",
+      "participants": [
+        "lilith",
+        "ancient_knight"
+      ],
+      "required_event": "quiet_knock_observed",
+      "conditions_provisional": true,
+      "secret": true,
+      "cooldown_game_days": 7,
+      "action": "개인실 앞 휴식 표식을 본 리리스가 문을 두드리지 않고 지나가려다 주인이 문을 열고 서로 인사한다.",
+      "condition_notes": "명시된 실제 행동과 그 결과, 각 발화 단계의 목격 및 발화자·상대 현장 존재/청취 여부 재확인. 조건 불충족 시 해당 연결 중단. 같은 사건 인스턴스 재생 금지. 몬스터는 인간 길드 출입 금지, 일반 모험가는 비밀 구역 출입·청취 금지. 시설 보유, NPC 상태, 역할 별칭, 장소 세부 위치, 이벤트 키, 반복 제한은 잠정. AI Studio 연동·게임 검수 전 발동 금지. 대사로 재고·보상·급여·가격·승패를 변경하지 않음. ",
+      "visibility": "비밀 인지자만 청취; 일반 모험가 제외",
+      "presentation": "ambient_bubbles",
+      "lines": [
+        {
+          "id": "b20261201-1812-j03_quiet_knock_1",
+          "speaker": "lilith",
+          "addressee": [
+            "ancient_knight"
+          ],
+          "text": "쉬고 계신 표시가 있어서 조용히 가려던 참이었답니다.",
+          "emotion": "미소",
+          "translation_key": "b20261201-1812-j03_quiet_knock_1",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261201-1812-j03_quiet_knock_2"
+        },
+        {
+          "id": "b20261201-1812-j03_quiet_knock_2",
+          "speaker": "ancient_knight",
+          "addressee": [
+            "lilith"
+          ],
+          "text": "방금 휴식이 끝났다. 들어오지는 않아도 된다.",
+          "emotion": "안도",
+          "translation_key": "b20261201-1812-j03_quiet_knock_2",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261201-1812-j03_quiet_knock_3"
+        },
+        {
+          "id": "b20261201-1812-j03_quiet_knock_3",
+          "speaker": "lilith",
+          "addressee": [
+            "ancient_knight"
+          ],
+          "text": "네, 편히 쉬셨다면 그걸로 충분하답니다.",
+          "emotion": "미소",
+          "translation_key": "b20261201-1812-j03_quiet_knock_3",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261201-1812-j03_quiet_knock_4"
+        },
+        {
+          "id": "b20261201-1812-j03_quiet_knock_4",
+          "speaker": "ancient_knight",
+          "addressee": [
+            "lilith"
+          ],
+          "text": "문 앞이 조용해서 푹 쉬었지.",
+          "emotion": "고마움",
+          "translation_key": "b20261201-1812-j03_quiet_knock_4",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261201-1812-j03_quiet_knock_5"
+        },
+        {
+          "id": "b20261201-1812-j03_quiet_knock_5",
+          "speaker": "lilith",
+          "addressee": [
+            "ancient_knight"
+          ],
+          "text": "그럼 다음에도 조용히 지나가 드릴게요.",
+          "emotion": "미소",
+          "translation_key": "b20261201-1812-j03_quiet_knock_5",
+          "requires_present_and_event_knowledge": true
+        }
+      ]
+    },
+    {
+      "id": "scene_b20261201-1812-j03_sewing_cushion",
+      "title": "쿠션의 실밥",
+      "category": "social",
+      "location": "monster_guild",
+      "participants": [
+        "bram",
+        "ethan"
+      ],
+      "required_event": "sewing_cushion_observed",
+      "conditions_provisional": true,
+      "secret": true,
+      "cooldown_game_days": 7,
+      "action": "휴게실 쿠션에서 풀린 실밥을 발견한 브람이 바느질 도구로 꿰매고 에단이 완료 후 확인한다.",
+      "condition_notes": "명시된 실제 행동과 그 결과, 각 발화 단계의 목격 및 발화자·상대 현장 존재/청취 여부 재확인. 조건 불충족 시 해당 연결 중단. 같은 사건 인스턴스 재생 금지. 몬스터는 인간 길드 출입 금지, 일반 모험가는 비밀 구역 출입·청취 금지. 시설 보유, NPC 상태, 역할 별칭, 장소 세부 위치, 이벤트 키, 반복 제한은 잠정. AI Studio 연동·게임 검수 전 발동 금지. 대사로 재고·보상·급여·가격·승패를 변경하지 않음. ",
+      "visibility": "비밀 인지자만 청취; 일반 모험가 제외",
+      "presentation": "ambient_bubbles",
+      "lines": [
+        {
+          "id": "b20261201-1812-j03_sewing_cushion_1",
+          "speaker": "bram",
+          "addressee": [
+            "ethan"
+          ],
+          "text": "여기 한 땀만 더 놓으면 솜이 안 나오겠어.",
+          "emotion": "집중",
+          "translation_key": "b20261201-1812-j03_sewing_cushion_1",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261201-1812-j03_sewing_cushion_2"
+        },
+        {
+          "id": "b20261201-1812-j03_sewing_cushion_2",
+          "speaker": "ethan",
+          "addressee": [
+            "bram"
+          ],
+          "text": "그 큰 손으로 바늘을 그렇게 잘 다루시는군요.",
+          "emotion": "놀람",
+          "translation_key": "b20261201-1812-j03_sewing_cushion_2",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261201-1812-j03_sewing_cushion_3"
+        },
+        {
+          "id": "b20261201-1812-j03_sewing_cushion_3",
+          "speaker": "bram",
+          "addressee": [
+            "ethan"
+          ],
+          "text": "힘만 세면 실이 먼저 항복하거든!",
+          "emotion": "웃음",
+          "translation_key": "b20261201-1812-j03_sewing_cushion_3",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261201-1812-j03_sewing_cushion_4"
+        },
+        {
+          "id": "b20261201-1812-j03_sewing_cushion_4",
+          "speaker": "ethan",
+          "addressee": [
+            "bram"
+          ],
+          "text": "그럼 오늘의 승자는 쿠션이네요.",
+          "emotion": "미소",
+          "translation_key": "b20261201-1812-j03_sewing_cushion_4",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261201-1812-j03_sewing_cushion_5"
+        },
+        {
+          "id": "b20261201-1812-j03_sewing_cushion_5",
+          "speaker": "bram",
+          "addressee": [
+            "ethan"
+          ],
+          "text": "그렇지. 이제 누구든 편하게 앉을 수 있겠어.",
+          "emotion": "자신감",
+          "translation_key": "b20261201-1812-j03_sewing_cushion_5",
+          "requires_present_and_event_knowledge": true
+        }
+      ]
+    },
+    {
+      "id": "scene_b20261201-1812-j03_water_spill",
+      "title": "물잔 옆 마른 책",
+      "category": "social",
+      "location": "monster_guild",
+      "participants": [
+        "ethan",
+        "lilith"
+      ],
+      "required_event": "water_spill_observed",
+      "conditions_provisional": true,
+      "secret": true,
+      "cooldown_game_days": 7,
+      "action": "휴게실 탁자에 물을 조금 흘린 에단이 책을 들어 올리고 리리스가 천으로 물기를 닦은 뒤 책 상태를 확인한다.",
+      "condition_notes": "명시된 실제 행동과 그 결과, 각 발화 단계의 목격 및 발화자·상대 현장 존재/청취 여부 재확인. 조건 불충족 시 해당 연결 중단. 같은 사건 인스턴스 재생 금지. 몬스터는 인간 길드 출입 금지, 일반 모험가는 비밀 구역 출입·청취 금지. 시설 보유, NPC 상태, 역할 별칭, 장소 세부 위치, 이벤트 키, 반복 제한은 잠정. AI Studio 연동·게임 검수 전 발동 금지. 대사로 재고·보상·급여·가격·승패를 변경하지 않음. ",
+      "visibility": "비밀 인지자만 청취; 일반 모험가 제외",
+      "presentation": "ambient_bubbles",
+      "lines": [
+        {
+          "id": "b20261201-1812-j03_water_spill_1",
+          "speaker": "ethan",
+          "addressee": [
+            "lilith"
+          ],
+          "text": "앗, 책에 물이 닿을 뻔했네요.",
+          "emotion": "당황",
+          "translation_key": "b20261201-1812-j03_water_spill_1",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261201-1812-j03_water_spill_2"
+        },
+        {
+          "id": "b20261201-1812-j03_water_spill_2",
+          "speaker": "lilith",
+          "addressee": [
+            "ethan"
+          ],
+          "text": "책은 들어 주시겠어요? 제가 여기를 닦을게요.",
+          "emotion": "걱정",
+          "translation_key": "b20261201-1812-j03_water_spill_2",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261201-1812-j03_water_spill_3"
+        },
+        {
+          "id": "b20261201-1812-j03_water_spill_3",
+          "speaker": "ethan",
+          "addressee": [
+            "lilith"
+          ],
+          "text": "다행히 표지까지는 안 갔습니다.",
+          "emotion": "안도",
+          "translation_key": "b20261201-1812-j03_water_spill_3",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261201-1812-j03_water_spill_4"
+        },
+        {
+          "id": "b20261201-1812-j03_water_spill_4",
+          "speaker": "lilith",
+          "addressee": [
+            "ethan"
+          ],
+          "text": "그럼 책은 목욕하지 않아도 되겠네요.",
+          "emotion": "미소",
+          "translation_key": "b20261201-1812-j03_water_spill_4",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261201-1812-j03_water_spill_5"
+        },
+        {
+          "id": "b20261201-1812-j03_water_spill_5",
+          "speaker": "ethan",
+          "addressee": [
+            "lilith"
+          ],
+          "text": "오늘은 저만 물 마시는 걸로 끝내겠습니다.",
+          "emotion": "미소",
+          "translation_key": "b20261201-1812-j03_water_spill_5",
+          "requires_present_and_event_knowledge": true
+        }
+      ]
+    }
+  ]
+}

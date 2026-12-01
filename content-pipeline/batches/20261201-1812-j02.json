@@ -1,0 +1,404 @@
+{
+  "schema_version": 1,
+  "status": "draft",
+  "batch_id": "20261201-1812-j02",
+  "source": "content-pipeline/README.md; content-pipeline/EXPANSION-2026-11-30.md; 최신 검수 이슈; 1717 outbox의 v1 스키마",
+  "integration_notes": "게임 데이터 미확정. 이전 900개 보존분과 정확 문장·ID·번역 키·제목·이벤트 키 대조. 원격 전수 및 의미 중복 검수 미완료. 기존 사건 목표에 자동 합산하지 않음. 그래픽 변경 없음.",
+  "scenes": [
+    {
+      "id": "scene_b20261201-1812-j02_ore_sieve",
+      "title": "광석 체의 구멍",
+      "category": "crafting",
+      "location": "monster_guild",
+      "participants": [
+        "dwarf_smith",
+        "orc_miner"
+      ],
+      "required_event": "ore_sieve_observed",
+      "conditions_provisional": true,
+      "secret": true,
+      "cooldown_game_days": 7,
+      "action": "오크가 가져온 광석을 드워프가 체로 걸러 돌 조각 하나가 구멍에 낀 것을 두 사람이 확인하고 제거한다.",
+      "condition_notes": "명시된 실제 행동과 그 결과, 각 발화 단계의 목격 및 발화자·상대 현장 존재/청취 여부 재확인. 조건 불충족 시 해당 연결 중단. 같은 사건 인스턴스 재생 금지. 몬스터는 인간 길드 출입 금지, 일반 모험가는 비밀 구역 출입·청취 금지. 시설 보유, NPC 상태, 역할 별칭, 장소 세부 위치, 이벤트 키, 반복 제한은 잠정. AI Studio 연동·게임 검수 전 발동 금지. 대사로 재고·보상·급여·가격·승패를 변경하지 않음. ",
+      "visibility": "비밀 인지자만 청취; 일반 모험가 제외",
+      "presentation": "ambient_bubbles",
+      "lines": [
+        {
+          "id": "b20261201-1812-j02_ore_sieve_1",
+          "speaker": "dwarf_smith",
+          "addressee": [
+            "orc_miner"
+          ],
+          "text": "잠깐, 이 돌멩이가 체 구멍을 딱 막았어.",
+          "emotion": "집중",
+          "translation_key": "b20261201-1812-j02_ore_sieve_1",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261201-1812-j02_ore_sieve_2"
+        },
+        {
+          "id": "b20261201-1812-j02_ore_sieve_2",
+          "speaker": "orc_miner",
+          "addressee": [
+            "dwarf_smith"
+          ],
+          "text": "자기 자리인 줄 알았나 보다.",
+          "emotion": "놀람",
+          "translation_key": "b20261201-1812-j02_ore_sieve_2",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261201-1812-j02_ore_sieve_3"
+        },
+        {
+          "id": "b20261201-1812-j02_ore_sieve_3",
+          "speaker": "dwarf_smith",
+          "addressee": [
+            "orc_miner"
+          ],
+          "text": "아주 꼭 맞는데, 월세라도 받아야겠군.",
+          "emotion": "장난",
+          "translation_key": "b20261201-1812-j02_ore_sieve_3",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261201-1812-j02_ore_sieve_4"
+        },
+        {
+          "id": "b20261201-1812-j02_ore_sieve_4",
+          "speaker": "orc_miner",
+          "addressee": [
+            "dwarf_smith"
+          ],
+          "text": "집게 가져왔다. 퇴거시켜라.",
+          "emotion": "미소",
+          "translation_key": "b20261201-1812-j02_ore_sieve_4",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261201-1812-j02_ore_sieve_5"
+        },
+        {
+          "id": "b20261201-1812-j02_ore_sieve_5",
+          "speaker": "dwarf_smith",
+          "addressee": [
+            "orc_miner"
+          ],
+          "text": "좋아, 나머지 광석도 이제 지나가겠어.",
+          "emotion": "안도",
+          "translation_key": "b20261201-1812-j02_ore_sieve_5",
+          "requires_present_and_event_knowledge": true
+        }
+      ]
+    },
+    {
+      "id": "scene_b20261201-1812-j02_chalk_dust",
+      "title": "룬 분필 가루 털기",
+      "category": "crafting",
+      "location": "monster_guild",
+      "participants": [
+        "lich_enchanter",
+        "dwarf_smith"
+      ],
+      "required_event": "chalk_dust_observed",
+      "conditions_provisional": true,
+      "secret": true,
+      "cooldown_game_days": 7,
+      "action": "리치가 마법 부여 전 시험판의 분필 가루를 털고 드워프가 가까이 놓았던 작업물을 옮긴다.",
+      "condition_notes": "명시된 실제 행동과 그 결과, 각 발화 단계의 목격 및 발화자·상대 현장 존재/청취 여부 재확인. 조건 불충족 시 해당 연결 중단. 같은 사건 인스턴스 재생 금지. 몬스터는 인간 길드 출입 금지, 일반 모험가는 비밀 구역 출입·청취 금지. 시설 보유, NPC 상태, 역할 별칭, 장소 세부 위치, 이벤트 키, 반복 제한은 잠정. AI Studio 연동·게임 검수 전 발동 금지. 대사로 재고·보상·급여·가격·승패를 변경하지 않음. ",
+      "visibility": "비밀 인지자만 청취; 일반 모험가 제외",
+      "presentation": "ambient_bubbles",
+      "lines": [
+        {
+          "id": "b20261201-1812-j02_chalk_dust_1",
+          "speaker": "lich_enchanter",
+          "addressee": [
+            "dwarf_smith"
+          ],
+          "text": "분필 가루가 자네 작업물 쪽으로 날아가겠군.",
+          "emotion": "집중",
+          "translation_key": "b20261201-1812-j02_chalk_dust_1",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261201-1812-j02_chalk_dust_2"
+        },
+        {
+          "id": "b20261201-1812-j02_chalk_dust_2",
+          "speaker": "dwarf_smith",
+          "addressee": [
+            "lich_enchanter"
+          ],
+          "text": "내 방패에 마법 대신 밀가루 옷을 입히려고?",
+          "emotion": "장난",
+          "translation_key": "b20261201-1812-j02_chalk_dust_2",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261201-1812-j02_chalk_dust_3"
+        },
+        {
+          "id": "b20261201-1812-j02_chalk_dust_3",
+          "speaker": "lich_enchanter",
+          "addressee": [
+            "dwarf_smith"
+          ],
+          "text": "그건 제련이 아니라 제빵 쪽 일이네.",
+          "emotion": "미소",
+          "translation_key": "b20261201-1812-j02_chalk_dust_3",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261201-1812-j02_chalk_dust_4"
+        },
+        {
+          "id": "b20261201-1812-j02_chalk_dust_4",
+          "speaker": "dwarf_smith",
+          "addressee": [
+            "lich_enchanter"
+          ],
+          "text": "작업물은 옆으로 옮겼어. 마음 놓고 털게.",
+          "emotion": "집중",
+          "translation_key": "b20261201-1812-j02_chalk_dust_4",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261201-1812-j02_chalk_dust_5"
+        },
+        {
+          "id": "b20261201-1812-j02_chalk_dust_5",
+          "speaker": "lich_enchanter",
+          "addressee": [
+            "dwarf_smith"
+          ],
+          "text": "덕분에 룬도 방패도 제 모습을 지키겠군.",
+          "emotion": "고마움",
+          "translation_key": "b20261201-1812-j02_chalk_dust_5",
+          "requires_present_and_event_knowledge": true
+        }
+      ]
+    },
+    {
+      "id": "scene_b20261201-1812-j02_forge_apron",
+      "title": "앞치마 주머니의 못",
+      "category": "crafting",
+      "location": "monster_guild",
+      "participants": [
+        "dwarf_smith",
+        "lich_enchanter"
+      ],
+      "required_event": "forge_apron_observed",
+      "conditions_provisional": true,
+      "secret": true,
+      "cooldown_game_days": 7,
+      "action": "드워프가 작업을 마친 뒤 앞치마를 벗어 주머니 속 여분 못을 확인하고 리치가 빈 부품통을 내민다.",
+      "condition_notes": "명시된 실제 행동과 그 결과, 각 발화 단계의 목격 및 발화자·상대 현장 존재/청취 여부 재확인. 조건 불충족 시 해당 연결 중단. 같은 사건 인스턴스 재생 금지. 몬스터는 인간 길드 출입 금지, 일반 모험가는 비밀 구역 출입·청취 금지. 시설 보유, NPC 상태, 역할 별칭, 장소 세부 위치, 이벤트 키, 반복 제한은 잠정. AI Studio 연동·게임 검수 전 발동 금지. 대사로 재고·보상·급여·가격·승패를 변경하지 않음. ",
+      "visibility": "비밀 인지자만 청취; 일반 모험가 제외",
+      "presentation": "ambient_bubbles",
+      "lines": [
+        {
+          "id": "b20261201-1812-j02_forge_apron_1",
+          "speaker": "dwarf_smith",
+          "addressee": [
+            "lich_enchanter"
+          ],
+          "text": "오늘따라 앞치마가 묵직하다 했더니.",
+          "emotion": "놀람",
+          "translation_key": "b20261201-1812-j02_forge_apron_1",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261201-1812-j02_forge_apron_2"
+        },
+        {
+          "id": "b20261201-1812-j02_forge_apron_2",
+          "speaker": "lich_enchanter",
+          "addressee": [
+            "dwarf_smith"
+          ],
+          "text": "주머니에서 작은 철광산이 나오는군.",
+          "emotion": "장난",
+          "translation_key": "b20261201-1812-j02_forge_apron_2",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261201-1812-j02_forge_apron_3"
+        },
+        {
+          "id": "b20261201-1812-j02_forge_apron_3",
+          "speaker": "dwarf_smith",
+          "addressee": [
+            "lich_enchanter"
+          ],
+          "text": "이건 쓸 만한 못들이야. 그냥 넣고 다녔지.",
+          "emotion": "미소",
+          "translation_key": "b20261201-1812-j02_forge_apron_3",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261201-1812-j02_forge_apron_4"
+        },
+        {
+          "id": "b20261201-1812-j02_forge_apron_4",
+          "speaker": "lich_enchanter",
+          "addressee": [
+            "dwarf_smith"
+          ],
+          "text": "여기 빈 통에 담게. 다음 탐사는 작업대에서 하도록.",
+          "emotion": "미소",
+          "translation_key": "b20261201-1812-j02_forge_apron_4",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261201-1812-j02_forge_apron_5"
+        },
+        {
+          "id": "b20261201-1812-j02_forge_apron_5",
+          "speaker": "dwarf_smith",
+          "addressee": [
+            "lich_enchanter"
+          ],
+          "text": "좋아, 이제 앞치마가 나보다 먼저 퇴근하겠어.",
+          "emotion": "고마움",
+          "translation_key": "b20261201-1812-j02_forge_apron_5",
+          "requires_present_and_event_knowledge": true
+        }
+      ]
+    },
+    {
+      "id": "scene_b20261201-1812-j02_ore_cart_brake",
+      "title": "수레 멈춤목 보관",
+      "category": "crafting",
+      "location": "monster_guild",
+      "participants": [
+        "orc_miner",
+        "ethan"
+      ],
+      "required_event": "ore_cart_brake_observed",
+      "conditions_provisional": true,
+      "secret": true,
+      "cooldown_game_days": 7,
+      "action": "빈 광석 수레를 평평한 지정 보관 위치에 세우고 오크가 멈춤목을 놓은 뒤 에단이 이동하지 않는 것을 확인한다.",
+      "condition_notes": "명시된 실제 행동과 그 결과, 각 발화 단계의 목격 및 발화자·상대 현장 존재/청취 여부 재확인. 조건 불충족 시 해당 연결 중단. 같은 사건 인스턴스 재생 금지. 몬스터는 인간 길드 출입 금지, 일반 모험가는 비밀 구역 출입·청취 금지. 시설 보유, NPC 상태, 역할 별칭, 장소 세부 위치, 이벤트 키, 반복 제한은 잠정. AI Studio 연동·게임 검수 전 발동 금지. 대사로 재고·보상·급여·가격·승패를 변경하지 않음. ",
+      "visibility": "비밀 인지자만 청취; 일반 모험가 제외",
+      "presentation": "ambient_bubbles",
+      "lines": [
+        {
+          "id": "b20261201-1812-j02_ore_cart_brake_1",
+          "speaker": "orc_miner",
+          "addressee": [
+            "ethan"
+          ],
+          "text": "수레 다 비웠다. 여기 세운다.",
+          "emotion": "집중",
+          "translation_key": "b20261201-1812-j02_ore_cart_brake_1",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261201-1812-j02_ore_cart_brake_2"
+        },
+        {
+          "id": "b20261201-1812-j02_ore_cart_brake_2",
+          "speaker": "ethan",
+          "addressee": [
+            "orc_miner"
+          ],
+          "text": "멈춤목도 잊지 말아 주세요.",
+          "emotion": "안내",
+          "translation_key": "b20261201-1812-j02_ore_cart_brake_2",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261201-1812-j02_ore_cart_brake_3"
+        },
+        {
+          "id": "b20261201-1812-j02_ore_cart_brake_3",
+          "speaker": "orc_miner",
+          "addressee": [
+            "ethan"
+          ],
+          "text": "이미 놓았다. 오늘은 수레보다 내가 빨랐다.",
+          "emotion": "자신감",
+          "translation_key": "b20261201-1812-j02_ore_cart_brake_3",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261201-1812-j02_ore_cart_brake_4"
+        },
+        {
+          "id": "b20261201-1812-j02_ore_cart_brake_4",
+          "speaker": "ethan",
+          "addressee": [
+            "orc_miner"
+          ],
+          "text": "잘됐군요. 빈 수레 쫓아 뛰는 일은 없겠습니다.",
+          "emotion": "미소",
+          "translation_key": "b20261201-1812-j02_ore_cart_brake_4",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261201-1812-j02_ore_cart_brake_5"
+        },
+        {
+          "id": "b20261201-1812-j02_ore_cart_brake_5",
+          "speaker": "orc_miner",
+          "addressee": [
+            "ethan"
+          ],
+          "text": "수레도 퇴근할 시간이다. 굴러가지 말고 쉬어라.",
+          "emotion": "미소",
+          "translation_key": "b20261201-1812-j02_ore_cart_brake_5",
+          "requires_present_and_event_knowledge": true
+        }
+      ]
+    },
+    {
+      "id": "scene_b20261201-1812-j02_shield_shelf",
+      "title": "방패 보관 방향",
+      "category": "crafting",
+      "location": "monster_guild",
+      "participants": [
+        "lich_enchanter",
+        "dwarf_smith"
+      ],
+      "required_event": "shield_shelf_observed",
+      "conditions_provisional": true,
+      "secret": true,
+      "cooldown_game_days": 7,
+      "action": "완성품 보관대에 방패가 안전하게 놓였지만 장식면이 뒤로 향해 드워프가 방향을 바꿔 리치와 확인한다.",
+      "condition_notes": "명시된 실제 행동과 그 결과, 각 발화 단계의 목격 및 발화자·상대 현장 존재/청취 여부 재확인. 조건 불충족 시 해당 연결 중단. 같은 사건 인스턴스 재생 금지. 몬스터는 인간 길드 출입 금지, 일반 모험가는 비밀 구역 출입·청취 금지. 시설 보유, NPC 상태, 역할 별칭, 장소 세부 위치, 이벤트 키, 반복 제한은 잠정. AI Studio 연동·게임 검수 전 발동 금지. 대사로 재고·보상·급여·가격·승패를 변경하지 않음. ",
+      "visibility": "비밀 인지자만 청취; 일반 모험가 제외",
+      "presentation": "ambient_bubbles",
+      "lines": [
+        {
+          "id": "b20261201-1812-j02_shield_shelf_1",
+          "speaker": "lich_enchanter",
+          "addressee": [
+            "dwarf_smith"
+          ],
+          "text": "방패 앞면을 벽에 보여 주려는 건가?",
+          "emotion": "궁금",
+          "translation_key": "b20261201-1812-j02_shield_shelf_1",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261201-1812-j02_shield_shelf_2"
+        },
+        {
+          "id": "b20261201-1812-j02_shield_shelf_2",
+          "speaker": "dwarf_smith",
+          "addressee": [
+            "lich_enchanter"
+          ],
+          "text": "아이고, 잘 만든 문양을 안쪽으로 넣었군.",
+          "emotion": "당황",
+          "translation_key": "b20261201-1812-j02_shield_shelf_2",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261201-1812-j02_shield_shelf_3"
+        },
+        {
+          "id": "b20261201-1812-j02_shield_shelf_3",
+          "speaker": "lich_enchanter",
+          "addressee": [
+            "dwarf_smith"
+          ],
+          "text": "벽이 감상평을 남길 수 있다면 좋을 텐데.",
+          "emotion": "장난",
+          "translation_key": "b20261201-1812-j02_shield_shelf_3",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261201-1812-j02_shield_shelf_4"
+        },
+        {
+          "id": "b20261201-1812-j02_shield_shelf_4",
+          "speaker": "dwarf_smith",
+          "addressee": [
+            "lich_enchanter"
+          ],
+          "text": "이제 바깥으로 돌렸다. 자네도 볼 수 있지?",
+          "emotion": "미소",
+          "translation_key": "b20261201-1812-j02_shield_shelf_4",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261201-1812-j02_shield_shelf_5"
+        },
+        {
+          "id": "b20261201-1812-j02_shield_shelf_5",
+          "speaker": "lich_enchanter",
+          "addressee": [
+            "dwarf_smith"
+          ],
+          "text": "훌륭하네. 벽보다 내가 먼저 박수를 보내겠네.",
+          "emotion": "미소",
+          "translation_key": "b20261201-1812-j02_shield_shelf_5",
+          "requires_present_and_event_knowledge": true
+        }
+      ]
+    }
+  ]
+}

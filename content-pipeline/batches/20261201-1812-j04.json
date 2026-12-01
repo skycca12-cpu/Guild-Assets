@@ -1,0 +1,404 @@
+{
+  "schema_version": 1,
+  "status": "draft",
+  "batch_id": "20261201-1812-j04",
+  "source": "content-pipeline/README.md; content-pipeline/EXPANSION-2026-11-30.md; 최신 검수 이슈; 1717 outbox의 v1 스키마",
+  "integration_notes": "게임 데이터 미확정. 이전 900개 보존분과 정확 문장·ID·번역 키·제목·이벤트 키 대조. 원격 전수 및 의미 중복 검수 미완료. 기존 사건 목표에 자동 합산하지 않음. 그래픽 변경 없음.",
+  "scenes": [
+    {
+      "id": "scene_b20261201-1812-j04_feed_scoop",
+      "title": "가축 먹이 계량 확인",
+      "category": "farm",
+      "location": "human_guild",
+      "participants": [
+        "bram",
+        "player"
+      ],
+      "required_event": "feed_scoop_observed",
+      "conditions_provisional": true,
+      "secret": false,
+      "cooldown_game_days": 7,
+      "action": "뒤뜰 목장에 실제 보유한 가축의 먹이를 준비하며 주인공과 브람이 기존 급여 기준에 따라 계량 도구를 확인한다. 종과 급여량은 실제 데이터 기준.",
+      "condition_notes": "명시된 실제 행동과 그 결과, 각 발화 단계의 목격 및 발화자·상대 현장 존재/청취 여부 재확인. 조건 불충족 시 해당 연결 중단. 같은 사건 인스턴스 재생 금지. 몬스터는 인간 길드 출입 금지, 일반 모험가는 비밀 구역 출입·청취 금지. 시설 보유, NPC 상태, 역할 별칭, 장소 세부 위치, 이벤트 키, 반복 제한은 잠정. AI Studio 연동·게임 검수 전 발동 금지. 대사로 재고·보상·급여·가격·승패를 변경하지 않음. ",
+      "visibility": "공개 가능; 비밀 언급 금지",
+      "presentation": "direct_dialogue_provisional",
+      "lines": [
+        {
+          "id": "b20261201-1812-j04_feed_scoop_1",
+          "speaker": "bram",
+          "addressee": [
+            "player"
+          ],
+          "text": "이 큰 바가지로 퍼도 되는 양인지 확인해 주십시오.",
+          "emotion": "집중",
+          "translation_key": "b20261201-1812-j04_feed_scoop_1",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261201-1812-j04_feed_scoop_2"
+        },
+        {
+          "id": "b20261201-1812-j04_feed_scoop_2",
+          "speaker": "player",
+          "addressee": [
+            "bram"
+          ],
+          "text": "가축마다 필요한 양이 다르니 기록부터 봐 주세요.",
+          "emotion": "안내",
+          "translation_key": "b20261201-1812-j04_feed_scoop_2",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261201-1812-j04_feed_scoop_3"
+        },
+        {
+          "id": "b20261201-1812-j04_feed_scoop_3",
+          "speaker": "bram",
+          "addressee": [
+            "player"
+          ],
+          "text": "내 밥그릇 기준으로 퍼 주면 큰일 나겠군요.",
+          "emotion": "미소",
+          "translation_key": "b20261201-1812-j04_feed_scoop_3",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261201-1812-j04_feed_scoop_4"
+        },
+        {
+          "id": "b20261201-1812-j04_feed_scoop_4",
+          "speaker": "player",
+          "addressee": [
+            "bram"
+          ],
+          "text": "네, 남은 먹이는 다음 식사에 쓰도록 보관해 주세요.",
+          "emotion": "미소",
+          "translation_key": "b20261201-1812-j04_feed_scoop_4",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261201-1812-j04_feed_scoop_5"
+        },
+        {
+          "id": "b20261201-1812-j04_feed_scoop_5",
+          "speaker": "bram",
+          "addressee": [
+            "player"
+          ],
+          "text": "알겠습니다. 오늘은 바가지도 정량으로 움직입니다!",
+          "emotion": "자신감",
+          "translation_key": "b20261201-1812-j04_feed_scoop_5",
+          "requires_present_and_event_knowledge": true
+        }
+      ]
+    },
+    {
+      "id": "scene_b20261201-1812-j04_plant_marker",
+      "title": "작물 지지대의 끈",
+      "category": "farm",
+      "location": "human_guild",
+      "participants": [
+        "marta",
+        "bram"
+      ],
+      "required_event": "plant_marker_observed",
+      "conditions_provisional": true,
+      "secret": false,
+      "cooldown_game_days": 7,
+      "action": "뒤뜰에서 실제 재배 중인 지지대 작물의 느슨한 끈을 마르타와 브람이 발견하고 줄기가 눌리지 않게 조정한다.",
+      "condition_notes": "명시된 실제 행동과 그 결과, 각 발화 단계의 목격 및 발화자·상대 현장 존재/청취 여부 재확인. 조건 불충족 시 해당 연결 중단. 같은 사건 인스턴스 재생 금지. 몬스터는 인간 길드 출입 금지, 일반 모험가는 비밀 구역 출입·청취 금지. 시설 보유, NPC 상태, 역할 별칭, 장소 세부 위치, 이벤트 키, 반복 제한은 잠정. AI Studio 연동·게임 검수 전 발동 금지. 대사로 재고·보상·급여·가격·승패를 변경하지 않음. ",
+      "visibility": "공개 가능; 비밀 언급 금지",
+      "presentation": "ambient_bubbles",
+      "lines": [
+        {
+          "id": "b20261201-1812-j04_plant_marker_1",
+          "speaker": "marta",
+          "addressee": [
+            "bram"
+          ],
+          "text": "이 줄기가 바람 불 때마다 지지대에서 떨어져.",
+          "emotion": "걱정",
+          "translation_key": "b20261201-1812-j04_plant_marker_1",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261201-1812-j04_plant_marker_2"
+        },
+        {
+          "id": "b20261201-1812-j04_plant_marker_2",
+          "speaker": "bram",
+          "addressee": [
+            "marta"
+          ],
+          "text": "끈은 조금 느슨하게 묶어야 자랄 자리가 있지.",
+          "emotion": "집중",
+          "translation_key": "b20261201-1812-j04_plant_marker_2",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261201-1812-j04_plant_marker_3"
+        },
+        {
+          "id": "b20261201-1812-j04_plant_marker_3",
+          "speaker": "marta",
+          "addressee": [
+            "bram"
+          ],
+          "text": "식물도 꽉 끼는 옷은 싫은가 봐.",
+          "emotion": "미소",
+          "translation_key": "b20261201-1812-j04_plant_marker_3",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261201-1812-j04_plant_marker_4"
+        },
+        {
+          "id": "b20261201-1812-j04_plant_marker_4",
+          "speaker": "bram",
+          "addressee": [
+            "marta"
+          ],
+          "text": "하하, 그 마음은 나도 아주 잘 알아!",
+          "emotion": "웃음",
+          "translation_key": "b20261201-1812-j04_plant_marker_4",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261201-1812-j04_plant_marker_5"
+        },
+        {
+          "id": "b20261201-1812-j04_plant_marker_5",
+          "speaker": "marta",
+          "addressee": [
+            "bram"
+          ],
+          "text": "이제 바람이 불어도 덜 흔들리겠다.",
+          "emotion": "안도",
+          "translation_key": "b20261201-1812-j04_plant_marker_5",
+          "requires_present_and_event_knowledge": true
+        }
+      ]
+    },
+    {
+      "id": "scene_b20261201-1812-j04_quiet_exit",
+      "title": "관객 시야 밖의 퇴장 확인",
+      "category": "rehearsal",
+      "location": "dungeon_staff_area",
+      "participants": [
+        "skeleton_actor",
+        "ethan"
+      ],
+      "required_event": "quiet_exit_observed",
+      "conditions_provisional": true,
+      "secret": true,
+      "cooldown_game_days": 7,
+      "action": "일반 모험가가 없는 직원 전용 연습에서 스켈레톤이 소품을 들고 시야 차단선 뒤로 이동한 뒤 에단이 퇴장 확인을 한다.",
+      "condition_notes": "명시된 실제 행동과 그 결과, 각 발화 단계의 목격 및 발화자·상대 현장 존재/청취 여부 재확인. 조건 불충족 시 해당 연결 중단. 같은 사건 인스턴스 재생 금지. 몬스터는 인간 길드 출입 금지, 일반 모험가는 비밀 구역 출입·청취 금지. 시설 보유, NPC 상태, 역할 별칭, 장소 세부 위치, 이벤트 키, 반복 제한은 잠정. AI Studio 연동·게임 검수 전 발동 금지. 대사로 재고·보상·급여·가격·승패를 변경하지 않음. ",
+      "visibility": "비밀 인지자만 청취; 일반 모험가 제외",
+      "presentation": "ambient_bubbles",
+      "lines": [
+        {
+          "id": "b20261201-1812-j04_quiet_exit_1",
+          "speaker": "skeleton_actor",
+          "addressee": [
+            "ethan"
+          ],
+          "text": "이번에는 소품까지 들고 뒤로 빠졌어.",
+          "emotion": "집중",
+          "translation_key": "b20261201-1812-j04_quiet_exit_1",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261201-1812-j04_quiet_exit_2"
+        },
+        {
+          "id": "b20261201-1812-j04_quiet_exit_2",
+          "speaker": "ethan",
+          "addressee": [
+            "skeleton_actor"
+          ],
+          "text": "좋습니다. 마지막에 소품만 남아 있지도 않았고요.",
+          "emotion": "미소",
+          "translation_key": "b20261201-1812-j04_quiet_exit_2",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261201-1812-j04_quiet_exit_3"
+        },
+        {
+          "id": "b20261201-1812-j04_quiet_exit_3",
+          "speaker": "skeleton_actor",
+          "addressee": [
+            "ethan"
+          ],
+          "text": "내가 퇴장하고 소품만 계속 출연할 일은 없겠네.",
+          "emotion": "장난",
+          "translation_key": "b20261201-1812-j04_quiet_exit_3",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261201-1812-j04_quiet_exit_4"
+        },
+        {
+          "id": "b20261201-1812-j04_quiet_exit_4",
+          "speaker": "ethan",
+          "addressee": [
+            "skeleton_actor"
+          ],
+          "text": "실제 상황에서는 관객이 없는 경로인지 꼭 확인하세요.",
+          "emotion": "안내",
+          "translation_key": "b20261201-1812-j04_quiet_exit_4",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261201-1812-j04_quiet_exit_5"
+        },
+        {
+          "id": "b20261201-1812-j04_quiet_exit_5",
+          "speaker": "skeleton_actor",
+          "addressee": [
+            "ethan"
+          ],
+          "text": "알았어. 출연은 나만, 퇴장도 나만!",
+          "emotion": "자신감",
+          "translation_key": "b20261201-1812-j04_quiet_exit_5",
+          "requires_present_and_event_knowledge": true
+        }
+      ]
+    },
+    {
+      "id": "scene_b20261201-1812-j04_interview_break",
+      "title": "면담 중 물 마실 시간",
+      "category": "management",
+      "location": "monster_guild",
+      "participants": [
+        "player",
+        "dwarf_smith"
+      ],
+      "required_event": "interview_break_observed",
+      "conditions_provisional": true,
+      "secret": true,
+      "cooldown_game_days": 7,
+      "action": "비공개 면담에서 주인공이 말하다 목이 마른 몬스터 직원에게 물을 권하고 휴식 후 대화를 재개한다.",
+      "condition_notes": "명시된 실제 행동과 그 결과, 각 발화 단계의 목격 및 발화자·상대 현장 존재/청취 여부 재확인. 조건 불충족 시 해당 연결 중단. 같은 사건 인스턴스 재생 금지. 몬스터는 인간 길드 출입 금지, 일반 모험가는 비밀 구역 출입·청취 금지. 시설 보유, NPC 상태, 역할 별칭, 장소 세부 위치, 이벤트 키, 반복 제한은 잠정. AI Studio 연동·게임 검수 전 발동 금지. 대사로 재고·보상·급여·가격·승패를 변경하지 않음. ",
+      "visibility": "비밀 인지자만 청취; 일반 모험가 제외",
+      "presentation": "direct_dialogue_provisional",
+      "lines": [
+        {
+          "id": "b20261201-1812-j04_interview_break_1",
+          "speaker": "player",
+          "addressee": [
+            "dwarf_smith"
+          ],
+          "text": "목소리가 잠기셨네요. 물부터 드실래요?",
+          "emotion": "걱정",
+          "translation_key": "b20261201-1812-j04_interview_break_1",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261201-1812-j04_interview_break_2"
+        },
+        {
+          "id": "b20261201-1812-j04_interview_break_2",
+          "speaker": "dwarf_smith",
+          "addressee": [
+            "player"
+          ],
+          "text": "공방에서 떠드는 것과 면담에서 떠드는 건 좀 다르군요.",
+          "emotion": "당황",
+          "translation_key": "b20261201-1812-j04_interview_break_2",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261201-1812-j04_interview_break_3"
+        },
+        {
+          "id": "b20261201-1812-j04_interview_break_3",
+          "speaker": "player",
+          "addressee": [
+            "dwarf_smith"
+          ],
+          "text": "서두르지 않으셔도 됩니다. 천천히 말씀해 주세요.",
+          "emotion": "미소",
+          "translation_key": "b20261201-1812-j04_interview_break_3",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261201-1812-j04_interview_break_4"
+        },
+        {
+          "id": "b20261201-1812-j04_interview_break_4",
+          "speaker": "dwarf_smith",
+          "addressee": [
+            "player"
+          ],
+          "text": "고맙습니다. 이제 할 말이 제대로 생각나는군요.",
+          "emotion": "안도",
+          "translation_key": "b20261201-1812-j04_interview_break_4",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261201-1812-j04_interview_break_5"
+        },
+        {
+          "id": "b20261201-1812-j04_interview_break_5",
+          "speaker": "player",
+          "addressee": [
+            "dwarf_smith"
+          ],
+          "text": "네, 아까 말씀하시던 부분부터 듣겠습니다.",
+          "emotion": "안내",
+          "translation_key": "b20261201-1812-j04_interview_break_5",
+          "requires_present_and_event_knowledge": true
+        }
+      ]
+    },
+    {
+      "id": "scene_b20261201-1812-j04_delivery_short",
+      "title": "납품 상자 수량 차이 확인",
+      "category": "management",
+      "location": "human_guild",
+      "participants": [
+        "elena",
+        "player"
+      ],
+      "required_event": "delivery_short_observed",
+      "conditions_provisional": true,
+      "secret": false,
+      "cooldown_game_days": 7,
+      "action": "엘레나와 주인공이 도착한 물품 상자 수가 실제 주문서보다 적음을 확인하고 수령 기록을 실제 수량에 맞춰 임시 보류한다.",
+      "condition_notes": "명시된 실제 행동과 그 결과, 각 발화 단계의 목격 및 발화자·상대 현장 존재/청취 여부 재확인. 조건 불충족 시 해당 연결 중단. 같은 사건 인스턴스 재생 금지. 몬스터는 인간 길드 출입 금지, 일반 모험가는 비밀 구역 출입·청취 금지. 시설 보유, NPC 상태, 역할 별칭, 장소 세부 위치, 이벤트 키, 반복 제한은 잠정. AI Studio 연동·게임 검수 전 발동 금지. 대사로 재고·보상·급여·가격·승패를 변경하지 않음. ",
+      "visibility": "공개 가능; 비밀 언급 금지",
+      "presentation": "direct_dialogue_provisional",
+      "lines": [
+        {
+          "id": "b20261201-1812-j04_delivery_short_1",
+          "speaker": "elena",
+          "addressee": [
+            "player"
+          ],
+          "text": "주문서에 있는 상자 하나가 도착하지 않았어요.",
+          "emotion": "고민",
+          "translation_key": "b20261201-1812-j04_delivery_short_1",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261201-1812-j04_delivery_short_2"
+        },
+        {
+          "id": "b20261201-1812-j04_delivery_short_2",
+          "speaker": "player",
+          "addressee": [
+            "elena"
+          ],
+          "text": "받은 상자만 확인하고 나머지는 배송 기록을 찾아봐 주세요.",
+          "emotion": "집중",
+          "translation_key": "b20261201-1812-j04_delivery_short_2",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261201-1812-j04_delivery_short_3"
+        },
+        {
+          "id": "b20261201-1812-j04_delivery_short_3",
+          "speaker": "elena",
+          "addressee": [
+            "player"
+          ],
+          "text": "상자가 혼자 길을 잃은 건 아니겠죠.",
+          "emotion": "미소",
+          "translation_key": "b20261201-1812-j04_delivery_short_3",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261201-1812-j04_delivery_short_4"
+        },
+        {
+          "id": "b20261201-1812-j04_delivery_short_4",
+          "speaker": "player",
+          "addressee": [
+            "elena"
+          ],
+          "text": "길드까지 찾아올 수 있다면 훌륭한 모험가겠네요.",
+          "emotion": "미소",
+          "translation_key": "b20261201-1812-j04_delivery_short_4",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261201-1812-j04_delivery_short_5"
+        },
+        {
+          "id": "b20261201-1812-j04_delivery_short_5",
+          "speaker": "elena",
+          "addressee": [
+            "player"
+          ],
+          "text": "남은 상자가 확인될 때까지 완료 표시는 하지 않을게요.",
+          "emotion": "안내",
+          "translation_key": "b20261201-1812-j04_delivery_short_5",
+          "requires_present_and_event_knowledge": true
+        }
+      ]
+    }
+  ]
+}
