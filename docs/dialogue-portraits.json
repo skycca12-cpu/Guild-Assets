@@ -1284,19 +1284,27 @@
       "expressions": {
         "neutral": {
           "assetId": "secretary-07-portrait-01",
-          "available": false
+          "available": true,
+          "image": "assets/secretary-07-portrait-01/secretary-07-portrait-01.png",
+          "crop": "waist-to-bottom-edge"
         },
         "gentle-smile": {
           "assetId": "secretary-07-portrait-02",
-          "available": false
+          "available": true,
+          "image": "assets/secretary-07-portrait-02/secretary-07-portrait-02.png",
+          "crop": "waist-to-bottom-edge"
         },
         "surprise": {
           "assetId": "secretary-07-portrait-03",
-          "available": false
+          "available": true,
+          "image": "assets/secretary-07-portrait-03/secretary-07-portrait-03.png",
+          "crop": "waist-to-bottom-edge"
         },
         "flustered": {
           "assetId": "secretary-07-portrait-04",
-          "available": false
+          "available": true,
+          "image": "assets/secretary-07-portrait-04/secretary-07-portrait-04.png",
+          "crop": "waist-to-bottom-edge"
         },
         "thoughtful": {
           "assetId": "secretary-07-portrait-05",
@@ -1988,7 +1996,9 @@
       "expressions": {
         "neutral": {
           "assetId": "adventurer-05-portrait",
-          "available": false
+          "available": true,
+          "image": "assets/adventurer-05-portrait/adventurer-05-portrait.png",
+          "crop": "waist-to-bottom-edge"
         },
         "gentle-smile": {
           "assetId": "adventurer-05-portrait-gentle-smile",
