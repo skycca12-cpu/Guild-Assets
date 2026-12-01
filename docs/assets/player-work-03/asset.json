@@ -1,0 +1,25 @@
+{
+  "pngs": [
+    "player_water-plants_01.png",
+    "player_water-plants_02.png",
+    "player_water-plants_03.png",
+    "player_water-plants_04.png"
+  ],
+  "durationsMs": [
+    210,
+    190,
+    250,
+    230
+  ],
+  "footAnchor": {
+    "x": 48,
+    "y": 92
+  },
+  "sheet": "player_water-plants_sheet.png",
+  "gif": "player_water-plants_loop.gif",
+  "gifLayout": "elena-review",
+  "preview": "player_water-plants_preview.png",
+  "sourceMetadata": "player_water-plants_animation.json",
+  "loop": true,
+  "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
+}

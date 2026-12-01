@@ -12231,16 +12231,39 @@
       "species": "human",
       "action": "cook-chop",
       "direction": "left",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "player_cook-chop_01.png",
+          "player_cook-chop_02.png",
+          "player_cook-chop_03.png",
+          "player_cook-chop_04.png"
+        ],
+        "metadata": "player_cook-chop_animation.json",
+        "sheet": "player_cook-chop_sheet.png",
+        "gif": "player_cook-chop_loop.gif",
+        "preview": "player_cook-chop_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796095505575420178,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "baca8840d372327b76556e1c5b9150f8027b2e638b870075e51b50f8818619ee",
+        "visualNotes": "보조 손이 한 높이에 머물고 반대 손이 위에서 짧게 내려와 다지기 동작이 읽힙니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T03:25:05.575129+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        170,
+        170,
+        190,
+        230
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "player-cooking-02",
@@ -12257,16 +12280,39 @@
       "species": "human",
       "action": "cook-pan-toss",
       "direction": "left",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "player_cook-pan-toss_01.png",
+          "player_cook-pan-toss_02.png",
+          "player_cook-pan-toss_03.png",
+          "player_cook-pan-toss_04.png"
+        ],
+        "metadata": "player_cook-pan-toss_animation.json",
+        "sheet": "player_cook-pan-toss_sheet.png",
+        "gif": "player_cook-pan-toss_loop.gif",
+        "preview": "player_cook-pan-toss_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796095505753075229,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "4db2beaa088c53ba6ae6c544a74642d273f3ea365c8a064dbcb9a8f832ef7cd4",
+        "visualNotes": "무릎을 낮춰 하중을 받고 팔을 앞으로 올렸다가 기다리는 자세로 돌아옵니다. 두 발의 접지가 유지됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T03:25:05.752698+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        210,
+        130,
+        170,
+        210
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "player-cooking-03",
@@ -12283,16 +12329,39 @@
       "species": "human",
       "action": "cook-stir",
       "direction": "left",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "player_cook-stir_01.png",
+          "player_cook-stir_02.png",
+          "player_cook-stir_03.png",
+          "player_cook-stir_04.png"
+        ],
+        "metadata": "player_cook-stir_animation.json",
+        "sheet": "player_cook-stir_sheet.png",
+        "gif": "player_cook-stir_loop.gif",
+        "preview": "player_cook-stir_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796095505941370830,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "57bcc1163f012b0758154b1ab460604d103edd3ba5d086a30a5925d6af2d75e3",
+        "visualNotes": "받치는 손을 유지하면서 작업 손이 앞과 안쪽으로 큰 원호를 그립니다. 두 장갑과 검은 후드가 유지됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T03:25:05.940978+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        180,
+        180,
+        190,
+        190
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "player-cooking-04",
@@ -12309,16 +12378,39 @@
       "species": "human",
       "action": "carry-plate",
       "direction": "left",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "player_carry-plate_01.png",
+          "player_carry-plate_02.png",
+          "player_carry-plate_03.png",
+          "player_carry-plate_04.png"
+        ],
+        "metadata": "player_carry-plate_animation.json",
+        "sheet": "player_carry-plate_sheet.png",
+        "gif": "player_carry-plate_loop.gif",
+        "preview": "player_carry-plate_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796095506106319724,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "41c106b6112684eb0980b558e2bbfa9bf2acd891648a7a93f22c48620531684c",
+        "visualNotes": "겹친 양손이 수평으로 받치며 두 번째와 세 번째 프레임에서 지지발이 교대합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T03:25:06.106056+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        170,
+        160,
+        170,
+        160
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "player-cooking-05",
@@ -12335,16 +12427,39 @@
       "species": "human",
       "action": "handoff-food",
       "direction": "left",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "player_handoff-food_01.png",
+          "player_handoff-food_02.png",
+          "player_handoff-food_03.png",
+          "player_handoff-food_04.png"
+        ],
+        "metadata": "player_handoff-food_animation.json",
+        "sheet": "player_handoff-food_sheet.png",
+        "gif": "player_handoff-food_loop.gif",
+        "preview": "player_handoff-food_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796095506289111973,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "bec4d066833525cdbd4bd39045036ac43026212d54724f5c25e1986d3b0fe9e7",
+        "visualNotes": "시선 방향으로 두 손이 올라가고 다리를 고정한 채 팔을 내립니다. 장갑과 손목 감개가 구분됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T03:25:06.291300+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        190,
+        170,
+        310,
+        220
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "player-cooking-06",
@@ -12361,16 +12476,39 @@
       "species": "human",
       "action": "serve-food",
       "direction": "left",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "player_serve-food_01.png",
+          "player_serve-food_02.png",
+          "player_serve-food_03.png",
+          "player_serve-food_04.png"
+        ],
+        "metadata": "player_serve-food_animation.json",
+        "sheet": "player_serve-food_sheet.png",
+        "gif": "player_serve-food_loop.gif",
+        "preview": "player_serve-food_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796095506483269075,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "79b30d6a934a0a4961e27684324c73bcb31a3864be451ac0dec6034390b3ac00",
+        "visualNotes": "두 무릎을 굽혀 두 손을 낮게 내밀었다가 일어섭니다. 높은 음식 전달 동작과 구분됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T03:25:06.482777+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        220,
+        190,
+        270,
+        220
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "player-work-01",
@@ -12387,16 +12525,39 @@
       "species": "human",
       "action": "hoe",
       "direction": "left",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "player_hoe_01.png",
+          "player_hoe_02.png",
+          "player_hoe_03.png",
+          "player_hoe_04.png"
+        ],
+        "metadata": "player_hoe_animation.json",
+        "sheet": "player_hoe_sheet.png",
+        "gif": "player_hoe_loop.gif",
+        "preview": "player_hoe_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796095506667449771,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "329d36655b6f1a627388cb8d40bdef0abb04dcdefcb0d4932f43228c99debdf1",
+        "visualNotes": "넓게 디딘 두 부츠와 굽는 무릎, 위에서 앞으로 내려치는 양팔이 괭이질의 힘 방향을 보여 줍니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T03:25:06.667159+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        210,
+        190,
+        250,
+        230
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "player-work-02",
@@ -12413,16 +12574,39 @@
       "species": "human",
       "action": "plant-seeds",
       "direction": "left",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "player_plant-seeds_01.png",
+          "player_plant-seeds_02.png",
+          "player_plant-seeds_03.png",
+          "player_plant-seeds_04.png"
+        ],
+        "metadata": "player_plant-seeds_animation.json",
+        "sheet": "player_plant-seeds_sheet.png",
+        "gif": "player_plant-seeds_loop.gif",
+        "preview": "player_plant-seeds_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796095506861546670,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "183aac6d88c4304fbadb82dbc7ac0d0ec88a112f1f5b983489c3845eb2b0265f",
+        "visualNotes": "한 손을 낮춰 씨앗을 놓고 반대 발과 무릎으로 버팁니다. 두 손으로 끌어 올리는 수확과 구분됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T03:25:06.861136+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        210,
+        190,
+        250,
+        230
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "player-work-03",
@@ -12439,16 +12623,39 @@
       "species": "human",
       "action": "water-plants",
       "direction": "left",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "player_water-plants_01.png",
+          "player_water-plants_02.png",
+          "player_water-plants_03.png",
+          "player_water-plants_04.png"
+        ],
+        "metadata": "player_water-plants_animation.json",
+        "sheet": "player_water-plants_sheet.png",
+        "gif": "player_water-plants_loop.gif",
+        "preview": "player_water-plants_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796095508948283268,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "24fc1725c8bc56f6adcf1980e62fc3009d8043e505adf726678c952e1e0f4bf2",
+        "visualNotes": "초기안의 수평으로 뻗은 주먹을 전신 재작화로 수정했습니다. 팔꿈치를 굽히고 아래 손을 받친 채 위 손목과 몸통을 가까운 바닥으로 기울입니다. 도구 없이 18px와 두 주기에서 기울이기와 회수가 읽힙니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T03:25:08.947980+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        210,
+        190,
+        250,
+        230
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "player-work-04",
@@ -12465,16 +12672,39 @@
       "species": "human",
       "action": "harvest-crop",
       "direction": "left",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "player_harvest-crop_01.png",
+          "player_harvest-crop_02.png",
+          "player_harvest-crop_03.png",
+          "player_harvest-crop_04.png"
+        ],
+        "metadata": "player_harvest-crop_animation.json",
+        "sheet": "player_harvest-crop_sheet.png",
+        "gif": "player_harvest-crop_loop.gif",
+        "preview": "player_harvest-crop_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796095507063327280,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "dc731da7b81133a8e9b8308e7ef49b9e85ec84e1dbf5e1d4ca4307550cbdeec6",
+        "visualNotes": "두 손을 낮게 뻗고 작물을 몸쪽으로 당겨 받치는 자세가 읽힙니다. 두 발로 서는 동작으로 끝납니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T03:25:07.063032+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        210,
+        190,
+        250,
+        230
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "player-work-05",
@@ -12491,16 +12721,39 @@
       "species": "human",
       "action": "cast-line",
       "direction": "left",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "player_cast-line_01.png",
+          "player_cast-line_02.png",
+          "player_cast-line_03.png",
+          "player_cast-line_04.png"
+        ],
+        "metadata": "player_cast-line_animation.json",
+        "sheet": "player_cast-line_sheet.png",
+        "gif": "player_cast-line_loop.gif",
+        "preview": "player_cast-line_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796095507276852396,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "66e008ccb2336d603af4f7b35c73327d9c406d3dfb5678813df2232d40a52c2e",
+        "visualNotes": "주먹이 어깨 뒤에 노출된 준비 자세에서 팔이 앞으로 뻗으며 망토가 따라옵니다. 발과 장갑이 선명합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T03:25:07.276441+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        210,
+        190,
+        250,
+        230
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "player-work-06",
@@ -12517,16 +12770,39 @@
       "species": "human",
       "action": "wait-fishing",
       "direction": "left",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "player_wait-fishing_01.png",
+          "player_wait-fishing_02.png",
+          "player_wait-fishing_03.png",
+          "player_wait-fishing_04.png"
+        ],
+        "metadata": "player_wait-fishing_animation.json",
+        "sheet": "player_wait-fishing_sheet.png",
+        "gif": "player_wait-fishing_loop.gif",
+        "preview": "player_wait-fishing_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796095507451024395,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "ebc7c23a22e59bd2114967af0b064409f06a35e4d9a1a660aa9a9e6c42f6321f",
+        "visualNotes": "발과 그립을 유지하고 고개와 팔꿈치만 소폭 움직이는 대기입니다. 낚싯대 투척과 들어 올리기와 구분됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T03:25:07.450580+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        350,
+        240,
+        320,
+        280
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "player-work-07",
@@ -12543,16 +12819,39 @@
       "species": "human",
       "action": "reel-fish",
       "direction": "left",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "player_reel-fish_01.png",
+          "player_reel-fish_02.png",
+          "player_reel-fish_03.png",
+          "player_reel-fish_04.png"
+        ],
+        "metadata": "player_reel-fish_animation.json",
+        "sheet": "player_reel-fish_sheet.png",
+        "gif": "player_reel-fish_loop.gif",
+        "preview": "player_reel-fish_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796095507681407565,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "e78df85612f3709ddb578feb8c76a2ebbfd963a1fd9827b961424fd9e486db00",
+        "visualNotes": "두 손을 뻗고 뒤쪽 발에 체중을 실어 팔을 들어 올리는 당김이 읽힙니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T03:25:07.681109+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        210,
+        190,
+        250,
+        230
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "player-work-08",
@@ -12569,16 +12868,39 @@
       "species": "human",
       "action": "feed-livestock",
       "direction": "left",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "player_feed-livestock_01.png",
+          "player_feed-livestock_02.png",
+          "player_feed-livestock_03.png",
+          "player_feed-livestock_04.png"
+        ],
+        "metadata": "player_feed-livestock_animation.json",
+        "sheet": "player_feed-livestock_sheet.png",
+        "gif": "player_feed-livestock_loop.gif",
+        "preview": "player_feed-livestock_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796095507901664029,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "2b148657a9fc2a781483c90a1853de318053abf3af74f0af801e619c7b340a9f",
+        "visualNotes": "몸 가까이 받치는 아래 손, 앞으로 길게 뻗어 펴는 손과 내려가는 손목이 먹이 주는 방향을 보여 줍니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T03:25:07.901299+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        210,
+        190,
+        250,
+        230
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "player-work-09",
@@ -12595,16 +12917,39 @@
       "species": "human",
       "action": "pet-livestock",
       "direction": "left",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "player_pet-livestock_01.png",
+          "player_pet-livestock_02.png",
+          "player_pet-livestock_03.png",
+          "player_pet-livestock_04.png"
+        ],
+        "metadata": "player_pet-livestock_animation.json",
+        "sheet": "player_pet-livestock_sheet.png",
+        "gif": "player_pet-livestock_loop.gif",
+        "preview": "player_pet-livestock_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796095508084701490,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "16832cc2e58fb8f1a3998838eb6b34136b5774b1c1c5abb4110d4fdf3c6756a6",
+        "visualNotes": "펴진 손이 낮게 훑고 어깨가 짧게 따라갑니다. 먹이를 뿌리는 손목 움직임과 구분됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T03:25:08.084443+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        210,
+        190,
+        250,
+        230
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "player-work-10",
@@ -12621,16 +12966,39 @@
       "species": "human",
       "action": "milk",
       "direction": "left",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "player_milk_01.png",
+          "player_milk_02.png",
+          "player_milk_03.png",
+          "player_milk_04.png"
+        ],
+        "metadata": "player_milk_animation.json",
+        "sheet": "player_milk_sheet.png",
+        "gif": "player_milk_loop.gif",
+        "preview": "player_milk_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796095508271900611,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "fed8571328bf1276beb20a888699201e654bd35670f84c1529bc913700e892db",
+        "visualNotes": "무릎을 굽힌 자세에서 양손의 높이와 손목을 번갈아 바꾸고 부츠의 지지가 유지됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T03:25:08.271608+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        350,
+        240,
+        320,
+        280
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "player-work-11",
@@ -12647,16 +13015,39 @@
       "species": "human",
       "action": "collect-eggs",
       "direction": "left",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "player_collect-eggs_01.png",
+          "player_collect-eggs_02.png",
+          "player_collect-eggs_03.png",
+          "player_collect-eggs_04.png"
+        ],
+        "metadata": "player_collect-eggs_animation.json",
+        "sheet": "player_collect-eggs_sheet.png",
+        "gif": "player_collect-eggs_loop.gif",
+        "preview": "player_collect-eggs_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796095508441840480,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "c3f911c8e4c34644f198f9e327c3546703602a42001afcd0deef4fa6c527b70c",
+        "visualNotes": "바닥 가까이 두 손을 모으고 몸통으로 가져오며 일어서는 자세가 순서대로 읽힙니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T03:25:08.441566+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        210,
+        190,
+        250,
+        230
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "player-work-12",
@@ -12673,16 +13064,39 @@
       "species": "human",
       "action": "open-bookshelf",
       "direction": "left",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "player_open-bookshelf_01.png",
+          "player_open-bookshelf_02.png",
+          "player_open-bookshelf_03.png",
+          "player_open-bookshelf_04.png"
+        ],
+        "metadata": "player_open-bookshelf_animation.json",
+        "sheet": "player_open-bookshelf_sheet.png",
+        "gif": "player_open-bookshelf_loop.gif",
+        "preview": "player_open-bookshelf_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796095508615277869,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "97af3ba44b5322f4071d26d67723194be22d9b91a0aec37df310ddc2d905fc09",
+        "visualNotes": "한 손이 머리 높이까지 올라간 뒤 팔꿈치가 접히고 어깨가 돌아와 책장 당기기가 표현됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T03:25:08.614997+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        210,
+        190,
+        250,
+        230
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "player-work-13",
@@ -12699,16 +13113,39 @@
       "species": "human",
       "action": "approve-ledger",
       "direction": "left",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "player_approve-ledger_01.png",
+          "player_approve-ledger_02.png",
+          "player_approve-ledger_03.png",
+          "player_approve-ledger_04.png"
+        ],
+        "metadata": "player_approve-ledger_animation.json",
+        "sheet": "player_approve-ledger_sheet.png",
+        "gif": "player_approve-ledger_loop.gif",
+        "preview": "player_approve-ledger_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796095508786619284,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "f132025eba789cd0775ef4017458f61844e309ff73fa1acd7aa81e257fb705d5",
+        "visualNotes": "두 발과 골반을 고정하고 낮은 손으로 받치면서 다른 손을 수직으로 들어 내려누릅니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T03:25:08.786349+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        210,
+        190,
+        250,
+        230
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "adventurer-01-static-down",
@@ -63668,7 +64105,7 @@
       "action": "run",
       "species": "succubus",
       "integration": "게임에서 달리기 속도·사용 여부 검증 필요",
-      "status": "complete",
+      "status": "revision",
       "files": {
         "pngs": [
           "belpina_run_01.png",
@@ -63706,9 +64143,9 @@
       ],
       "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다.",
       "review": {
-        "pending": false,
+        "pending": true,
         "note": "검수 기준 커밋 `806fa8d1990f42bee77a8083cbec78a1d5793bf9` (2026-12-01). R09 / motion-v1. #2의 브람 수정과는 별개의 벨피나 신규 모션이며, 열린 이슈 및 벨피나 검색에서 동일 항목을 찾지 못함.\n\n- 기준: `docs/assets/belpina-static-down/belpina-static-down.png` (96×96 정면 정지).\n- 대상: `docs/assets/belpina-run-down/belpina_run_sheet.png`의 1~6번, 특히 `docs/assets/belpina-run-down/belpina_run_01.png`, `docs/assets/belpina-run-down/belpina_run_05.png` 실제 개별 PNG도 열어 비교. 정면 얼굴 주변 및 좌우 뿔 배치가 정지 기준보다 좁아 보임. 하중을 받는 5번에서도 머리 실루엣이 축소됨.\n- 실측: 시트의 각 96×96 셀 및 정지 PNG에서 alpha>127인 최상단부터 25행의 불투명 영역 가로 바운딩 폭을 동일 방식으로 측정. 정지 43px(전체 높이 85px), 달리기 1~6번 39/38/39/37/35/39px. 5번 전체 높이 83px인데 상단 폭 35px(-18.6%), 상단 영역 픽셀 수 793→570. 머리카락을 포함한 실루엣 측정이며 실제 두개골 크기/골격 변화의 직접 측정은 아님. 정상적인 달리기 기울임·머리카락 관성은 허용하되 정면에서 양쪽 뿔/얼굴 자체가 지나치게 좁아지는 외형 차이는 수정 대상으로 판단.\n- 수정 기준: 정면 기준 원화의 얼굴·뿔 간격·머리 비율 및 체형을 보존해 필요한 프레임만 재작화. 머리카락/의상의 자연스러운 움직임과 하중에 따른 높이 변화는 유지. 좌우/후면 달리기는 기준과 비교하되 정상 원근을 오류로 보지 말고 확인된 문제만 수정. PNG 개별 프레임·시트·GIF·JSON 및 확대/18px 출력과 루프를 재검수하고 수정 전후 증거를 남길 것. 다른 정상 에셋 재작업 불필요. 이번 검수의 실제 GIF 재생·게임 렌더링은 미검증.",
-        "at": "2026-12-01T02:23:11Z",
+        "at": "2026-12-01T03:25:27Z",
         "source": "github",
         "url": "https://github.com/skycca12-cpu/Guild-Assets/issues/14"
       }
@@ -63783,7 +64220,7 @@
       "action": "run",
       "species": "succubus",
       "integration": "게임에서 달리기 속도·사용 여부 검증 필요",
-      "status": "complete",
+      "status": "revision",
       "files": {
         "pngs": [
           "belpina_run_01.png",
@@ -63821,9 +64258,9 @@
       ],
       "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다.",
       "review": {
-        "pending": false,
+        "pending": true,
         "note": "검수 기준 커밋 `806fa8d1990f42bee77a8083cbec78a1d5793bf9` (2026-12-01). R09 / motion-v1. #2의 브람 수정과는 별개의 벨피나 신규 모션이며, 열린 이슈 및 벨피나 검색에서 동일 항목을 찾지 못함.\n\n- 기준: `docs/assets/belpina-static-down/belpina-static-down.png` (96×96 정면 정지).\n- 대상: `docs/assets/belpina-run-down/belpina_run_sheet.png`의 1~6번, 특히 `docs/assets/belpina-run-down/belpina_run_01.png`, `docs/assets/belpina-run-down/belpina_run_05.png` 실제 개별 PNG도 열어 비교. 정면 얼굴 주변 및 좌우 뿔 배치가 정지 기준보다 좁아 보임. 하중을 받는 5번에서도 머리 실루엣이 축소됨.\n- 실측: 시트의 각 96×96 셀 및 정지 PNG에서 alpha>127인 최상단부터 25행의 불투명 영역 가로 바운딩 폭을 동일 방식으로 측정. 정지 43px(전체 높이 85px), 달리기 1~6번 39/38/39/37/35/39px. 5번 전체 높이 83px인데 상단 폭 35px(-18.6%), 상단 영역 픽셀 수 793→570. 머리카락을 포함한 실루엣 측정이며 실제 두개골 크기/골격 변화의 직접 측정은 아님. 정상적인 달리기 기울임·머리카락 관성은 허용하되 정면에서 양쪽 뿔/얼굴 자체가 지나치게 좁아지는 외형 차이는 수정 대상으로 판단.\n- 수정 기준: 정면 기준 원화의 얼굴·뿔 간격·머리 비율 및 체형을 보존해 필요한 프레임만 재작화. 머리카락/의상의 자연스러운 움직임과 하중에 따른 높이 변화는 유지. 좌우/후면 달리기는 기준과 비교하되 정상 원근을 오류로 보지 말고 확인된 문제만 수정. PNG 개별 프레임·시트·GIF·JSON 및 확대/18px 출력과 루프를 재검수하고 수정 전후 증거를 남길 것. 다른 정상 에셋 재작업 불필요. 이번 검수의 실제 GIF 재생·게임 렌더링은 미검증.",
-        "at": "2026-12-01T02:23:11Z",
+        "at": "2026-12-01T03:25:27Z",
         "source": "github",
         "url": "https://github.com/skycca12-cpu/Guild-Assets/issues/14"
       }
@@ -67647,16 +68084,16 @@
       "revision": 0
     },
     "공통 생활 애니메이션": {
-      "done": 216,
+      "done": 214,
       "total": 216,
-      "framesDone": 1044,
+      "framesDone": 1032,
       "framesTotal": 1044,
       "unscoped": 0,
       "generated": 216,
       "filePassed": 216,
       "visualPassed": 216,
       "failed": 0,
-      "revision": 0
+      "revision": 2
     },
     "초상화": {
       "done": 124,
@@ -67671,14 +68108,14 @@
       "revision": 0
     },
     "역할별 전용 애니메이션": {
-      "done": 29,
+      "done": 48,
       "total": 54,
-      "framesDone": 116,
+      "framesDone": 192,
       "framesTotal": 216,
       "unscoped": 0,
-      "generated": 29,
-      "filePassed": 29,
-      "visualPassed": 29,
+      "generated": 48,
+      "filePassed": 48,
+      "visualPassed": 48,
       "failed": 0,
       "revision": 0
     },
@@ -67840,20 +68277,23 @@
     }
   },
   "totals": {
-    "done": 729,
+    "done": 746,
     "total": 2337,
-    "framesDone": 1694,
+    "framesDone": 1758,
     "framesTotal": 6431,
     "unscoped": 0,
-    "generated": 729,
-    "filePassed": 729,
-    "visualPassed": 729,
+    "generated": 748,
+    "filePassed": 748,
+    "visualPassed": 748,
     "failed": 0,
-    "revision": 0
+    "revision": 2
   },
   "briefing": {
     "active": [],
-    "revisions": [],
+    "revisions": [
+      "belpina-run-down",
+      "belpina-run-up"
+    ],
     "remaining": [
       "bram-portrait-06",
       "bram-portrait-07",
@@ -67964,25 +68404,6 @@
       "cook-cooking-04",
       "cook-cooking-05",
       "cook-cooking-06",
-      "player-cooking-01",
-      "player-cooking-02",
-      "player-cooking-03",
-      "player-cooking-04",
-      "player-cooking-05",
-      "player-cooking-06",
-      "player-work-01",
-      "player-work-02",
-      "player-work-03",
-      "player-work-04",
-      "player-work-05",
-      "player-work-06",
-      "player-work-07",
-      "player-work-08",
-      "player-work-09",
-      "player-work-10",
-      "player-work-11",
-      "player-work-12",
-      "player-work-13",
       "adventurer-01-static-down",
       "adventurer-01-idle-down",
       "adventurer-01-walk-down",
@@ -69465,14 +69886,19 @@
       "monster-17-portrait-moved"
     ],
     "next": [
-      "player-cooking-01",
-      "player-work-01",
+      "belpina-run-down",
+      "belpina-run-up",
       "bram-portrait-06",
-      "bram-portrait-07",
-      "bram-portrait-09",
-      "kyle-portrait-03"
+      "kyle-portrait-03",
+      "player-portrait-02",
+      "bram-portrait-07"
     ],
     "history": [
+      {
+        "at": "2026-12-01T03:25:50.431352+00:00",
+        "title": "주인공 조리·농사·낚시 및 업무 동작 게시",
+        "detail": "이번 실행 신규 34개·114프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 748/2337개·1770/6431프레임. 주인공 조리 여섯 동작과 생활·업무 열세 동작을 제작했습니다. 물주기 초기 동작의 앞으로 뻗은 주먹을 독립 검수에서 발견해 팔꿈치와 두 손의 자세를 전신 재작화한 뒤 다시 검수했습니다. 초기 후보 4장은 게시 기록에서 제외했습니다. 별도 PNG에서 팬·국자·접시와 의자 정렬을 확인했습니다. 실제 게임 장착·배치, 트리거는 미검증입니다. 브람·카일의 남은 표정과 대화 배경을 준비합니다. 신규 belpina-portrait-06 1프레임, belpina-portrait-07 1프레임, belpina-portrait-08 1프레임, player-cooking-01 4프레임, player-cooking-02 4프레임, player-cooking-03 4프레임, player-cooking-04 4프레임, player-cooking-05 4프레임, player-cooking-06 4프레임, player-work-01 4프레임, player-work-02 4프레임, player-work-03 4프레임, player-work-04 4프레임, player-work-05 4프레임, player-work-06 4프레임, player-work-07 4프레임, player-work-08 4프레임, player-work-09 4프레임, player-work-10 4프레임, player-work-11 4프레임, player-work-12 4프레임, player-work-13 4프레임, belpina-portrait-shy 1프레임, belpina-portrait-tired 1프레임, belpina-portrait-bewildered 1프레임, player-run-down 6프레임, player-run-left 6프레임, player-run-up 6프레임, player-run-right 6프레임, exp-kitchen-wooden-serving-tray 1프레임, exp-kitchen-dough-rolling-pin 1프레임, exp-kitchen-broth-steam-loop 4프레임, exp-kitchen-hearth-tongs 1프레임, exp-kitchen-earthen-bowl 1프레임."
+      },
       {
         "at": "2026-12-01T03:20:38.581338+00:00",
         "title": "벨피나 감정 6종과 주인공 달리기·주방 소품 게시",
@@ -70282,14 +70708,17 @@
           },
           "run": {
             "missing": [],
-            "pending": []
+            "pending": [
+              "down",
+              "up"
+            ]
           },
           "wave": {
             "missing": [],
             "pending": []
           }
         },
-        "actionsPending": 0
+        "actionsPending": 2
       },
       "kyle": {
         "directions": {
@@ -70407,117 +70836,79 @@
             "pending": []
           },
           "cook-chop": {
-            "missing": [
-              "left"
-            ],
+            "missing": [],
             "pending": []
           },
           "cook-pan-toss": {
-            "missing": [
-              "left"
-            ],
+            "missing": [],
             "pending": []
           },
           "cook-stir": {
-            "missing": [
-              "left"
-            ],
+            "missing": [],
             "pending": []
           },
           "carry-plate": {
-            "missing": [
-              "left"
-            ],
+            "missing": [],
             "pending": []
           },
           "handoff-food": {
-            "missing": [
-              "left"
-            ],
+            "missing": [],
             "pending": []
           },
           "serve-food": {
-            "missing": [
-              "left"
-            ],
+            "missing": [],
             "pending": []
           },
           "hoe": {
-            "missing": [
-              "left"
-            ],
+            "missing": [],
             "pending": []
           },
           "plant-seeds": {
-            "missing": [
-              "left"
-            ],
+            "missing": [],
             "pending": []
           },
           "water-plants": {
-            "missing": [
-              "left"
-            ],
+            "missing": [],
             "pending": []
           },
           "harvest-crop": {
-            "missing": [
-              "left"
-            ],
+            "missing": [],
             "pending": []
           },
           "cast-line": {
-            "missing": [
-              "left"
-            ],
+            "missing": [],
             "pending": []
           },
           "wait-fishing": {
-            "missing": [
-              "left"
-            ],
+            "missing": [],
             "pending": []
           },
           "reel-fish": {
-            "missing": [
-              "left"
-            ],
+            "missing": [],
             "pending": []
           },
           "feed-livestock": {
-            "missing": [
-              "left"
-            ],
+            "missing": [],
             "pending": []
           },
           "pet-livestock": {
-            "missing": [
-              "left"
-            ],
+            "missing": [],
             "pending": []
           },
           "milk": {
-            "missing": [
-              "left"
-            ],
+            "missing": [],
             "pending": []
           },
           "collect-eggs": {
-            "missing": [
-              "left"
-            ],
+            "missing": [],
             "pending": []
           },
           "open-bookshelf": {
-            "missing": [
-              "left"
-            ],
+            "missing": [],
             "pending": []
           },
           "approve-ledger": {
-            "missing": [
-              "left"
-            ],
+            "missing": [],
             "pending": []
           },
           "run": {
@@ -70525,7 +70916,7 @@
             "pending": []
           }
         },
-        "actionsPending": 19
+        "actionsPending": 0
       },
       "secretary-01": {
         "directions": {},
@@ -71725,6 +72116,111 @@
     },
     "statusHistory": [
       {
+        "at": "2026-12-01T03:26:57.482038+00:00",
+        "title": "조리대 요리 · 대기 → 완료",
+        "detail": "보조 손이 한 높이에 머물고 반대 손이 위에서 짧게 내려와 다지기 동작이 읽힙니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T03:26:57.482038+00:00",
+        "title": "프라이팬 사용 · 대기 → 완료",
+        "detail": "무릎을 낮춰 하중을 받고 팔을 앞으로 올렸다가 기다리는 자세로 돌아옵니다. 두 발의 접지가 유지됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T03:26:57.482038+00:00",
+        "title": "국자 젓기 · 대기 → 완료",
+        "detail": "받치는 손을 유지하면서 작업 손이 앞과 안쪽으로 큰 원호를 그립니다. 두 장갑과 검은 후드가 유지됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T03:26:57.482038+00:00",
+        "title": "접시 운반 · 대기 → 완료",
+        "detail": "겹친 양손이 수평으로 받치며 두 번째와 세 번째 프레임에서 지지발이 교대합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T03:26:57.482038+00:00",
+        "title": "음식 전달 · 대기 → 완료",
+        "detail": "시선 방향으로 두 손이 올라가고 다리를 고정한 채 팔을 내립니다. 장갑과 손목 감개가 구분됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T03:26:57.482038+00:00",
+        "title": "배식 및 서빙 · 대기 → 완료",
+        "detail": "두 무릎을 굽혀 두 손을 낮게 내밀었다가 일어섭니다. 높은 음식 전달 동작과 구분됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T03:26:57.482038+00:00",
+        "title": "괭이질 · 대기 → 완료",
+        "detail": "넓게 디딘 두 부츠와 굽는 무릎, 위에서 앞으로 내려치는 양팔이 괭이질의 힘 방향을 보여 줍니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T03:26:57.482038+00:00",
+        "title": "씨앗 심기 · 대기 → 완료",
+        "detail": "한 손을 낮춰 씨앗을 놓고 반대 발과 무릎으로 버팁니다. 두 손으로 끌어 올리는 수확과 구분됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T03:26:57.482038+00:00",
+        "title": "물주기 · 대기 → 완료",
+        "detail": "초기안의 수평으로 뻗은 주먹을 전신 재작화로 수정했습니다. 팔꿈치를 굽히고 아래 손을 받친 채 위 손목과 몸통을 가까운 바닥으로 기울입니다. 도구 없이 18px와 두 주기에서 기울이기와 회수가 읽힙니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T03:26:57.482038+00:00",
+        "title": "작물 수확 · 대기 → 완료",
+        "detail": "두 손을 낮게 뻗고 작물을 몸쪽으로 당겨 받치는 자세가 읽힙니다. 두 발로 서는 동작으로 끝납니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T03:26:57.482038+00:00",
+        "title": "낚싯대 투척 · 대기 → 완료",
+        "detail": "주먹이 어깨 뒤에 노출된 준비 자세에서 팔이 앞으로 뻗으며 망토가 따라옵니다. 발과 장갑이 선명합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T03:26:57.482038+00:00",
+        "title": "낚시 대기 · 대기 → 완료",
+        "detail": "발과 그립을 유지하고 고개와 팔꿈치만 소폭 움직이는 대기입니다. 낚싯대 투척과 들어 올리기와 구분됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T03:26:57.482038+00:00",
+        "title": "물고기 낚아올리기 · 대기 → 완료",
+        "detail": "두 손을 뻗고 뒤쪽 발에 체중을 실어 팔을 들어 올리는 당김이 읽힙니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T03:26:57.482038+00:00",
+        "title": "가축 먹이주기 · 대기 → 완료",
+        "detail": "몸 가까이 받치는 아래 손, 앞으로 길게 뻗어 펴는 손과 내려가는 손목이 먹이 주는 방향을 보여 줍니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T03:26:57.482038+00:00",
+        "title": "가축 쓰다듬기 · 대기 → 완료",
+        "detail": "펴진 손이 낮게 훑고 어깨가 짧게 따라갑니다. 먹이를 뿌리는 손목 움직임과 구분됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T03:26:57.482038+00:00",
+        "title": "착유 · 대기 → 완료",
+        "detail": "무릎을 굽힌 자세에서 양손의 높이와 손목을 번갈아 바꾸고 부츠의 지지가 유지됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T03:26:57.482038+00:00",
+        "title": "생산물 수확 · 대기 → 완료",
+        "detail": "바닥 가까이 두 손을 모으고 몸통으로 가져오며 일어서는 자세가 순서대로 읽힙니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T03:26:57.482038+00:00",
+        "title": "비밀 책장 열기 · 대기 → 완료",
+        "detail": "한 손이 머리 높이까지 올라간 뒤 팔꿈치가 접히고 어깨가 돌아와 책장 당기기가 표현됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T03:26:57.482038+00:00",
+        "title": "집무실 장부 결재 · 대기 → 완료",
+        "detail": "두 발과 골반을 고정하고 낮은 손으로 받치면서 다른 손을 수직으로 들어 내려누릅니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T03:26:57.482038+00:00",
+        "title": "벨피나 정면 달리기 · 완료 → 수정 필요",
+        "detail": "검수 기준 커밋 `806fa8d1990f42bee77a8083cbec78a1d5793bf9` (2026-12-01). R09 / motion-v1. #2의 브람 수정과는 별개의 벨피나 신규 모션이며, 열린 이슈 및 벨피나 검색에서 동일 항목을 찾지 못함.\n\n- 기준: `docs/assets/belpina-static-down/belpina-static-down.png` (96×96 정면 정지).\n- 대상: `docs/assets/belpina-run-down/belpina_run_sheet.png`의 1~6번, 특히 `docs/assets/belpina-run-down/belpina_run_01.png`, `docs/assets/belpina-run-down/belpina_run_05.png` 실제 개별 PNG도 열어 비교. 정면 얼굴 주변 및 좌우 뿔 배치가 정지 기준보다 좁아 보임. 하중을 받는 5번에서도 머리 실루엣이 축소됨.\n- 실측: 시트의 각 96×96 셀 및 정지 PNG에서 alpha>127인 최상단부터 25행의 불투명 영역 가로 바운딩 폭을 동일 방식으로 측정. 정지 43px(전체 높이 85px), 달리기 1~6번 39/38/39/37/35/39px. 5번 전체 높이 83px인데 상단 폭 35px(-18.6%), 상단 영역 픽셀 수 793→570. 머리카락을 포함한 실루엣 측정이며 실제 두개골 크기/골격 변화의 직접 측정은 아님. 정상적인 달리기 기울임·머리카락 관성은 허용하되 정면에서 양쪽 뿔/얼굴 자체가 지나치게 좁아지는 외형 차이는 수정 대상으로 판단.\n- 수정 기준: 정면 기준 원화의 얼굴·뿔 간격·머리 비율 및 체형을 보존해 필요한 프레임만 재작화. 머리카락/의상의 자연스러운 움직임과 하중에 따른 높이 변화는 유지. 좌우/후면 달리기는 기준과 비교하되 정상 원근을 오류로 보지 말고 확인된 문제만 수정. PNG 개별 프레임·시트·GIF·JSON 및 확대/18px 출력과 루프를 재검수하고 수정 전후 증거를 남길 것. 다른 정상 에셋 재작업 불필요. 이번 검수의 실제 GIF 재생·게임 렌더링은 미검증."
+      },
+      {
+        "at": "2026-12-01T03:26:57.482038+00:00",
+        "title": "벨피나 후면 달리기 · 완료 → 수정 필요",
+        "detail": "검수 기준 커밋 `806fa8d1990f42bee77a8083cbec78a1d5793bf9` (2026-12-01). R09 / motion-v1. #2의 브람 수정과는 별개의 벨피나 신규 모션이며, 열린 이슈 및 벨피나 검색에서 동일 항목을 찾지 못함.\n\n- 기준: `docs/assets/belpina-static-down/belpina-static-down.png` (96×96 정면 정지).\n- 대상: `docs/assets/belpina-run-down/belpina_run_sheet.png`의 1~6번, 특히 `docs/assets/belpina-run-down/belpina_run_01.png`, `docs/assets/belpina-run-down/belpina_run_05.png` 실제 개별 PNG도 열어 비교. 정면 얼굴 주변 및 좌우 뿔 배치가 정지 기준보다 좁아 보임. 하중을 받는 5번에서도 머리 실루엣이 축소됨.\n- 실측: 시트의 각 96×96 셀 및 정지 PNG에서 alpha>127인 최상단부터 25행의 불투명 영역 가로 바운딩 폭을 동일 방식으로 측정. 정지 43px(전체 높이 85px), 달리기 1~6번 39/38/39/37/35/39px. 5번 전체 높이 83px인데 상단 폭 35px(-18.6%), 상단 영역 픽셀 수 793→570. 머리카락을 포함한 실루엣 측정이며 실제 두개골 크기/골격 변화의 직접 측정은 아님. 정상적인 달리기 기울임·머리카락 관성은 허용하되 정면에서 양쪽 뿔/얼굴 자체가 지나치게 좁아지는 외형 차이는 수정 대상으로 판단.\n- 수정 기준: 정면 기준 원화의 얼굴·뿔 간격·머리 비율 및 체형을 보존해 필요한 프레임만 재작화. 머리카락/의상의 자연스러운 움직임과 하중에 따른 높이 변화는 유지. 좌우/후면 달리기는 기준과 비교하되 정상 원근을 오류로 보지 말고 확인된 문제만 수정. PNG 개별 프레임·시트·GIF·JSON 및 확대/18px 출력과 루프를 재검수하고 수정 전후 증거를 남길 것. 다른 정상 에셋 재작업 불필요. 이번 검수의 실제 GIF 재생·게임 렌더링은 미검증."
+      },
+      {
         "at": "2026-12-01T03:21:41.649461+00:00",
         "title": "분노 · 대기 → 완료",
         "detail": "분노로 모인 눈썹과 주먹, 입이 진지함 표정과 구분됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
@@ -71768,120 +72264,15 @@
         "at": "2026-12-01T03:21:41.649461+00:00",
         "title": "주인공 후면 달리기 · 대기 → 완료",
         "detail": "등 뒤 망토 금테와 후드를 유지하며 발과 팔꿈치 움직임이 좌우로 교대합니다. 첫 접지부터 다음 주기로 자연스럽게 이어집니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T03:21:41.649461+00:00",
-        "title": "주인공 우측 달리기 · 대기 → 완료",
-        "detail": "가까운 팔과 다리가 교대하며 오른쪽 달리기 방향이 유지됩니다. 두 비행은 접지선과 분리됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T03:21:41.649461+00:00",
-        "title": "확장 · 나무 배식 쟁반 · 대기 → 완료",
-        "detail": "낮은 테두리와 양쪽 손잡이가 기존 주방 나무 팔레트와 어울리고 18px로 줄여도 보입니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T03:21:41.649461+00:00",
-        "title": "확장 · 반죽 밀대 · 대기 → 완료",
-        "detail": "밝은 원통과 더 가는 양쪽 손잡이가 구분됩니다. 두 손잡이 참고 좌표의 픽셀이 투명하지 않습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T03:21:41.649461+00:00",
-        "title": "확장 · 조리 중 국물 김 · 대기 → 완료",
-        "detail": "옅은 김이 아래에서 올라와 중간에서 넓어지고 마지막에 흩어지며 반복합니다. 120/140/180/160ms 두 주기와 18px의 모양을 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T03:21:41.649461+00:00",
-        "title": "확장 · 손에 드는 화덕 집게 · 대기 → 완료",
-        "detail": "한쪽 손잡이와 열린 금속 턱이 밝고 어두운 모의 바닥에서 모두 읽힙니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T03:21:41.649461+00:00",
-        "title": "확장 · 국물용 빈 질그릇 · 대기 → 완료",
-        "detail": "깊은 내부 그림자와 따뜻한 테라코타 테두리로 기존 평평한 배식 접시와 구별합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T02:38:14.977120+00:00",
-        "title": "주인공 식사 · 대기 → 완료",
-        "detail": "앞으로 숙여 손을 후드 아래에 가져가는 박자가 음주와 구분됩니다. 얼굴이 가려진 후드를 유지했고 3번 빵이 손에 붙고 4번부터 숨겨지는 합성을 96px와 18px에서 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T02:38:14.977120+00:00",
-        "title": "주인공 음주 · 대기 → 완료",
-        "detail": "장갑과 후드가 뒤로 올라가는 한 모금을 확인했습니다. 실제 합성에서 병이 장갑과 연결되고 그립 기준으로 기울었다 돌아옵니다. 후드 안을 계속 가렸습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T02:38:14.977120+00:00",
-        "title": "주인공 청소 및 정리 · 대기 → 완료",
-        "detail": "두 발과 굽힌 무릎이 하중을 받으며 두 팔의 쓸기 궤적이 낮게 좌우로 바뀝니다. 망토와 후드가 몸통 회전을 따라오고 원래 준비로 연결됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T02:27:54.683444+00:00",
-        "title": "주인공 앉기 · 대기 → 완료",
-        "detail": "후드 안을 검게 유지합니다. 골반이 뒤로 낮아지고 무릎과 발목이 굽으며 망토가 좌면까지 따라옵니다. 착석 유지와 같은 부츠 접지를 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T02:27:54.683444+00:00",
-        "title": "주인공 착석 유지 · 대기 → 완료",
-        "detail": "앉은 골반과 부츠 위치를 유지하고 후드와 어깨가 호흡에 맞춰 조금 움직입니다. 후드 안은 전 구간 가려집니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T02:27:54.683444+00:00",
-        "title": "주인공 일어서기 · 대기 → 완료",
-        "detail": "상체를 발 앞으로 먼저 보내고 체중을 실은 후 무릎·골반이 펴집니다. 금테 망토가 자세 변화에 반응하고 검은 후드 내부를 유지합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T02:27:54.683444+00:00",
-        "title": "주인공 독서 · 대기 → 완료",
-        "detail": "장갑으로 책을 받치고 고개를 숙입니다. 페이지 쪽 손이 잠깐 올라왔다 돌아오며, 승인 장부와 손의 접점을 원본·18px 합성에서 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T02:27:54.683444+00:00",
-        "title": "주인공 수면 · 대기 → 완료",
-        "detail": "옆으로 누운 후드가 장갑 낀 팔뚝을 받침으로 사용하고 부츠가 매트리스에 놓입니다. 망토의 가슴·어깨 쪽 접힘이 호흡에 따라 조금 움직입니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T02:27:54.683444+00:00",
-        "title": "주인공 기상 · 대기 → 완료",
-        "detail": "팔꿈치를 짚으며 몸통과 후드가 함께 올라가고, 침대 가장자리에서 다리를 내린 뒤 두 발을 디뎁니다. 망토가 뒤에서 몸통을 따라옵니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T02:27:54.683444+00:00",
-        "title": "주인공 운반 · 대기 → 완료",
-        "detail": "어깨 아래 가까운 두 장갑이 짐을 받치는 실루엣을 만들고 망토와 신발이 양쪽 지지발을 따라 이동합니다. 소품 없이 보폭 교대를 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T02:27:54.683444+00:00",
-        "title": "주인공 물건 전달 · 대기 → 완료",
-        "detail": "가슴을 앞으로 보내며 양 팔꿈치를 펴고 손바닥으로 물건을 건넨 뒤 팔을 내립니다. 운반과 다른 어깨·팔의 움직임과 두 부츠 지지를 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T02:27:54.683444+00:00",
-        "title": "벨피나 · 지하 길드 휴게실 배경 · 대기 → 완료",
-        "detail": "512×512 불투명 지하 휴게실입니다. 어두운 석재 중앙과 화면 가장자리의 등불·책이 얼굴·손·날개를 가리지 않는지 기본 및 새 표정 3종을 176×192로 합성해 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T02:23:52.644397+00:00",
-        "title": "벨피나 음주 · 대기 → 완료",
-        "detail": "4번을 다시 그려 입과 턱이 확실히 위로 움직이고 가슴이 뒤로 기웁니다. 팔꿈치와 그립이 올라가며 손을 내리면 원래 좌향 착석으로 돌아옵니다. 회전한 잔이 입 가까이에 닿는 합성을 확대·18px로 검수했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T02:23:52.644397+00:00",
-        "title": "장부 작성 · 대기 → 완료",
-        "detail": "한 손으로 받치고 반대 손을 왼쪽으로 크게 열어 페이지를 넘긴 뒤 두 손이 표면에 닿습니다. 필기의 좁은 손목 움직임과 구분됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T02:23:52.644397+00:00",
-        "title": "깃펜 필기 · 대기 → 완료",
-        "detail": "왼손으로 받치며 좁게 모은 반대 손가락과 손목이 기록면으로 내려왔다 올라옵니다. 큰 장부 열기와 실루엣 차이를 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
       }
     ],
     "schedulerRun": {
-      "at": "2026-12-01T03:21:03.172726+00:00",
+      "at": "2026-12-01T03:26:16.829679+00:00",
       "status": "produced",
-      "detail": "이번 실행 신규 15개·38프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 729/2337개·1694/6431프레임. 외부 이슈의 마지막 기록과 비교했으며 신규 수정 요청은 없었습니다. 벨피나 대화·비서 공용 표정, 주인공 달리기 네 방향, 조리용 손 소품 네 종과 국물 김을 1차 게시합니다. 주인공 조리와 농사·낚시의 자세 검수가 진행 중입니다. 신규 belpina-portrait-06 1프레임, belpina-portrait-07 1프레임, belpina-portrait-08 1프레임, belpina-portrait-shy 1프레임, belpina-portrait-tired 1프레임, belpina-portrait-bewildered 1프레임, player-run-down 6프레임, player-run-left 6프레임, player-run-up 6프레임, player-run-right 6프레임, exp-kitchen-wooden-serving-tray 1프레임, exp-kitchen-dough-rolling-pin 1프레임, exp-kitchen-broth-steam-loop 4프레임, exp-kitchen-hearth-tongs 1프레임, exp-kitchen-earthen-bowl 1프레임.",
-      "verifiedAssets": 729,
-      "verifiedFrames": 1694
+      "detail": "이번 실행 신규 34개·114프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 748/2337개·1770/6431프레임. 주인공 조리 여섯 동작과 생활·업무 열세 동작을 제작했습니다. 물주기 초기 동작의 앞으로 뻗은 주먹을 독립 검수에서 발견해 팔꿈치와 두 손의 자세를 전신 재작화한 뒤 다시 검수했습니다. 초기 후보 4장은 게시 기록에서 제외했습니다. 별도 PNG에서 팬·국자·접시와 의자 정렬을 확인했습니다. 실제 게임 장착·배치, 트리거는 미검증입니다. 브람·카일의 남은 표정과 대화 배경을 준비합니다. 신규 belpina-portrait-06 1프레임, belpina-portrait-07 1프레임, belpina-portrait-08 1프레임, player-cooking-01 4프레임, player-cooking-02 4프레임, player-cooking-03 4프레임, player-cooking-04 4프레임, player-cooking-05 4프레임, player-cooking-06 4프레임, player-work-01 4프레임, player-work-02 4프레임, player-work-03 4프레임, player-work-04 4프레임, player-work-05 4프레임, player-work-06 4프레임, player-work-07 4프레임, player-work-08 4프레임, player-work-09 4프레임, player-work-10 4프레임, player-work-11 4프레임, player-work-12 4프레임, player-work-13 4프레임, belpina-portrait-shy 1프레임, belpina-portrait-tired 1프레임, belpina-portrait-bewildered 1프레임, player-run-down 6프레임, player-run-left 6프레임, player-run-up 6프레임, player-run-right 6프레임, exp-kitchen-wooden-serving-tray 1프레임, exp-kitchen-dough-rolling-pin 1프레임, exp-kitchen-broth-steam-loop 4프레임, exp-kitchen-hearth-tongs 1프레임, exp-kitchen-earthen-bowl 1프레임.",
+      "verifiedAssets": 748,
+      "verifiedFrames": 1770
     }
   },
-  "generatedAt": "2026-12-01T03:21:41.649461+00:00"
+  "generatedAt": "2026-12-01T03:26:57.482038+00:00"
 }

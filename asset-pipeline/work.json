@@ -1,9 +1,15 @@
 {
   "next": [
-    "player-cooking-01",
-    "player-work-01"
+    "bram-portrait-06",
+    "kyle-portrait-03",
+    "player-portrait-02"
   ],
   "history": [
+    {
+      "at": "2026-12-01T03:25:50.431352+00:00",
+      "title": "주인공 조리·농사·낚시 및 업무 동작 게시",
+      "detail": "이번 실행 신규 34개·114프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 748/2337개·1770/6431프레임. 주인공 조리 여섯 동작과 생활·업무 열세 동작을 제작했습니다. 물주기 초기 동작의 앞으로 뻗은 주먹을 독립 검수에서 발견해 팔꿈치와 두 손의 자세를 전신 재작화한 뒤 다시 검수했습니다. 초기 후보 4장은 게시 기록에서 제외했습니다. 별도 PNG에서 팬·국자·접시와 의자 정렬을 확인했습니다. 실제 게임 장착·배치, 트리거는 미검증입니다. 브람·카일의 남은 표정과 대화 배경을 준비합니다. 신규 belpina-portrait-06 1프레임, belpina-portrait-07 1프레임, belpina-portrait-08 1프레임, player-cooking-01 4프레임, player-cooking-02 4프레임, player-cooking-03 4프레임, player-cooking-04 4프레임, player-cooking-05 4프레임, player-cooking-06 4프레임, player-work-01 4프레임, player-work-02 4프레임, player-work-03 4프레임, player-work-04 4프레임, player-work-05 4프레임, player-work-06 4프레임, player-work-07 4프레임, player-work-08 4프레임, player-work-09 4프레임, player-work-10 4프레임, player-work-11 4프레임, player-work-12 4프레임, player-work-13 4프레임, belpina-portrait-shy 1프레임, belpina-portrait-tired 1프레임, belpina-portrait-bewildered 1프레임, player-run-down 6프레임, player-run-left 6프레임, player-run-up 6프레임, player-run-right 6프레임, exp-kitchen-wooden-serving-tray 1프레임, exp-kitchen-dough-rolling-pin 1프레임, exp-kitchen-broth-steam-loop 4프레임, exp-kitchen-hearth-tongs 1프레임, exp-kitchen-earthen-bowl 1프레임."
+    },
     {
       "at": "2026-12-01T03:20:38.581338+00:00",
       "title": "벨피나 감정 6종과 주인공 달리기·주방 소품 게시",

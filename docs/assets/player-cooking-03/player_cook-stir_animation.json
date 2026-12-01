@@ -1,0 +1,124 @@
+{
+  "characterId": "player",
+  "action": "cook-stir",
+  "direction": "left",
+  "frameSize": {
+    "width": 96,
+    "height": 96
+  },
+  "frameCount": 4,
+  "frameOrder": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "frameDurationsMs": [
+    180,
+    180,
+    190,
+    190
+  ],
+  "cycleDurationMs": 740,
+  "poses": [
+    "grip",
+    "stir-out",
+    "stir-in",
+    "follow-through"
+  ],
+  "footAnchor": {
+    "x": 48,
+    "y": 92
+  },
+  "propAnchors": {
+    "hand": [
+      {
+        "x": 33,
+        "y": 50
+      },
+      {
+        "x": 25,
+        "y": 40
+      },
+      {
+        "x": 27,
+        "y": 52
+      },
+      {
+        "x": 33,
+        "y": 50
+      }
+    ],
+    "convention": "96px 미리보기의 장갑 접촉점이며 실제 게임 손 장착은 미검증입니다."
+  },
+  "drawSize": 18,
+  "tileSize": 16,
+  "sampler": "nearest",
+  "loop": true,
+  "sheet": "player_cook-stir_sheet.png",
+  "frames": [
+    {
+      "x": 0,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "player_cook-stir_01.png"
+    },
+    {
+      "x": 96,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "player_cook-stir_02.png"
+    },
+    {
+      "x": 192,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "player_cook-stir_03.png"
+    },
+    {
+      "x": 288,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "player_cook-stir_04.png"
+    }
+  ],
+  "propBindings": {
+    "hand": {
+      "assetId": "effects-06",
+      "png": "effects-06.png",
+      "sourcePivot": {
+        "x": 18,
+        "y": 3
+      },
+      "previewSize": [
+        23,
+        23
+      ]
+    }
+  },
+  "propTransformsPreview": {
+    "hand": [
+      {
+        "rotateDegrees": -17,
+        "layer": "background"
+      },
+      {
+        "rotateDegrees": -36,
+        "layer": "background"
+      },
+      {
+        "rotateDegrees": 15,
+        "layer": "background"
+      },
+      {
+        "rotateDegrees": -13,
+        "layer": "background"
+      }
+    ],
+    "angleConvention": "화면에서 반시계 방향으로 양수. 실제 게임 연동 시 회전 정의를 확인합니다."
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pngs": [
+    "player_feed-livestock_01.png",
+    "player_feed-livestock_02.png",
+    "player_feed-livestock_03.png",
+    "player_feed-livestock_04.png"
+  ],
+  "durationsMs": [
+    210,
+    190,
+    250,
+    230
+  ],
+  "footAnchor": {
+    "x": 48,
+    "y": 92
+  },
+  "sheet": "player_feed-livestock_sheet.png",
+  "gif": "player_feed-livestock_loop.gif",
+  "gifLayout": "elena-review",
+  "preview": "player_feed-livestock_preview.png",
+  "sourceMetadata": "player_feed-livestock_animation.json",
+  "loop": false,
+  "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
+}

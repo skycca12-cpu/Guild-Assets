@@ -1,0 +1,93 @@
+{
+  "characterId": "player",
+  "action": "approve-ledger",
+  "direction": "left",
+  "frameSize": {
+    "width": 96,
+    "height": 96
+  },
+  "frameCount": 4,
+  "frameOrder": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "frameDurationsMs": [
+    210,
+    190,
+    250,
+    230
+  ],
+  "cycleDurationMs": 880,
+  "poses": [
+    "read",
+    "raise-stamp",
+    "press",
+    "recover"
+  ],
+  "footAnchor": {
+    "x": 48,
+    "y": 92
+  },
+  "propAnchors": {},
+  "drawSize": 18,
+  "tileSize": 16,
+  "sampler": "nearest",
+  "loop": false,
+  "sheet": "player_approve-ledger_sheet.png",
+  "frames": [
+    {
+      "x": 0,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "player_approve-ledger_01.png"
+    },
+    {
+      "x": 96,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "player_approve-ledger_02.png"
+    },
+    {
+      "x": 192,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "player_approve-ledger_03.png"
+    },
+    {
+      "x": 288,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "player_approve-ledger_04.png"
+    }
+  ],
+  "seatAnchor": {
+    "x": 64,
+    "y": 71
+  },
+  "furniturePreview": {
+    "assetId": "exp-guild-chair-left",
+    "layerOrder": [
+      "chair",
+      "actor"
+    ],
+    "seatAnchor": {
+      "x": 64,
+      "y": 71
+    },
+    "gameIntegration": "미검증",
+    "positionPreview": {
+      "x": 45,
+      "y": 35
+    },
+    "previewSize": [
+      46,
+      61
+    ]
+  }
+}

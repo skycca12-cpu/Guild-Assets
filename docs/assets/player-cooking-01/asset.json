@@ -1,0 +1,25 @@
+{
+  "pngs": [
+    "player_cook-chop_01.png",
+    "player_cook-chop_02.png",
+    "player_cook-chop_03.png",
+    "player_cook-chop_04.png"
+  ],
+  "durationsMs": [
+    170,
+    170,
+    190,
+    230
+  ],
+  "footAnchor": {
+    "x": 48,
+    "y": 92
+  },
+  "sheet": "player_cook-chop_sheet.png",
+  "gif": "player_cook-chop_loop.gif",
+  "gifLayout": "elena-review",
+  "preview": "player_cook-chop_preview.png",
+  "sourceMetadata": "player_cook-chop_animation.json",
+  "loop": true,
+  "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
+}
