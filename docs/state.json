@@ -8139,16 +8139,25 @@
       ],
       "species": "human",
       "expression": "gentle-smile",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "player-portrait-02.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796095937939004235,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "ae86270bf30dbcbc982aea78bcf7f17daddf0c5263ff55e53c2b7dcf556b2e20",
+        "visualNotes": "후드를 살짝 기울이고 손바닥을 편 채 초대하듯 내미는 편안한 인사가 읽힙니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T03:32:17.938646+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "검게 가려진 후드와 장갑, 금테 망토를 유지해 몸짓으로 표현하는 512×512 투명 초상화."
     },
     {
       "id": "player-portrait-03",
@@ -8205,16 +8214,25 @@
       ],
       "species": "human",
       "expression": "flustered",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "player-portrait-04.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796095938466763230,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "6b68f24f4fc1c75bf32e0a5de33c2b2ca7e1da1ca63c9168cd47b6950e88e02e",
+        "visualNotes": "후드를 숙여 고개를 비키고 후드 바깥 목 뒤를 장갑 낀 손으로 잡아 당황을 표현합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T03:32:18.466436+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "검게 가려진 후드와 장갑, 금테 망토를 유지해 몸짓으로 표현하는 512×512 투명 초상화."
     },
     {
       "id": "player-portrait-05",
@@ -8271,16 +8289,25 @@
       ],
       "species": "human",
       "expression": "angry",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "player-portrait-06.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796095938913035274,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "33d4360ceff3ed7f4369f22549eed4a5cbf37debd1d062c91db04a6d70788f27",
+        "visualNotes": "어깨 비율을 기본 203px로 재작화했습니다. 얼굴을 드러내지 않은 채 올라간 주먹과 허리 앞 반대 손으로 화남을 보여 줍니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T03:32:18.912678+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "검게 가려진 후드와 장갑, 금테 망토를 유지해 몸짓으로 표현하는 512×512 투명 초상화."
     },
     {
       "id": "player-portrait-07",
@@ -8296,16 +8323,25 @@
       ],
       "species": "human",
       "expression": "broad-laugh",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "player-portrait-07.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796095939390400639,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "dd81df40fda9003fe3c92d919161ac6043e51694c2c7f1fb814bc1ac421bd086",
+        "visualNotes": "후드를 뒤로 젖히고 한 손은 몸통, 다른 손은 바깥으로 열어 크게 웃는 자세를 표현합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T03:32:19.390079+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "검게 가려진 후드와 장갑, 금테 망토를 유지해 몸짓으로 표현하는 512×512 투명 초상화."
     },
     {
       "id": "player-portrait-08",
@@ -8321,16 +8357,25 @@
       ],
       "species": "human",
       "expression": "sad",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "player-portrait-08.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796095939833993398,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "17f214fde4b8375f597122ee2f92816a9acf1ec05df43807bfbed65ad694f26b",
+        "visualNotes": "후드와 어깨를 내리고 장갑으로 반대 팔을 감싸서 슬퍼하는 자세가 구분됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T03:32:19.833558+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "검게 가려진 후드와 장갑, 금테 망토를 유지해 몸짓으로 표현하는 512×512 투명 초상화."
     },
     {
       "id": "player-portrait-09",
@@ -8346,16 +8391,25 @@
       ],
       "species": "human",
       "expression": "wink",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "player-portrait-09.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796095940293494315,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "5876f0ebea2fd8cb9b59abf73f0154fef95a4f8142dc83acbe826bb2c0c7e00d",
+        "visualNotes": "후드를 기울여 외곽 금테에 글러브 낀 두 손가락을 대는 짧은 인사로 윙크에 대응합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T03:32:20.293168+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "검게 가려진 후드와 장갑, 금테 망토를 유지해 몸짓으로 표현하는 512×512 투명 초상화. 윙크 감정 ID는 기울인 후드와 두 손가락 인사로 표현합니다."
     },
     {
       "id": "player-sit",
@@ -64168,7 +64222,7 @@
       "action": "run",
       "species": "succubus",
       "integration": "게임에서 달리기 속도·사용 여부 검증 필요",
-      "status": "revision",
+      "status": "complete",
       "files": {
         "pngs": [
           "belpina_run_01.png",
@@ -64184,7 +64238,7 @@
         "preview": "belpina_run_preview.png"
       },
       "errors": [],
-      "updated": 1796092595276270901,
+      "updated": 1796095936583176761,
       "quality": {
         "filesGenerated": true,
         "fileCheck": "passed",
@@ -64192,8 +64246,8 @@
         "motionRuleset": "motion-v1",
         "motionFindings": [],
         "signature": "56c8b58a082573a333fa42981b12f6da25173d0f36a604b7974c6621714333c9",
-        "visualNotes": "이슈 #14. 정면 정지 기준의 넓은 머리와 아이보리 뿔 간격에 맞춰 6장을 전신 재작화했습니다. 상단 25행 폭 41/40/44/41/40/45px. 5장 영역 570→780px로 복구했습니다. 접지 1·2번과 4·5번의 반대 팔, 3·6번 두 발의 공중과 접힌 날개를 원본·18px에서 검수했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
-        "visualCheckedAt": "2026-12-01T02:36:33.589224+00:00"
+        "visualNotes": "이슈 #14 최신 댓글을 재검수했습니다. 정지 원화 머리 상단 25행의 폭 43px입니다. 정면 5번은 수정 전 35px/570픽셀에서 현재 40px/780픽셀로 개선됐습니다. 현재 정면 1–6은 41/40/44/41/40/45px로 시점과 자세에 맞는 범위입니다. 18px·확대와 두 GIF 주기에서 접지 교대, 비행, 머리·뿔 및 PNG 순서를 자체·독립 검수했습니다.",
+        "visualCheckedAt": "2026-12-01T03:32:15.722420+00:00"
       },
       "verifiedFrames": 6,
       "timing": [
@@ -64206,7 +64260,7 @@
       ],
       "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다.",
       "review": {
-        "pending": true,
+        "pending": false,
         "note": "검수 기준 커밋 `806fa8d1990f42bee77a8083cbec78a1d5793bf9` (2026-12-01). R09 / motion-v1. #2의 브람 수정과는 별개의 벨피나 신규 모션이며, 열린 이슈 및 벨피나 검색에서 동일 항목을 찾지 못함.\n\n- 기준: `docs/assets/belpina-static-down/belpina-static-down.png` (96×96 정면 정지).\n- 대상: `docs/assets/belpina-run-down/belpina_run_sheet.png`의 1~6번, 특히 `docs/assets/belpina-run-down/belpina_run_01.png`, `docs/assets/belpina-run-down/belpina_run_05.png` 실제 개별 PNG도 열어 비교. 정면 얼굴 주변 및 좌우 뿔 배치가 정지 기준보다 좁아 보임. 하중을 받는 5번에서도 머리 실루엣이 축소됨.\n- 실측: 시트의 각 96×96 셀 및 정지 PNG에서 alpha>127인 최상단부터 25행의 불투명 영역 가로 바운딩 폭을 동일 방식으로 측정. 정지 43px(전체 높이 85px), 달리기 1~6번 39/38/39/37/35/39px. 5번 전체 높이 83px인데 상단 폭 35px(-18.6%), 상단 영역 픽셀 수 793→570. 머리카락을 포함한 실루엣 측정이며 실제 두개골 크기/골격 변화의 직접 측정은 아님. 정상적인 달리기 기울임·머리카락 관성은 허용하되 정면에서 양쪽 뿔/얼굴 자체가 지나치게 좁아지는 외형 차이는 수정 대상으로 판단.\n- 수정 기준: 정면 기준 원화의 얼굴·뿔 간격·머리 비율 및 체형을 보존해 필요한 프레임만 재작화. 머리카락/의상의 자연스러운 움직임과 하중에 따른 높이 변화는 유지. 좌우/후면 달리기는 기준과 비교하되 정상 원근을 오류로 보지 말고 확인된 문제만 수정. PNG 개별 프레임·시트·GIF·JSON 및 확대/18px 출력과 루프를 재검수하고 수정 전후 증거를 남길 것. 다른 정상 에셋 재작업 불필요. 이번 검수의 실제 GIF 재생·게임 렌더링은 미검증.",
         "at": "2026-12-01T03:25:27Z",
         "source": "github",
@@ -64283,7 +64337,7 @@
       "action": "run",
       "species": "succubus",
       "integration": "게임에서 달리기 속도·사용 여부 검증 필요",
-      "status": "revision",
+      "status": "complete",
       "files": {
         "pngs": [
           "belpina_run_01.png",
@@ -64299,7 +64353,7 @@
         "preview": "belpina_run_preview.png"
       },
       "errors": [],
-      "updated": 1796092596003281933,
+      "updated": 1796095937518646943,
       "quality": {
         "filesGenerated": true,
         "fileCheck": "passed",
@@ -64307,8 +64361,8 @@
         "motionRuleset": "motion-v1",
         "motionFindings": [],
         "signature": "0b12a070ba050d032fca8f697db9cb4bec0c409fd4345e3e605507759e1a8ea8",
-        "visualNotes": "이슈 #14. 후향에서도 뿔의 간격이 줄어든 점을 확인해 6장을 별도로 다시 그렸습니다. 머리 상단 폭이 33~37px에서 40~42px로 커졌습니다. 좌우 지지와 반대 팔, 후면 금색 밑단과 접힌 날개, 앞 장식이 보이지 않는 후면을 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
-        "visualCheckedAt": "2026-12-01T02:36:33.793622+00:00"
+        "visualNotes": "이슈 #14 최신 댓글을 재검수했습니다. 정지 원화 머리 상단 25행 폭 44px, 검수본 후면 40–42px, 수정 전 33–37px입니다. 밝은 뿔과 머리 외곽의 분리, 좌우 지지와 비행, 18px 및 실제 GIF 두 주기의 PNG 순서와 시간을 자체·독립 검수했습니다.",
+        "visualCheckedAt": "2026-12-01T03:32:16.738651+00:00"
       },
       "verifiedFrames": 6,
       "timing": [
@@ -64321,7 +64375,7 @@
       ],
       "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다.",
       "review": {
-        "pending": true,
+        "pending": false,
         "note": "검수 기준 커밋 `806fa8d1990f42bee77a8083cbec78a1d5793bf9` (2026-12-01). R09 / motion-v1. #2의 브람 수정과는 별개의 벨피나 신규 모션이며, 열린 이슈 및 벨피나 검색에서 동일 항목을 찾지 못함.\n\n- 기준: `docs/assets/belpina-static-down/belpina-static-down.png` (96×96 정면 정지).\n- 대상: `docs/assets/belpina-run-down/belpina_run_sheet.png`의 1~6번, 특히 `docs/assets/belpina-run-down/belpina_run_01.png`, `docs/assets/belpina-run-down/belpina_run_05.png` 실제 개별 PNG도 열어 비교. 정면 얼굴 주변 및 좌우 뿔 배치가 정지 기준보다 좁아 보임. 하중을 받는 5번에서도 머리 실루엣이 축소됨.\n- 실측: 시트의 각 96×96 셀 및 정지 PNG에서 alpha>127인 최상단부터 25행의 불투명 영역 가로 바운딩 폭을 동일 방식으로 측정. 정지 43px(전체 높이 85px), 달리기 1~6번 39/38/39/37/35/39px. 5번 전체 높이 83px인데 상단 폭 35px(-18.6%), 상단 영역 픽셀 수 793→570. 머리카락을 포함한 실루엣 측정이며 실제 두개골 크기/골격 변화의 직접 측정은 아님. 정상적인 달리기 기울임·머리카락 관성은 허용하되 정면에서 양쪽 뿔/얼굴 자체가 지나치게 좁아지는 외형 차이는 수정 대상으로 판단.\n- 수정 기준: 정면 기준 원화의 얼굴·뿔 간격·머리 비율 및 체형을 보존해 필요한 프레임만 재작화. 머리카락/의상의 자연스러운 움직임과 하중에 따른 높이 변화는 유지. 좌우/후면 달리기는 기준과 비교하되 정상 원근을 오류로 보지 말고 확인된 문제만 수정. PNG 개별 프레임·시트·GIF·JSON 및 확대/18px 출력과 루프를 재검수하고 수정 전후 증거를 남길 것. 다른 정상 에셋 재작업 불필요. 이번 검수의 실제 GIF 재생·게임 렌더링은 미검증.",
         "at": "2026-12-01T03:25:27Z",
         "source": "github",
@@ -68211,26 +68265,26 @@
       "revision": 0
     },
     "공통 생활 애니메이션": {
-      "done": 214,
+      "done": 216,
       "total": 216,
-      "framesDone": 1032,
+      "framesDone": 1044,
       "framesTotal": 1044,
       "unscoped": 0,
       "generated": 216,
       "filePassed": 216,
       "visualPassed": 216,
       "failed": 0,
-      "revision": 2
+      "revision": 0
     },
     "초상화": {
-      "done": 133,
+      "done": 139,
       "total": 727,
-      "framesDone": 133,
+      "framesDone": 139,
       "framesTotal": 727,
       "unscoped": 0,
-      "generated": 133,
-      "filePassed": 133,
-      "visualPassed": 133,
+      "generated": 139,
+      "filePassed": 139,
+      "visualPassed": 139,
       "failed": 0,
       "revision": 0
     },
@@ -68404,30 +68458,21 @@
     }
   },
   "totals": {
-    "done": 755,
+    "done": 763,
     "total": 2339,
-    "framesDone": 1767,
+    "framesDone": 1785,
     "framesTotal": 6433,
     "unscoped": 0,
-    "generated": 757,
-    "filePassed": 757,
-    "visualPassed": 757,
+    "generated": 763,
+    "filePassed": 763,
+    "visualPassed": 763,
     "failed": 0,
-    "revision": 2
+    "revision": 0
   },
   "briefing": {
     "active": [],
-    "revisions": [
-      "belpina-run-down",
-      "belpina-run-up"
-    ],
+    "revisions": [],
     "remaining": [
-      "player-portrait-02",
-      "player-portrait-04",
-      "player-portrait-06",
-      "player-portrait-07",
-      "player-portrait-08",
-      "player-portrait-09",
       "secretary-01-portrait-01",
       "secretary-01-portrait-02",
       "secretary-01-portrait-03",
@@ -70006,14 +70051,19 @@
       "monster-17-portrait-moved"
     ],
     "next": [
-      "belpina-run-down",
-      "belpina-run-up",
-      "player-portrait-02",
-      "player-portrait-04",
-      "player-portrait-06",
-      "player-portrait-07"
+      "player-portrait-dissatisfied",
+      "player-portrait-tired",
+      "player-portrait-moved",
+      "secretary-01-portrait-01",
+      "secretary-01-portrait-02",
+      "secretary-01-portrait-03"
     ],
     "history": [
+      {
+        "at": "2026-12-01T03:32:58.123472+00:00",
+        "title": "벨피나 달리기 이슈 재검수와 주인공 몸짓 초상화",
+        "detail": "이번 실행 신규 49개·129프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 763/2339개·1785/6433프레임. 이슈 #14 최신 댓글로 재검수 큐에 들어온 기존 2개·12프레임을 정지 원화·기존 PNG·확대·18px·GIF 두 주기에서 대조해 현재 이슈 버전에 연결했습니다. 기존 2개 그림은 유지했습니다. 주인공 감정 초상화 6종을 추가했습니다. 화남 초안의 과한 어깨를 재작화했으며 초기 파일은 미게시입니다. 얼굴 없는 설계를 유지하기 위해 윙크를 후드에 손가락을 대는 장난스런 인사로 표현했습니다. 신규 bram-portrait-06 1프레임, bram-portrait-07 1프레임, bram-portrait-09 1프레임, belpina-portrait-06 1프레임, belpina-portrait-07 1프레임, belpina-portrait-08 1프레임, kyle-portrait-03 1프레임, kyle-portrait-07 1프레임, kyle-portrait-08 1프레임, kyle-portrait-09 1프레임, player-portrait-02 1프레임, player-portrait-04 1프레임, player-portrait-06 1프레임, player-portrait-07 1프레임, player-portrait-08 1프레임, player-portrait-09 1프레임, player-cooking-01 4프레임, player-cooking-02 4프레임, player-cooking-03 4프레임, player-cooking-04 4프레임, player-cooking-05 4프레임, player-cooking-06 4프레임, player-work-01 4프레임, player-work-02 4프레임, player-work-03 4프레임, player-work-04 4프레임, player-work-05 4프레임, player-work-06 4프레임, player-work-07 4프레임, player-work-08 4프레임, player-work-09 4프레임, player-work-10 4프레임, player-work-11 4프레임, player-work-12 4프레임, player-work-13 4프레임, belpina-portrait-shy 1프레임, belpina-portrait-tired 1프레임, belpina-portrait-bewildered 1프레임, player-run-down 6프레임, player-run-left 6프레임, player-run-up 6프레임, player-run-right 6프레임, exp-kitchen-wooden-serving-tray 1프레임, exp-kitchen-dough-rolling-pin 1프레임, exp-kitchen-broth-steam-loop 4프레임, exp-kitchen-hearth-tongs 1프레임, exp-kitchen-earthen-bowl 1프레임, bram-dialogue-background 1프레임, kyle-dialogue-background 1프레임."
+      },
       {
         "at": "2026-12-01T03:28:56.660177+00:00",
         "title": "브람과 카일의 감정 초상화 및 대화 배경 게시",
@@ -70833,17 +70883,14 @@
           },
           "run": {
             "missing": [],
-            "pending": [
-              "down",
-              "up"
-            ]
+            "pending": []
           },
           "wave": {
             "missing": [],
             "pending": []
           }
         },
-        "actionsPending": 2
+        "actionsPending": 0
       },
       "kyle": {
         "directions": {
@@ -72241,6 +72288,46 @@
     },
     "statusHistory": [
       {
+        "at": "2026-12-01T03:34:06.481796+00:00",
+        "title": "기쁨 · 대기 → 완료",
+        "detail": "후드를 살짝 기울이고 손바닥을 편 채 초대하듯 내미는 편안한 인사가 읽힙니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T03:34:06.481796+00:00",
+        "title": "당황 · 대기 → 완료",
+        "detail": "후드를 숙여 고개를 비키고 후드 바깥 목 뒤를 장갑 낀 손으로 잡아 당황을 표현합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T03:34:06.481796+00:00",
+        "title": "분노 · 대기 → 완료",
+        "detail": "어깨 비율을 기본 203px로 재작화했습니다. 얼굴을 드러내지 않은 채 올라간 주먹과 허리 앞 반대 손으로 화남을 보여 줍니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T03:34:06.481796+00:00",
+        "title": "웃음 · 대기 → 완료",
+        "detail": "후드를 뒤로 젖히고 한 손은 몸통, 다른 손은 바깥으로 열어 크게 웃는 자세를 표현합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T03:34:06.481796+00:00",
+        "title": "슬픔 · 대기 → 완료",
+        "detail": "후드와 어깨를 내리고 장갑으로 반대 팔을 감싸서 슬퍼하는 자세가 구분됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T03:34:06.481796+00:00",
+        "title": "윙크 · 대기 → 완료",
+        "detail": "후드를 기울여 외곽 금테에 글러브 낀 두 손가락을 대는 짧은 인사로 윙크에 대응합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T03:34:06.481796+00:00",
+        "title": "벨피나 정면 달리기 · 수정 필요 → 완료",
+        "detail": "검수 기준 커밋 `806fa8d1990f42bee77a8083cbec78a1d5793bf9` (2026-12-01). R09 / motion-v1. #2의 브람 수정과는 별개의 벨피나 신규 모션이며, 열린 이슈 및 벨피나 검색에서 동일 항목을 찾지 못함.\n\n- 기준: `docs/assets/belpina-static-down/belpina-static-down.png` (96×96 정면 정지).\n- 대상: `docs/assets/belpina-run-down/belpina_run_sheet.png`의 1~6번, 특히 `docs/assets/belpina-run-down/belpina_run_01.png`, `docs/assets/belpina-run-down/belpina_run_05.png` 실제 개별 PNG도 열어 비교. 정면 얼굴 주변 및 좌우 뿔 배치가 정지 기준보다 좁아 보임. 하중을 받는 5번에서도 머리 실루엣이 축소됨.\n- 실측: 시트의 각 96×96 셀 및 정지 PNG에서 alpha>127인 최상단부터 25행의 불투명 영역 가로 바운딩 폭을 동일 방식으로 측정. 정지 43px(전체 높이 85px), 달리기 1~6번 39/38/39/37/35/39px. 5번 전체 높이 83px인데 상단 폭 35px(-18.6%), 상단 영역 픽셀 수 793→570. 머리카락을 포함한 실루엣 측정이며 실제 두개골 크기/골격 변화의 직접 측정은 아님. 정상적인 달리기 기울임·머리카락 관성은 허용하되 정면에서 양쪽 뿔/얼굴 자체가 지나치게 좁아지는 외형 차이는 수정 대상으로 판단.\n- 수정 기준: 정면 기준 원화의 얼굴·뿔 간격·머리 비율 및 체형을 보존해 필요한 프레임만 재작화. 머리카락/의상의 자연스러운 움직임과 하중에 따른 높이 변화는 유지. 좌우/후면 달리기는 기준과 비교하되 정상 원근을 오류로 보지 말고 확인된 문제만 수정. PNG 개별 프레임·시트·GIF·JSON 및 확대/18px 출력과 루프를 재검수하고 수정 전후 증거를 남길 것. 다른 정상 에셋 재작업 불필요. 이번 검수의 실제 GIF 재생·게임 렌더링은 미검증."
+      },
+      {
+        "at": "2026-12-01T03:34:06.481796+00:00",
+        "title": "벨피나 후면 달리기 · 수정 필요 → 완료",
+        "detail": "검수 기준 커밋 `806fa8d1990f42bee77a8083cbec78a1d5793bf9` (2026-12-01). R09 / motion-v1. #2의 브람 수정과는 별개의 벨피나 신규 모션이며, 열린 이슈 및 벨피나 검색에서 동일 항목을 찾지 못함.\n\n- 기준: `docs/assets/belpina-static-down/belpina-static-down.png` (96×96 정면 정지).\n- 대상: `docs/assets/belpina-run-down/belpina_run_sheet.png`의 1~6번, 특히 `docs/assets/belpina-run-down/belpina_run_01.png`, `docs/assets/belpina-run-down/belpina_run_05.png` 실제 개별 PNG도 열어 비교. 정면 얼굴 주변 및 좌우 뿔 배치가 정지 기준보다 좁아 보임. 하중을 받는 5번에서도 머리 실루엣이 축소됨.\n- 실측: 시트의 각 96×96 셀 및 정지 PNG에서 alpha>127인 최상단부터 25행의 불투명 영역 가로 바운딩 폭을 동일 방식으로 측정. 정지 43px(전체 높이 85px), 달리기 1~6번 39/38/39/37/35/39px. 5번 전체 높이 83px인데 상단 폭 35px(-18.6%), 상단 영역 픽셀 수 793→570. 머리카락을 포함한 실루엣 측정이며 실제 두개골 크기/골격 변화의 직접 측정은 아님. 정상적인 달리기 기울임·머리카락 관성은 허용하되 정면에서 양쪽 뿔/얼굴 자체가 지나치게 좁아지는 외형 차이는 수정 대상으로 판단.\n- 수정 기준: 정면 기준 원화의 얼굴·뿔 간격·머리 비율 및 체형을 보존해 필요한 프레임만 재작화. 머리카락/의상의 자연스러운 움직임과 하중에 따른 높이 변화는 유지. 좌우/후면 달리기는 기준과 비교하되 정상 원근을 오류로 보지 말고 확인된 문제만 수정. PNG 개별 프레임·시트·GIF·JSON 및 확대/18px 출력과 루프를 재검수하고 수정 전후 증거를 남길 것. 다른 정상 에셋 재작업 불필요. 이번 검수의 실제 GIF 재생·게임 렌더링은 미검증."
+      },
+      {
         "at": "2026-12-01T03:30:06.751003+00:00",
         "title": "분노 · 대기 → 완료",
         "detail": "뭉친 눈썹과 다문 이를 보이는 얼굴, 주먹이 분노를 드러냅니다. 몸이 옆으로 돌아갈 때도 양팔의 근육과 길이가 유지됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
@@ -72349,55 +72436,15 @@
         "at": "2026-12-01T03:26:57.482038+00:00",
         "title": "물고기 낚아올리기 · 대기 → 완료",
         "detail": "두 손을 뻗고 뒤쪽 발에 체중을 실어 팔을 들어 올리는 당김이 읽힙니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T03:26:57.482038+00:00",
-        "title": "가축 먹이주기 · 대기 → 완료",
-        "detail": "몸 가까이 받치는 아래 손, 앞으로 길게 뻗어 펴는 손과 내려가는 손목이 먹이 주는 방향을 보여 줍니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T03:26:57.482038+00:00",
-        "title": "가축 쓰다듬기 · 대기 → 완료",
-        "detail": "펴진 손이 낮게 훑고 어깨가 짧게 따라갑니다. 먹이를 뿌리는 손목 움직임과 구분됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T03:26:57.482038+00:00",
-        "title": "착유 · 대기 → 완료",
-        "detail": "무릎을 굽힌 자세에서 양손의 높이와 손목을 번갈아 바꾸고 부츠의 지지가 유지됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T03:26:57.482038+00:00",
-        "title": "생산물 수확 · 대기 → 완료",
-        "detail": "바닥 가까이 두 손을 모으고 몸통으로 가져오며 일어서는 자세가 순서대로 읽힙니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T03:26:57.482038+00:00",
-        "title": "비밀 책장 열기 · 대기 → 완료",
-        "detail": "한 손이 머리 높이까지 올라간 뒤 팔꿈치가 접히고 어깨가 돌아와 책장 당기기가 표현됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T03:26:57.482038+00:00",
-        "title": "집무실 장부 결재 · 대기 → 완료",
-        "detail": "두 발과 골반을 고정하고 낮은 손으로 받치면서 다른 손을 수직으로 들어 내려누릅니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T03:26:57.482038+00:00",
-        "title": "벨피나 정면 달리기 · 완료 → 수정 필요",
-        "detail": "검수 기준 커밋 `806fa8d1990f42bee77a8083cbec78a1d5793bf9` (2026-12-01). R09 / motion-v1. #2의 브람 수정과는 별개의 벨피나 신규 모션이며, 열린 이슈 및 벨피나 검색에서 동일 항목을 찾지 못함.\n\n- 기준: `docs/assets/belpina-static-down/belpina-static-down.png` (96×96 정면 정지).\n- 대상: `docs/assets/belpina-run-down/belpina_run_sheet.png`의 1~6번, 특히 `docs/assets/belpina-run-down/belpina_run_01.png`, `docs/assets/belpina-run-down/belpina_run_05.png` 실제 개별 PNG도 열어 비교. 정면 얼굴 주변 및 좌우 뿔 배치가 정지 기준보다 좁아 보임. 하중을 받는 5번에서도 머리 실루엣이 축소됨.\n- 실측: 시트의 각 96×96 셀 및 정지 PNG에서 alpha>127인 최상단부터 25행의 불투명 영역 가로 바운딩 폭을 동일 방식으로 측정. 정지 43px(전체 높이 85px), 달리기 1~6번 39/38/39/37/35/39px. 5번 전체 높이 83px인데 상단 폭 35px(-18.6%), 상단 영역 픽셀 수 793→570. 머리카락을 포함한 실루엣 측정이며 실제 두개골 크기/골격 변화의 직접 측정은 아님. 정상적인 달리기 기울임·머리카락 관성은 허용하되 정면에서 양쪽 뿔/얼굴 자체가 지나치게 좁아지는 외형 차이는 수정 대상으로 판단.\n- 수정 기준: 정면 기준 원화의 얼굴·뿔 간격·머리 비율 및 체형을 보존해 필요한 프레임만 재작화. 머리카락/의상의 자연스러운 움직임과 하중에 따른 높이 변화는 유지. 좌우/후면 달리기는 기준과 비교하되 정상 원근을 오류로 보지 말고 확인된 문제만 수정. PNG 개별 프레임·시트·GIF·JSON 및 확대/18px 출력과 루프를 재검수하고 수정 전후 증거를 남길 것. 다른 정상 에셋 재작업 불필요. 이번 검수의 실제 GIF 재생·게임 렌더링은 미검증."
-      },
-      {
-        "at": "2026-12-01T03:26:57.482038+00:00",
-        "title": "벨피나 후면 달리기 · 완료 → 수정 필요",
-        "detail": "검수 기준 커밋 `806fa8d1990f42bee77a8083cbec78a1d5793bf9` (2026-12-01). R09 / motion-v1. #2의 브람 수정과는 별개의 벨피나 신규 모션이며, 열린 이슈 및 벨피나 검색에서 동일 항목을 찾지 못함.\n\n- 기준: `docs/assets/belpina-static-down/belpina-static-down.png` (96×96 정면 정지).\n- 대상: `docs/assets/belpina-run-down/belpina_run_sheet.png`의 1~6번, 특히 `docs/assets/belpina-run-down/belpina_run_01.png`, `docs/assets/belpina-run-down/belpina_run_05.png` 실제 개별 PNG도 열어 비교. 정면 얼굴 주변 및 좌우 뿔 배치가 정지 기준보다 좁아 보임. 하중을 받는 5번에서도 머리 실루엣이 축소됨.\n- 실측: 시트의 각 96×96 셀 및 정지 PNG에서 alpha>127인 최상단부터 25행의 불투명 영역 가로 바운딩 폭을 동일 방식으로 측정. 정지 43px(전체 높이 85px), 달리기 1~6번 39/38/39/37/35/39px. 5번 전체 높이 83px인데 상단 폭 35px(-18.6%), 상단 영역 픽셀 수 793→570. 머리카락을 포함한 실루엣 측정이며 실제 두개골 크기/골격 변화의 직접 측정은 아님. 정상적인 달리기 기울임·머리카락 관성은 허용하되 정면에서 양쪽 뿔/얼굴 자체가 지나치게 좁아지는 외형 차이는 수정 대상으로 판단.\n- 수정 기준: 정면 기준 원화의 얼굴·뿔 간격·머리 비율 및 체형을 보존해 필요한 프레임만 재작화. 머리카락/의상의 자연스러운 움직임과 하중에 따른 높이 변화는 유지. 좌우/후면 달리기는 기준과 비교하되 정상 원근을 오류로 보지 말고 확인된 문제만 수정. PNG 개별 프레임·시트·GIF·JSON 및 확대/18px 출력과 루프를 재검수하고 수정 전후 증거를 남길 것. 다른 정상 에셋 재작업 불필요. 이번 검수의 실제 GIF 재생·게임 렌더링은 미검증."
       }
     ],
     "schedulerRun": {
-      "at": "2026-12-01T03:29:26.068334+00:00",
+      "at": "2026-12-01T03:33:25.820242+00:00",
       "status": "produced",
-      "detail": "이번 실행 신규 43개·123프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 755/2339개·1767/6433프레임. 브람 분노·웃음·윙크와 카일 놀람·웃음·슬픔·윙크를 512px와 176×192px에서 검수했습니다. 작업대와 기록실 배경을 신규 캐릭터 레이어로 등록했습니다. 벨피나 대화 카드 미리보기는 정사각 원본 비율을 유지하도록 고쳤으며 원본 에셋에는 변화가 없습니다. 주인공 후드 초상화의 별도 검수를 이어갑니다. 신규 bram-portrait-06 1프레임, bram-portrait-07 1프레임, bram-portrait-09 1프레임, belpina-portrait-06 1프레임, belpina-portrait-07 1프레임, belpina-portrait-08 1프레임, kyle-portrait-03 1프레임, kyle-portrait-07 1프레임, kyle-portrait-08 1프레임, kyle-portrait-09 1프레임, player-cooking-01 4프레임, player-cooking-02 4프레임, player-cooking-03 4프레임, player-cooking-04 4프레임, player-cooking-05 4프레임, player-cooking-06 4프레임, player-work-01 4프레임, player-work-02 4프레임, player-work-03 4프레임, player-work-04 4프레임, player-work-05 4프레임, player-work-06 4프레임, player-work-07 4프레임, player-work-08 4프레임, player-work-09 4프레임, player-work-10 4프레임, player-work-11 4프레임, player-work-12 4프레임, player-work-13 4프레임, belpina-portrait-shy 1프레임, belpina-portrait-tired 1프레임, belpina-portrait-bewildered 1프레임, player-run-down 6프레임, player-run-left 6프레임, player-run-up 6프레임, player-run-right 6프레임, exp-kitchen-wooden-serving-tray 1프레임, exp-kitchen-dough-rolling-pin 1프레임, exp-kitchen-broth-steam-loop 4프레임, exp-kitchen-hearth-tongs 1프레임, exp-kitchen-earthen-bowl 1프레임, bram-dialogue-background 1프레임, kyle-dialogue-background 1프레임.",
-      "verifiedAssets": 755,
-      "verifiedFrames": 1767
+      "detail": "이번 실행 신규 49개·129프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 763/2339개·1785/6433프레임. 이슈 #14 최신 댓글로 재검수 큐에 들어온 기존 2개·12프레임을 정지 원화·기존 PNG·확대·18px·GIF 두 주기에서 대조해 현재 이슈 버전에 연결했습니다. 기존 2개 그림은 유지했습니다. 주인공 감정 초상화 6종을 추가했습니다. 화남 초안의 과한 어깨를 재작화했으며 초기 파일은 미게시입니다. 얼굴 없는 설계를 유지하기 위해 윙크를 후드에 손가락을 대는 장난스런 인사로 표현했습니다. 신규 bram-portrait-06 1프레임, bram-portrait-07 1프레임, bram-portrait-09 1프레임, belpina-portrait-06 1프레임, belpina-portrait-07 1프레임, belpina-portrait-08 1프레임, kyle-portrait-03 1프레임, kyle-portrait-07 1프레임, kyle-portrait-08 1프레임, kyle-portrait-09 1프레임, player-portrait-02 1프레임, player-portrait-04 1프레임, player-portrait-06 1프레임, player-portrait-07 1프레임, player-portrait-08 1프레임, player-portrait-09 1프레임, player-cooking-01 4프레임, player-cooking-02 4프레임, player-cooking-03 4프레임, player-cooking-04 4프레임, player-cooking-05 4프레임, player-cooking-06 4프레임, player-work-01 4프레임, player-work-02 4프레임, player-work-03 4프레임, player-work-04 4프레임, player-work-05 4프레임, player-work-06 4프레임, player-work-07 4프레임, player-work-08 4프레임, player-work-09 4프레임, player-work-10 4프레임, player-work-11 4프레임, player-work-12 4프레임, player-work-13 4프레임, belpina-portrait-shy 1프레임, belpina-portrait-tired 1프레임, belpina-portrait-bewildered 1프레임, player-run-down 6프레임, player-run-left 6프레임, player-run-up 6프레임, player-run-right 6프레임, exp-kitchen-wooden-serving-tray 1프레임, exp-kitchen-dough-rolling-pin 1프레임, exp-kitchen-broth-steam-loop 4프레임, exp-kitchen-hearth-tongs 1프레임, exp-kitchen-earthen-bowl 1프레임, bram-dialogue-background 1프레임, kyle-dialogue-background 1프레임.",
+      "verifiedAssets": 763,
+      "verifiedFrames": 1785
     }
   },
-  "generatedAt": "2026-12-01T03:30:06.751003+00:00"
+  "generatedAt": "2026-12-01T03:34:06.481796+00:00"
 }

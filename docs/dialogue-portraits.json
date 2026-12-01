@@ -550,7 +550,8 @@
         },
         "gentle-smile": {
           "assetId": "player-portrait-02",
-          "available": false
+          "available": true,
+          "image": "assets/player-portrait-02/player-portrait-02.png"
         },
         "surprise": {
           "assetId": "player-portrait-03",
@@ -559,7 +560,8 @@
         },
         "flustered": {
           "assetId": "player-portrait-04",
-          "available": false
+          "available": true,
+          "image": "assets/player-portrait-04/player-portrait-04.png"
         },
         "thoughtful": {
           "assetId": "player-portrait-05",
@@ -568,19 +570,23 @@
         },
         "angry": {
           "assetId": "player-portrait-06",
-          "available": false
+          "available": true,
+          "image": "assets/player-portrait-06/player-portrait-06.png"
         },
         "broad-laugh": {
           "assetId": "player-portrait-07",
-          "available": false
+          "available": true,
+          "image": "assets/player-portrait-07/player-portrait-07.png"
         },
         "sad": {
           "assetId": "player-portrait-08",
-          "available": false
+          "available": true,
+          "image": "assets/player-portrait-08/player-portrait-08.png"
         },
         "wink": {
           "assetId": "player-portrait-09",
-          "available": false
+          "available": true,
+          "image": "assets/player-portrait-09/player-portrait-09.png"
         },
         "dissatisfied": {
           "assetId": "player-portrait-dissatisfied",
