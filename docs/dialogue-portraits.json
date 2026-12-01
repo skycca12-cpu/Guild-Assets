@@ -590,32 +590,51 @@
         },
         "dissatisfied": {
           "assetId": "player-portrait-dissatisfied",
-          "available": false
+          "available": true,
+          "image": "assets/player-portrait-dissatisfied/player-portrait-dissatisfied.png"
         },
         "shy": {
           "assetId": "player-portrait-shy",
-          "available": false
+          "available": true,
+          "image": "assets/player-portrait-shy/player-portrait-shy.png"
         },
         "serious": {
           "assetId": "player-portrait-serious",
-          "available": false
+          "available": true,
+          "image": "assets/player-portrait-serious/player-portrait-serious.png"
         },
         "tired": {
           "assetId": "player-portrait-tired",
-          "available": false
+          "available": true,
+          "image": "assets/player-portrait-tired/player-portrait-tired.png"
         },
         "bewildered": {
           "assetId": "player-portrait-bewildered",
-          "available": false
+          "available": true,
+          "image": "assets/player-portrait-bewildered/player-portrait-bewildered.png"
         },
         "confident": {
           "assetId": "player-portrait-confident",
-          "available": false
+          "available": true,
+          "image": "assets/player-portrait-confident/player-portrait-confident.png"
         },
         "moved": {
           "assetId": "player-portrait-moved",
-          "available": false
+          "available": true,
+          "image": "assets/player-portrait-moved/player-portrait-moved.png"
         }
+      },
+      "background": {
+        "assetId": "player-dialogue-background",
+        "image": "assets/player-dialogue-background/player-dialogue-background.png",
+        "size": [
+          512,
+          512
+        ],
+        "drawOrder": [
+          "background",
+          "portrait"
+        ]
       }
     },
     "secretary-01": {

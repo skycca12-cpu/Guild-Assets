@@ -32661,5 +32661,90 @@
     ],
     "interaction": false,
     "character": "kyle"
+  },
+  {
+    "id": "player-dialogue-background",
+    "category": "초상화",
+    "title": "주인공 · 야간 집무실 배경",
+    "frames": 1,
+    "kind": "portrait-background",
+    "size": [
+      512,
+      512
+    ],
+    "interaction": false,
+    "character": "player"
+  },
+  {
+    "id": "cook-static-down",
+    "title": "요리사 정면 정지",
+    "category": "주요 등장인물",
+    "size": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "kind": "sprite",
+    "action": "static",
+    "direction": "down",
+    "character": "cook",
+    "species": "human",
+    "interaction": false,
+    "designAssumption": "기존 cook 역할의 인간 조리 담당. 기존 정식 직원과 중복되지 않도록 별명과 신규 인물 ID는 두지 않습니다. 오트색 머리싸개와 짧은 검은 곱슬머리, 짙은 피부, 벽돌색 앞치마, 크림색 작업복, 짙은 바지와 갈색 부츠의 단단한 체형을 정지·업무 동작에 공유합니다.",
+    "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증"
+  },
+  {
+    "id": "cook-static-left",
+    "title": "요리사 좌측 정지",
+    "category": "주요 등장인물",
+    "size": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "kind": "sprite",
+    "action": "static",
+    "direction": "left",
+    "character": "cook",
+    "species": "human",
+    "interaction": false,
+    "designAssumption": "기존 cook 역할의 인간 조리 담당. 기존 정식 직원과 중복되지 않도록 별명과 신규 인물 ID는 두지 않습니다. 오트색 머리싸개와 짧은 검은 곱슬머리, 짙은 피부, 벽돌색 앞치마, 크림색 작업복, 짙은 바지와 갈색 부츠의 단단한 체형을 정지·업무 동작에 공유합니다.",
+    "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증"
+  },
+  {
+    "id": "cook-static-up",
+    "title": "요리사 후면 정지",
+    "category": "주요 등장인물",
+    "size": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "kind": "sprite",
+    "action": "static",
+    "direction": "up",
+    "character": "cook",
+    "species": "human",
+    "interaction": false,
+    "designAssumption": "기존 cook 역할의 인간 조리 담당. 기존 정식 직원과 중복되지 않도록 별명과 신규 인물 ID는 두지 않습니다. 오트색 머리싸개와 짧은 검은 곱슬머리, 짙은 피부, 벽돌색 앞치마, 크림색 작업복, 짙은 바지와 갈색 부츠의 단단한 체형을 정지·업무 동작에 공유합니다.",
+    "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증"
+  },
+  {
+    "id": "cook-static-right",
+    "title": "요리사 우측 정지",
+    "category": "주요 등장인물",
+    "size": [
+      96,
+      96
+    ],
+    "frames": 1,
+    "kind": "sprite",
+    "action": "static",
+    "direction": "right",
+    "character": "cook",
+    "species": "human",
+    "interaction": false,
+    "designAssumption": "기존 cook 역할의 인간 조리 담당. 기존 정식 직원과 중복되지 않도록 별명과 신규 인물 ID는 두지 않습니다. 오트색 머리싸개와 짧은 검은 곱슬머리, 짙은 피부, 벽돌색 앞치마, 크림색 작업복, 짙은 바지와 갈색 부츠의 단단한 체형을 정지·업무 동작에 공유합니다.",
+    "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증"
   }
 ]
