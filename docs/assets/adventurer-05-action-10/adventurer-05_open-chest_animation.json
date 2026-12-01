@@ -1,0 +1,76 @@
+{
+  "characterId": "adventurer-05",
+  "action": "open-chest",
+  "direction": "left",
+  "frameSize": {
+    "width": 96,
+    "height": 96
+  },
+  "frameCount": 4,
+  "frameOrder": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "frameDurationsMs": [
+    240,
+    190,
+    220,
+    350
+  ],
+  "cycleDurationMs": 1000,
+  "poses": [
+    "attend",
+    "lower",
+    "take-edge",
+    "lift"
+  ],
+  "footAnchor": {
+    "x": 48,
+    "y": 92
+  },
+  "propAnchors": {},
+  "drawSize": 18,
+  "tileSize": 16,
+  "sampler": "nearest",
+  "loop": false,
+  "sheet": "adventurer-05_open-chest_sheet.png",
+  "frames": [
+    {
+      "x": 0,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "adventurer-05_open-chest_01.png"
+    },
+    {
+      "x": 96,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "adventurer-05_open-chest_02.png"
+    },
+    {
+      "x": 192,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "adventurer-05_open-chest_03.png"
+    },
+    {
+      "x": 288,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "adventurer-05_open-chest_04.png"
+    }
+  ],
+  "supportSequence": [
+    "floor",
+    "floor",
+    "floor",
+    "floor"
+  ],
+  "gameIntegration": "실제 게임 트리거와 전환은 게임에서 검증합니다."
+}

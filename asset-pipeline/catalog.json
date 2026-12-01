@@ -7843,7 +7843,9 @@
       96
     ],
     "species": "human",
-    "role": "trail-guide"
+    "role": "trail-guide",
+    "action": "archive-read",
+    "direction": "left"
   },
   {
     "id": "adventurer-05-action-03",
@@ -7858,7 +7860,9 @@
       96
     ],
     "species": "human",
-    "role": "trail-guide"
+    "role": "trail-guide",
+    "action": "gear-wipe",
+    "direction": "left"
   },
   {
     "id": "adventurer-05-action-04",
@@ -7873,7 +7877,9 @@
       96
     ],
     "species": "human",
-    "role": "trail-guide"
+    "role": "trail-guide",
+    "action": "armor-check",
+    "direction": "left"
   },
   {
     "id": "adventurer-05-action-05",
@@ -7971,7 +7977,9 @@
       96
     ],
     "species": "human",
-    "role": "trail-guide"
+    "role": "trail-guide",
+    "action": "open-chest",
+    "direction": "left"
   },
   {
     "id": "adventurer-05-common-507",
