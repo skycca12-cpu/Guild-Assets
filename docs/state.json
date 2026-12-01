@@ -9935,16 +9935,27 @@
       ],
       "character": "secretary-04",
       "expression": "neutral",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "designAssumption": "비서 후보 4는 다른 인물과 병합하지 않는 무명 성인 인간 남성으로, 편지 및 청원 기록을 다루는 역할을 가정했습니다. 실제 게임 ID는 미검증입니다.",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "secretary-04-portrait-01.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796108773681209906,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "af8f24b87b7efc8375583fe91679c6e42f4e7032962d333f6cfff6ecb4e10d5d",
+        "visualNotes": "회색빛 금발과 짧은 콧수염, 청색 조끼와 황토색 소매를 입은 무명 후보로 설정했습니다. 손과 허리 장식이 온전히 들어오며 옷이 카드 아래까지 이어집니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다.",
+        "visualCheckedAt": "2026-12-01T07:06:13.680951+00:00"
+      },
+      "verifiedFrames": 1,
+      "portraitCrop": "waist-to-bottom-edge",
+      "notes": "512×512 투명 상반신 초상화. 의상이 카드 하단에 자연스럽게 이어집니다."
     },
     {
       "id": "secretary-04-portrait-02",
@@ -16295,16 +16306,45 @@
       ],
       "species": "elf",
       "role": "route-scout",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "action": "eat",
+      "direction": "left",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "adventurer-02_eat_01.png",
+          "adventurer-02_eat_02.png",
+          "adventurer-02_eat_03.png",
+          "adventurer-02_eat_04.png",
+          "adventurer-02_eat_05.png",
+          "adventurer-02_eat_06.png"
+        ],
+        "metadata": "adventurer-02_eat_animation.json",
+        "sheet": "adventurer-02_eat_sheet.png",
+        "gif": "adventurer-02_eat_loop.gif",
+        "preview": "adventurer-02_eat_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796108774366370007,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "9efe859cd9dd20f9fc75eb3c91b67d3d7427f06210724bc70c411066b2262faa",
+        "visualNotes": "앉은 골반과 두 부츠를 유지하고 손으로 집어 입에 가져간 뒤 턱이 씹는 자세를 거쳐 손을 낮춥니다. 소품을 빼도 식사가 읽힙니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T07:06:14.365782+00:00"
+      },
+      "verifiedFrames": 6,
+      "timing": [
+        210,
+        180,
+        160,
+        310,
+        210,
+        280
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "adventurer-02-common-403",
@@ -16320,16 +16360,45 @@
       ],
       "species": "elf",
       "role": "route-scout",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "action": "drink",
+      "direction": "left",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "adventurer-02_drink_01.png",
+          "adventurer-02_drink_02.png",
+          "adventurer-02_drink_03.png",
+          "adventurer-02_drink_04.png",
+          "adventurer-02_drink_05.png",
+          "adventurer-02_drink_06.png"
+        ],
+        "metadata": "adventurer-02_drink_animation.json",
+        "sheet": "adventurer-02_drink_sheet.png",
+        "gif": "adventurer-02_drink_loop.gif",
+        "preview": "adventurer-02_drink_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796108774620054716,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "d85fb66055840fbba6f86367aa9d854a4933772a72c1b62d65ea36113448feab",
+        "visualNotes": "같은 착석 바닥선에서 구부린 손목과 팔꿈치가 올라가 턱이 위뒤로 향합니다. 마시고 손을 낮추는 자세가 씹는 자세와 구분됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T07:06:14.619632+00:00"
+      },
+      "verifiedFrames": 6,
+      "timing": [
+        210,
+        170,
+        150,
+        300,
+        200,
+        270
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "adventurer-02-common-404",
@@ -16370,16 +16439,41 @@
       ],
       "species": "elf",
       "role": "route-scout",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "action": "sleep",
+      "direction": "left",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "adventurer-02_sleep_01.png",
+          "adventurer-02_sleep_02.png",
+          "adventurer-02_sleep_03.png",
+          "adventurer-02_sleep_04.png"
+        ],
+        "metadata": "adventurer-02_sleep_animation.json",
+        "sheet": "adventurer-02_sleep_sheet.png",
+        "gif": "adventurer-02_sleep_loop.gif",
+        "preview": "adventurer-02_sleep_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796108774792513941,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "e2f1c3eebb06dbc9bf62b75dc73582134459e781b16118949c3b55db3129f36a",
+        "visualNotes": "몸을 옆으로 눕히고 눈을 감아 팔에 머리를 댑니다. 골반 지지와 부츠가 유지되고 가슴의 호흡이 작게 반복됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T07:06:14.795387+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        560,
+        430,
+        520,
+        440
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "adventurer-02-common-406",
@@ -16395,16 +16489,41 @@
       ],
       "species": "elf",
       "role": "route-scout",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "action": "wake",
+      "direction": "left",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "adventurer-02_wake_01.png",
+          "adventurer-02_wake_02.png",
+          "adventurer-02_wake_03.png",
+          "adventurer-02_wake_04.png"
+        ],
+        "metadata": "adventurer-02_wake_animation.json",
+        "sheet": "adventurer-02_wake_sheet.png",
+        "gif": "adventurer-02_wake_loop.gif",
+        "preview": "adventurer-02_wake_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796108775016923994,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "362d49b214e79be55230fa94c80e07edf11eeb98595de50fa54184528606aa7e",
+        "visualNotes": "눕기와 같은 높이에서 팔로 몸을 밀어 올립니다. 부츠가 바닥에 닿기 전 내리는 준비를 거쳐 두 발로 지지한 착석 자세로 연결됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T07:06:15.016652+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        240,
+        180,
+        190,
+        380
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "adventurer-02-common-407",
@@ -17171,16 +17290,41 @@
       ],
       "species": "dwarf",
       "role": "craft-courier",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "action": "board-read",
+      "direction": "left",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "adventurer-03_board-read_01.png",
+          "adventurer-03_board-read_02.png",
+          "adventurer-03_board-read_03.png",
+          "adventurer-03_board-read_04.png"
+        ],
+        "metadata": "adventurer-03_board-read_animation.json",
+        "sheet": "adventurer-03_board-read_sheet.png",
+        "gif": "adventurer-03_board-read_loop.gif",
+        "preview": "adventurer-03_board-read_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796108775230058237,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "a67e01f7026e7ab21e3d38558bd3aeec9e4dabc37af5e7399462ade3c91c02f5",
+        "visualNotes": "고개와 눈을 게시판의 높은 위치로 올리고 검지를 든 뒤 같은 방향의 줄을 따라 내립니다. 두 발과 골반은 같은 위치에서 지지합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T07:06:15.229755+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        230,
+        190,
+        260,
+        320
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "adventurer-03-action-02",
@@ -17396,16 +17540,41 @@
       ],
       "species": "dwarf",
       "role": "craft-courier",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "action": "open-chest",
+      "direction": "left",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "adventurer-03_open-chest_01.png",
+          "adventurer-03_open-chest_02.png",
+          "adventurer-03_open-chest_03.png",
+          "adventurer-03_open-chest_04.png"
+        ],
+        "metadata": "adventurer-03_open-chest_animation.json",
+        "sheet": "adventurer-03_open-chest_sheet.png",
+        "gif": "adventurer-03_open-chest_loop.gif",
+        "preview": "adventurer-03_open-chest_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796108775465392280,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "80dd2fd7fba24d7bdcd8d29c91ee1393d5cff8ee94153d4230b79a6a15760e35",
+        "visualNotes": "한쪽 무릎과 앞부츠를 낮춰 하중을 받고 두 손이 낮은 경계를 잡습니다. 같은 지지점에서 손이 위로 움직여 상자를 여는 모양이 됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T07:06:15.465126+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        200,
+        170,
+        180,
+        350
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "adventurer-03-common-435",
@@ -73817,14 +73986,14 @@
       "revision": 0
     },
     "초상화": {
-      "done": 279,
+      "done": 280,
       "total": 736,
-      "framesDone": 279,
+      "framesDone": 280,
       "framesTotal": 736,
       "unscoped": 0,
-      "generated": 279,
-      "filePassed": 279,
-      "visualPassed": 279,
+      "generated": 280,
+      "filePassed": 280,
+      "visualPassed": 280,
       "failed": 0,
       "revision": 0
     },
@@ -73841,14 +74010,14 @@
       "revision": 0
     },
     "모험가 10직업": {
-      "done": 100,
+      "done": 106,
       "total": 354,
-      "framesDone": 416,
+      "framesDone": 444,
       "framesTotal": 1464,
       "unscoped": 0,
-      "generated": 100,
-      "filePassed": 100,
-      "visualPassed": 100,
+      "generated": 106,
+      "filePassed": 106,
+      "visualPassed": 106,
       "failed": 0,
       "revision": 0
     },
@@ -73998,14 +74167,14 @@
     }
   },
   "totals": {
-    "done": 1037,
+    "done": 1044,
     "total": 2380,
-    "framesDone": 2401,
+    "framesDone": 2430,
     "framesTotal": 6502,
     "unscoped": 0,
-    "generated": 1037,
-    "filePassed": 1037,
-    "visualPassed": 1037,
+    "generated": 1044,
+    "filePassed": 1044,
+    "visualPassed": 1044,
     "failed": 0,
     "revision": 0
   },
@@ -74013,7 +74182,6 @@
     "active": [],
     "revisions": [],
     "remaining": [
-      "secretary-04-portrait-01",
       "secretary-04-portrait-02",
       "secretary-04-portrait-03",
       "secretary-04-portrait-04",
@@ -74093,16 +74261,11 @@
       "adventurer-02-action-08",
       "adventurer-02-action-09",
       "adventurer-02-action-10",
-      "adventurer-02-common-402",
-      "adventurer-02-common-403",
       "adventurer-02-common-404",
-      "adventurer-02-common-405",
-      "adventurer-02-common-406",
       "adventurer-02-common-407",
       "adventurer-02-common-408",
       "adventurer-02-common-410",
       "adventurer-02-common-411",
-      "adventurer-03-action-01",
       "adventurer-03-action-02",
       "adventurer-03-action-03",
       "adventurer-03-action-04",
@@ -74111,7 +74274,6 @@
       "adventurer-03-action-07",
       "adventurer-03-action-08",
       "adventurer-03-action-09",
-      "adventurer-03-action-10",
       "adventurer-04-action-02",
       "adventurer-04-action-03",
       "adventurer-04-action-04",
@@ -75358,14 +75520,19 @@
       "monster-17-portrait-moved"
     ],
     "next": [
-      "secretary-04-portrait-01",
       "secretary-04-portrait-02",
       "secretary-04-portrait-03",
       "secretary-04-portrait-04",
       "secretary-04-portrait-05",
-      "secretary-04-portrait-06"
+      "secretary-04-portrait-06",
+      "secretary-04-portrait-07"
     ],
     "history": [
+      {
+        "at": "2026-12-01T07:07:20.632515+00:00",
+        "title": "캐릭터 배경 보류 및 엘프·드워프 동작",
+        "detail": "이번 실행 신규 7개·29프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 1044/2380개·2430/6502프레임. 캐릭터 카드 배경이 서로 비슷하다는 피드백을 작업 규정에 반영했습니다. 배경 보류 중에는 투명 원본과 밝고 어두운 단색 시험 카드로 초상화만 검수합니다. 엘프 식사·음주·수면·기상과 드워프 게시판 읽기·상자 열기는 소품 없는 18px와 실제 GIF 두 주기에서 통과했습니다. 비서 후보 4 기본 1개를 기존 ID로 등록했습니다. 가구와 소품의 게임 배치 및 트리거는 미검증입니다. 신규 secretary-04-portrait-01 1프레임, adventurer-02-common-402 6프레임, adventurer-02-common-403 6프레임, adventurer-02-common-405 4프레임, adventurer-02-common-406 4프레임, adventurer-03-action-01 4프레임, adventurer-03-action-10 4프레임."
+      },
       {
         "at": "2026-12-01T06:24:22.430530+00:00",
         "title": "엘프 길잡이 공통 표정 완성 및 착석 연결",
@@ -76692,12 +76859,28 @@
             "missing": [],
             "pending": []
           },
+          "eat": {
+            "missing": [],
+            "pending": []
+          },
+          "drink": {
+            "missing": [],
+            "pending": []
+          },
+          "sleep": {
+            "missing": [],
+            "pending": []
+          },
+          "wake": {
+            "missing": [],
+            "pending": []
+          },
           "deliver": {
             "missing": [],
             "pending": []
           }
         },
-        "actionsPending": 17
+        "actionsPending": 13
       },
       "adventurer-03": {
         "directions": {
@@ -76710,6 +76893,14 @@
             "pending": []
           },
           "walk": {
+            "missing": [],
+            "pending": []
+          },
+          "board-read": {
+            "missing": [],
+            "pending": []
+          },
+          "open-chest": {
             "missing": [],
             "pending": []
           },
@@ -76766,7 +76957,7 @@
             "pending": []
           }
         },
-        "actionsPending": 10
+        "actionsPending": 8
       },
       "adventurer-04": {
         "directions": {
@@ -77875,6 +78066,41 @@
     },
     "statusHistory": [
       {
+        "at": "2026-12-01T07:09:14.868086+00:00",
+        "title": "비서 후보 4 기본 · 대기 → 완료",
+        "detail": "회색빛 금발과 짧은 콧수염, 청색 조끼와 황토색 소매를 입은 무명 후보로 설정했습니다. 손과 허리 장식이 온전히 들어오며 옷이 카드 아래까지 이어집니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
+      },
+      {
+        "at": "2026-12-01T07:09:14.868086+00:00",
+        "title": "모험가 2 식사 · 대기 → 완료",
+        "detail": "앉은 골반과 두 부츠를 유지하고 손으로 집어 입에 가져간 뒤 턱이 씹는 자세를 거쳐 손을 낮춥니다. 소품을 빼도 식사가 읽힙니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T07:09:14.868086+00:00",
+        "title": "모험가 2 음주 · 대기 → 완료",
+        "detail": "같은 착석 바닥선에서 구부린 손목과 팔꿈치가 올라가 턱이 위뒤로 향합니다. 마시고 손을 낮추는 자세가 씹는 자세와 구분됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T07:09:14.868086+00:00",
+        "title": "모험가 2 수면 · 대기 → 완료",
+        "detail": "몸을 옆으로 눕히고 눈을 감아 팔에 머리를 댑니다. 골반 지지와 부츠가 유지되고 가슴의 호흡이 작게 반복됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T07:09:14.868086+00:00",
+        "title": "모험가 2 기상 · 대기 → 완료",
+        "detail": "눕기와 같은 높이에서 팔로 몸을 밀어 올립니다. 부츠가 바닥에 닿기 전 내리는 준비를 거쳐 두 발로 지지한 착석 자세로 연결됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T07:09:14.868086+00:00",
+        "title": "의뢰 게시판 열람 · 대기 → 완료",
+        "detail": "고개와 눈을 게시판의 높은 위치로 올리고 검지를 든 뒤 같은 방향의 줄을 따라 내립니다. 두 발과 골반은 같은 위치에서 지지합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T07:09:14.868086+00:00",
+        "title": "보물상자 열기 · 대기 → 완료",
+        "detail": "한쪽 무릎과 앞부츠를 낮춰 하중을 받고 두 손이 낮은 경계를 잡습니다. 같은 지지점에서 손이 위로 움직여 상자를 여는 모양이 됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
         "at": "2026-12-01T06:26:11.712730+00:00",
         "title": "모험가 2 앉기 · 대기 → 완료",
         "detail": "부츠의 접지가 같은 위치에 있고 먼저 상체를 기울이고 무릎을 굽힌 뒤 골반을 뒤로 내립니다. 가구가 없어도 마지막 허벅지·정강이 방향으로 앉기가 읽힙니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
@@ -77988,50 +78214,15 @@
         "at": "2026-12-01T06:14:11.301357+00:00",
         "title": "모험가 4 · 놀람 · 대기 → 완료",
         "detail": "넓어진 눈과 올라간 한 손바닥, 열린 다섯 손가락이 긴장한 자세를 나타냅니다. 양쪽 귀와 손은 카드 안에 들어옵니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
-      },
-      {
-        "at": "2026-12-01T06:14:11.301357+00:00",
-        "title": "모험가 4 · 당황 · 대기 → 완료",
-        "detail": "붉어진 볼과 옆으로 비낀 눈, 귀 아래 머리 가까이 든 손이 당황을 표현합니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
-      },
-      {
-        "at": "2026-12-01T06:14:11.301357+00:00",
-        "title": "모험가 4 · 화남 · 대기 → 완료",
-        "detail": "강한 눈썹과 허리에 붙인 주먹, 각진 어깨로 화남이 읽힙니다. 손과 귀의 외곽이 온전합니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
-      },
-      {
-        "at": "2026-12-01T06:14:11.301357+00:00",
-        "title": "모험가 4 · 불만 · 대기 → 완료",
-        "detail": "비스듬한 눈과 눌린 입, 교차한 팔이 화남과 구분됩니다. 손과 귀가 경계에 닿지 않습니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
-      },
-      {
-        "at": "2026-12-01T06:14:11.301357+00:00",
-        "title": "모험가 4 · 슬픔 · 대기 → 완료",
-        "detail": "고개와 눈이 내려가고 한 손이 다른 팔목을 잡습니다. 늘어진 손가락 아래로 옷감이 보입니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
-      },
-      {
-        "at": "2026-12-01T06:14:11.301357+00:00",
-        "title": "모험가 4 · 부끄러움 · 대기 → 완료",
-        "detail": "시선을 낮추고 볼이 붉어지며 양손이 가슴 가까이에서 조심스럽게 만납니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
-      },
-      {
-        "at": "2026-12-01T06:14:11.301357+00:00",
-        "title": "모험가 4 · 진지함 · 대기 → 완료",
-        "detail": "정면을 보고 설명하듯 손 하나를 펴며 반대 손은 허리에서 지지합니다. 옷자락의 넓은 면이 카드 가장자리까지 자연스럽게 이어집니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
-      },
-      {
-        "at": "2026-12-01T06:14:11.301357+00:00",
-        "title": "모험가 4 · 고민 · 대기 → 완료",
-        "detail": "턱에 댄 손이 반대 팔에 지지되고 시선이 위옆으로 향해 고민이 읽힙니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
       }
     ],
     "schedulerRun": {
-      "at": "2026-12-01T06:25:10.147976+00:00",
+      "at": "2026-12-01T07:08:13.528237+00:00",
       "status": "produced",
-      "detail": "이번 실행 신규 78개·140프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 2개·2프레임. 누적 1037/2380개·2401/6502프레임. 엘프 길잡이의 나머지 감정 9개와 앉기·착석 유지·일어서기 3개를 추가했습니다. 드워프·토끼 수인·엘프는 공통 표정 15개가 사용 가능하고 비서 후보 3은 공통 표정 15개와 윙크를 연결했습니다. 토끼 수인의 공통 생활 동작 13개와 탐색 2개, 엘프 착석 연결 3개 모두 원본과 18px, 소품 없는 본체와 실제 GIF 두 주기를 검증했습니다. 사과나무 계절 상태, 겨울 작물, 허브와 모종 트레이 8종도 확인했습니다. 토끼·엘프의 기본 초상화 하단 수정은 신규와 별개로 집계했으며 게임의 실제 배치와 트리거는 미검증입니다. 신규 secretary-03-portrait-01 1프레임, secretary-03-portrait-02 1프레임, secretary-03-portrait-03 1프레임, secretary-03-portrait-04 1프레임, secretary-03-portrait-05 1프레임, secretary-03-portrait-06 1프레임, secretary-03-portrait-07 1프레임, secretary-03-portrait-08 1프레임, secretary-03-portrait-09 1프레임, adventurer-02-common-399 4프레임, adventurer-02-common-400 4프레임, adventurer-02-common-401 4프레임, adventurer-04-action-01 4프레임, adventurer-04-action-10 4프레임, adventurer-04-common-471 4프레임, adventurer-04-common-472 4프레임, adventurer-04-common-473 4프레임, adventurer-04-common-474 6프레임, adventurer-04-common-475 6프레임, adventurer-04-common-476 4프레임, adventurer-04-common-477 4프레임, adventurer-04-common-478 4프레임, adventurer-04-common-479 4프레임, adventurer-04-common-480 4프레임, adventurer-04-common-481 4프레임, adventurer-04-common-482 6프레임, adventurer-04-common-483 6프레임, secretary-03-portrait-dissatisfied 1프레임, secretary-03-portrait-shy 1프레임, secretary-03-portrait-serious 1프레임, secretary-03-portrait-tired 1프레임, secretary-03-portrait-bewildered 1프레임, secretary-03-portrait-confident 1프레임, secretary-03-portrait-moved 1프레임, adventurer-02-portrait-gentle-smile 1프레임, adventurer-02-portrait-broad-laugh 1프레임, adventurer-02-portrait-surprise 1프레임, adventurer-02-portrait-flustered 1프레임, adventurer-02-portrait-angry 1프레임, adventurer-02-portrait-dissatisfied 1프레임, adventurer-02-portrait-sad 1프레임, adventurer-02-portrait-shy 1프레임, adventurer-02-portrait-serious 1프레임, adventurer-02-portrait-thoughtful 1프레임, adventurer-02-portrait-tired 1프레임, adventurer-02-portrait-bewildered 1프레임, adventurer-02-portrait-confident 1프레임, adventurer-02-portrait-moved 1프레임, adventurer-03-portrait-dissatisfied 1프레임, adventurer-03-portrait-shy 1프레임, adventurer-03-portrait-tired 1프레임, adventurer-03-portrait-bewildered 1프레임, adventurer-03-portrait-moved 1프레임, adventurer-04-portrait-gentle-smile 1프레임, adventurer-04-portrait-broad-laugh 1프레임, adventurer-04-portrait-surprise 1프레임, adventurer-04-portrait-flustered 1프레임, adventurer-04-portrait-angry 1프레임, adventurer-04-portrait-dissatisfied 1프레임, adventurer-04-portrait-sad 1프레임, adventurer-04-portrait-shy 1프레임, adventurer-04-portrait-serious 1프레임, adventurer-04-portrait-thoughtful 1프레임, adventurer-04-portrait-tired 1프레임, adventurer-04-portrait-bewildered 1프레임, adventurer-04-portrait-confident 1프레임, adventurer-04-portrait-moved 1프레임, adventurer-04-dialogue-background 1프레임, exp-farm-carrot-winter-field 1프레임, exp-village-orchard-apple-summer-unripe 1프레임, exp-greenhouse-seedling-tray 1프레임, exp-village-orchard-apple-blossom 1프레임, exp-farm-herb-bundle-dried 1프레임, exp-village-orchard-apple-autumn-picked 1프레임, exp-farm-herb-bundle-fresh 1프레임, exp-farm-wheat-winter-field 1프레임, secretary-03-dialogue-background 1프레임, adventurer-02-dialogue-background 1프레임. 교체 adventurer-02-portrait 1프레임, adventurer-04-portrait 1프레임.",
-      "verifiedAssets": 1037,
-      "verifiedFrames": 2401
+      "detail": "이번 실행 신규 7개·29프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 1044/2380개·2430/6502프레임. 캐릭터 카드 배경이 서로 비슷하다는 피드백을 작업 규정에 반영했습니다. 배경 보류 중에는 투명 원본과 밝고 어두운 단색 시험 카드로 초상화만 검수합니다. 엘프 식사·음주·수면·기상과 드워프 게시판 읽기·상자 열기는 소품 없는 18px와 실제 GIF 두 주기에서 통과했습니다. 비서 후보 4 기본 1개를 기존 ID로 등록했습니다. 가구와 소품의 게임 배치 및 트리거는 미검증입니다. 신규 secretary-04-portrait-01 1프레임, adventurer-02-common-402 6프레임, adventurer-02-common-403 6프레임, adventurer-02-common-405 4프레임, adventurer-02-common-406 4프레임, adventurer-03-action-01 4프레임, adventurer-03-action-10 4프레임.",
+      "verifiedAssets": 1044,
+      "verifiedFrames": 2430
     }
   },
-  "generatedAt": "2026-12-01T06:26:11.712730+00:00"
+  "generatedAt": "2026-12-01T07:09:14.868086+00:00"
 }

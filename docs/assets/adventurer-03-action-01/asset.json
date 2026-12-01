@@ -1,0 +1,25 @@
+{
+  "pngs": [
+    "adventurer-03_board-read_01.png",
+    "adventurer-03_board-read_02.png",
+    "adventurer-03_board-read_03.png",
+    "adventurer-03_board-read_04.png"
+  ],
+  "durationsMs": [
+    230,
+    190,
+    260,
+    320
+  ],
+  "footAnchor": {
+    "x": 48,
+    "y": 92
+  },
+  "sheet": "adventurer-03_board-read_sheet.png",
+  "gif": "adventurer-03_board-read_loop.gif",
+  "gifLayout": "elena-review",
+  "preview": "adventurer-03_board-read_preview.png",
+  "sourceMetadata": "adventurer-03_board-read_animation.json",
+  "loop": false,
+  "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
+}

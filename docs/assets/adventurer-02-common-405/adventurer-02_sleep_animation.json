@@ -1,0 +1,89 @@
+{
+  "characterId": "adventurer-02",
+  "action": "sleep",
+  "direction": "left",
+  "frameSize": {
+    "width": 96,
+    "height": 96
+  },
+  "frameCount": 4,
+  "frameOrder": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "frameDurationsMs": [
+    560,
+    430,
+    520,
+    440
+  ],
+  "cycleDurationMs": 1950,
+  "poses": [
+    "exhale-rest",
+    "inhale",
+    "chest-apex",
+    "settle"
+  ],
+  "footAnchor": {
+    "x": 48,
+    "y": 92
+  },
+  "propAnchors": {},
+  "drawSize": 18,
+  "tileSize": 16,
+  "sampler": "nearest",
+  "loop": true,
+  "sheet": "adventurer-02_sleep_sheet.png",
+  "frames": [
+    {
+      "x": 0,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "adventurer-02_sleep_01.png"
+    },
+    {
+      "x": 96,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "adventurer-02_sleep_02.png"
+    },
+    {
+      "x": 192,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "adventurer-02_sleep_03.png"
+    },
+    {
+      "x": 288,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "adventurer-02_sleep_04.png"
+    }
+  ],
+  "bedAnchor": {
+    "x": 48,
+    "y": 76
+  },
+  "supportSequence": [
+    "bed",
+    "bed",
+    "bed",
+    "bed"
+  ],
+  "furniturePreview": {
+    "assetId": "exp-guild-bed-left",
+    "layerOrder": [
+      "bed",
+      "actor"
+    ],
+    "mattressY": 76,
+    "gameIntegration": "미검증"
+  },
+  "gameIntegration": "침대 좌표·가림 레이어의 실제 게임 검증은 남았습니다."
+}

@@ -3493,7 +3493,8 @@
       512
     ],
     "character": "secretary-04",
-    "expression": "neutral"
+    "expression": "neutral",
+    "designAssumption": "비서 후보 4는 다른 인물과 병합하지 않는 무명 성인 인간 남성으로, 편지 및 청원 기록을 다루는 역할을 가정했습니다. 실제 게임 ID는 미검증입니다."
   },
   {
     "id": "secretary-04-portrait-02",
@@ -6140,7 +6141,9 @@
       96
     ],
     "species": "elf",
-    "role": "route-scout"
+    "role": "route-scout",
+    "action": "eat",
+    "direction": "left"
   },
   {
     "id": "adventurer-02-common-403",
@@ -6155,7 +6158,9 @@
       96
     ],
     "species": "elf",
-    "role": "route-scout"
+    "role": "route-scout",
+    "action": "drink",
+    "direction": "left"
   },
   {
     "id": "adventurer-02-common-404",
@@ -6185,7 +6190,9 @@
       96
     ],
     "species": "elf",
-    "role": "route-scout"
+    "role": "route-scout",
+    "action": "sleep",
+    "direction": "left"
   },
   {
     "id": "adventurer-02-common-406",
@@ -6200,7 +6207,9 @@
       96
     ],
     "species": "elf",
-    "role": "route-scout"
+    "role": "route-scout",
+    "action": "wake",
+    "direction": "left"
   },
   {
     "id": "adventurer-02-common-407",
@@ -6517,7 +6526,9 @@
       96
     ],
     "species": "dwarf",
-    "role": "craft-courier"
+    "role": "craft-courier",
+    "action": "board-read",
+    "direction": "left"
   },
   {
     "id": "adventurer-03-action-02",
@@ -6652,7 +6663,9 @@
       96
     ],
     "species": "dwarf",
-    "role": "craft-courier"
+    "role": "craft-courier",
+    "action": "open-chest",
+    "direction": "left"
   },
   {
     "id": "adventurer-03-common-435",
