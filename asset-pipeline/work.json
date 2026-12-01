@@ -1,14 +1,18 @@
 {
   "next": [
-    "sophia-run-left",
-    "sophia-run-up",
-    "sophia-run-right",
     "marta-run-left",
-    "marta-run-up",
-    "marta-run-down",
-    "marta-run-right"
+    "marta-run-right",
+    "kyle-sit",
+    "kyle-seated",
+    "kyle-stand",
+    "kyle-eat"
   ],
   "history": [
+    {
+      "at": "2026-12-01T00:19:25.867413+00:00",
+      "title": "소피아 4방향 달리기와 마르타 정·후면 달리기",
+      "detail": "이번 실행 신규 24개·100프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 621/2321개·1294/6406프레임. 소피아의 옆면·후면과 마르타 정·후면에서 처음과 네 번째 접지의 지지발을 다시 그렸습니다. 마르타의 두 옆면에서 가까운 다리와 먼 다리의 명암을 구분하는 수정본을 검수합니다. 신규 sophia-sleep 4프레임, sophia-wake 4프레임, sophia-reception-02 4프레임, sophia-reception-04 4프레임, sophia-reception-05 4프레임, sophia-reception-06 4프레임, sophia-reception-07 4프레임, marta-portrait-tired 1프레임, marta-portrait-bewildered 1프레임, marta-sit 4프레임, marta-seated 4프레임, marta-stand 4프레임, marta-eat 6프레임, marta-drink 6프레임, marta-sleep 4프레임, marta-wake 4프레임, sophia-run-down 6프레임, sophia-run-left 6프레임, sophia-run-up 6프레임, sophia-run-right 6프레임, marta-run-down 6프레임, marta-run-up 6프레임, exp-guild-chair-down 1프레임, marta-dialogue-background 1프레임."
+    },
     {
       "at": "2026-12-01T00:17:56.399330+00:00",
       "title": "마르타 착석·식사·음주·수면·기상 7종",

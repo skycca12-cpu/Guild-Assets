@@ -62088,16 +62088,43 @@
       "action": "run",
       "species": "human",
       "integration": "게임에서 달리기 속도·사용 여부 검증 필요",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "sophia_run_01.png",
+          "sophia_run_02.png",
+          "sophia_run_03.png",
+          "sophia_run_04.png",
+          "sophia_run_05.png",
+          "sophia_run_06.png"
+        ],
+        "metadata": "sophia_run_animation.json",
+        "sheet": "sophia_run_sheet.png",
+        "gif": "sophia_run_loop.gif",
+        "preview": "sophia_run_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796084332800546377,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "8b14a338fbb9a53121a246ee84e2447cc26c1208d965d014a68be1a68775cbb6",
+        "visualNotes": "왼쪽을 보며 두 지지발을 번갈아 디딥니다. 네 번째 접지의 먼쪽 부츠와 가까운 팔을 다시 그렸고 3·6번에 양 발이 들립니다. 확대·18px 및 두 반복을 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T00:18:52.800134+00:00"
+      },
+      "verifiedFrames": 6,
+      "timing": [
+        80,
+        70,
+        60,
+        80,
+        70,
+        60
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "sophia-run-up",
@@ -62115,16 +62142,43 @@
       "action": "run",
       "species": "human",
       "integration": "게임에서 달리기 속도·사용 여부 검증 필요",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "sophia_run_01.png",
+          "sophia_run_02.png",
+          "sophia_run_03.png",
+          "sophia_run_04.png",
+          "sophia_run_05.png",
+          "sophia_run_06.png"
+        ],
+        "metadata": "sophia_run_animation.json",
+        "sheet": "sophia_run_sheet.png",
+        "gif": "sophia_run_loop.gif",
+        "preview": "sophia_run_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796084332983150105,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "94729a47dec1260eafbb7fa115d0a89262256b0d241b284c37946a45e4fd342d",
+        "visualNotes": "등을 보이는 상태에서 1·2번에 화면 왼쪽 발, 4·5번에 화면 오른쪽 발이 지면을 받칩니다. 허리끈과 옷자락이 무게 이동을 따릅니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T00:18:52.982763+00:00"
+      },
+      "verifiedFrames": 6,
+      "timing": [
+        80,
+        70,
+        60,
+        80,
+        70,
+        60
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "sophia-run-right",
@@ -62142,16 +62196,43 @@
       "action": "run",
       "species": "human",
       "integration": "게임에서 달리기 속도·사용 여부 검증 필요",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "sophia_run_01.png",
+          "sophia_run_02.png",
+          "sophia_run_03.png",
+          "sophia_run_04.png",
+          "sophia_run_05.png",
+          "sophia_run_06.png"
+        ],
+        "metadata": "sophia_run_animation.json",
+        "sheet": "sophia_run_sheet.png",
+        "gif": "sophia_run_loop.gif",
+        "preview": "sophia_run_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796084333168102214,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "a0693773bf7c22ae7776ae48880ea02550f2c437c51030e6ce8c3a368e73416f",
+        "visualNotes": "가까운 색과 먼쪽 그림자가 두 접지에서 서로 바뀌어 어느 다리가 향하는지 구분됩니다. 3·6번의 부츠가 지면에서 들린 뒤 달리기 속도로 이어집니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T00:18:53.167773+00:00"
+      },
+      "verifiedFrames": 6,
+      "timing": [
+        80,
+        70,
+        60,
+        80,
+        70,
+        60
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "belpina-run-down",
@@ -62601,16 +62682,43 @@
       "action": "run",
       "species": "fox-person",
       "integration": "게임에서 달리기 속도·사용 여부 검증 필요",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "marta_run_01.png",
+          "marta_run_02.png",
+          "marta_run_03.png",
+          "marta_run_04.png",
+          "marta_run_05.png",
+          "marta_run_06.png"
+        ],
+        "metadata": "marta_run_animation.json",
+        "sheet": "marta_run_sheet.png",
+        "gif": "marta_run_loop.gif",
+        "preview": "marta_run_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796084333358935704,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "f696cc9461144bae5b932605848e4436c01352ec2ab6744ea87d8f7e08258c0d",
+        "visualNotes": "정면의 첫 접지는 화면 왼쪽, 두 번째는 화면 오른쪽 부츠입니다. 여우 꼬리와 양 귀가 몸통을 따라 움직이고 두 비행 단계가 18px에서도 구분됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T00:18:53.358610+00:00"
+      },
+      "verifiedFrames": 6,
+      "timing": [
+        80,
+        70,
+        60,
+        80,
+        70,
+        60
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "marta-run-left",
@@ -62655,16 +62763,43 @@
       "action": "run",
       "species": "fox-person",
       "integration": "게임에서 달리기 속도·사용 여부 검증 필요",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "marta_run_01.png",
+          "marta_run_02.png",
+          "marta_run_03.png",
+          "marta_run_04.png",
+          "marta_run_05.png",
+          "marta_run_06.png"
+        ],
+        "metadata": "marta_run_animation.json",
+        "sheet": "marta_run_sheet.png",
+        "gif": "marta_run_loop.gif",
+        "preview": "marta_run_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796084333553793772,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "f1c51066e4a1ab1173ce1f938bda34f6ee68aef5ce187c7a9f4a20a6dc730d21",
+        "visualNotes": "후면의 좌우 지지 교대를 18px에서 확인했습니다. 꼬리가 한 곳에서 자연스럽게 감기고 옷자락을 보존했으며 3·6번 두 발이 지면에서 떨어집니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T00:18:53.553497+00:00"
+      },
+      "verifiedFrames": 6,
+      "timing": [
+        80,
+        70,
+        60,
+        80,
+        70,
+        60
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "marta-run-right",
@@ -64850,14 +64985,14 @@
       "revision": 8
     },
     "공통 생활 애니메이션": {
-      "done": 145,
+      "done": 150,
       "total": 216,
-      "framesDone": 686,
+      "framesDone": 716,
       "framesTotal": 1044,
       "unscoped": 0,
-      "generated": 145,
-      "filePassed": 145,
-      "visualPassed": 145,
+      "generated": 150,
+      "filePassed": 150,
+      "visualPassed": 150,
       "failed": 0,
       "revision": 0
     },
@@ -65043,14 +65178,14 @@
     }
   },
   "totals": {
-    "done": 616,
+    "done": 621,
     "total": 2321,
-    "framesDone": 1264,
+    "framesDone": 1294,
     "framesTotal": 6406,
     "unscoped": 0,
-    "generated": 626,
-    "filePassed": 626,
-    "visualPassed": 626,
+    "generated": 631,
+    "filePassed": 631,
+    "visualPassed": 631,
     "failed": 0,
     "revision": 10
   },
@@ -66737,9 +66872,6 @@
       "ethan-drink",
       "ethan-sleep",
       "ethan-wake",
-      "sophia-run-left",
-      "sophia-run-up",
-      "sophia-run-right",
       "belpina-run-down",
       "belpina-run-left",
       "belpina-run-up",
@@ -66756,9 +66888,7 @@
       "player-run-left",
       "player-run-up",
       "player-run-right",
-      "marta-run-down",
       "marta-run-left",
-      "marta-run-up",
       "marta-run-right",
       "ethan-run-down",
       "ethan-run-left",
@@ -66774,6 +66904,11 @@
       "lilith-portrait-neutral"
     ],
     "history": [
+      {
+        "at": "2026-12-01T00:19:25.867413+00:00",
+        "title": "소피아 4방향 달리기와 마르타 정·후면 달리기",
+        "detail": "이번 실행 신규 24개·100프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 621/2321개·1294/6406프레임. 소피아의 옆면·후면과 마르타 정·후면에서 처음과 네 번째 접지의 지지발을 다시 그렸습니다. 마르타의 두 옆면에서 가까운 다리와 먼 다리의 명암을 구분하는 수정본을 검수합니다. 신규 sophia-sleep 4프레임, sophia-wake 4프레임, sophia-reception-02 4프레임, sophia-reception-04 4프레임, sophia-reception-05 4프레임, sophia-reception-06 4프레임, sophia-reception-07 4프레임, marta-portrait-tired 1프레임, marta-portrait-bewildered 1프레임, marta-sit 4프레임, marta-seated 4프레임, marta-stand 4프레임, marta-eat 6프레임, marta-drink 6프레임, marta-sleep 4프레임, marta-wake 4프레임, sophia-run-down 6프레임, sophia-run-left 6프레임, sophia-run-up 6프레임, sophia-run-right 6프레임, marta-run-down 6프레임, marta-run-up 6프레임, exp-guild-chair-down 1프레임, marta-dialogue-background 1프레임."
+      },
       {
         "at": "2026-12-01T00:17:56.399330+00:00",
         "title": "마르타 착석·식사·음주·수면·기상 7종",
@@ -67376,15 +67511,11 @@
             "pending": []
           },
           "run": {
-            "missing": [
-              "left",
-              "up",
-              "right"
-            ],
+            "missing": [],
             "pending": []
           }
         },
-        "actionsPending": 3
+        "actionsPending": 0
       },
       "bram": {
         "directions": {
@@ -68529,9 +68660,7 @@
           },
           "run": {
             "missing": [
-              "down",
               "left",
-              "up",
               "right"
             ],
             "pending": []
@@ -68541,7 +68670,7 @@
             "pending": []
           }
         },
-        "actionsPending": 4
+        "actionsPending": 2
       },
       "lilith": {
         "directions": {
@@ -68729,6 +68858,31 @@
     },
     "statusHistory": [
       {
+        "at": "2026-12-01T00:19:59.949272+00:00",
+        "title": "소피아 좌측 달리기 · 대기 → 완료",
+        "detail": "왼쪽을 보며 두 지지발을 번갈아 디딥니다. 네 번째 접지의 먼쪽 부츠와 가까운 팔을 다시 그렸고 3·6번에 양 발이 들립니다. 확대·18px 및 두 반복을 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T00:19:59.949272+00:00",
+        "title": "소피아 후면 달리기 · 대기 → 완료",
+        "detail": "등을 보이는 상태에서 1·2번에 화면 왼쪽 발, 4·5번에 화면 오른쪽 발이 지면을 받칩니다. 허리끈과 옷자락이 무게 이동을 따릅니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T00:19:59.949272+00:00",
+        "title": "소피아 우측 달리기 · 대기 → 완료",
+        "detail": "가까운 색과 먼쪽 그림자가 두 접지에서 서로 바뀌어 어느 다리가 향하는지 구분됩니다. 3·6번의 부츠가 지면에서 들린 뒤 달리기 속도로 이어집니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T00:19:59.949272+00:00",
+        "title": "마르타 정면 달리기 · 대기 → 완료",
+        "detail": "정면의 첫 접지는 화면 왼쪽, 두 번째는 화면 오른쪽 부츠입니다. 여우 꼬리와 양 귀가 몸통을 따라 움직이고 두 비행 단계가 18px에서도 구분됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T00:19:59.949272+00:00",
+        "title": "마르타 후면 달리기 · 대기 → 완료",
+        "detail": "후면의 좌우 지지 교대를 18px에서 확인했습니다. 꼬리가 한 곳에서 자연스럽게 감기고 옷자락을 보존했으며 3·6번 두 발이 지면에서 떨어집니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
         "at": "2026-12-01T00:18:28.987457+00:00",
         "title": "마르타 앉기 · 대기 → 완료",
         "detail": "부츠를 디딘 채 골반이 뒤로 내려가고 무릎과 발목이 굽습니다. 끝 자세의 허벅지와 꼬리는 좌향 의자의 자리와 맞았고 18px에서 허리가 멈추는 지점이 구분됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
@@ -68852,31 +69006,6 @@
         "at": "2026-12-01T00:16:43.509858+00:00",
         "title": "리리스 후면 정지 · 완료 → 수정 필요",
         "detail": "사용자 최신 관찰 및 결정: 소피아와 나머지 캐릭터들은 서로 비슷하나 엘레나와 새 리리스만 그림체가 다름. 기존 엘레나를 전체 기준으로 삼던 규칙을 이 범위에서 변경한다. 소피아 및 다수 기존 캐릭터의 실제 PNG/초상화/SD를 나란히 비교하여 공통 스타일을 기준으로 엘레나와 리리스만 수정. 엘레나 기존 외모/의상, 리리스 #8 승인 은발/뿔/꼬리/날개 없음 유지. 얼굴형/눈/비율/외곽선/명암/팔레트/도트 밀도/실제 18px 표시 및 렌더러 차이 검수. 초상화와 SD 각각 기준 비교, 기본 원화 먼저 검증 후 해당 감정/애니메이션에 반영. 단순 스케일 변경으로 해결하지 말고 실제 원인 확인, 렌더러 문제라면 렌더러 수정. 다른 캐릭터 전체 재제작 금지. 영향받는 두 캐릭터의 신규 파생 에셋은 기준 확립 후 제작, 다른 작업 계속. #6/#7/#8 유지. 사용자 관찰 기반이며 현재 대화에서 실제 이미지 비교는 미수행. 독립 검수에서 실제 파일 나란히 비교 및 수정 전후 증거 제출."
-      },
-      {
-        "at": "2026-12-01T00:16:43.509858+00:00",
-        "title": "리리스 우측 정지 · 완료 → 수정 필요",
-        "detail": "사용자 최신 관찰 및 결정: 소피아와 나머지 캐릭터들은 서로 비슷하나 엘레나와 새 리리스만 그림체가 다름. 기존 엘레나를 전체 기준으로 삼던 규칙을 이 범위에서 변경한다. 소피아 및 다수 기존 캐릭터의 실제 PNG/초상화/SD를 나란히 비교하여 공통 스타일을 기준으로 엘레나와 리리스만 수정. 엘레나 기존 외모/의상, 리리스 #8 승인 은발/뿔/꼬리/날개 없음 유지. 얼굴형/눈/비율/외곽선/명암/팔레트/도트 밀도/실제 18px 표시 및 렌더러 차이 검수. 초상화와 SD 각각 기준 비교, 기본 원화 먼저 검증 후 해당 감정/애니메이션에 반영. 단순 스케일 변경으로 해결하지 말고 실제 원인 확인, 렌더러 문제라면 렌더러 수정. 다른 캐릭터 전체 재제작 금지. 영향받는 두 캐릭터의 신규 파생 에셋은 기준 확립 후 제작, 다른 작업 계속. #6/#7/#8 유지. 사용자 관찰 기반이며 현재 대화에서 실제 이미지 비교는 미수행. 독립 검수에서 실제 파일 나란히 비교 및 수정 전후 증거 제출."
-      },
-      {
-        "at": "2026-12-01T00:16:43.509858+00:00",
-        "title": "소피아 정면 달리기 · 대기 → 완료",
-        "detail": "정면에서 화면 왼쪽과 오른쪽 지지발이 번갈아 바뀌고 3·6번의 두 발은 한 픽셀 이상 지면에서 떨어져 18px에서 달리기와 발 교대를 확인할 수 있습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T00:16:43.509858+00:00",
-        "title": "확장 · 1단계 목재 의자 정면 · 대기 → 완료",
-        "detail": "사용자 확정 2026-11-30. 현재 인게임 가림막/가구가 길게 늘어나 보이고 의자 방향이 동일함. 원본 또는 렌더링 문제인지 확인 필요.\n\n- 건설 모드 정사각형 격자 표시, 평상시 숨김. 벽/문/바닥/울타리/농장/목장/가구/장식 동일 그리드 스냅. 배치 가능/불가 초록/빨강, 이동/철거/재배치.\n- 가구별 정수 타일 footprint와 그림 크기/앵커 분리, 원본 비율 유지(비균일 확대 금지). 1x1 의자, 2x2 원형 테이블 등은 예시이며 실제 규격 검수 후 결정.\n- 90도 4방향 회전, 방향별 원화/충돌/접근점/착석점/가림 순서 일치. 의자 착석/기립/식사/대화 방향 일치. 단순 이미지 회전으로 원근 왜곡 금지.\n- 이동/철거 시 예약 해제 및 경로 재계산, 저장/로드 및 협동 동기화 검수.\n- AI Studio 담당: 배치/렌더링/상호작용 구현 및 실제 스크린샷/영상 검수. 그래픽 담당: 필요한 방향별 원화와 footprint/anchor 메타데이터. 독립 검수: 4방향 실제 플레이 확인.\n- 공통 규격 오류는 대량 생산 전 수정, 개별 미관은 일괄 수정. 현재 미검증 상태. AI Studio 재개 시 이 이슈를 읽고 반영해야 함."
-      },
-      {
-        "at": "2026-12-01T00:16:43.509858+00:00",
-        "title": "마르타 · 숲길 창가 게시대 배경 · 대기 → 완료",
-        "detail": "숲길 창가와 접수 서류 주변의 나무 조명을 가장자리에 두었습니다. 176×192px 합성에서 중앙의 머리와 여우 귀, 의복이 배경과 구분됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-11-30T23:45:52.152072+00:00",
-        "title": "소피아 앉기 · 대기 → 완료",
-        "detail": "양 부츠로 지지하며 무릎이 굽고 골반이 뒤로 내려갑니다. 마지막에 허벅지가 수평이 되고 손을 무릎 가까이 둡니다. 18px와 좌향 의자 합성에서 좌면에 자연스럽게 닿습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
       }
     ],
     "schedulerRun": {
@@ -68887,5 +69016,5 @@
       "verifiedFrames": 1109
     }
   },
-  "generatedAt": "2026-12-01T00:18:28.987457+00:00"
+  "generatedAt": "2026-12-01T00:19:59.949272+00:00"
 }
