@@ -1488,7 +1488,8 @@
       "expressions": {
         "neutral": {
           "assetId": "adventurer-03-portrait",
-          "available": false
+          "available": true,
+          "image": "assets/adventurer-03-portrait/adventurer-03-portrait.png"
         },
         "gentle-smile": {
           "assetId": "adventurer-03-portrait-gentle-smile",

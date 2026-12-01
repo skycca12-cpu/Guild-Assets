@@ -1,0 +1,91 @@
+{
+  "characterId": "adventurer-01",
+  "action": "drink",
+  "direction": "left",
+  "frameSize": {
+    "width": 96,
+    "height": 96
+  },
+  "frameCount": 6,
+  "frameOrder": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "frameDurationsMs": [
+    210,
+    170,
+    150,
+    300,
+    200,
+    270
+  ],
+  "cycleDurationMs": 1300,
+  "poses": [
+    "rest",
+    "reach",
+    "raise",
+    "sip",
+    "lower",
+    "settle"
+  ],
+  "footAnchor": {
+    "x": 48,
+    "y": 92
+  },
+  "propAnchors": {},
+  "drawSize": 18,
+  "tileSize": 16,
+  "sampler": "nearest",
+  "loop": true,
+  "sheet": "adventurer-01_drink_sheet.png",
+  "frames": [
+    {
+      "x": 0,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "adventurer-01_drink_01.png"
+    },
+    {
+      "x": 96,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "adventurer-01_drink_02.png"
+    },
+    {
+      "x": 192,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "adventurer-01_drink_03.png"
+    },
+    {
+      "x": 288,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "adventurer-01_drink_04.png"
+    },
+    {
+      "x": 384,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "adventurer-01_drink_05.png"
+    },
+    {
+      "x": 480,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "adventurer-01_drink_06.png"
+    }
+  ],
+  "sourceSeatReference": "adventurer-01-common-364",
+  "gameIntegration": "접시·잔과 좌면의 실제 연결은 미검증입니다."
+}

@@ -5538,7 +5538,9 @@
       96
     ],
     "species": "human",
-    "role": "road-guard"
+    "role": "road-guard",
+    "action": "eat",
+    "direction": "left"
   },
   {
     "id": "adventurer-01-common-367",
@@ -5553,7 +5555,9 @@
       96
     ],
     "species": "human",
-    "role": "road-guard"
+    "role": "road-guard",
+    "action": "drink",
+    "direction": "left"
   },
   {
     "id": "adventurer-01-common-368",
@@ -5568,7 +5572,9 @@
       96
     ],
     "species": "human",
-    "role": "road-guard"
+    "role": "road-guard",
+    "action": "read",
+    "direction": "left"
   },
   {
     "id": "adventurer-01-common-369",
@@ -5583,7 +5589,9 @@
       96
     ],
     "species": "human",
-    "role": "road-guard"
+    "role": "road-guard",
+    "action": "sleep",
+    "direction": "left"
   },
   {
     "id": "adventurer-01-common-370",
@@ -5598,7 +5606,9 @@
       96
     ],
     "species": "human",
-    "role": "road-guard"
+    "role": "road-guard",
+    "action": "wake",
+    "direction": "left"
   },
   {
     "id": "adventurer-01-common-371",
