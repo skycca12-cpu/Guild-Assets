@@ -1,0 +1,16 @@
+{
+  "pngs": [
+    "exp-kitchen-hearth-tongs.png"
+  ],
+  "notes": "화덕·빵 조리용 손 소품. 길게 이어진 손잡이와 작게 여닫는 집게턱으로 짜임을 구분한다.",
+  "propAttachmentDraft": {
+    "space": "sprite-pixels-top-left",
+    "grips": {
+      "handle": {
+        "x": 5,
+        "y": 18
+      }
+    },
+    "integration": "손잡이 근처의 참고 좌표. 집게의 닫힘과 손 회전은 엔진에서 검증해야 함."
+  }
+}

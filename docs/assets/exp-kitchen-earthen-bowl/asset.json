@@ -1,0 +1,24 @@
+{
+  "pngs": [
+    "exp-kitchen-earthen-bowl.png"
+  ],
+  "notes": "국물·배식 동작 등에 합성할 수 있는 별도 빈 질그릇. 기존 평평한 접시와 깊은 식기형을 구분한다.",
+  "propAttachmentDraft": {
+    "space": "sprite-pixels-top-left",
+    "grips": {
+      "screenLeft": {
+        "x": 6,
+        "y": 15
+      },
+      "screenRight": {
+        "x": 17,
+        "y": 15
+      },
+      "palmSupport": {
+        "x": 12,
+        "y": 18
+      }
+    },
+    "integration": "질그릇 바깥 옆면과 아래 둘레의 참고 위치. 손 뼈대, 합성 회전과 z순서는 게임 미검증."
+  }
+}

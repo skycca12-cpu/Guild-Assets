@@ -1,0 +1,20 @@
+{
+  "pngs": [
+    "exp-kitchen-dough-rolling-pin.png"
+  ],
+  "notes": "중심 원통과 양 끝 손잡이가 구분되는 빵 반죽용 별도 소품. 도마와 합성은 미검증.",
+  "propAttachmentDraft": {
+    "space": "sprite-pixels-top-left",
+    "grips": {
+      "screenLeft": {
+        "x": 4,
+        "y": 20
+      },
+      "screenRight": {
+        "x": 27,
+        "y": 11
+      }
+    },
+    "integration": "손잡이 픽셀의 참고 좌표. 실제 손 뼈대 연결과 회전은 엔진에서 검증해야 함."
+  }
+}

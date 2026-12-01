@@ -121,6 +121,25 @@
       "label": "특별 이벤트 아이콘과 일러스트",
       "existing": [],
       "pending": "시작 연결용 아이콘, 글자 없는 추억 일러스트, 드워프·리치 친목, 브람·오크 무언극과 주변 반응, 고대기사 지각. 목욕 장면은 성인 등장인물의 얼굴 중심으로, 복장·수건·수증기 등으로 충분히 가리고 알몸은 그리지 않는다. 실제 대사·트리거·선택 UI 연동은 추후 확인한다."
+    },
+    {
+      "id": "kitchen-serving-tools",
+      "label": "조리와 배식 도구",
+      "existing": [
+        "kitchen-01",
+        "kitchen-02",
+        "kitchen-04",
+        "kitchen-08",
+        "kitchen-09"
+      ],
+      "registered": [
+        "exp-kitchen-wooden-serving-tray",
+        "exp-kitchen-dough-rolling-pin",
+        "exp-kitchen-broth-steam-loop",
+        "exp-kitchen-hearth-tongs",
+        "exp-kitchen-earthen-bowl"
+      ],
+      "pending": "생산 목록의 기존 조리대·빈 냄비를 유지하고 추가 손 도구와 김 레이어를 사용한다. 캐릭터 손과 조리대 배치 및 트리거는 실제 게임에서 검증한다."
     }
   ],
   "items": [
@@ -648,6 +667,73 @@
       "furnitureSet": "livestock-shelter-wide",
       "designAssumption": "붉은 기와와 짙은 목재, 아이보리 박공을 지닌 두 칸형 외관. 기존 축사의 별도 확장 시안이다.",
       "variantOf": "farm-11"
+    },
+    {
+      "id": "exp-kitchen-wooden-serving-tray",
+      "title": "확장 · 나무 배식 쟁반",
+      "category": "소품 및 이펙트",
+      "kind": "sprite",
+      "frames": 1,
+      "size": [
+        32,
+        32
+      ],
+      "interaction": false,
+      "designAssumption": "좌우 손잡이와 낮은 테두리가 있는 빈 요리 운반 소품. 실제 두 손 연결은 미검증."
+    },
+    {
+      "id": "exp-kitchen-dough-rolling-pin",
+      "title": "확장 · 반죽 밀대",
+      "category": "소품 및 이펙트",
+      "kind": "sprite",
+      "frames": 1,
+      "size": [
+        32,
+        32
+      ],
+      "interaction": false,
+      "designAssumption": "중심 원통과 양 끝 손잡이가 구분되는 빵 반죽용 별도 소품. 도마와 합성은 미검증."
+    },
+    {
+      "id": "exp-kitchen-broth-steam-loop",
+      "title": "확장 · 조리 중 국물 김",
+      "category": "소품 및 이펙트",
+      "kind": "animation",
+      "frames": 4,
+      "size": [
+        24,
+        24
+      ],
+      "interaction": false,
+      "designAssumption": "기존 김 정지 PNG를 유지하고 위로 퍼지고 흐려지는 별도 반복 레이어를 제작했다.",
+      "action": "steam",
+      "separateParticles": true
+    },
+    {
+      "id": "exp-kitchen-hearth-tongs",
+      "title": "확장 · 손에 드는 화덕 집게",
+      "category": "소품 및 이펙트",
+      "kind": "sprite",
+      "frames": 1,
+      "size": [
+        24,
+        24
+      ],
+      "interaction": false,
+      "designAssumption": "화덕·빵 조리용 손 소품. 길게 이어진 손잡이와 작게 여닫는 집게턱으로 짜임을 구분한다."
+    },
+    {
+      "id": "exp-kitchen-earthen-bowl",
+      "title": "확장 · 국물용 빈 질그릇",
+      "category": "소품 및 이펙트",
+      "kind": "sprite",
+      "frames": 1,
+      "size": [
+        24,
+        24
+      ],
+      "interaction": false,
+      "designAssumption": "국물·배식 동작 등에 합성할 수 있는 별도 빈 질그릇. 기존 평평한 접시와 깊은 식기형을 구분한다."
     }
   ],
   "integrationPreflight": {

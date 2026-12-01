@@ -1,0 +1,20 @@
+{
+  "pngs": [
+    "exp-kitchen-wooden-serving-tray.png"
+  ],
+  "notes": "좌우 손잡이와 낮은 테두리가 있는 빈 요리 운반 소품. 실제 두 손 연결은 미검증.",
+  "propAttachmentDraft": {
+    "space": "sprite-pixels-top-left",
+    "grips": {
+      "screenLeft": {
+        "x": 3,
+        "y": 15
+      },
+      "screenRight": {
+        "x": 28,
+        "y": 15
+      }
+    },
+    "integration": "손잡이 픽셀의 참고 좌표. 실제 손 뼈대 연결과 회전은 엔진에서 검증해야 함."
+  }
+}

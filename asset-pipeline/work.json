@@ -1,16 +1,14 @@
 {
   "next": [
-    "belpina-portrait-06",
-    "belpina-portrait-07",
-    "belpina-portrait-08",
-    "belpina-portrait-shy",
-    "belpina-portrait-tired",
-    "belpina-portrait-bewildered",
     "player-cooking-01",
-    "player-cooking-02",
-    "player-cooking-03"
+    "player-work-01"
   ],
   "history": [
+    {
+      "at": "2026-12-01T03:20:38.581338+00:00",
+      "title": "벨피나 감정 6종과 주인공 달리기·주방 소품 게시",
+      "detail": "이번 실행 신규 15개·38프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 729/2337개·1694/6431프레임. 외부 이슈의 마지막 기록과 비교했으며 신규 수정 요청은 없었습니다. 벨피나 대화·비서 공용 표정, 주인공 달리기 네 방향, 조리용 손 소품 네 종과 국물 김을 1차 게시합니다. 주인공 조리와 농사·낚시의 자세 검수가 진행 중입니다. 신규 belpina-portrait-06 1프레임, belpina-portrait-07 1프레임, belpina-portrait-08 1프레임, belpina-portrait-shy 1프레임, belpina-portrait-tired 1프레임, belpina-portrait-bewildered 1프레임, player-run-down 6프레임, player-run-left 6프레임, player-run-up 6프레임, player-run-right 6프레임, exp-kitchen-wooden-serving-tray 1프레임, exp-kitchen-dough-rolling-pin 1프레임, exp-kitchen-broth-steam-loop 4프레임, exp-kitchen-hearth-tongs 1프레임, exp-kitchen-earthen-bowl 1프레임."
+    },
     {
       "at": "2026-12-01T02:37:12.536352+00:00",
       "title": "이슈 #14 벨피나 달리기 수정과 주인공 생활 동작",

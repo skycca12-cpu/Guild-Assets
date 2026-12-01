@@ -1,0 +1,32 @@
+{
+  "pngs": [
+    "exp-kitchen-broth-steam-loop-01.png",
+    "exp-kitchen-broth-steam-loop-02.png",
+    "exp-kitchen-broth-steam-loop-03.png",
+    "exp-kitchen-broth-steam-loop-04.png"
+  ],
+  "durationsMs": [
+    120,
+    140,
+    180,
+    160
+  ],
+  "sheet": "exp-kitchen-broth-steam-loop-sheet.png",
+  "gif": "exp-kitchen-broth-steam-loop-loop.gif",
+  "gifLayout": "elena-review",
+  "loop": true,
+  "poses": [
+    "initiate",
+    "stretch",
+    "curl-and-expand",
+    "dissipate"
+  ],
+  "placementPreview": {
+    "anchor": {
+      "x": 12,
+      "y": 22
+    },
+    "integration": "냄비 위 합성 위치와 루프 표시 시점은 게임 미검증."
+  },
+  "notes": "기존 김 정지 PNG를 유지하고 위로 퍼지고 흐려지는 별도 반복 레이어를 제작했다."
+}

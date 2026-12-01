@@ -4786,7 +4786,9 @@
       96,
       96
     ],
-    "species": "human"
+    "species": "human",
+    "action": "cook-chop",
+    "direction": "left"
   },
   {
     "id": "player-cooking-02",
@@ -4800,7 +4802,9 @@
       96,
       96
     ],
-    "species": "human"
+    "species": "human",
+    "action": "cook-pan-toss",
+    "direction": "left"
   },
   {
     "id": "player-cooking-03",
@@ -4814,7 +4818,9 @@
       96,
       96
     ],
-    "species": "human"
+    "species": "human",
+    "action": "cook-stir",
+    "direction": "left"
   },
   {
     "id": "player-cooking-04",
@@ -4828,7 +4834,9 @@
       96,
       96
     ],
-    "species": "human"
+    "species": "human",
+    "action": "carry-plate",
+    "direction": "left"
   },
   {
     "id": "player-cooking-05",
@@ -4842,7 +4850,9 @@
       96,
       96
     ],
-    "species": "human"
+    "species": "human",
+    "action": "handoff-food",
+    "direction": "left"
   },
   {
     "id": "player-cooking-06",
@@ -4856,7 +4866,9 @@
       96,
       96
     ],
-    "species": "human"
+    "species": "human",
+    "action": "serve-food",
+    "direction": "left"
   },
   {
     "id": "player-work-01",
@@ -4870,7 +4882,9 @@
       96,
       96
     ],
-    "species": "human"
+    "species": "human",
+    "action": "hoe",
+    "direction": "left"
   },
   {
     "id": "player-work-02",
@@ -4884,7 +4898,9 @@
       96,
       96
     ],
-    "species": "human"
+    "species": "human",
+    "action": "plant-seeds",
+    "direction": "left"
   },
   {
     "id": "player-work-03",
@@ -4898,7 +4914,9 @@
       96,
       96
     ],
-    "species": "human"
+    "species": "human",
+    "action": "water-plants",
+    "direction": "left"
   },
   {
     "id": "player-work-04",
@@ -4912,7 +4930,9 @@
       96,
       96
     ],
-    "species": "human"
+    "species": "human",
+    "action": "harvest-crop",
+    "direction": "left"
   },
   {
     "id": "player-work-05",
@@ -4926,7 +4946,9 @@
       96,
       96
     ],
-    "species": "human"
+    "species": "human",
+    "action": "cast-line",
+    "direction": "left"
   },
   {
     "id": "player-work-06",
@@ -4940,7 +4962,9 @@
       96,
       96
     ],
-    "species": "human"
+    "species": "human",
+    "action": "wait-fishing",
+    "direction": "left"
   },
   {
     "id": "player-work-07",
@@ -4954,7 +4978,9 @@
       96,
       96
     ],
-    "species": "human"
+    "species": "human",
+    "action": "reel-fish",
+    "direction": "left"
   },
   {
     "id": "player-work-08",
@@ -4968,7 +4994,9 @@
       96,
       96
     ],
-    "species": "human"
+    "species": "human",
+    "action": "feed-livestock",
+    "direction": "left"
   },
   {
     "id": "player-work-09",
@@ -4982,7 +5010,9 @@
       96,
       96
     ],
-    "species": "human"
+    "species": "human",
+    "action": "pet-livestock",
+    "direction": "left"
   },
   {
     "id": "player-work-10",
@@ -4996,7 +5026,9 @@
       96,
       96
     ],
-    "species": "human"
+    "species": "human",
+    "action": "milk",
+    "direction": "left"
   },
   {
     "id": "player-work-11",
@@ -5010,7 +5042,9 @@
       96,
       96
     ],
-    "species": "human"
+    "species": "human",
+    "action": "collect-eggs",
+    "direction": "left"
   },
   {
     "id": "player-work-12",
@@ -5024,7 +5058,9 @@
       96,
       96
     ],
-    "species": "human"
+    "species": "human",
+    "action": "open-bookshelf",
+    "direction": "left"
   },
   {
     "id": "player-work-13",
@@ -5038,7 +5074,9 @@
       96,
       96
     ],
-    "species": "human"
+    "species": "human",
+    "action": "approve-ledger",
+    "direction": "left"
   },
   {
     "id": "adventurer-01-static-down",
@@ -32525,5 +32563,77 @@
     ],
     "interaction": false,
     "character": "belpina"
+  },
+  {
+    "id": "exp-kitchen-wooden-serving-tray",
+    "title": "확장 · 나무 배식 쟁반",
+    "category": "소품 및 이펙트",
+    "kind": "sprite",
+    "frames": 1,
+    "size": [
+      32,
+      32
+    ],
+    "interaction": false,
+    "designAssumption": "좌우 손잡이와 낮은 테두리가 있는 빈 요리 운반 소품. 실제 두 손 연결은 미검증.",
+    "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증"
+  },
+  {
+    "id": "exp-kitchen-dough-rolling-pin",
+    "title": "확장 · 반죽 밀대",
+    "category": "소품 및 이펙트",
+    "kind": "sprite",
+    "frames": 1,
+    "size": [
+      32,
+      32
+    ],
+    "interaction": false,
+    "designAssumption": "중심 원통과 양 끝 손잡이가 구분되는 빵 반죽용 별도 소품. 도마와 합성은 미검증.",
+    "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증"
+  },
+  {
+    "id": "exp-kitchen-broth-steam-loop",
+    "title": "확장 · 조리 중 국물 김",
+    "category": "소품 및 이펙트",
+    "kind": "animation",
+    "frames": 4,
+    "size": [
+      24,
+      24
+    ],
+    "interaction": false,
+    "designAssumption": "기존 김 정지 PNG를 유지하고 위로 퍼지고 흐려지는 별도 반복 레이어를 제작했다.",
+    "action": "steam",
+    "separateParticles": true,
+    "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증"
+  },
+  {
+    "id": "exp-kitchen-hearth-tongs",
+    "title": "확장 · 손에 드는 화덕 집게",
+    "category": "소품 및 이펙트",
+    "kind": "sprite",
+    "frames": 1,
+    "size": [
+      24,
+      24
+    ],
+    "interaction": false,
+    "designAssumption": "화덕·빵 조리용 손 소품. 길게 이어진 손잡이와 작게 여닫는 집게턱으로 짜임을 구분한다.",
+    "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증"
+  },
+  {
+    "id": "exp-kitchen-earthen-bowl",
+    "title": "확장 · 국물용 빈 질그릇",
+    "category": "소품 및 이펙트",
+    "kind": "sprite",
+    "frames": 1,
+    "size": [
+      24,
+      24
+    ],
+    "interaction": false,
+    "designAssumption": "국물·배식 동작 등에 합성할 수 있는 별도 빈 질그릇. 기존 평평한 접시와 깊은 식기형을 구분한다.",
+    "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증"
   }
 ]
