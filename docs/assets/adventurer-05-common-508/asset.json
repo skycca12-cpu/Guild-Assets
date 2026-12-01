@@ -1,0 +1,25 @@
+{
+  "pngs": [
+    "adventurer-05_seated_01.png",
+    "adventurer-05_seated_02.png",
+    "adventurer-05_seated_03.png",
+    "adventurer-05_seated_04.png"
+  ],
+  "durationsMs": [
+    430,
+    340,
+    220,
+    410
+  ],
+  "footAnchor": {
+    "x": 48,
+    "y": 92
+  },
+  "sheet": "adventurer-05_seated_sheet.png",
+  "gif": "adventurer-05_seated_loop.gif",
+  "gifLayout": "elena-review",
+  "preview": "adventurer-05_seated_preview.png",
+  "sourceMetadata": "adventurer-05_seated_animation.json",
+  "loop": true,
+  "notes": "승인된 좌측 원화 기준입니다. 실제 게임에서 캐릭터와 소품의 배치, 앵커 및 전환은 미검증입니다. GIF는 검수용 반복입니다."
+}

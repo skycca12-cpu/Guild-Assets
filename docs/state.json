@@ -12675,7 +12675,7 @@
       "species": "succubus",
       "action": "reception-checkin",
       "direction": "down",
-      "status": "complete",
+      "status": "revision",
       "files": {
         "pngs": [
           "belpina_reception-checkin_01.png",
@@ -12707,7 +12707,14 @@
         250,
         220
       ],
-      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다.",
+      "review": {
+        "pending": true,
+        "note": "검수 기준 커밋 `806fa8d1990f42bee77a8083cbec78a1d5793bf9` (2026-12-01). R09 / motion-v1. #2의 브람 수정과는 별개의 벨피나 신규 모션이며, 열린 이슈 및 벨피나 검색에서 동일 항목을 찾지 못함.\n\n- 기준: `docs/assets/belpina-static-down/belpina-static-down.png` (96×96 정면 정지).\n- 대상: `docs/assets/belpina-run-down/belpina_run_sheet.png`의 1~6번, 특히 `docs/assets/belpina-run-down/belpina_run_01.png`, `docs/assets/belpina-run-down/belpina_run_05.png` 실제 개별 PNG도 열어 비교. 정면 얼굴 주변 및 좌우 뿔 배치가 정지 기준보다 좁아 보임. 하중을 받는 5번에서도 머리 실루엣이 축소됨.\n- 실측: 시트의 각 96×96 셀 및 정지 PNG에서 alpha>127인 최상단부터 25행의 불투명 영역 가로 바운딩 폭을 동일 방식으로 측정. 정지 43px(전체 높이 85px), 달리기 1~6번 39/38/39/37/35/39px. 5번 전체 높이 83px인데 상단 폭 35px(-18.6%), 상단 영역 픽셀 수 793→570. 머리카락을 포함한 실루엣 측정이며 실제 두개골 크기/골격 변화의 직접 측정은 아님. 정상적인 달리기 기울임·머리카락 관성은 허용하되 정면에서 양쪽 뿔/얼굴 자체가 지나치게 좁아지는 외형 차이는 수정 대상으로 판단.\n- 수정 기준: 정면 기준 원화의 얼굴·뿔 간격·머리 비율 및 체형을 보존해 필요한 프레임만 재작화. 머리카락/의상의 자연스러운 움직임과 하중에 따른 높이 변화는 유지. 좌우/후면 달리기는 기준과 비교하되 정상 원근을 오류로 보지 말고 확인된 문제만 수정. PNG 개별 프레임·시트·GIF·JSON 및 확대/18px 출력과 루프를 재검수하고 수정 전후 증거를 남길 것. 다른 정상 에셋 재작업 불필요. 이번 검수의 실제 GIF 재생·게임 렌더링은 미검증.",
+        "at": "2026-12-01T18:34:18Z",
+        "source": "github",
+        "url": "https://github.com/skycca12-cpu/Guild-Assets/issues/14"
+      }
     },
     {
       "id": "belpina-reception-06",
@@ -12724,7 +12731,7 @@
       "species": "succubus",
       "action": "reception-tidy",
       "direction": "down",
-      "status": "complete",
+      "status": "revision",
       "files": {
         "pngs": [
           "belpina_reception-tidy_01.png",
@@ -12756,7 +12763,14 @@
         250,
         200
       ],
-      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다.",
+      "review": {
+        "pending": true,
+        "note": "검수 기준 커밋 `806fa8d1990f42bee77a8083cbec78a1d5793bf9` (2026-12-01). R09 / motion-v1. #2의 브람 수정과는 별개의 벨피나 신규 모션이며, 열린 이슈 및 벨피나 검색에서 동일 항목을 찾지 못함.\n\n- 기준: `docs/assets/belpina-static-down/belpina-static-down.png` (96×96 정면 정지).\n- 대상: `docs/assets/belpina-run-down/belpina_run_sheet.png`의 1~6번, 특히 `docs/assets/belpina-run-down/belpina_run_01.png`, `docs/assets/belpina-run-down/belpina_run_05.png` 실제 개별 PNG도 열어 비교. 정면 얼굴 주변 및 좌우 뿔 배치가 정지 기준보다 좁아 보임. 하중을 받는 5번에서도 머리 실루엣이 축소됨.\n- 실측: 시트의 각 96×96 셀 및 정지 PNG에서 alpha>127인 최상단부터 25행의 불투명 영역 가로 바운딩 폭을 동일 방식으로 측정. 정지 43px(전체 높이 85px), 달리기 1~6번 39/38/39/37/35/39px. 5번 전체 높이 83px인데 상단 폭 35px(-18.6%), 상단 영역 픽셀 수 793→570. 머리카락을 포함한 실루엣 측정이며 실제 두개골 크기/골격 변화의 직접 측정은 아님. 정상적인 달리기 기울임·머리카락 관성은 허용하되 정면에서 양쪽 뿔/얼굴 자체가 지나치게 좁아지는 외형 차이는 수정 대상으로 판단.\n- 수정 기준: 정면 기준 원화의 얼굴·뿔 간격·머리 비율 및 체형을 보존해 필요한 프레임만 재작화. 머리카락/의상의 자연스러운 움직임과 하중에 따른 높이 변화는 유지. 좌우/후면 달리기는 기준과 비교하되 정상 원근을 오류로 보지 말고 확인된 문제만 수정. PNG 개별 프레임·시트·GIF·JSON 및 확대/18px 출력과 루프를 재검수하고 수정 전후 증거를 남길 것. 다른 정상 에셋 재작업 불필요. 이번 검수의 실제 GIF 재생·게임 렌더링은 미검증.",
+        "at": "2026-12-01T18:34:18Z",
+        "source": "github",
+        "url": "https://github.com/skycca12-cpu/Guild-Assets/issues/14"
+      }
     },
     {
       "id": "belpina-reception-07",
@@ -12773,7 +12787,7 @@
       "species": "succubus",
       "action": "reception-explain",
       "direction": "down",
-      "status": "complete",
+      "status": "revision",
       "files": {
         "pngs": [
           "belpina_reception-explain_01.png",
@@ -12805,7 +12819,14 @@
         340,
         230
       ],
-      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다.",
+      "review": {
+        "pending": true,
+        "note": "검수 기준 커밋 `806fa8d1990f42bee77a8083cbec78a1d5793bf9` (2026-12-01). R09 / motion-v1. #2의 브람 수정과는 별개의 벨피나 신규 모션이며, 열린 이슈 및 벨피나 검색에서 동일 항목을 찾지 못함.\n\n- 기준: `docs/assets/belpina-static-down/belpina-static-down.png` (96×96 정면 정지).\n- 대상: `docs/assets/belpina-run-down/belpina_run_sheet.png`의 1~6번, 특히 `docs/assets/belpina-run-down/belpina_run_01.png`, `docs/assets/belpina-run-down/belpina_run_05.png` 실제 개별 PNG도 열어 비교. 정면 얼굴 주변 및 좌우 뿔 배치가 정지 기준보다 좁아 보임. 하중을 받는 5번에서도 머리 실루엣이 축소됨.\n- 실측: 시트의 각 96×96 셀 및 정지 PNG에서 alpha>127인 최상단부터 25행의 불투명 영역 가로 바운딩 폭을 동일 방식으로 측정. 정지 43px(전체 높이 85px), 달리기 1~6번 39/38/39/37/35/39px. 5번 전체 높이 83px인데 상단 폭 35px(-18.6%), 상단 영역 픽셀 수 793→570. 머리카락을 포함한 실루엣 측정이며 실제 두개골 크기/골격 변화의 직접 측정은 아님. 정상적인 달리기 기울임·머리카락 관성은 허용하되 정면에서 양쪽 뿔/얼굴 자체가 지나치게 좁아지는 외형 차이는 수정 대상으로 판단.\n- 수정 기준: 정면 기준 원화의 얼굴·뿔 간격·머리 비율 및 체형을 보존해 필요한 프레임만 재작화. 머리카락/의상의 자연스러운 움직임과 하중에 따른 높이 변화는 유지. 좌우/후면 달리기는 기준과 비교하되 정상 원근을 오류로 보지 말고 확인된 문제만 수정. PNG 개별 프레임·시트·GIF·JSON 및 확대/18px 출력과 루프를 재검수하고 수정 전후 증거를 남길 것. 다른 정상 에셋 재작업 불필요. 이번 검수의 실제 GIF 재생·게임 렌더링은 미검증.",
+        "at": "2026-12-01T18:34:18Z",
+        "source": "github",
+        "url": "https://github.com/skycca12-cpu/Guild-Assets/issues/14"
+      }
     },
     {
       "id": "cook-cooking-01",
@@ -21616,7 +21637,7 @@
       "role": "trail-guide",
       "action": "board-read",
       "direction": "left",
-      "status": "complete",
+      "status": "revision",
       "files": {
         "pngs": [
           "adventurer-05_board-read_01.png",
@@ -21650,9 +21671,9 @@
       ],
       "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다.",
       "review": {
-        "pending": false,
+        "pending": true,
         "note": "2026-12-01 독립 QA / R09 / 기준 main 커밋 `673ad9a21487b5922856a57da2b0cd994b36aa63`. 전체 이슈 목록 및 `adventurer-05` 검색에서 동일 대상 이슈 없음.\n\n## 실제 관찰\n기준 `docs/assets/adventurer-05-static-left/adventurer-05-static-left.png`, `docs/assets/adventurer-05-idle-left/adventurer-05_idle_left_sheet.png` 및 `docs/assets/adventurer-05-walk-left/adventurer-05_walk_left_sheet.png` 실제 PNG를 아래 4개 실제 시트와 비교했다. 방향은 모든 애니메이션 JSON에서 `left`.\n\n- `docs/assets/adventurer-05-action-01/adventurer-05_board-read_sheet.png` F1–4 (특히 중립 F1/F4).\n- `docs/assets/adventurer-05-action-02/adventurer-05_archive-read_sheet.png` F1–4.\n- `docs/assets/adventurer-05-action-04/adventurer-05_armor-check_sheet.png` F1–4 (개별 `adventurer-05_armor-check_01.png` 직접 확인, 중립 F1/F4).\n- `docs/assets/adventurer-05-action-10/adventurer-05_open-chest_sheet.png` F1–4 (개별 `adventurer-05_open-chest_04.png` 직접 확인, 중립 F1).\n\n기준의 짙은 곱슬머리에는 밝은 테두리와 굵은 물결형 컬이 있으며 큰 눈 및 밝은 얼굴 명암이 특징이다. 위 4개 행동에서는 머리 전체가 작은 둥근 덩어리 패턴으로 바뀌고 컬 하이라이트·외곽이 다르며 눈과 코/볼 윤곽, 망토의 접힘/명암도 달라진다. 확대 프리뷰(01/04/10)와 하단 18px 예시에서 확인. 고개 회전이나 굽힘이 없는 중립 F1에서도 나타나므로 단순 원근·자연스러운 머리카락 움직임으로 설명되지 않는다. 실제 골격의 길이 변화는 측정하지 않았으므로 단정하지 않는다. 비교용 `docs/assets/adventurer-05-action-03/adventurer-05_gear-wipe_sheet.png` 및 06–09의 시트는 기준과 유사한 굵은 컬/얼굴을 보존하고 있다. 4개 대상의 animation-review.json은 identity=true로 기록돼 있어 재검수가 필요하다.\n\n## 수정/합격 기준\n좌측 정지 및 대기 기준의 눈·얼굴 윤곽·곱슬머리 컬 크기와 밝은 테두리·머리 볼륨·망토/의상 명암을 유지하고, 해당 4개 동작의 필요한 프레임만 재작화. 중립 F1/F4(해당 시)부터 기준과 일치시킨 후 중간 프레임의 자연스러운 손/무릎 움직임 및 겹침은 보존. 다른 정상 동작/종족 전체 재작업 금지. PNG/시트/GIF/JSON과 확대 및 18px, 실제 재생에서 수정 전후를 나란히 확인하고 identity 검수 근거를 갱신. GIF 4개는 현재 각 4프레임 및 프레임별 시간 JSON 일치(실제 GIF의 블록 파싱); GIF 픽셀 및 연속 재생, 실제 게임 검수는 독립 QA 미검증. GIF는 프리뷰 무한 반복이므로 게임 JSON의 loop=false와 차이 자체를 결함으로 등록하지 않음.\n\n원본 및 main은 독립 QA가 수정하지 않았다.",
-        "at": "2026-12-01T08:52:03Z",
+        "at": "2026-12-01T18:26:24Z",
         "source": "github",
         "url": "https://github.com/skycca12-cpu/Guild-Assets/issues/15"
       }
@@ -21673,7 +21694,7 @@
       "role": "trail-guide",
       "action": "archive-read",
       "direction": "left",
-      "status": "complete",
+      "status": "revision",
       "files": {
         "pngs": [
           "adventurer-05_archive-read_01.png",
@@ -21707,9 +21728,9 @@
       ],
       "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다.",
       "review": {
-        "pending": false,
+        "pending": true,
         "note": "2026-12-01 독립 QA / R09 / 기준 main 커밋 `673ad9a21487b5922856a57da2b0cd994b36aa63`. 전체 이슈 목록 및 `adventurer-05` 검색에서 동일 대상 이슈 없음.\n\n## 실제 관찰\n기준 `docs/assets/adventurer-05-static-left/adventurer-05-static-left.png`, `docs/assets/adventurer-05-idle-left/adventurer-05_idle_left_sheet.png` 및 `docs/assets/adventurer-05-walk-left/adventurer-05_walk_left_sheet.png` 실제 PNG를 아래 4개 실제 시트와 비교했다. 방향은 모든 애니메이션 JSON에서 `left`.\n\n- `docs/assets/adventurer-05-action-01/adventurer-05_board-read_sheet.png` F1–4 (특히 중립 F1/F4).\n- `docs/assets/adventurer-05-action-02/adventurer-05_archive-read_sheet.png` F1–4.\n- `docs/assets/adventurer-05-action-04/adventurer-05_armor-check_sheet.png` F1–4 (개별 `adventurer-05_armor-check_01.png` 직접 확인, 중립 F1/F4).\n- `docs/assets/adventurer-05-action-10/adventurer-05_open-chest_sheet.png` F1–4 (개별 `adventurer-05_open-chest_04.png` 직접 확인, 중립 F1).\n\n기준의 짙은 곱슬머리에는 밝은 테두리와 굵은 물결형 컬이 있으며 큰 눈 및 밝은 얼굴 명암이 특징이다. 위 4개 행동에서는 머리 전체가 작은 둥근 덩어리 패턴으로 바뀌고 컬 하이라이트·외곽이 다르며 눈과 코/볼 윤곽, 망토의 접힘/명암도 달라진다. 확대 프리뷰(01/04/10)와 하단 18px 예시에서 확인. 고개 회전이나 굽힘이 없는 중립 F1에서도 나타나므로 단순 원근·자연스러운 머리카락 움직임으로 설명되지 않는다. 실제 골격의 길이 변화는 측정하지 않았으므로 단정하지 않는다. 비교용 `docs/assets/adventurer-05-action-03/adventurer-05_gear-wipe_sheet.png` 및 06–09의 시트는 기준과 유사한 굵은 컬/얼굴을 보존하고 있다. 4개 대상의 animation-review.json은 identity=true로 기록돼 있어 재검수가 필요하다.\n\n## 수정/합격 기준\n좌측 정지 및 대기 기준의 눈·얼굴 윤곽·곱슬머리 컬 크기와 밝은 테두리·머리 볼륨·망토/의상 명암을 유지하고, 해당 4개 동작의 필요한 프레임만 재작화. 중립 F1/F4(해당 시)부터 기준과 일치시킨 후 중간 프레임의 자연스러운 손/무릎 움직임 및 겹침은 보존. 다른 정상 동작/종족 전체 재작업 금지. PNG/시트/GIF/JSON과 확대 및 18px, 실제 재생에서 수정 전후를 나란히 확인하고 identity 검수 근거를 갱신. GIF 4개는 현재 각 4프레임 및 프레임별 시간 JSON 일치(실제 GIF의 블록 파싱); GIF 픽셀 및 연속 재생, 실제 게임 검수는 독립 QA 미검증. GIF는 프리뷰 무한 반복이므로 게임 JSON의 loop=false와 차이 자체를 결함으로 등록하지 않음.\n\n원본 및 main은 독립 QA가 수정하지 않았다.",
-        "at": "2026-12-01T08:52:03Z",
+        "at": "2026-12-01T18:26:24Z",
         "source": "github",
         "url": "https://github.com/skycca12-cpu/Guild-Assets/issues/15"
       }
@@ -21780,7 +21801,7 @@
       "role": "trail-guide",
       "action": "armor-check",
       "direction": "left",
-      "status": "complete",
+      "status": "revision",
       "files": {
         "pngs": [
           "adventurer-05_armor-check_01.png",
@@ -21814,9 +21835,9 @@
       ],
       "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다.",
       "review": {
-        "pending": false,
+        "pending": true,
         "note": "2026-12-01 독립 QA / R09 / 기준 main 커밋 `673ad9a21487b5922856a57da2b0cd994b36aa63`. 전체 이슈 목록 및 `adventurer-05` 검색에서 동일 대상 이슈 없음.\n\n## 실제 관찰\n기준 `docs/assets/adventurer-05-static-left/adventurer-05-static-left.png`, `docs/assets/adventurer-05-idle-left/adventurer-05_idle_left_sheet.png` 및 `docs/assets/adventurer-05-walk-left/adventurer-05_walk_left_sheet.png` 실제 PNG를 아래 4개 실제 시트와 비교했다. 방향은 모든 애니메이션 JSON에서 `left`.\n\n- `docs/assets/adventurer-05-action-01/adventurer-05_board-read_sheet.png` F1–4 (특히 중립 F1/F4).\n- `docs/assets/adventurer-05-action-02/adventurer-05_archive-read_sheet.png` F1–4.\n- `docs/assets/adventurer-05-action-04/adventurer-05_armor-check_sheet.png` F1–4 (개별 `adventurer-05_armor-check_01.png` 직접 확인, 중립 F1/F4).\n- `docs/assets/adventurer-05-action-10/adventurer-05_open-chest_sheet.png` F1–4 (개별 `adventurer-05_open-chest_04.png` 직접 확인, 중립 F1).\n\n기준의 짙은 곱슬머리에는 밝은 테두리와 굵은 물결형 컬이 있으며 큰 눈 및 밝은 얼굴 명암이 특징이다. 위 4개 행동에서는 머리 전체가 작은 둥근 덩어리 패턴으로 바뀌고 컬 하이라이트·외곽이 다르며 눈과 코/볼 윤곽, 망토의 접힘/명암도 달라진다. 확대 프리뷰(01/04/10)와 하단 18px 예시에서 확인. 고개 회전이나 굽힘이 없는 중립 F1에서도 나타나므로 단순 원근·자연스러운 머리카락 움직임으로 설명되지 않는다. 실제 골격의 길이 변화는 측정하지 않았으므로 단정하지 않는다. 비교용 `docs/assets/adventurer-05-action-03/adventurer-05_gear-wipe_sheet.png` 및 06–09의 시트는 기준과 유사한 굵은 컬/얼굴을 보존하고 있다. 4개 대상의 animation-review.json은 identity=true로 기록돼 있어 재검수가 필요하다.\n\n## 수정/합격 기준\n좌측 정지 및 대기 기준의 눈·얼굴 윤곽·곱슬머리 컬 크기와 밝은 테두리·머리 볼륨·망토/의상 명암을 유지하고, 해당 4개 동작의 필요한 프레임만 재작화. 중립 F1/F4(해당 시)부터 기준과 일치시킨 후 중간 프레임의 자연스러운 손/무릎 움직임 및 겹침은 보존. 다른 정상 동작/종족 전체 재작업 금지. PNG/시트/GIF/JSON과 확대 및 18px, 실제 재생에서 수정 전후를 나란히 확인하고 identity 검수 근거를 갱신. GIF 4개는 현재 각 4프레임 및 프레임별 시간 JSON 일치(실제 GIF의 블록 파싱); GIF 픽셀 및 연속 재생, 실제 게임 검수는 독립 QA 미검증. GIF는 프리뷰 무한 반복이므로 게임 JSON의 loop=false와 차이 자체를 결함으로 등록하지 않음.\n\n원본 및 main은 독립 QA가 수정하지 않았다.",
-        "at": "2026-12-01T08:52:03Z",
+        "at": "2026-12-01T18:26:24Z",
         "source": "github",
         "url": "https://github.com/skycca12-cpu/Guild-Assets/issues/15"
       }
@@ -22087,7 +22108,7 @@
       "role": "trail-guide",
       "action": "open-chest",
       "direction": "left",
-      "status": "complete",
+      "status": "revision",
       "files": {
         "pngs": [
           "adventurer-05_open-chest_01.png",
@@ -22121,9 +22142,9 @@
       ],
       "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다.",
       "review": {
-        "pending": false,
+        "pending": true,
         "note": "2026-12-01 독립 QA / R09 / 기준 main 커밋 `673ad9a21487b5922856a57da2b0cd994b36aa63`. 전체 이슈 목록 및 `adventurer-05` 검색에서 동일 대상 이슈 없음.\n\n## 실제 관찰\n기준 `docs/assets/adventurer-05-static-left/adventurer-05-static-left.png`, `docs/assets/adventurer-05-idle-left/adventurer-05_idle_left_sheet.png` 및 `docs/assets/adventurer-05-walk-left/adventurer-05_walk_left_sheet.png` 실제 PNG를 아래 4개 실제 시트와 비교했다. 방향은 모든 애니메이션 JSON에서 `left`.\n\n- `docs/assets/adventurer-05-action-01/adventurer-05_board-read_sheet.png` F1–4 (특히 중립 F1/F4).\n- `docs/assets/adventurer-05-action-02/adventurer-05_archive-read_sheet.png` F1–4.\n- `docs/assets/adventurer-05-action-04/adventurer-05_armor-check_sheet.png` F1–4 (개별 `adventurer-05_armor-check_01.png` 직접 확인, 중립 F1/F4).\n- `docs/assets/adventurer-05-action-10/adventurer-05_open-chest_sheet.png` F1–4 (개별 `adventurer-05_open-chest_04.png` 직접 확인, 중립 F1).\n\n기준의 짙은 곱슬머리에는 밝은 테두리와 굵은 물결형 컬이 있으며 큰 눈 및 밝은 얼굴 명암이 특징이다. 위 4개 행동에서는 머리 전체가 작은 둥근 덩어리 패턴으로 바뀌고 컬 하이라이트·외곽이 다르며 눈과 코/볼 윤곽, 망토의 접힘/명암도 달라진다. 확대 프리뷰(01/04/10)와 하단 18px 예시에서 확인. 고개 회전이나 굽힘이 없는 중립 F1에서도 나타나므로 단순 원근·자연스러운 머리카락 움직임으로 설명되지 않는다. 실제 골격의 길이 변화는 측정하지 않았으므로 단정하지 않는다. 비교용 `docs/assets/adventurer-05-action-03/adventurer-05_gear-wipe_sheet.png` 및 06–09의 시트는 기준과 유사한 굵은 컬/얼굴을 보존하고 있다. 4개 대상의 animation-review.json은 identity=true로 기록돼 있어 재검수가 필요하다.\n\n## 수정/합격 기준\n좌측 정지 및 대기 기준의 눈·얼굴 윤곽·곱슬머리 컬 크기와 밝은 테두리·머리 볼륨·망토/의상 명암을 유지하고, 해당 4개 동작의 필요한 프레임만 재작화. 중립 F1/F4(해당 시)부터 기준과 일치시킨 후 중간 프레임의 자연스러운 손/무릎 움직임 및 겹침은 보존. 다른 정상 동작/종족 전체 재작업 금지. PNG/시트/GIF/JSON과 확대 및 18px, 실제 재생에서 수정 전후를 나란히 확인하고 identity 검수 근거를 갱신. GIF 4개는 현재 각 4프레임 및 프레임별 시간 JSON 일치(실제 GIF의 블록 파싱); GIF 픽셀 및 연속 재생, 실제 게임 검수는 독립 QA 미검증. GIF는 프리뷰 무한 반복이므로 게임 JSON의 loop=false와 차이 자체를 결함으로 등록하지 않음.\n\n원본 및 main은 독립 QA가 수정하지 않았다.",
-        "at": "2026-12-01T08:52:03Z",
+        "at": "2026-12-01T18:26:24Z",
         "source": "github",
         "url": "https://github.com/skycca12-cpu/Guild-Assets/issues/15"
       }
@@ -22167,16 +22188,41 @@
       ],
       "species": "human",
       "role": "trail-guide",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "action": "seated",
+      "direction": "left",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "adventurer-05_seated_01.png",
+          "adventurer-05_seated_02.png",
+          "adventurer-05_seated_03.png",
+          "adventurer-05_seated_04.png"
+        ],
+        "metadata": "adventurer-05_seated_animation.json",
+        "sheet": "adventurer-05_seated_sheet.png",
+        "gif": "adventurer-05_seated_loop.gif",
+        "preview": "adventurer-05_seated_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796152246009646028,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "a6a1eef75883c8654a920930107cee658144502a54c1226241b5a126e1732497",
+        "visualNotes": "골반 좌면 및 부츠 y92 고정, F2 가슴 들숨, F3 눈감김, F4 복귀를 확인했다. 별도 검수자가 같은 GIF 두 주기, PNG·시트·타이밍을 확인했다. SHA-256 ce8c64bcd02ed4f3f46cc688bd53bbcb92933347931a67a444f322efdb016fe0.",
+        "visualCheckedAt": "2026-12-01T19:10:46.009442+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        430,
+        340,
+        220,
+        410
+      ],
+      "notes": "승인된 좌측 원화 기준입니다. 실제 게임에서 캐릭터와 소품의 배치, 앵커 및 전환은 미검증입니다. GIF는 검수용 반복입니다."
     },
     {
       "id": "adventurer-05-common-509",
@@ -22192,16 +22238,41 @@
       ],
       "species": "human",
       "role": "trail-guide",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "action": "stand",
+      "direction": "left",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "adventurer-05_stand_01.png",
+          "adventurer-05_stand_02.png",
+          "adventurer-05_stand_03.png",
+          "adventurer-05_stand_04.png"
+        ],
+        "metadata": "adventurer-05_stand_animation.json",
+        "sheet": "adventurer-05_stand_sheet.png",
+        "gif": "adventurer-05_stand_loop.gif",
+        "preview": "adventurer-05_stand_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796152246322847595,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "e0c5d84cc63cb8ea9b9cec9a59c7a8113b29e9f2cbce46f1faeec248fa7aceaa",
+        "visualNotes": "앞으로 숙이며 발 위에 무게를 옮긴 뒤 골반과 무릎이 펴진다. F4의 머리 외곽 폭 34px가 승인 대기 좌측과 일치했다. 별도 검수자가 같은 GIF 두 주기, PNG·시트·타이밍을 확인했다. SHA-256 f558fcdf2bc88bd4ab4c27ac9562c5ac897556b7d248ed33e14bfb198dfc0bd5.",
+        "visualCheckedAt": "2026-12-01T19:10:46.322652+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        190,
+        180,
+        150,
+        300
+      ],
+      "notes": "승인된 좌측 원화 기준입니다. 실제 게임에서 캐릭터와 소품의 배치, 앵커 및 전환은 미검증입니다. GIF는 검수용 반복입니다."
     },
     {
       "id": "adventurer-05-common-510",
@@ -22325,16 +22396,41 @@
       ],
       "species": "human",
       "role": "trail-guide",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "action": "read",
+      "direction": "left",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "adventurer-05_read_01.png",
+          "adventurer-05_read_02.png",
+          "adventurer-05_read_03.png",
+          "adventurer-05_read_04.png"
+        ],
+        "metadata": "adventurer-05_read_animation.json",
+        "sheet": "adventurer-05_read_sheet.png",
+        "gif": "adventurer-05_read_loop.gif",
+        "preview": "adventurer-05_read_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796152246646782240,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "1d709f8eef84a2b5a81e58c880f69b29bbe930fcc70dbea8d4fd509224929555",
+        "visualNotes": "앉아서 낮은 아래 손으로 받치고 위 손이 F2–3에서 장을 넘긴 뒤 되돌아온다. 서서 읽는 두 자세와 구별된다. 별도 검수자가 같은 GIF 두 주기, PNG·시트·타이밍을 확인했다. SHA-256 956992a5fcbd917c20a5ceb0e36e5e78f7de87260f3138dfd4d932287b490da1.",
+        "visualCheckedAt": "2026-12-01T19:10:46.646562+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        150,
+        110,
+        150,
+        140
+      ],
+      "notes": "승인된 좌측 원화 기준입니다. 실제 게임에서 캐릭터와 소품의 배치, 앵커 및 전환은 미검증입니다. GIF는 검수용 반복입니다."
     },
     {
       "id": "adventurer-05-common-513",
@@ -22350,16 +22446,41 @@
       ],
       "species": "human",
       "role": "trail-guide",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "action": "sleep",
+      "direction": "left",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "adventurer-05_sleep_01.png",
+          "adventurer-05_sleep_02.png",
+          "adventurer-05_sleep_03.png",
+          "adventurer-05_sleep_04.png"
+        ],
+        "metadata": "adventurer-05_sleep_animation.json",
+        "sheet": "adventurer-05_sleep_sheet.png",
+        "gif": "adventurer-05_sleep_loop.gif",
+        "preview": "adventurer-05_sleep_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796152246973197536,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "d65a2732a792ab57bde23eaaff216e15184cdfebeeb7119d9d992e3d68cb0d0f",
+        "visualNotes": "옆으로 굽은 무릎과 전완 위 머리의 지지점이 y76에 유지되며 흉곽 중심으로 완만히 호흡한다. 별도 검수자가 같은 GIF 두 주기, PNG·시트·타이밍을 확인했다. SHA-256 136f9a537232692432570ab0ea31606616089988f8aefd4e7e9c99887dd2ba16.",
+        "visualCheckedAt": "2026-12-01T19:10:46.972856+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        560,
+        450,
+        530,
+        430
+      ],
+      "notes": "승인된 좌측 원화 기준입니다. 실제 게임에서 캐릭터와 소품의 배치, 앵커 및 전환은 미검증입니다. GIF는 검수용 반복입니다."
     },
     {
       "id": "adventurer-05-common-514",
@@ -22400,16 +22521,41 @@
       ],
       "species": "human",
       "role": "trail-guide",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "action": "talk",
+      "direction": "left",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "adventurer-05_talk_01.png",
+          "adventurer-05_talk_02.png",
+          "adventurer-05_talk_03.png",
+          "adventurer-05_talk_04.png"
+        ],
+        "metadata": "adventurer-05_talk_animation.json",
+        "sheet": "adventurer-05_talk_sheet.png",
+        "gif": "adventurer-05_talk_loop.gif",
+        "preview": "adventurer-05_talk_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796152247284032881,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "ca625fbcc95d96feb437f7a7bd4f784dbbc6e97202cc7c52ee9b3f3dba74ece7",
+        "visualNotes": "상대 시선 방향으로 가슴 가까운 한 손을 짧게 펴고 이완하며 장화 접지가 유지된다. 별도 검수자가 같은 GIF 두 주기, PNG·시트·타이밍을 확인했다. SHA-256 456c167b20771f7fe1a8751cddfb465c107af1d32ff3bad6d5afc64eb4660216.",
+        "visualCheckedAt": "2026-12-01T19:10:47.283793+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        160,
+        110,
+        140,
+        140
+      ],
+      "notes": "승인된 좌측 원화 기준입니다. 실제 게임에서 캐릭터와 소품의 배치, 앵커 및 전환은 미검증입니다. GIF는 검수용 반복입니다."
     },
     {
       "id": "adventurer-05-common-516",
@@ -22425,16 +22571,41 @@
       ],
       "species": "human",
       "role": "trail-guide",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "action": "carry",
+      "direction": "left",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "adventurer-05_carry_01.png",
+          "adventurer-05_carry_02.png",
+          "adventurer-05_carry_03.png",
+          "adventurer-05_carry_04.png"
+        ],
+        "metadata": "adventurer-05_carry_animation.json",
+        "sheet": "adventurer-05_carry_sheet.png",
+        "gif": "adventurer-05_carry_loop.gif",
+        "preview": "adventurer-05_carry_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796152247611847239,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "4c9cfff099d6d1babec6f6e694e25798303cfe5c65f89d1279a241a8a2fc4fb8",
+        "visualNotes": "F1–2 근측 장화와 F3–4 원측 장화가 지지를 교대하며 두 팔이 낮게 하중을 받친다. 자세와 접지의 루프가 이어진다. 별도 검수자가 같은 GIF 두 주기, PNG·시트·타이밍을 확인했다. SHA-256 deebd86533f00310449d1d21c7d3be86ef86e106aac708f27e064a66e40fb928.",
+        "visualCheckedAt": "2026-12-01T19:10:47.611605+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        120,
+        100,
+        120,
+        100
+      ],
+      "notes": "승인된 좌측 원화 기준입니다. 실제 게임에서 캐릭터와 소품의 배치, 앵커 및 전환은 미검증입니다. GIF는 검수용 반복입니다."
     },
     {
       "id": "adventurer-05-common-517",
@@ -22450,16 +22621,41 @@
       ],
       "species": "human",
       "role": "trail-guide",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "action": "deliver",
+      "direction": "left",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "adventurer-05_deliver_01.png",
+          "adventurer-05_deliver_02.png",
+          "adventurer-05_deliver_03.png",
+          "adventurer-05_deliver_04.png"
+        ],
+        "metadata": "adventurer-05_deliver_animation.json",
+        "sheet": "adventurer-05_deliver_sheet.png",
+        "gif": "adventurer-05_deliver_loop.gif",
+        "preview": "adventurer-05_deliver_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796152247940230478,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "d9310f4b27917542ab21c6f5b04c29451b48361f18fc315551866a5deeef9a5c",
+        "visualNotes": "두 손을 낮게 받치고 짧은 앞 스텝에서 팔을 펴 건넨 뒤 무게를 돌아온다. 별도 검수자가 같은 GIF 두 주기, PNG·시트·타이밍을 확인했다. SHA-256 5c013338f20865eee43ee01ef6a22e5874c696f37e6982a89d7108067ec051d4.",
+        "visualCheckedAt": "2026-12-01T19:10:47.940014+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        140,
+        100,
+        170,
+        160
+      ],
+      "notes": "승인된 좌측 원화 기준입니다. 실제 게임에서 캐릭터와 소품의 배치, 앵커 및 전환은 미검증입니다. GIF는 검수용 반복입니다."
     },
     {
       "id": "adventurer-05-common-518",
@@ -70562,7 +70758,7 @@
       "action": "run",
       "species": "succubus",
       "integration": "게임에서 달리기 속도·사용 여부 검증 필요",
-      "status": "complete",
+      "status": "revision",
       "files": {
         "pngs": [
           "belpina_run_01.png",
@@ -70600,9 +70796,9 @@
       ],
       "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다.",
       "review": {
-        "pending": false,
+        "pending": true,
         "note": "검수 기준 커밋 `806fa8d1990f42bee77a8083cbec78a1d5793bf9` (2026-12-01). R09 / motion-v1. #2의 브람 수정과는 별개의 벨피나 신규 모션이며, 열린 이슈 및 벨피나 검색에서 동일 항목을 찾지 못함.\n\n- 기준: `docs/assets/belpina-static-down/belpina-static-down.png` (96×96 정면 정지).\n- 대상: `docs/assets/belpina-run-down/belpina_run_sheet.png`의 1~6번, 특히 `docs/assets/belpina-run-down/belpina_run_01.png`, `docs/assets/belpina-run-down/belpina_run_05.png` 실제 개별 PNG도 열어 비교. 정면 얼굴 주변 및 좌우 뿔 배치가 정지 기준보다 좁아 보임. 하중을 받는 5번에서도 머리 실루엣이 축소됨.\n- 실측: 시트의 각 96×96 셀 및 정지 PNG에서 alpha>127인 최상단부터 25행의 불투명 영역 가로 바운딩 폭을 동일 방식으로 측정. 정지 43px(전체 높이 85px), 달리기 1~6번 39/38/39/37/35/39px. 5번 전체 높이 83px인데 상단 폭 35px(-18.6%), 상단 영역 픽셀 수 793→570. 머리카락을 포함한 실루엣 측정이며 실제 두개골 크기/골격 변화의 직접 측정은 아님. 정상적인 달리기 기울임·머리카락 관성은 허용하되 정면에서 양쪽 뿔/얼굴 자체가 지나치게 좁아지는 외형 차이는 수정 대상으로 판단.\n- 수정 기준: 정면 기준 원화의 얼굴·뿔 간격·머리 비율 및 체형을 보존해 필요한 프레임만 재작화. 머리카락/의상의 자연스러운 움직임과 하중에 따른 높이 변화는 유지. 좌우/후면 달리기는 기준과 비교하되 정상 원근을 오류로 보지 말고 확인된 문제만 수정. PNG 개별 프레임·시트·GIF·JSON 및 확대/18px 출력과 루프를 재검수하고 수정 전후 증거를 남길 것. 다른 정상 에셋 재작업 불필요. 이번 검수의 실제 GIF 재생·게임 렌더링은 미검증.",
-        "at": "2026-12-01T03:25:27Z",
+        "at": "2026-12-01T18:34:18Z",
         "source": "github",
         "url": "https://github.com/skycca12-cpu/Guild-Assets/issues/14"
       }
@@ -70677,7 +70873,7 @@
       "action": "run",
       "species": "succubus",
       "integration": "게임에서 달리기 속도·사용 여부 검증 필요",
-      "status": "complete",
+      "status": "revision",
       "files": {
         "pngs": [
           "belpina_run_01.png",
@@ -70715,9 +70911,9 @@
       ],
       "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다.",
       "review": {
-        "pending": false,
+        "pending": true,
         "note": "검수 기준 커밋 `806fa8d1990f42bee77a8083cbec78a1d5793bf9` (2026-12-01). R09 / motion-v1. #2의 브람 수정과는 별개의 벨피나 신규 모션이며, 열린 이슈 및 벨피나 검색에서 동일 항목을 찾지 못함.\n\n- 기준: `docs/assets/belpina-static-down/belpina-static-down.png` (96×96 정면 정지).\n- 대상: `docs/assets/belpina-run-down/belpina_run_sheet.png`의 1~6번, 특히 `docs/assets/belpina-run-down/belpina_run_01.png`, `docs/assets/belpina-run-down/belpina_run_05.png` 실제 개별 PNG도 열어 비교. 정면 얼굴 주변 및 좌우 뿔 배치가 정지 기준보다 좁아 보임. 하중을 받는 5번에서도 머리 실루엣이 축소됨.\n- 실측: 시트의 각 96×96 셀 및 정지 PNG에서 alpha>127인 최상단부터 25행의 불투명 영역 가로 바운딩 폭을 동일 방식으로 측정. 정지 43px(전체 높이 85px), 달리기 1~6번 39/38/39/37/35/39px. 5번 전체 높이 83px인데 상단 폭 35px(-18.6%), 상단 영역 픽셀 수 793→570. 머리카락을 포함한 실루엣 측정이며 실제 두개골 크기/골격 변화의 직접 측정은 아님. 정상적인 달리기 기울임·머리카락 관성은 허용하되 정면에서 양쪽 뿔/얼굴 자체가 지나치게 좁아지는 외형 차이는 수정 대상으로 판단.\n- 수정 기준: 정면 기준 원화의 얼굴·뿔 간격·머리 비율 및 체형을 보존해 필요한 프레임만 재작화. 머리카락/의상의 자연스러운 움직임과 하중에 따른 높이 변화는 유지. 좌우/후면 달리기는 기준과 비교하되 정상 원근을 오류로 보지 말고 확인된 문제만 수정. PNG 개별 프레임·시트·GIF·JSON 및 확대/18px 출력과 루프를 재검수하고 수정 전후 증거를 남길 것. 다른 정상 에셋 재작업 불필요. 이번 검수의 실제 GIF 재생·게임 렌더링은 미검증.",
-        "at": "2026-12-01T03:25:27Z",
+        "at": "2026-12-01T18:34:18Z",
         "source": "github",
         "url": "https://github.com/skycca12-cpu/Guild-Assets/issues/14"
       }
@@ -77469,6 +77665,214 @@
         220
       ],
       "notes": "마른 흙이 작은 충격으로 들렸다가 수평으로 퍼져 지면 가까이 내려온다."
+    },
+    {
+      "frames": 6,
+      "kind": "animation",
+      "interaction": false,
+      "id": "exp-light-torch-ember-release",
+      "title": "확장 · 횃불에서 떨어져 나온 불씨",
+      "category": "소품 및 이펙트",
+      "size": [
+        24,
+        24
+      ],
+      "designAssumption": "작은 불씨가 낮게 밝아지고 뜨거운 공기에 밀려 비스듬히 오릅니다. 상단에서 가장 둥글고 밝은 부분이 사라지면서 재가 옆으로 이동하고 조금 내려옵니다.",
+      "action": "light-torch-ember-release",
+      "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "exp-light-torch-ember-release-01.png",
+          "exp-light-torch-ember-release-02.png",
+          "exp-light-torch-ember-release-03.png",
+          "exp-light-torch-ember-release-04.png",
+          "exp-light-torch-ember-release-05.png",
+          "exp-light-torch-ember-release-06.png"
+        ],
+        "metadata": "asset.json",
+        "sheet": "exp-light-torch-ember-release-sheet.png",
+        "gif": "exp-light-torch-ember-release-loop.gif",
+        "preview": "visual-board.png"
+      },
+      "errors": [],
+      "updated": 1796152280834086772,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "4947354d7af0f19426d07b441de049fbc2a31dc8f18412bea1873271576cda77",
+        "visualNotes": "18px 최근접 결과가 모두 보이며 프레임 점유 픽셀 수는 [8, 13, 15, 15, 11, 6]입니다. 밝은 불씨가 짧은 대각선 꼬리와 함께 이동하며 마지막 두 장은 가장자리가 붉어지고 밝은 중심이 작아집니다. 독립 검수: 불씨가 뜨다가 휘고 식으면서 조금 떨어진다. 저장된 GIF를 FFmpeg로 두 번 디코딩해 순서, 프레임 시간과 24px·18px 출력이 일치했습니다. 밝은 불씨가 짧은 대각선 꼬리와 함께 이동하며 마지막 두 장은 가장자리가 붉어지고 밝은 중심이 작아집니다. 독립 검수자가 실제 GIF 두 주기, PNG 시트와 타이밍 일치를 확인했다. 54e34bafef884f24ba77cf77fc9fc0d457d959848fc6f5150fd403c675b510ff",
+        "visualCheckedAt": "2026-12-01T19:11:20.833830+00:00"
+      },
+      "verifiedFrames": 6,
+      "timing": [
+        160,
+        100,
+        100,
+        120,
+        150,
+        180
+      ],
+      "notes": "작은 불씨가 낮게 밝아지고 뜨거운 공기에 밀려 비스듬히 오릅니다. 상단에서 가장 둥글고 밝은 부분이 사라지면서 재가 옆으로 이동하고 조금 내려옵니다."
+    },
+    {
+      "frames": 6,
+      "kind": "animation",
+      "interaction": false,
+      "id": "exp-weather-courtyard-breath-wisp",
+      "title": "확장 · 찬 마당의 옅은 응결 바람",
+      "category": "소품 및 이펙트",
+      "size": [
+        24,
+        24
+      ],
+      "designAssumption": "차가운 공기에서 맺힌 옅은 응결이 옆바람에 밀립니다. 구름의 밑부분이 늦게 따라오며 길게 늘어지고 공기가 섞일수록 외곽이 가늘어집니다.",
+      "action": "weather-courtyard-breath-wisp",
+      "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "exp-weather-courtyard-breath-wisp-01.png",
+          "exp-weather-courtyard-breath-wisp-02.png",
+          "exp-weather-courtyard-breath-wisp-03.png",
+          "exp-weather-courtyard-breath-wisp-04.png",
+          "exp-weather-courtyard-breath-wisp-05.png",
+          "exp-weather-courtyard-breath-wisp-06.png"
+        ],
+        "metadata": "asset.json",
+        "sheet": "exp-weather-courtyard-breath-wisp-sheet.png",
+        "gif": "exp-weather-courtyard-breath-wisp-loop.gif",
+        "preview": "visual-board.png"
+      },
+      "errors": [],
+      "updated": 1796152280947106994,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "4dd1e7e0529b199f06c5ca6c5eb00757e632b15d60c245f5a7f6fdc349914c99",
+        "visualNotes": "18px 최근접 결과가 모두 보이며 프레임 점유 픽셀 수는 [15, 29, 32, 38, 26, 11]입니다. 낮은 응결이 좌측에서 시작해 넓은 자락으로 늘어나고 속이 얇아진 뒤 오른쪽에 옅은 잔류만 남습니다. 독립 검수: 응결이 횡류에서 늘어나다 희미해지는 순서가 눈송이 낙하와 다르다. 저장된 GIF를 FFmpeg로 두 번 디코딩해 순서, 프레임 시간과 24px·18px 출력이 일치했습니다. 낮은 응결이 좌측에서 시작해 넓은 자락으로 늘어나고 속이 얇아진 뒤 오른쪽에 옅은 잔류만 남습니다. 독립 검수자가 실제 GIF 두 주기, PNG 시트와 타이밍 일치를 확인했다. 981b654165d8158b4985a03405e21e825a88ad49fd1ed7883e37e958a3cd0c58",
+        "visualCheckedAt": "2026-12-01T19:11:20.946893+00:00"
+      },
+      "verifiedFrames": 6,
+      "timing": [
+        150,
+        120,
+        120,
+        150,
+        150,
+        200
+      ],
+      "notes": "차가운 공기에서 맺힌 옅은 응결이 옆바람에 밀립니다. 구름의 밑부분이 늦게 따라오며 길게 늘어지고 공기가 섞일수록 외곽이 가늘어집니다."
+    },
+    {
+      "frames": 6,
+      "kind": "animation",
+      "interaction": false,
+      "id": "exp-livestock-heater-heat-ripple",
+      "title": "확장 · 축사 난방기 위 열물결",
+      "category": "소품 및 이펙트",
+      "size": [
+        24,
+        24
+      ],
+      "designAssumption": "열원 위 공기의 굴절을 옅고 가는 두 선으로 표현했습니다. 아랫부분에서 먼저 휘고 두 선의 위상과 간격이 다르게 바뀌면서 상승한 뒤 약해집니다.",
+      "action": "livestock-heater-heat-ripple",
+      "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "exp-livestock-heater-heat-ripple-01.png",
+          "exp-livestock-heater-heat-ripple-02.png",
+          "exp-livestock-heater-heat-ripple-03.png",
+          "exp-livestock-heater-heat-ripple-04.png",
+          "exp-livestock-heater-heat-ripple-05.png",
+          "exp-livestock-heater-heat-ripple-06.png"
+        ],
+        "metadata": "asset.json",
+        "sheet": "exp-livestock-heater-heat-ripple-sheet.png",
+        "gif": "exp-livestock-heater-heat-ripple-loop.gif",
+        "preview": "visual-board.png"
+      },
+      "errors": [],
+      "updated": 1796152281067735149,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "065eb6a3dcac5e9ee025dd12552be432d73619520c93cb7b27bfcc11a867b9a0",
+        "visualNotes": "18px 최근접 결과가 모두 보이며 프레임 점유 픽셀 수는 [18, 24, 29, 25, 18, 15]입니다. 서로 닿지 않는 두 갈래의 열선이 낮게 시작하여 줄 사이의 빈 공간을 유지하며 올라가고 짧아집니다. 독립 검수: 두 갈래가 개별적으로 휘면서 올라가고 가늘어진다. 저장된 GIF를 FFmpeg로 두 번 디코딩해 순서, 프레임 시간과 24px·18px 출력이 일치했습니다. 서로 닿지 않는 두 갈래의 열선이 낮게 시작하여 줄 사이의 빈 공간을 유지하며 올라가고 짧아집니다. 독립 검수자가 실제 GIF 두 주기, PNG 시트와 타이밍 일치를 확인했다. e83fadd9812fe5fe8acedc1a722a6fba5a83f783ad2bf2a1db83e860645c05f4",
+        "visualCheckedAt": "2026-12-01T19:11:21.067454+00:00"
+      },
+      "verifiedFrames": 6,
+      "timing": [
+        140,
+        130,
+        120,
+        120,
+        150,
+        180
+      ],
+      "notes": "열원 위 공기의 굴절을 옅고 가는 두 선으로 표현했습니다. 아랫부분에서 먼저 휘고 두 선의 위상과 간격이 다르게 바뀌면서 상승한 뒤 약해집니다."
+    },
+    {
+      "frames": 6,
+      "kind": "animation",
+      "interaction": false,
+      "id": "exp-weather-window-rime-spread",
+      "title": "확장 · 창 가장자리의 서리 번짐",
+      "category": "소품 및 이펙트",
+      "size": [
+        24,
+        24
+      ],
+      "designAssumption": "고정된 수분 점에서 얼음 결정의 뿌리가 먼저 붙고, 가장자리를 따라 짧은 줄기 끝이 성장한 후 양쪽 가지가 뻗습니다. 이미 성장한 줄기의 위치는 고정되고 끝의 밝기만 가라앉습니다.",
+      "action": "weather-window-rime-spread",
+      "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "exp-weather-window-rime-spread-01.png",
+          "exp-weather-window-rime-spread-02.png",
+          "exp-weather-window-rime-spread-03.png",
+          "exp-weather-window-rime-spread-04.png",
+          "exp-weather-window-rime-spread-05.png",
+          "exp-weather-window-rime-spread-06.png"
+        ],
+        "metadata": "asset.json",
+        "sheet": "exp-weather-window-rime-spread-sheet.png",
+        "gif": "exp-weather-window-rime-spread-loop.gif",
+        "preview": "visual-board.png"
+      },
+      "errors": [],
+      "updated": 1796152281192993132,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "31594b5072db50ebc8c372972e73881afcfba67ea4074f1eddd30cab0c377c21",
+        "visualNotes": "18px 최근접 결과가 모두 보이며 프레임 점유 픽셀 수는 [10, 23, 36, 58, 73, 73]입니다. 낮은 결정 뿌리가 제자리에 남고 짧은 사선과 오른쪽 가지가 붙으며 마지막 발광이 옅어집니다. 독립 검수: 같은 시작점에 붙은 서리가 가지를 더하면서 정착한다. 마지막 프레임에 새 밝기 변화가 있다. 저장된 GIF를 FFmpeg로 두 번 디코딩해 순서, 프레임 시간과 24px·18px 출력이 일치했습니다. 낮은 결정 뿌리가 제자리에 남고 짧은 사선과 오른쪽 가지가 붙으며 마지막 발광이 옅어집니다. 독립 검수자가 실제 GIF 두 주기, PNG 시트와 타이밍 일치를 확인했다. 56d5c9b6c62dfcb65fd151df061150d07a9b562f69a3cdfb25fd1ab9b883c56b",
+        "visualCheckedAt": "2026-12-01T19:11:21.192752+00:00"
+      },
+      "verifiedFrames": 6,
+      "timing": [
+        150,
+        140,
+        140,
+        170,
+        170,
+        240
+      ],
+      "notes": "고정된 수분 점에서 얼음 결정의 뿌리가 먼저 붙고, 가장자리를 따라 짧은 줄기 끝이 성장한 후 양쪽 가지가 뻗습니다. 이미 성장한 줄기의 위치는 고정되고 끝의 밝기만 가라앉습니다."
     }
   ],
   "categories": {
@@ -77485,16 +77889,16 @@
       "revision": 0
     },
     "공통 생활 애니메이션": {
-      "done": 216,
+      "done": 214,
       "total": 216,
-      "framesDone": 1044,
+      "framesDone": 1032,
       "framesTotal": 1044,
       "unscoped": 0,
       "generated": 216,
       "filePassed": 216,
       "visualPassed": 216,
       "failed": 0,
-      "revision": 0
+      "revision": 2
     },
     "초상화": {
       "done": 332,
@@ -77509,28 +77913,28 @@
       "revision": 0
     },
     "역할별 전용 애니메이션": {
-      "done": 54,
+      "done": 51,
       "total": 54,
-      "framesDone": 216,
+      "framesDone": 204,
       "framesTotal": 216,
       "unscoped": 0,
       "generated": 54,
       "filePassed": 54,
       "visualPassed": 54,
       "failed": 0,
-      "revision": 0
+      "revision": 3
     },
     "모험가 10직업": {
-      "done": 164,
+      "done": 167,
       "total": 354,
-      "framesDone": 680,
+      "framesDone": 692,
       "framesTotal": 1464,
       "unscoped": 0,
-      "generated": 164,
-      "filePassed": 164,
-      "visualPassed": 164,
+      "generated": 171,
+      "filePassed": 171,
+      "visualPassed": 171,
       "failed": 0,
-      "revision": 0
+      "revision": 4
     },
     "몬스터 17종": {
       "done": 0,
@@ -77641,14 +78045,14 @@
       "revision": 0
     },
     "소품 및 이펙트": {
-      "done": 31,
-      "total": 31,
-      "framesDone": 76,
-      "framesTotal": 76,
+      "done": 35,
+      "total": 35,
+      "framesDone": 100,
+      "framesTotal": 100,
       "unscoped": 0,
-      "generated": 31,
-      "filePassed": 31,
-      "visualPassed": 31,
+      "generated": 35,
+      "filePassed": 35,
+      "visualPassed": 35,
       "failed": 0,
       "revision": 0
     },
@@ -77702,34 +78106,37 @@
     }
   },
   "totals": {
-    "done": 1194,
-    "total": 2420,
-    "framesDone": 2778,
-    "framesTotal": 6562,
+    "done": 1196,
+    "total": 2424,
+    "framesDone": 2790,
+    "framesTotal": 6586,
     "unscoped": 0,
-    "generated": 1194,
-    "filePassed": 1194,
-    "visualPassed": 1194,
+    "generated": 1205,
+    "filePassed": 1205,
+    "visualPassed": 1205,
     "failed": 0,
-    "revision": 0
+    "revision": 9
   },
   "briefing": {
     "active": [],
-    "revisions": [],
+    "revisions": [
+      "belpina-reception-05",
+      "belpina-reception-06",
+      "belpina-reception-07",
+      "adventurer-05-action-01",
+      "adventurer-05-action-02",
+      "adventurer-05-action-04",
+      "adventurer-05-action-10",
+      "belpina-run-down",
+      "belpina-run-up"
+    ],
     "remaining": [
       "adventurer-01-action-05",
       "adventurer-02-action-05",
       "adventurer-03-action-05",
       "adventurer-04-action-05",
       "adventurer-05-common-507",
-      "adventurer-05-common-508",
-      "adventurer-05-common-509",
-      "adventurer-05-common-512",
-      "adventurer-05-common-513",
       "adventurer-05-common-514",
-      "adventurer-05-common-515",
-      "adventurer-05-common-516",
-      "adventurer-05-common-517",
       "adventurer-05-common-518",
       "adventurer-05-common-519",
       "adventurer-06-static-down",
@@ -78945,12 +79352,12 @@
       "secretary-10-portrait-moved"
     ],
     "next": [
-      "adventurer-05-common-507",
-      "adventurer-05-common-508",
-      "adventurer-05-common-509",
-      "adventurer-06-static-down",
-      "adventurer-01-action-05",
-      "adventurer-02-action-05"
+      "belpina-reception-05",
+      "belpina-reception-06",
+      "belpina-reception-07",
+      "adventurer-05-action-01",
+      "adventurer-05-action-02",
+      "adventurer-05-action-04"
     ],
     "history": [
       {
@@ -79950,26 +80357,35 @@
           },
           "reception-checkin": {
             "missing": [],
-            "pending": []
+            "pending": [
+              "down"
+            ]
           },
           "reception-tidy": {
             "missing": [],
-            "pending": []
+            "pending": [
+              "down"
+            ]
           },
           "reception-explain": {
             "missing": [],
-            "pending": []
+            "pending": [
+              "down"
+            ]
           },
           "run": {
             "missing": [],
-            "pending": []
+            "pending": [
+              "down",
+              "up"
+            ]
           },
           "wave": {
             "missing": [],
             "pending": []
           }
         },
-        "actionsPending": 0
+        "actionsPending": 5
       },
       "kyle": {
         "directions": {
@@ -80678,11 +81094,15 @@
           },
           "board-read": {
             "missing": [],
-            "pending": []
+            "pending": [
+              "left"
+            ]
           },
           "archive-read": {
             "missing": [],
-            "pending": []
+            "pending": [
+              "left"
+            ]
           },
           "gear-wipe": {
             "missing": [],
@@ -80690,7 +81110,9 @@
           },
           "armor-check": {
             "missing": [],
-            "pending": []
+            "pending": [
+              "left"
+            ]
           },
           "attack": {
             "missing": [],
@@ -80714,6 +81136,16 @@
           },
           "open-chest": {
             "missing": [],
+            "pending": [
+              "left"
+            ]
+          },
+          "seated": {
+            "missing": [],
+            "pending": []
+          },
+          "stand": {
+            "missing": [],
             "pending": []
           },
           "eat": {
@@ -80723,9 +81155,29 @@
           "drink": {
             "missing": [],
             "pending": []
+          },
+          "read": {
+            "missing": [],
+            "pending": []
+          },
+          "sleep": {
+            "missing": [],
+            "pending": []
+          },
+          "talk": {
+            "missing": [],
+            "pending": []
+          },
+          "carry": {
+            "missing": [],
+            "pending": []
+          },
+          "deliver": {
+            "missing": [],
+            "pending": []
           }
         },
-        "actionsPending": 11
+        "actionsPending": 8
       },
       "adventurer-06": {
         "directions": {
@@ -81717,9 +82169,109 @@
     "expansionScope": {
       "status": "partial",
       "totalAssets": null,
-      "registeredAssets": 120
+      "registeredAssets": 124
     },
     "statusHistory": [
+      {
+        "at": "2026-12-01T19:14:32.675747+00:00",
+        "title": "접수 업무 · 완료 → 수정 필요",
+        "detail": "검수 기준 커밋 `806fa8d1990f42bee77a8083cbec78a1d5793bf9` (2026-12-01). R09 / motion-v1. #2의 브람 수정과는 별개의 벨피나 신규 모션이며, 열린 이슈 및 벨피나 검색에서 동일 항목을 찾지 못함.\n\n- 기준: `docs/assets/belpina-static-down/belpina-static-down.png` (96×96 정면 정지).\n- 대상: `docs/assets/belpina-run-down/belpina_run_sheet.png`의 1~6번, 특히 `docs/assets/belpina-run-down/belpina_run_01.png`, `docs/assets/belpina-run-down/belpina_run_05.png` 실제 개별 PNG도 열어 비교. 정면 얼굴 주변 및 좌우 뿔 배치가 정지 기준보다 좁아 보임. 하중을 받는 5번에서도 머리 실루엣이 축소됨.\n- 실측: 시트의 각 96×96 셀 및 정지 PNG에서 alpha>127인 최상단부터 25행의 불투명 영역 가로 바운딩 폭을 동일 방식으로 측정. 정지 43px(전체 높이 85px), 달리기 1~6번 39/38/39/37/35/39px. 5번 전체 높이 83px인데 상단 폭 35px(-18.6%), 상단 영역 픽셀 수 793→570. 머리카락을 포함한 실루엣 측정이며 실제 두개골 크기/골격 변화의 직접 측정은 아님. 정상적인 달리기 기울임·머리카락 관성은 허용하되 정면에서 양쪽 뿔/얼굴 자체가 지나치게 좁아지는 외형 차이는 수정 대상으로 판단.\n- 수정 기준: 정면 기준 원화의 얼굴·뿔 간격·머리 비율 및 체형을 보존해 필요한 프레임만 재작화. 머리카락/의상의 자연스러운 움직임과 하중에 따른 높이 변화는 유지. 좌우/후면 달리기는 기준과 비교하되 정상 원근을 오류로 보지 말고 확인된 문제만 수정. PNG 개별 프레임·시트·GIF·JSON 및 확대/18px 출력과 루프를 재검수하고 수정 전후 증거를 남길 것. 다른 정상 에셋 재작업 불필요. 이번 검수의 실제 GIF 재생·게임 렌더링은 미검증."
+      },
+      {
+        "at": "2026-12-01T19:14:32.675747+00:00",
+        "title": "청소 및 정리 · 완료 → 수정 필요",
+        "detail": "검수 기준 커밋 `806fa8d1990f42bee77a8083cbec78a1d5793bf9` (2026-12-01). R09 / motion-v1. #2의 브람 수정과는 별개의 벨피나 신규 모션이며, 열린 이슈 및 벨피나 검색에서 동일 항목을 찾지 못함.\n\n- 기준: `docs/assets/belpina-static-down/belpina-static-down.png` (96×96 정면 정지).\n- 대상: `docs/assets/belpina-run-down/belpina_run_sheet.png`의 1~6번, 특히 `docs/assets/belpina-run-down/belpina_run_01.png`, `docs/assets/belpina-run-down/belpina_run_05.png` 실제 개별 PNG도 열어 비교. 정면 얼굴 주변 및 좌우 뿔 배치가 정지 기준보다 좁아 보임. 하중을 받는 5번에서도 머리 실루엣이 축소됨.\n- 실측: 시트의 각 96×96 셀 및 정지 PNG에서 alpha>127인 최상단부터 25행의 불투명 영역 가로 바운딩 폭을 동일 방식으로 측정. 정지 43px(전체 높이 85px), 달리기 1~6번 39/38/39/37/35/39px. 5번 전체 높이 83px인데 상단 폭 35px(-18.6%), 상단 영역 픽셀 수 793→570. 머리카락을 포함한 실루엣 측정이며 실제 두개골 크기/골격 변화의 직접 측정은 아님. 정상적인 달리기 기울임·머리카락 관성은 허용하되 정면에서 양쪽 뿔/얼굴 자체가 지나치게 좁아지는 외형 차이는 수정 대상으로 판단.\n- 수정 기준: 정면 기준 원화의 얼굴·뿔 간격·머리 비율 및 체형을 보존해 필요한 프레임만 재작화. 머리카락/의상의 자연스러운 움직임과 하중에 따른 높이 변화는 유지. 좌우/후면 달리기는 기준과 비교하되 정상 원근을 오류로 보지 말고 확인된 문제만 수정. PNG 개별 프레임·시트·GIF·JSON 및 확대/18px 출력과 루프를 재검수하고 수정 전후 증거를 남길 것. 다른 정상 에셋 재작업 불필요. 이번 검수의 실제 GIF 재생·게임 렌더링은 미검증."
+      },
+      {
+        "at": "2026-12-01T19:14:32.675747+00:00",
+        "title": "모험가와 대화 · 완료 → 수정 필요",
+        "detail": "검수 기준 커밋 `806fa8d1990f42bee77a8083cbec78a1d5793bf9` (2026-12-01). R09 / motion-v1. #2의 브람 수정과는 별개의 벨피나 신규 모션이며, 열린 이슈 및 벨피나 검색에서 동일 항목을 찾지 못함.\n\n- 기준: `docs/assets/belpina-static-down/belpina-static-down.png` (96×96 정면 정지).\n- 대상: `docs/assets/belpina-run-down/belpina_run_sheet.png`의 1~6번, 특히 `docs/assets/belpina-run-down/belpina_run_01.png`, `docs/assets/belpina-run-down/belpina_run_05.png` 실제 개별 PNG도 열어 비교. 정면 얼굴 주변 및 좌우 뿔 배치가 정지 기준보다 좁아 보임. 하중을 받는 5번에서도 머리 실루엣이 축소됨.\n- 실측: 시트의 각 96×96 셀 및 정지 PNG에서 alpha>127인 최상단부터 25행의 불투명 영역 가로 바운딩 폭을 동일 방식으로 측정. 정지 43px(전체 높이 85px), 달리기 1~6번 39/38/39/37/35/39px. 5번 전체 높이 83px인데 상단 폭 35px(-18.6%), 상단 영역 픽셀 수 793→570. 머리카락을 포함한 실루엣 측정이며 실제 두개골 크기/골격 변화의 직접 측정은 아님. 정상적인 달리기 기울임·머리카락 관성은 허용하되 정면에서 양쪽 뿔/얼굴 자체가 지나치게 좁아지는 외형 차이는 수정 대상으로 판단.\n- 수정 기준: 정면 기준 원화의 얼굴·뿔 간격·머리 비율 및 체형을 보존해 필요한 프레임만 재작화. 머리카락/의상의 자연스러운 움직임과 하중에 따른 높이 변화는 유지. 좌우/후면 달리기는 기준과 비교하되 정상 원근을 오류로 보지 말고 확인된 문제만 수정. PNG 개별 프레임·시트·GIF·JSON 및 확대/18px 출력과 루프를 재검수하고 수정 전후 증거를 남길 것. 다른 정상 에셋 재작업 불필요. 이번 검수의 실제 GIF 재생·게임 렌더링은 미검증."
+      },
+      {
+        "at": "2026-12-01T19:14:32.675747+00:00",
+        "title": "의뢰 게시판 열람 · 완료 → 수정 필요",
+        "detail": "2026-12-01 독립 QA / R09 / 기준 main 커밋 `673ad9a21487b5922856a57da2b0cd994b36aa63`. 전체 이슈 목록 및 `adventurer-05` 검색에서 동일 대상 이슈 없음.\n\n## 실제 관찰\n기준 `docs/assets/adventurer-05-static-left/adventurer-05-static-left.png`, `docs/assets/adventurer-05-idle-left/adventurer-05_idle_left_sheet.png` 및 `docs/assets/adventurer-05-walk-left/adventurer-05_walk_left_sheet.png` 실제 PNG를 아래 4개 실제 시트와 비교했다. 방향은 모든 애니메이션 JSON에서 `left`.\n\n- `docs/assets/adventurer-05-action-01/adventurer-05_board-read_sheet.png` F1–4 (특히 중립 F1/F4).\n- `docs/assets/adventurer-05-action-02/adventurer-05_archive-read_sheet.png` F1–4.\n- `docs/assets/adventurer-05-action-04/adventurer-05_armor-check_sheet.png` F1–4 (개별 `adventurer-05_armor-check_01.png` 직접 확인, 중립 F1/F4).\n- `docs/assets/adventurer-05-action-10/adventurer-05_open-chest_sheet.png` F1–4 (개별 `adventurer-05_open-chest_04.png` 직접 확인, 중립 F1).\n\n기준의 짙은 곱슬머리에는 밝은 테두리와 굵은 물결형 컬이 있으며 큰 눈 및 밝은 얼굴 명암이 특징이다. 위 4개 행동에서는 머리 전체가 작은 둥근 덩어리 패턴으로 바뀌고 컬 하이라이트·외곽이 다르며 눈과 코/볼 윤곽, 망토의 접힘/명암도 달라진다. 확대 프리뷰(01/04/10)와 하단 18px 예시에서 확인. 고개 회전이나 굽힘이 없는 중립 F1에서도 나타나므로 단순 원근·자연스러운 머리카락 움직임으로 설명되지 않는다. 실제 골격의 길이 변화는 측정하지 않았으므로 단정하지 않는다. 비교용 `docs/assets/adventurer-05-action-03/adventurer-05_gear-wipe_sheet.png` 및 06–09의 시트는 기준과 유사한 굵은 컬/얼굴을 보존하고 있다. 4개 대상의 animation-review.json은 identity=true로 기록돼 있어 재검수가 필요하다.\n\n## 수정/합격 기준\n좌측 정지 및 대기 기준의 눈·얼굴 윤곽·곱슬머리 컬 크기와 밝은 테두리·머리 볼륨·망토/의상 명암을 유지하고, 해당 4개 동작의 필요한 프레임만 재작화. 중립 F1/F4(해당 시)부터 기준과 일치시킨 후 중간 프레임의 자연스러운 손/무릎 움직임 및 겹침은 보존. 다른 정상 동작/종족 전체 재작업 금지. PNG/시트/GIF/JSON과 확대 및 18px, 실제 재생에서 수정 전후를 나란히 확인하고 identity 검수 근거를 갱신. GIF 4개는 현재 각 4프레임 및 프레임별 시간 JSON 일치(실제 GIF의 블록 파싱); GIF 픽셀 및 연속 재생, 실제 게임 검수는 독립 QA 미검증. GIF는 프리뷰 무한 반복이므로 게임 JSON의 loop=false와 차이 자체를 결함으로 등록하지 않음.\n\n원본 및 main은 독립 QA가 수정하지 않았다."
+      },
+      {
+        "at": "2026-12-01T19:14:32.675747+00:00",
+        "title": "서재 독서 · 완료 → 수정 필요",
+        "detail": "2026-12-01 독립 QA / R09 / 기준 main 커밋 `673ad9a21487b5922856a57da2b0cd994b36aa63`. 전체 이슈 목록 및 `adventurer-05` 검색에서 동일 대상 이슈 없음.\n\n## 실제 관찰\n기준 `docs/assets/adventurer-05-static-left/adventurer-05-static-left.png`, `docs/assets/adventurer-05-idle-left/adventurer-05_idle_left_sheet.png` 및 `docs/assets/adventurer-05-walk-left/adventurer-05_walk_left_sheet.png` 실제 PNG를 아래 4개 실제 시트와 비교했다. 방향은 모든 애니메이션 JSON에서 `left`.\n\n- `docs/assets/adventurer-05-action-01/adventurer-05_board-read_sheet.png` F1–4 (특히 중립 F1/F4).\n- `docs/assets/adventurer-05-action-02/adventurer-05_archive-read_sheet.png` F1–4.\n- `docs/assets/adventurer-05-action-04/adventurer-05_armor-check_sheet.png` F1–4 (개별 `adventurer-05_armor-check_01.png` 직접 확인, 중립 F1/F4).\n- `docs/assets/adventurer-05-action-10/adventurer-05_open-chest_sheet.png` F1–4 (개별 `adventurer-05_open-chest_04.png` 직접 확인, 중립 F1).\n\n기준의 짙은 곱슬머리에는 밝은 테두리와 굵은 물결형 컬이 있으며 큰 눈 및 밝은 얼굴 명암이 특징이다. 위 4개 행동에서는 머리 전체가 작은 둥근 덩어리 패턴으로 바뀌고 컬 하이라이트·외곽이 다르며 눈과 코/볼 윤곽, 망토의 접힘/명암도 달라진다. 확대 프리뷰(01/04/10)와 하단 18px 예시에서 확인. 고개 회전이나 굽힘이 없는 중립 F1에서도 나타나므로 단순 원근·자연스러운 머리카락 움직임으로 설명되지 않는다. 실제 골격의 길이 변화는 측정하지 않았으므로 단정하지 않는다. 비교용 `docs/assets/adventurer-05-action-03/adventurer-05_gear-wipe_sheet.png` 및 06–09의 시트는 기준과 유사한 굵은 컬/얼굴을 보존하고 있다. 4개 대상의 animation-review.json은 identity=true로 기록돼 있어 재검수가 필요하다.\n\n## 수정/합격 기준\n좌측 정지 및 대기 기준의 눈·얼굴 윤곽·곱슬머리 컬 크기와 밝은 테두리·머리 볼륨·망토/의상 명암을 유지하고, 해당 4개 동작의 필요한 프레임만 재작화. 중립 F1/F4(해당 시)부터 기준과 일치시킨 후 중간 프레임의 자연스러운 손/무릎 움직임 및 겹침은 보존. 다른 정상 동작/종족 전체 재작업 금지. PNG/시트/GIF/JSON과 확대 및 18px, 실제 재생에서 수정 전후를 나란히 확인하고 identity 검수 근거를 갱신. GIF 4개는 현재 각 4프레임 및 프레임별 시간 JSON 일치(실제 GIF의 블록 파싱); GIF 픽셀 및 연속 재생, 실제 게임 검수는 독립 QA 미검증. GIF는 프리뷰 무한 반복이므로 게임 JSON의 loop=false와 차이 자체를 결함으로 등록하지 않음.\n\n원본 및 main은 독립 QA가 수정하지 않았다."
+      },
+      {
+        "at": "2026-12-01T19:14:32.675747+00:00",
+        "title": "방어구 정비 · 완료 → 수정 필요",
+        "detail": "2026-12-01 독립 QA / R09 / 기준 main 커밋 `673ad9a21487b5922856a57da2b0cd994b36aa63`. 전체 이슈 목록 및 `adventurer-05` 검색에서 동일 대상 이슈 없음.\n\n## 실제 관찰\n기준 `docs/assets/adventurer-05-static-left/adventurer-05-static-left.png`, `docs/assets/adventurer-05-idle-left/adventurer-05_idle_left_sheet.png` 및 `docs/assets/adventurer-05-walk-left/adventurer-05_walk_left_sheet.png` 실제 PNG를 아래 4개 실제 시트와 비교했다. 방향은 모든 애니메이션 JSON에서 `left`.\n\n- `docs/assets/adventurer-05-action-01/adventurer-05_board-read_sheet.png` F1–4 (특히 중립 F1/F4).\n- `docs/assets/adventurer-05-action-02/adventurer-05_archive-read_sheet.png` F1–4.\n- `docs/assets/adventurer-05-action-04/adventurer-05_armor-check_sheet.png` F1–4 (개별 `adventurer-05_armor-check_01.png` 직접 확인, 중립 F1/F4).\n- `docs/assets/adventurer-05-action-10/adventurer-05_open-chest_sheet.png` F1–4 (개별 `adventurer-05_open-chest_04.png` 직접 확인, 중립 F1).\n\n기준의 짙은 곱슬머리에는 밝은 테두리와 굵은 물결형 컬이 있으며 큰 눈 및 밝은 얼굴 명암이 특징이다. 위 4개 행동에서는 머리 전체가 작은 둥근 덩어리 패턴으로 바뀌고 컬 하이라이트·외곽이 다르며 눈과 코/볼 윤곽, 망토의 접힘/명암도 달라진다. 확대 프리뷰(01/04/10)와 하단 18px 예시에서 확인. 고개 회전이나 굽힘이 없는 중립 F1에서도 나타나므로 단순 원근·자연스러운 머리카락 움직임으로 설명되지 않는다. 실제 골격의 길이 변화는 측정하지 않았으므로 단정하지 않는다. 비교용 `docs/assets/adventurer-05-action-03/adventurer-05_gear-wipe_sheet.png` 및 06–09의 시트는 기준과 유사한 굵은 컬/얼굴을 보존하고 있다. 4개 대상의 animation-review.json은 identity=true로 기록돼 있어 재검수가 필요하다.\n\n## 수정/합격 기준\n좌측 정지 및 대기 기준의 눈·얼굴 윤곽·곱슬머리 컬 크기와 밝은 테두리·머리 볼륨·망토/의상 명암을 유지하고, 해당 4개 동작의 필요한 프레임만 재작화. 중립 F1/F4(해당 시)부터 기준과 일치시킨 후 중간 프레임의 자연스러운 손/무릎 움직임 및 겹침은 보존. 다른 정상 동작/종족 전체 재작업 금지. PNG/시트/GIF/JSON과 확대 및 18px, 실제 재생에서 수정 전후를 나란히 확인하고 identity 검수 근거를 갱신. GIF 4개는 현재 각 4프레임 및 프레임별 시간 JSON 일치(실제 GIF의 블록 파싱); GIF 픽셀 및 연속 재생, 실제 게임 검수는 독립 QA 미검증. GIF는 프리뷰 무한 반복이므로 게임 JSON의 loop=false와 차이 자체를 결함으로 등록하지 않음.\n\n원본 및 main은 독립 QA가 수정하지 않았다."
+      },
+      {
+        "at": "2026-12-01T19:14:32.675747+00:00",
+        "title": "보물상자 열기 · 완료 → 수정 필요",
+        "detail": "2026-12-01 독립 QA / R09 / 기준 main 커밋 `673ad9a21487b5922856a57da2b0cd994b36aa63`. 전체 이슈 목록 및 `adventurer-05` 검색에서 동일 대상 이슈 없음.\n\n## 실제 관찰\n기준 `docs/assets/adventurer-05-static-left/adventurer-05-static-left.png`, `docs/assets/adventurer-05-idle-left/adventurer-05_idle_left_sheet.png` 및 `docs/assets/adventurer-05-walk-left/adventurer-05_walk_left_sheet.png` 실제 PNG를 아래 4개 실제 시트와 비교했다. 방향은 모든 애니메이션 JSON에서 `left`.\n\n- `docs/assets/adventurer-05-action-01/adventurer-05_board-read_sheet.png` F1–4 (특히 중립 F1/F4).\n- `docs/assets/adventurer-05-action-02/adventurer-05_archive-read_sheet.png` F1–4.\n- `docs/assets/adventurer-05-action-04/adventurer-05_armor-check_sheet.png` F1–4 (개별 `adventurer-05_armor-check_01.png` 직접 확인, 중립 F1/F4).\n- `docs/assets/adventurer-05-action-10/adventurer-05_open-chest_sheet.png` F1–4 (개별 `adventurer-05_open-chest_04.png` 직접 확인, 중립 F1).\n\n기준의 짙은 곱슬머리에는 밝은 테두리와 굵은 물결형 컬이 있으며 큰 눈 및 밝은 얼굴 명암이 특징이다. 위 4개 행동에서는 머리 전체가 작은 둥근 덩어리 패턴으로 바뀌고 컬 하이라이트·외곽이 다르며 눈과 코/볼 윤곽, 망토의 접힘/명암도 달라진다. 확대 프리뷰(01/04/10)와 하단 18px 예시에서 확인. 고개 회전이나 굽힘이 없는 중립 F1에서도 나타나므로 단순 원근·자연스러운 머리카락 움직임으로 설명되지 않는다. 실제 골격의 길이 변화는 측정하지 않았으므로 단정하지 않는다. 비교용 `docs/assets/adventurer-05-action-03/adventurer-05_gear-wipe_sheet.png` 및 06–09의 시트는 기준과 유사한 굵은 컬/얼굴을 보존하고 있다. 4개 대상의 animation-review.json은 identity=true로 기록돼 있어 재검수가 필요하다.\n\n## 수정/합격 기준\n좌측 정지 및 대기 기준의 눈·얼굴 윤곽·곱슬머리 컬 크기와 밝은 테두리·머리 볼륨·망토/의상 명암을 유지하고, 해당 4개 동작의 필요한 프레임만 재작화. 중립 F1/F4(해당 시)부터 기준과 일치시킨 후 중간 프레임의 자연스러운 손/무릎 움직임 및 겹침은 보존. 다른 정상 동작/종족 전체 재작업 금지. PNG/시트/GIF/JSON과 확대 및 18px, 실제 재생에서 수정 전후를 나란히 확인하고 identity 검수 근거를 갱신. GIF 4개는 현재 각 4프레임 및 프레임별 시간 JSON 일치(실제 GIF의 블록 파싱); GIF 픽셀 및 연속 재생, 실제 게임 검수는 독립 QA 미검증. GIF는 프리뷰 무한 반복이므로 게임 JSON의 loop=false와 차이 자체를 결함으로 등록하지 않음.\n\n원본 및 main은 독립 QA가 수정하지 않았다."
+      },
+      {
+        "at": "2026-12-01T19:14:32.675747+00:00",
+        "title": "모험가 5 착석 유지 · 대기 → 완료",
+        "detail": "골반 좌면 및 부츠 y92 고정, F2 가슴 들숨, F3 눈감김, F4 복귀를 확인했다. 별도 검수자가 같은 GIF 두 주기, PNG·시트·타이밍을 확인했다. SHA-256 ce8c64bcd02ed4f3f46cc688bd53bbcb92933347931a67a444f322efdb016fe0."
+      },
+      {
+        "at": "2026-12-01T19:14:32.675747+00:00",
+        "title": "모험가 5 일어서기 · 대기 → 완료",
+        "detail": "앞으로 숙이며 발 위에 무게를 옮긴 뒤 골반과 무릎이 펴진다. F4의 머리 외곽 폭 34px가 승인 대기 좌측과 일치했다. 별도 검수자가 같은 GIF 두 주기, PNG·시트·타이밍을 확인했다. SHA-256 f558fcdf2bc88bd4ab4c27ac9562c5ac897556b7d248ed33e14bfb198dfc0bd5."
+      },
+      {
+        "at": "2026-12-01T19:14:32.675747+00:00",
+        "title": "모험가 5 독서 · 대기 → 완료",
+        "detail": "앉아서 낮은 아래 손으로 받치고 위 손이 F2–3에서 장을 넘긴 뒤 되돌아온다. 서서 읽는 두 자세와 구별된다. 별도 검수자가 같은 GIF 두 주기, PNG·시트·타이밍을 확인했다. SHA-256 956992a5fcbd917c20a5ceb0e36e5e78f7de87260f3138dfd4d932287b490da1."
+      },
+      {
+        "at": "2026-12-01T19:14:32.675747+00:00",
+        "title": "모험가 5 수면 · 대기 → 완료",
+        "detail": "옆으로 굽은 무릎과 전완 위 머리의 지지점이 y76에 유지되며 흉곽 중심으로 완만히 호흡한다. 별도 검수자가 같은 GIF 두 주기, PNG·시트·타이밍을 확인했다. SHA-256 136f9a537232692432570ab0ea31606616089988f8aefd4e7e9c99887dd2ba16."
+      },
+      {
+        "at": "2026-12-01T19:14:32.675747+00:00",
+        "title": "모험가 5 대화 · 대기 → 완료",
+        "detail": "상대 시선 방향으로 가슴 가까운 한 손을 짧게 펴고 이완하며 장화 접지가 유지된다. 별도 검수자가 같은 GIF 두 주기, PNG·시트·타이밍을 확인했다. SHA-256 456c167b20771f7fe1a8751cddfb465c107af1d32ff3bad6d5afc64eb4660216."
+      },
+      {
+        "at": "2026-12-01T19:14:32.675747+00:00",
+        "title": "모험가 5 운반 · 대기 → 완료",
+        "detail": "F1–2 근측 장화와 F3–4 원측 장화가 지지를 교대하며 두 팔이 낮게 하중을 받친다. 자세와 접지의 루프가 이어진다. 별도 검수자가 같은 GIF 두 주기, PNG·시트·타이밍을 확인했다. SHA-256 deebd86533f00310449d1d21c7d3be86ef86e106aac708f27e064a66e40fb928."
+      },
+      {
+        "at": "2026-12-01T19:14:32.675747+00:00",
+        "title": "모험가 5 물건 전달 · 대기 → 완료",
+        "detail": "두 손을 낮게 받치고 짧은 앞 스텝에서 팔을 펴 건넨 뒤 무게를 돌아온다. 별도 검수자가 같은 GIF 두 주기, PNG·시트·타이밍을 확인했다. SHA-256 5c013338f20865eee43ee01ef6a22e5874c696f37e6982a89d7108067ec051d4."
+      },
+      {
+        "at": "2026-12-01T19:14:32.675747+00:00",
+        "title": "벨피나 정면 달리기 · 완료 → 수정 필요",
+        "detail": "검수 기준 커밋 `806fa8d1990f42bee77a8083cbec78a1d5793bf9` (2026-12-01). R09 / motion-v1. #2의 브람 수정과는 별개의 벨피나 신규 모션이며, 열린 이슈 및 벨피나 검색에서 동일 항목을 찾지 못함.\n\n- 기준: `docs/assets/belpina-static-down/belpina-static-down.png` (96×96 정면 정지).\n- 대상: `docs/assets/belpina-run-down/belpina_run_sheet.png`의 1~6번, 특히 `docs/assets/belpina-run-down/belpina_run_01.png`, `docs/assets/belpina-run-down/belpina_run_05.png` 실제 개별 PNG도 열어 비교. 정면 얼굴 주변 및 좌우 뿔 배치가 정지 기준보다 좁아 보임. 하중을 받는 5번에서도 머리 실루엣이 축소됨.\n- 실측: 시트의 각 96×96 셀 및 정지 PNG에서 alpha>127인 최상단부터 25행의 불투명 영역 가로 바운딩 폭을 동일 방식으로 측정. 정지 43px(전체 높이 85px), 달리기 1~6번 39/38/39/37/35/39px. 5번 전체 높이 83px인데 상단 폭 35px(-18.6%), 상단 영역 픽셀 수 793→570. 머리카락을 포함한 실루엣 측정이며 실제 두개골 크기/골격 변화의 직접 측정은 아님. 정상적인 달리기 기울임·머리카락 관성은 허용하되 정면에서 양쪽 뿔/얼굴 자체가 지나치게 좁아지는 외형 차이는 수정 대상으로 판단.\n- 수정 기준: 정면 기준 원화의 얼굴·뿔 간격·머리 비율 및 체형을 보존해 필요한 프레임만 재작화. 머리카락/의상의 자연스러운 움직임과 하중에 따른 높이 변화는 유지. 좌우/후면 달리기는 기준과 비교하되 정상 원근을 오류로 보지 말고 확인된 문제만 수정. PNG 개별 프레임·시트·GIF·JSON 및 확대/18px 출력과 루프를 재검수하고 수정 전후 증거를 남길 것. 다른 정상 에셋 재작업 불필요. 이번 검수의 실제 GIF 재생·게임 렌더링은 미검증."
+      },
+      {
+        "at": "2026-12-01T19:14:32.675747+00:00",
+        "title": "벨피나 후면 달리기 · 완료 → 수정 필요",
+        "detail": "검수 기준 커밋 `806fa8d1990f42bee77a8083cbec78a1d5793bf9` (2026-12-01). R09 / motion-v1. #2의 브람 수정과는 별개의 벨피나 신규 모션이며, 열린 이슈 및 벨피나 검색에서 동일 항목을 찾지 못함.\n\n- 기준: `docs/assets/belpina-static-down/belpina-static-down.png` (96×96 정면 정지).\n- 대상: `docs/assets/belpina-run-down/belpina_run_sheet.png`의 1~6번, 특히 `docs/assets/belpina-run-down/belpina_run_01.png`, `docs/assets/belpina-run-down/belpina_run_05.png` 실제 개별 PNG도 열어 비교. 정면 얼굴 주변 및 좌우 뿔 배치가 정지 기준보다 좁아 보임. 하중을 받는 5번에서도 머리 실루엣이 축소됨.\n- 실측: 시트의 각 96×96 셀 및 정지 PNG에서 alpha>127인 최상단부터 25행의 불투명 영역 가로 바운딩 폭을 동일 방식으로 측정. 정지 43px(전체 높이 85px), 달리기 1~6번 39/38/39/37/35/39px. 5번 전체 높이 83px인데 상단 폭 35px(-18.6%), 상단 영역 픽셀 수 793→570. 머리카락을 포함한 실루엣 측정이며 실제 두개골 크기/골격 변화의 직접 측정은 아님. 정상적인 달리기 기울임·머리카락 관성은 허용하되 정면에서 양쪽 뿔/얼굴 자체가 지나치게 좁아지는 외형 차이는 수정 대상으로 판단.\n- 수정 기준: 정면 기준 원화의 얼굴·뿔 간격·머리 비율 및 체형을 보존해 필요한 프레임만 재작화. 머리카락/의상의 자연스러운 움직임과 하중에 따른 높이 변화는 유지. 좌우/후면 달리기는 기준과 비교하되 정상 원근을 오류로 보지 말고 확인된 문제만 수정. PNG 개별 프레임·시트·GIF·JSON 및 확대/18px 출력과 루프를 재검수하고 수정 전후 증거를 남길 것. 다른 정상 에셋 재작업 불필요. 이번 검수의 실제 GIF 재생·게임 렌더링은 미검증."
+      },
+      {
+        "at": "2026-12-01T19:14:32.675747+00:00",
+        "title": "확장 · 횃불에서 떨어져 나온 불씨 · 대기 → 완료",
+        "detail": "18px 최근접 결과가 모두 보이며 프레임 점유 픽셀 수는 [8, 13, 15, 15, 11, 6]입니다. 밝은 불씨가 짧은 대각선 꼬리와 함께 이동하며 마지막 두 장은 가장자리가 붉어지고 밝은 중심이 작아집니다. 독립 검수: 불씨가 뜨다가 휘고 식으면서 조금 떨어진다. 저장된 GIF를 FFmpeg로 두 번 디코딩해 순서, 프레임 시간과 24px·18px 출력이 일치했습니다. 밝은 불씨가 짧은 대각선 꼬리와 함께 이동하며 마지막 두 장은 가장자리가 붉어지고 밝은 중심이 작아집니다. 독립 검수자가 실제 GIF 두 주기, PNG 시트와 타이밍 일치를 확인했다. 54e34bafef884f24ba77cf77fc9fc0d457d959848fc6f5150fd403c675b510ff"
+      },
+      {
+        "at": "2026-12-01T19:14:32.675747+00:00",
+        "title": "확장 · 찬 마당의 옅은 응결 바람 · 대기 → 완료",
+        "detail": "18px 최근접 결과가 모두 보이며 프레임 점유 픽셀 수는 [15, 29, 32, 38, 26, 11]입니다. 낮은 응결이 좌측에서 시작해 넓은 자락으로 늘어나고 속이 얇아진 뒤 오른쪽에 옅은 잔류만 남습니다. 독립 검수: 응결이 횡류에서 늘어나다 희미해지는 순서가 눈송이 낙하와 다르다. 저장된 GIF를 FFmpeg로 두 번 디코딩해 순서, 프레임 시간과 24px·18px 출력이 일치했습니다. 낮은 응결이 좌측에서 시작해 넓은 자락으로 늘어나고 속이 얇아진 뒤 오른쪽에 옅은 잔류만 남습니다. 독립 검수자가 실제 GIF 두 주기, PNG 시트와 타이밍 일치를 확인했다. 981b654165d8158b4985a03405e21e825a88ad49fd1ed7883e37e958a3cd0c58"
+      },
+      {
+        "at": "2026-12-01T19:14:32.675747+00:00",
+        "title": "확장 · 축사 난방기 위 열물결 · 대기 → 완료",
+        "detail": "18px 최근접 결과가 모두 보이며 프레임 점유 픽셀 수는 [18, 24, 29, 25, 18, 15]입니다. 서로 닿지 않는 두 갈래의 열선이 낮게 시작하여 줄 사이의 빈 공간을 유지하며 올라가고 짧아집니다. 독립 검수: 두 갈래가 개별적으로 휘면서 올라가고 가늘어진다. 저장된 GIF를 FFmpeg로 두 번 디코딩해 순서, 프레임 시간과 24px·18px 출력이 일치했습니다. 서로 닿지 않는 두 갈래의 열선이 낮게 시작하여 줄 사이의 빈 공간을 유지하며 올라가고 짧아집니다. 독립 검수자가 실제 GIF 두 주기, PNG 시트와 타이밍 일치를 확인했다. e83fadd9812fe5fe8acedc1a722a6fba5a83f783ad2bf2a1db83e860645c05f4"
+      },
+      {
+        "at": "2026-12-01T19:14:32.675747+00:00",
+        "title": "확장 · 창 가장자리의 서리 번짐 · 대기 → 완료",
+        "detail": "18px 최근접 결과가 모두 보이며 프레임 점유 픽셀 수는 [10, 23, 36, 58, 73, 73]입니다. 낮은 결정 뿌리가 제자리에 남고 짧은 사선과 오른쪽 가지가 붙으며 마지막 발광이 옅어집니다. 독립 검수: 같은 시작점에 붙은 서리가 가지를 더하면서 정착한다. 마지막 프레임에 새 밝기 변화가 있다. 저장된 GIF를 FFmpeg로 두 번 디코딩해 순서, 프레임 시간과 24px·18px 출력이 일치했습니다. 낮은 결정 뿌리가 제자리에 남고 짧은 사선과 오른쪽 가지가 붙으며 마지막 발광이 옅어집니다. 독립 검수자가 실제 GIF 두 주기, PNG 시트와 타이밍 일치를 확인했다. 56d5c9b6c62dfcb65fd151df061150d07a9b562f69a3cdfb25fd1ab9b883c56b"
+      },
       {
         "at": "2026-12-01T18:18:46.502225+00:00",
         "title": "직업별 공격 · 대기 → 완료",
@@ -81769,115 +82321,15 @@
         "at": "2026-12-01T08:41:03.045303+00:00",
         "title": "방어구 정비 · 대기 → 수정 필요",
         "detail": "방어구 정비 F2에서 F3로 넘어갈 때 18px에서 지지하는 손이 깃·소매와 겹쳐 손목을 고정하는 모양이 약합니다. 두 손의 높이와 손목의 위치를 다시 그립니다. 검수 후보 GIF 2380f8b01756."
-      },
-      {
-        "at": "2026-12-01T08:41:03.045303+00:00",
-        "title": "마법 시전 · 대기 → 완료",
-        "detail": "앞가슴에 손을 모은 뒤 한쪽 손을 펴고 다른 손은 몸 가까이에 남습니다. 손목과 소매 연결 및 낮은 손으로 돌아가는 전환, 18px에서 원화 특징과 실제 GIF 두 주기를 검수했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T08:41:03.045303+00:00",
-        "title": "방어 · 대기 → 완료",
-        "detail": "같은 바닥 위치의 두 부츠 위에서 팔을 얼굴 가까이 올린 뒤 무릎이 낮아집니다. 18px에서 앞팔과 턱 높이가 구분되고 마지막 보호 자세가 유지됩니다. 실제 GIF 두 주기와 복장을 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T08:41:03.045303+00:00",
-        "title": "피격 · 대기 → 완료",
-        "detail": "역방향으로 움직이는 가슴과 고개, 고정된 뒤쪽 발에서 체중을 받아 다시 앞으로 돌아오는 흐름을 96px와 18px에서 확인했습니다. 망토·팔·손이 연결되고 GIF 두 주기를 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T08:41:03.045303+00:00",
-        "title": "부상 · 대기 → 완료",
-        "detail": "반대 손이 낮은 팔을 받치며 시선과 어깨를 숙였다 돌아옵니다. 얼굴 높이까지 팔을 올리는 방어와 구분됐고, 18px·96px와 실제 GIF 두 주기에서 원화 복장 및 발바닥을 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T08:41:03.045303+00:00",
-        "title": "보물상자 열기 · 대기 → 수정 필요",
-        "detail": "상자 열기 F4에서 18px의 들어 올린 손끝이 떨어져 보입니다. F2–3 무릎과 골반의 하중은 유지하고 F4 손목과 소매 외곽을 연결해 재검수합니다. 검수 후보 GIF 8f73cd54898f."
-      },
-      {
-        "at": "2026-12-01T08:41:03.045303+00:00",
-        "title": "확장 · 녹은 지붕 눈에서 떨어지는 물방울 · 대기 → 완료",
-        "detail": "맺힌 세로 물방울이 빠르게 떨어져 넓고 낮은 방울로 모양이 바뀝니다. 청록색 중심과 낮아지는 윤곽을 원본과 18px, 두 차례 실제 GIF에서 확인했고 빗방울 튐과 구분됐습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T08:41:03.045303+00:00",
-        "title": "확장 · 바람에 흩날리는 눈송이 · 대기 → 완료",
-        "detail": "옆으로 휘었다가 돌아오면서 내려가는 눈송이의 각 면이 24px와 18px에서 번갈아 읽힙니다. 두 주기 실제 GIF에서 회색빛 외곽과 밝은 결정을 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T08:41:03.045303+00:00",
-        "title": "확장 · 온실 유리 위 햇빛 스침 · 대기 → 완료",
-        "detail": "십자형 금빛 반사가 대각선으로 움직이며 넓어졌다가 좁아집니다. 24px와 18px에서 투명한 주변과 움직이는 밝기를 확인했고 GIF 두 주기를 재생했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T08:41:03.045303+00:00",
-        "title": "확장 · 모종 자리에서 흩어지는 마른 흙먼지 · 대기 → 완료",
-        "detail": "흙먼지 윗면이 먼저 올라가고 좌우로 퍼졌다 얇게 내려옵니다. 낮은 갈색 폭과 18px의 외곽을 확인하고 실제 GIF 두 주기를 대조했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T08:34:16.672692+00:00",
-        "title": "모험가 5 정면 걷기 · 대기 → 완료",
-        "detail": "수정한 F4의 왼쪽 장화가 96px의 바닥선에 처음 닿고 뒤쪽 장화가 넘어갑니다. F1과 F4에서 교대하는 팔, 허리 주머니와 구리 핀이 18px에 유지됐고 760ms 실제 GIF 두 주기를 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T08:34:16.672692+00:00",
-        "title": "모험가 5 좌측 걷기 · 대기 → 완료",
-        "detail": "F4에서 어두운 먼쪽 장화 앞꿈치가 바닥에 닿고 F5에서 발바닥으로 무게를 받습니다. 그림 일관성과 왼쪽 허리 주머니를 96px·18px에서 확인했습니다. 반대 방향과 같은 760ms 실제 GIF 두 주기를 재검수했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T08:34:16.672692+00:00",
-        "title": "모험가 5 우측 걷기 · 대기 → 완료",
-        "detail": "F4 먼쪽 장화 착지와 F5 발바닥 지지가 읽히고, 오른쪽 머리핀과 반대쪽 주머니 가림이 기준과 일치합니다. 같은 760ms로 조정한 뒤 96px·18px와 실제 GIF 두 주기를 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T08:34:16.672692+00:00",
-        "title": "확장 · 지도 제작용 T자 곧은자 · 대기 → 완료",
-        "detail": "96px와 18px에서 T자 고정부와 가는 금속 폭, 나무와 금속의 구분을 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T08:34:16.672692+00:00",
-        "title": "확장 · 접은 빈 지도 꾸러미 · 대기 → 완료",
-        "detail": "96px와 18px에서 여러 겹 접힌 빈 양피지의 꺾인 모서리가 묶은 두루마리와 구분됐습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T08:34:16.672692+00:00",
-        "title": "확장 · 측량 도구용 소형 보관함 · 대기 → 완료",
-        "detail": "열린 경첩, 녹색 안감과 작은 잠금쇠가 96px와 18px에서 연결되고 기존 배식 쟁반과 구분됐습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T08:34:16.672692+00:00",
-        "title": "확장 · 빈 경로 기록용 석판 · 대기 → 완료",
-        "detail": "열린 빈 석판의 평면과 분필, 나무 테가 96px와 18px에서 확인됐습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T08:34:16.672692+00:00",
-        "title": "확장 · 지도 제작용 휴대 나침반 · 대기 → 완료",
-        "detail": "황동 테와 두 가지 색 바늘, 작은 고리가 96px와 18px에서 구분됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T08:34:16.672692+00:00",
-        "title": "확장 · 측량용 수직추와 감개 · 대기 → 완료",
-        "detail": "줄을 감은 목재와 아래로 매달린 추, 두 부분을 연결하는 줄이 18px와 원본에서 연결됐습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T08:34:16.672692+00:00",
-        "title": "확장 · 구리 물뿌리개 · 대기 → 완료",
-        "detail": "높은 아치 손잡이와 굵은 살수구가 96px와 18px에서 이어지고 작업대 윤활유 통과 구분됐습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T08:34:16.672692+00:00",
-        "title": "확장 · 유리 모종 덮개 · 대기 → 완료",
-        "detail": "차가운 유리 반사와 둥근 고리, 평평한 받침이 96px와 18px에서 읽혔습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
       }
     ],
     "schedulerRun": {
-      "at": "2026-12-01T18:17:32.629908+00:00",
+      "at": "2026-12-01T19:13:20.914779+00:00",
       "status": "produced",
-      "detail": "중간 게시. 신규 adventurer-05-action-05 직업 공격 4프레임, adventurer-05-common-510 식사 6프레임, adventurer-05-common-511 음주 6프레임. 신규 합계 3개·16프레임. 기존 완료 교체 이슈 #15 adventurer-05-action-01/02/04/10 각 4프레임, 합계 4개·16프레임. 네 동작의 모형 일관성을 다시 그렸으며 01 F2의 손목을 18px에서 팔에 연결한 뒤 다시 검수. #14의 변경 없는 적용 완료 기록을 유지. 다음은 착석 전환 재검수와 환경 효과 4종 개별 등록. 실제 게임 연동 미검증.",
-      "verifiedAssets": 1194,
-      "verifiedFrames": 2778
+      "detail": "이번 실행 신규 검수 통과 11개·52프레임. adventurer-05-common-508 4프레임, adventurer-05-common-509 4프레임, adventurer-05-common-512 4프레임, adventurer-05-common-513 4프레임, adventurer-05-common-515 4프레임, adventurer-05-common-516 4프레임, adventurer-05-common-517 4프레임, exp-light-torch-ember-release 6프레임, exp-weather-courtyard-breath-wisp 6프레임, exp-livestock-heater-heat-ripple 6프레임, exp-weather-window-rime-spread 6프레임. 기존 완료 교체 0개·0프레임. 교체 없음. 새 수정 필요: belpina-reception-05, belpina-reception-06, belpina-reception-07, adventurer-05-action-01, adventurer-05-action-02, adventurer-05-action-04, adventurer-05-action-10, belpina-run-down, belpina-run-up. 첫 묶음 게시. 이전 실행의 미게시 후보 중 최신 기준 및 해시가 일치한 파일을 복구했고, 운반은 새 독립 검수도 마쳤다. #14 신규 접수 3종과 #15 새 코멘트의 좌측 4종은 재작화 중이다. 이전의 착석 시작은 3→4프레임 도약 및 얼굴 톤 차이로 보류. 실제 게임 연동 미검증.",
+      "verifiedAssets": 1196,
+      "verifiedFrames": 2790
     }
   },
-  "generatedAt": "2026-12-01T18:18:46.502225+00:00"
+  "generatedAt": "2026-12-01T19:14:32.675747+00:00"
 }

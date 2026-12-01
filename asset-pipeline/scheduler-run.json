@@ -1,7 +1,7 @@
 {
-  "at": "2026-12-01T18:17:32.629908+00:00",
+  "at": "2026-12-01T19:13:20.914779+00:00",
   "status": "produced",
-  "detail": "중간 게시. 신규 adventurer-05-action-05 직업 공격 4프레임, adventurer-05-common-510 식사 6프레임, adventurer-05-common-511 음주 6프레임. 신규 합계 3개·16프레임. 기존 완료 교체 이슈 #15 adventurer-05-action-01/02/04/10 각 4프레임, 합계 4개·16프레임. 네 동작의 모형 일관성을 다시 그렸으며 01 F2의 손목을 18px에서 팔에 연결한 뒤 다시 검수. #14의 변경 없는 적용 완료 기록을 유지. 다음은 착석 전환 재검수와 환경 효과 4종 개별 등록. 실제 게임 연동 미검증.",
-  "verifiedAssets": 1194,
-  "verifiedFrames": 2778
+  "detail": "이번 실행 신규 검수 통과 11개·52프레임. adventurer-05-common-508 4프레임, adventurer-05-common-509 4프레임, adventurer-05-common-512 4프레임, adventurer-05-common-513 4프레임, adventurer-05-common-515 4프레임, adventurer-05-common-516 4프레임, adventurer-05-common-517 4프레임, exp-light-torch-ember-release 6프레임, exp-weather-courtyard-breath-wisp 6프레임, exp-livestock-heater-heat-ripple 6프레임, exp-weather-window-rime-spread 6프레임. 기존 완료 교체 0개·0프레임. 교체 없음. 새 수정 필요: belpina-reception-05, belpina-reception-06, belpina-reception-07, adventurer-05-action-01, adventurer-05-action-02, adventurer-05-action-04, adventurer-05-action-10, belpina-run-down, belpina-run-up. 첫 묶음 게시. 이전 실행의 미게시 후보 중 최신 기준 및 해시가 일치한 파일을 복구했고, 운반은 새 독립 검수도 마쳤다. #14 신규 접수 3종과 #15 새 코멘트의 좌측 4종은 재작화 중이다. 이전의 착석 시작은 3→4프레임 도약 및 얼굴 톤 차이로 보류. 실제 게임 연동 미검증.",
+  "verifiedAssets": 1196,
+  "verifiedFrames": 2790
 }

@@ -1,0 +1,44 @@
+{
+  "pngs": [
+    "exp-light-torch-ember-release-01.png",
+    "exp-light-torch-ember-release-02.png",
+    "exp-light-torch-ember-release-03.png",
+    "exp-light-torch-ember-release-04.png",
+    "exp-light-torch-ember-release-05.png",
+    "exp-light-torch-ember-release-06.png"
+  ],
+  "durationsMs": [
+    160,
+    100,
+    100,
+    120,
+    150,
+    180
+  ],
+  "sheet": "exp-light-torch-ember-release-sheet.png",
+  "gif": "exp-light-torch-ember-release-loop.gif",
+  "gifLayout": "elena-review",
+  "preview": "visual-board.png",
+  "loop": false,
+  "labels": {
+    "ko": "횃불에서 떨어져 나온 불씨",
+    "en": "Drifting torch ember",
+    "ja": "松明から舞う火の粉"
+  },
+  "poses": [
+    "glow",
+    "detach",
+    "rise",
+    "curl",
+    "cool",
+    "dim"
+  ],
+  "notes": "작은 불씨가 낮게 밝아지고 뜨거운 공기에 밀려 비스듬히 오릅니다. 상단에서 가장 둥글고 밝은 부분이 사라지면서 재가 옆으로 이동하고 조금 내려옵니다.",
+  "placementPreview": {
+    "anchor": {
+      "x": 10,
+      "y": 20
+    },
+    "integration": "별도 일회 재생 환경 레이어입니다. 배치 위치, 노출 조건과 실제 발동은 게임에서 미검증입니다."
+  }
+}

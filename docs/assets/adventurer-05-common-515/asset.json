@@ -1,0 +1,25 @@
+{
+  "pngs": [
+    "adventurer-05_talk_01.png",
+    "adventurer-05_talk_02.png",
+    "adventurer-05_talk_03.png",
+    "adventurer-05_talk_04.png"
+  ],
+  "durationsMs": [
+    160,
+    110,
+    140,
+    140
+  ],
+  "footAnchor": {
+    "x": 48,
+    "y": 92
+  },
+  "sheet": "adventurer-05_talk_sheet.png",
+  "gif": "adventurer-05_talk_loop.gif",
+  "gifLayout": "elena-review",
+  "preview": "adventurer-05_talk_preview.png",
+  "sourceMetadata": "adventurer-05_talk_animation.json",
+  "loop": false,
+  "notes": "승인된 좌측 원화 기준입니다. 실제 게임에서 캐릭터와 소품의 배치, 앵커 및 전환은 미검증입니다. GIF는 검수용 반복입니다."
+}

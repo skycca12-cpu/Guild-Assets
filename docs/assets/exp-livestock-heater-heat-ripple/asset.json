@@ -1,0 +1,44 @@
+{
+  "pngs": [
+    "exp-livestock-heater-heat-ripple-01.png",
+    "exp-livestock-heater-heat-ripple-02.png",
+    "exp-livestock-heater-heat-ripple-03.png",
+    "exp-livestock-heater-heat-ripple-04.png",
+    "exp-livestock-heater-heat-ripple-05.png",
+    "exp-livestock-heater-heat-ripple-06.png"
+  ],
+  "durationsMs": [
+    140,
+    130,
+    120,
+    120,
+    150,
+    180
+  ],
+  "sheet": "exp-livestock-heater-heat-ripple-sheet.png",
+  "gif": "exp-livestock-heater-heat-ripple-loop.gif",
+  "gifLayout": "elena-review",
+  "preview": "visual-board.png",
+  "loop": false,
+  "labels": {
+    "ko": "축사 난방기 위 열물결",
+    "en": "Livestock heater heat ripples",
+    "ja": "畜舎暖房器の陽炎"
+  },
+  "poses": [
+    "warm",
+    "bend",
+    "rise",
+    "refract",
+    "narrow",
+    "soften"
+  ],
+  "notes": "열원 위 공기의 굴절을 옅고 가는 두 선으로 표현했습니다. 아랫부분에서 먼저 휘고 두 선의 위상과 간격이 다르게 바뀌면서 상승한 뒤 약해집니다.",
+  "placementPreview": {
+    "anchor": {
+      "x": 12,
+      "y": 21
+    },
+    "integration": "별도 일회 재생 환경 레이어입니다. 배치 위치, 노출 조건과 실제 발동은 게임에서 미검증입니다."
+  }
+}

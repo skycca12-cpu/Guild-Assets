@@ -1,0 +1,44 @@
+{
+  "pngs": [
+    "exp-weather-courtyard-breath-wisp-01.png",
+    "exp-weather-courtyard-breath-wisp-02.png",
+    "exp-weather-courtyard-breath-wisp-03.png",
+    "exp-weather-courtyard-breath-wisp-04.png",
+    "exp-weather-courtyard-breath-wisp-05.png",
+    "exp-weather-courtyard-breath-wisp-06.png"
+  ],
+  "durationsMs": [
+    150,
+    120,
+    120,
+    150,
+    150,
+    200
+  ],
+  "sheet": "exp-weather-courtyard-breath-wisp-sheet.png",
+  "gif": "exp-weather-courtyard-breath-wisp-loop.gif",
+  "gifLayout": "elena-review",
+  "preview": "visual-board.png",
+  "loop": false,
+  "labels": {
+    "ko": "찬 마당의 옅은 응결 바람",
+    "en": "Cold courtyard condensation wisp",
+    "ja": "冷えた中庭の白い息"
+  },
+  "poses": [
+    "condense",
+    "lean",
+    "stretch",
+    "spread",
+    "thin",
+    "vanish"
+  ],
+  "notes": "차가운 공기에서 맺힌 옅은 응결이 옆바람에 밀립니다. 구름의 밑부분이 늦게 따라오며 길게 늘어지고 공기가 섞일수록 외곽이 가늘어집니다.",
+  "placementPreview": {
+    "anchor": {
+      "x": 4,
+      "y": 15
+    },
+    "integration": "별도 일회 재생 환경 레이어입니다. 배치 위치, 노출 조건과 실제 발동은 게임에서 미검증입니다."
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "pngs": [
+    "exp-weather-window-rime-spread-01.png",
+    "exp-weather-window-rime-spread-02.png",
+    "exp-weather-window-rime-spread-03.png",
+    "exp-weather-window-rime-spread-04.png",
+    "exp-weather-window-rime-spread-05.png",
+    "exp-weather-window-rime-spread-06.png"
+  ],
+  "durationsMs": [
+    150,
+    140,
+    140,
+    170,
+    170,
+    240
+  ],
+  "sheet": "exp-weather-window-rime-spread-sheet.png",
+  "gif": "exp-weather-window-rime-spread-loop.gif",
+  "gifLayout": "elena-review",
+  "preview": "visual-board.png",
+  "loop": false,
+  "labels": {
+    "ko": "창 가장자리의 서리 번짐",
+    "en": "Window-edge rime growth",
+    "ja": "窓の縁に広がる霜"
+  },
+  "poses": [
+    "seed",
+    "root",
+    "fork",
+    "spread",
+    "crystallize",
+    "rest"
+  ],
+  "notes": "고정된 수분 점에서 얼음 결정의 뿌리가 먼저 붙고, 가장자리를 따라 짧은 줄기 끝이 성장한 후 양쪽 가지가 뻗습니다. 이미 성장한 줄기의 위치는 고정되고 끝의 밝기만 가라앉습니다.",
+  "placementPreview": {
+    "anchor": {
+      "x": 5,
+      "y": 18
+    },
+    "integration": "별도 일회 재생 환경 레이어입니다. 배치 위치, 노출 조건과 실제 발동은 게임에서 미검증입니다."
+  }
+}

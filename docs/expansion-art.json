@@ -93,7 +93,11 @@
         "exp-weather-roof-thaw-drop",
         "exp-weather-single-snow-drift",
         "exp-greenhouse-glass-sun-glint",
-        "exp-garden-seedbed-soil-puff"
+        "exp-garden-seedbed-soil-puff",
+        "exp-light-torch-ember-release",
+        "exp-weather-courtyard-breath-wisp",
+        "exp-livestock-heater-heat-ripple",
+        "exp-weather-window-rime-spread"
       ]
     },
     {
@@ -1833,6 +1837,62 @@
       "interaction": false,
       "designAssumption": "마른 흙이 작은 충격으로 들렸다가 수평으로 퍼져 지면 가까이 내려온다.",
       "action": "garden-seedbed-soil-puff"
+    },
+    {
+      "id": "exp-light-torch-ember-release",
+      "title": "확장 · 횃불에서 떨어져 나온 불씨",
+      "category": "소품 및 이펙트",
+      "kind": "animation",
+      "frames": 6,
+      "size": [
+        24,
+        24
+      ],
+      "interaction": false,
+      "designAssumption": "작은 불씨가 낮게 밝아지고 뜨거운 공기에 밀려 비스듬히 오릅니다. 상단에서 가장 둥글고 밝은 부분이 사라지면서 재가 옆으로 이동하고 조금 내려옵니다.",
+      "action": "light-torch-ember-release"
+    },
+    {
+      "id": "exp-weather-courtyard-breath-wisp",
+      "title": "확장 · 찬 마당의 옅은 응결 바람",
+      "category": "소품 및 이펙트",
+      "kind": "animation",
+      "frames": 6,
+      "size": [
+        24,
+        24
+      ],
+      "interaction": false,
+      "designAssumption": "차가운 공기에서 맺힌 옅은 응결이 옆바람에 밀립니다. 구름의 밑부분이 늦게 따라오며 길게 늘어지고 공기가 섞일수록 외곽이 가늘어집니다.",
+      "action": "weather-courtyard-breath-wisp"
+    },
+    {
+      "id": "exp-livestock-heater-heat-ripple",
+      "title": "확장 · 축사 난방기 위 열물결",
+      "category": "소품 및 이펙트",
+      "kind": "animation",
+      "frames": 6,
+      "size": [
+        24,
+        24
+      ],
+      "interaction": false,
+      "designAssumption": "열원 위 공기의 굴절을 옅고 가는 두 선으로 표현했습니다. 아랫부분에서 먼저 휘고 두 선의 위상과 간격이 다르게 바뀌면서 상승한 뒤 약해집니다.",
+      "action": "livestock-heater-heat-ripple"
+    },
+    {
+      "id": "exp-weather-window-rime-spread",
+      "title": "확장 · 창 가장자리의 서리 번짐",
+      "category": "소품 및 이펙트",
+      "kind": "animation",
+      "frames": 6,
+      "size": [
+        24,
+        24
+      ],
+      "interaction": false,
+      "designAssumption": "고정된 수분 점에서 얼음 결정의 뿌리가 먼저 붙고, 가장자리를 따라 짧은 줄기 끝이 성장한 후 양쪽 가지가 뻗습니다. 이미 성장한 줄기의 위치는 고정되고 끝의 밝기만 가라앉습니다.",
+      "action": "weather-window-rime-spread"
     }
   ],
   "integrationPreflight": {
