@@ -6762,7 +6762,9 @@
       96
     ],
     "species": "dwarf",
-    "role": "craft-courier"
+    "role": "craft-courier",
+    "action": "sleep",
+    "direction": "left"
   },
   {
     "id": "adventurer-03-common-442",
@@ -6777,7 +6779,9 @@
       96
     ],
     "species": "dwarf",
-    "role": "craft-courier"
+    "role": "craft-courier",
+    "action": "wake",
+    "direction": "left"
   },
   {
     "id": "adventurer-03-common-443",
@@ -6843,7 +6847,9 @@
       96
     ],
     "species": "dwarf",
-    "role": "craft-courier"
+    "role": "craft-courier",
+    "action": "collapse",
+    "direction": "left"
   },
   {
     "id": "adventurer-03-common-447",
@@ -6858,7 +6864,9 @@
       96
     ],
     "species": "dwarf",
-    "role": "craft-courier"
+    "role": "craft-courier",
+    "action": "recover",
+    "direction": "left"
   },
   {
     "id": "adventurer-04-static-down",
@@ -33573,5 +33581,37 @@
     ],
     "interaction": false,
     "character": "secretary-02"
+  },
+  {
+    "frames": 6,
+    "kind": "animation",
+    "interaction": false,
+    "id": "adventurer-04-run-down",
+    "category": "모험가 10직업",
+    "title": "모험가 4 정면 달리기",
+    "character": "adventurer-04",
+    "direction": "down",
+    "action": "run",
+    "size": [
+      96,
+      96
+    ],
+    "species": "rabbit-person",
+    "role": "herbalist",
+    "designAssumption": "토끼 수인 약초사의 짧은 질주. 현재 정지·걷기 외형과 발 기준점을 사용합니다.",
+    "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증"
+  },
+  {
+    "id": "adventurer-03-dialogue-background",
+    "category": "초상화",
+    "title": "모험가 3 · 작업 물품 전달소 배경",
+    "frames": 1,
+    "kind": "portrait-background",
+    "size": [
+      512,
+      512
+    ],
+    "interaction": false,
+    "character": "adventurer-03"
   }
 ]
