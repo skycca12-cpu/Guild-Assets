@@ -89,7 +89,11 @@
         "exp-garden-wooden-seed-dibber",
         "exp-garden-potted-single-seedling",
         "exp-garden-willow-harvest-basket",
-        "exp-garden-three-tine-hand-fork"
+        "exp-garden-three-tine-hand-fork",
+        "exp-weather-roof-thaw-drop",
+        "exp-weather-single-snow-drift",
+        "exp-greenhouse-glass-sun-glint",
+        "exp-garden-seedbed-soil-puff"
       ]
     },
     {
@@ -1773,6 +1777,62 @@
       ],
       "interaction": false,
       "designAssumption": "밭흙을 고르는 세 갈래 끝과 짧은 나무 손잡이."
+    },
+    {
+      "id": "exp-weather-roof-thaw-drop",
+      "category": "소품 및 이펙트",
+      "title": "확장 · 녹은 지붕 눈에서 떨어지는 물방울",
+      "kind": "animation",
+      "frames": 6,
+      "size": [
+        24,
+        24
+      ],
+      "interaction": false,
+      "designAssumption": "지붕 가까이에서 맺힌 물방울이 아래로 떨어지며 폭과 길이가 바뀐다.",
+      "action": "weather-roof-thaw-drop"
+    },
+    {
+      "id": "exp-weather-single-snow-drift",
+      "category": "소품 및 이펙트",
+      "title": "확장 · 바람에 흩날리는 눈송이",
+      "kind": "animation",
+      "frames": 6,
+      "size": [
+        24,
+        24
+      ],
+      "interaction": false,
+      "designAssumption": "눈송이 하나가 바람을 따라 옆으로 흐르고 결정의 면이 차례로 바뀐다.",
+      "action": "weather-single-snow-drift"
+    },
+    {
+      "id": "exp-greenhouse-glass-sun-glint",
+      "category": "소품 및 이펙트",
+      "title": "확장 · 온실 유리 위 햇빛 스침",
+      "kind": "animation",
+      "frames": 6,
+      "size": [
+        24,
+        24
+      ],
+      "interaction": false,
+      "designAssumption": "유리 위의 한 작은 햇빛 반사가 대각선으로 움직이며 한 번 넓어졌다가 가늘어진다.",
+      "action": "greenhouse-glass-sun-glint"
+    },
+    {
+      "id": "exp-garden-seedbed-soil-puff",
+      "category": "소품 및 이펙트",
+      "title": "확장 · 모종 자리에서 흩어지는 마른 흙먼지",
+      "kind": "animation",
+      "frames": 6,
+      "size": [
+        24,
+        24
+      ],
+      "interaction": false,
+      "designAssumption": "마른 흙이 작은 충격으로 들렸다가 수평으로 퍼져 지면 가까이 내려온다.",
+      "action": "garden-seedbed-soil-puff"
     }
   ],
   "integrationPreflight": {

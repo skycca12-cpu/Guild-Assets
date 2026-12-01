@@ -1,0 +1,39 @@
+{
+  "pngs": [
+    "exp-weather-roof-thaw-drop-01.png",
+    "exp-weather-roof-thaw-drop-02.png",
+    "exp-weather-roof-thaw-drop-03.png",
+    "exp-weather-roof-thaw-drop-04.png",
+    "exp-weather-roof-thaw-drop-05.png",
+    "exp-weather-roof-thaw-drop-06.png"
+  ],
+  "durationsMs": [
+    160,
+    100,
+    90,
+    90,
+    100,
+    170
+  ],
+  "sheet": "exp-weather-roof-thaw-drop-sheet.png",
+  "gif": "exp-weather-roof-thaw-drop-loop.gif",
+  "gifLayout": "elena-review",
+  "loop": false,
+  "poses": [
+    "gather",
+    "narrow",
+    "release",
+    "stretch",
+    "round",
+    "settle"
+  ],
+  "notes": "지붕 가까이에서 맺힌 물방울이 아래로 떨어지며 폭과 길이가 바뀐다.",
+  "placementPreview": {
+    "anchor": {
+      "x": 12,
+      "y": 20
+    },
+    "integration": "별도 1회 재생 레이어입니다. 실제 발생 위치와 빈도는 게임에서 확인합니다."
+  },
+  "preview": "visual-board.png"
+}

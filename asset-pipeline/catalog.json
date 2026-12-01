@@ -7826,7 +7826,9 @@
       96
     ],
     "species": "human",
-    "role": "trail-guide"
+    "role": "trail-guide",
+    "action": "board-read",
+    "direction": "left"
   },
   {
     "id": "adventurer-05-action-02",
@@ -7901,7 +7903,9 @@
       96
     ],
     "species": "human",
-    "role": "trail-guide"
+    "role": "trail-guide",
+    "action": "cast",
+    "direction": "left"
   },
   {
     "id": "adventurer-05-action-07",
@@ -7916,7 +7920,9 @@
       96
     ],
     "species": "human",
-    "role": "trail-guide"
+    "role": "trail-guide",
+    "action": "guard",
+    "direction": "left"
   },
   {
     "id": "adventurer-05-action-08",
@@ -7931,7 +7937,9 @@
       96
     ],
     "species": "human",
-    "role": "trail-guide"
+    "role": "trail-guide",
+    "action": "flinch",
+    "direction": "left"
   },
   {
     "id": "adventurer-05-action-09",
@@ -7946,7 +7954,9 @@
       96
     ],
     "species": "human",
-    "role": "trail-guide"
+    "role": "trail-guide",
+    "action": "hurt",
+    "direction": "left"
   },
   {
     "id": "adventurer-05-action-10",
@@ -34550,6 +34560,66 @@
       96
     ],
     "designAssumption": "밭흙을 고르는 세 갈래 끝과 짧은 나무 손잡이.",
+    "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증"
+  },
+  {
+    "frames": 6,
+    "kind": "animation",
+    "interaction": false,
+    "id": "exp-weather-roof-thaw-drop",
+    "category": "소품 및 이펙트",
+    "title": "확장 · 녹은 지붕 눈에서 떨어지는 물방울",
+    "size": [
+      24,
+      24
+    ],
+    "designAssumption": "지붕 가까이에서 맺힌 물방울이 아래로 떨어지며 폭과 길이가 바뀐다.",
+    "action": "weather-roof-thaw-drop",
+    "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증"
+  },
+  {
+    "frames": 6,
+    "kind": "animation",
+    "interaction": false,
+    "id": "exp-weather-single-snow-drift",
+    "category": "소품 및 이펙트",
+    "title": "확장 · 바람에 흩날리는 눈송이",
+    "size": [
+      24,
+      24
+    ],
+    "designAssumption": "눈송이 하나가 바람을 따라 옆으로 흐르고 결정의 면이 차례로 바뀐다.",
+    "action": "weather-single-snow-drift",
+    "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증"
+  },
+  {
+    "frames": 6,
+    "kind": "animation",
+    "interaction": false,
+    "id": "exp-greenhouse-glass-sun-glint",
+    "category": "소품 및 이펙트",
+    "title": "확장 · 온실 유리 위 햇빛 스침",
+    "size": [
+      24,
+      24
+    ],
+    "designAssumption": "유리 위의 한 작은 햇빛 반사가 대각선으로 움직이며 한 번 넓어졌다가 가늘어진다.",
+    "action": "greenhouse-glass-sun-glint",
+    "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증"
+  },
+  {
+    "frames": 6,
+    "kind": "animation",
+    "interaction": false,
+    "id": "exp-garden-seedbed-soil-puff",
+    "category": "소품 및 이펙트",
+    "title": "확장 · 모종 자리에서 흩어지는 마른 흙먼지",
+    "size": [
+      24,
+      24
+    ],
+    "designAssumption": "마른 흙이 작은 충격으로 들렸다가 수평으로 퍼져 지면 가까이 내려온다.",
+    "action": "garden-seedbed-soil-puff",
     "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증"
   }
 ]

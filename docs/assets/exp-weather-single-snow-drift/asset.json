@@ -1,0 +1,39 @@
+{
+  "pngs": [
+    "exp-weather-single-snow-drift-01.png",
+    "exp-weather-single-snow-drift-02.png",
+    "exp-weather-single-snow-drift-03.png",
+    "exp-weather-single-snow-drift-04.png",
+    "exp-weather-single-snow-drift-05.png",
+    "exp-weather-single-snow-drift-06.png"
+  ],
+  "durationsMs": [
+    140,
+    130,
+    110,
+    120,
+    130,
+    160
+  ],
+  "sheet": "exp-weather-single-snow-drift-sheet.png",
+  "gif": "exp-weather-single-snow-drift-loop.gif",
+  "gifLayout": "elena-review",
+  "loop": false,
+  "poses": [
+    "enter",
+    "lean",
+    "turn",
+    "spread",
+    "drift-back",
+    "lower"
+  ],
+  "notes": "눈송이 하나가 바람을 따라 옆으로 흐르고 결정의 면이 차례로 바뀐다.",
+  "placementPreview": {
+    "anchor": {
+      "x": 12,
+      "y": 20
+    },
+    "integration": "별도 1회 재생 레이어입니다. 실제 발생 위치와 빈도는 게임에서 확인합니다."
+  },
+  "preview": "visual-board.png"
+}

@@ -1,0 +1,25 @@
+{
+  "pngs": [
+    "adventurer-05_flinch_01.png",
+    "adventurer-05_flinch_02.png",
+    "adventurer-05_flinch_03.png",
+    "adventurer-05_flinch_04.png"
+  ],
+  "durationsMs": [
+    90,
+    130,
+    130,
+    150
+  ],
+  "footAnchor": {
+    "x": 48,
+    "y": 92
+  },
+  "sheet": "adventurer-05_flinch_sheet.png",
+  "gif": "adventurer-05_flinch_loop.gif",
+  "gifLayout": "elena-review",
+  "preview": "adventurer-05_flinch_preview.png",
+  "sourceMetadata": "adventurer-05_flinch_animation.json",
+  "loop": false,
+  "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
+}

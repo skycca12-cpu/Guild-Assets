@@ -1,0 +1,39 @@
+{
+  "pngs": [
+    "exp-greenhouse-glass-sun-glint-01.png",
+    "exp-greenhouse-glass-sun-glint-02.png",
+    "exp-greenhouse-glass-sun-glint-03.png",
+    "exp-greenhouse-glass-sun-glint-04.png",
+    "exp-greenhouse-glass-sun-glint-05.png",
+    "exp-greenhouse-glass-sun-glint-06.png"
+  ],
+  "durationsMs": [
+    180,
+    130,
+    120,
+    100,
+    130,
+    210
+  ],
+  "sheet": "exp-greenhouse-glass-sun-glint-sheet.png",
+  "gif": "exp-greenhouse-glass-sun-glint-loop.gif",
+  "gifLayout": "elena-review",
+  "loop": false,
+  "poses": [
+    "appear",
+    "spread",
+    "bright",
+    "apex",
+    "taper",
+    "tail"
+  ],
+  "notes": "유리 위의 한 작은 햇빛 반사가 대각선으로 움직이며 한 번 넓어졌다가 가늘어진다.",
+  "placementPreview": {
+    "anchor": {
+      "x": 12,
+      "y": 20
+    },
+    "integration": "별도 1회 재생 레이어입니다. 실제 발생 위치와 빈도는 게임에서 확인합니다."
+  },
+  "preview": "visual-board.png"
+}

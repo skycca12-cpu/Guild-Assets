@@ -21614,16 +21614,41 @@
       ],
       "species": "human",
       "role": "trail-guide",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "action": "board-read",
+      "direction": "left",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "adventurer-05_board-read_01.png",
+          "adventurer-05_board-read_02.png",
+          "adventurer-05_board-read_03.png",
+          "adventurer-05_board-read_04.png"
+        ],
+        "metadata": "adventurer-05_board-read_animation.json",
+        "sheet": "adventurer-05_board-read_sheet.png",
+        "gif": "adventurer-05_board-read_loop.gif",
+        "preview": "adventurer-05_board-read_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796114244731724127,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "b4d410f109a376764b7abd7236961ecf31ed2a9127b46a9d45ed8b2d391a5f8e",
+        "visualNotes": "정지 원화의 둥근 곱슬머리와 겹쳐진 회청색 망토를 살리도록 외곽과 명암을 수정했습니다. 높이 든 팔을 앞으로 뻗어 글줄을 짚고 거두는 실루엣과 두 발의 지지를 96px·18px와 두 주기의 실제 GIF에서 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T08:37:24.731460+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        230,
+        190,
+        260,
+        320
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "adventurer-05-action-02",
@@ -21639,7 +21664,7 @@
       ],
       "species": "human",
       "role": "trail-guide",
-      "status": "waiting",
+      "status": "revision",
       "files": {},
       "errors": [],
       "updated": 0,
@@ -21648,7 +21673,13 @@
         "fileCheck": "waiting",
         "visualCheck": "waiting"
       },
-      "verifiedFrames": 0
+      "verifiedFrames": 0,
+      "review": {
+        "pending": true,
+        "source": "internal",
+        "at": "2026-12-01T08:37:24.292166+00:00",
+        "note": "독서 F3에서 움직이는 손이 얼굴 가까이 올라가고 책장 높이의 수평 흐름이 18px에서 약합니다. 낮은 받침과 수평으로 넘기는 손을 다시 그립니다. 검수 후보 GIF 1c6c0255257e."
+      }
     },
     {
       "id": "adventurer-05-action-03",
@@ -21689,7 +21720,7 @@
       ],
       "species": "human",
       "role": "trail-guide",
-      "status": "waiting",
+      "status": "revision",
       "files": {},
       "errors": [],
       "updated": 0,
@@ -21698,7 +21729,13 @@
         "fileCheck": "waiting",
         "visualCheck": "waiting"
       },
-      "verifiedFrames": 0
+      "verifiedFrames": 0,
+      "review": {
+        "pending": true,
+        "source": "internal",
+        "at": "2026-12-01T08:37:24.292479+00:00",
+        "note": "방어구 정비 F2에서 F3로 넘어갈 때 18px에서 지지하는 손이 깃·소매와 겹쳐 손목을 고정하는 모양이 약합니다. 두 손의 높이와 손목의 위치를 다시 그립니다. 검수 후보 GIF 2380f8b01756."
+      }
     },
     {
       "id": "adventurer-05-action-05",
@@ -21739,16 +21776,41 @@
       ],
       "species": "human",
       "role": "trail-guide",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "action": "cast",
+      "direction": "left",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "adventurer-05_cast_01.png",
+          "adventurer-05_cast_02.png",
+          "adventurer-05_cast_03.png",
+          "adventurer-05_cast_04.png"
+        ],
+        "metadata": "adventurer-05_cast_animation.json",
+        "sheet": "adventurer-05_cast_sheet.png",
+        "gif": "adventurer-05_cast_loop.gif",
+        "preview": "adventurer-05_cast_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796114244913099876,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "fdbdb8685f0da2975e9f1e69460314c3a1109cb60ae25f3607e5b5f35d9207ce",
+        "visualNotes": "앞가슴에 손을 모은 뒤 한쪽 손을 펴고 다른 손은 몸 가까이에 남습니다. 손목과 소매 연결 및 낮은 손으로 돌아가는 전환, 18px에서 원화 특징과 실제 GIF 두 주기를 검수했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T08:37:24.912860+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        120,
+        100,
+        160,
+        140
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "adventurer-05-action-07",
@@ -21764,16 +21826,41 @@
       ],
       "species": "human",
       "role": "trail-guide",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "action": "guard",
+      "direction": "left",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "adventurer-05_guard_01.png",
+          "adventurer-05_guard_02.png",
+          "adventurer-05_guard_03.png",
+          "adventurer-05_guard_04.png"
+        ],
+        "metadata": "adventurer-05_guard_animation.json",
+        "sheet": "adventurer-05_guard_sheet.png",
+        "gif": "adventurer-05_guard_loop.gif",
+        "preview": "adventurer-05_guard_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796114245081989603,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "2806002a4e97192261823c6299c21075d79b40f8affcea79deaef24227439b68",
+        "visualNotes": "같은 바닥 위치의 두 부츠 위에서 팔을 얼굴 가까이 올린 뒤 무릎이 낮아집니다. 18px에서 앞팔과 턱 높이가 구분되고 마지막 보호 자세가 유지됩니다. 실제 GIF 두 주기와 복장을 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T08:37:25.081763+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        180,
+        130,
+        190,
+        280
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "adventurer-05-action-08",
@@ -21789,16 +21876,41 @@
       ],
       "species": "human",
       "role": "trail-guide",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "action": "flinch",
+      "direction": "left",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "adventurer-05_flinch_01.png",
+          "adventurer-05_flinch_02.png",
+          "adventurer-05_flinch_03.png",
+          "adventurer-05_flinch_04.png"
+        ],
+        "metadata": "adventurer-05_flinch_animation.json",
+        "sheet": "adventurer-05_flinch_sheet.png",
+        "gif": "adventurer-05_flinch_loop.gif",
+        "preview": "adventurer-05_flinch_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796114245249521290,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "04ac0bf687bfbb1f3dba8389e31691f50e6ac24f58dd540a8b5683d2336756f2",
+        "visualNotes": "역방향으로 움직이는 가슴과 고개, 고정된 뒤쪽 발에서 체중을 받아 다시 앞으로 돌아오는 흐름을 96px와 18px에서 확인했습니다. 망토·팔·손이 연결되고 GIF 두 주기를 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T08:37:25.249323+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        90,
+        130,
+        130,
+        150
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "adventurer-05-action-09",
@@ -21814,16 +21926,41 @@
       ],
       "species": "human",
       "role": "trail-guide",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "action": "hurt",
+      "direction": "left",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "adventurer-05_hurt_01.png",
+          "adventurer-05_hurt_02.png",
+          "adventurer-05_hurt_03.png",
+          "adventurer-05_hurt_04.png"
+        ],
+        "metadata": "adventurer-05_hurt_animation.json",
+        "sheet": "adventurer-05_hurt_sheet.png",
+        "gif": "adventurer-05_hurt_loop.gif",
+        "preview": "adventurer-05_hurt_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796114245445295361,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "21ea34eeeaa39e98a31903d8572ff18fd753ed48f72b0f7e45a17cce0b81781e",
+        "visualNotes": "반대 손이 낮은 팔을 받치며 시선과 어깨를 숙였다 돌아옵니다. 얼굴 높이까지 팔을 올리는 방어와 구분됐고, 18px·96px와 실제 GIF 두 주기에서 원화 복장 및 발바닥을 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T08:37:25.445076+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        230,
+        210,
+        250,
+        350
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "adventurer-05-action-10",
@@ -21839,7 +21976,7 @@
       ],
       "species": "human",
       "role": "trail-guide",
-      "status": "waiting",
+      "status": "revision",
       "files": {},
       "errors": [],
       "updated": 0,
@@ -21848,7 +21985,13 @@
         "fileCheck": "waiting",
         "visualCheck": "waiting"
       },
-      "verifiedFrames": 0
+      "verifiedFrames": 0,
+      "review": {
+        "pending": true,
+        "source": "internal",
+        "at": "2026-12-01T08:37:24.292702+00:00",
+        "note": "상자 열기 F4에서 18px의 들어 올린 손끝이 떨어져 보입니다. F2–3 무릎과 골반의 하중은 유지하고 F4 손목과 소매 외곽을 연결해 재검수합니다. 검수 후보 GIF 8f73cd54898f."
+      }
     },
     {
       "id": "adventurer-05-common-507",
@@ -76925,6 +77068,214 @@
       },
       "verifiedFrames": 1,
       "notes": "밭흙을 고르는 세 갈래 끝과 짧은 나무 손잡이."
+    },
+    {
+      "frames": 6,
+      "kind": "animation",
+      "interaction": false,
+      "id": "exp-weather-roof-thaw-drop",
+      "category": "소품 및 이펙트",
+      "title": "확장 · 녹은 지붕 눈에서 떨어지는 물방울",
+      "size": [
+        24,
+        24
+      ],
+      "designAssumption": "지붕 가까이에서 맺힌 물방울이 아래로 떨어지며 폭과 길이가 바뀐다.",
+      "action": "weather-roof-thaw-drop",
+      "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "exp-weather-roof-thaw-drop-01.png",
+          "exp-weather-roof-thaw-drop-02.png",
+          "exp-weather-roof-thaw-drop-03.png",
+          "exp-weather-roof-thaw-drop-04.png",
+          "exp-weather-roof-thaw-drop-05.png",
+          "exp-weather-roof-thaw-drop-06.png"
+        ],
+        "metadata": "asset.json",
+        "sheet": "exp-weather-roof-thaw-drop-sheet.png",
+        "gif": "exp-weather-roof-thaw-drop-loop.gif",
+        "preview": "visual-board.png"
+      },
+      "errors": [],
+      "updated": 1796114245613447179,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "45cccfa3f12264f67feef00cea6046043812a08fcd68262dd3a99a6d804f20ae",
+        "visualNotes": "맺힌 세로 물방울이 빠르게 떨어져 넓고 낮은 방울로 모양이 바뀝니다. 청록색 중심과 낮아지는 윤곽을 원본과 18px, 두 차례 실제 GIF에서 확인했고 빗방울 튐과 구분됐습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T08:37:25.613185+00:00"
+      },
+      "verifiedFrames": 6,
+      "timing": [
+        160,
+        100,
+        90,
+        90,
+        100,
+        170
+      ],
+      "notes": "지붕 가까이에서 맺힌 물방울이 아래로 떨어지며 폭과 길이가 바뀐다."
+    },
+    {
+      "frames": 6,
+      "kind": "animation",
+      "interaction": false,
+      "id": "exp-weather-single-snow-drift",
+      "category": "소품 및 이펙트",
+      "title": "확장 · 바람에 흩날리는 눈송이",
+      "size": [
+        24,
+        24
+      ],
+      "designAssumption": "눈송이 하나가 바람을 따라 옆으로 흐르고 결정의 면이 차례로 바뀐다.",
+      "action": "weather-single-snow-drift",
+      "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "exp-weather-single-snow-drift-01.png",
+          "exp-weather-single-snow-drift-02.png",
+          "exp-weather-single-snow-drift-03.png",
+          "exp-weather-single-snow-drift-04.png",
+          "exp-weather-single-snow-drift-05.png",
+          "exp-weather-single-snow-drift-06.png"
+        ],
+        "metadata": "asset.json",
+        "sheet": "exp-weather-single-snow-drift-sheet.png",
+        "gif": "exp-weather-single-snow-drift-loop.gif",
+        "preview": "visual-board.png"
+      },
+      "errors": [],
+      "updated": 1796114245792142987,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "d6c95ba9f7c07b50797f38510a6c2514ab8ea0385ea41bf8e24f6d1da5d0bb48",
+        "visualNotes": "옆으로 휘었다가 돌아오면서 내려가는 눈송이의 각 면이 24px와 18px에서 번갈아 읽힙니다. 두 주기 실제 GIF에서 회색빛 외곽과 밝은 결정을 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T08:37:25.791926+00:00"
+      },
+      "verifiedFrames": 6,
+      "timing": [
+        140,
+        130,
+        110,
+        120,
+        130,
+        160
+      ],
+      "notes": "눈송이 하나가 바람을 따라 옆으로 흐르고 결정의 면이 차례로 바뀐다."
+    },
+    {
+      "frames": 6,
+      "kind": "animation",
+      "interaction": false,
+      "id": "exp-greenhouse-glass-sun-glint",
+      "category": "소품 및 이펙트",
+      "title": "확장 · 온실 유리 위 햇빛 스침",
+      "size": [
+        24,
+        24
+      ],
+      "designAssumption": "유리 위의 한 작은 햇빛 반사가 대각선으로 움직이며 한 번 넓어졌다가 가늘어진다.",
+      "action": "greenhouse-glass-sun-glint",
+      "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "exp-greenhouse-glass-sun-glint-01.png",
+          "exp-greenhouse-glass-sun-glint-02.png",
+          "exp-greenhouse-glass-sun-glint-03.png",
+          "exp-greenhouse-glass-sun-glint-04.png",
+          "exp-greenhouse-glass-sun-glint-05.png",
+          "exp-greenhouse-glass-sun-glint-06.png"
+        ],
+        "metadata": "asset.json",
+        "sheet": "exp-greenhouse-glass-sun-glint-sheet.png",
+        "gif": "exp-greenhouse-glass-sun-glint-loop.gif",
+        "preview": "visual-board.png"
+      },
+      "errors": [],
+      "updated": 1796114245951180859,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "8c868e8e699b4d0b5e928c27ef6ed40c64cb6fae2e8ab5b3697bfeb0b18fcbb1",
+        "visualNotes": "십자형 금빛 반사가 대각선으로 움직이며 넓어졌다가 좁아집니다. 24px와 18px에서 투명한 주변과 움직이는 밝기를 확인했고 GIF 두 주기를 재생했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T08:37:25.950968+00:00"
+      },
+      "verifiedFrames": 6,
+      "timing": [
+        180,
+        130,
+        120,
+        100,
+        130,
+        210
+      ],
+      "notes": "유리 위의 한 작은 햇빛 반사가 대각선으로 움직이며 한 번 넓어졌다가 가늘어진다."
+    },
+    {
+      "frames": 6,
+      "kind": "animation",
+      "interaction": false,
+      "id": "exp-garden-seedbed-soil-puff",
+      "category": "소품 및 이펙트",
+      "title": "확장 · 모종 자리에서 흩어지는 마른 흙먼지",
+      "size": [
+        24,
+        24
+      ],
+      "designAssumption": "마른 흙이 작은 충격으로 들렸다가 수평으로 퍼져 지면 가까이 내려온다.",
+      "action": "garden-seedbed-soil-puff",
+      "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "exp-garden-seedbed-soil-puff-01.png",
+          "exp-garden-seedbed-soil-puff-02.png",
+          "exp-garden-seedbed-soil-puff-03.png",
+          "exp-garden-seedbed-soil-puff-04.png",
+          "exp-garden-seedbed-soil-puff-05.png",
+          "exp-garden-seedbed-soil-puff-06.png"
+        ],
+        "metadata": "asset.json",
+        "sheet": "exp-garden-seedbed-soil-puff-sheet.png",
+        "gif": "exp-garden-seedbed-soil-puff-loop.gif",
+        "preview": "visual-board.png"
+      },
+      "errors": [],
+      "updated": 1796114246111796006,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "9349e89b953010e386ae32cfbf0505df97e601507ee577482784cf21ef50057f",
+        "visualNotes": "흙먼지 윗면이 먼저 올라가고 좌우로 퍼졌다 얇게 내려옵니다. 낮은 갈색 폭과 18px의 외곽을 확인하고 실제 GIF 두 주기를 대조했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T08:37:26.111377+00:00"
+      },
+      "verifiedFrames": 6,
+      "timing": [
+        130,
+        100,
+        100,
+        130,
+        150,
+        220
+      ],
+      "notes": "마른 흙이 작은 충격으로 들렸다가 수평으로 퍼져 지면 가까이 내려온다."
     }
   ],
   "categories": {
@@ -76977,16 +77328,16 @@
       "revision": 0
     },
     "모험가 10직업": {
-      "done": 152,
+      "done": 157,
       "total": 354,
-      "framesDone": 628,
+      "framesDone": 648,
       "framesTotal": 1464,
       "unscoped": 0,
-      "generated": 152,
-      "filePassed": 152,
-      "visualPassed": 152,
+      "generated": 157,
+      "filePassed": 157,
+      "visualPassed": 157,
       "failed": 0,
-      "revision": 0
+      "revision": 3
     },
     "몬스터 17종": {
       "done": 0,
@@ -77097,14 +77448,14 @@
       "revision": 0
     },
     "소품 및 이펙트": {
-      "done": 27,
-      "total": 27,
-      "framesDone": 52,
-      "framesTotal": 52,
+      "done": 31,
+      "total": 31,
+      "framesDone": 76,
+      "framesTotal": 76,
       "unscoped": 0,
-      "generated": 27,
-      "filePassed": 27,
-      "visualPassed": 27,
+      "generated": 31,
+      "filePassed": 31,
+      "visualPassed": 31,
       "failed": 0,
       "revision": 0
     },
@@ -77158,35 +77509,31 @@
     }
   },
   "totals": {
-    "done": 1178,
-    "total": 2416,
-    "framesDone": 2702,
-    "framesTotal": 6538,
+    "done": 1187,
+    "total": 2420,
+    "framesDone": 2746,
+    "framesTotal": 6562,
     "unscoped": 0,
-    "generated": 1178,
-    "filePassed": 1178,
-    "visualPassed": 1178,
+    "generated": 1187,
+    "filePassed": 1187,
+    "visualPassed": 1187,
     "failed": 0,
-    "revision": 0
+    "revision": 3
   },
   "briefing": {
     "active": [],
-    "revisions": [],
+    "revisions": [
+      "adventurer-05-action-02",
+      "adventurer-05-action-04",
+      "adventurer-05-action-10"
+    ],
     "remaining": [
       "adventurer-01-action-05",
       "adventurer-02-action-05",
       "adventurer-03-action-05",
       "adventurer-04-action-05",
-      "adventurer-05-action-01",
-      "adventurer-05-action-02",
       "adventurer-05-action-03",
-      "adventurer-05-action-04",
       "adventurer-05-action-05",
-      "adventurer-05-action-06",
-      "adventurer-05-action-07",
-      "adventurer-05-action-08",
-      "adventurer-05-action-09",
-      "adventurer-05-action-10",
       "adventurer-05-common-507",
       "adventurer-05-common-508",
       "adventurer-05-common-509",
@@ -78413,14 +78760,19 @@
       "secretary-10-portrait-moved"
     ],
     "next": [
-      "adventurer-05-action-01",
       "adventurer-05-action-02",
       "adventurer-05-action-04",
       "adventurer-05-action-10",
-      "adventurer-05-action-06",
-      "adventurer-05-action-07"
+      "adventurer-05-action-03",
+      "adventurer-01-action-05",
+      "adventurer-02-action-05"
     ],
     "history": [
+      {
+        "at": "2026-12-01T08:38:40.774954+00:00",
+        "title": "모험가 5 생활·반응 동작과 계절 효과",
+        "detail": "이번 실행 신규 33개·88프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 1187/2420개·2746/6562프레임. 모험가 5 동작 5종과 계절 효과 4종이 자동·독립 시각 검수를 통과했습니다. 독서 F3, 방어구 정비 F2–3, 상자 열기 F4는 18px 동작 읽힘을 이유로 수정 필요합니다. 몸의 분리·중복 프레임 없이 준비·중간·완료를 원본과 실제 GIF에서 확인했습니다. 별도 비서 후보 제작은 보류 상태입니다. 신규 adventurer-05-walk-down 6프레임, adventurer-05-walk-left 6프레임, adventurer-05-walk-up 6프레임, adventurer-05-walk-right 6프레임, adventurer-05-action-01 4프레임, adventurer-05-action-06 4프레임, adventurer-05-action-07 4프레임, adventurer-05-action-08 4프레임, adventurer-05-action-09 4프레임, exp-kitchen-wooden-balloon-whisk 1프레임, exp-kitchen-carved-stirring-spoon 1프레임, exp-kitchen-handheld-flour-sieve 1프레임, exp-kitchen-wooden-hotpot-trivet 1프레임, exp-kitchen-dough-proofing-basket 1프레임, exp-kitchen-bench-dough-scraper 1프레임, exp-kitchen-bread-oven-wooden-peel 1프레임, exp-kitchen-lidded-clay-salt-jar 1프레임, exp-cartography-straightedge 1프레임, exp-cartography-folded-map-packet 1프레임, exp-cartography-instrument-case 1프레임, exp-cartography-blank-route-slate 1프레임, exp-cartography-pocket-compass 1프레임, exp-cartography-plumb-line 1프레임, exp-garden-copper-watering-can 1프레임, exp-garden-glass-cloche 1프레임, exp-garden-wooden-seed-dibber 1프레임, exp-garden-potted-single-seedling 1프레임, exp-garden-willow-harvest-basket 1프레임, exp-garden-three-tine-hand-fork 1프레임, exp-weather-roof-thaw-drop 6프레임, exp-weather-single-snow-drift 6프레임, exp-greenhouse-glass-sun-glint 6프레임, exp-garden-seedbed-soil-puff 6프레임."
+      },
       {
         "at": "2026-12-01T08:31:45.578324+00:00",
         "title": "모험가 5 네 방향 걷기와 지도·온실 소품",
@@ -80133,9 +80485,29 @@
           "walk": {
             "missing": [],
             "pending": []
+          },
+          "board-read": {
+            "missing": [],
+            "pending": []
+          },
+          "cast": {
+            "missing": [],
+            "pending": []
+          },
+          "guard": {
+            "missing": [],
+            "pending": []
+          },
+          "flinch": {
+            "missing": [],
+            "pending": []
+          },
+          "hurt": {
+            "missing": [],
+            "pending": []
           }
         },
-        "actionsPending": 23
+        "actionsPending": 18
       },
       "adventurer-06": {
         "directions": {
@@ -81127,9 +81499,69 @@
     "expansionScope": {
       "status": "partial",
       "totalAssets": null,
-      "registeredAssets": 116
+      "registeredAssets": 120
     },
     "statusHistory": [
+      {
+        "at": "2026-12-01T08:41:03.045303+00:00",
+        "title": "의뢰 게시판 열람 · 대기 → 완료",
+        "detail": "정지 원화의 둥근 곱슬머리와 겹쳐진 회청색 망토를 살리도록 외곽과 명암을 수정했습니다. 높이 든 팔을 앞으로 뻗어 글줄을 짚고 거두는 실루엣과 두 발의 지지를 96px·18px와 두 주기의 실제 GIF에서 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T08:41:03.045303+00:00",
+        "title": "서재 독서 · 대기 → 수정 필요",
+        "detail": "독서 F3에서 움직이는 손이 얼굴 가까이 올라가고 책장 높이의 수평 흐름이 18px에서 약합니다. 낮은 받침과 수평으로 넘기는 손을 다시 그립니다. 검수 후보 GIF 1c6c0255257e."
+      },
+      {
+        "at": "2026-12-01T08:41:03.045303+00:00",
+        "title": "방어구 정비 · 대기 → 수정 필요",
+        "detail": "방어구 정비 F2에서 F3로 넘어갈 때 18px에서 지지하는 손이 깃·소매와 겹쳐 손목을 고정하는 모양이 약합니다. 두 손의 높이와 손목의 위치를 다시 그립니다. 검수 후보 GIF 2380f8b01756."
+      },
+      {
+        "at": "2026-12-01T08:41:03.045303+00:00",
+        "title": "마법 시전 · 대기 → 완료",
+        "detail": "앞가슴에 손을 모은 뒤 한쪽 손을 펴고 다른 손은 몸 가까이에 남습니다. 손목과 소매 연결 및 낮은 손으로 돌아가는 전환, 18px에서 원화 특징과 실제 GIF 두 주기를 검수했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T08:41:03.045303+00:00",
+        "title": "방어 · 대기 → 완료",
+        "detail": "같은 바닥 위치의 두 부츠 위에서 팔을 얼굴 가까이 올린 뒤 무릎이 낮아집니다. 18px에서 앞팔과 턱 높이가 구분되고 마지막 보호 자세가 유지됩니다. 실제 GIF 두 주기와 복장을 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T08:41:03.045303+00:00",
+        "title": "피격 · 대기 → 완료",
+        "detail": "역방향으로 움직이는 가슴과 고개, 고정된 뒤쪽 발에서 체중을 받아 다시 앞으로 돌아오는 흐름을 96px와 18px에서 확인했습니다. 망토·팔·손이 연결되고 GIF 두 주기를 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T08:41:03.045303+00:00",
+        "title": "부상 · 대기 → 완료",
+        "detail": "반대 손이 낮은 팔을 받치며 시선과 어깨를 숙였다 돌아옵니다. 얼굴 높이까지 팔을 올리는 방어와 구분됐고, 18px·96px와 실제 GIF 두 주기에서 원화 복장 및 발바닥을 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T08:41:03.045303+00:00",
+        "title": "보물상자 열기 · 대기 → 수정 필요",
+        "detail": "상자 열기 F4에서 18px의 들어 올린 손끝이 떨어져 보입니다. F2–3 무릎과 골반의 하중은 유지하고 F4 손목과 소매 외곽을 연결해 재검수합니다. 검수 후보 GIF 8f73cd54898f."
+      },
+      {
+        "at": "2026-12-01T08:41:03.045303+00:00",
+        "title": "확장 · 녹은 지붕 눈에서 떨어지는 물방울 · 대기 → 완료",
+        "detail": "맺힌 세로 물방울이 빠르게 떨어져 넓고 낮은 방울로 모양이 바뀝니다. 청록색 중심과 낮아지는 윤곽을 원본과 18px, 두 차례 실제 GIF에서 확인했고 빗방울 튐과 구분됐습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T08:41:03.045303+00:00",
+        "title": "확장 · 바람에 흩날리는 눈송이 · 대기 → 완료",
+        "detail": "옆으로 휘었다가 돌아오면서 내려가는 눈송이의 각 면이 24px와 18px에서 번갈아 읽힙니다. 두 주기 실제 GIF에서 회색빛 외곽과 밝은 결정을 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T08:41:03.045303+00:00",
+        "title": "확장 · 온실 유리 위 햇빛 스침 · 대기 → 완료",
+        "detail": "십자형 금빛 반사가 대각선으로 움직이며 넓어졌다가 좁아집니다. 24px와 18px에서 투명한 주변과 움직이는 밝기를 확인했고 GIF 두 주기를 재생했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T08:41:03.045303+00:00",
+        "title": "확장 · 모종 자리에서 흩어지는 마른 흙먼지 · 대기 → 완료",
+        "detail": "흙먼지 윗면이 먼저 올라가고 좌우로 퍼졌다 얇게 내려옵니다. 낮은 갈색 폭과 18px의 외곽을 확인하고 실제 GIF 두 주기를 대조했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
       {
         "at": "2026-12-01T08:34:16.672692+00:00",
         "title": "모험가 5 정면 걷기 · 대기 → 완료",
@@ -81219,75 +81651,15 @@
         "at": "2026-12-01T08:28:33.645741+00:00",
         "title": "확장 · 깎은 나무 저음용 숟가락 · 대기 → 완료",
         "detail": "96px와 18px에서 오목한 볼과 한 줄 나무 자루가 이어지고, 둥근 밀대와 실루엣이 구분됐습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T08:28:33.645741+00:00",
-        "title": "확장 · 손잡이 달린 밀가루 체 · 대기 → 완료",
-        "detail": "96px와 18px에서 둥근 테와 가운데 격자, 짧은 손잡이가 구분되고, 별도 토기 그릇의 높은 외곽과 구분됐습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T08:28:33.645741+00:00",
-        "title": "확장 · 목제 냄비 받침 · 대기 → 완료",
-        "detail": "사선으로 나뉜 나무 살 세 개와 그 아래 받침의 결과 색을 96px와 18px에서 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T08:28:33.645741+00:00",
-        "title": "확장 · 반죽 발효 등나무 바구니 · 대기 → 완료",
-        "detail": "엮은 등나무 띠와 깔아 놓은 밝은 천을 96px와 18px에서 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T08:28:33.645741+00:00",
-        "title": "확장 · 반죽 정리용 넓은 밀판 · 대기 → 완료",
-        "detail": "넓은 금속 면과 진한 목재 손잡이의 경계가 96px와 18px에서 읽히고 두 부분이 연결됐습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T08:28:33.645741+00:00",
-        "title": "확장 · 화덕용 긴 나무 삽 · 대기 → 완료",
-        "detail": "평평한 널판과 긴 나무 손잡이가 96px와 18px에서 이어져 손잡이가 없는 기존 쟁반과 구분됐습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T08:28:33.645741+00:00",
-        "title": "확장 · 뚜껑 있는 토기 소금통 · 대기 → 완료",
-        "detail": "손잡이가 붙은 뚜껑과 둥근 토기 몸통의 띠, 96px와 18px에서 이어지는 실루엣을 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T08:10:05.494396+00:00",
-        "title": "모험가 5 후면 대기 · 대기 → 완료",
-        "detail": "후면 네 자세에서 두 부츠와 뒤통수 높이가 고정됐습니다. 어깨 폭과 회청 망토의 주름이 조금 올라갔다 내려오며 첫 자세로 이어집니다. 뒤에서 오른쪽에 보이는 구리 머리핀과 왼쪽 지도 주머니가 96px와 18px에서 유지됐고 460/330/320/420ms 실제 GIF 두 주기를 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T08:10:05.494396+00:00",
-        "title": "모험가 5 우측 대기 · 대기 → 완료",
-        "detail": "오른쪽 얼굴에서 세 번째 자세의 눈 깜빡임과 어깨·망토 호흡이 읽히고 양말 감은 부츠가 같은 지지 위치를 유지합니다. 보이는 구리 핀과 가려지는 왼쪽 주머니의 위치를 정지 원화와 18px에서 대조했습니다. 실제 GIF 두 주기의 460/330/220/420ms와 끝 자세에서 복귀할 때의 움직임을 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T08:04:47.252300+00:00",
-        "title": "비서 후보 7 기본 · 대기 → 완료",
-        "detail": "익명의 성인 인간 여성 전령 출발 기록 담당으로 디자인했습니다. 단정하게 높이 모은 곱슬머리와 짙은 피부, 장밋빛 소매와 두 개의 은빛 여밈을 확인했습니다. 옷 앞에서 맞잡은 손끝이 온전히 보였습니다. 밝고 어두운 단색의 176×192에서 머리·복장·손이 유지되고 조끼 아래 천이 하단까지 이어지는 점을 확인했습니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
-      },
-      {
-        "at": "2026-12-01T08:04:47.252300+00:00",
-        "title": "비서 후보 7 기쁨 · 대기 → 완료",
-        "detail": "기운 고개와 올라간 입꼬리, 벨트 위에서 조금 높게 포갠 온전한 손이 기본과 구분됐습니다. 밝고 어두운 단색의 176×192에서 머리·복장·손이 유지되고 조끼 아래 천이 하단까지 이어지는 점을 확인했습니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
-      },
-      {
-        "at": "2026-12-01T08:04:47.252300+00:00",
-        "title": "비서 후보 7 놀람 · 대기 → 완료",
-        "detail": "커진 눈과 둥글게 벌어진 입, 손가락이 모두 보이는 들어 올린 손과 벨트 쪽 손을 확인했습니다. 밝고 어두운 단색의 176×192에서 머리·복장·손이 유지되고 조끼 아래 천이 하단까지 이어지는 점을 확인했습니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
-      },
-      {
-        "at": "2026-12-01T08:04:47.252300+00:00",
-        "title": "비서 후보 7 당황 · 대기 → 완료",
-        "detail": "낮은 곁눈질과 볼의 붉은 기색, 관자놀이로 들어 올린 한 손과 허리에 닿은 다른 손을 확인했습니다. 밝고 어두운 단색의 176×192에서 머리·복장·손이 유지되고 조끼 아래 천이 하단까지 이어지는 점을 확인했습니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
       }
     ],
     "schedulerRun": {
-      "at": "2026-12-01T08:32:51.567119+00:00",
+      "at": "2026-12-01T08:39:44.848384+00:00",
       "status": "produced",
-      "detail": "이번 실행 신규 24개·44프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 1178/2416개·2702/6538프레임. 정면 F4와 좌우 F4·F5의 발 지지를 수정했습니다. 네 방향은 승인된 다른 모험가와 같은 760ms 주기로 적용하고 원본·18px·실제 GIF 두 주기에서 확인했습니다. 지도 제작과 온실·텃밭 소품 12종을 기존 확장 분류에 추가했습니다. 실제 게임의 보행 속도와 배치는 이후 확인합니다. 신규 adventurer-05-walk-down 6프레임, adventurer-05-walk-left 6프레임, adventurer-05-walk-up 6프레임, adventurer-05-walk-right 6프레임, exp-kitchen-wooden-balloon-whisk 1프레임, exp-kitchen-carved-stirring-spoon 1프레임, exp-kitchen-handheld-flour-sieve 1프레임, exp-kitchen-wooden-hotpot-trivet 1프레임, exp-kitchen-dough-proofing-basket 1프레임, exp-kitchen-bench-dough-scraper 1프레임, exp-kitchen-bread-oven-wooden-peel 1프레임, exp-kitchen-lidded-clay-salt-jar 1프레임, exp-cartography-straightedge 1프레임, exp-cartography-folded-map-packet 1프레임, exp-cartography-instrument-case 1프레임, exp-cartography-blank-route-slate 1프레임, exp-cartography-pocket-compass 1프레임, exp-cartography-plumb-line 1프레임, exp-garden-copper-watering-can 1프레임, exp-garden-glass-cloche 1프레임, exp-garden-wooden-seed-dibber 1프레임, exp-garden-potted-single-seedling 1프레임, exp-garden-willow-harvest-basket 1프레임, exp-garden-three-tine-hand-fork 1프레임.",
-      "verifiedAssets": 1178,
-      "verifiedFrames": 2702
+      "detail": "이번 실행 신규 33개·88프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 1187/2420개·2746/6562프레임. 모험가 5 동작 5종과 계절 효과 4종이 자동·독립 시각 검수를 통과했습니다. 독서 F3, 방어구 정비 F2–3, 상자 열기 F4는 18px 동작 읽힘을 이유로 수정 필요합니다. 몸의 분리·중복 프레임 없이 준비·중간·완료를 원본과 실제 GIF에서 확인했습니다. 별도 비서 후보 제작은 보류 상태입니다. 신규 adventurer-05-walk-down 6프레임, adventurer-05-walk-left 6프레임, adventurer-05-walk-up 6프레임, adventurer-05-walk-right 6프레임, adventurer-05-action-01 4프레임, adventurer-05-action-06 4프레임, adventurer-05-action-07 4프레임, adventurer-05-action-08 4프레임, adventurer-05-action-09 4프레임, exp-kitchen-wooden-balloon-whisk 1프레임, exp-kitchen-carved-stirring-spoon 1프레임, exp-kitchen-handheld-flour-sieve 1프레임, exp-kitchen-wooden-hotpot-trivet 1프레임, exp-kitchen-dough-proofing-basket 1프레임, exp-kitchen-bench-dough-scraper 1프레임, exp-kitchen-bread-oven-wooden-peel 1프레임, exp-kitchen-lidded-clay-salt-jar 1프레임, exp-cartography-straightedge 1프레임, exp-cartography-folded-map-packet 1프레임, exp-cartography-instrument-case 1프레임, exp-cartography-blank-route-slate 1프레임, exp-cartography-pocket-compass 1프레임, exp-cartography-plumb-line 1프레임, exp-garden-copper-watering-can 1프레임, exp-garden-glass-cloche 1프레임, exp-garden-wooden-seed-dibber 1프레임, exp-garden-potted-single-seedling 1프레임, exp-garden-willow-harvest-basket 1프레임, exp-garden-three-tine-hand-fork 1프레임, exp-weather-roof-thaw-drop 6프레임, exp-weather-single-snow-drift 6프레임, exp-greenhouse-glass-sun-glint 6프레임, exp-garden-seedbed-soil-puff 6프레임.",
+      "verifiedAssets": 1187,
+      "verifiedFrames": 2746
     }
   },
-  "generatedAt": "2026-12-01T08:34:16.672692+00:00"
+  "generatedAt": "2026-12-01T08:41:03.045303+00:00"
 }

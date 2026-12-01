@@ -1,0 +1,39 @@
+{
+  "pngs": [
+    "exp-garden-seedbed-soil-puff-01.png",
+    "exp-garden-seedbed-soil-puff-02.png",
+    "exp-garden-seedbed-soil-puff-03.png",
+    "exp-garden-seedbed-soil-puff-04.png",
+    "exp-garden-seedbed-soil-puff-05.png",
+    "exp-garden-seedbed-soil-puff-06.png"
+  ],
+  "durationsMs": [
+    130,
+    100,
+    100,
+    130,
+    150,
+    220
+  ],
+  "sheet": "exp-garden-seedbed-soil-puff-sheet.png",
+  "gif": "exp-garden-seedbed-soil-puff-loop.gif",
+  "gifLayout": "elena-review",
+  "loop": false,
+  "poses": [
+    "compressed",
+    "break",
+    "lift",
+    "spread",
+    "thin",
+    "settle"
+  ],
+  "notes": "마른 흙이 작은 충격으로 들렸다가 수평으로 퍼져 지면 가까이 내려온다.",
+  "placementPreview": {
+    "anchor": {
+      "x": 12,
+      "y": 20
+    },
+    "integration": "별도 1회 재생 레이어입니다. 실제 발생 위치와 빈도는 게임에서 확인합니다."
+  },
+  "preview": "visual-board.png"
+}
