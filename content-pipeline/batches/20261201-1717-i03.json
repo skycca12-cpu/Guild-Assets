@@ -1,0 +1,404 @@
+{
+  "schema_version": 1,
+  "status": "draft",
+  "batch_id": "20261201-1717-i03",
+  "source": "content-pipeline/README.md; content-pipeline/EXPANSION-2026-11-30.md; 최신 검수 이슈; 1615 outbox의 v1 스키마",
+  "integration_notes": "게임 데이터 미확정. 이전 800개 보존분과 정확 문장·ID·번역 키·제목·이벤트 키 대조. 원격 전수 및 의미 중복 검수 미완료. 기존 사건 목표에 자동 합산하지 않음. 그래픽 변경 없음.",
+  "scenes": [
+    {
+      "id": "scene_b20261201-1717-i03_actor_applause",
+      "title": "연습 관객의 박수 참기",
+      "category": "dungeon",
+      "location": "dungeon_staff_area",
+      "participants": [
+        "skeleton_actor",
+        "ethan"
+      ],
+      "required_event": "actor_applause_observed",
+      "conditions_provisional": true,
+      "secret": true,
+      "cooldown_game_days": 7,
+      "action": "직원 전용 연기 연습에서 스켈레톤이 퇴장 자세를 연습하고 에단이 종료 신호까지 박수를 참았다가 실제 종료 후 박수친다. 일반 모험가 없음.",
+      "condition_notes": "명시된 실제 행동과 그 결과, 각 발화 단계의 목격 및 발화자·상대 현장 존재/청취 여부 재확인. 조건 불충족 시 해당 연결 중단. 같은 사건 인스턴스 재생 금지. 몬스터는 인간 길드 출입 금지, 일반 모험가는 비밀 구역 출입·청취 금지. 시설 보유, NPC 상태, 역할 별칭, 장소 세부 위치, 이벤트 키, 반복 제한은 잠정. AI Studio 연동·게임 검수 전 발동 금지. 대사로 재고·보상·급여·가격·승패를 변경하지 않음. ",
+      "visibility": "비밀 인지자만 청취; 일반 모험가 제외",
+      "presentation": "ambient_bubbles",
+      "lines": [
+        {
+          "id": "b20261201-1717-i03_actor_applause_1",
+          "speaker": "skeleton_actor",
+          "addressee": [
+            "ethan"
+          ],
+          "text": "이번엔 쓰러질 때 팔도 잘 붙어 있었지?",
+          "emotion": "기대",
+          "translation_key": "b20261201-1717-i03_actor_applause_1",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261201-1717-i03_actor_applause_2"
+        },
+        {
+          "id": "b20261201-1717-i03_actor_applause_2",
+          "speaker": "ethan",
+          "addressee": [
+            "skeleton_actor"
+          ],
+          "text": "응. 박수치다가 네가 일어날까 봐 손을 꽉 잡고 있었어.",
+          "emotion": "장난",
+          "translation_key": "b20261201-1717-i03_actor_applause_2",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261201-1717-i03_actor_applause_3"
+        },
+        {
+          "id": "b20261201-1717-i03_actor_applause_3",
+          "speaker": "skeleton_actor",
+          "addressee": [
+            "ethan"
+          ],
+          "text": "좋아, 이제 쓰러지는 쪽도 꽤 전문적이군.",
+          "emotion": "뿌듯",
+          "translation_key": "b20261201-1717-i03_actor_applause_3",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261201-1717-i03_actor_applause_4"
+        },
+        {
+          "id": "b20261201-1717-i03_actor_applause_4",
+          "speaker": "ethan",
+          "addressee": [
+            "skeleton_actor"
+          ],
+          "text": "마지막에 고개만 안 들면 더 자연스럽겠다.",
+          "emotion": "격려",
+          "translation_key": "b20261201-1717-i03_actor_applause_4",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261201-1717-i03_actor_applause_5"
+        },
+        {
+          "id": "b20261201-1717-i03_actor_applause_5",
+          "speaker": "skeleton_actor",
+          "addressee": [
+            "ethan"
+          ],
+          "text": "관객 반응이 궁금해서 자꾸 확인하게 돼.",
+          "emotion": "민망",
+          "translation_key": "b20261201-1717-i03_actor_applause_5",
+          "requires_present_and_event_knowledge": true
+        }
+      ]
+    },
+    {
+      "id": "scene_b20261201-1717-i03_actor_prop_label",
+      "title": "연기용 소품의 분리 보관",
+      "category": "dungeon",
+      "location": "dungeon_staff_area",
+      "participants": [
+        "skeleton_actor",
+        "ethan"
+      ],
+      "required_event": "actor_prop_label_observed",
+      "conditions_provisional": true,
+      "secret": true,
+      "cooldown_game_days": 7,
+      "action": "스켈레톤이 연기용 소품과 실제 작업용 장비를 분리해 보관하고 에단이 분류를 확인한다. 소품은 승인된 안전한 종류만 사용한다.",
+      "condition_notes": "명시된 실제 행동과 그 결과, 각 발화 단계의 목격 및 발화자·상대 현장 존재/청취 여부 재확인. 조건 불충족 시 해당 연결 중단. 같은 사건 인스턴스 재생 금지. 몬스터는 인간 길드 출입 금지, 일반 모험가는 비밀 구역 출입·청취 금지. 시설 보유, NPC 상태, 역할 별칭, 장소 세부 위치, 이벤트 키, 반복 제한은 잠정. AI Studio 연동·게임 검수 전 발동 금지. 대사로 재고·보상·급여·가격·승패를 변경하지 않음. ",
+      "visibility": "비밀 인지자만 청취; 일반 모험가 제외",
+      "presentation": "ambient_bubbles",
+      "lines": [
+        {
+          "id": "b20261201-1717-i03_actor_prop_label_1",
+          "speaker": "skeleton_actor",
+          "addressee": [
+            "ethan"
+          ],
+          "text": "이건 연습용, 저건 실제 작업용. 이번엔 확실히 나눴어.",
+          "emotion": "진지",
+          "translation_key": "b20261201-1717-i03_actor_prop_label_1",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261201-1717-i03_actor_prop_label_2"
+        },
+        {
+          "id": "b20261201-1717-i03_actor_prop_label_2",
+          "speaker": "ethan",
+          "addressee": [
+            "skeleton_actor"
+          ],
+          "text": "좋아. 근데 왜 연습용 상자에 네 간식이 들어 있냐?",
+          "emotion": "만족",
+          "translation_key": "b20261201-1717-i03_actor_prop_label_2",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261201-1717-i03_actor_prop_label_3"
+        },
+        {
+          "id": "b20261201-1717-i03_actor_prop_label_3",
+          "speaker": "skeleton_actor",
+          "addressee": [
+            "ethan"
+          ],
+          "text": "아, 간식도 소품이 될 수 있지 않나?",
+          "emotion": "당황",
+          "translation_key": "b20261201-1717-i03_actor_prop_label_3",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261201-1717-i03_actor_prop_label_4"
+        },
+        {
+          "id": "b20261201-1717-i03_actor_prop_label_4",
+          "speaker": "ethan",
+          "addressee": [
+            "skeleton_actor"
+          ],
+          "text": "먹는 순간 사라지는 소품이면 곤란하지.",
+          "emotion": "장난",
+          "translation_key": "b20261201-1717-i03_actor_prop_label_4",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261201-1717-i03_actor_prop_label_5"
+        },
+        {
+          "id": "b20261201-1717-i03_actor_prop_label_5",
+          "speaker": "skeleton_actor",
+          "addressee": [
+            "ethan"
+          ],
+          "text": "그럼 간식은 공연 종료 보상으로 분류하자.",
+          "emotion": "수긍",
+          "translation_key": "b20261201-1717-i03_actor_prop_label_5",
+          "requires_present_and_event_knowledge": true
+        }
+      ]
+    },
+    {
+      "id": "scene_b20261201-1717-i03_dragon_shelf_book",
+      "title": "드래곤의 책 반납",
+      "category": "social",
+      "location": "monster_guild",
+      "participants": [
+        "dragon",
+        "lilith"
+      ],
+      "required_event": "dragon_shelf_book_observed",
+      "conditions_provisional": true,
+      "secret": true,
+      "cooldown_game_days": 7,
+      "action": "드래곤이 읽던 책을 반환하러 와서 리리스가 실제 책을 받아 기존 서가에 넣는다. 책 읽기 및 서가 이용 가능 여부 잠정.",
+      "condition_notes": "명시된 실제 행동과 그 결과, 각 발화 단계의 목격 및 발화자·상대 현장 존재/청취 여부 재확인. 조건 불충족 시 해당 연결 중단. 같은 사건 인스턴스 재생 금지. 몬스터는 인간 길드 출입 금지, 일반 모험가는 비밀 구역 출입·청취 금지. 시설 보유, NPC 상태, 역할 별칭, 장소 세부 위치, 이벤트 키, 반복 제한은 잠정. AI Studio 연동·게임 검수 전 발동 금지. 대사로 재고·보상·급여·가격·승패를 변경하지 않음. ",
+      "visibility": "비밀 인지자만 청취; 일반 모험가 제외",
+      "presentation": "ambient_bubbles",
+      "lines": [
+        {
+          "id": "b20261201-1717-i03_dragon_shelf_book_1",
+          "speaker": "dragon",
+          "addressee": [
+            "lilith"
+          ],
+          "text": "책을 돌려주러 왔다. 모서리가 조금 눌렸다.",
+          "emotion": "민망",
+          "translation_key": "b20261201-1717-i03_dragon_shelf_book_1",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261201-1717-i03_dragon_shelf_book_2"
+        },
+        {
+          "id": "b20261201-1717-i03_dragon_shelf_book_2",
+          "speaker": "lilith",
+          "addressee": [
+            "dragon"
+          ],
+          "text": "괜찮답니다. 페이지는 모두 멀쩡하네요.",
+          "emotion": "다정",
+          "translation_key": "b20261201-1717-i03_dragon_shelf_book_2",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261201-1717-i03_dragon_shelf_book_3"
+        },
+        {
+          "id": "b20261201-1717-i03_dragon_shelf_book_3",
+          "speaker": "dragon",
+          "addressee": [
+            "lilith"
+          ],
+          "text": "발톱으로 넘기다 보니 한 장씩 넘기기가 어렵더군.",
+          "emotion": "안도",
+          "translation_key": "b20261201-1717-i03_dragon_shelf_book_3",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261201-1717-i03_dragon_shelf_book_4"
+        },
+        {
+          "id": "b20261201-1717-i03_dragon_shelf_book_4",
+          "speaker": "lilith",
+          "addressee": [
+            "dragon"
+          ],
+          "text": "다음에는 책을 펼쳐 둘 수 있는 받침대를 찾아봐 드릴게요.",
+          "emotion": "제안",
+          "translation_key": "b20261201-1717-i03_dragon_shelf_book_4",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261201-1717-i03_dragon_shelf_book_5"
+        },
+        {
+          "id": "b20261201-1717-i03_dragon_shelf_book_5",
+          "speaker": "dragon",
+          "addressee": [
+            "lilith"
+          ],
+          "text": "그럼 다음 권도 빌릴 수 있겠군. 고맙다.",
+          "emotion": "감사",
+          "translation_key": "b20261201-1717-i03_dragon_shelf_book_5",
+          "requires_present_and_event_knowledge": true
+        }
+      ]
+    },
+    {
+      "id": "scene_b20261201-1717-i03_knight_small_cup",
+      "title": "작은 마력체용 찻잔",
+      "category": "social",
+      "location": "monster_guild",
+      "participants": [
+        "ancient_knight",
+        "lilith"
+      ],
+      "required_event": "knight_small_cup_observed",
+      "conditions_provisional": true,
+      "secret": true,
+      "cooldown_game_days": 7,
+      "action": "고대기사가 갑옷을 벗고 작은 마력체 상태에서 큰 찻잔을 이용하기 불편해하고 리리스가 실제 보유한 작은 빈 잔을 가져온다. 마력체 음용 가능 여부 미확정으로 마시는 연출 없음.",
+      "condition_notes": "명시된 실제 행동과 그 결과, 각 발화 단계의 목격 및 발화자·상대 현장 존재/청취 여부 재확인. 조건 불충족 시 해당 연결 중단. 같은 사건 인스턴스 재생 금지. 몬스터는 인간 길드 출입 금지, 일반 모험가는 비밀 구역 출입·청취 금지. 시설 보유, NPC 상태, 역할 별칭, 장소 세부 위치, 이벤트 키, 반복 제한은 잠정. AI Studio 연동·게임 검수 전 발동 금지. 대사로 재고·보상·급여·가격·승패를 변경하지 않음. 마력체의 음용 여부 미확정. 실제 음용 연출 및 자동 효과 금지.",
+      "visibility": "비밀 인지자만 청취; 일반 모험가 제외",
+      "presentation": "ambient_bubbles",
+      "lines": [
+        {
+          "id": "b20261201-1717-i03_knight_small_cup_1",
+          "speaker": "ancient_knight",
+          "addressee": [
+            "lilith"
+          ],
+          "text": "이 잔은 손잡이부터 내 몸만 하군.",
+          "emotion": "난감",
+          "translation_key": "b20261201-1717-i03_knight_small_cup_1",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261201-1717-i03_knight_small_cup_2"
+        },
+        {
+          "id": "b20261201-1717-i03_knight_small_cup_2",
+          "speaker": "lilith",
+          "addressee": [
+            "ancient_knight"
+          ],
+          "text": "작은 잔도 있으니 잠시만 기다려 주시겠어요?",
+          "emotion": "미소",
+          "translation_key": "b20261201-1717-i03_knight_small_cup_2",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261201-1717-i03_knight_small_cup_3"
+        },
+        {
+          "id": "b20261201-1717-i03_knight_small_cup_3",
+          "speaker": "ancient_knight",
+          "addressee": [
+            "lilith"
+          ],
+          "text": "아니, 굳이 그럴 필요까지는 없다.",
+          "emotion": "긴장",
+          "translation_key": "b20261201-1717-i03_knight_small_cup_3",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261201-1717-i03_knight_small_cup_4"
+        },
+        {
+          "id": "b20261201-1717-i03_knight_small_cup_4",
+          "speaker": "lilith",
+          "addressee": [
+            "ancient_knight"
+          ],
+          "text": "이미 가져왔답니다. 편하게 사용하세요.",
+          "emotion": "다정",
+          "translation_key": "b20261201-1717-i03_knight_small_cup_4",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261201-1717-i03_knight_small_cup_5"
+        },
+        {
+          "id": "b20261201-1717-i03_knight_small_cup_5",
+          "speaker": "ancient_knight",
+          "addressee": [
+            "lilith"
+          ],
+          "text": "고맙다. 갑옷을 다시 입어야 하나 고민했지.",
+          "emotion": "안도",
+          "translation_key": "b20261201-1717-i03_knight_small_cup_5",
+          "requires_present_and_event_knowledge": true
+        }
+      ]
+    },
+    {
+      "id": "scene_b20261201-1717-i03_lich_chess_rules",
+      "title": "체스 규칙 책 대조",
+      "category": "social",
+      "location": "monster_guild",
+      "participants": [
+        "dwarf_smith",
+        "lich_enchanter"
+      ],
+      "required_event": "lich_chess_rules_observed",
+      "conditions_provisional": true,
+      "secret": true,
+      "cooldown_game_days": 7,
+      "action": "리치와 드워프가 체스 도중 이동 규칙에 대해 의견이 갈리고 실제 보유한 규칙 안내서를 펼쳐 확인한다. 승패 변경 없음.",
+      "condition_notes": "명시된 실제 행동과 그 결과, 각 발화 단계의 목격 및 발화자·상대 현장 존재/청취 여부 재확인. 조건 불충족 시 해당 연결 중단. 같은 사건 인스턴스 재생 금지. 몬스터는 인간 길드 출입 금지, 일반 모험가는 비밀 구역 출입·청취 금지. 시설 보유, NPC 상태, 역할 별칭, 장소 세부 위치, 이벤트 키, 반복 제한은 잠정. AI Studio 연동·게임 검수 전 발동 금지. 대사로 재고·보상·급여·가격·승패를 변경하지 않음. ",
+      "visibility": "비밀 인지자만 청취; 일반 모험가 제외",
+      "presentation": "ambient_bubbles",
+      "lines": [
+        {
+          "id": "b20261201-1717-i03_lich_chess_rules_1",
+          "speaker": "dwarf_smith",
+          "addressee": [
+            "lich_enchanter"
+          ],
+          "text": "그 말이 방금 저기까지 한 번에 갔어?",
+          "emotion": "의심",
+          "translation_key": "b20261201-1717-i03_lich_chess_rules_1",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261201-1717-i03_lich_chess_rules_2"
+        },
+        {
+          "id": "b20261201-1717-i03_lich_chess_rules_2",
+          "speaker": "lich_enchanter",
+          "addressee": [
+            "dwarf_smith"
+          ],
+          "text": "자네가 만든 망치라면 가능하겠지만, 체스 말은 규칙을 따르지.",
+          "emotion": "태연",
+          "translation_key": "b20261201-1717-i03_lich_chess_rules_2",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261201-1717-i03_lich_chess_rules_3"
+        },
+        {
+          "id": "b20261201-1717-i03_lich_chess_rules_3",
+          "speaker": "dwarf_smith",
+          "addressee": [
+            "lich_enchanter"
+          ],
+          "text": "그러니까 규칙 책부터 펴 보자고.",
+          "emotion": "고집",
+          "translation_key": "b20261201-1717-i03_lich_chess_rules_3",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261201-1717-i03_lich_chess_rules_4"
+        },
+        {
+          "id": "b20261201-1717-i03_lich_chess_rules_4",
+          "speaker": "lich_enchanter",
+          "addressee": [
+            "dwarf_smith"
+          ],
+          "text": "흠, 내가 다른 말의 규칙과 혼동했군.",
+          "emotion": "민망",
+          "translation_key": "b20261201-1717-i03_lich_chess_rules_4",
+          "requires_present_and_event_knowledge": true,
+          "next": "b20261201-1717-i03_lich_chess_rules_5"
+        },
+        {
+          "id": "b20261201-1717-i03_lich_chess_rules_5",
+          "speaker": "dwarf_smith",
+          "addressee": [
+            "lich_enchanter"
+          ],
+          "text": "좋아. 오늘은 룬보다 책이 더 강하네.",
+          "emotion": "웃음",
+          "translation_key": "b20261201-1717-i03_lich_chess_rules_5",
+          "requires_present_and_event_knowledge": true
+        }
+      ]
+    }
+  ]
+}
