@@ -1,0 +1,57 @@
+{
+  "ruleset": "motion-v1",
+  "reference": "production/assets/adventurer-04-static-left/adventurer-04-static-left.png",
+  "mechanics": "Both boots stay flat while the hips move rearward, knees and ankles flex, and the trunk inclines to counterbalance. The hips stabilize at the shared implied y76 seat plane.",
+  "criterion": "Thighs and shins must articulate visibly, stable seat at the end and plausible weight over soles as hips travel down and behind them.",
+  "redraw": "Unique whole-cel illustrations, retaining individual forearm, knee, hem folds, head contours and attached tail. Whole-cel scale normalization and floor alignment; no animated part transformations.",
+  "phases": [
+    {
+      "phase": "preparation",
+      "frames": [
+        1
+      ],
+      "notes": "Standing over both soles"
+    },
+    {
+      "phase": "action",
+      "frames": [
+        2,
+        3
+      ],
+      "notes": "Hips back while knees and ankles begin folding / Lower pelvis and extend bent arms for balance"
+    },
+    {
+      "phase": "completion",
+      "frames": [
+        4
+      ],
+      "notes": "Pelvis and thighs settle, shins stay under knees"
+    }
+  ],
+  "checks": {
+    "anatomy": {
+      "passed": true,
+      "notes": "발을 고정한 뒤 골반을 뒤로 보내고 발목과 무릎이 함께 굽습니다. 가구 없이도 몸통이 균형을 잡으며 내려가 허벅지와 정강이로 앉은 자세가 읽힙니다."
+    },
+    "identity": {
+      "passed": true,
+      "notes": "발을 고정한 뒤 골반을 뒤로 보내고 발목과 무릎이 함께 굽습니다. 가구 없이도 몸통이 균형을 잡으며 내려가 허벅지와 정강이로 앉은 자세가 읽힙니다."
+    },
+    "propFree": {
+      "passed": true,
+      "notes": "추가 배경 및 배치 요소 없이 원본 프레임에서 동작을 확인했습니다. 발을 고정한 뒤 골반을 뒤로 보내고 발목과 무릎이 함께 굽습니다. 가구 없이도 몸통이 균형을 잡으며 내려가 허벅지와 정강이로 앉은 자세가 읽힙니다."
+    },
+    "zoomed": {
+      "passed": true,
+      "notes": "실제 프레임 확대에서 자세, 팔·다리 겹침, 머리·의상 외곽을 확인했습니다. 발을 고정한 뒤 골반을 뒤로 보내고 발목과 무릎이 함께 굽습니다. 가구 없이도 몸통이 균형을 잡으며 내려가 허벅지와 정강이로 앉은 자세가 읽힙니다."
+    },
+    "native": {
+      "passed": true,
+      "notes": "원본과 18px에서 동작 읽힘을 확인했습니다. 발을 고정한 뒤 골반을 뒤로 보내고 발목과 무릎이 함께 굽습니다. 가구 없이도 몸통이 균형을 잡으며 내려가 허벅지와 정강이로 앉은 자세가 읽힙니다."
+    },
+    "gif": {
+      "passed": true,
+      "notes": "실제 GIF 두 주기를 디코딩·재생하면서 고유 포즈 순서와 재생 시간·연결을 자체 및 독립 검수했습니다."
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "ruleset": "motion-v1",
+  "reference": "production/assets/adventurer-04-static-left/adventurer-04-static-left.png",
+  "mechanics": "Both feet stay under the torso while neck, jaw and a bent far elbow articulate an explanatory gesture. Ears move as an inertial follow-through feature.",
+  "criterion": "Natural brief mouth opening and open palm above waist distinguish conversation from a wave, with readable elbow and no stride.",
+  "redraw": "Unique whole-cel illustrations, retaining individual forearm, knee, hem folds, head contours and attached tail. Whole-cel scale normalization and floor alignment; no animated part transformations.",
+  "phases": [
+    {
+      "phase": "preparation",
+      "frames": [
+        1
+      ],
+      "notes": "Attentive neutral profile"
+    },
+    {
+      "phase": "action",
+      "frames": [
+        2,
+        3
+      ],
+      "notes": "Far elbow opens and palm rises with small jaw opening / Modest open-palmed explanatory stroke with head nod"
+    },
+    {
+      "phase": "completion",
+      "frames": [
+        4
+      ],
+      "notes": "Wrist and jaw relax before settling back"
+    }
+  ],
+  "checks": {
+    "anatomy": {
+      "passed": true,
+      "notes": "같은 위치의 두 발 위에서 들어 올린 손이 위로 열리고 설명하는 자세를 충분히 보인 뒤 다시 내려옵니다."
+    },
+    "identity": {
+      "passed": true,
+      "notes": "같은 위치의 두 발 위에서 들어 올린 손이 위로 열리고 설명하는 자세를 충분히 보인 뒤 다시 내려옵니다."
+    },
+    "propFree": {
+      "passed": true,
+      "notes": "추가 배경 및 배치 요소 없이 원본 프레임에서 동작을 확인했습니다. 같은 위치의 두 발 위에서 들어 올린 손이 위로 열리고 설명하는 자세를 충분히 보인 뒤 다시 내려옵니다."
+    },
+    "zoomed": {
+      "passed": true,
+      "notes": "실제 프레임 확대에서 자세, 팔·다리 겹침, 머리·의상 외곽을 확인했습니다. 같은 위치의 두 발 위에서 들어 올린 손이 위로 열리고 설명하는 자세를 충분히 보인 뒤 다시 내려옵니다."
+    },
+    "native": {
+      "passed": true,
+      "notes": "원본과 18px에서 동작 읽힘을 확인했습니다. 같은 위치의 두 발 위에서 들어 올린 손이 위로 열리고 설명하는 자세를 충분히 보인 뒤 다시 내려옵니다."
+    },
+    "gif": {
+      "passed": true,
+      "notes": "실제 GIF 두 주기를 디코딩·재생하면서 고유 포즈 순서와 재생 시간·연결을 자체 및 독립 검수했습니다."
+    }
+  }
+}

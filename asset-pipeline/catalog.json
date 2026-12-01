@@ -7256,7 +7256,9 @@
       96
     ],
     "species": "rabbit-person",
-    "role": "herbalist"
+    "role": "herbalist",
+    "action": "sit",
+    "direction": "left"
   },
   {
     "id": "adventurer-04-common-472",
@@ -7271,7 +7273,9 @@
       96
     ],
     "species": "rabbit-person",
-    "role": "herbalist"
+    "role": "herbalist",
+    "action": "seated",
+    "direction": "left"
   },
   {
     "id": "adventurer-04-common-473",
@@ -7286,7 +7290,9 @@
       96
     ],
     "species": "rabbit-person",
-    "role": "herbalist"
+    "role": "herbalist",
+    "action": "stand",
+    "direction": "left"
   },
   {
     "id": "adventurer-04-common-474",
@@ -7331,7 +7337,9 @@
       96
     ],
     "species": "rabbit-person",
-    "role": "herbalist"
+    "role": "herbalist",
+    "action": "read",
+    "direction": "left"
   },
   {
     "id": "adventurer-04-common-477",
@@ -7376,7 +7384,9 @@
       96
     ],
     "species": "rabbit-person",
-    "role": "herbalist"
+    "role": "herbalist",
+    "action": "talk",
+    "direction": "left"
   },
   {
     "id": "adventurer-04-common-480",
@@ -33613,5 +33623,18 @@
     ],
     "interaction": false,
     "character": "adventurer-03"
+  },
+  {
+    "id": "adventurer-04-dialogue-background",
+    "category": "초상화",
+    "title": "모험가 4 · 약초 건조 처마 배경",
+    "frames": 1,
+    "kind": "portrait-background",
+    "size": [
+      512,
+      512
+    ],
+    "interaction": false,
+    "character": "adventurer-04"
   }
 ]

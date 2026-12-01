@@ -1,0 +1,57 @@
+{
+  "ruleset": "motion-v1",
+  "reference": "production/assets/adventurer-04-static-left/adventurer-04-static-left.png",
+  "mechanics": "The pelvis stays anchored at the shared seat plane while chest volume and neck recover gently. Boots keep the y92 floor datum.",
+  "criterion": "Hold a clearly seated shape with naturally changing ribs, head, ears and forearm rest, avoiding head bob or seat sliding.",
+  "redraw": "Unique whole-cel illustrations, retaining individual forearm, knee, hem folds, head contours and attached tail. Whole-cel scale normalization and floor alignment; no animated part transformations.",
+  "phases": [
+    {
+      "phase": "preparation",
+      "frames": [
+        1
+      ],
+      "notes": "Hands at settled seated rest"
+    },
+    {
+      "phase": "action",
+      "frames": [
+        2,
+        3
+      ],
+      "notes": "Rib cage opens slightly in inhale, relaxed ears follow / Shoulders and wrists settle as breath leaves"
+    },
+    {
+      "phase": "completion",
+      "frames": [
+        4
+      ],
+      "notes": "Ear angle and palms ease to lead back to rest"
+    }
+  ],
+  "checks": {
+    "anatomy": {
+      "passed": true,
+      "notes": "앉기의 마지막 골반 위치와 두 발 지지를 유지합니다. 가슴·손·귀 끝의 작은 움직임과 정지가 구분됩니다."
+    },
+    "identity": {
+      "passed": true,
+      "notes": "앉기의 마지막 골반 위치와 두 발 지지를 유지합니다. 가슴·손·귀 끝의 작은 움직임과 정지가 구분됩니다."
+    },
+    "propFree": {
+      "passed": true,
+      "notes": "추가 배경 및 배치 요소 없이 원본 프레임에서 동작을 확인했습니다. 앉기의 마지막 골반 위치와 두 발 지지를 유지합니다. 가슴·손·귀 끝의 작은 움직임과 정지가 구분됩니다."
+    },
+    "zoomed": {
+      "passed": true,
+      "notes": "실제 프레임 확대에서 자세, 팔·다리 겹침, 머리·의상 외곽을 확인했습니다. 앉기의 마지막 골반 위치와 두 발 지지를 유지합니다. 가슴·손·귀 끝의 작은 움직임과 정지가 구분됩니다."
+    },
+    "native": {
+      "passed": true,
+      "notes": "원본과 18px에서 동작 읽힘을 확인했습니다. 앉기의 마지막 골반 위치와 두 발 지지를 유지합니다. 가슴·손·귀 끝의 작은 움직임과 정지가 구분됩니다."
+    },
+    "gif": {
+      "passed": true,
+      "notes": "실제 GIF 두 주기를 디코딩·재생하면서 고유 포즈 순서와 재생 시간·연결을 자체 및 독립 검수했습니다."
+    }
+  }
+}
