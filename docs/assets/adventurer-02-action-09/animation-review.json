@@ -1,0 +1,57 @@
+{
+  "ruleset": "motion-v1",
+  "reference": "production/assets/adventurer-02-static-left/adventurer-02-static-left.png",
+  "mechanics": "Protective far hand supports the near upper arm. Neck lowers with shallow breath and both feet remain grounded.",
+  "criterion": "Quiet protective arm hold, lowered gaze and tilted torso distinguish from startled recoil. No injuries are shown.",
+  "redraw": "All four are separate complete existing-character drawings with real folds and changed joints, overlap and highlights. Normalization scales the full cel isotropically and assigns an anchored floor.",
+  "phases": [
+    {
+      "phase": "preparation",
+      "frames": [
+        1
+      ],
+      "notes": "Softer guarded stance with dropped shoulder"
+    },
+    {
+      "phase": "action",
+      "frames": [
+        2,
+        3
+      ],
+      "notes": "Reach toward near upper arm / Support sleeve over a quiet exhale"
+    },
+    {
+      "phase": "completion",
+      "frames": [
+        4
+      ],
+      "notes": "Preserve support and gently reset head"
+    }
+  ],
+  "checks": {
+    "anatomy": {
+      "passed": true,
+      "notes": "한쪽 소매 위로 반대 손이 올라 상완을 받치고 턱과 상체가 눌렸다가 보호 자세로 정착합니다. 두 부츠와 귀·머리 실루엣이 유지됐으며 18px와 실제 GIF 두 주기를 확인했습니다."
+    },
+    "identity": {
+      "passed": true,
+      "notes": "한쪽 소매 위로 반대 손이 올라 상완을 받치고 턱과 상체가 눌렸다가 보호 자세로 정착합니다. 두 부츠와 귀·머리 실루엣이 유지됐으며 18px와 실제 GIF 두 주기를 확인했습니다."
+    },
+    "propFree": {
+      "passed": true,
+      "notes": "추가 배경 및 배치 요소 없이 원본 프레임에서 동작을 확인했습니다. 한쪽 소매 위로 반대 손이 올라 상완을 받치고 턱과 상체가 눌렸다가 보호 자세로 정착합니다. 두 부츠와 귀·머리 실루엣이 유지됐으며 18px와 실제 GIF 두 주기를 확인했습니다."
+    },
+    "zoomed": {
+      "passed": true,
+      "notes": "실제 프레임 확대에서 자세, 팔·다리 겹침, 머리·의상 외곽을 확인했습니다. 한쪽 소매 위로 반대 손이 올라 상완을 받치고 턱과 상체가 눌렸다가 보호 자세로 정착합니다. 두 부츠와 귀·머리 실루엣이 유지됐으며 18px와 실제 GIF 두 주기를 확인했습니다."
+    },
+    "native": {
+      "passed": true,
+      "notes": "원본과 18px에서 동작 읽힘을 확인했습니다. 한쪽 소매 위로 반대 손이 올라 상완을 받치고 턱과 상체가 눌렸다가 보호 자세로 정착합니다. 두 부츠와 귀·머리 실루엣이 유지됐으며 18px와 실제 GIF 두 주기를 확인했습니다."
+    },
+    "gif": {
+      "passed": true,
+      "notes": "실제 GIF 두 주기를 디코딩·재생하면서 고유 포즈 순서와 재생 시간·연결을 자체 및 독립 검수했습니다."
+    }
+  }
+}

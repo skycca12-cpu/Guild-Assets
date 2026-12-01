@@ -10583,16 +10583,26 @@
       ],
       "character": "secretary-06",
       "expression": "gentle-smile",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "secretary-06-portrait-02.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796111438794966745,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "80920cded2ab13dcf1dcfdc775d14774b4dc7eab240969863ceb0606be4b8865",
+        "visualNotes": "부드러운 미소, 조금 기운 머리, 위쪽에서 포갠 손을 확인했습니다. 동일한 머리·턱수염·청록 옷·황토색 사선 깃을 확인했고, 밝고 어두운 단색의 실제 카드에서 손·소매의 윤곽과 하단까지 이어지는 옷감을 확인했습니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다.",
+        "visualCheckedAt": "2026-12-01T07:50:38.794606+00:00"
+      },
+      "verifiedFrames": 1,
+      "portraitCrop": "waist-to-bottom-edge",
+      "notes": "512×512 투명 상반신 초상화. 의상이 카드 하단에 자연스럽게 이어집니다."
     },
     {
       "id": "secretary-06-portrait-03",
@@ -10607,16 +10617,26 @@
       ],
       "character": "secretary-06",
       "expression": "surprise",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "secretary-06-portrait-03.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796111439360592062,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "7981e2b5919c80d618db5de8de0fb3f7245aefcf22790a1af28d6a7f4ad3a62f",
+        "visualNotes": "올라간 눈썹, 벌어진 입, 온전한 손바닥이 놀람을 표현합니다. 동일한 머리·턱수염·청록 옷·황토색 사선 깃을 확인했고, 밝고 어두운 단색의 실제 카드에서 손·소매의 윤곽과 하단까지 이어지는 옷감을 확인했습니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다.",
+        "visualCheckedAt": "2026-12-01T07:50:39.360329+00:00"
+      },
+      "verifiedFrames": 1,
+      "portraitCrop": "waist-to-bottom-edge",
+      "notes": "512×512 투명 상반신 초상화. 의상이 카드 하단에 자연스럽게 이어집니다."
     },
     {
       "id": "secretary-06-portrait-04",
@@ -10631,16 +10651,26 @@
       ],
       "character": "secretary-06",
       "expression": "flustered",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "secretary-06-portrait-04.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796111439910541680,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "5f3ab22db2b22611605ef728d04b225f38ff86ed553b91ff3243d94d228fb4f8",
+        "visualNotes": "눈길이 옆으로 떨어지고 얼굴이 붉어지며 관자놀이와 허리의 두 손은 화면 안에 온전히 들어옵니다. 동일한 머리·턱수염·청록 옷·황토색 사선 깃을 확인했고, 밝고 어두운 단색의 실제 카드에서 손·소매의 윤곽과 하단까지 이어지는 옷감을 확인했습니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다.",
+        "visualCheckedAt": "2026-12-01T07:50:39.910289+00:00"
+      },
+      "verifiedFrames": 1,
+      "portraitCrop": "waist-to-bottom-edge",
+      "notes": "512×512 투명 상반신 초상화. 의상이 카드 하단에 자연스럽게 이어집니다."
     },
     {
       "id": "secretary-06-portrait-05",
@@ -10655,16 +10685,26 @@
       ],
       "character": "secretary-06",
       "expression": "thoughtful",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "secretary-06-portrait-05.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796111440356681394,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "48290daeab816603c2d1d7a32d2e32056c5519c389532646e41b8625d8c57e39",
+        "visualNotes": "아래 팔의 지지를 받은 손이 턱을 받치고 눈길이 살짝 위로 올라갑니다. 동일한 머리·턱수염·청록 옷·황토색 사선 깃을 확인했고, 밝고 어두운 단색의 실제 카드에서 손·소매의 윤곽과 하단까지 이어지는 옷감을 확인했습니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다.",
+        "visualCheckedAt": "2026-12-01T07:50:40.356434+00:00"
+      },
+      "verifiedFrames": 1,
+      "portraitCrop": "waist-to-bottom-edge",
+      "notes": "512×512 투명 상반신 초상화. 의상이 카드 하단에 자연스럽게 이어집니다."
     },
     {
       "id": "secretary-06-portrait-06",
@@ -10751,16 +10791,26 @@
       ],
       "character": "secretary-06",
       "expression": "wink",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "secretary-06-portrait-09.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796111440875361408,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "e38f76114346843a7386bc669ec70196b04ec444face54a94a9894dc05b7d8cb",
+        "visualNotes": "감은 한쪽 눈과 펼친 손바닥, 허리를 받치는 다른 손을 화면 안에서 확인했습니다. 동일한 머리·턱수염·청록 옷·황토색 사선 깃을 확인했고, 밝고 어두운 단색의 실제 카드에서 손·소매의 윤곽과 하단까지 이어지는 옷감을 확인했습니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다.",
+        "visualCheckedAt": "2026-12-01T07:50:40.875117+00:00"
+      },
+      "verifiedFrames": 1,
+      "portraitCrop": "waist-to-bottom-edge",
+      "notes": "512×512 투명 상반신 초상화. 의상이 카드 하단에 자연스럽게 이어집니다."
     },
     {
       "id": "secretary-07-portrait-01",
@@ -14545,16 +14595,41 @@
       ],
       "species": "human",
       "role": "road-guard",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "action": "archive-read",
+      "direction": "left",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "adventurer-01_archive-read_01.png",
+          "adventurer-01_archive-read_02.png",
+          "adventurer-01_archive-read_03.png",
+          "adventurer-01_archive-read_04.png"
+        ],
+        "metadata": "adventurer-01_archive-read_animation.json",
+        "sheet": "adventurer-01_archive-read_sheet.png",
+        "gif": "adventurer-01_archive-read_loop.gif",
+        "preview": "adventurer-01_archive-read_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796111435057419381,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "727c30dc01af3e5167765ba09a2e394b82adf41422fcfcc82a0dea38beb065cd",
+        "visualNotes": "96px와 18px에서 두 발이 유지되고 아래 받침을 남긴 채 위 손이 책장을 집어 올리는 호를 만들며 시선이 아래를 따랐습니다. 손이 다시 낮아지며 착석 읽기와 구분됐습니다. 실제 GIF 두 주기의 230/220/200/330ms를 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T07:50:35.057221+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        230,
+        220,
+        200,
+        330
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "adventurer-01-action-03",
@@ -14695,16 +14770,41 @@
       ],
       "species": "human",
       "role": "road-guard",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "action": "guard",
+      "direction": "left",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "adventurer-01_guard_01.png",
+          "adventurer-01_guard_02.png",
+          "adventurer-01_guard_03.png",
+          "adventurer-01_guard_04.png"
+        ],
+        "metadata": "adventurer-01_guard_animation.json",
+        "sheet": "adventurer-01_guard_sheet.png",
+        "gif": "adventurer-01_guard_loop.gif",
+        "preview": "adventurer-01_guard_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796111435222144193,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "2bb304c4120eee71f3c7d7f411155fc78c1790845af2e947a2bed861854c20f3",
+        "visualNotes": "양팔이 얼굴 가까이 올라가고 F3에서 무릎과 가슴이 함께 낮아진 뒤 손을 올린 채 반등합니다. 부츠 지지와 어깨 망토가 유지됐고 18px에서 선 자세와 가드가 구분됐습니다. 실제 GIF 두 주기를 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T07:50:35.221776+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        180,
+        130,
+        190,
+        280
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "adventurer-01-action-08",
@@ -16187,16 +16287,41 @@
       ],
       "species": "elf",
       "role": "route-scout",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "action": "gear-wipe",
+      "direction": "left",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "adventurer-02_gear-wipe_01.png",
+          "adventurer-02_gear-wipe_02.png",
+          "adventurer-02_gear-wipe_03.png",
+          "adventurer-02_gear-wipe_04.png"
+        ],
+        "metadata": "adventurer-02_gear-wipe_animation.json",
+        "sheet": "adventurer-02_gear-wipe_sheet.png",
+        "gif": "adventurer-02_gear-wipe_loop.gif",
+        "preview": "adventurer-02_gear-wipe_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796111435390179938,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "d46b7c3d27a150846526e9e85ef1678737dcc56bb6a714b18cf1bb154dae5680",
+        "visualNotes": "낮은 받침 손이 남고 다른 손목은 닿았다가 수평으로 닦고 돌아옵니다. 내려가는 시선과 좌향 머리, 두 부츠의 경계가 확대본과 18px에서 확인됐습니다. PNG 시트와 실제 GIF 두 주기를 대조했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T07:50:35.389964+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        220,
+        170,
+        200,
+        230
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "adventurer-02-action-04",
@@ -16212,16 +16337,41 @@
       ],
       "species": "elf",
       "role": "route-scout",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "action": "armor-check",
+      "direction": "left",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "adventurer-02_armor-check_01.png",
+          "adventurer-02_armor-check_02.png",
+          "adventurer-02_armor-check_03.png",
+          "adventurer-02_armor-check_04.png"
+        ],
+        "metadata": "adventurer-02_armor-check_animation.json",
+        "sheet": "adventurer-02_armor-check_sheet.png",
+        "gif": "adventurer-02_armor-check_loop.gif",
+        "preview": "adventurer-02_armor-check_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796111435558931347,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "6977a994e21cb6eb18e584fb1c1151132f8ac74caed4a5ece642271e20603d27",
+        "visualNotes": "아래를 보는 시선과 들어 올린 커프를 반대쪽 손이 눌러 돌리고, 천을 놓으면서 두 손이 나뉩니다. 발의 하중과 구릿빛 묶은 머리, 올리브색 의상이 유지됐습니다. 18px와 실제 GIF 두 주기에서 닦기와 다른 손목 점검이 구분됐습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T07:50:35.558703+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        230,
+        160,
+        220,
+        260
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "adventurer-02-action-05",
@@ -16262,16 +16412,41 @@
       ],
       "species": "elf",
       "role": "route-scout",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "action": "cast",
+      "direction": "left",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "adventurer-02_cast_01.png",
+          "adventurer-02_cast_02.png",
+          "adventurer-02_cast_03.png",
+          "adventurer-02_cast_04.png"
+        ],
+        "metadata": "adventurer-02_cast_animation.json",
+        "sheet": "adventurer-02_cast_sheet.png",
+        "gif": "adventurer-02_cast_loop.gif",
+        "preview": "adventurer-02_cast_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796111435729313461,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "9dc39e983a66524fafeac3f8748c2cc0a9cd4188a314ef443e1a382fd5645132",
+        "visualNotes": "두 손이 모인 뒤 하나는 가슴 아래서 받치고 다른 하나는 위로 열린 채 펼쳐졌습니다. 턱이 손을 따라 오르고 부츠가 같은 바닥선을 지켰습니다. 확대, 18px, 실제 GIF 두 주기에서 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T07:50:35.729107+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        210,
+        170,
+        260,
+        240
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "adventurer-02-action-07",
@@ -16287,16 +16462,41 @@
       ],
       "species": "elf",
       "role": "route-scout",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "action": "guard",
+      "direction": "left",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "adventurer-02_guard_01.png",
+          "adventurer-02_guard_02.png",
+          "adventurer-02_guard_03.png",
+          "adventurer-02_guard_04.png"
+        ],
+        "metadata": "adventurer-02_guard_animation.json",
+        "sheet": "adventurer-02_guard_sheet.png",
+        "gif": "adventurer-02_guard_loop.gif",
+        "preview": "adventurer-02_guard_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796111435900157631,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "f591d041c9f563d0b94509b486defd6762fed8b7b7ffe1cb1c1165d48927a1cc",
+        "visualNotes": "두 부츠 위에서 먼저 앞손이 오르고 반대 팔이 가까운 깊이에서 가렸습니다. F3의 무릎 굽힘과 손이 다시 낮아지는 순서를 18px에서도 봤습니다. 실제 GIF 두 주기의 180/120/240/220ms와 묶은 머리·커프를 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T07:50:35.899961+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        180,
+        120,
+        240,
+        220
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "adventurer-02-action-08",
@@ -16362,16 +16562,41 @@
       ],
       "species": "elf",
       "role": "route-scout",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "action": "injured",
+      "direction": "left",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "adventurer-02_injured_01.png",
+          "adventurer-02_injured_02.png",
+          "adventurer-02_injured_03.png",
+          "adventurer-02_injured_04.png"
+        ],
+        "metadata": "adventurer-02_injured_animation.json",
+        "sheet": "adventurer-02_injured_sheet.png",
+        "gif": "adventurer-02_injured_loop.gif",
+        "preview": "adventurer-02_injured_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796111436070827585,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "c8c2328c98f453f75b160bb99b6cfe676c28aa6c03df26c768b997f1a92c2b0c",
+        "visualNotes": "한쪽 소매 위로 반대 손이 올라 상완을 받치고 턱과 상체가 눌렸다가 보호 자세로 정착합니다. 두 부츠와 귀·머리 실루엣이 유지됐으며 18px와 실제 GIF 두 주기를 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T07:50:36.070615+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        290,
+        250,
+        330,
+        280
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "adventurer-02-action-10",
@@ -17804,16 +18029,41 @@
       ],
       "species": "dwarf",
       "role": "craft-courier",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "action": "gear-wipe",
+      "direction": "left",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "adventurer-03_gear-wipe_01.png",
+          "adventurer-03_gear-wipe_02.png",
+          "adventurer-03_gear-wipe_03.png",
+          "adventurer-03_gear-wipe_04.png"
+        ],
+        "metadata": "adventurer-03_gear-wipe_animation.json",
+        "sheet": "adventurer-03_gear-wipe_sheet.png",
+        "gif": "adventurer-03_gear-wipe_loop.gif",
+        "preview": "adventurer-03_gear-wipe_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796111436267491587,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "388e3a22d37435b539409bf1c82ccb46e98f582aad85aea49f2d99e86b5b61b2",
+        "visualNotes": "낮은 손바닥을 유지한 상태에서 다른 손이 닿고 수평으로 길게 쓸어 올린 뒤 돌아옵니다. 짧은 부츠, 넓은 몸, 수염·황토 깃·주머니가 원화에 맞고 18px의 접지가 동일합니다. 실제 GIF 두 주기를 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T07:50:36.267265+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        220,
+        170,
+        240,
+        280
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "adventurer-03-action-04",
@@ -17904,16 +18154,41 @@
       ],
       "species": "dwarf",
       "role": "craft-courier",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "action": "cast",
+      "direction": "left",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "adventurer-03_cast_01.png",
+          "adventurer-03_cast_02.png",
+          "adventurer-03_cast_03.png",
+          "adventurer-03_cast_04.png"
+        ],
+        "metadata": "adventurer-03_cast_animation.json",
+        "sheet": "adventurer-03_cast_sheet.png",
+        "gif": "adventurer-03_cast_loop.gif",
+        "preview": "adventurer-03_cast_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796111436461169099,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "78b406e763607062741b56471e0f7a850b0cfd9032efa17e8c3daba0cce2817d",
+        "visualNotes": "가슴에서 모은 두 손이 다른 높이로 열리고 시선이 윗손으로 올라갔다가 팔이 내려옵니다. 발의 접지와 짧고 넓은 체형이 18px에서 유지됐으며 실제 GIF 두 주기를 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T07:50:36.460957+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        210,
+        200,
+        290,
+        310
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "adventurer-03-action-07",
@@ -17929,16 +18204,41 @@
       ],
       "species": "dwarf",
       "role": "craft-courier",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "action": "guard",
+      "direction": "left",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "adventurer-03_guard_01.png",
+          "adventurer-03_guard_02.png",
+          "adventurer-03_guard_03.png",
+          "adventurer-03_guard_04.png"
+        ],
+        "metadata": "adventurer-03_guard_animation.json",
+        "sheet": "adventurer-03_guard_sheet.png",
+        "gif": "adventurer-03_guard_loop.gif",
+        "preview": "adventurer-03_guard_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796111436630081720,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "cc66fe028d248cf4b1a601cae8b3ebccaff157fe32795442368eac5e7576e073",
+        "visualNotes": "팔을 내린 채 무릎을 굽히고 가슴 앞 두 손을 펴서 안정된 가드에 들어갑니다. 손 높이와 넓어진 발 간격, 수염과 주머니가 18px에서도 확인됐습니다. 실제 GIF 두 주기를 대조했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T07:50:36.629745+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        230,
+        170,
+        250,
+        360
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "adventurer-03-action-08",
@@ -17954,16 +18254,41 @@
       ],
       "species": "dwarf",
       "role": "craft-courier",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "action": "hit-react",
+      "direction": "left",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "adventurer-03_hit-react_01.png",
+          "adventurer-03_hit-react_02.png",
+          "adventurer-03_hit-react_03.png",
+          "adventurer-03_hit-react_04.png"
+        ],
+        "metadata": "adventurer-03_hit-react_animation.json",
+        "sheet": "adventurer-03_hit-react_sheet.png",
+        "gif": "adventurer-03_hit-react_loop.gif",
+        "preview": "adventurer-03_hit-react_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796111436803499380,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "bfa13841197040ceaec8c9a34f25942a72313684cd8d0cb61110639ce0d7430a",
+        "visualNotes": "턱과 가슴이 짧게 뒤로 넘어간 뒤 F3에서 뒤 부츠 쪽 지지로 반동을 받으며 아래 몸이 다시 올라옵니다. 18px에서 빠른 반동과 짧은 체형, 황토 깃을 확인했고 실제 GIF 두 주기를 투명 원본과 대조했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T07:50:36.803288+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        210,
+        100,
+        160,
+        260
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "adventurer-03-action-09",
@@ -17979,16 +18304,41 @@
       ],
       "species": "dwarf",
       "role": "craft-courier",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "action": "injured",
+      "direction": "left",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "adventurer-03_injured_01.png",
+          "adventurer-03_injured_02.png",
+          "adventurer-03_injured_03.png",
+          "adventurer-03_injured_04.png"
+        ],
+        "metadata": "adventurer-03_injured_animation.json",
+        "sheet": "adventurer-03_injured_sheet.png",
+        "gif": "adventurer-03_injured_loop.gif",
+        "preview": "adventurer-03_injured_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796111436990925628,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "ceaab4ade3a6324558a72b66d2ff42bc0e7afe1822be008cb68919a195efdef1",
+        "visualNotes": "옆구리를 받친 손을 유지한 채 반대 팔·몸통이 낮아졌다가 회복하는 동안 바닥의 접지 위치가 바뀌지 않습니다. 18px에서 보호 자세의 수염과 조끼 외곽을 봤으며 실제 GIF 두 주기를 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T07:50:36.990674+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        300,
+        270,
+        260,
+        380
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "adventurer-03-action-10",
@@ -19546,16 +19896,41 @@
       ],
       "species": "rabbit-person",
       "role": "herbalist",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "action": "cast",
+      "direction": "left",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "adventurer-04_cast_01.png",
+          "adventurer-04_cast_02.png",
+          "adventurer-04_cast_03.png",
+          "adventurer-04_cast_04.png"
+        ],
+        "metadata": "adventurer-04_cast_animation.json",
+        "sheet": "adventurer-04_cast_sheet.png",
+        "gif": "adventurer-04_cast_loop.gif",
+        "preview": "adventurer-04_cast_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796111437149464864,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "7270465f5b9de35f79307d3560a7377a58809b2597dbbb25805c8b8f0ad7a5d1",
+        "visualNotes": "가슴 앞 한 손이 받치는 동안 다른 손바닥이 열리고 F3에서 전방으로 뻗습니다. 귀 두 개, 아이보리색 소매와 붙어 있는 꼬리가 18px에서 읽혔으며 실제 GIF 두 주기와 접지를 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T07:50:37.149246+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        240,
+        180,
+        300,
+        250
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "adventurer-04-action-07",
@@ -19571,16 +19946,41 @@
       ],
       "species": "rabbit-person",
       "role": "herbalist",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "action": "guard",
+      "direction": "left",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "adventurer-04_guard_01.png",
+          "adventurer-04_guard_02.png",
+          "adventurer-04_guard_03.png",
+          "adventurer-04_guard_04.png"
+        ],
+        "metadata": "adventurer-04_guard_animation.json",
+        "sheet": "adventurer-04_guard_sheet.png",
+        "gif": "adventurer-04_guard_loop.gif",
+        "preview": "adventurer-04_guard_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796111437322136251,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "5fb3e56184fe1a04ad9f85c969e2df0473063bd19077a47c3c43d49eda7967fd",
+        "visualNotes": "두 손이 얼굴·가슴을 가렸다가 서로 다른 높이에서 보호 자세를 잡습니다. 무릎과 골반의 하강, 두 부츠 위 하중, 귀·꼬리의 연결이 18px와 실제 GIF 두 주기에서 확인됐습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T07:50:37.321925+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        210,
+        170,
+        290,
+        310
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "adventurer-04-action-08",
@@ -19596,16 +19996,41 @@
       ],
       "species": "rabbit-person",
       "role": "herbalist",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "action": "hit-react",
+      "direction": "left",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "adventurer-04_hit-react_01.png",
+          "adventurer-04_hit-react_02.png",
+          "adventurer-04_hit-react_03.png",
+          "adventurer-04_hit-react_04.png"
+        ],
+        "metadata": "adventurer-04_hit-react_animation.json",
+        "sheet": "adventurer-04_hit-react_sheet.png",
+        "gif": "adventurer-04_hit-react_loop.gif",
+        "preview": "adventurer-04_hit-react_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796111437480073842,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "83c69967fad83c6408d0fb10bf05337850269d1c98b7bb494865ba72cd6693f7",
+        "visualNotes": "턱·가슴이 먼저 뒤로 기울고 손이 균형을 잡는 동안 귀가 늦게 따라옵니다. 뒤쪽으로 무게를 받은 뒤 돌아오는 흐름이 18px에서 읽혔고 실제 GIF 두 주기와 투명 PNG를 대조했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T07:50:37.479797+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        230,
+        150,
+        180,
+        310
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "adventurer-04-action-09",
@@ -19621,16 +20046,41 @@
       ],
       "species": "rabbit-person",
       "role": "herbalist",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "action": "injured",
+      "direction": "left",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "adventurer-04_injured_01.png",
+          "adventurer-04_injured_02.png",
+          "adventurer-04_injured_03.png",
+          "adventurer-04_injured_04.png"
+        ],
+        "metadata": "adventurer-04_injured_animation.json",
+        "sheet": "adventurer-04_injured_sheet.png",
+        "gif": "adventurer-04_injured_loop.gif",
+        "preview": "adventurer-04_injured_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796111437649779125,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "56b5c3126aeb47d5fd10ddff121b56aa58e72e990f1ac6fec5fce10ee6ca7c9d",
+        "visualNotes": "반대 손이 팔을 잡아 받친 채 시선과 무릎이 내려갑니다. 두 부츠 위에 머무는 조심스러운 굽힘이 반동 동작과 18px에서 구분됐습니다. 실제 GIF 두 주기에서 손과 몸통의 연결을 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T07:50:37.649500+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        230,
+        180,
+        310,
+        300
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "adventurer-04-action-10",
@@ -54507,16 +54957,26 @@
       ],
       "character": "secretary-06",
       "expression": "dissatisfied",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "secretary-06-portrait-dissatisfied.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796111441338810689,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "88901b297850e9f5754463f0f738f7b8214abbe8351c9d0cc388fbd7dd99b6ca",
+        "visualNotes": "옆을 보는 눈과 가슴 앞에 교차한 두 팔이 완전하게 이어집니다. 동일한 머리·턱수염·청록 옷·황토색 사선 깃을 확인했고, 밝고 어두운 단색의 실제 카드에서 손·소매의 윤곽과 하단까지 이어지는 옷감을 확인했습니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다.",
+        "visualCheckedAt": "2026-12-01T07:50:41.339389+00:00"
+      },
+      "verifiedFrames": 1,
+      "portraitCrop": "waist-to-bottom-edge",
+      "notes": "512×512 투명 상반신 초상화. 의상이 카드 하단에 자연스럽게 이어집니다."
     },
     {
       "id": "secretary-06-portrait-shy",
@@ -54579,16 +55039,26 @@
       ],
       "character": "secretary-06",
       "expression": "tired",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "secretary-06-portrait-tired.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796111442322218450,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "ae622f49d279f822509421026b821a8fc03ccbaa16955060941476a13cb9e191",
+        "visualNotes": "무거운 눈꺼풀과 뺨을 받친 한 손, 허리 쪽 다른 손의 지지가 보입니다. 동일한 머리·턱수염·청록 옷·황토색 사선 깃을 확인했고, 밝고 어두운 단색의 실제 카드에서 손·소매의 윤곽과 하단까지 이어지는 옷감을 확인했습니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다.",
+        "visualCheckedAt": "2026-12-01T07:50:42.321967+00:00"
+      },
+      "verifiedFrames": 1,
+      "portraitCrop": "waist-to-bottom-edge",
+      "notes": "512×512 투명 상반신 초상화. 의상이 카드 하단에 자연스럽게 이어집니다."
     },
     {
       "id": "secretary-06-portrait-bewildered",
@@ -54603,16 +55073,26 @@
       ],
       "character": "secretary-06",
       "expression": "bewildered",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "secretary-06-portrait-bewildered.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796111441815311576,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "c753e9f9b216f6f471cd1663dbe5778ac80cf91b5e7270e6187991be730768c9",
+        "visualNotes": "엇갈린 눈썹과 두 손바닥이 함께 올라오는 몸짓이 확인됐습니다. 동일한 머리·턱수염·청록 옷·황토색 사선 깃을 확인했고, 밝고 어두운 단색의 실제 카드에서 손·소매의 윤곽과 하단까지 이어지는 옷감을 확인했습니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다.",
+        "visualCheckedAt": "2026-12-01T07:50:41.815069+00:00"
+      },
+      "verifiedFrames": 1,
+      "portraitCrop": "waist-to-bottom-edge",
+      "notes": "512×512 투명 상반신 초상화. 의상이 카드 하단에 자연스럽게 이어집니다."
     },
     {
       "id": "secretary-06-portrait-confident",
@@ -74934,6 +75414,204 @@
       },
       "verifiedFrames": 1,
       "notes": "길이가 다른 양피지 두루마리를 적갈색 끈으로 묶은 기록 보관용 소품. 종이에는 글자가 없다."
+    },
+    {
+      "frames": 1,
+      "kind": "sprite",
+      "interaction": false,
+      "id": "exp-herbal-mortar-and-pestle",
+      "category": "생산 도구",
+      "title": "확장 · 약초용 돌절구와 막자",
+      "size": [
+        96,
+        96
+      ],
+      "designAssumption": "기존 치료대에서 분리해 배치할 수 있는 돌절구와 막자. 두꺼운 돌 테두리와 각도 있는 막자 실루엣을 함께 그렸다.",
+      "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "exp-herbal-mortar-and-pestle.png"
+        ],
+        "metadata": "asset.json"
+      },
+      "errors": [],
+      "updated": 1796111437955855891,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "b38dea61f46d296462ddcbd59e09fbbb95fb7093c623d1ecbd51d3c8dcdb1c70",
+        "visualNotes": "두꺼운 그릇 테두리와 사선 막자가 연결돼 있고 18px에서도 가운데 구멍과 도구의 방향이 남는 것을 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T07:50:37.955663+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "기존 치료대에서 분리해 배치할 수 있는 돌절구와 막자. 두꺼운 돌 테두리와 각도 있는 막자 실루엣을 함께 그렸다."
+    },
+    {
+      "frames": 1,
+      "kind": "sprite",
+      "interaction": false,
+      "id": "exp-herbal-cloth-wrap",
+      "category": "생산 도구",
+      "title": "확장 · 약초 작업용 리넨 천 묶음",
+      "size": [
+        96,
+        96
+      ],
+      "designAssumption": "약초 작업대에서 쓰는 접은 아마 천 묶음. 부드러운 접힌 끝과 얇은 삼베 끈을 표현했다.",
+      "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "exp-herbal-cloth-wrap.png"
+        ],
+        "metadata": "asset.json"
+      },
+      "errors": [],
+      "updated": 1796111438058700032,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "17e2aa0061bf2db2c3600586846ed0afc313448d40c969e6853a8c55fb2cbd5e",
+        "visualNotes": "겹쳐 접힌 린넨과 조인 끈이 뭉쳐 보이지 않습니다. 96px와 18px에서 폭이 넓고 평평해 종이 두루마리와 구분됐습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T07:50:38.058526+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "약초 작업대에서 쓰는 접은 아마 천 묶음. 부드러운 접힌 끝과 얇은 삼베 끈을 표현했다."
+    },
+    {
+      "frames": 1,
+      "kind": "sprite",
+      "interaction": false,
+      "id": "exp-workshop-oil-can",
+      "category": "생산 도구",
+      "title": "확장 · 작업대 윤활유 주전자",
+      "size": [
+        96,
+        96
+      ],
+      "designAssumption": "목공 도구 옆에 놓는 소형 황동 윤활유통. 좁고 굽은 주둥이와 둥근 몸통, 붙은 고리 손잡이를 표현했다.",
+      "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "exp-workshop-oil-can.png"
+        ],
+        "metadata": "asset.json"
+      },
+      "errors": [],
+      "updated": 1796111438155903202,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "44c1163f2536bf64cd71e40e906b74816b6b688aa43f54087d48eb198a7db123",
+        "visualNotes": "둥근 통과 고리 손잡이, 연속된 대각선 주둥이가 96px로 이어집니다. 18px에서도 모서리와 연결을 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T07:50:38.155695+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "목공 도구 옆에 놓는 소형 황동 윤활유통. 좁고 굽은 주둥이와 둥근 몸통, 붙은 고리 손잡이를 표현했다."
+    },
+    {
+      "frames": 1,
+      "kind": "sprite",
+      "interaction": false,
+      "id": "exp-workshop-caliper",
+      "category": "생산 도구",
+      "title": "확장 · 작업대 바깥 치수 캘리퍼",
+      "size": [
+        96,
+        96
+      ],
+      "designAssumption": "가공물을 비교하는 구식 치수 측정 도구. 위쪽 축에 붙은 두 갈래 굽은 쇠다리의 둥근 끝을 그렸다.",
+      "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "exp-workshop-caliper.png"
+        ],
+        "metadata": "asset.json"
+      },
+      "errors": [],
+      "updated": 1796111438247201114,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "0a57515c728af25add17591ae86d1ebd8d9ce8472f6aa28e4d7719de3be35096",
+        "visualNotes": "회전축과 끝이 둥근 두 갈래가 96px 및 18px에 남으며 두 갈래 사이의 빈 공간이 구분됐습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T07:50:38.247030+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "가공물을 비교하는 구식 치수 측정 도구. 위쪽 축에 붙은 두 갈래 굽은 쇠다리의 둥근 끝을 그렸다."
+    },
+    {
+      "frames": 1,
+      "kind": "sprite",
+      "interaction": false,
+      "id": "exp-archive-book-cradle",
+      "category": "생산 도구",
+      "title": "확장 · 서고 목제 책받침",
+      "size": [
+        96,
+        96
+      ],
+      "designAssumption": "두 널빤지에 책 등을 올려 받치는 빈 나무 책받침. 펼친 장부와 책상은 기존 에셋을 별도로 사용한다.",
+      "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "exp-archive-book-cradle.png"
+        ],
+        "metadata": "asset.json"
+      },
+      "errors": [],
+      "updated": 1796111437766360194,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "520e38d24de83132b6027c33168785142f44e44186e487da65084aa7f9c4b947",
+        "visualNotes": "96px에서 빈 목재 받침의 V자 굴곡과 짧은 받침발을 확인했고, 18px에서 이미 등록된 밝은 장부와 색과 형태가 구분됐습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T07:50:37.766160+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "두 널빤지에 책 등을 올려 받치는 빈 나무 책받침. 펼친 장부와 책상은 기존 에셋을 별도로 사용한다."
+    },
+    {
+      "frames": 1,
+      "kind": "sprite",
+      "interaction": false,
+      "id": "exp-archive-wax-seal-stamp",
+      "category": "생산 도구",
+      "title": "확장 · 문서 밀랍 봉인 인장",
+      "size": [
+        96,
+        96
+      ],
+      "designAssumption": "황동 인면과 호두나무 손잡이가 붙은 봉인용 도구. 인면에는 글자나 문양을 넣지 않았다.",
+      "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "exp-archive-wax-seal-stamp.png"
+        ],
+        "metadata": "asset.json"
+      },
+      "errors": [],
+      "updated": 1796111437857139229,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "3df8e7a0ca807c34e07ae0427b5ca19b793c7a3ab7ece044bc265717e96b7c8b",
+        "visualNotes": "96px와 18px에서 손잡이와 붙은 둥근 황동 면, 짧은 기울기가 확인됐습니다. 도장면에는 글자가 없습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T07:50:37.856962+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "황동 인면과 호두나무 손잡이가 붙은 봉인용 도구. 인면에는 글자나 문양을 넣지 않았다."
     }
   ],
   "categories": {
@@ -74962,14 +75640,14 @@
       "revision": 0
     },
     "초상화": {
-      "done": 312,
+      "done": 320,
       "total": 736,
-      "framesDone": 312,
+      "framesDone": 320,
       "framesTotal": 736,
       "unscoped": 0,
-      "generated": 312,
-      "filePassed": 312,
-      "visualPassed": 312,
+      "generated": 320,
+      "filePassed": 320,
+      "visualPassed": 320,
       "failed": 0,
       "revision": 0
     },
@@ -74986,14 +75664,14 @@
       "revision": 0
     },
     "모험가 10직업": {
-      "done": 120,
+      "done": 136,
       "total": 354,
-      "framesDone": 504,
+      "framesDone": 568,
       "framesTotal": 1464,
       "unscoped": 0,
-      "generated": 120,
-      "filePassed": 120,
-      "visualPassed": 120,
+      "generated": 136,
+      "filePassed": 136,
+      "visualPassed": 136,
       "failed": 0,
       "revision": 0
     },
@@ -75058,14 +75736,14 @@
       "revision": 0
     },
     "생산 도구": {
-      "done": 36,
-      "total": 36,
-      "framesDone": 36,
-      "framesTotal": 36,
+      "done": 42,
+      "total": 42,
+      "framesDone": 42,
+      "framesTotal": 42,
       "unscoped": 0,
-      "generated": 36,
-      "filePassed": 36,
-      "visualPassed": 36,
+      "generated": 42,
+      "filePassed": 42,
+      "visualPassed": 42,
       "failed": 0,
       "revision": 0
     },
@@ -75143,14 +75821,14 @@
     }
   },
   "totals": {
-    "done": 1099,
-    "total": 2389,
-    "framesDone": 2531,
-    "framesTotal": 6511,
+    "done": 1129,
+    "total": 2395,
+    "framesDone": 2609,
+    "framesTotal": 6517,
     "unscoped": 0,
-    "generated": 1099,
-    "filePassed": 1099,
-    "visualPassed": 1099,
+    "generated": 1129,
+    "filePassed": 1129,
+    "visualPassed": 1129,
     "failed": 0,
     "revision": 0
   },
@@ -75158,14 +75836,9 @@
     "active": [],
     "revisions": [],
     "remaining": [
-      "secretary-06-portrait-02",
-      "secretary-06-portrait-03",
-      "secretary-06-portrait-04",
-      "secretary-06-portrait-05",
       "secretary-06-portrait-06",
       "secretary-06-portrait-07",
       "secretary-06-portrait-08",
-      "secretary-06-portrait-09",
       "secretary-07-portrait-01",
       "secretary-07-portrait-02",
       "secretary-07-portrait-03",
@@ -75202,30 +75875,14 @@
       "secretary-10-portrait-07",
       "secretary-10-portrait-08",
       "secretary-10-portrait-09",
-      "adventurer-01-action-02",
       "adventurer-01-action-03",
       "adventurer-01-action-04",
       "adventurer-01-action-05",
-      "adventurer-01-action-07",
       "adventurer-01-action-08",
       "adventurer-01-action-09",
-      "adventurer-02-action-03",
-      "adventurer-02-action-04",
       "adventurer-02-action-05",
-      "adventurer-02-action-06",
-      "adventurer-02-action-07",
-      "adventurer-02-action-09",
-      "adventurer-03-action-03",
       "adventurer-03-action-05",
-      "adventurer-03-action-06",
-      "adventurer-03-action-07",
-      "adventurer-03-action-08",
-      "adventurer-03-action-09",
       "adventurer-04-action-05",
-      "adventurer-04-action-06",
-      "adventurer-04-action-07",
-      "adventurer-04-action-08",
-      "adventurer-04-action-09",
       "adventurer-05-static-down",
       "adventurer-05-idle-down",
       "adventurer-05-walk-down",
@@ -76091,11 +76748,8 @@
       "monster-exclusive-01",
       "monster-exclusive-02",
       "monster-exclusive-03",
-      "secretary-06-portrait-dissatisfied",
       "secretary-06-portrait-shy",
       "secretary-06-portrait-serious",
-      "secretary-06-portrait-tired",
-      "secretary-06-portrait-bewildered",
       "secretary-06-portrait-confident",
       "secretary-06-portrait-moved",
       "secretary-07-portrait-dissatisfied",
@@ -76450,14 +77104,19 @@
       "monster-17-portrait-moved"
     ],
     "next": [
-      "secretary-06-portrait-02",
-      "secretary-06-portrait-03",
-      "secretary-06-portrait-04",
-      "secretary-06-portrait-05",
       "secretary-06-portrait-06",
-      "secretary-06-portrait-07"
+      "secretary-06-portrait-07",
+      "secretary-06-portrait-08",
+      "secretary-07-portrait-01",
+      "secretary-07-portrait-02",
+      "secretary-07-portrait-03"
     ],
     "history": [
+      {
+        "at": "2026-12-01T07:51:51.868361+00:00",
+        "title": "모험가 네 명의 동작·비서 표정·서고와 공방 소품 2차",
+        "detail": "이번 실행 신규 34개·88프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 1129/2395개·2609/6517프레임. 기존 검수 통과 동작 네 종을 다시 확인했습니다. 기존 캐릭터 배경을 보존하고, 비서-06 신규 투명 초상화는 176×192 카드에서 하단 옷감과 손의 연결을 확인했습니다. 약초 저울 첫 후보는 18px에서 오른쪽 끈이 끊겨 수정·재검수 중입니다. 실제 게임 연결 및 배치는 미검증입니다. 신규 secretary-06-portrait-01 1프레임, secretary-06-portrait-02 1프레임, secretary-06-portrait-03 1프레임, secretary-06-portrait-04 1프레임, secretary-06-portrait-05 1프레임, secretary-06-portrait-09 1프레임, adventurer-01-action-02 4프레임, adventurer-01-action-06 4프레임, adventurer-01-action-07 4프레임, adventurer-02-action-03 4프레임, adventurer-02-action-04 4프레임, adventurer-02-action-06 4프레임, adventurer-02-action-07 4프레임, adventurer-02-action-08 4프레임, adventurer-02-action-09 4프레임, adventurer-03-action-03 4프레임, adventurer-03-action-06 4프레임, adventurer-03-action-07 4프레임, adventurer-03-action-08 4프레임, adventurer-03-action-09 4프레임, adventurer-04-action-06 4프레임, adventurer-04-action-07 4프레임, adventurer-04-action-08 4프레임, adventurer-04-action-09 4프레임, secretary-06-portrait-dissatisfied 1프레임, secretary-06-portrait-tired 1프레임, secretary-06-portrait-bewildered 1프레임, exp-archive-document-roll-wrap 1프레임, exp-herbal-mortar-and-pestle 1프레임, exp-herbal-cloth-wrap 1프레임, exp-workshop-oil-can 1프레임, exp-workshop-caliper 1프레임, exp-archive-book-cradle 1프레임, exp-archive-wax-seal-stamp 1프레임."
+      },
       {
         "at": "2026-12-01T07:46:42.757954+00:00",
         "title": "모험가 동작·비서 초상화·기록 보관 소품 1차",
@@ -77720,7 +78379,15 @@
             "missing": [],
             "pending": []
           },
+          "archive-read": {
+            "missing": [],
+            "pending": []
+          },
           "cast": {
+            "missing": [],
+            "pending": []
+          },
+          "guard": {
             "missing": [],
             "pending": []
           },
@@ -77781,7 +78448,7 @@
             "pending": []
           }
         },
-        "actionsPending": 7
+        "actionsPending": 5
       },
       "adventurer-02": {
         "directions": {
@@ -77805,7 +78472,27 @@
             "missing": [],
             "pending": []
           },
+          "gear-wipe": {
+            "missing": [],
+            "pending": []
+          },
+          "armor-check": {
+            "missing": [],
+            "pending": []
+          },
+          "cast": {
+            "missing": [],
+            "pending": []
+          },
+          "guard": {
+            "missing": [],
+            "pending": []
+          },
           "hit-react": {
+            "missing": [],
+            "pending": []
+          },
+          "injured": {
             "missing": [],
             "pending": []
           },
@@ -77862,7 +78549,7 @@
             "pending": []
           }
         },
-        "actionsPending": 6
+        "actionsPending": 1
       },
       "adventurer-03": {
         "directions": {
@@ -77886,7 +78573,27 @@
             "missing": [],
             "pending": []
           },
+          "gear-wipe": {
+            "missing": [],
+            "pending": []
+          },
           "armor-check": {
+            "missing": [],
+            "pending": []
+          },
+          "cast": {
+            "missing": [],
+            "pending": []
+          },
+          "guard": {
+            "missing": [],
+            "pending": []
+          },
+          "hit-react": {
+            "missing": [],
+            "pending": []
+          },
+          "injured": {
             "missing": [],
             "pending": []
           },
@@ -77947,7 +78654,7 @@
             "pending": []
           }
         },
-        "actionsPending": 6
+        "actionsPending": 1
       },
       "adventurer-04": {
         "directions": {
@@ -77976,6 +78683,22 @@
             "pending": []
           },
           "armor-check": {
+            "missing": [],
+            "pending": []
+          },
+          "cast": {
+            "missing": [],
+            "pending": []
+          },
+          "guard": {
+            "missing": [],
+            "pending": []
+          },
+          "hit-react": {
+            "missing": [],
+            "pending": []
+          },
+          "injured": {
             "missing": [],
             "pending": []
           },
@@ -78040,7 +78763,7 @@
             "pending": []
           }
         },
-        "actionsPending": 5
+        "actionsPending": 1
       },
       "adventurer-05": {
         "directions": {
@@ -79064,167 +79787,167 @@
     "expansionScope": {
       "status": "partial",
       "totalAssets": null,
-      "registeredAssets": 89
+      "registeredAssets": 95
     },
     "statusHistory": [
       {
-        "at": "2026-12-01T07:48:46.981229+00:00",
-        "title": "비서 후보 6 기본 · 대기 → 완료",
-        "detail": "익명의 성인 인간 장비 예약·열쇠 담당으로 설정했습니다. 짧게 민 머리와 뾰족한 턱수염, 청록색 옷과 황토색 사선 깃을 보존했습니다. 밝고 어두운 단색에 놓은 176×192 카드에서 두 손을 온전히 보였으며 하단까지 이어진 것은 옷감입니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
+        "at": "2026-12-01T07:53:56.773780+00:00",
+        "title": "비서 후보 6 기쁨 · 대기 → 완료",
+        "detail": "부드러운 미소, 조금 기운 머리, 위쪽에서 포갠 손을 확인했습니다. 동일한 머리·턱수염·청록 옷·황토색 사선 깃을 확인했고, 밝고 어두운 단색의 실제 카드에서 손·소매의 윤곽과 하단까지 이어지는 옷감을 확인했습니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
       },
       {
-        "at": "2026-12-01T07:48:46.981229+00:00",
-        "title": "마법 시전 · 대기 → 완료",
-        "detail": "자체·독립 검수에서 아래 받침 손과 위 손이 가슴에서 모였다가 펼쳐지고 턱이 열린 손으로 올라가는 순서를 확인했습니다. 두 팔꿈치와 초록 어깨 망토가 18px까지 읽히고 F3에서 넓어진 발 지지 위로 상체가 안정됩니다. 실제 GIF 두 주기의 200/180/130/330ms와 시트·PNG를 대조했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+        "at": "2026-12-01T07:53:56.773780+00:00",
+        "title": "비서 후보 6 놀람 · 대기 → 완료",
+        "detail": "올라간 눈썹, 벌어진 입, 온전한 손바닥이 놀람을 표현합니다. 동일한 머리·턱수염·청록 옷·황토색 사선 깃을 확인했고, 밝고 어두운 단색의 실제 카드에서 손·소매의 윤곽과 하단까지 이어지는 옷감을 확인했습니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
       },
       {
-        "at": "2026-12-01T07:48:46.981229+00:00",
-        "title": "피격 · 대기 → 완료",
-        "detail": "자체·독립 검수에서 상체와 턱의 짧은 후퇴, 굽은 무릎과 들어 올린 손바닥이 확인됐습니다. F2 앞쪽 부츠에서 F3 뒤 부츠로 바닥 지지가 바뀌고 좌향 외곽이 돌아옵니다. 엘프 귀와 묶은 머리, 올리브색 옷을 18px까지 비교했고 실제 GIF 두 주기의 140/90/140/230ms를 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+        "at": "2026-12-01T07:53:56.773780+00:00",
+        "title": "비서 후보 6 당황 · 대기 → 완료",
+        "detail": "눈길이 옆으로 떨어지고 얼굴이 붉어지며 관자놀이와 허리의 두 손은 화면 안에 온전히 들어옵니다. 동일한 머리·턱수염·청록 옷·황토색 사선 깃을 확인했고, 밝고 어두운 단색의 실제 카드에서 손·소매의 윤곽과 하단까지 이어지는 옷감을 확인했습니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
       },
       {
-        "at": "2026-12-01T07:48:46.981229+00:00",
-        "title": "확장 · 끈으로 묶은 문서 두루마리 · 대기 → 완료",
-        "detail": "자체·독립 검수에서 비스듬한 두 양피지 두루마리와 가운데 적갈색 끈을 확인했습니다. 96px 투명 원본과 18px에서 열린 장부와 구분됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+        "at": "2026-12-01T07:53:56.773780+00:00",
+        "title": "비서 후보 6 고민 · 대기 → 완료",
+        "detail": "아래 팔의 지지를 받은 손이 턱을 받치고 눈길이 살짝 위로 올라갑니다. 동일한 머리·턱수염·청록 옷·황토색 사선 깃을 확인했고, 밝고 어두운 단색의 실제 카드에서 손·소매의 윤곽과 하단까지 이어지는 옷감을 확인했습니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
       },
       {
-        "at": "2026-12-01T07:29:38.867257+00:00",
-        "title": "비서 후보 5 기쁨 · 대기 → 완료",
-        "detail": "머리를 조금 기울이고 미소를 띠며 허리 위에서 두 손을 편안히 만납니다. 허리 끈과 손의 경계가 보입니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
+        "at": "2026-12-01T07:53:56.773780+00:00",
+        "title": "비서 후보 6 윙크 · 대기 → 완료",
+        "detail": "감은 한쪽 눈과 펼친 손바닥, 허리를 받치는 다른 손을 화면 안에서 확인했습니다. 동일한 머리·턱수염·청록 옷·황토색 사선 깃을 확인했고, 밝고 어두운 단색의 실제 카드에서 손·소매의 윤곽과 하단까지 이어지는 옷감을 확인했습니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
       },
       {
-        "at": "2026-12-01T07:29:38.867257+00:00",
-        "title": "비서 후보 5 놀람 · 대기 → 완료",
-        "detail": "벌어진 눈과 입, 가슴과 옷깃 가까이 올라온 손으로 놀람이 읽힙니다. 낮은 손이 온전히 보입니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
+        "at": "2026-12-01T07:53:56.773780+00:00",
+        "title": "서재 독서 · 대기 → 완료",
+        "detail": "96px와 18px에서 두 발이 유지되고 아래 받침을 남긴 채 위 손이 책장을 집어 올리는 호를 만들며 시선이 아래를 따랐습니다. 손이 다시 낮아지며 착석 읽기와 구분됐습니다. 실제 GIF 두 주기의 230/220/200/330ms를 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
       },
       {
-        "at": "2026-12-01T07:29:38.867257+00:00",
-        "title": "비서 후보 5 당황 · 대기 → 완료",
-        "detail": "이마 가까이 손을 대고 시선을 비끼며 볼이 붉어집니다. 반대 손과 허리 띠가 온전히 들어옵니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
+        "at": "2026-12-01T07:53:56.773780+00:00",
+        "title": "방어 · 대기 → 완료",
+        "detail": "양팔이 얼굴 가까이 올라가고 F3에서 무릎과 가슴이 함께 낮아진 뒤 손을 올린 채 반등합니다. 부츠 지지와 어깨 망토가 유지됐고 18px에서 선 자세와 가드가 구분됐습니다. 실제 GIF 두 주기를 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
       },
       {
-        "at": "2026-12-01T07:29:38.867257+00:00",
-        "title": "비서 후보 5 고민 · 대기 → 완료",
-        "detail": "위옆으로 향하는 눈과 턱을 받치는 손, 반대 팔의 지지가 고민으로 읽힙니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
+        "at": "2026-12-01T07:53:56.773780+00:00",
+        "title": "무기 정비 · 대기 → 완료",
+        "detail": "낮은 받침 손이 남고 다른 손목은 닿았다가 수평으로 닦고 돌아옵니다. 내려가는 시선과 좌향 머리, 두 부츠의 경계가 확대본과 18px에서 확인됐습니다. PNG 시트와 실제 GIF 두 주기를 대조했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
       },
       {
-        "at": "2026-12-01T07:29:38.867257+00:00",
-        "title": "비서 후보 5 분노 · 대기 → 완료",
-        "detail": "아래로 모인 눈썹과 곧게 편 어깨, 앞에서 쥔 주먹이 화남으로 읽힙니다. 반대 손과 허리 띠도 온전히 보입니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
-      },
-      {
-        "at": "2026-12-01T07:29:38.867257+00:00",
-        "title": "비서 후보 5 웃음 · 대기 → 완료",
-        "detail": "감긴 눈과 고개가 들어 올려지며 크게 웃습니다. 한 손은 가슴, 다른 손은 아래에서 자연스럽게 움직입니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
-      },
-      {
-        "at": "2026-12-01T07:29:38.867257+00:00",
-        "title": "비서 후보 5 슬픔 · 대기 → 완료",
-        "detail": "내려간 눈과 움츠러든 어깨, 낮게 한 팔을 다른 손이 잡는 모양이 슬픔으로 읽힙니다. 두 손과 허리 장식이 온전히 보입니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
-      },
-      {
-        "at": "2026-12-01T07:29:38.867257+00:00",
-        "title": "비서 후보 5 윙크 · 대기 → 완료",
-        "detail": "한쪽 눈을 감고 옆으로 손을 엽니다. 낮은 손과 손목, 사선 허리 띠는 카드 경계 위에 보입니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
-      },
-      {
-        "at": "2026-12-01T07:29:38.867257+00:00",
-        "title": "비서 후보 5 · 불만 · 대기 → 완료",
-        "detail": "옆으로 좁아진 눈과 닫힌 입, 가슴에 교차한 두 팔로 불만을 표현합니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
-      },
-      {
-        "at": "2026-12-01T07:29:38.867257+00:00",
-        "title": "비서 후보 5 · 부끄러움 · 대기 → 완료",
-        "detail": "눈을 내리고 턱을 살짝 당기며 양손으로 손끝을 만집니다. 기본 표정의 포갠 손과 구분됩니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
-      },
-      {
-        "at": "2026-12-01T07:29:38.867257+00:00",
-        "title": "비서 후보 5 · 진지함 · 대기 → 완료",
-        "detail": "또렷한 정면 시선과 낮게 수평으로 펴는 손의 모양이 진지함으로 읽힙니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
-      },
-      {
-        "at": "2026-12-01T07:29:38.867257+00:00",
-        "title": "비서 후보 5 · 피곤함 · 대기 → 완료",
-        "detail": "반대쪽 뺨을 손으로 지탱하고 눈과 어깨가 낮아집니다. 힘이 풀린 다른 손을 허리에서 온전히 보여 머리 위를 만지는 당황과 다릅니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
-      },
-      {
-        "at": "2026-12-01T07:29:38.867257+00:00",
-        "title": "비서 후보 5 · 어이없음 · 대기 → 완료",
-        "detail": "기운 고개와 올라간 눈썹, 양옆에서 펴는 두 손바닥이 윙크나 자신감과 구분됩니다. 옷자락이 하단에 닿습니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
-      },
-      {
-        "at": "2026-12-01T07:29:38.867257+00:00",
-        "title": "비서 후보 5 · 자신감 · 대기 → 완료",
-        "detail": "턱을 들고 한 손을 허리에, 다른 손을 열어 내밉니다. 두 손과 허리 끈이 프레임에 온전히 들어옵니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
-      },
-      {
-        "at": "2026-12-01T07:29:38.867257+00:00",
-        "title": "비서 후보 5 · 감동 · 대기 → 완료",
-        "detail": "가슴에 손을 대고 반대 손으로 손목을 받치며 눈과 입이 부드러워져 감동으로 읽힙니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
-      },
-      {
-        "at": "2026-12-01T07:22:51.787879+00:00",
-        "title": "비서 후보 5 기본 · 대기 → 완료",
-        "detail": "짧은 검은 파마 머리, 아이보리색 앞옷과 와인색 소매를 입은 별도 무명 비서 후보입니다. 양손과 허리 끈 끝이 카드 안에 들어오고 아래에는 옷감만 이어집니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
-      },
-      {
-        "at": "2026-12-01T07:22:51.787879+00:00",
-        "title": "보물상자 열기 · 대기 → 완료",
-        "detail": "승인 경비의 넓은 머리·어깨와 갈색 부츠로 다시 그렸습니다. 낮게 웅크려 양손이 다른 높이에 놓이고 가까운 손목이 가슴 높이로 올라갑니다. 같은 다리 지지의 마지막 두 자세에서 뚜껑을 올리는 손이 보입니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T07:22:51.787879+00:00",
-        "title": "보물상자 열기 · 대기 → 완료",
-        "detail": "무릎을 굽혀 두 발 사이의 폭을 넓히고 두 손을 무릎 위에 둡니다. 낮게 받친 손과 높이 올라가는 손목의 차이로 상자를 여는 동작이 보입니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T07:22:51.787879+00:00",
-        "title": "모험가 2 운반 · 대기 → 완료",
-        "detail": "왼쪽 승인 외형에 맞춰 머리와 갈색 부츠를 다시 그렸습니다. 두 팔이 허리 높이를 유지한 채 지지발이 바뀌어 양손으로 짐을 든 걸음이 읽힙니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T07:22:51.787879+00:00",
+        "at": "2026-12-01T07:53:56.773780+00:00",
         "title": "방어구 정비 · 대기 → 완료",
-        "detail": "드워프의 두 팔꿈치가 벌어지고 두 손이 서로 다른 높이에서 받칩니다. 가슴 높이로 모았다가 내리는 둘의 움직임이 한 손 대화·닦기와 다릅니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+        "detail": "아래를 보는 시선과 들어 올린 커프를 반대쪽 손이 눌러 돌리고, 천을 놓으면서 두 손이 나뉩니다. 발의 하중과 구릿빛 묶은 머리, 올리브색 의상이 유지됐습니다. 18px와 실제 GIF 두 주기에서 닦기와 다른 손목 점검이 구분됐습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
       },
       {
-        "at": "2026-12-01T07:15:46.694573+00:00",
-        "title": "비서 후보 4 기쁨 · 대기 → 완료",
-        "detail": "고개를 조금 기울이고 입꼬리가 부드럽게 올라와 있습니다. 허리 근처 양손이 자연스럽습니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
+        "at": "2026-12-01T07:53:56.773780+00:00",
+        "title": "마법 시전 · 대기 → 완료",
+        "detail": "두 손이 모인 뒤 하나는 가슴 아래서 받치고 다른 하나는 위로 열린 채 펼쳐졌습니다. 턱이 손을 따라 오르고 부츠가 같은 바닥선을 지켰습니다. 확대, 18px, 실제 GIF 두 주기에서 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
       },
       {
-        "at": "2026-12-01T07:15:46.694573+00:00",
-        "title": "비서 후보 4 놀람 · 대기 → 완료",
-        "detail": "눈과 입을 크게 열고 어깨 쪽 손바닥과 다섯 손가락을 보입니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
+        "at": "2026-12-01T07:53:56.773780+00:00",
+        "title": "방어 · 대기 → 완료",
+        "detail": "두 부츠 위에서 먼저 앞손이 오르고 반대 팔이 가까운 깊이에서 가렸습니다. F3의 무릎 굽힘과 손이 다시 낮아지는 순서를 18px에서도 봤습니다. 실제 GIF 두 주기의 180/120/240/220ms와 묶은 머리·커프를 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
       },
       {
-        "at": "2026-12-01T07:15:46.694573+00:00",
-        "title": "비서 후보 4 당황 · 대기 → 완료",
-        "detail": "볼을 붉히고 시선을 비껴 관자놀이 가까이에 손을 댑니다. 놀람과 다른 손 방향입니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
+        "at": "2026-12-01T07:53:56.773780+00:00",
+        "title": "부상 · 대기 → 완료",
+        "detail": "한쪽 소매 위로 반대 손이 올라 상완을 받치고 턱과 상체가 눌렸다가 보호 자세로 정착합니다. 두 부츠와 귀·머리 실루엣이 유지됐으며 18px와 실제 GIF 두 주기를 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
       },
       {
-        "at": "2026-12-01T07:15:46.694573+00:00",
-        "title": "비서 후보 4 고민 · 대기 → 완료",
-        "detail": "올려다보는 눈과 턱을 지지하는 손, 반대 팔의 받침이 고민을 나타냅니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
+        "at": "2026-12-01T07:53:56.773780+00:00",
+        "title": "무기 정비 · 대기 → 완료",
+        "detail": "낮은 손바닥을 유지한 상태에서 다른 손이 닿고 수평으로 길게 쓸어 올린 뒤 돌아옵니다. 짧은 부츠, 넓은 몸, 수염·황토 깃·주머니가 원화에 맞고 18px의 접지가 동일합니다. 실제 GIF 두 주기를 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
       },
       {
-        "at": "2026-12-01T07:15:46.694573+00:00",
-        "title": "비서 후보 4 분노 · 대기 → 완료",
-        "detail": "정면의 굳은 눈과 주먹·어깨의 긴장이 좁아진 입과 함께 읽힙니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
+        "at": "2026-12-01T07:53:56.773780+00:00",
+        "title": "마법 시전 · 대기 → 완료",
+        "detail": "가슴에서 모은 두 손이 다른 높이로 열리고 시선이 윗손으로 올라갔다가 팔이 내려옵니다. 발의 접지와 짧고 넓은 체형이 18px에서 유지됐으며 실제 GIF 두 주기를 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
       },
       {
-        "at": "2026-12-01T07:15:46.694573+00:00",
-        "title": "비서 후보 4 웃음 · 대기 → 완료",
-        "detail": "눈을 감고 크게 웃으며 가슴 가까이에 얹은 손과 들린 턱이 가벼운 미소와 구분됩니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
+        "at": "2026-12-01T07:53:56.773780+00:00",
+        "title": "방어 · 대기 → 완료",
+        "detail": "팔을 내린 채 무릎을 굽히고 가슴 앞 두 손을 펴서 안정된 가드에 들어갑니다. 손 높이와 넓어진 발 간격, 수염과 주머니가 18px에서도 확인됐습니다. 실제 GIF 두 주기를 대조했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T07:53:56.773780+00:00",
+        "title": "피격 · 대기 → 완료",
+        "detail": "턱과 가슴이 짧게 뒤로 넘어간 뒤 F3에서 뒤 부츠 쪽 지지로 반동을 받으며 아래 몸이 다시 올라옵니다. 18px에서 빠른 반동과 짧은 체형, 황토 깃을 확인했고 실제 GIF 두 주기를 투명 원본과 대조했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T07:53:56.773780+00:00",
+        "title": "부상 · 대기 → 완료",
+        "detail": "옆구리를 받친 손을 유지한 채 반대 팔·몸통이 낮아졌다가 회복하는 동안 바닥의 접지 위치가 바뀌지 않습니다. 18px에서 보호 자세의 수염과 조끼 외곽을 봤으며 실제 GIF 두 주기를 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T07:53:56.773780+00:00",
+        "title": "마법 시전 · 대기 → 완료",
+        "detail": "가슴 앞 한 손이 받치는 동안 다른 손바닥이 열리고 F3에서 전방으로 뻗습니다. 귀 두 개, 아이보리색 소매와 붙어 있는 꼬리가 18px에서 읽혔으며 실제 GIF 두 주기와 접지를 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T07:53:56.773780+00:00",
+        "title": "방어 · 대기 → 완료",
+        "detail": "두 손이 얼굴·가슴을 가렸다가 서로 다른 높이에서 보호 자세를 잡습니다. 무릎과 골반의 하강, 두 부츠 위 하중, 귀·꼬리의 연결이 18px와 실제 GIF 두 주기에서 확인됐습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T07:53:56.773780+00:00",
+        "title": "피격 · 대기 → 완료",
+        "detail": "턱·가슴이 먼저 뒤로 기울고 손이 균형을 잡는 동안 귀가 늦게 따라옵니다. 뒤쪽으로 무게를 받은 뒤 돌아오는 흐름이 18px에서 읽혔고 실제 GIF 두 주기와 투명 PNG를 대조했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T07:53:56.773780+00:00",
+        "title": "부상 · 대기 → 완료",
+        "detail": "반대 손이 팔을 잡아 받친 채 시선과 무릎이 내려갑니다. 두 부츠 위에 머무는 조심스러운 굽힘이 반동 동작과 18px에서 구분됐습니다. 실제 GIF 두 주기에서 손과 몸통의 연결을 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T07:53:56.773780+00:00",
+        "title": "비서 후보 6 · 불만 · 대기 → 완료",
+        "detail": "옆을 보는 눈과 가슴 앞에 교차한 두 팔이 완전하게 이어집니다. 동일한 머리·턱수염·청록 옷·황토색 사선 깃을 확인했고, 밝고 어두운 단색의 실제 카드에서 손·소매의 윤곽과 하단까지 이어지는 옷감을 확인했습니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
+      },
+      {
+        "at": "2026-12-01T07:53:56.773780+00:00",
+        "title": "비서 후보 6 · 피곤함 · 대기 → 완료",
+        "detail": "무거운 눈꺼풀과 뺨을 받친 한 손, 허리 쪽 다른 손의 지지가 보입니다. 동일한 머리·턱수염·청록 옷·황토색 사선 깃을 확인했고, 밝고 어두운 단색의 실제 카드에서 손·소매의 윤곽과 하단까지 이어지는 옷감을 확인했습니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
+      },
+      {
+        "at": "2026-12-01T07:53:56.773780+00:00",
+        "title": "비서 후보 6 · 어이없음 · 대기 → 완료",
+        "detail": "엇갈린 눈썹과 두 손바닥이 함께 올라오는 몸짓이 확인됐습니다. 동일한 머리·턱수염·청록 옷·황토색 사선 깃을 확인했고, 밝고 어두운 단색의 실제 카드에서 손·소매의 윤곽과 하단까지 이어지는 옷감을 확인했습니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
+      },
+      {
+        "at": "2026-12-01T07:53:56.773780+00:00",
+        "title": "확장 · 약초용 돌절구와 막자 · 대기 → 완료",
+        "detail": "두꺼운 그릇 테두리와 사선 막자가 연결돼 있고 18px에서도 가운데 구멍과 도구의 방향이 남는 것을 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T07:53:56.773780+00:00",
+        "title": "확장 · 약초 작업용 리넨 천 묶음 · 대기 → 완료",
+        "detail": "겹쳐 접힌 린넨과 조인 끈이 뭉쳐 보이지 않습니다. 96px와 18px에서 폭이 넓고 평평해 종이 두루마리와 구분됐습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T07:53:56.773780+00:00",
+        "title": "확장 · 작업대 윤활유 주전자 · 대기 → 완료",
+        "detail": "둥근 통과 고리 손잡이, 연속된 대각선 주둥이가 96px로 이어집니다. 18px에서도 모서리와 연결을 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T07:53:56.773780+00:00",
+        "title": "확장 · 작업대 바깥 치수 캘리퍼 · 대기 → 완료",
+        "detail": "회전축과 끝이 둥근 두 갈래가 96px 및 18px에 남으며 두 갈래 사이의 빈 공간이 구분됐습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T07:53:56.773780+00:00",
+        "title": "확장 · 서고 목제 책받침 · 대기 → 완료",
+        "detail": "96px에서 빈 목재 받침의 V자 굴곡과 짧은 받침발을 확인했고, 18px에서 이미 등록된 밝은 장부와 색과 형태가 구분됐습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T07:53:56.773780+00:00",
+        "title": "확장 · 문서 밀랍 봉인 인장 · 대기 → 완료",
+        "detail": "96px와 18px에서 손잡이와 붙은 둥근 황동 면, 짧은 기울기가 확인됐습니다. 도장면에는 글자가 없습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
       }
     ],
     "schedulerRun": {
-      "at": "2026-12-01T07:47:38.279809+00:00",
+      "at": "2026-12-01T07:52:47.856813+00:00",
       "status": "produced",
-      "detail": "이번 실행 신규 4개·10프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 1099/2389개·2531/6511프레임. 기존 동작 네 큐를 확대·18px·GIF로 재검수했습니다. 기존 GitHub 수정 요청의 연결 버전은 동일합니다. 캐릭터 배경 작업은 후순위입니다. 현재 새 동작과 표정은 별도 검수 진행 중입니다. 신규 secretary-06-portrait-01 1프레임, adventurer-01-action-06 4프레임, adventurer-02-action-08 4프레임, exp-archive-document-roll-wrap 1프레임.",
-      "verifiedAssets": 1099,
-      "verifiedFrames": 2531
+      "detail": "이번 실행 신규 34개·88프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 1129/2395개·2609/6517프레임. 기존 검수 통과 동작 네 종을 다시 확인했습니다. 기존 캐릭터 배경을 보존하고, 비서-06 신규 투명 초상화는 176×192 카드에서 하단 옷감과 손의 연결을 확인했습니다. 약초 저울 첫 후보는 18px에서 오른쪽 끈이 끊겨 수정·재검수 중입니다. 실제 게임 연결 및 배치는 미검증입니다. 신규 secretary-06-portrait-01 1프레임, secretary-06-portrait-02 1프레임, secretary-06-portrait-03 1프레임, secretary-06-portrait-04 1프레임, secretary-06-portrait-05 1프레임, secretary-06-portrait-09 1프레임, adventurer-01-action-02 4프레임, adventurer-01-action-06 4프레임, adventurer-01-action-07 4프레임, adventurer-02-action-03 4프레임, adventurer-02-action-04 4프레임, adventurer-02-action-06 4프레임, adventurer-02-action-07 4프레임, adventurer-02-action-08 4프레임, adventurer-02-action-09 4프레임, adventurer-03-action-03 4프레임, adventurer-03-action-06 4프레임, adventurer-03-action-07 4프레임, adventurer-03-action-08 4프레임, adventurer-03-action-09 4프레임, adventurer-04-action-06 4프레임, adventurer-04-action-07 4프레임, adventurer-04-action-08 4프레임, adventurer-04-action-09 4프레임, secretary-06-portrait-dissatisfied 1프레임, secretary-06-portrait-tired 1프레임, secretary-06-portrait-bewildered 1프레임, exp-archive-document-roll-wrap 1프레임, exp-herbal-mortar-and-pestle 1프레임, exp-herbal-cloth-wrap 1프레임, exp-workshop-oil-can 1프레임, exp-workshop-caliper 1프레임, exp-archive-book-cradle 1프레임, exp-archive-wax-seal-stamp 1프레임.",
+      "verifiedAssets": 1129,
+      "verifiedFrames": 2609
     }
   },
-  "generatedAt": "2026-12-01T07:48:46.981229+00:00"
+  "generatedAt": "2026-12-01T07:53:56.773780+00:00"
 }

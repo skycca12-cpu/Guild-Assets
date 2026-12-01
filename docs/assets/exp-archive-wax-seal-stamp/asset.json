@@ -1,0 +1,24 @@
+{
+  "labels": {
+    "ko": "문서 밀랍 봉인 인장",
+    "en": "Plain wax seal stamp",
+    "ja": "無地の封蝋印"
+  },
+  "pngs": [
+    "exp-archive-wax-seal-stamp.png"
+  ],
+  "notes": "황동 인면과 호두나무 손잡이가 붙은 봉인용 도구. 인면에는 글자나 문양을 넣지 않았다.",
+  "previewScale": 1,
+  "placementPreview": {
+    "anchor": {
+      "x": 48,
+      "y": 82
+    },
+    "state": "uncarved-seal-stamp",
+    "visualReferences": [
+      "guild-1-16",
+      "exp-open-ledger"
+    ],
+    "integration": "그림의 미리보기 위치. 실제 장착 위치, 제작 재료, 수량과 상호작용 연동은 미검증입니다."
+  }
+}

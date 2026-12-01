@@ -1,0 +1,57 @@
+{
+  "ruleset": "motion-v1",
+  "reference": "production/assets/adventurer-02-static-left/adventurer-02-static-left.png",
+  "mechanics": "Knees soften and hips lower slightly. Shoulders unfold both arms with opposing palm heights, and gaze follows the higher hand.",
+  "criterion": "Hands spread at distinctly different heights and return in a stylized fantasy gesture without particles, symbols or props. Elbows remain physically connected.",
+  "redraw": "All four are separate complete existing-character drawings with real folds and changed joints, overlap and highlights. Normalization scales the full cel isotropically and assigns an anchored floor.",
+  "phases": [
+    {
+      "phase": "preparation",
+      "frames": [
+        1
+      ],
+      "notes": "Hands collect low before opening"
+    },
+    {
+      "phase": "action",
+      "frames": [
+        2,
+        3
+      ],
+      "notes": "Forward palm turns and knee load softens / Palm arc peaks in theatrical open pose"
+    },
+    {
+      "phase": "completion",
+      "frames": [
+        4
+      ],
+      "notes": "Arms lower and balance returns"
+    }
+  ],
+  "checks": {
+    "anatomy": {
+      "passed": true,
+      "notes": "두 손이 모인 뒤 하나는 가슴 아래서 받치고 다른 하나는 위로 열린 채 펼쳐졌습니다. 턱이 손을 따라 오르고 부츠가 같은 바닥선을 지켰습니다. 확대, 18px, 실제 GIF 두 주기에서 확인했습니다."
+    },
+    "identity": {
+      "passed": true,
+      "notes": "두 손이 모인 뒤 하나는 가슴 아래서 받치고 다른 하나는 위로 열린 채 펼쳐졌습니다. 턱이 손을 따라 오르고 부츠가 같은 바닥선을 지켰습니다. 확대, 18px, 실제 GIF 두 주기에서 확인했습니다."
+    },
+    "propFree": {
+      "passed": true,
+      "notes": "추가 배경 및 배치 요소 없이 원본 프레임에서 동작을 확인했습니다. 두 손이 모인 뒤 하나는 가슴 아래서 받치고 다른 하나는 위로 열린 채 펼쳐졌습니다. 턱이 손을 따라 오르고 부츠가 같은 바닥선을 지켰습니다. 확대, 18px, 실제 GIF 두 주기에서 확인했습니다."
+    },
+    "zoomed": {
+      "passed": true,
+      "notes": "실제 프레임 확대에서 자세, 팔·다리 겹침, 머리·의상 외곽을 확인했습니다. 두 손이 모인 뒤 하나는 가슴 아래서 받치고 다른 하나는 위로 열린 채 펼쳐졌습니다. 턱이 손을 따라 오르고 부츠가 같은 바닥선을 지켰습니다. 확대, 18px, 실제 GIF 두 주기에서 확인했습니다."
+    },
+    "native": {
+      "passed": true,
+      "notes": "원본과 18px에서 동작 읽힘을 확인했습니다. 두 손이 모인 뒤 하나는 가슴 아래서 받치고 다른 하나는 위로 열린 채 펼쳐졌습니다. 턱이 손을 따라 오르고 부츠가 같은 바닥선을 지켰습니다. 확대, 18px, 실제 GIF 두 주기에서 확인했습니다."
+    },
+    "gif": {
+      "passed": true,
+      "notes": "실제 GIF 두 주기를 디코딩·재생하면서 고유 포즈 순서와 재생 시간·연결을 자체 및 독립 검수했습니다."
+    }
+  }
+}

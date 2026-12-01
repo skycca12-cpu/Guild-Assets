@@ -1,0 +1,24 @@
+{
+  "labels": {
+    "ko": "약초용 돌절구와 막자",
+    "en": "Herbal mortar and pestle",
+    "ja": "薬草用の乳鉢と乳棒"
+  },
+  "pngs": [
+    "exp-herbal-mortar-and-pestle.png"
+  ],
+  "notes": "기존 치료대에서 분리해 배치할 수 있는 돌절구와 막자. 두꺼운 돌 테두리와 각도 있는 막자 실루엣을 함께 그렸다.",
+  "previewScale": 1,
+  "placementPreview": {
+    "anchor": {
+      "x": 48,
+      "y": 84
+    },
+    "state": "mortar-resting-pestle",
+    "visualReferences": [
+      "guild-1-28",
+      "exp-farm-herb-drying-rack"
+    ],
+    "integration": "그림의 미리보기 위치. 실제 장착 위치, 제작 재료, 수량과 상호작용 연동은 미검증입니다."
+  }
+}

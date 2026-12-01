@@ -1,0 +1,25 @@
+{
+  "pngs": [
+    "adventurer-03_hit-react_01.png",
+    "adventurer-03_hit-react_02.png",
+    "adventurer-03_hit-react_03.png",
+    "adventurer-03_hit-react_04.png"
+  ],
+  "durationsMs": [
+    210,
+    100,
+    160,
+    260
+  ],
+  "footAnchor": {
+    "x": 48,
+    "y": 92
+  },
+  "sheet": "adventurer-03_hit-react_sheet.png",
+  "gif": "adventurer-03_hit-react_loop.gif",
+  "gifLayout": "elena-review",
+  "preview": "adventurer-03_hit-react_preview.png",
+  "sourceMetadata": "adventurer-03_hit-react_animation.json",
+  "loop": false,
+  "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
+}

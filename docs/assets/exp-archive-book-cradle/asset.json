@@ -1,0 +1,24 @@
+{
+  "labels": {
+    "ko": "서고 목제 책받침",
+    "en": "Archive book cradle",
+    "ja": "文書庫の木製書見台"
+  },
+  "pngs": [
+    "exp-archive-book-cradle.png"
+  ],
+  "notes": "두 널빤지에 책 등을 올려 받치는 빈 나무 책받침. 펼친 장부와 책상은 기존 에셋을 별도로 사용한다.",
+  "previewScale": 1,
+  "placementPreview": {
+    "anchor": {
+      "x": 48,
+      "y": 79
+    },
+    "state": "empty-book-cradle",
+    "visualReferences": [
+      "exp-open-ledger",
+      "guild-1-16"
+    ],
+    "integration": "그림의 미리보기 위치. 실제 장착 위치, 제작 재료, 수량과 상호작용 연동은 미검증입니다."
+  }
+}

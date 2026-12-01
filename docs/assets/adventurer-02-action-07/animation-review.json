@@ -1,0 +1,57 @@
+{
+  "ruleset": "motion-v1",
+  "reference": "production/assets/adventurer-02-static-left/adventurer-02-static-left.png",
+  "mechanics": "Hips drop over wide grounded feet. Both hands and forearms briefly shield the upper body, with balance on bent knees and no contact.",
+  "criterion": "Blocking shape stays in front of the face and chest with distinct lowered center and returns, readable without opponent, tool or impact.",
+  "redraw": "All four are separate complete existing-character drawings with real folds and changed joints, overlap and highlights. Normalization scales the full cel isotropically and assigns an anchored floor.",
+  "phases": [
+    {
+      "phase": "preparation",
+      "frames": [
+        1
+      ],
+      "notes": "Prepare with knees soft and arms low"
+    },
+    {
+      "phase": "action",
+      "frames": [
+        2,
+        3
+      ],
+      "notes": "Lift elbows to shield near face and chest / Brace in a low shape over both feet"
+    },
+    {
+      "phase": "completion",
+      "frames": [
+        4
+      ],
+      "notes": "Settle with forearms lowered"
+    }
+  ],
+  "checks": {
+    "anatomy": {
+      "passed": true,
+      "notes": "두 부츠 위에서 먼저 앞손이 오르고 반대 팔이 가까운 깊이에서 가렸습니다. F3의 무릎 굽힘과 손이 다시 낮아지는 순서를 18px에서도 봤습니다. 실제 GIF 두 주기의 180/120/240/220ms와 묶은 머리·커프를 확인했습니다."
+    },
+    "identity": {
+      "passed": true,
+      "notes": "두 부츠 위에서 먼저 앞손이 오르고 반대 팔이 가까운 깊이에서 가렸습니다. F3의 무릎 굽힘과 손이 다시 낮아지는 순서를 18px에서도 봤습니다. 실제 GIF 두 주기의 180/120/240/220ms와 묶은 머리·커프를 확인했습니다."
+    },
+    "propFree": {
+      "passed": true,
+      "notes": "추가 배경 및 배치 요소 없이 원본 프레임에서 동작을 확인했습니다. 두 부츠 위에서 먼저 앞손이 오르고 반대 팔이 가까운 깊이에서 가렸습니다. F3의 무릎 굽힘과 손이 다시 낮아지는 순서를 18px에서도 봤습니다. 실제 GIF 두 주기의 180/120/240/220ms와 묶은 머리·커프를 확인했습니다."
+    },
+    "zoomed": {
+      "passed": true,
+      "notes": "실제 프레임 확대에서 자세, 팔·다리 겹침, 머리·의상 외곽을 확인했습니다. 두 부츠 위에서 먼저 앞손이 오르고 반대 팔이 가까운 깊이에서 가렸습니다. F3의 무릎 굽힘과 손이 다시 낮아지는 순서를 18px에서도 봤습니다. 실제 GIF 두 주기의 180/120/240/220ms와 묶은 머리·커프를 확인했습니다."
+    },
+    "native": {
+      "passed": true,
+      "notes": "원본과 18px에서 동작 읽힘을 확인했습니다. 두 부츠 위에서 먼저 앞손이 오르고 반대 팔이 가까운 깊이에서 가렸습니다. F3의 무릎 굽힘과 손이 다시 낮아지는 순서를 18px에서도 봤습니다. 실제 GIF 두 주기의 180/120/240/220ms와 묶은 머리·커프를 확인했습니다."
+    },
+    "gif": {
+      "passed": true,
+      "notes": "실제 GIF 두 주기를 디코딩·재생하면서 고유 포즈 순서와 재생 시간·연결을 자체 및 독립 검수했습니다."
+    }
+  }
+}

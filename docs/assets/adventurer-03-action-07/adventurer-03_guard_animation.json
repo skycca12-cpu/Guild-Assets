@@ -1,0 +1,76 @@
+{
+  "characterId": "adventurer-03",
+  "action": "guard",
+  "direction": "left",
+  "frameSize": {
+    "width": 96,
+    "height": 96
+  },
+  "frameCount": 4,
+  "frameOrder": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "frameDurationsMs": [
+    230,
+    170,
+    250,
+    360
+  ],
+  "cycleDurationMs": 1010,
+  "poses": [
+    "neutral",
+    "brace-knees",
+    "raise-open-palms",
+    "settle-guard"
+  ],
+  "footAnchor": {
+    "x": 48,
+    "y": 92
+  },
+  "propAnchors": {},
+  "drawSize": 18,
+  "tileSize": 16,
+  "sampler": "nearest",
+  "loop": false,
+  "sheet": "adventurer-03_guard_sheet.png",
+  "frames": [
+    {
+      "x": 0,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "adventurer-03_guard_01.png"
+    },
+    {
+      "x": 96,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "adventurer-03_guard_02.png"
+    },
+    {
+      "x": 192,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "adventurer-03_guard_03.png"
+    },
+    {
+      "x": 288,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "adventurer-03_guard_04.png"
+    }
+  ],
+  "supportSequence": [
+    "floor",
+    "floor",
+    "floor",
+    "floor"
+  ],
+  "gameIntegration": "실제 게임 내 동작 트리거와 전환은 미검증입니다."
+}

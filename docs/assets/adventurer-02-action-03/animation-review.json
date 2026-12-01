@@ -1,0 +1,57 @@
+{
+  "ruleset": "motion-v1",
+  "reference": "production/assets/adventurer-02-static-left/adventurer-02-static-left.png",
+  "mechanics": "Footing and far forearm stay anchored. Near palm makes a longer horizontal work stroke and gaze tracks its route.",
+  "criterion": "One support arm and one wiping arm differentiate the motion from cuff inspection and a conversational gesture.",
+  "redraw": "All four are separate complete existing-character drawings with real folds and changed joints, overlap and highlights. Normalization scales the full cel isotropically and assigns an anchored floor.",
+  "phases": [
+    {
+      "phase": "preparation",
+      "frames": [
+        1
+      ],
+      "notes": "Dip head and prepare open support palm"
+    },
+    {
+      "phase": "action",
+      "frames": [
+        2,
+        3
+      ],
+      "notes": "Free hand reaches down near support / Wipe forward across waist working space"
+    },
+    {
+      "phase": "completion",
+      "frames": [
+        4
+      ],
+      "notes": "Return wrist to starting area"
+    }
+  ],
+  "checks": {
+    "anatomy": {
+      "passed": true,
+      "notes": "낮은 받침 손이 남고 다른 손목은 닿았다가 수평으로 닦고 돌아옵니다. 내려가는 시선과 좌향 머리, 두 부츠의 경계가 확대본과 18px에서 확인됐습니다. PNG 시트와 실제 GIF 두 주기를 대조했습니다."
+    },
+    "identity": {
+      "passed": true,
+      "notes": "낮은 받침 손이 남고 다른 손목은 닿았다가 수평으로 닦고 돌아옵니다. 내려가는 시선과 좌향 머리, 두 부츠의 경계가 확대본과 18px에서 확인됐습니다. PNG 시트와 실제 GIF 두 주기를 대조했습니다."
+    },
+    "propFree": {
+      "passed": true,
+      "notes": "추가 배경 및 배치 요소 없이 원본 프레임에서 동작을 확인했습니다. 낮은 받침 손이 남고 다른 손목은 닿았다가 수평으로 닦고 돌아옵니다. 내려가는 시선과 좌향 머리, 두 부츠의 경계가 확대본과 18px에서 확인됐습니다. PNG 시트와 실제 GIF 두 주기를 대조했습니다."
+    },
+    "zoomed": {
+      "passed": true,
+      "notes": "실제 프레임 확대에서 자세, 팔·다리 겹침, 머리·의상 외곽을 확인했습니다. 낮은 받침 손이 남고 다른 손목은 닿았다가 수평으로 닦고 돌아옵니다. 내려가는 시선과 좌향 머리, 두 부츠의 경계가 확대본과 18px에서 확인됐습니다. PNG 시트와 실제 GIF 두 주기를 대조했습니다."
+    },
+    "native": {
+      "passed": true,
+      "notes": "원본과 18px에서 동작 읽힘을 확인했습니다. 낮은 받침 손이 남고 다른 손목은 닿았다가 수평으로 닦고 돌아옵니다. 내려가는 시선과 좌향 머리, 두 부츠의 경계가 확대본과 18px에서 확인됐습니다. PNG 시트와 실제 GIF 두 주기를 대조했습니다."
+    },
+    "gif": {
+      "passed": true,
+      "notes": "실제 GIF 두 주기를 디코딩·재생하면서 고유 포즈 순서와 재생 시간·연결을 자체 및 독립 검수했습니다."
+    }
+  }
+}

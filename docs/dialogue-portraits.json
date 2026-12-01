@@ -1189,19 +1189,27 @@
         },
         "gentle-smile": {
           "assetId": "secretary-06-portrait-02",
-          "available": false
+          "available": true,
+          "image": "assets/secretary-06-portrait-02/secretary-06-portrait-02.png",
+          "crop": "waist-to-bottom-edge"
         },
         "surprise": {
           "assetId": "secretary-06-portrait-03",
-          "available": false
+          "available": true,
+          "image": "assets/secretary-06-portrait-03/secretary-06-portrait-03.png",
+          "crop": "waist-to-bottom-edge"
         },
         "flustered": {
           "assetId": "secretary-06-portrait-04",
-          "available": false
+          "available": true,
+          "image": "assets/secretary-06-portrait-04/secretary-06-portrait-04.png",
+          "crop": "waist-to-bottom-edge"
         },
         "thoughtful": {
           "assetId": "secretary-06-portrait-05",
-          "available": false
+          "available": true,
+          "image": "assets/secretary-06-portrait-05/secretary-06-portrait-05.png",
+          "crop": "waist-to-bottom-edge"
         },
         "angry": {
           "assetId": "secretary-06-portrait-06",
@@ -1217,11 +1225,15 @@
         },
         "wink": {
           "assetId": "secretary-06-portrait-09",
-          "available": false
+          "available": true,
+          "image": "assets/secretary-06-portrait-09/secretary-06-portrait-09.png",
+          "crop": "waist-to-bottom-edge"
         },
         "dissatisfied": {
           "assetId": "secretary-06-portrait-dissatisfied",
-          "available": false
+          "available": true,
+          "image": "assets/secretary-06-portrait-dissatisfied/secretary-06-portrait-dissatisfied.png",
+          "crop": "waist-to-bottom-edge"
         },
         "shy": {
           "assetId": "secretary-06-portrait-shy",
@@ -1233,11 +1245,15 @@
         },
         "tired": {
           "assetId": "secretary-06-portrait-tired",
-          "available": false
+          "available": true,
+          "image": "assets/secretary-06-portrait-tired/secretary-06-portrait-tired.png",
+          "crop": "waist-to-bottom-edge"
         },
         "bewildered": {
           "assetId": "secretary-06-portrait-bewildered",
-          "available": false
+          "available": true,
+          "image": "assets/secretary-06-portrait-bewildered/secretary-06-portrait-bewildered.png",
+          "crop": "waist-to-bottom-edge"
         },
         "confident": {
           "assetId": "secretary-06-portrait-confident",

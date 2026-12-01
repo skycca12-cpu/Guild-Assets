@@ -5356,7 +5356,9 @@
       96
     ],
     "species": "human",
-    "role": "road-guard"
+    "role": "road-guard",
+    "action": "archive-read",
+    "direction": "left"
   },
   {
     "id": "adventurer-01-action-03",
@@ -5433,7 +5435,9 @@
       96
     ],
     "species": "human",
-    "role": "road-guard"
+    "role": "road-guard",
+    "action": "guard",
+    "direction": "left"
   },
   {
     "id": "adventurer-01-action-08",
@@ -5975,7 +5979,9 @@
       96
     ],
     "species": "elf",
-    "role": "route-scout"
+    "role": "route-scout",
+    "action": "gear-wipe",
+    "direction": "left"
   },
   {
     "id": "adventurer-02-action-04",
@@ -5990,7 +5996,9 @@
       96
     ],
     "species": "elf",
-    "role": "route-scout"
+    "role": "route-scout",
+    "action": "armor-check",
+    "direction": "left"
   },
   {
     "id": "adventurer-02-action-05",
@@ -6020,7 +6028,9 @@
       96
     ],
     "species": "elf",
-    "role": "route-scout"
+    "role": "route-scout",
+    "action": "cast",
+    "direction": "left"
   },
   {
     "id": "adventurer-02-action-07",
@@ -6035,7 +6045,9 @@
       96
     ],
     "species": "elf",
-    "role": "route-scout"
+    "role": "route-scout",
+    "action": "guard",
+    "direction": "left"
   },
   {
     "id": "adventurer-02-action-08",
@@ -6067,7 +6079,9 @@
       96
     ],
     "species": "elf",
-    "role": "route-scout"
+    "role": "route-scout",
+    "action": "injured",
+    "direction": "left"
   },
   {
     "id": "adventurer-02-action-10",
@@ -6579,7 +6593,9 @@
       96
     ],
     "species": "dwarf",
-    "role": "craft-courier"
+    "role": "craft-courier",
+    "action": "gear-wipe",
+    "direction": "left"
   },
   {
     "id": "adventurer-03-action-04",
@@ -6626,7 +6642,9 @@
       96
     ],
     "species": "dwarf",
-    "role": "craft-courier"
+    "role": "craft-courier",
+    "action": "cast",
+    "direction": "left"
   },
   {
     "id": "adventurer-03-action-07",
@@ -6641,7 +6659,9 @@
       96
     ],
     "species": "dwarf",
-    "role": "craft-courier"
+    "role": "craft-courier",
+    "action": "guard",
+    "direction": "left"
   },
   {
     "id": "adventurer-03-action-08",
@@ -6656,7 +6676,9 @@
       96
     ],
     "species": "dwarf",
-    "role": "craft-courier"
+    "role": "craft-courier",
+    "action": "hit-react",
+    "direction": "left"
   },
   {
     "id": "adventurer-03-action-09",
@@ -6671,7 +6693,9 @@
       96
     ],
     "species": "dwarf",
-    "role": "craft-courier"
+    "role": "craft-courier",
+    "action": "injured",
+    "direction": "left"
   },
   {
     "id": "adventurer-03-action-10",
@@ -7232,7 +7256,9 @@
       96
     ],
     "species": "rabbit-person",
-    "role": "herbalist"
+    "role": "herbalist",
+    "action": "cast",
+    "direction": "left"
   },
   {
     "id": "adventurer-04-action-07",
@@ -7247,7 +7273,9 @@
       96
     ],
     "species": "rabbit-person",
-    "role": "herbalist"
+    "role": "herbalist",
+    "action": "guard",
+    "direction": "left"
   },
   {
     "id": "adventurer-04-action-08",
@@ -7262,7 +7290,9 @@
       96
     ],
     "species": "rabbit-person",
-    "role": "herbalist"
+    "role": "herbalist",
+    "action": "hit-react",
+    "direction": "left"
   },
   {
     "id": "adventurer-04-action-09",
@@ -7277,7 +7307,9 @@
       96
     ],
     "species": "rabbit-person",
-    "role": "herbalist"
+    "role": "herbalist",
+    "action": "injured",
+    "direction": "left"
   },
   {
     "id": "adventurer-04-action-10",
@@ -33968,6 +34000,90 @@
       96
     ],
     "designAssumption": "길이가 다른 양피지 두루마리를 적갈색 끈으로 묶은 기록 보관용 소품. 종이에는 글자가 없다.",
+    "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증"
+  },
+  {
+    "frames": 1,
+    "kind": "sprite",
+    "interaction": false,
+    "id": "exp-herbal-mortar-and-pestle",
+    "category": "생산 도구",
+    "title": "확장 · 약초용 돌절구와 막자",
+    "size": [
+      96,
+      96
+    ],
+    "designAssumption": "기존 치료대에서 분리해 배치할 수 있는 돌절구와 막자. 두꺼운 돌 테두리와 각도 있는 막자 실루엣을 함께 그렸다.",
+    "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증"
+  },
+  {
+    "frames": 1,
+    "kind": "sprite",
+    "interaction": false,
+    "id": "exp-herbal-cloth-wrap",
+    "category": "생산 도구",
+    "title": "확장 · 약초 작업용 리넨 천 묶음",
+    "size": [
+      96,
+      96
+    ],
+    "designAssumption": "약초 작업대에서 쓰는 접은 아마 천 묶음. 부드러운 접힌 끝과 얇은 삼베 끈을 표현했다.",
+    "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증"
+  },
+  {
+    "frames": 1,
+    "kind": "sprite",
+    "interaction": false,
+    "id": "exp-workshop-oil-can",
+    "category": "생산 도구",
+    "title": "확장 · 작업대 윤활유 주전자",
+    "size": [
+      96,
+      96
+    ],
+    "designAssumption": "목공 도구 옆에 놓는 소형 황동 윤활유통. 좁고 굽은 주둥이와 둥근 몸통, 붙은 고리 손잡이를 표현했다.",
+    "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증"
+  },
+  {
+    "frames": 1,
+    "kind": "sprite",
+    "interaction": false,
+    "id": "exp-workshop-caliper",
+    "category": "생산 도구",
+    "title": "확장 · 작업대 바깥 치수 캘리퍼",
+    "size": [
+      96,
+      96
+    ],
+    "designAssumption": "가공물을 비교하는 구식 치수 측정 도구. 위쪽 축에 붙은 두 갈래 굽은 쇠다리의 둥근 끝을 그렸다.",
+    "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증"
+  },
+  {
+    "frames": 1,
+    "kind": "sprite",
+    "interaction": false,
+    "id": "exp-archive-book-cradle",
+    "category": "생산 도구",
+    "title": "확장 · 서고 목제 책받침",
+    "size": [
+      96,
+      96
+    ],
+    "designAssumption": "두 널빤지에 책 등을 올려 받치는 빈 나무 책받침. 펼친 장부와 책상은 기존 에셋을 별도로 사용한다.",
+    "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증"
+  },
+  {
+    "frames": 1,
+    "kind": "sprite",
+    "interaction": false,
+    "id": "exp-archive-wax-seal-stamp",
+    "category": "생산 도구",
+    "title": "확장 · 문서 밀랍 봉인 인장",
+    "size": [
+      96,
+      96
+    ],
+    "designAssumption": "황동 인면과 호두나무 손잡이가 붙은 봉인용 도구. 인면에는 글자나 문양을 넣지 않았다.",
     "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증"
   }
 ]

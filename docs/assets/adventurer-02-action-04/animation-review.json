@@ -1,0 +1,57 @@
+{
+  "ruleset": "motion-v1",
+  "reference": "production/assets/adventurer-02-static-left/adventurer-02-static-left.png",
+  "mechanics": "One elbow raises the exposed cuff. The opposite wrist turns to touch and press the sleeve; both heels stay settled.",
+  "criterion": "Clear localized contact between sleeve and far hand, followed by release and recovery, distinct from holding an invisible object.",
+  "redraw": "All four are separate complete existing-character drawings with real folds and changed joints, overlap and highlights. Normalization scales the full cel isotropically and assigns an anchored floor.",
+  "phases": [
+    {
+      "phase": "preparation",
+      "frames": [
+        1
+      ],
+      "notes": "Study existing cuff"
+    },
+    {
+      "phase": "action",
+      "frames": [
+        2,
+        3
+      ],
+      "notes": "Raise near forearm towards contacting far hand / Press cuff then rotate wrist inward"
+    },
+    {
+      "phase": "completion",
+      "frames": [
+        4
+      ],
+      "notes": "Release cuff and lower both forearms"
+    }
+  ],
+  "checks": {
+    "anatomy": {
+      "passed": true,
+      "notes": "아래를 보는 시선과 들어 올린 커프를 반대쪽 손이 눌러 돌리고, 천을 놓으면서 두 손이 나뉩니다. 발의 하중과 구릿빛 묶은 머리, 올리브색 의상이 유지됐습니다. 18px와 실제 GIF 두 주기에서 닦기와 다른 손목 점검이 구분됐습니다."
+    },
+    "identity": {
+      "passed": true,
+      "notes": "아래를 보는 시선과 들어 올린 커프를 반대쪽 손이 눌러 돌리고, 천을 놓으면서 두 손이 나뉩니다. 발의 하중과 구릿빛 묶은 머리, 올리브색 의상이 유지됐습니다. 18px와 실제 GIF 두 주기에서 닦기와 다른 손목 점검이 구분됐습니다."
+    },
+    "propFree": {
+      "passed": true,
+      "notes": "추가 배경 및 배치 요소 없이 원본 프레임에서 동작을 확인했습니다. 아래를 보는 시선과 들어 올린 커프를 반대쪽 손이 눌러 돌리고, 천을 놓으면서 두 손이 나뉩니다. 발의 하중과 구릿빛 묶은 머리, 올리브색 의상이 유지됐습니다. 18px와 실제 GIF 두 주기에서 닦기와 다른 손목 점검이 구분됐습니다."
+    },
+    "zoomed": {
+      "passed": true,
+      "notes": "실제 프레임 확대에서 자세, 팔·다리 겹침, 머리·의상 외곽을 확인했습니다. 아래를 보는 시선과 들어 올린 커프를 반대쪽 손이 눌러 돌리고, 천을 놓으면서 두 손이 나뉩니다. 발의 하중과 구릿빛 묶은 머리, 올리브색 의상이 유지됐습니다. 18px와 실제 GIF 두 주기에서 닦기와 다른 손목 점검이 구분됐습니다."
+    },
+    "native": {
+      "passed": true,
+      "notes": "원본과 18px에서 동작 읽힘을 확인했습니다. 아래를 보는 시선과 들어 올린 커프를 반대쪽 손이 눌러 돌리고, 천을 놓으면서 두 손이 나뉩니다. 발의 하중과 구릿빛 묶은 머리, 올리브색 의상이 유지됐습니다. 18px와 실제 GIF 두 주기에서 닦기와 다른 손목 점검이 구분됐습니다."
+    },
+    "gif": {
+      "passed": true,
+      "notes": "실제 GIF 두 주기를 디코딩·재생하면서 고유 포즈 순서와 재생 시간·연결을 자체 및 독립 검수했습니다."
+    }
+  }
+}

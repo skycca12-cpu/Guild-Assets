@@ -1,0 +1,24 @@
+{
+  "labels": {
+    "ko": "작업대 바깥 치수 캘리퍼",
+    "en": "Outside caliper",
+    "ja": "外側寸法測定用の外パス"
+  },
+  "pngs": [
+    "exp-workshop-caliper.png"
+  ],
+  "notes": "가공물을 비교하는 구식 치수 측정 도구. 위쪽 축에 붙은 두 갈래 굽은 쇠다리의 둥근 끝을 그렸다.",
+  "previewScale": 1,
+  "placementPreview": {
+    "anchor": {
+      "x": 48,
+      "y": 84
+    },
+    "state": "outside-caliper",
+    "visualReferences": [
+      "exp-workshop-screw-clamp",
+      "exp-lich-copper-inlay-spool"
+    ],
+    "integration": "그림의 미리보기 위치. 실제 장착 위치, 제작 재료, 수량과 상호작용 연동은 미검증입니다."
+  }
+}

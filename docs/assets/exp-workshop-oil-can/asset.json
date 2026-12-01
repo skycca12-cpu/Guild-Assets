@@ -1,0 +1,24 @@
+{
+  "labels": {
+    "ko": "작업대 윤활유 주전자",
+    "en": "Workshop oil can",
+    "ja": "工房の小型油差し"
+  },
+  "pngs": [
+    "exp-workshop-oil-can.png"
+  ],
+  "notes": "목공 도구 옆에 놓는 소형 황동 윤활유통. 좁고 굽은 주둥이와 둥근 몸통, 붙은 고리 손잡이를 표현했다.",
+  "previewScale": 1,
+  "placementPreview": {
+    "anchor": {
+      "x": 48,
+      "y": 83
+    },
+    "state": "small-oil-can",
+    "visualReferences": [
+      "exp-workshop-screw-clamp",
+      "exp-enchantment-bench"
+    ],
+    "integration": "그림의 미리보기 위치. 실제 장착 위치, 제작 재료, 수량과 상호작용 연동은 미검증입니다."
+  }
+}
