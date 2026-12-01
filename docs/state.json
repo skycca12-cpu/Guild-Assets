@@ -21331,16 +21331,43 @@
       ],
       "species": "human",
       "role": "trail-guide",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "adventurer-05_walk_up_01.png",
+          "adventurer-05_walk_up_02.png",
+          "adventurer-05_walk_up_03.png",
+          "adventurer-05_walk_up_04.png",
+          "adventurer-05_walk_up_05.png",
+          "adventurer-05_walk_up_06.png"
+        ],
+        "metadata": "adventurer-05_walk_up_animation.json",
+        "sheet": "adventurer-05_walk_up_sheet.png",
+        "gif": "adventurer-05_walk_up_loop.gif",
+        "preview": "adventurer-05_walk_up_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796113508408544801,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "74d0e6a4202f5255e04d7f43932aa05be168a7a3f4449bb383a5f5a148d55a42",
+        "visualNotes": "첫 세 프레임과 뒤 세 프레임에서 96px의 같은 바닥선 위로 지지발이 왼쪽에서 오른쪽으로 교대합니다. 뒤에서 보이는 회청색 망토와 구리 머리핀, 서로 교차하는 팔과 부츠가 18px에서 확인됐습니다. 실제 GIF 두 주기의 프레임 순서와 140/110/130/140/110/130ms를 대조했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T08:25:08.408311+00:00"
+      },
+      "verifiedFrames": 6,
+      "timing": [
+        140,
+        110,
+        130,
+        140,
+        110,
+        130
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "adventurer-05-static-right",
@@ -76157,6 +76184,270 @@
       },
       "verifiedFrames": 1,
       "notes": "약초 준비 장소의 소형 양팔저울. 두 황동 접시와 나무 받침, 연결된 매다는 줄을 구분해서 그렸다."
+    },
+    {
+      "frames": 1,
+      "kind": "sprite",
+      "interaction": false,
+      "id": "exp-kitchen-wooden-balloon-whisk",
+      "category": "조리·배식 도구",
+      "title": "확장 · 철제 조리 거품기",
+      "size": [
+        96,
+        96
+      ],
+      "designAssumption": "세 겹 철사 곡선과 나무 자루를 연결하는 손 거품기.",
+      "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "exp-kitchen-wooden-balloon-whisk.png"
+        ],
+        "metadata": "asset.json"
+      },
+      "errors": [],
+      "updated": 1796113507527921328,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "3e5b73671b967a75c2a944b4b4dfb24fc7b417275eb22b509dce8c5e4b5428d7",
+        "visualNotes": "첫 초안의 회색 머리가 18px에서 체처럼 보였습니다. 투명한 간격을 둔 세 철사 선과 연결 고리를 다시 그렸고, 96px와 18px에서 철사와 나무 손잡이의 연결을 재검수했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T08:25:07.527602+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "세 겹 철사 곡선과 나무 자루를 연결하는 손 거품기."
+    },
+    {
+      "frames": 1,
+      "kind": "sprite",
+      "interaction": false,
+      "id": "exp-kitchen-carved-stirring-spoon",
+      "category": "조리·배식 도구",
+      "title": "확장 · 깎은 나무 저음용 숟가락",
+      "size": [
+        96,
+        96
+      ],
+      "designAssumption": "커다란 오목 볼과 갸름한 자루로 조리용 나무 숟가락을 표현.",
+      "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "exp-kitchen-carved-stirring-spoon.png"
+        ],
+        "metadata": "asset.json"
+      },
+      "errors": [],
+      "updated": 1796113507639759300,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "7b9bb2caa039aa5f02e15b28e4db4f4c828c836d5497263513c6bdd50b073bef",
+        "visualNotes": "96px와 18px에서 오목한 볼과 한 줄 나무 자루가 이어지고, 둥근 밀대와 실루엣이 구분됐습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T08:25:07.639541+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "커다란 오목 볼과 갸름한 자루로 조리용 나무 숟가락을 표현."
+    },
+    {
+      "frames": 1,
+      "kind": "sprite",
+      "interaction": false,
+      "id": "exp-kitchen-handheld-flour-sieve",
+      "category": "조리·배식 도구",
+      "title": "확장 · 손잡이 달린 밀가루 체",
+      "size": [
+        96,
+        96
+      ],
+      "designAssumption": "납작한 원형 테와 촘촘한 격자, 짧은 목재 손잡이.",
+      "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "exp-kitchen-handheld-flour-sieve.png"
+        ],
+        "metadata": "asset.json"
+      },
+      "errors": [],
+      "updated": 1796113507740737531,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "b1136101ae9af2cff112ac44af40be60b5bcf4993e78696c796cc499726c75c8",
+        "visualNotes": "96px와 18px에서 둥근 테와 가운데 격자, 짧은 손잡이가 구분되고, 별도 토기 그릇의 높은 외곽과 구분됐습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T08:25:07.740532+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "납작한 원형 테와 촘촘한 격자, 짧은 목재 손잡이."
+    },
+    {
+      "frames": 1,
+      "kind": "sprite",
+      "interaction": false,
+      "id": "exp-kitchen-wooden-hotpot-trivet",
+      "category": "조리·배식 도구",
+      "title": "확장 · 목제 냄비 받침",
+      "size": [
+        96,
+        96
+      ],
+      "designAssumption": "어긋난 세 줄 나무 살과 골조로 뜨거운 그릇용 받침을 표현.",
+      "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "exp-kitchen-wooden-hotpot-trivet.png"
+        ],
+        "metadata": "asset.json"
+      },
+      "errors": [],
+      "updated": 1796113507837134109,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "5dd6467736e492fcc9f4e69bec14d4d93480eea47037a58a8f632aafbb5de0e2",
+        "visualNotes": "사선으로 나뉜 나무 살 세 개와 그 아래 받침의 결과 색을 96px와 18px에서 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T08:25:07.836953+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "어긋난 세 줄 나무 살과 골조로 뜨거운 그릇용 받침을 표현."
+    },
+    {
+      "frames": 1,
+      "kind": "sprite",
+      "interaction": false,
+      "id": "exp-kitchen-dough-proofing-basket",
+      "category": "조리·배식 도구",
+      "title": "확장 · 반죽 발효 등나무 바구니",
+      "size": [
+        96,
+        96
+      ],
+      "designAssumption": "엇갈린 등나무 띠를 엮은 타원 바구니와 밑에 댄 밝은 천.",
+      "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "exp-kitchen-dough-proofing-basket.png"
+        ],
+        "metadata": "asset.json"
+      },
+      "errors": [],
+      "updated": 1796113507928125488,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "955dd4217d70e0937f82ef8a1b728e21be21cd5034643eb6886702a86b86177e",
+        "visualNotes": "엮은 등나무 띠와 깔아 놓은 밝은 천을 96px와 18px에서 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T08:25:07.927949+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "엇갈린 등나무 띠를 엮은 타원 바구니와 밑에 댄 밝은 천."
+    },
+    {
+      "frames": 1,
+      "kind": "sprite",
+      "interaction": false,
+      "id": "exp-kitchen-bench-dough-scraper",
+      "category": "조리·배식 도구",
+      "title": "확장 · 반죽 정리용 넓은 밀판",
+      "size": [
+        96,
+        96
+      ],
+      "designAssumption": "목제 짧은 손잡이 아래 넓고 모서리가 둥근 금속 판.",
+      "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "exp-kitchen-bench-dough-scraper.png"
+        ],
+        "metadata": "asset.json"
+      },
+      "errors": [],
+      "updated": 1796113508020565159,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "8143832cd4d448af59725afe04ca51ae4493ba339746b631bd683d5880209274",
+        "visualNotes": "넓은 금속 면과 진한 목재 손잡이의 경계가 96px와 18px에서 읽히고 두 부분이 연결됐습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T08:25:08.020391+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "목제 짧은 손잡이 아래 넓고 모서리가 둥근 금속 판."
+    },
+    {
+      "frames": 1,
+      "kind": "sprite",
+      "interaction": false,
+      "id": "exp-kitchen-bread-oven-wooden-peel",
+      "category": "조리·배식 도구",
+      "title": "확장 · 화덕용 긴 나무 삽",
+      "size": [
+        96,
+        96
+      ],
+      "designAssumption": "각진 널판과 가느다란 손잡이가 한 몸인 화덕 배식 도구.",
+      "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "exp-kitchen-bread-oven-wooden-peel.png"
+        ],
+        "metadata": "asset.json"
+      },
+      "errors": [],
+      "updated": 1796113508110626875,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "0e846a01510aca456f2e222f6877d1403c88546f4635a96a094763fa8c487cd8",
+        "visualNotes": "평평한 널판과 긴 나무 손잡이가 96px와 18px에서 이어져 손잡이가 없는 기존 쟁반과 구분됐습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T08:25:08.110445+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "각진 널판과 가느다란 손잡이가 한 몸인 화덕 배식 도구."
+    },
+    {
+      "frames": 1,
+      "kind": "sprite",
+      "interaction": false,
+      "id": "exp-kitchen-lidded-clay-salt-jar",
+      "category": "조리·배식 도구",
+      "title": "확장 · 뚜껑 있는 토기 소금통",
+      "size": [
+        96,
+        96
+      ],
+      "designAssumption": "조그만 손잡이가 달린 뚜껑과 띠 무늬가 있는 적갈색 저장 토기.",
+      "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "exp-kitchen-lidded-clay-salt-jar.png"
+        ],
+        "metadata": "asset.json"
+      },
+      "errors": [],
+      "updated": 1796113508218084936,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "25a22a94fcc9caea5c22d3cf48d99e31e8d913b6386ccd03f11396e2bdf671fd",
+        "visualNotes": "손잡이가 붙은 뚜껑과 둥근 토기 몸통의 띠, 96px와 18px에서 이어지는 실루엣을 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T08:25:08.219370+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "조그만 손잡이가 달린 뚜껑과 띠 무늬가 있는 적갈색 저장 토기."
     }
   ],
   "categories": {
@@ -76209,14 +76500,14 @@
       "revision": 0
     },
     "모험가 10직업": {
-      "done": 148,
+      "done": 149,
       "total": 354,
-      "framesDone": 604,
+      "framesDone": 610,
       "framesTotal": 1464,
       "unscoped": 0,
-      "generated": 148,
-      "filePassed": 148,
-      "visualPassed": 148,
+      "generated": 149,
+      "filePassed": 149,
+      "visualPassed": 149,
       "failed": 0,
       "revision": 0
     },
@@ -76363,17 +76654,29 @@
       "visualPassed": 2,
       "failed": 0,
       "revision": 0
+    },
+    "조리·배식 도구": {
+      "done": 8,
+      "total": 8,
+      "framesDone": 8,
+      "framesTotal": 8,
+      "unscoped": 0,
+      "generated": 8,
+      "filePassed": 8,
+      "visualPassed": 8,
+      "failed": 0,
+      "revision": 0
     }
   },
   "totals": {
-    "done": 1154,
-    "total": 2396,
-    "framesDone": 2658,
-    "framesTotal": 6518,
+    "done": 1163,
+    "total": 2404,
+    "framesDone": 2672,
+    "framesTotal": 6526,
     "unscoped": 0,
-    "generated": 1154,
-    "filePassed": 1154,
-    "visualPassed": 1154,
+    "generated": 1163,
+    "filePassed": 1163,
+    "visualPassed": 1163,
     "failed": 0,
     "revision": 0
   },
@@ -76387,7 +76690,6 @@
       "adventurer-04-action-05",
       "adventurer-05-walk-down",
       "adventurer-05-walk-left",
-      "adventurer-05-walk-up",
       "adventurer-05-walk-right",
       "adventurer-05-action-01",
       "adventurer-05-action-02",
@@ -77627,12 +77929,17 @@
     "next": [
       "adventurer-05-walk-down",
       "adventurer-05-walk-left",
-      "adventurer-05-walk-up",
       "adventurer-05-walk-right",
       "adventurer-05-action-01",
-      "adventurer-05-action-02"
+      "adventurer-05-action-02",
+      "adventurer-05-action-04"
     ],
     "history": [
+      {
+        "at": "2026-12-01T08:26:18.270686+00:00",
+        "title": "모험가 5 후면 걷기와 조리 소품 검수",
+        "detail": "이번 실행 신규 9개·14프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 1163/2404개·2672/6526프레임. 모험가 5의 후면 걷기 6프레임과 조리·배식 도구 8개를 자동·독립 시각 검수했습니다. 거품기 첫 후보의 철사 사이를 다시 그려 실제 18px에서 확인했습니다. 정면과 좌우 걷기의 빠진 접지 전환을 재작업 중입니다. 별도 후보 제작 보류를 유지하고 실제 게임 상호작용은 이후 검증합니다. 신규 adventurer-05-walk-up 6프레임, exp-kitchen-wooden-balloon-whisk 1프레임, exp-kitchen-carved-stirring-spoon 1프레임, exp-kitchen-handheld-flour-sieve 1프레임, exp-kitchen-wooden-hotpot-trivet 1프레임, exp-kitchen-dough-proofing-basket 1프레임, exp-kitchen-bench-dough-scraper 1프레임, exp-kitchen-bread-oven-wooden-peel 1프레임, exp-kitchen-lidded-clay-salt-jar 1프레임."
+      },
       {
         "at": "2026-12-01T08:18:46.510686+00:00",
         "title": "별도 비서 후보 제작 보류",
@@ -79336,13 +79643,12 @@
             "missing": [
               "down",
               "left",
-              "up",
               "right"
             ],
             "pending": []
           }
         },
-        "actionsPending": 27
+        "actionsPending": 26
       },
       "adventurer-06": {
         "directions": {
@@ -80334,9 +80640,54 @@
     "expansionScope": {
       "status": "partial",
       "totalAssets": null,
-      "registeredAssets": 96
+      "registeredAssets": 104
     },
     "statusHistory": [
+      {
+        "at": "2026-12-01T08:28:33.645741+00:00",
+        "title": "모험가 5 후면 걷기 · 대기 → 완료",
+        "detail": "첫 세 프레임과 뒤 세 프레임에서 96px의 같은 바닥선 위로 지지발이 왼쪽에서 오른쪽으로 교대합니다. 뒤에서 보이는 회청색 망토와 구리 머리핀, 서로 교차하는 팔과 부츠가 18px에서 확인됐습니다. 실제 GIF 두 주기의 프레임 순서와 140/110/130/140/110/130ms를 대조했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T08:28:33.645741+00:00",
+        "title": "확장 · 철제 조리 거품기 · 대기 → 완료",
+        "detail": "첫 초안의 회색 머리가 18px에서 체처럼 보였습니다. 투명한 간격을 둔 세 철사 선과 연결 고리를 다시 그렸고, 96px와 18px에서 철사와 나무 손잡이의 연결을 재검수했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T08:28:33.645741+00:00",
+        "title": "확장 · 깎은 나무 저음용 숟가락 · 대기 → 완료",
+        "detail": "96px와 18px에서 오목한 볼과 한 줄 나무 자루가 이어지고, 둥근 밀대와 실루엣이 구분됐습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T08:28:33.645741+00:00",
+        "title": "확장 · 손잡이 달린 밀가루 체 · 대기 → 완료",
+        "detail": "96px와 18px에서 둥근 테와 가운데 격자, 짧은 손잡이가 구분되고, 별도 토기 그릇의 높은 외곽과 구분됐습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T08:28:33.645741+00:00",
+        "title": "확장 · 목제 냄비 받침 · 대기 → 완료",
+        "detail": "사선으로 나뉜 나무 살 세 개와 그 아래 받침의 결과 색을 96px와 18px에서 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T08:28:33.645741+00:00",
+        "title": "확장 · 반죽 발효 등나무 바구니 · 대기 → 완료",
+        "detail": "엮은 등나무 띠와 깔아 놓은 밝은 천을 96px와 18px에서 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T08:28:33.645741+00:00",
+        "title": "확장 · 반죽 정리용 넓은 밀판 · 대기 → 완료",
+        "detail": "넓은 금속 면과 진한 목재 손잡이의 경계가 96px와 18px에서 읽히고 두 부분이 연결됐습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T08:28:33.645741+00:00",
+        "title": "확장 · 화덕용 긴 나무 삽 · 대기 → 완료",
+        "detail": "평평한 널판과 긴 나무 손잡이가 96px와 18px에서 이어져 손잡이가 없는 기존 쟁반과 구분됐습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T08:28:33.645741+00:00",
+        "title": "확장 · 뚜껑 있는 토기 소금통 · 대기 → 완료",
+        "detail": "손잡이가 붙은 뚜껑과 둥근 토기 몸통의 띠, 96px와 18px에서 이어지는 실루엣을 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
       {
         "at": "2026-12-01T08:10:05.494396+00:00",
         "title": "모험가 5 후면 대기 · 대기 → 완료",
@@ -80441,60 +80792,15 @@
         "at": "2026-12-01T07:57:50.214523+00:00",
         "title": "비서 후보 6 · 부끄러움 · 대기 → 완료",
         "detail": "고개가 아래로 향하고 얼굴이 부드럽게 바뀌며 두 손끝이 조심스럽게 만납니다. 동일한 머리·턱수염과 청록 옷, 황토색 사선 깃, 소매를 유지하고 실제 176×192 카드의 밝고 어두운 단색에서 손의 윤곽과 아래로 이어진 천을 확인했습니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
-      },
-      {
-        "at": "2026-12-01T07:57:50.214523+00:00",
-        "title": "비서 후보 6 · 진지함 · 대기 → 완료",
-        "detail": "정면 시선과 고개, 펴고 낮게 든 손, 다른 쪽 허리 손을 확인했습니다. 동일한 머리·턱수염과 청록 옷, 황토색 사선 깃, 소매를 유지하고 실제 176×192 카드의 밝고 어두운 단색에서 손의 윤곽과 아래로 이어진 천을 확인했습니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
-      },
-      {
-        "at": "2026-12-01T07:57:50.214523+00:00",
-        "title": "비서 후보 6 · 자신감 · 대기 → 완료",
-        "detail": "올라간 턱, 허리에 둔 한 손과 환하게 펼친 낮은 손이 윙크 자세와 구분됐습니다. 동일한 머리·턱수염과 청록 옷, 황토색 사선 깃, 소매를 유지하고 실제 176×192 카드의 밝고 어두운 단색에서 손의 윤곽과 아래로 이어진 천을 확인했습니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
-      },
-      {
-        "at": "2026-12-01T07:57:50.214523+00:00",
-        "title": "비서 후보 6 · 감동 · 대기 → 완료",
-        "detail": "부드러운 미소와 높아진 두 손, 위쪽 팔을 받친 모습이 슬픔의 낮은 자세와 구분됐습니다. 동일한 머리·턱수염과 청록 옷, 황토색 사선 깃, 소매를 유지하고 실제 176×192 카드의 밝고 어두운 단색에서 손의 윤곽과 아래로 이어진 천을 확인했습니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
-      },
-      {
-        "at": "2026-12-01T07:57:50.214523+00:00",
-        "title": "확장 · 약초 작업용 소형 양팔저울 · 대기 → 완료",
-        "detail": "첫 후보 552b78014d15에서 18px 오른쪽 접시의 끈이 끊어져 보였습니다. 96px의 두 금속 끈에 네 픽셀을 보강한 후보 355980d09507에서 오른쪽 접시와 저울대가 이어지고 전체 형태가 단일 연결 성분이 됐습니다. 96px에서 추와 빈 접시의 높이 차이를 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T07:53:56.773780+00:00",
-        "title": "비서 후보 6 기쁨 · 대기 → 완료",
-        "detail": "부드러운 미소, 조금 기운 머리, 위쪽에서 포갠 손을 확인했습니다. 동일한 머리·턱수염·청록 옷·황토색 사선 깃을 확인했고, 밝고 어두운 단색의 실제 카드에서 손·소매의 윤곽과 하단까지 이어지는 옷감을 확인했습니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
-      },
-      {
-        "at": "2026-12-01T07:53:56.773780+00:00",
-        "title": "비서 후보 6 놀람 · 대기 → 완료",
-        "detail": "올라간 눈썹, 벌어진 입, 온전한 손바닥이 놀람을 표현합니다. 동일한 머리·턱수염·청록 옷·황토색 사선 깃을 확인했고, 밝고 어두운 단색의 실제 카드에서 손·소매의 윤곽과 하단까지 이어지는 옷감을 확인했습니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
-      },
-      {
-        "at": "2026-12-01T07:53:56.773780+00:00",
-        "title": "비서 후보 6 당황 · 대기 → 완료",
-        "detail": "눈길이 옆으로 떨어지고 얼굴이 붉어지며 관자놀이와 허리의 두 손은 화면 안에 온전히 들어옵니다. 동일한 머리·턱수염·청록 옷·황토색 사선 깃을 확인했고, 밝고 어두운 단색의 실제 카드에서 손·소매의 윤곽과 하단까지 이어지는 옷감을 확인했습니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
-      },
-      {
-        "at": "2026-12-01T07:53:56.773780+00:00",
-        "title": "비서 후보 6 고민 · 대기 → 완료",
-        "detail": "아래 팔의 지지를 받은 손이 턱을 받치고 눈길이 살짝 위로 올라갑니다. 동일한 머리·턱수염·청록 옷·황토색 사선 깃을 확인했고, 밝고 어두운 단색의 실제 카드에서 손·소매의 윤곽과 하단까지 이어지는 옷감을 확인했습니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
-      },
-      {
-        "at": "2026-12-01T07:53:56.773780+00:00",
-        "title": "비서 후보 6 윙크 · 대기 → 완료",
-        "detail": "감은 한쪽 눈과 펼친 손바닥, 허리를 받치는 다른 손을 화면 안에서 확인했습니다. 동일한 머리·턱수염·청록 옷·황토색 사선 깃을 확인했고, 밝고 어두운 단색의 실제 카드에서 손·소매의 윤곽과 하단까지 이어지는 옷감을 확인했습니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
       }
     ],
     "schedulerRun": {
-      "at": "2026-12-01T08:19:45.001542+00:00",
-      "status": "checked",
-      "detail": "사용자 요청으로 별도 비서 후보 7~10의 남은 초상화 60개를 보류했습니다. 기존 캐릭터의 공용 초상화·감정 ID를 비서 역할에서 쓰는 설정을 제작 기준에 반영했습니다. 현재 승격된 신규 에셋은 0개입니다. 모험가 5 네 방향 걷기와 생활 동작을 제작 중입니다.",
-      "verifiedAssets": 1154,
-      "verifiedFrames": 2658
+      "at": "2026-12-01T08:27:20.304084+00:00",
+      "status": "produced",
+      "detail": "이번 실행 신규 9개·14프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 1163/2404개·2672/6526프레임. 모험가 5의 후면 걷기 6프레임과 조리·배식 도구 8개를 자동·독립 시각 검수했습니다. 거품기 첫 후보의 철사 사이를 다시 그려 실제 18px에서 확인했습니다. 정면과 좌우 걷기의 빠진 접지 전환을 재작업 중입니다. 별도 후보 제작 보류를 유지하고 실제 게임 상호작용은 이후 검증합니다. 신규 adventurer-05-walk-up 6프레임, exp-kitchen-wooden-balloon-whisk 1프레임, exp-kitchen-carved-stirring-spoon 1프레임, exp-kitchen-handheld-flour-sieve 1프레임, exp-kitchen-wooden-hotpot-trivet 1프레임, exp-kitchen-dough-proofing-basket 1프레임, exp-kitchen-bench-dough-scraper 1프레임, exp-kitchen-bread-oven-wooden-peel 1프레임, exp-kitchen-lidded-clay-salt-jar 1프레임.",
+      "verifiedAssets": 1163,
+      "verifiedFrames": 2672
     }
   },
-  "generatedAt": "2026-12-01T08:20:57.962409+00:00"
+  "generatedAt": "2026-12-01T08:28:33.645741+00:00"
 }

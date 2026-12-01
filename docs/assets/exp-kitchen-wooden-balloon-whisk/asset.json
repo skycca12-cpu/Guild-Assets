@@ -1,0 +1,19 @@
+{
+  "pngs": [
+    "exp-kitchen-wooden-balloon-whisk.png"
+  ],
+  "notes": "세 겹 철사 곡선과 나무 자루를 연결하는 손 거품기.",
+  "previewScale": 1,
+  "placementPreview": {
+    "anchor": {
+      "x": 48,
+      "y": 84
+    },
+    "state": "wooden-balloon-whisk",
+    "visualReferences": [
+      "exp-kitchen-dough-rolling-pin",
+      "exp-kitchen-wooden-serving-tray"
+    ],
+    "integration": "실제 조리대와 이동·상호작용 연결은 게임에서 검증합니다."
+  }
+}

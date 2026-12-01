@@ -1,0 +1,19 @@
+{
+  "pngs": [
+    "exp-kitchen-bench-dough-scraper.png"
+  ],
+  "notes": "목제 짧은 손잡이 아래 넓고 모서리가 둥근 금속 판.",
+  "previewScale": 1,
+  "placementPreview": {
+    "anchor": {
+      "x": 48,
+      "y": 84
+    },
+    "state": "bench-dough-scraper",
+    "visualReferences": [
+      "exp-kitchen-dough-rolling-pin",
+      "exp-kitchen-wooden-serving-tray"
+    ],
+    "integration": "실제 조리대와 이동·상호작용 연결은 게임에서 검증합니다."
+  }
+}

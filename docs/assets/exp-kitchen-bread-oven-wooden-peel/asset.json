@@ -1,0 +1,19 @@
+{
+  "pngs": [
+    "exp-kitchen-bread-oven-wooden-peel.png"
+  ],
+  "notes": "각진 널판과 가느다란 손잡이가 한 몸인 화덕 배식 도구.",
+  "previewScale": 1,
+  "placementPreview": {
+    "anchor": {
+      "x": 48,
+      "y": 84
+    },
+    "state": "bread-oven-wooden-peel",
+    "visualReferences": [
+      "exp-kitchen-dough-rolling-pin",
+      "exp-kitchen-wooden-serving-tray"
+    ],
+    "integration": "실제 조리대와 이동·상호작용 연결은 게임에서 검증합니다."
+  }
+}

@@ -2,7 +2,6 @@
   "next": [
     "adventurer-05-walk-down",
     "adventurer-05-walk-left",
-    "adventurer-05-walk-up",
     "adventurer-05-walk-right",
     "adventurer-05-action-01",
     "adventurer-05-action-02",
@@ -10,6 +9,11 @@
     "adventurer-05-action-10"
   ],
   "history": [
+    {
+      "at": "2026-12-01T08:26:18.270686+00:00",
+      "title": "모험가 5 후면 걷기와 조리 소품 검수",
+      "detail": "이번 실행 신규 9개·14프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 1163/2404개·2672/6526프레임. 모험가 5의 후면 걷기 6프레임과 조리·배식 도구 8개를 자동·독립 시각 검수했습니다. 거품기 첫 후보의 철사 사이를 다시 그려 실제 18px에서 확인했습니다. 정면과 좌우 걷기의 빠진 접지 전환을 재작업 중입니다. 별도 후보 제작 보류를 유지하고 실제 게임 상호작용은 이후 검증합니다. 신규 adventurer-05-walk-up 6프레임, exp-kitchen-wooden-balloon-whisk 1프레임, exp-kitchen-carved-stirring-spoon 1프레임, exp-kitchen-handheld-flour-sieve 1프레임, exp-kitchen-wooden-hotpot-trivet 1프레임, exp-kitchen-dough-proofing-basket 1프레임, exp-kitchen-bench-dough-scraper 1프레임, exp-kitchen-bread-oven-wooden-peel 1프레임, exp-kitchen-lidded-clay-salt-jar 1프레임."
+    },
     {
       "at": "2026-12-01T08:18:46.510686+00:00",
       "title": "별도 비서 후보 제작 보류",

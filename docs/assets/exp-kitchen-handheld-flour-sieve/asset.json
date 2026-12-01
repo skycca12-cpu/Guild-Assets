@@ -1,0 +1,19 @@
+{
+  "pngs": [
+    "exp-kitchen-handheld-flour-sieve.png"
+  ],
+  "notes": "납작한 원형 테와 촘촘한 격자, 짧은 목재 손잡이.",
+  "previewScale": 1,
+  "placementPreview": {
+    "anchor": {
+      "x": 48,
+      "y": 84
+    },
+    "state": "handheld-flour-sieve",
+    "visualReferences": [
+      "exp-kitchen-dough-rolling-pin",
+      "exp-kitchen-wooden-serving-tray"
+    ],
+    "integration": "실제 조리대와 이동·상호작용 연결은 게임에서 검증합니다."
+  }
+}

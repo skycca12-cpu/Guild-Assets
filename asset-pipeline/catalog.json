@@ -34271,5 +34271,117 @@
     ],
     "designAssumption": "약초 준비 장소의 소형 양팔저울. 두 황동 접시와 나무 받침, 연결된 매다는 줄을 구분해서 그렸다.",
     "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증"
+  },
+  {
+    "frames": 1,
+    "kind": "sprite",
+    "interaction": false,
+    "id": "exp-kitchen-wooden-balloon-whisk",
+    "category": "조리·배식 도구",
+    "title": "확장 · 철제 조리 거품기",
+    "size": [
+      96,
+      96
+    ],
+    "designAssumption": "세 겹 철사 곡선과 나무 자루를 연결하는 손 거품기.",
+    "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증"
+  },
+  {
+    "frames": 1,
+    "kind": "sprite",
+    "interaction": false,
+    "id": "exp-kitchen-carved-stirring-spoon",
+    "category": "조리·배식 도구",
+    "title": "확장 · 깎은 나무 저음용 숟가락",
+    "size": [
+      96,
+      96
+    ],
+    "designAssumption": "커다란 오목 볼과 갸름한 자루로 조리용 나무 숟가락을 표현.",
+    "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증"
+  },
+  {
+    "frames": 1,
+    "kind": "sprite",
+    "interaction": false,
+    "id": "exp-kitchen-handheld-flour-sieve",
+    "category": "조리·배식 도구",
+    "title": "확장 · 손잡이 달린 밀가루 체",
+    "size": [
+      96,
+      96
+    ],
+    "designAssumption": "납작한 원형 테와 촘촘한 격자, 짧은 목재 손잡이.",
+    "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증"
+  },
+  {
+    "frames": 1,
+    "kind": "sprite",
+    "interaction": false,
+    "id": "exp-kitchen-wooden-hotpot-trivet",
+    "category": "조리·배식 도구",
+    "title": "확장 · 목제 냄비 받침",
+    "size": [
+      96,
+      96
+    ],
+    "designAssumption": "어긋난 세 줄 나무 살과 골조로 뜨거운 그릇용 받침을 표현.",
+    "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증"
+  },
+  {
+    "frames": 1,
+    "kind": "sprite",
+    "interaction": false,
+    "id": "exp-kitchen-dough-proofing-basket",
+    "category": "조리·배식 도구",
+    "title": "확장 · 반죽 발효 등나무 바구니",
+    "size": [
+      96,
+      96
+    ],
+    "designAssumption": "엇갈린 등나무 띠를 엮은 타원 바구니와 밑에 댄 밝은 천.",
+    "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증"
+  },
+  {
+    "frames": 1,
+    "kind": "sprite",
+    "interaction": false,
+    "id": "exp-kitchen-bench-dough-scraper",
+    "category": "조리·배식 도구",
+    "title": "확장 · 반죽 정리용 넓은 밀판",
+    "size": [
+      96,
+      96
+    ],
+    "designAssumption": "목제 짧은 손잡이 아래 넓고 모서리가 둥근 금속 판.",
+    "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증"
+  },
+  {
+    "frames": 1,
+    "kind": "sprite",
+    "interaction": false,
+    "id": "exp-kitchen-bread-oven-wooden-peel",
+    "category": "조리·배식 도구",
+    "title": "확장 · 화덕용 긴 나무 삽",
+    "size": [
+      96,
+      96
+    ],
+    "designAssumption": "각진 널판과 가느다란 손잡이가 한 몸인 화덕 배식 도구.",
+    "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증"
+  },
+  {
+    "frames": 1,
+    "kind": "sprite",
+    "interaction": false,
+    "id": "exp-kitchen-lidded-clay-salt-jar",
+    "category": "조리·배식 도구",
+    "title": "확장 · 뚜껑 있는 토기 소금통",
+    "size": [
+      96,
+      96
+    ],
+    "designAssumption": "조그만 손잡이가 달린 뚜껑과 띠 무늬가 있는 적갈색 저장 토기.",
+    "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증"
   }
 ]

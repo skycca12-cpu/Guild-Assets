@@ -1,0 +1,19 @@
+{
+  "pngs": [
+    "exp-kitchen-dough-proofing-basket.png"
+  ],
+  "notes": "엇갈린 등나무 띠를 엮은 타원 바구니와 밑에 댄 밝은 천.",
+  "previewScale": 1,
+  "placementPreview": {
+    "anchor": {
+      "x": 48,
+      "y": 84
+    },
+    "state": "dough-proofing-basket",
+    "visualReferences": [
+      "exp-kitchen-dough-rolling-pin",
+      "exp-kitchen-wooden-serving-tray"
+    ],
+    "integration": "실제 조리대와 이동·상호작용 연결은 게임에서 검증합니다."
+  }
+}
