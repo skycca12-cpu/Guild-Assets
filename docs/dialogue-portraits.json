@@ -660,7 +660,8 @@
         },
         "surprise": {
           "assetId": "secretary-01-portrait-03",
-          "available": false
+          "available": true,
+          "image": "assets/secretary-01-portrait-03/secretary-01-portrait-03.png"
         },
         "flustered": {
           "assetId": "secretary-01-portrait-04",
@@ -668,15 +669,18 @@
         },
         "thoughtful": {
           "assetId": "secretary-01-portrait-05",
-          "available": false
+          "available": true,
+          "image": "assets/secretary-01-portrait-05/secretary-01-portrait-05.png"
         },
         "angry": {
           "assetId": "secretary-01-portrait-06",
-          "available": false
+          "available": true,
+          "image": "assets/secretary-01-portrait-06/secretary-01-portrait-06.png"
         },
         "broad-laugh": {
           "assetId": "secretary-01-portrait-07",
-          "available": false
+          "available": true,
+          "image": "assets/secretary-01-portrait-07/secretary-01-portrait-07.png"
         },
         "sad": {
           "assetId": "secretary-01-portrait-08",
@@ -685,7 +689,8 @@
         },
         "wink": {
           "assetId": "secretary-01-portrait-09",
-          "available": false
+          "available": true,
+          "image": "assets/secretary-01-portrait-09/secretary-01-portrait-09.png"
         },
         "dissatisfied": {
           "assetId": "secretary-01-portrait-dissatisfied",
@@ -694,27 +699,33 @@
         },
         "shy": {
           "assetId": "secretary-01-portrait-shy",
-          "available": false
+          "available": true,
+          "image": "assets/secretary-01-portrait-shy/secretary-01-portrait-shy.png"
         },
         "serious": {
           "assetId": "secretary-01-portrait-serious",
-          "available": false
+          "available": true,
+          "image": "assets/secretary-01-portrait-serious/secretary-01-portrait-serious.png"
         },
         "tired": {
           "assetId": "secretary-01-portrait-tired",
-          "available": false
+          "available": true,
+          "image": "assets/secretary-01-portrait-tired/secretary-01-portrait-tired.png"
         },
         "bewildered": {
           "assetId": "secretary-01-portrait-bewildered",
-          "available": false
+          "available": true,
+          "image": "assets/secretary-01-portrait-bewildered/secretary-01-portrait-bewildered.png"
         },
         "confident": {
           "assetId": "secretary-01-portrait-confident",
-          "available": false
+          "available": true,
+          "image": "assets/secretary-01-portrait-confident/secretary-01-portrait-confident.png"
         },
         "moved": {
           "assetId": "secretary-01-portrait-moved",
-          "available": false
+          "available": true,
+          "image": "assets/secretary-01-portrait-moved/secretary-01-portrait-moved.png"
         }
       }
     },
@@ -1409,7 +1420,8 @@
       "expressions": {
         "neutral": {
           "assetId": "adventurer-02-portrait",
-          "available": false
+          "available": true,
+          "image": "assets/adventurer-02-portrait/adventurer-02-portrait.png"
         },
         "gentle-smile": {
           "assetId": "adventurer-02-portrait-gentle-smile",
@@ -3313,11 +3325,13 @@
         },
         "broad-laugh": {
           "assetId": "ethan-portrait-broad-laugh",
-          "available": false
+          "available": true,
+          "image": "assets/ethan-portrait-broad-laugh/ethan-portrait-broad-laugh.png"
         },
         "surprise": {
           "assetId": "ethan-portrait-surprise",
-          "available": false
+          "available": true,
+          "image": "assets/ethan-portrait-surprise/ethan-portrait-surprise.png"
         },
         "flustered": {
           "assetId": "ethan-portrait-flustered",
@@ -3326,19 +3340,23 @@
         },
         "angry": {
           "assetId": "ethan-portrait-angry",
-          "available": false
+          "available": true,
+          "image": "assets/ethan-portrait-angry/ethan-portrait-angry.png"
         },
         "dissatisfied": {
           "assetId": "ethan-portrait-dissatisfied",
-          "available": false
+          "available": true,
+          "image": "assets/ethan-portrait-dissatisfied/ethan-portrait-dissatisfied.png"
         },
         "sad": {
           "assetId": "ethan-portrait-sad",
-          "available": false
+          "available": true,
+          "image": "assets/ethan-portrait-sad/ethan-portrait-sad.png"
         },
         "shy": {
           "assetId": "ethan-portrait-shy",
-          "available": false
+          "available": true,
+          "image": "assets/ethan-portrait-shy/ethan-portrait-shy.png"
         },
         "serious": {
           "assetId": "ethan-portrait-serious",

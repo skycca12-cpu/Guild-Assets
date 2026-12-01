@@ -1,0 +1,32 @@
+{
+  "pngs": [
+    "exp-light-candle-wick-flicker-01.png",
+    "exp-light-candle-wick-flicker-02.png",
+    "exp-light-candle-wick-flicker-03.png",
+    "exp-light-candle-wick-flicker-04.png"
+  ],
+  "durationsMs": [
+    160,
+    130,
+    180,
+    170
+  ],
+  "sheet": "exp-light-candle-wick-flicker-sheet.png",
+  "gif": "exp-light-candle-wick-flicker-loop.gif",
+  "gifLayout": "elena-review",
+  "loop": true,
+  "poses": [
+    "low-hold",
+    "upward-rise",
+    "draft-lean",
+    "settle"
+  ],
+  "placementPreview": {
+    "anchor": {
+      "x": 12,
+      "y": 20
+    },
+    "integration": "촛대 합성 위치, 게임 루프, 동적 조명은 미검증."
+  },
+  "notes": "작은 실내 촛불의 심지 기준 합성용으로 그렸다. 벽 횃불의 정지 이미지와 기존 촛대 세트를 유지한다."
+}

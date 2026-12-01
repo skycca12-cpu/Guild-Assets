@@ -1,0 +1,15 @@
+{
+  "pngs": [
+    "exp-village-orchard-fallen-apples.png"
+  ],
+  "previewScale": 1,
+  "notes": "가을 과수원 바닥에 배치할 수 있는 바람에 떨어진 사과 두 개. 수확량과 획득 규칙은 미확정.",
+  "placementPreview": {
+    "anchor": {
+      "x": 12,
+      "y": 20
+    },
+    "state": "windfall",
+    "integration": "표시용 이미지 기준점. 실제 게임 배치·충돌·맵 연결은 미검증."
+  }
+}

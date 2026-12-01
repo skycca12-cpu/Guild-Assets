@@ -32988,5 +32988,118 @@
     ],
     "interaction": false,
     "character": "ethan"
+  },
+  {
+    "id": "exp-village-orchard-autumn-apple",
+    "category": "마을 및 환경",
+    "title": "확장 · 가을 사과나무 열매 상태",
+    "kind": "sprite",
+    "frames": 1,
+    "size": [
+      48,
+      48
+    ],
+    "interaction": false,
+    "designAssumption": "따뜻한 황갈색 잎 사이로 붉은 열매가 보이는 낮은 과수. 기존 성장한 마을 참나무와 수종과 과실 단계를 구분한다.",
+    "integration": "별도 PNG 또는 효과 레이어 규격입니다. 실제 타일·점등·배치는 미검증입니다."
+  },
+  {
+    "id": "exp-village-oak-stump",
+    "category": "마을 및 환경",
+    "title": "확장 · 참나무 벌목 이후 그루터기",
+    "kind": "sprite",
+    "frames": 1,
+    "size": [
+      32,
+      32
+    ],
+    "interaction": false,
+    "designAssumption": "평평하게 자른 밝은 단면과 어두운 굵은 뿌리를 남기고 기존 마을 참나무의 수피 색에 맞추었다.",
+    "integration": "별도 PNG 또는 효과 레이어 규격입니다. 실제 타일·점등·배치는 미검증입니다."
+  },
+  {
+    "id": "exp-village-orchard-fallen-apples",
+    "category": "마을 및 환경",
+    "title": "확장 · 과수원에 떨어진 사과",
+    "kind": "sprite",
+    "frames": 1,
+    "size": [
+      24,
+      24
+    ],
+    "interaction": false,
+    "designAssumption": "가을 과수원 바닥에 배치할 수 있는 바람에 떨어진 사과 두 개. 수확량과 획득 규칙은 미확정.",
+    "integration": "별도 PNG 또는 효과 레이어 규격입니다. 실제 타일·점등·배치는 미검증입니다."
+  },
+  {
+    "id": "exp-light-candle-wick-flicker",
+    "category": "소품 및 이펙트",
+    "title": "확장 · 실내 촛불 흔들림",
+    "kind": "animation",
+    "frames": 4,
+    "size": [
+      24,
+      24
+    ],
+    "interaction": false,
+    "designAssumption": "작은 실내 촛불의 심지 기준 합성용으로 그렸다. 벽 횃불의 정지 이미지와 기존 촛대 세트를 유지한다.",
+    "action": "candle-flicker",
+    "integration": "별도 PNG 또는 효과 레이어 규격입니다. 실제 타일·점등·배치는 미검증입니다."
+  },
+  {
+    "id": "exp-village-garden-edging-straight",
+    "category": "마을 및 환경",
+    "title": "확장 · 낮은 정원 돌 경계 가로",
+    "kind": "sprite",
+    "frames": 1,
+    "size": [
+      32,
+      32
+    ],
+    "interaction": false,
+    "designAssumption": "길과 정원 사이의 낮은 가로 돌 경계. 회갈색 돌과 이끼를 맞추어 꺾임·세로 변형과 함께 쓴다.",
+    "integration": "별도 PNG 또는 효과 레이어 규격입니다. 실제 타일·점등·배치는 미검증입니다."
+  },
+  {
+    "id": "exp-village-garden-edging-corner",
+    "category": "마을 및 환경",
+    "title": "확장 · 낮은 정원 돌 경계 꺾임",
+    "kind": "sprite",
+    "frames": 1,
+    "size": [
+      32,
+      32
+    ],
+    "interaction": false,
+    "designAssumption": "가로와 깊이 방향으로 이어지는 정원 돌 경계. 바닥 소재와 충돌 마스크는 별개로 관리한다.",
+    "integration": "별도 PNG 또는 효과 레이어 규격입니다. 실제 타일·점등·배치는 미검증입니다."
+  },
+  {
+    "id": "exp-village-garden-edging-depth",
+    "category": "마을 및 환경",
+    "title": "확장 · 낮은 정원 돌 경계 세로",
+    "kind": "sprite",
+    "frames": 1,
+    "size": [
+      32,
+      32
+    ],
+    "interaction": false,
+    "designAssumption": "위쪽으로 뻗는 세로 돌 경계. 기존 던전 벽보다 낮으며 돌 경계의 두 방향과 꺾임을 맞춘다.",
+    "integration": "별도 PNG 또는 효과 레이어 규격입니다. 실제 타일·점등·배치는 미검증입니다."
+  },
+  {
+    "id": "exp-weather-after-rain-puddle",
+    "category": "소품 및 이펙트",
+    "title": "확장 · 비가 그친 뒤 얕은 물웅덩이",
+    "kind": "sprite",
+    "frames": 1,
+    "size": [
+      32,
+      32
+    ],
+    "interaction": false,
+    "designAssumption": "비가 잦아든 다음용 얕은 지면 레이어. 빗방울 충돌과 원형 물결 효과를 유지하고 별도로 쓴다.",
+    "integration": "별도 PNG 또는 효과 레이어 규격입니다. 실제 타일·점등·배치는 미검증입니다."
   }
 ]

@@ -1,0 +1,15 @@
+{
+  "pngs": [
+    "exp-weather-after-rain-puddle.png"
+  ],
+  "previewScale": 1,
+  "notes": "비가 잦아든 다음용 얕은 지면 레이어. 빗방울 충돌과 원형 물결 효과를 유지하고 별도로 쓴다.",
+  "placementPreview": {
+    "anchor": {
+      "x": 16,
+      "y": 19
+    },
+    "state": "after-rain",
+    "integration": "표시용 이미지 기준점. 실제 게임 배치·충돌·맵 연결은 미검증."
+  }
+}
