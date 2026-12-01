@@ -5335,7 +5335,9 @@
       96
     ],
     "species": "human",
-    "role": "road-guard"
+    "role": "road-guard",
+    "action": "board-read",
+    "direction": "left"
   },
   {
     "id": "adventurer-01-action-02",
@@ -5485,7 +5487,9 @@
       96
     ],
     "species": "human",
-    "role": "road-guard"
+    "role": "road-guard",
+    "action": "sit",
+    "direction": "left"
   },
   {
     "id": "adventurer-01-common-364",
@@ -5500,7 +5504,9 @@
       96
     ],
     "species": "human",
-    "role": "road-guard"
+    "role": "road-guard",
+    "action": "seated",
+    "direction": "left"
   },
   {
     "id": "adventurer-01-common-365",
@@ -5515,7 +5521,9 @@
       96
     ],
     "species": "human",
-    "role": "road-guard"
+    "role": "road-guard",
+    "action": "stand",
+    "direction": "left"
   },
   {
     "id": "adventurer-01-common-366",
@@ -5605,7 +5613,9 @@
       96
     ],
     "species": "human",
-    "role": "road-guard"
+    "role": "road-guard",
+    "action": "talk",
+    "direction": "left"
   },
   {
     "id": "adventurer-01-common-372",
@@ -5620,7 +5630,9 @@
       96
     ],
     "species": "human",
-    "role": "road-guard"
+    "role": "road-guard",
+    "action": "carry",
+    "direction": "left"
   },
   {
     "id": "adventurer-01-common-373",
@@ -5635,7 +5647,9 @@
       96
     ],
     "species": "human",
-    "role": "road-guard"
+    "role": "road-guard",
+    "action": "deliver",
+    "direction": "left"
   },
   {
     "id": "adventurer-01-common-374",
@@ -6250,7 +6264,10 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "dwarf",
+    "role": "craft-courier",
+    "designAssumption": "기존 모험가 3은 덩치가 낮고 두꺼운 성인 드워프 기술물품 운반인으로 가정합니다. 검붉은 짧은 수염, 푸른빛 패딩 조끼·황토색 목수건·굵은 작업화, 인물 기준 왼쪽 주머니와 오른쪽 어깨의 끈을 유지합니다. 실제 종족·직업·게임 연결은 미검증입니다."
   },
   {
     "id": "adventurer-03-idle-down",
@@ -6265,7 +6282,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "dwarf",
+    "role": "craft-courier"
   },
   {
     "id": "adventurer-03-walk-down",
@@ -6280,7 +6299,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "dwarf",
+    "role": "craft-courier"
   },
   {
     "id": "adventurer-03-static-left",
@@ -6295,7 +6316,10 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "dwarf",
+    "role": "craft-courier",
+    "designAssumption": "기존 모험가 3은 덩치가 낮고 두꺼운 성인 드워프 기술물품 운반인으로 가정합니다. 검붉은 짧은 수염, 푸른빛 패딩 조끼·황토색 목수건·굵은 작업화, 인물 기준 왼쪽 주머니와 오른쪽 어깨의 끈을 유지합니다. 실제 종족·직업·게임 연결은 미검증입니다."
   },
   {
     "id": "adventurer-03-idle-left",
@@ -6310,7 +6334,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "dwarf",
+    "role": "craft-courier"
   },
   {
     "id": "adventurer-03-walk-left",
@@ -6325,7 +6351,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "dwarf",
+    "role": "craft-courier"
   },
   {
     "id": "adventurer-03-static-up",
@@ -6340,7 +6368,10 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "dwarf",
+    "role": "craft-courier",
+    "designAssumption": "기존 모험가 3은 덩치가 낮고 두꺼운 성인 드워프 기술물품 운반인으로 가정합니다. 검붉은 짧은 수염, 푸른빛 패딩 조끼·황토색 목수건·굵은 작업화, 인물 기준 왼쪽 주머니와 오른쪽 어깨의 끈을 유지합니다. 실제 종족·직업·게임 연결은 미검증입니다."
   },
   {
     "id": "adventurer-03-idle-up",
@@ -6355,7 +6386,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "dwarf",
+    "role": "craft-courier"
   },
   {
     "id": "adventurer-03-walk-up",
@@ -6370,7 +6403,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "dwarf",
+    "role": "craft-courier"
   },
   {
     "id": "adventurer-03-static-right",
@@ -6385,7 +6420,10 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "dwarf",
+    "role": "craft-courier",
+    "designAssumption": "기존 모험가 3은 덩치가 낮고 두꺼운 성인 드워프 기술물품 운반인으로 가정합니다. 검붉은 짧은 수염, 푸른빛 패딩 조끼·황토색 목수건·굵은 작업화, 인물 기준 왼쪽 주머니와 오른쪽 어깨의 끈을 유지합니다. 실제 종족·직업·게임 연결은 미검증입니다."
   },
   {
     "id": "adventurer-03-idle-right",
@@ -6400,7 +6438,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "dwarf",
+    "role": "craft-courier"
   },
   {
     "id": "adventurer-03-walk-right",
@@ -6415,7 +6455,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "dwarf",
+    "role": "craft-courier"
   },
   {
     "id": "adventurer-03-portrait",
@@ -6429,7 +6471,10 @@
       512,
       512
     ],
-    "expression": "neutral"
+    "expression": "neutral",
+    "species": "dwarf",
+    "role": "craft-courier",
+    "designAssumption": "기존 모험가 3은 덩치가 낮고 두꺼운 성인 드워프 기술물품 운반인으로 가정합니다. 검붉은 짧은 수염, 푸른빛 패딩 조끼·황토색 목수건·굵은 작업화, 인물 기준 왼쪽 주머니와 오른쪽 어깨의 끈을 유지합니다. 실제 종족·직업·게임 연결은 미검증입니다."
   },
   {
     "id": "adventurer-03-action-01",
@@ -6442,7 +6487,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "dwarf",
+    "role": "craft-courier"
   },
   {
     "id": "adventurer-03-action-02",
@@ -6455,7 +6502,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "dwarf",
+    "role": "craft-courier"
   },
   {
     "id": "adventurer-03-action-03",
@@ -6468,7 +6517,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "dwarf",
+    "role": "craft-courier"
   },
   {
     "id": "adventurer-03-action-04",
@@ -6481,7 +6532,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "dwarf",
+    "role": "craft-courier"
   },
   {
     "id": "adventurer-03-action-05",
@@ -6494,7 +6547,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "dwarf",
+    "role": "craft-courier"
   },
   {
     "id": "adventurer-03-action-06",
@@ -6507,7 +6562,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "dwarf",
+    "role": "craft-courier"
   },
   {
     "id": "adventurer-03-action-07",
@@ -6520,7 +6577,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "dwarf",
+    "role": "craft-courier"
   },
   {
     "id": "adventurer-03-action-08",
@@ -6533,7 +6592,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "dwarf",
+    "role": "craft-courier"
   },
   {
     "id": "adventurer-03-action-09",
@@ -6546,7 +6607,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "dwarf",
+    "role": "craft-courier"
   },
   {
     "id": "adventurer-03-action-10",
@@ -6559,7 +6622,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "dwarf",
+    "role": "craft-courier"
   },
   {
     "id": "adventurer-03-common-435",
@@ -6572,7 +6637,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "dwarf",
+    "role": "craft-courier"
   },
   {
     "id": "adventurer-03-common-436",
@@ -6585,7 +6652,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "dwarf",
+    "role": "craft-courier"
   },
   {
     "id": "adventurer-03-common-437",
@@ -6598,7 +6667,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "dwarf",
+    "role": "craft-courier"
   },
   {
     "id": "adventurer-03-common-438",
@@ -6611,7 +6682,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "dwarf",
+    "role": "craft-courier"
   },
   {
     "id": "adventurer-03-common-439",
@@ -6624,7 +6697,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "dwarf",
+    "role": "craft-courier"
   },
   {
     "id": "adventurer-03-common-440",
@@ -6637,7 +6712,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "dwarf",
+    "role": "craft-courier"
   },
   {
     "id": "adventurer-03-common-441",
@@ -6650,7 +6727,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "dwarf",
+    "role": "craft-courier"
   },
   {
     "id": "adventurer-03-common-442",
@@ -6663,7 +6742,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "dwarf",
+    "role": "craft-courier"
   },
   {
     "id": "adventurer-03-common-443",
@@ -6676,7 +6757,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "dwarf",
+    "role": "craft-courier"
   },
   {
     "id": "adventurer-03-common-444",
@@ -6689,7 +6772,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "dwarf",
+    "role": "craft-courier"
   },
   {
     "id": "adventurer-03-common-445",
@@ -6702,7 +6787,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "dwarf",
+    "role": "craft-courier"
   },
   {
     "id": "adventurer-03-common-446",
@@ -6715,7 +6802,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "dwarf",
+    "role": "craft-courier"
   },
   {
     "id": "adventurer-03-common-447",
@@ -6728,7 +6817,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "dwarf",
+    "role": "craft-courier"
   },
   {
     "id": "adventurer-04-static-down",
@@ -25298,7 +25389,9 @@
       512
     ],
     "character": "adventurer-03",
-    "expression": "gentle-smile"
+    "expression": "gentle-smile",
+    "species": "dwarf",
+    "role": "craft-courier"
   },
   {
     "id": "adventurer-03-portrait-broad-laugh",
@@ -25312,7 +25405,9 @@
       512
     ],
     "character": "adventurer-03",
-    "expression": "broad-laugh"
+    "expression": "broad-laugh",
+    "species": "dwarf",
+    "role": "craft-courier"
   },
   {
     "id": "adventurer-03-portrait-surprise",
@@ -25326,7 +25421,9 @@
       512
     ],
     "character": "adventurer-03",
-    "expression": "surprise"
+    "expression": "surprise",
+    "species": "dwarf",
+    "role": "craft-courier"
   },
   {
     "id": "adventurer-03-portrait-flustered",
@@ -25340,7 +25437,9 @@
       512
     ],
     "character": "adventurer-03",
-    "expression": "flustered"
+    "expression": "flustered",
+    "species": "dwarf",
+    "role": "craft-courier"
   },
   {
     "id": "adventurer-03-portrait-angry",
@@ -25354,7 +25453,9 @@
       512
     ],
     "character": "adventurer-03",
-    "expression": "angry"
+    "expression": "angry",
+    "species": "dwarf",
+    "role": "craft-courier"
   },
   {
     "id": "adventurer-03-portrait-dissatisfied",
@@ -25368,7 +25469,9 @@
       512
     ],
     "character": "adventurer-03",
-    "expression": "dissatisfied"
+    "expression": "dissatisfied",
+    "species": "dwarf",
+    "role": "craft-courier"
   },
   {
     "id": "adventurer-03-portrait-sad",
@@ -25382,7 +25485,9 @@
       512
     ],
     "character": "adventurer-03",
-    "expression": "sad"
+    "expression": "sad",
+    "species": "dwarf",
+    "role": "craft-courier"
   },
   {
     "id": "adventurer-03-portrait-shy",
@@ -25396,7 +25501,9 @@
       512
     ],
     "character": "adventurer-03",
-    "expression": "shy"
+    "expression": "shy",
+    "species": "dwarf",
+    "role": "craft-courier"
   },
   {
     "id": "adventurer-03-portrait-serious",
@@ -25410,7 +25517,9 @@
       512
     ],
     "character": "adventurer-03",
-    "expression": "serious"
+    "expression": "serious",
+    "species": "dwarf",
+    "role": "craft-courier"
   },
   {
     "id": "adventurer-03-portrait-thoughtful",
@@ -25424,7 +25533,9 @@
       512
     ],
     "character": "adventurer-03",
-    "expression": "thoughtful"
+    "expression": "thoughtful",
+    "species": "dwarf",
+    "role": "craft-courier"
   },
   {
     "id": "adventurer-03-portrait-tired",
@@ -25438,7 +25549,9 @@
       512
     ],
     "character": "adventurer-03",
-    "expression": "tired"
+    "expression": "tired",
+    "species": "dwarf",
+    "role": "craft-courier"
   },
   {
     "id": "adventurer-03-portrait-bewildered",
@@ -25452,7 +25565,9 @@
       512
     ],
     "character": "adventurer-03",
-    "expression": "bewildered"
+    "expression": "bewildered",
+    "species": "dwarf",
+    "role": "craft-courier"
   },
   {
     "id": "adventurer-03-portrait-confident",
@@ -25466,7 +25581,9 @@
       512
     ],
     "character": "adventurer-03",
-    "expression": "confident"
+    "expression": "confident",
+    "species": "dwarf",
+    "role": "craft-courier"
   },
   {
     "id": "adventurer-03-portrait-moved",
@@ -25480,7 +25597,9 @@
       512
     ],
     "character": "adventurer-03",
-    "expression": "moved"
+    "expression": "moved",
+    "species": "dwarf",
+    "role": "craft-courier"
   },
   {
     "id": "adventurer-04-portrait-gentle-smile",

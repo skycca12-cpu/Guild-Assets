@@ -1,0 +1,69 @@
+{
+  "characterId": "adventurer-01",
+  "action": "talk",
+  "direction": "left",
+  "frameSize": {
+    "width": 96,
+    "height": 96
+  },
+  "frameCount": 4,
+  "frameOrder": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "frameDurationsMs": [
+    230,
+    220,
+    320,
+    220
+  ],
+  "cycleDurationMs": 990,
+  "poses": [
+    "listen",
+    "hand-open",
+    "explain",
+    "settle"
+  ],
+  "footAnchor": {
+    "x": 48,
+    "y": 92
+  },
+  "propAnchors": {},
+  "drawSize": 18,
+  "tileSize": 16,
+  "sampler": "nearest",
+  "loop": true,
+  "sheet": "adventurer-01_talk_sheet.png",
+  "frames": [
+    {
+      "x": 0,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "adventurer-01_talk_01.png"
+    },
+    {
+      "x": 96,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "adventurer-01_talk_02.png"
+    },
+    {
+      "x": 192,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "adventurer-01_talk_03.png"
+    },
+    {
+      "x": 288,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "adventurer-01_talk_04.png"
+    }
+  ]
+}

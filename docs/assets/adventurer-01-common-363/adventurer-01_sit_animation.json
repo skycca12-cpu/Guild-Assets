@@ -1,0 +1,69 @@
+{
+  "characterId": "adventurer-01",
+  "action": "sit",
+  "direction": "left",
+  "frameSize": {
+    "width": 96,
+    "height": 96
+  },
+  "frameCount": 4,
+  "frameOrder": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "frameDurationsMs": [
+    200,
+    160,
+    170,
+    330
+  ],
+  "cycleDurationMs": 860,
+  "poses": [
+    "upright",
+    "hips-back",
+    "lower",
+    "seat"
+  ],
+  "footAnchor": {
+    "x": 48,
+    "y": 92
+  },
+  "propAnchors": {},
+  "drawSize": 18,
+  "tileSize": 16,
+  "sampler": "nearest",
+  "loop": false,
+  "sheet": "adventurer-01_sit_sheet.png",
+  "frames": [
+    {
+      "x": 0,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "adventurer-01_sit_01.png"
+    },
+    {
+      "x": 96,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "adventurer-01_sit_02.png"
+    },
+    {
+      "x": 192,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "adventurer-01_sit_03.png"
+    },
+    {
+      "x": 288,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "adventurer-01_sit_04.png"
+    }
+  ]
+}

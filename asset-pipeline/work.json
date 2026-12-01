@@ -1,10 +1,15 @@
 {
   "next": [
-    "adventurer-01-walk-left",
-    "adventurer-01-common-363",
-    "secretary-01-portrait-04"
+    "adventurer-01-common-368",
+    "adventurer-02-walk-down",
+    "adventurer-03-idle-down"
   ],
   "history": [
+    {
+      "at": "2026-12-01T04:24:22.168295+00:00",
+      "title": "모험가 걷기·일상과 드워프 정지 기준 게시",
+      "detail": "이번 실행 신규 66개·134프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 855/2353개·1963/6450프레임. 모험가 1의 걷기 네 방향과 앉기·착석 유지·일어서기·전달·운반·대화·게시판 열람을 자체·독립 검수했습니다. 왼쪽 걷기 6번은 멀리 있는 지지 부츠에 하중이 이어지도록 다시 그렸습니다. 독서 초안에서 페이지를 넘기는 손 읽힘이 모호해 재작화 중입니다. 기존 모험가 3 ID의 드워프 방향별 기준과 호위병 기본 초상화를 제작했습니다. 비서 후보 1의 공통 감정 15종 및 별도 윙크를 등록했습니다. 정식 직원과 후보, 실제 이동·가구·게임 ID 연결은 미검증입니다. 신규 secretary-01-portrait-01 1프레임, secretary-01-portrait-02 1프레임, secretary-01-portrait-03 1프레임, secretary-01-portrait-04 1프레임, secretary-01-portrait-05 1프레임, secretary-01-portrait-06 1프레임, secretary-01-portrait-07 1프레임, secretary-01-portrait-08 1프레임, secretary-01-portrait-09 1프레임, adventurer-01-static-down 1프레임, adventurer-01-idle-down 4프레임, adventurer-01-walk-down 6프레임, adventurer-01-static-left 1프레임, adventurer-01-idle-left 4프레임, adventurer-01-walk-left 6프레임, adventurer-01-static-up 1프레임, adventurer-01-idle-up 4프레임, adventurer-01-walk-up 6프레임, adventurer-01-static-right 1프레임, adventurer-01-idle-right 4프레임, adventurer-01-walk-right 6프레임, adventurer-01-portrait 1프레임, adventurer-01-action-01 4프레임, adventurer-01-common-363 4프레임, adventurer-01-common-364 4프레임, adventurer-01-common-365 4프레임, adventurer-01-common-371 4프레임, adventurer-01-common-372 4프레임, adventurer-01-common-373 4프레임, adventurer-02-static-down 1프레임, adventurer-02-idle-down 4프레임, adventurer-02-static-left 1프레임, adventurer-02-idle-left 4프레임, adventurer-02-static-up 1프레임, adventurer-02-idle-up 4프레임, adventurer-02-static-right 1프레임, adventurer-02-idle-right 4프레임, adventurer-02-portrait 1프레임, adventurer-03-static-down 1프레임, adventurer-03-static-left 1프레임, adventurer-03-static-up 1프레임, adventurer-03-static-right 1프레임, ethan-portrait-broad-laugh 1프레임, ethan-portrait-surprise 1프레임, ethan-portrait-flustered 1프레임, ethan-portrait-angry 1프레임, ethan-portrait-dissatisfied 1프레임, ethan-portrait-sad 1프레임, ethan-portrait-shy 1프레임, ethan-portrait-moved 1프레임, secretary-01-portrait-dissatisfied 1프레임, secretary-01-portrait-shy 1프레임, secretary-01-portrait-serious 1프레임, secretary-01-portrait-tired 1프레임, secretary-01-portrait-bewildered 1프레임, secretary-01-portrait-confident 1프레임, secretary-01-portrait-moved 1프레임, ethan-dialogue-background 1프레임, exp-village-orchard-autumn-apple 1프레임, exp-village-oak-stump 1프레임, exp-village-orchard-fallen-apples 1프레임, exp-light-candle-wick-flicker 4프레임, exp-village-garden-edging-straight 1프레임, exp-village-garden-edging-corner 1프레임, exp-village-garden-edging-depth 1프레임, exp-weather-after-rain-puddle 1프레임."
+    },
     {
       "at": "2026-12-01T04:19:39.756302+00:00",
       "title": "모험가 대기·에단 표정·환경 확장 게시",

@@ -1,0 +1,29 @@
+{
+  "pngs": [
+    "adventurer-01_walk_up_01.png",
+    "adventurer-01_walk_up_02.png",
+    "adventurer-01_walk_up_03.png",
+    "adventurer-01_walk_up_04.png",
+    "adventurer-01_walk_up_05.png",
+    "adventurer-01_walk_up_06.png"
+  ],
+  "durationsMs": [
+    140,
+    110,
+    130,
+    140,
+    110,
+    130
+  ],
+  "footAnchor": {
+    "x": 48,
+    "y": 92
+  },
+  "sheet": "adventurer-01_walk_up_sheet.png",
+  "gif": "adventurer-01_walk_up_loop.gif",
+  "gifLayout": "elena-review",
+  "preview": "adventurer-01_walk_up_preview.png",
+  "sourceMetadata": "adventurer-01_walk_up_animation.json",
+  "loop": true,
+  "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
+}

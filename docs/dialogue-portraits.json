@@ -665,7 +665,8 @@
         },
         "flustered": {
           "assetId": "secretary-01-portrait-04",
-          "available": false
+          "available": true,
+          "image": "assets/secretary-01-portrait-04/secretary-01-portrait-04.png"
         },
         "thoughtful": {
           "assetId": "secretary-01-portrait-05",
@@ -1355,7 +1356,8 @@
       "expressions": {
         "neutral": {
           "assetId": "adventurer-01-portrait",
-          "available": false
+          "available": true,
+          "image": "assets/adventurer-01-portrait/adventurer-01-portrait.png"
         },
         "gentle-smile": {
           "assetId": "adventurer-01-portrait-gentle-smile",
