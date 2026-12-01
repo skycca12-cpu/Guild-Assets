@@ -1,10 +1,15 @@
 {
   "next": [
-    "cook-cooking-01",
-    "cook-cooking-02",
-    "cook-cooking-03"
+    "bram-portrait-dissatisfied",
+    "kyle-portrait-dissatisfied",
+    "adventurer-01-idle-down"
   ],
   "history": [
+    {
+      "at": "2026-12-01T03:43:14.590259+00:00",
+      "title": "요리사 조리·배식 여섯 동작 게시",
+      "detail": "이번 실행 신규 67개·165프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 781/2344개·1821/6438프레임. 요리사의 독립된 앞치마·머리싸개와 신체 비율을 적용해 다지기·팬·국자·접시 운반·전달·낮은 배식을 제작했습니다. 다지기는 들어올리기와 회수를 구분하도록 다시 그렸습니다. 접시 운반은 짧은 한 걸음으로 설계하고 원본·18px·GIF를 재검수했습니다. 게임에서의 손 장착, 이동 및 호출은 미검증입니다. 신규 bram-portrait-06 1프레임, bram-portrait-07 1프레임, bram-portrait-09 1프레임, belpina-portrait-06 1프레임, belpina-portrait-07 1프레임, belpina-portrait-08 1프레임, kyle-portrait-03 1프레임, kyle-portrait-07 1프레임, kyle-portrait-08 1프레임, kyle-portrait-09 1프레임, player-portrait-02 1프레임, player-portrait-04 1프레임, player-portrait-06 1프레임, player-portrait-07 1프레임, player-portrait-08 1프레임, player-portrait-09 1프레임, cook-cooking-01 4프레임, cook-cooking-02 4프레임, cook-cooking-03 4프레임, cook-cooking-04 4프레임, cook-cooking-05 4프레임, cook-cooking-06 4프레임, player-cooking-01 4프레임, player-cooking-02 4프레임, player-cooking-03 4프레임, player-cooking-04 4프레임, player-cooking-05 4프레임, player-cooking-06 4프레임, player-work-01 4프레임, player-work-02 4프레임, player-work-03 4프레임, player-work-04 4프레임, player-work-05 4프레임, player-work-06 4프레임, player-work-07 4프레임, player-work-08 4프레임, player-work-09 4프레임, player-work-10 4프레임, player-work-11 4프레임, player-work-12 4프레임, player-work-13 4프레임, belpina-portrait-shy 1프레임, belpina-portrait-tired 1프레임, belpina-portrait-bewildered 1프레임, player-portrait-dissatisfied 1프레임, player-portrait-shy 1프레임, player-portrait-serious 1프레임, player-portrait-tired 1프레임, player-portrait-bewildered 1프레임, player-portrait-confident 1프레임, player-portrait-moved 1프레임, player-run-down 6프레임, player-run-left 6프레임, player-run-up 6프레임, player-run-right 6프레임, exp-kitchen-wooden-serving-tray 1프레임, exp-kitchen-dough-rolling-pin 1프레임, exp-kitchen-broth-steam-loop 4프레임, exp-kitchen-hearth-tongs 1프레임, exp-kitchen-earthen-bowl 1프레임, bram-dialogue-background 1프레임, kyle-dialogue-background 1프레임, player-dialogue-background 1프레임, cook-static-down 1프레임, cook-static-left 1프레임, cook-static-up 1프레임, cook-static-right 1프레임."
+    },
     {
       "at": "2026-12-01T03:37:18.769824+00:00",
       "title": "주인공 공통 감정·야간 집무실과 요리사 정지 에셋 게시",

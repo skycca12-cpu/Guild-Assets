@@ -4707,7 +4707,10 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "action": "cook-chop",
+    "direction": "left",
+    "species": "human"
   },
   {
     "id": "cook-cooking-02",
@@ -4720,7 +4723,10 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "action": "cook-pan-toss",
+    "direction": "left",
+    "species": "human"
   },
   {
     "id": "cook-cooking-03",
@@ -4733,7 +4739,10 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "action": "cook-stir",
+    "direction": "left",
+    "species": "human"
   },
   {
     "id": "cook-cooking-04",
@@ -4746,7 +4755,10 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "action": "carry-plate",
+    "direction": "left",
+    "species": "human"
   },
   {
     "id": "cook-cooking-05",
@@ -4759,7 +4771,10 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "action": "handoff-food",
+    "direction": "left",
+    "species": "human"
   },
   {
     "id": "cook-cooking-06",
@@ -4772,7 +4787,10 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "action": "serve-food",
+    "direction": "left",
+    "species": "human"
   },
   {
     "id": "player-cooking-01",

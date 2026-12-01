@@ -1,0 +1,25 @@
+{
+  "pngs": [
+    "cook_serve-food_01.png",
+    "cook_serve-food_02.png",
+    "cook_serve-food_03.png",
+    "cook_serve-food_04.png"
+  ],
+  "durationsMs": [
+    220,
+    190,
+    270,
+    220
+  ],
+  "footAnchor": {
+    "x": 48,
+    "y": 92
+  },
+  "sheet": "cook_serve-food_sheet.png",
+  "gif": "cook_serve-food_loop.gif",
+  "gifLayout": "elena-review",
+  "preview": "cook_serve-food_preview.png",
+  "sourceMetadata": "cook_serve-food_animation.json",
+  "loop": false,
+  "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
+}

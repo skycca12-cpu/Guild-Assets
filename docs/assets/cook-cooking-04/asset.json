@@ -1,0 +1,25 @@
+{
+  "pngs": [
+    "cook_carry-plate_01.png",
+    "cook_carry-plate_02.png",
+    "cook_carry-plate_03.png",
+    "cook_carry-plate_04.png"
+  ],
+  "durationsMs": [
+    180,
+    140,
+    180,
+    280
+  ],
+  "footAnchor": {
+    "x": 48,
+    "y": 92
+  },
+  "sheet": "cook_carry-plate_sheet.png",
+  "gif": "cook_carry-plate_loop.gif",
+  "gifLayout": "elena-review",
+  "preview": "cook_carry-plate_preview.png",
+  "sourceMetadata": "cook_carry-plate_animation.json",
+  "loop": false,
+  "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
+}

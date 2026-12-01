@@ -12207,16 +12207,42 @@
         96,
         96
       ],
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "action": "cook-chop",
+      "direction": "left",
+      "species": "human",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "cook_cook-chop_01.png",
+          "cook_cook-chop_02.png",
+          "cook_cook-chop_03.png",
+          "cook_cook-chop_04.png"
+        ],
+        "metadata": "cook_cook-chop_animation.json",
+        "sheet": "cook_cook-chop_sheet.png",
+        "gif": "cook_cook-chop_loop.gif",
+        "preview": "cook_cook-chop_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796096458259407604,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "efbbabd4d061ab0303b9096dc8bdf5e93f3bd95635b16579f8766238f1835436",
+        "visualNotes": "목 가까이 손을 들어 준비하고 두 무릎에 하중을 실으며 아래로 내립니다. 두 손을 펼쳐 낮추는 회복은 준비 자세와 구분됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T03:40:58.259121+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        170,
+        170,
+        190,
+        230
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "cook-cooking-02",
@@ -12230,16 +12256,42 @@
         96,
         96
       ],
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "action": "cook-pan-toss",
+      "direction": "left",
+      "species": "human",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "cook_cook-pan-toss_01.png",
+          "cook_cook-pan-toss_02.png",
+          "cook_cook-pan-toss_03.png",
+          "cook_cook-pan-toss_04.png"
+        ],
+        "metadata": "cook_cook-pan-toss_animation.json",
+        "sheet": "cook_cook-pan-toss_sheet.png",
+        "gif": "cook_cook-pan-toss_loop.gif",
+        "preview": "cook_cook-pan-toss_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796096458496539928,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "291341e01442a4582a4204e890b1181edf4f18749086cf8e82a69ce8e00b9afa",
+        "visualNotes": "허리 높이에서 손을 받친 채 몸을 낮추고 두 손을 높이 내민 뒤 떨어지는 무게를 받습니다. 머리싸개와 허리끈을 유지합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T03:40:58.495229+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        210,
+        130,
+        170,
+        210
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "cook-cooking-03",
@@ -12253,16 +12305,42 @@
         96,
         96
       ],
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "action": "cook-stir",
+      "direction": "left",
+      "species": "human",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "cook_cook-stir_01.png",
+          "cook_cook-stir_02.png",
+          "cook_cook-stir_03.png",
+          "cook_cook-stir_04.png"
+        ],
+        "metadata": "cook_cook-stir_animation.json",
+        "sheet": "cook_cook-stir_sheet.png",
+        "gif": "cook_cook-stir_loop.gif",
+        "preview": "cook_cook-stir_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796096458672124474,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "6f7a3875387a820560da710a0e5697ba4616f127be01a9d224e71a15eb553b39",
+        "visualNotes": "두 부츠와 보조 손이 유지되고, 일하는 손은 앞 위로 움직였다가 몸 안쪽으로 내려 원호를 이룹니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T03:40:58.671831+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        180,
+        180,
+        190,
+        190
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "cook-cooking-04",
@@ -12276,16 +12354,42 @@
         96,
         96
       ],
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "action": "carry-plate",
+      "direction": "left",
+      "species": "human",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "cook_carry-plate_01.png",
+          "cook_carry-plate_02.png",
+          "cook_carry-plate_03.png",
+          "cook_carry-plate_04.png"
+        ],
+        "metadata": "cook_carry-plate_animation.json",
+        "sheet": "cook_carry-plate_sheet.png",
+        "gif": "cook_carry-plate_loop.gif",
+        "preview": "cook_carry-plate_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796096541339998168,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "7c619ef8df62b1551b728fbaa78b331626a688484cec4c52d07b2169c6efe77d",
+        "visualNotes": "긴 걸음과 같은 지지발이 반복된 초기안을 다시 그렸습니다. 두 손 높이를 유지해 접시를 받친 채 발을 짧게 들어 디디고 하중을 옮겨 안정되는 한 걸음입니다. 게임 메타데이터는 한 번 재생하고 검수 GIF는 두 주기를 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T03:42:21.339682+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        180,
+        140,
+        180,
+        280
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "cook-cooking-05",
@@ -12299,16 +12403,42 @@
         96,
         96
       ],
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "action": "handoff-food",
+      "direction": "left",
+      "species": "human",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "cook_handoff-food_01.png",
+          "cook_handoff-food_02.png",
+          "cook_handoff-food_03.png",
+          "cook_handoff-food_04.png"
+        ],
+        "metadata": "cook_handoff-food_animation.json",
+        "sheet": "cook_handoff-food_sheet.png",
+        "gif": "cook_handoff-food_loop.gif",
+        "preview": "cook_handoff-food_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796096458838175742,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "174e5b54e6b47e19b453f812e87fd8055f1c81550d8127d7705655d591e4c9cc",
+        "visualNotes": "가슴 가까이 모은 두 손을 높은 곳에 내밀고 팔을 내립니다. 부츠가 바닥을 지지합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T03:40:58.837890+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        190,
+        170,
+        310,
+        220
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "cook-cooking-06",
@@ -12322,16 +12452,42 @@
         96,
         96
       ],
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "action": "serve-food",
+      "direction": "left",
+      "species": "human",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "cook_serve-food_01.png",
+          "cook_serve-food_02.png",
+          "cook_serve-food_03.png",
+          "cook_serve-food_04.png"
+        ],
+        "metadata": "cook_serve-food_animation.json",
+        "sheet": "cook_serve-food_sheet.png",
+        "gif": "cook_serve-food_loop.gif",
+        "preview": "cook_serve-food_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796096459028044908,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "57abcb7e0ee364e6c1e094249f961cc9d34a1287ff50f8530dd92265af0830af",
+        "visualNotes": "두 손을 낮추면서 무릎과 골반을 함께 굽힙니다. 낮은 손과 눈높이는 높은 전달 동작과 구분됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T03:40:59.027704+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        220,
+        190,
+        270,
+        220
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "player-cooking-01",
@@ -68532,14 +68688,14 @@
       "revision": 0
     },
     "역할별 전용 애니메이션": {
-      "done": 48,
+      "done": 54,
       "total": 54,
-      "framesDone": 192,
+      "framesDone": 216,
       "framesTotal": 216,
       "unscoped": 0,
-      "generated": 48,
-      "filePassed": 48,
-      "visualPassed": 48,
+      "generated": 54,
+      "filePassed": 54,
+      "visualPassed": 54,
       "failed": 0,
       "revision": 0
     },
@@ -68701,14 +68857,14 @@
     }
   },
   "totals": {
-    "done": 775,
+    "done": 781,
     "total": 2344,
-    "framesDone": 1797,
+    "framesDone": 1821,
     "framesTotal": 6438,
     "unscoped": 0,
-    "generated": 775,
-    "filePassed": 775,
-    "visualPassed": 775,
+    "generated": 781,
+    "filePassed": 781,
+    "visualPassed": 781,
     "failed": 0,
     "revision": 0
   },
@@ -68806,12 +68962,6 @@
       "secretary-10-portrait-07",
       "secretary-10-portrait-08",
       "secretary-10-portrait-09",
-      "cook-cooking-01",
-      "cook-cooking-02",
-      "cook-cooking-03",
-      "cook-cooking-04",
-      "cook-cooking-05",
-      "cook-cooking-06",
       "adventurer-01-static-down",
       "adventurer-01-idle-down",
       "adventurer-01-walk-down",
@@ -70287,14 +70437,19 @@
       "monster-17-portrait-moved"
     ],
     "next": [
-      "cook-cooking-01",
-      "cook-cooking-02",
-      "cook-cooking-03",
+      "bram-portrait-dissatisfied",
+      "kyle-portrait-dissatisfied",
+      "adventurer-01-idle-down",
       "secretary-01-portrait-01",
       "secretary-01-portrait-02",
       "secretary-01-portrait-03"
     ],
     "history": [
+      {
+        "at": "2026-12-01T03:43:14.590259+00:00",
+        "title": "요리사 조리·배식 여섯 동작 게시",
+        "detail": "이번 실행 신규 67개·165프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 781/2344개·1821/6438프레임. 요리사의 독립된 앞치마·머리싸개와 신체 비율을 적용해 다지기·팬·국자·접시 운반·전달·낮은 배식을 제작했습니다. 다지기는 들어올리기와 회수를 구분하도록 다시 그렸습니다. 접시 운반은 짧은 한 걸음으로 설계하고 원본·18px·GIF를 재검수했습니다. 게임에서의 손 장착, 이동 및 호출은 미검증입니다. 신규 bram-portrait-06 1프레임, bram-portrait-07 1프레임, bram-portrait-09 1프레임, belpina-portrait-06 1프레임, belpina-portrait-07 1프레임, belpina-portrait-08 1프레임, kyle-portrait-03 1프레임, kyle-portrait-07 1프레임, kyle-portrait-08 1프레임, kyle-portrait-09 1프레임, player-portrait-02 1프레임, player-portrait-04 1프레임, player-portrait-06 1프레임, player-portrait-07 1프레임, player-portrait-08 1프레임, player-portrait-09 1프레임, cook-cooking-01 4프레임, cook-cooking-02 4프레임, cook-cooking-03 4프레임, cook-cooking-04 4프레임, cook-cooking-05 4프레임, cook-cooking-06 4프레임, player-cooking-01 4프레임, player-cooking-02 4프레임, player-cooking-03 4프레임, player-cooking-04 4프레임, player-cooking-05 4프레임, player-cooking-06 4프레임, player-work-01 4프레임, player-work-02 4프레임, player-work-03 4프레임, player-work-04 4프레임, player-work-05 4프레임, player-work-06 4프레임, player-work-07 4프레임, player-work-08 4프레임, player-work-09 4프레임, player-work-10 4프레임, player-work-11 4프레임, player-work-12 4프레임, player-work-13 4프레임, belpina-portrait-shy 1프레임, belpina-portrait-tired 1프레임, belpina-portrait-bewildered 1프레임, player-portrait-dissatisfied 1프레임, player-portrait-shy 1프레임, player-portrait-serious 1프레임, player-portrait-tired 1프레임, player-portrait-bewildered 1프레임, player-portrait-confident 1프레임, player-portrait-moved 1프레임, player-run-down 6프레임, player-run-left 6프레임, player-run-up 6프레임, player-run-right 6프레임, exp-kitchen-wooden-serving-tray 1프레임, exp-kitchen-dough-rolling-pin 1프레임, exp-kitchen-broth-steam-loop 4프레임, exp-kitchen-hearth-tongs 1프레임, exp-kitchen-earthen-bowl 1프레임, bram-dialogue-background 1프레임, kyle-dialogue-background 1프레임, player-dialogue-background 1프레임, cook-static-down 1프레임, cook-static-left 1프레임, cook-static-up 1프레임, cook-static-right 1프레임."
+      },
       {
         "at": "2026-12-01T03:37:18.769824+00:00",
         "title": "주인공 공통 감정·야간 집무실과 요리사 정지 에셋 게시",
@@ -71373,12 +71528,36 @@
       },
       "cook": {
         "directions": {
+          "cook-chop": {
+            "missing": [],
+            "pending": []
+          },
+          "cook-pan-toss": {
+            "missing": [],
+            "pending": []
+          },
+          "cook-stir": {
+            "missing": [],
+            "pending": []
+          },
+          "carry-plate": {
+            "missing": [],
+            "pending": []
+          },
+          "handoff-food": {
+            "missing": [],
+            "pending": []
+          },
+          "serve-food": {
+            "missing": [],
+            "pending": []
+          },
           "static": {
             "missing": [],
             "pending": []
           }
         },
-        "actionsPending": 6
+        "actionsPending": 0
       },
       "adventurer-01": {
         "directions": {
@@ -72534,6 +72713,36 @@
     },
     "statusHistory": [
       {
+        "at": "2026-12-01T03:44:24.902101+00:00",
+        "title": "조리대 요리 · 대기 → 완료",
+        "detail": "목 가까이 손을 들어 준비하고 두 무릎에 하중을 실으며 아래로 내립니다. 두 손을 펼쳐 낮추는 회복은 준비 자세와 구분됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T03:44:24.902101+00:00",
+        "title": "프라이팬 사용 · 대기 → 완료",
+        "detail": "허리 높이에서 손을 받친 채 몸을 낮추고 두 손을 높이 내민 뒤 떨어지는 무게를 받습니다. 머리싸개와 허리끈을 유지합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T03:44:24.902101+00:00",
+        "title": "국자 젓기 · 대기 → 완료",
+        "detail": "두 부츠와 보조 손이 유지되고, 일하는 손은 앞 위로 움직였다가 몸 안쪽으로 내려 원호를 이룹니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T03:44:24.902101+00:00",
+        "title": "접시 운반 · 대기 → 완료",
+        "detail": "긴 걸음과 같은 지지발이 반복된 초기안을 다시 그렸습니다. 두 손 높이를 유지해 접시를 받친 채 발을 짧게 들어 디디고 하중을 옮겨 안정되는 한 걸음입니다. 게임 메타데이터는 한 번 재생하고 검수 GIF는 두 주기를 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T03:44:24.902101+00:00",
+        "title": "음식 전달 · 대기 → 완료",
+        "detail": "가슴 가까이 모은 두 손을 높은 곳에 내밀고 팔을 내립니다. 부츠가 바닥을 지지합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T03:44:24.902101+00:00",
+        "title": "배식 및 서빙 · 대기 → 완료",
+        "detail": "두 손을 낮추면서 무릎과 골반을 함께 굽힙니다. 낮은 손과 눈높이는 높은 전달 동작과 구분됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
         "at": "2026-12-01T03:38:31.931464+00:00",
         "title": "주인공 · 불만 · 대기 → 완료",
         "detail": "후드를 옆으로 돌리고 허리 가까이 팔짱을 단단히 잡아 불만을 표현합니다. 턱을 괴는 의견과 손 위치가 다릅니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
@@ -72652,45 +72861,15 @@
         "at": "2026-12-01T03:30:06.751003+00:00",
         "title": "놀람 · 대기 → 완료",
         "detail": "올라간 눈썹과 열린 입, 물러선 어깨와 올라간 손으로 놀라는 순간을 보여 줍니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T03:30:06.751003+00:00",
-        "title": "웃음 · 대기 → 완료",
-        "detail": "눈을 감고 입을 열어 웃으며 가슴과 허리 앞에 손을 둡니다. 안경과 금테 재킷이 유지됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T03:30:06.751003+00:00",
-        "title": "슬픔 · 대기 → 완료",
-        "detail": "시선과 입꼬리를 내리고 손을 낮게 포개 슬픈 표정을 표현합니다. 안경과 얼굴 크기는 기본과 맞췄습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T03:30:06.751003+00:00",
-        "title": "윙크 · 대기 → 완료",
-        "detail": "한쪽 눈을 감고 다른 눈을 올립니다. 올라간 검지와 얼굴이 가볍게 장난하는 자세를 드러냅니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T03:30:06.751003+00:00",
-        "title": "브람 · 수리 작업대 배경 · 대기 → 완료",
-        "detail": "목재 아치, 낮은 작업대와 수리 도구, 가장자리의 호박색 불빛을 배치했습니다. 정면과 팔을 드는 표정에서도 인물 경계가 읽힙니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T03:30:06.751003+00:00",
-        "title": "카일 · 길드 기록실 배경 · 대기 → 완료",
-        "detail": "청회색 기록실과 가장자리의 가지런한 장부, 낮은 등불로 차분한 업무 공간을 보여 줍니다. 검은 머리와 남색 복장의 윤곽이 남습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T03:26:57.482038+00:00",
-        "title": "조리대 요리 · 대기 → 완료",
-        "detail": "보조 손이 한 높이에 머물고 반대 손이 위에서 짧게 내려와 다지기 동작이 읽힙니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
       }
     ],
     "schedulerRun": {
-      "at": "2026-12-01T03:37:50.467719+00:00",
+      "at": "2026-12-01T03:43:43.043771+00:00",
       "status": "produced",
-      "detail": "이번 실행 신규 61개·141프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 775/2344개·1797/6438프레임. 주인공 공통 감정 15종과 윙크 표시를 기존 ID로 연결하고 투명 PNG와 야간 집무실 배경을 176×192에서 확인했습니다. 기존 cook 역할에 별명과 중복 인물을 추가하지 않고 인간 조리 담당의 외형을 설계해 네 방향 정지 스프라이트를 검수했습니다. 인게임 역할 매핑과 실제 UI는 미검증입니다. 확정한 외형으로 조리 동작을 준비합니다. 신규 bram-portrait-06 1프레임, bram-portrait-07 1프레임, bram-portrait-09 1프레임, belpina-portrait-06 1프레임, belpina-portrait-07 1프레임, belpina-portrait-08 1프레임, kyle-portrait-03 1프레임, kyle-portrait-07 1프레임, kyle-portrait-08 1프레임, kyle-portrait-09 1프레임, player-portrait-02 1프레임, player-portrait-04 1프레임, player-portrait-06 1프레임, player-portrait-07 1프레임, player-portrait-08 1프레임, player-portrait-09 1프레임, player-cooking-01 4프레임, player-cooking-02 4프레임, player-cooking-03 4프레임, player-cooking-04 4프레임, player-cooking-05 4프레임, player-cooking-06 4프레임, player-work-01 4프레임, player-work-02 4프레임, player-work-03 4프레임, player-work-04 4프레임, player-work-05 4프레임, player-work-06 4프레임, player-work-07 4프레임, player-work-08 4프레임, player-work-09 4프레임, player-work-10 4프레임, player-work-11 4프레임, player-work-12 4프레임, player-work-13 4프레임, belpina-portrait-shy 1프레임, belpina-portrait-tired 1프레임, belpina-portrait-bewildered 1프레임, player-portrait-dissatisfied 1프레임, player-portrait-shy 1프레임, player-portrait-serious 1프레임, player-portrait-tired 1프레임, player-portrait-bewildered 1프레임, player-portrait-confident 1프레임, player-portrait-moved 1프레임, player-run-down 6프레임, player-run-left 6프레임, player-run-up 6프레임, player-run-right 6프레임, exp-kitchen-wooden-serving-tray 1프레임, exp-kitchen-dough-rolling-pin 1프레임, exp-kitchen-broth-steam-loop 4프레임, exp-kitchen-hearth-tongs 1프레임, exp-kitchen-earthen-bowl 1프레임, bram-dialogue-background 1프레임, kyle-dialogue-background 1프레임, player-dialogue-background 1프레임, cook-static-down 1프레임, cook-static-left 1프레임, cook-static-up 1프레임, cook-static-right 1프레임.",
-      "verifiedAssets": 775,
-      "verifiedFrames": 1797
+      "detail": "이번 실행 신규 67개·165프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 781/2344개·1821/6438프레임. 요리사의 독립된 앞치마·머리싸개와 신체 비율을 적용해 다지기·팬·국자·접시 운반·전달·낮은 배식을 제작했습니다. 다지기는 들어올리기와 회수를 구분하도록 다시 그렸습니다. 접시 운반은 짧은 한 걸음으로 설계하고 원본·18px·GIF를 재검수했습니다. 게임에서의 손 장착, 이동 및 호출은 미검증입니다. 신규 bram-portrait-06 1프레임, bram-portrait-07 1프레임, bram-portrait-09 1프레임, belpina-portrait-06 1프레임, belpina-portrait-07 1프레임, belpina-portrait-08 1프레임, kyle-portrait-03 1프레임, kyle-portrait-07 1프레임, kyle-portrait-08 1프레임, kyle-portrait-09 1프레임, player-portrait-02 1프레임, player-portrait-04 1프레임, player-portrait-06 1프레임, player-portrait-07 1프레임, player-portrait-08 1프레임, player-portrait-09 1프레임, cook-cooking-01 4프레임, cook-cooking-02 4프레임, cook-cooking-03 4프레임, cook-cooking-04 4프레임, cook-cooking-05 4프레임, cook-cooking-06 4프레임, player-cooking-01 4프레임, player-cooking-02 4프레임, player-cooking-03 4프레임, player-cooking-04 4프레임, player-cooking-05 4프레임, player-cooking-06 4프레임, player-work-01 4프레임, player-work-02 4프레임, player-work-03 4프레임, player-work-04 4프레임, player-work-05 4프레임, player-work-06 4프레임, player-work-07 4프레임, player-work-08 4프레임, player-work-09 4프레임, player-work-10 4프레임, player-work-11 4프레임, player-work-12 4프레임, player-work-13 4프레임, belpina-portrait-shy 1프레임, belpina-portrait-tired 1프레임, belpina-portrait-bewildered 1프레임, player-portrait-dissatisfied 1프레임, player-portrait-shy 1프레임, player-portrait-serious 1프레임, player-portrait-tired 1프레임, player-portrait-bewildered 1프레임, player-portrait-confident 1프레임, player-portrait-moved 1프레임, player-run-down 6프레임, player-run-left 6프레임, player-run-up 6프레임, player-run-right 6프레임, exp-kitchen-wooden-serving-tray 1프레임, exp-kitchen-dough-rolling-pin 1프레임, exp-kitchen-broth-steam-loop 4프레임, exp-kitchen-hearth-tongs 1프레임, exp-kitchen-earthen-bowl 1프레임, bram-dialogue-background 1프레임, kyle-dialogue-background 1프레임, player-dialogue-background 1프레임, cook-static-down 1프레임, cook-static-left 1프레임, cook-static-up 1프레임, cook-static-right 1프레임.",
+      "verifiedAssets": 781,
+      "verifiedFrames": 1821
     }
   },
-  "generatedAt": "2026-12-01T03:38:31.931464+00:00"
+  "generatedAt": "2026-12-01T03:44:24.902101+00:00"
 }
