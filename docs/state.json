@@ -8428,16 +8428,44 @@
         96
       ],
       "species": "human",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "direction": "left",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "player_eat_01.png",
+          "player_eat_02.png",
+          "player_eat_03.png",
+          "player_eat_04.png",
+          "player_eat_05.png",
+          "player_eat_06.png"
+        ],
+        "metadata": "player_eat_animation.json",
+        "sheet": "player_eat_sheet.png",
+        "gif": "player_eat_loop.gif",
+        "preview": "player_eat_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796092593994494889,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "05d640afd0598be397284e56f348fbf9ba1f99cab08b3e68097da09918a0c84e",
+        "visualNotes": "앞으로 숙여 손을 후드 아래에 가져가는 박자가 음주와 구분됩니다. 얼굴이 가려진 후드를 유지했고 3번 빵이 손에 붙고 4번부터 숨겨지는 합성을 96px와 18px에서 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T02:36:33.993837+00:00"
+      },
+      "verifiedFrames": 6,
+      "timing": [
+        210,
+        180,
+        160,
+        310,
+        210,
+        280
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "player-drink",
@@ -8453,16 +8481,44 @@
         96
       ],
       "species": "human",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "direction": "left",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "player_drink_01.png",
+          "player_drink_02.png",
+          "player_drink_03.png",
+          "player_drink_04.png",
+          "player_drink_05.png",
+          "player_drink_06.png"
+        ],
+        "metadata": "player_drink_animation.json",
+        "sheet": "player_drink_sheet.png",
+        "gif": "player_drink_loop.gif",
+        "preview": "player_drink_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796092594192033543,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "3a4e52b06cc92b4f1f0628a0570c81f4a4804bf8170cca21cf9c56920041cccb",
+        "visualNotes": "장갑과 후드가 뒤로 올라가는 한 모금을 확인했습니다. 실제 합성에서 병이 장갑과 연결되고 그립 기준으로 기울었다 돌아옵니다. 후드 안을 계속 가렸습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T02:36:34.191739+00:00"
+      },
+      "verifiedFrames": 6,
+      "timing": [
+        210,
+        170,
+        150,
+        300,
+        200,
+        270
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "player-read",
@@ -8771,16 +8827,40 @@
         96
       ],
       "species": "human",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "direction": "down",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "player_clean_01.png",
+          "player_clean_02.png",
+          "player_clean_03.png",
+          "player_clean_04.png"
+        ],
+        "metadata": "player_clean_animation.json",
+        "sheet": "player_clean_sheet.png",
+        "gif": "player_clean_loop.gif",
+        "preview": "player_clean_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796092594370790652,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "8ed539eb0bb71881709db7e70f55994cb6d42317084f73555b9f9f777ec89a5a",
+        "visualNotes": "두 발과 굽힌 무릎이 하중을 받으며 두 팔의 쓸기 궤적이 낮게 좌우로 바뀝니다. 망토와 후드가 몸통 회전을 따라오고 원래 준비로 연결됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T02:36:34.370526+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        200,
+        210,
+        250,
+        170
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "secretary-01-portrait-01",
@@ -63512,16 +63592,16 @@
         "preview": "belpina_run_preview.png"
       },
       "errors": [],
-      "updated": 1796091260869292545,
+      "updated": 1796092595276270901,
       "quality": {
         "filesGenerated": true,
         "fileCheck": "passed",
         "visualCheck": "passed",
         "motionRuleset": "motion-v1",
         "motionFindings": [],
-        "signature": "6182d411dbfca723b204671d15fd5025332722fec507be063318af841bf3631e",
-        "visualNotes": "화면 왼발과 오른발이 반 주기마다 지지하고 반대편 팔이 앞에 옵니다. 양발이 뜨는 두 구간에서 날개는 접힌 상태입니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
-        "visualCheckedAt": "2026-12-01T02:14:20.868983+00:00"
+        "signature": "56c8b58a082573a333fa42981b12f6da25173d0f36a604b7974c6621714333c9",
+        "visualNotes": "이슈 #14. 정면 정지 기준의 넓은 머리와 아이보리 뿔 간격에 맞춰 6장을 전신 재작화했습니다. 상단 25행 폭 41/40/44/41/40/45px. 5장 영역 570→780px로 복구했습니다. 접지 1·2번과 4·5번의 반대 팔, 3·6번 두 발의 공중과 접힌 날개를 원본·18px에서 검수했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T02:36:33.589224+00:00"
       },
       "verifiedFrames": 6,
       "timing": [
@@ -63532,7 +63612,14 @@
         90,
         80
       ],
-      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다.",
+      "review": {
+        "pending": false,
+        "note": "검수 기준 커밋 `806fa8d1990f42bee77a8083cbec78a1d5793bf9` (2026-12-01). R09 / motion-v1. #2의 브람 수정과는 별개의 벨피나 신규 모션이며, 열린 이슈 및 벨피나 검색에서 동일 항목을 찾지 못함.\n\n- 기준: `docs/assets/belpina-static-down/belpina-static-down.png` (96×96 정면 정지).\n- 대상: `docs/assets/belpina-run-down/belpina_run_sheet.png`의 1~6번, 특히 `docs/assets/belpina-run-down/belpina_run_01.png`, `docs/assets/belpina-run-down/belpina_run_05.png` 실제 개별 PNG도 열어 비교. 정면 얼굴 주변 및 좌우 뿔 배치가 정지 기준보다 좁아 보임. 하중을 받는 5번에서도 머리 실루엣이 축소됨.\n- 실측: 시트의 각 96×96 셀 및 정지 PNG에서 alpha>127인 최상단부터 25행의 불투명 영역 가로 바운딩 폭을 동일 방식으로 측정. 정지 43px(전체 높이 85px), 달리기 1~6번 39/38/39/37/35/39px. 5번 전체 높이 83px인데 상단 폭 35px(-18.6%), 상단 영역 픽셀 수 793→570. 머리카락을 포함한 실루엣 측정이며 실제 두개골 크기/골격 변화의 직접 측정은 아님. 정상적인 달리기 기울임·머리카락 관성은 허용하되 정면에서 양쪽 뿔/얼굴 자체가 지나치게 좁아지는 외형 차이는 수정 대상으로 판단.\n- 수정 기준: 정면 기준 원화의 얼굴·뿔 간격·머리 비율 및 체형을 보존해 필요한 프레임만 재작화. 머리카락/의상의 자연스러운 움직임과 하중에 따른 높이 변화는 유지. 좌우/후면 달리기는 기준과 비교하되 정상 원근을 오류로 보지 말고 확인된 문제만 수정. PNG 개별 프레임·시트·GIF·JSON 및 확대/18px 출력과 루프를 재검수하고 수정 전후 증거를 남길 것. 다른 정상 에셋 재작업 불필요. 이번 검수의 실제 GIF 재생·게임 렌더링은 미검증.",
+        "at": "2026-12-01T02:23:11Z",
+        "source": "github",
+        "url": "https://github.com/skycca12-cpu/Guild-Assets/issues/14"
+      }
     },
     {
       "id": "belpina-run-left",
@@ -63620,16 +63707,16 @@
         "preview": "belpina_run_preview.png"
       },
       "errors": [],
-      "updated": 1796091261104684976,
+      "updated": 1796092596003281933,
       "quality": {
         "filesGenerated": true,
         "fileCheck": "passed",
         "visualCheck": "passed",
         "motionRuleset": "motion-v1",
         "motionFindings": [],
-        "signature": "54ef334ff2160cd87f9c784319ef8766e3e0167a3b58bd2560fff63c4d953b43",
-        "visualNotes": "후향에서 양발의 접지와 반대편 팔이 하중 구간을 따라 교대합니다. 머리 레이어와 날개, 어두운 청록색 치맛단을 유지합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
-        "visualCheckedAt": "2026-12-01T02:14:21.104322+00:00"
+        "signature": "0b12a070ba050d032fca8f697db9cb4bec0c409fd4345e3e605507759e1a8ea8",
+        "visualNotes": "이슈 #14. 후향에서도 뿔의 간격이 줄어든 점을 확인해 6장을 별도로 다시 그렸습니다. 머리 상단 폭이 33~37px에서 40~42px로 커졌습니다. 좌우 지지와 반대 팔, 후면 금색 밑단과 접힌 날개, 앞 장식이 보이지 않는 후면을 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T02:36:33.793622+00:00"
       },
       "verifiedFrames": 6,
       "timing": [
@@ -63640,7 +63727,14 @@
         90,
         80
       ],
-      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다.",
+      "review": {
+        "pending": false,
+        "note": "검수 기준 커밋 `806fa8d1990f42bee77a8083cbec78a1d5793bf9` (2026-12-01). R09 / motion-v1. #2의 브람 수정과는 별개의 벨피나 신규 모션이며, 열린 이슈 및 벨피나 검색에서 동일 항목을 찾지 못함.\n\n- 기준: `docs/assets/belpina-static-down/belpina-static-down.png` (96×96 정면 정지).\n- 대상: `docs/assets/belpina-run-down/belpina_run_sheet.png`의 1~6번, 특히 `docs/assets/belpina-run-down/belpina_run_01.png`, `docs/assets/belpina-run-down/belpina_run_05.png` 실제 개별 PNG도 열어 비교. 정면 얼굴 주변 및 좌우 뿔 배치가 정지 기준보다 좁아 보임. 하중을 받는 5번에서도 머리 실루엣이 축소됨.\n- 실측: 시트의 각 96×96 셀 및 정지 PNG에서 alpha>127인 최상단부터 25행의 불투명 영역 가로 바운딩 폭을 동일 방식으로 측정. 정지 43px(전체 높이 85px), 달리기 1~6번 39/38/39/37/35/39px. 5번 전체 높이 83px인데 상단 폭 35px(-18.6%), 상단 영역 픽셀 수 793→570. 머리카락을 포함한 실루엣 측정이며 실제 두개골 크기/골격 변화의 직접 측정은 아님. 정상적인 달리기 기울임·머리카락 관성은 허용하되 정면에서 양쪽 뿔/얼굴 자체가 지나치게 좁아지는 외형 차이는 수정 대상으로 판단.\n- 수정 기준: 정면 기준 원화의 얼굴·뿔 간격·머리 비율 및 체형을 보존해 필요한 프레임만 재작화. 머리카락/의상의 자연스러운 움직임과 하중에 따른 높이 변화는 유지. 좌우/후면 달리기는 기준과 비교하되 정상 원근을 오류로 보지 말고 확인된 문제만 수정. PNG 개별 프레임·시트·GIF·JSON 및 확대/18px 출력과 루프를 재검수하고 수정 전후 증거를 남길 것. 다른 정상 에셋 재작업 불필요. 이번 검수의 실제 GIF 재생·게임 렌더링은 미검증.",
+        "at": "2026-12-01T02:23:11Z",
+        "source": "github",
+        "url": "https://github.com/skycca12-cpu/Guild-Assets/issues/14"
+      }
     },
     {
       "id": "belpina-run-right",
@@ -67173,14 +67267,14 @@
       "revision": 0
     },
     "공통 생활 애니메이션": {
-      "done": 209,
+      "done": 212,
       "total": 216,
-      "framesDone": 1004,
+      "framesDone": 1020,
       "framesTotal": 1044,
       "unscoped": 0,
-      "generated": 209,
-      "filePassed": 209,
-      "visualPassed": 209,
+      "generated": 212,
+      "filePassed": 212,
+      "visualPassed": 212,
       "failed": 0,
       "revision": 0
     },
@@ -67366,14 +67460,14 @@
     }
   },
   "totals": {
-    "done": 711,
+    "done": 714,
     "total": 2332,
-    "framesDone": 1640,
+    "framesDone": 1656,
     "framesTotal": 6423,
     "unscoped": 0,
-    "generated": 711,
-    "filePassed": 711,
-    "visualPassed": 711,
+    "generated": 714,
+    "filePassed": 714,
+    "visualPassed": 714,
     "failed": 0,
     "revision": 0
   },
@@ -67397,9 +67491,6 @@
       "player-portrait-07",
       "player-portrait-08",
       "player-portrait-09",
-      "player-eat",
-      "player-drink",
-      "player-clean",
       "secretary-01-portrait-01",
       "secretary-01-portrait-02",
       "secretary-01-portrait-03",
@@ -69004,14 +69095,19 @@
       "player-run-right"
     ],
     "next": [
-      "player-eat",
-      "player-drink",
-      "player-clean",
       "belpina-portrait-06",
       "belpina-portrait-07",
-      "belpina-portrait-08"
+      "belpina-portrait-08",
+      "belpina-portrait-shy",
+      "belpina-portrait-tired",
+      "belpina-portrait-bewildered"
     ],
     "history": [
+      {
+        "at": "2026-12-01T02:37:12.536352+00:00",
+        "title": "이슈 #14 벨피나 달리기 수정과 주인공 생활 동작",
+        "detail": "이번 실행 신규 40개·152프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 5개·24프레임. 누적 714/2332개·1656/6423프레임. 벨피나 정면·후면 달리기 각 6장을 이슈 #14 범위에서 다시 그려 뿔 간격과 머리 부피를 맞췄습니다. 이 12장은 이번 실행 중간에 먼저 게시한 두 동작의 교체로 신규에 추가 집계하지 않습니다. 좌·우향은 기존 프레임과 서명을 유지했습니다. 주인공 식사·음주·청소를 검수했습니다. 실행 시작 이전부터 완료된 브람 5개·24장의 이슈 #2 교체를 신규에서 제외합니다. 초기 재검수 후보는 수정한 최종 PNG·GIF와 별도로 집계했고 최종 미게시 후보 0개입니다. 가구 진입·충돌, 접수 소품, 그림 크롭과 잔 그립은 게임에서 검증해야 합니다. 다음은 벨피나 남은 표정과 주인공 조리 동작입니다. 신규 belpina-sit 4프레임, belpina-seated 4프레임, belpina-stand 4프레임, belpina-eat 6프레임, belpina-drink 6프레임, belpina-read 4프레임, belpina-sleep 4프레임, belpina-wake 4프레임, belpina-carry 4프레임, belpina-deliver 4프레임, player-sit 4프레임, player-seated 4프레임, player-stand 4프레임, player-eat 6프레임, player-drink 6프레임, player-read 4프레임, player-sleep 4프레임, player-wake 4프레임, player-carry 4프레임, player-deliver 4프레임, player-clean 4프레임, belpina-reception-01 4프레임, belpina-reception-02 4프레임, belpina-reception-03 4프레임, belpina-reception-04 4프레임, belpina-reception-05 4프레임, belpina-reception-06 4프레임, belpina-reception-07 4프레임, belpina-portrait-dissatisfied 1프레임, belpina-portrait-confident 1프레임, belpina-portrait-moved 1프레임, belpina-run-down 6프레임, belpina-run-left 6프레임, belpina-run-up 6프레임, belpina-run-right 6프레임, exp-livestock-shelter-wide-down 1프레임, exp-livestock-shelter-wide-left 1프레임, exp-livestock-shelter-wide-up 1프레임, exp-livestock-shelter-wide-right 1프레임, belpina-dialogue-background 1프레임. 교체 bram-sit 4프레임, bram-seated 4프레임, bram-stand 4프레임, bram-eat 6프레임, bram-drink 6프레임."
+      },
       {
         "at": "2026-12-01T02:26:52.800128+00:00",
         "title": "주인공 생활 동작과 벨피나 대화 배경",
@@ -69903,6 +69999,14 @@
             "missing": [],
             "pending": []
           },
+          "eat": {
+            "missing": [],
+            "pending": []
+          },
+          "drink": {
+            "missing": [],
+            "pending": []
+          },
           "read": {
             "missing": [],
             "pending": []
@@ -69923,6 +70027,10 @@
             "missing": [],
             "pending": []
           },
+          "clean": {
+            "missing": [],
+            "pending": []
+          },
           "run": {
             "missing": [
               "down",
@@ -69933,7 +70041,7 @@
             "pending": []
           }
         },
-        "actionsPending": 26
+        "actionsPending": 23
       },
       "secretary-01": {
         "directions": {},
@@ -71133,6 +71241,21 @@
     },
     "statusHistory": [
       {
+        "at": "2026-12-01T02:38:14.977120+00:00",
+        "title": "주인공 식사 · 대기 → 완료",
+        "detail": "앞으로 숙여 손을 후드 아래에 가져가는 박자가 음주와 구분됩니다. 얼굴이 가려진 후드를 유지했고 3번 빵이 손에 붙고 4번부터 숨겨지는 합성을 96px와 18px에서 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T02:38:14.977120+00:00",
+        "title": "주인공 음주 · 대기 → 완료",
+        "detail": "장갑과 후드가 뒤로 올라가는 한 모금을 확인했습니다. 실제 합성에서 병이 장갑과 연결되고 그립 기준으로 기울었다 돌아옵니다. 후드 안을 계속 가렸습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T02:38:14.977120+00:00",
+        "title": "주인공 청소 및 정리 · 대기 → 완료",
+        "detail": "두 발과 굽힌 무릎이 하중을 받으며 두 팔의 쓸기 궤적이 낮게 좌우로 바뀝니다. 망토와 후드가 몸통 회전을 따라오고 원래 준비로 연결됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
         "at": "2026-12-01T02:27:54.683444+00:00",
         "title": "주인공 앉기 · 대기 → 완료",
         "detail": "후드 안을 검게 유지합니다. 골반이 뒤로 낮아지고 무릎과 발목이 굽으며 망토가 좌면까지 따라옵니다. 착석 유지와 같은 부츠 접지를 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
@@ -71266,30 +71389,15 @@
         "at": "2026-12-01T02:16:05.186606+00:00",
         "title": "벨피나 일어서기 · 대기 → 완료",
         "detail": "가슴이 앞으로 기울고 하중을 두 발로 받은 뒤 치마 아래 무릎이 펴집니다. 뿔·뒷머리·라벤더 소매의 외곽을 유지합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T02:16:05.186606+00:00",
-        "title": "벨피나 식사 · 대기 → 완료",
-        "detail": "손이 입을 향하면서 시선과 머리가 앞쪽으로 내려오는 한입이 보입니다. 좌향 한쪽 뿔, 치맛단, 접힌 날개와 두 발을 유지했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T02:16:05.186606+00:00",
-        "title": "벨피나 독서 · 대기 → 완료",
-        "detail": "한 손이 책을 받치는 높이와 발을 유지하고 반대 손목이 페이지를 넘깁니다. 책을 빼도 손의 역할이 구분되며 실제 승인 장부 PNG를 합성해 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T02:16:05.186606+00:00",
-        "title": "벨피나 수면 · 대기 → 완료",
-        "detail": "눈을 감은 옆 자세에서 팔뚝으로 얼굴을 받치고 몸과 신발이 같은 매트리스에 놓입니다. 위쪽 어깨와 접힌 날개가 늦게 움직이며 차분하게 돌아옵니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
       }
     ],
     "schedulerRun": {
-      "at": "2026-12-01T02:27:17.660741+00:00",
+      "at": "2026-12-01T02:37:37.639911+00:00",
       "status": "produced",
-      "detail": "이번 실행 신규 37개·136프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 5개·24프레임. 누적 711/2332개·1640/6423프레임. 주인공 착석 3개·수면/기상·독서·운반·전달을 확정된 얼굴 없는 후드와 같은 부츠·망토로 제작했습니다. 검수 증빙에서 눈 설명을 후드와 흉곽의 실제 움직임으로 고쳤습니다. 벨피나 배경은 지하 휴게실 시안으로, 검수한 표정 4개와 대화·비서 공용 레이어 순서를 확인했습니다. 주인공 식사·음주·청소를 이어서 제작합니다. 신규 belpina-sit 4프레임, belpina-seated 4프레임, belpina-stand 4프레임, belpina-eat 6프레임, belpina-drink 6프레임, belpina-read 4프레임, belpina-sleep 4프레임, belpina-wake 4프레임, belpina-carry 4프레임, belpina-deliver 4프레임, player-sit 4프레임, player-seated 4프레임, player-stand 4프레임, player-read 4프레임, player-sleep 4프레임, player-wake 4프레임, player-carry 4프레임, player-deliver 4프레임, belpina-reception-01 4프레임, belpina-reception-02 4프레임, belpina-reception-03 4프레임, belpina-reception-04 4프레임, belpina-reception-05 4프레임, belpina-reception-06 4프레임, belpina-reception-07 4프레임, belpina-portrait-dissatisfied 1프레임, belpina-portrait-confident 1프레임, belpina-portrait-moved 1프레임, belpina-run-down 6프레임, belpina-run-left 6프레임, belpina-run-up 6프레임, belpina-run-right 6프레임, exp-livestock-shelter-wide-down 1프레임, exp-livestock-shelter-wide-left 1프레임, exp-livestock-shelter-wide-up 1프레임, exp-livestock-shelter-wide-right 1프레임, belpina-dialogue-background 1프레임. 교체 bram-sit 4프레임, bram-seated 4프레임, bram-stand 4프레임, bram-eat 6프레임, bram-drink 6프레임.",
-      "verifiedAssets": 711,
-      "verifiedFrames": 1640
+      "detail": "이번 실행 신규 40개·152프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 5개·24프레임. 누적 714/2332개·1656/6423프레임. 벨피나 정면·후면 달리기 각 6장을 이슈 #14 범위에서 다시 그려 뿔 간격과 머리 부피를 맞췄습니다. 이 12장은 이번 실행 중간에 먼저 게시한 두 동작의 교체로 신규에 추가 집계하지 않습니다. 좌·우향은 기존 프레임과 서명을 유지했습니다. 주인공 식사·음주·청소를 검수했습니다. 실행 시작 이전부터 완료된 브람 5개·24장의 이슈 #2 교체를 신규에서 제외합니다. 초기 재검수 후보는 수정한 최종 PNG·GIF와 별도로 집계했고 최종 미게시 후보 0개입니다. 가구 진입·충돌, 접수 소품, 그림 크롭과 잔 그립은 게임에서 검증해야 합니다. 다음은 벨피나 남은 표정과 주인공 조리 동작입니다. 신규 belpina-sit 4프레임, belpina-seated 4프레임, belpina-stand 4프레임, belpina-eat 6프레임, belpina-drink 6프레임, belpina-read 4프레임, belpina-sleep 4프레임, belpina-wake 4프레임, belpina-carry 4프레임, belpina-deliver 4프레임, player-sit 4프레임, player-seated 4프레임, player-stand 4프레임, player-eat 6프레임, player-drink 6프레임, player-read 4프레임, player-sleep 4프레임, player-wake 4프레임, player-carry 4프레임, player-deliver 4프레임, player-clean 4프레임, belpina-reception-01 4프레임, belpina-reception-02 4프레임, belpina-reception-03 4프레임, belpina-reception-04 4프레임, belpina-reception-05 4프레임, belpina-reception-06 4프레임, belpina-reception-07 4프레임, belpina-portrait-dissatisfied 1프레임, belpina-portrait-confident 1프레임, belpina-portrait-moved 1프레임, belpina-run-down 6프레임, belpina-run-left 6프레임, belpina-run-up 6프레임, belpina-run-right 6프레임, exp-livestock-shelter-wide-down 1프레임, exp-livestock-shelter-wide-left 1프레임, exp-livestock-shelter-wide-up 1프레임, exp-livestock-shelter-wide-right 1프레임, belpina-dialogue-background 1프레임. 교체 bram-sit 4프레임, bram-seated 4프레임, bram-stand 4프레임, bram-eat 6프레임, bram-drink 6프레임.",
+      "verifiedAssets": 714,
+      "verifiedFrames": 1656
     }
   },
-  "generatedAt": "2026-12-01T02:27:54.683444+00:00"
+  "generatedAt": "2026-12-01T02:38:14.977120+00:00"
 }

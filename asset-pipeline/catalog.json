@@ -2970,7 +2970,8 @@
       96,
       96
     ],
-    "species": "human"
+    "species": "human",
+    "direction": "left"
   },
   {
     "id": "player-drink",
@@ -2985,7 +2986,8 @@
       96,
       96
     ],
-    "species": "human"
+    "species": "human",
+    "direction": "left"
   },
   {
     "id": "player-read",
@@ -3095,7 +3097,8 @@
       96,
       96
     ],
-    "species": "human"
+    "species": "human",
+    "direction": "down"
   },
   {
     "id": "secretary-01-portrait-01",

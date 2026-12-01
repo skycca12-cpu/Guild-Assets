@@ -1,0 +1,29 @@
+{
+  "pngs": [
+    "player_drink_01.png",
+    "player_drink_02.png",
+    "player_drink_03.png",
+    "player_drink_04.png",
+    "player_drink_05.png",
+    "player_drink_06.png"
+  ],
+  "durationsMs": [
+    210,
+    170,
+    150,
+    300,
+    200,
+    270
+  ],
+  "footAnchor": {
+    "x": 48,
+    "y": 92
+  },
+  "sheet": "player_drink_sheet.png",
+  "gif": "player_drink_loop.gif",
+  "gifLayout": "elena-review",
+  "preview": "player_drink_preview.png",
+  "sourceMetadata": "player_drink_animation.json",
+  "loop": true,
+  "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
+}
