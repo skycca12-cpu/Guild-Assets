@@ -54812,16 +54812,26 @@
       "expression": "surprise",
       "species": "dwarf",
       "role": "craft-courier",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "adventurer-03-portrait-surprise.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796102881619250706,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "f8b64e89a39187283e8c84f12668c983c9df3f428f1fbcd7e3a8357f3c37aafe",
+        "visualNotes": "눈과 입이 커지고 반사적으로 든 손바닥의 다섯 손가락이 보입니다. 낮은 손과 가방은 배경에 떠 보이지 않습니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다.",
+        "visualCheckedAt": "2026-12-01T05:28:01.618850+00:00"
+      },
+      "verifiedFrames": 1,
+      "portraitCrop": "waist-to-bottom-edge",
+      "notes": "512×512 투명 상반신 초상화. 의상이 카드 하단에 자연스럽게 이어집니다."
     },
     {
       "id": "adventurer-03-portrait-flustered",
@@ -54838,16 +54848,26 @@
       "expression": "flustered",
       "species": "dwarf",
       "role": "craft-courier",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "adventurer-03-portrait-flustered.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796102882171303731,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "fd840a2bc883d9f0c7cc98b6f5443950ec84720de0bcbaedee3a96b60d6db245",
+        "visualNotes": "비낀 눈길과 붉어진 뺨, 머리 근처의 손으로 당황을 드러냅니다. 낮은 손과 가방에는 프레임 아래와 여백이 남습니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다.",
+        "visualCheckedAt": "2026-12-01T05:28:02.170969+00:00"
+      },
+      "verifiedFrames": 1,
+      "portraitCrop": "waist-to-bottom-edge",
+      "notes": "512×512 투명 상반신 초상화. 의상이 카드 하단에 자연스럽게 이어집니다."
     },
     {
       "id": "adventurer-03-portrait-angry",
@@ -54864,16 +54884,26 @@
       "expression": "angry",
       "species": "dwarf",
       "role": "craft-courier",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "adventurer-03-portrait-angry.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796102880524470238,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "42b4954ca3533bd4ac1a54a2182791e92b2a74721a62cce4dec6d91aabc3cf48",
+        "visualNotes": "찡그린 눈썹과 움켜쥔 아래 손이 진지함과 구분됩니다. 손과 허리 가방은 온전히 보이고 작업복은 하단까지 이어집니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다.",
+        "visualCheckedAt": "2026-12-01T05:28:00.524069+00:00"
+      },
+      "verifiedFrames": 1,
+      "portraitCrop": "waist-to-bottom-edge",
+      "notes": "512×512 투명 상반신 초상화. 의상이 카드 하단에 자연스럽게 이어집니다."
     },
     {
       "id": "adventurer-03-portrait-dissatisfied",
@@ -54916,16 +54946,26 @@
       "expression": "sad",
       "species": "dwarf",
       "role": "craft-courier",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "adventurer-03-portrait-sad.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796102881088156263,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "700134807df14dfe6433bcb7ead582c7e686e7ab22b8c1469a85d200856fca0a",
+        "visualNotes": "시선과 어깨가 내려가고 아래 손목을 구부려 손가락과 가방의 밑면을 하단보다 위에서 완결했습니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다.",
+        "visualCheckedAt": "2026-12-01T05:28:01.087506+00:00"
+      },
+      "verifiedFrames": 1,
+      "portraitCrop": "waist-to-bottom-edge",
+      "notes": "512×512 투명 상반신 초상화. 의상이 카드 하단에 자연스럽게 이어집니다."
     },
     {
       "id": "adventurer-03-portrait-shy",
@@ -72458,14 +72498,14 @@
       "revision": 0
     },
     "초상화": {
-      "done": 223,
+      "done": 227,
       "total": 733,
-      "framesDone": 223,
+      "framesDone": 227,
       "framesTotal": 733,
       "unscoped": 0,
-      "generated": 223,
-      "filePassed": 223,
-      "visualPassed": 223,
+      "generated": 227,
+      "filePassed": 227,
+      "visualPassed": 227,
       "failed": 0,
       "revision": 0
     },
@@ -72639,14 +72679,14 @@
     }
   },
   "totals": {
-    "done": 955,
+    "done": 959,
     "total": 2369,
-    "framesDone": 2257,
+    "framesDone": 2261,
     "framesTotal": 6491,
     "unscoped": 0,
-    "generated": 955,
-    "filePassed": 955,
-    "visualPassed": 955,
+    "generated": 959,
+    "filePassed": 959,
+    "visualPassed": 959,
     "failed": 0,
     "revision": 0
   },
@@ -73723,11 +73763,7 @@
       "adventurer-02-portrait-bewildered",
       "adventurer-02-portrait-confident",
       "adventurer-02-portrait-moved",
-      "adventurer-03-portrait-surprise",
-      "adventurer-03-portrait-flustered",
-      "adventurer-03-portrait-angry",
       "adventurer-03-portrait-dissatisfied",
-      "adventurer-03-portrait-sad",
       "adventurer-03-portrait-shy",
       "adventurer-03-portrait-tired",
       "adventurer-03-portrait-bewildered",
@@ -74078,6 +74114,11 @@
       "secretary-03-portrait-06"
     ],
     "history": [
+      {
+        "at": "2026-12-01T05:28:57.703330+00:00",
+        "title": "초상화 하단 전후 비교 및 모험가 3 표정 4종 추가",
+        "detail": "이번 실행 신규 56개·148프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 30개·30프레임. 누적 959/2369개·2261/6491프레임. 모험가 1·3, 카일, 에단, 비서 후보 1의 기존 초상화 30종을 하단 옷자락과 손·허리 소품을 재작화하여 교체했습니다. 수정을 원본과 176×192 카드에서 대조했습니다. 모험가 3의 화남·슬픔·놀람·당황도 전달소 배경과 함께 실제 표시 크기 검수를 통과했습니다. 비서 후보 2 전체 감정 16종과 기록실 배경, 토끼 수인 4방향 걷기·달리기, 드워프 13개 생활 동작, 확장 환경 8종을 확인했습니다. 실제 게임 배치와 트리거는 미검증입니다. 신규 secretary-02-portrait-01 1프레임, secretary-02-portrait-02 1프레임, secretary-02-portrait-03 1프레임, secretary-02-portrait-04 1프레임, secretary-02-portrait-05 1프레임, secretary-02-portrait-06 1프레임, secretary-02-portrait-07 1프레임, secretary-02-portrait-08 1프레임, secretary-02-portrait-09 1프레임, adventurer-03-common-435 4프레임, adventurer-03-common-436 4프레임, adventurer-03-common-437 4프레임, adventurer-03-common-438 6프레임, adventurer-03-common-439 6프레임, adventurer-03-common-440 4프레임, adventurer-03-common-441 4프레임, adventurer-03-common-442 4프레임, adventurer-03-common-443 4프레임, adventurer-03-common-444 4프레임, adventurer-03-common-445 4프레임, adventurer-03-common-446 6프레임, adventurer-03-common-447 6프레임, adventurer-04-walk-down 6프레임, adventurer-04-walk-left 6프레임, adventurer-04-walk-up 6프레임, adventurer-04-walk-right 6프레임, secretary-02-portrait-dissatisfied 1프레임, secretary-02-portrait-shy 1프레임, secretary-02-portrait-serious 1프레임, secretary-02-portrait-tired 1프레임, secretary-02-portrait-bewildered 1프레임, secretary-02-portrait-confident 1프레임, secretary-02-portrait-moved 1프레임, adventurer-03-portrait-gentle-smile 1프레임, adventurer-03-portrait-broad-laugh 1프레임, adventurer-03-portrait-surprise 1프레임, adventurer-03-portrait-flustered 1프레임, adventurer-03-portrait-angry 1프레임, adventurer-03-portrait-sad 1프레임, adventurer-03-portrait-serious 1프레임, adventurer-03-portrait-thoughtful 1프레임, adventurer-03-portrait-confident 1프레임, exp-village-oak-felled-log 1프레임, exp-village-orchard-summer-pear 1프레임, exp-village-orchard-fallen-pears 1프레임, exp-weather-oak-leaf-fall 6프레임, exp-village-oak-sapling 1프레임, exp-village-orchard-frost-leaf-litter 1프레임, exp-village-oak-winter 1프레임, exp-farm-herb-drying-rack 1프레임, adventurer-04-run-right 6프레임, adventurer-04-run-up 6프레임, adventurer-04-run-left 6프레임, secretary-02-dialogue-background 1프레임, adventurer-04-run-down 6프레임, adventurer-03-dialogue-background 1프레임. 교체 kyle-portrait-01 1프레임, kyle-portrait-02 1프레임, kyle-portrait-05 1프레임, secretary-01-portrait-08 1프레임, adventurer-01-portrait 1프레임, adventurer-03-portrait 1프레임, kyle-portrait-serious 1프레임, kyle-portrait-adjust-glasses 1프레임, kyle-portrait-sweat-after-mistake 1프레임, ethan-portrait-neutral 1프레임, ethan-portrait-serious 1프레임, ethan-portrait-confident 1프레임, ethan-portrait-sigh 1프레임, ethan-portrait-absurdity 1프레임, ethan-portrait-deadpan 1프레임, secretary-01-portrait-confident 1프레임, adventurer-01-portrait-gentle-smile 1프레임, adventurer-01-portrait-broad-laugh 1프레임, adventurer-01-portrait-surprise 1프레임, adventurer-01-portrait-flustered 1프레임, adventurer-01-portrait-angry 1프레임, adventurer-01-portrait-dissatisfied 1프레임, adventurer-01-portrait-sad 1프레임, adventurer-01-portrait-shy 1프레임, adventurer-01-portrait-serious 1프레임, adventurer-01-portrait-thoughtful 1프레임, adventurer-01-portrait-tired 1프레임, adventurer-01-portrait-bewildered 1프레임, adventurer-01-portrait-confident 1프레임, adventurer-01-portrait-moved 1프레임."
+      },
       {
         "at": "2026-12-01T05:24:43.327344+00:00",
         "title": "모험가 3 초상화 하단·생활 동작 및 토끼 수인 정면 달리기",
@@ -76480,6 +76521,26 @@
     },
     "statusHistory": [
       {
+        "at": "2026-12-01T05:30:37.979671+00:00",
+        "title": "모험가 3 · 놀람 · 대기 → 완료",
+        "detail": "눈과 입이 커지고 반사적으로 든 손바닥의 다섯 손가락이 보입니다. 낮은 손과 가방은 배경에 떠 보이지 않습니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
+      },
+      {
+        "at": "2026-12-01T05:30:37.979671+00:00",
+        "title": "모험가 3 · 당황 · 대기 → 완료",
+        "detail": "비낀 눈길과 붉어진 뺨, 머리 근처의 손으로 당황을 드러냅니다. 낮은 손과 가방에는 프레임 아래와 여백이 남습니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
+      },
+      {
+        "at": "2026-12-01T05:30:37.979671+00:00",
+        "title": "모험가 3 · 화남 · 대기 → 완료",
+        "detail": "찡그린 눈썹과 움켜쥔 아래 손이 진지함과 구분됩니다. 손과 허리 가방은 온전히 보이고 작업복은 하단까지 이어집니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
+      },
+      {
+        "at": "2026-12-01T05:30:37.979671+00:00",
+        "title": "모험가 3 · 슬픔 · 대기 → 완료",
+        "detail": "시선과 어깨가 내려가고 아래 손목을 구부려 손가락과 가방의 밑면을 하단보다 위에서 완결했습니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
+      },
+      {
         "at": "2026-12-01T05:26:19.104313+00:00",
         "title": "모험가 3 수면 · 대기 → 완료",
         "detail": "옆으로 누워 팔과 엉덩이가 지지를 유지합니다. 닫힌 눈과 가슴·목수건의 작은 움직임으로 수면 호흡이 읽힙니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
@@ -76608,35 +76669,15 @@
         "at": "2026-12-01T05:17:15.256071+00:00",
         "title": "비서 후보 2 · 부끄러움 · 대기 → 완료",
         "detail": "얼굴을 비키고 붉어진 표정, 온전한 두 손의 손끝이 맞닿습니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
-      },
-      {
-        "at": "2026-12-01T05:17:15.256071+00:00",
-        "title": "비서 후보 2 · 진지함 · 대기 → 완료",
-        "detail": "정면을 향한 눈과 아래로 편 손바닥이 진지한 느낌과 고유 복장을 유지합니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
-      },
-      {
-        "at": "2026-12-01T05:17:15.256071+00:00",
-        "title": "비서 후보 2 · 피곤함 · 대기 → 완료",
-        "detail": "눈꺼풀과 어깨가 내려가고 손바닥이 고개를 지지해 피곤함이 읽힙니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
-      },
-      {
-        "at": "2026-12-01T05:17:15.256071+00:00",
-        "title": "비서 후보 2 · 어이없음 · 대기 → 완료",
-        "detail": "엇갈린 눈썹과 몸 앞 낮은 두 손바닥이 놀람과 구분되는 당황스러운 시선을 만듭니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
-      },
-      {
-        "at": "2026-12-01T05:17:15.256071+00:00",
-        "title": "비서 후보 2 · 자신감 · 대기 → 완료",
-        "detail": "곧게 선 어깨와 허리에 댄 손이 자신감 있는 자세를 만듭니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
       }
     ],
     "schedulerRun": {
-      "at": "2026-12-01T05:25:24.205303+00:00",
+      "at": "2026-12-01T05:29:40.618174+00:00",
       "status": "produced",
-      "detail": "이번 실행 신규 52개·144프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 30개·30프레임. 누적 955/2369개·2257/6491프레임. 모험가 3 기본 초상화와 표정 5종, 가방과 손이 카드에 자연스럽게 들어가는 전달소 배경을 검수했습니다. 토끼 수인은 4방향 걷기와 달리기를 모두 검수했습니다. 모험가 3의 수면·기상·쓰러지기·회복을 추가했습니다. 이미 수정된 벨피나의 달리기를 96px·18px에서 확인하고 정면과 후면 GIF 두 주기를 대조했습니다. 14번 이슈와 관련된 정면 5프레임의 머리 상단 폭은 정지 43px와 비교해 현재 40px였습니다. 신규 secretary-02-portrait-01 1프레임, secretary-02-portrait-02 1프레임, secretary-02-portrait-03 1프레임, secretary-02-portrait-04 1프레임, secretary-02-portrait-05 1프레임, secretary-02-portrait-06 1프레임, secretary-02-portrait-07 1프레임, secretary-02-portrait-08 1프레임, secretary-02-portrait-09 1프레임, adventurer-03-common-435 4프레임, adventurer-03-common-436 4프레임, adventurer-03-common-437 4프레임, adventurer-03-common-438 6프레임, adventurer-03-common-439 6프레임, adventurer-03-common-440 4프레임, adventurer-03-common-441 4프레임, adventurer-03-common-442 4프레임, adventurer-03-common-443 4프레임, adventurer-03-common-444 4프레임, adventurer-03-common-445 4프레임, adventurer-03-common-446 6프레임, adventurer-03-common-447 6프레임, adventurer-04-walk-down 6프레임, adventurer-04-walk-left 6프레임, adventurer-04-walk-up 6프레임, adventurer-04-walk-right 6프레임, secretary-02-portrait-dissatisfied 1프레임, secretary-02-portrait-shy 1프레임, secretary-02-portrait-serious 1프레임, secretary-02-portrait-tired 1프레임, secretary-02-portrait-bewildered 1프레임, secretary-02-portrait-confident 1프레임, secretary-02-portrait-moved 1프레임, adventurer-03-portrait-gentle-smile 1프레임, adventurer-03-portrait-broad-laugh 1프레임, adventurer-03-portrait-serious 1프레임, adventurer-03-portrait-thoughtful 1프레임, adventurer-03-portrait-confident 1프레임, exp-village-oak-felled-log 1프레임, exp-village-orchard-summer-pear 1프레임, exp-village-orchard-fallen-pears 1프레임, exp-weather-oak-leaf-fall 6프레임, exp-village-oak-sapling 1프레임, exp-village-orchard-frost-leaf-litter 1프레임, exp-village-oak-winter 1프레임, exp-farm-herb-drying-rack 1프레임, adventurer-04-run-right 6프레임, adventurer-04-run-up 6프레임, adventurer-04-run-left 6프레임, secretary-02-dialogue-background 1프레임, adventurer-04-run-down 6프레임, adventurer-03-dialogue-background 1프레임. 교체 kyle-portrait-01 1프레임, kyle-portrait-02 1프레임, kyle-portrait-05 1프레임, secretary-01-portrait-08 1프레임, adventurer-01-portrait 1프레임, adventurer-03-portrait 1프레임, kyle-portrait-serious 1프레임, kyle-portrait-adjust-glasses 1프레임, kyle-portrait-sweat-after-mistake 1프레임, ethan-portrait-neutral 1프레임, ethan-portrait-serious 1프레임, ethan-portrait-confident 1프레임, ethan-portrait-sigh 1프레임, ethan-portrait-absurdity 1프레임, ethan-portrait-deadpan 1프레임, secretary-01-portrait-confident 1프레임, adventurer-01-portrait-gentle-smile 1프레임, adventurer-01-portrait-broad-laugh 1프레임, adventurer-01-portrait-surprise 1프레임, adventurer-01-portrait-flustered 1프레임, adventurer-01-portrait-angry 1프레임, adventurer-01-portrait-dissatisfied 1프레임, adventurer-01-portrait-sad 1프레임, adventurer-01-portrait-shy 1프레임, adventurer-01-portrait-serious 1프레임, adventurer-01-portrait-thoughtful 1프레임, adventurer-01-portrait-tired 1프레임, adventurer-01-portrait-bewildered 1프레임, adventurer-01-portrait-confident 1프레임, adventurer-01-portrait-moved 1프레임.",
-      "verifiedAssets": 955,
-      "verifiedFrames": 2257
+      "detail": "이번 실행 신규 56개·148프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 30개·30프레임. 누적 959/2369개·2261/6491프레임. 모험가 1·3, 카일, 에단, 비서 후보 1의 기존 초상화 30종을 하단 옷자락과 손·허리 소품을 재작화하여 교체했습니다. 수정을 원본과 176×192 카드에서 대조했습니다. 모험가 3의 화남·슬픔·놀람·당황도 전달소 배경과 함께 실제 표시 크기 검수를 통과했습니다. 비서 후보 2 전체 감정 16종과 기록실 배경, 토끼 수인 4방향 걷기·달리기, 드워프 13개 생활 동작, 확장 환경 8종을 확인했습니다. 실제 게임 배치와 트리거는 미검증입니다. 신규 secretary-02-portrait-01 1프레임, secretary-02-portrait-02 1프레임, secretary-02-portrait-03 1프레임, secretary-02-portrait-04 1프레임, secretary-02-portrait-05 1프레임, secretary-02-portrait-06 1프레임, secretary-02-portrait-07 1프레임, secretary-02-portrait-08 1프레임, secretary-02-portrait-09 1프레임, adventurer-03-common-435 4프레임, adventurer-03-common-436 4프레임, adventurer-03-common-437 4프레임, adventurer-03-common-438 6프레임, adventurer-03-common-439 6프레임, adventurer-03-common-440 4프레임, adventurer-03-common-441 4프레임, adventurer-03-common-442 4프레임, adventurer-03-common-443 4프레임, adventurer-03-common-444 4프레임, adventurer-03-common-445 4프레임, adventurer-03-common-446 6프레임, adventurer-03-common-447 6프레임, adventurer-04-walk-down 6프레임, adventurer-04-walk-left 6프레임, adventurer-04-walk-up 6프레임, adventurer-04-walk-right 6프레임, secretary-02-portrait-dissatisfied 1프레임, secretary-02-portrait-shy 1프레임, secretary-02-portrait-serious 1프레임, secretary-02-portrait-tired 1프레임, secretary-02-portrait-bewildered 1프레임, secretary-02-portrait-confident 1프레임, secretary-02-portrait-moved 1프레임, adventurer-03-portrait-gentle-smile 1프레임, adventurer-03-portrait-broad-laugh 1프레임, adventurer-03-portrait-surprise 1프레임, adventurer-03-portrait-flustered 1프레임, adventurer-03-portrait-angry 1프레임, adventurer-03-portrait-sad 1프레임, adventurer-03-portrait-serious 1프레임, adventurer-03-portrait-thoughtful 1프레임, adventurer-03-portrait-confident 1프레임, exp-village-oak-felled-log 1프레임, exp-village-orchard-summer-pear 1프레임, exp-village-orchard-fallen-pears 1프레임, exp-weather-oak-leaf-fall 6프레임, exp-village-oak-sapling 1프레임, exp-village-orchard-frost-leaf-litter 1프레임, exp-village-oak-winter 1프레임, exp-farm-herb-drying-rack 1프레임, adventurer-04-run-right 6프레임, adventurer-04-run-up 6프레임, adventurer-04-run-left 6프레임, secretary-02-dialogue-background 1프레임, adventurer-04-run-down 6프레임, adventurer-03-dialogue-background 1프레임. 교체 kyle-portrait-01 1프레임, kyle-portrait-02 1프레임, kyle-portrait-05 1프레임, secretary-01-portrait-08 1프레임, adventurer-01-portrait 1프레임, adventurer-03-portrait 1프레임, kyle-portrait-serious 1프레임, kyle-portrait-adjust-glasses 1프레임, kyle-portrait-sweat-after-mistake 1프레임, ethan-portrait-neutral 1프레임, ethan-portrait-serious 1프레임, ethan-portrait-confident 1프레임, ethan-portrait-sigh 1프레임, ethan-portrait-absurdity 1프레임, ethan-portrait-deadpan 1프레임, secretary-01-portrait-confident 1프레임, adventurer-01-portrait-gentle-smile 1프레임, adventurer-01-portrait-broad-laugh 1프레임, adventurer-01-portrait-surprise 1프레임, adventurer-01-portrait-flustered 1프레임, adventurer-01-portrait-angry 1프레임, adventurer-01-portrait-dissatisfied 1프레임, adventurer-01-portrait-sad 1프레임, adventurer-01-portrait-shy 1프레임, adventurer-01-portrait-serious 1프레임, adventurer-01-portrait-thoughtful 1프레임, adventurer-01-portrait-tired 1프레임, adventurer-01-portrait-bewildered 1프레임, adventurer-01-portrait-confident 1프레임, adventurer-01-portrait-moved 1프레임.",
+      "verifiedAssets": 959,
+      "verifiedFrames": 2261
     }
   },
-  "generatedAt": "2026-12-01T05:26:19.104313+00:00"
+  "generatedAt": "2026-12-01T05:30:37.979671+00:00"
 }

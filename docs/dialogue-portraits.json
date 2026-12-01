@@ -1611,15 +1611,21 @@
         },
         "surprise": {
           "assetId": "adventurer-03-portrait-surprise",
-          "available": false
+          "available": true,
+          "image": "assets/adventurer-03-portrait-surprise/adventurer-03-portrait-surprise.png",
+          "crop": "waist-to-bottom-edge"
         },
         "flustered": {
           "assetId": "adventurer-03-portrait-flustered",
-          "available": false
+          "available": true,
+          "image": "assets/adventurer-03-portrait-flustered/adventurer-03-portrait-flustered.png",
+          "crop": "waist-to-bottom-edge"
         },
         "angry": {
           "assetId": "adventurer-03-portrait-angry",
-          "available": false
+          "available": true,
+          "image": "assets/adventurer-03-portrait-angry/adventurer-03-portrait-angry.png",
+          "crop": "waist-to-bottom-edge"
         },
         "dissatisfied": {
           "assetId": "adventurer-03-portrait-dissatisfied",
@@ -1627,7 +1633,9 @@
         },
         "sad": {
           "assetId": "adventurer-03-portrait-sad",
-          "available": false
+          "available": true,
+          "image": "assets/adventurer-03-portrait-sad/adventurer-03-portrait-sad.png",
+          "crop": "waist-to-bottom-edge"
         },
         "shy": {
           "assetId": "adventurer-03-portrait-shy",
