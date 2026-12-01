@@ -1,10 +1,16 @@
 {
   "next": [
-    "bram-portrait-dissatisfied",
-    "kyle-portrait-dissatisfied",
-    "adventurer-01-idle-down"
+    "adventurer-01-idle-down",
+    "adventurer-01-idle-left",
+    "adventurer-01-idle-up",
+    "adventurer-01-idle-right"
   ],
   "history": [
+    {
+      "at": "2026-12-01T03:47:10.027889+00:00",
+      "title": "브람·카일 공통 감정 검수 완료 및 전체 집계",
+      "detail": "이번 실행 신규 75개·173프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 789/2344개·1829/6438프레임. 브람의 남은 공통 감정 여섯 종과 카일의 불만·어이없음을 실제 512px와 176×192px에서 별도로 검수했습니다. 주인공·벨피나·브람·카일 공통 15종을 각각 기존 캐릭터 및 감정 ID와 대화·비서 공용 경로에 연결했습니다. 이슈 #14는 최신 댓글을 받아 기존 달리기 2개·12프레임을 재검수하고 해당 버전에 연결했습니다. 기존 그림 교체 0프레임입니다. 물주기·요리사 다지기·접시 운반과 주인공 화남의 초기 후보는 게시하지 않고 최종 수정분만 집계했습니다. 소품 손 장착·배치와 실제 게임 UI·호출은 미검증입니다. 다음 작업은 기존 모험가 1의 정지 기준을 이어받은 4방향 대기입니다. 신규 bram-portrait-06 1프레임, bram-portrait-07 1프레임, bram-portrait-09 1프레임, belpina-portrait-06 1프레임, belpina-portrait-07 1프레임, belpina-portrait-08 1프레임, kyle-portrait-03 1프레임, kyle-portrait-07 1프레임, kyle-portrait-08 1프레임, kyle-portrait-09 1프레임, player-portrait-02 1프레임, player-portrait-04 1프레임, player-portrait-06 1프레임, player-portrait-07 1프레임, player-portrait-08 1프레임, player-portrait-09 1프레임, cook-cooking-01 4프레임, cook-cooking-02 4프레임, cook-cooking-03 4프레임, cook-cooking-04 4프레임, cook-cooking-05 4프레임, cook-cooking-06 4프레임, player-cooking-01 4프레임, player-cooking-02 4프레임, player-cooking-03 4프레임, player-cooking-04 4프레임, player-cooking-05 4프레임, player-cooking-06 4프레임, player-work-01 4프레임, player-work-02 4프레임, player-work-03 4프레임, player-work-04 4프레임, player-work-05 4프레임, player-work-06 4프레임, player-work-07 4프레임, player-work-08 4프레임, player-work-09 4프레임, player-work-10 4프레임, player-work-11 4프레임, player-work-12 4프레임, player-work-13 4프레임, belpina-portrait-shy 1프레임, belpina-portrait-tired 1프레임, belpina-portrait-bewildered 1프레임, bram-portrait-dissatisfied 1프레임, bram-portrait-shy 1프레임, bram-portrait-serious 1프레임, bram-portrait-tired 1프레임, bram-portrait-bewildered 1프레임, bram-portrait-confident 1프레임, kyle-portrait-dissatisfied 1프레임, kyle-portrait-bewildered 1프레임, player-portrait-dissatisfied 1프레임, player-portrait-shy 1프레임, player-portrait-serious 1프레임, player-portrait-tired 1프레임, player-portrait-bewildered 1프레임, player-portrait-confident 1프레임, player-portrait-moved 1프레임, player-run-down 6프레임, player-run-left 6프레임, player-run-up 6프레임, player-run-right 6프레임, exp-kitchen-wooden-serving-tray 1프레임, exp-kitchen-dough-rolling-pin 1프레임, exp-kitchen-broth-steam-loop 4프레임, exp-kitchen-hearth-tongs 1프레임, exp-kitchen-earthen-bowl 1프레임, bram-dialogue-background 1프레임, kyle-dialogue-background 1프레임, player-dialogue-background 1프레임, cook-static-down 1프레임, cook-static-left 1프레임, cook-static-up 1프레임, cook-static-right 1프레임."
+    },
     {
       "at": "2026-12-01T03:43:14.590259+00:00",
       "title": "요리사 조리·배식 여섯 동작 게시",

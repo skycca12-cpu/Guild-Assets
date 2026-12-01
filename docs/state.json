@@ -46888,16 +46888,25 @@
       "character": "bram",
       "expression": "dissatisfied",
       "species": "human",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "bram-portrait-dissatisfied.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796096747778382709,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "e9c1a0cf37c6d90961a32e33a46aab7c3dc3e5b810cb0fe0c80d3e81be064d3d",
+        "visualNotes": "한쪽 눈썹을 올려 옆으로 바라보고 두 팔을 단단히 접어 불만을 드러냅니다. 근육질 어깨와 팔 길이가 유지됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T03:45:47.777984+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "512×512 투명 감정 초상화. 기존 복장·얼굴·허리선과 대화 및 비서 공용 감정 ID를 유지합니다."
     },
     {
       "id": "bram-portrait-shy",
@@ -46913,16 +46922,25 @@
       "character": "bram",
       "expression": "shy",
       "species": "human",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "bram-portrait-shy.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796096748342598589,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "3e9c2b3cf39d642fe18058528cfeee11a05607bdebbaf0850252046b77e54795",
+        "visualNotes": "비스듬한 시선과 홍조, 웃는 입매와 몸을 모으는 팔로 부끄러움을 보여 줍니다. 고개를 떨어뜨리는 슬픔과 구분됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T03:45:48.342244+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "512×512 투명 감정 초상화. 기존 복장·얼굴·허리선과 대화 및 비서 공용 감정 ID를 유지합니다."
     },
     {
       "id": "bram-portrait-serious",
@@ -46938,16 +46956,25 @@
       "character": "bram",
       "expression": "serious",
       "species": "human",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "bram-portrait-serious.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796096782470642250,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "9ef5e6b96b0cf8ebae3ea4c495153bd2d24b718a5440859cf29227a0d3d9d9e5",
+        "visualNotes": "정면을 응시하며 입을 다물고 한 손으로 가죽 끈을 잡습니다. 위팔과 손목이 이어지고 기본의 편한 입매·분노의 주먹과 구별됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T03:46:22.470254+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "512×512 투명 감정 초상화. 기존 복장·얼굴·허리선과 대화 및 비서 공용 감정 ID를 유지합니다."
     },
     {
       "id": "bram-portrait-tired",
@@ -46963,16 +46990,25 @@
       "character": "bram",
       "expression": "tired",
       "species": "human",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "bram-portrait-tired.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796096746984650819,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "628ea94e91bb3eda676c34519925d1fe77fba543ccf1a819c864b1a21f72f8b0",
+        "visualNotes": "눈꺼풀을 내리고 관자놀이를 손으로 받칩니다. 두꺼운 위팔과 긴 전완이 맞고 뒷머리를 잡는 당황과 구분됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T03:45:46.984169+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "512×512 투명 감정 초상화. 기존 복장·얼굴·허리선과 대화 및 비서 공용 감정 ID를 유지합니다."
     },
     {
       "id": "bram-portrait-bewildered",
@@ -46988,16 +47024,25 @@
       "character": "bram",
       "expression": "bewildered",
       "species": "human",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "bram-portrait-bewildered.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796096745592244452,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "384d0a3ccd173b08e207b6e5373f147d0eb82c22b4fbbf5b56813ee02951dec1",
+        "visualNotes": "눈썹 한쪽을 올리고 허리 앞에 한 손을 열어 의아함을 표현합니다. 손그립과 팔꿈치가 긴 근육질 팔과 이어집니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T03:45:45.591829+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "512×512 투명 감정 초상화. 기존 복장·얼굴·허리선과 대화 및 비서 공용 감정 ID를 유지합니다."
     },
     {
       "id": "bram-portrait-confident",
@@ -47013,16 +47058,25 @@
       "character": "bram",
       "expression": "confident",
       "species": "human",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "bram-portrait-confident.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796096746255204964,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "0da29c68e70e2093c1696f28acf5871c1e165de3ac4656d1f3a3bdba57d3f2d7",
+        "visualNotes": "어깨를 편 자세에서 한 손을 허리에 짚고 반대 손을 낮게 둡니다. 윙크의 엄지 자세와 구분되며, 손목과 위팔, 금색 목수건이 기준과 맞습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T03:45:46.254728+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "512×512 투명 감정 초상화. 기존 복장·얼굴·허리선과 대화 및 비서 공용 감정 ID를 유지합니다."
     },
     {
       "id": "bram-portrait-moved",
@@ -47154,16 +47208,25 @@
       "character": "kyle",
       "expression": "dissatisfied",
       "species": "human",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "kyle-portrait-dissatisfied.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796096745045425087,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "17b1cdace89ce0722835a4f7496237eaa2c993cd7730a76d106015ef662dc089",
+        "visualNotes": "눈을 가늘게 뜨고 팔짱을 낀 자세와 입매가 침착한 불만을 표현합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T03:45:45.044934+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "512×512 투명 감정 초상화. 기존 복장·얼굴·허리선과 대화 및 비서 공용 감정 ID를 유지합니다."
     },
     {
       "id": "kyle-portrait-shy",
@@ -47295,16 +47358,25 @@
       "character": "kyle",
       "expression": "bewildered",
       "species": "human",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "kyle-portrait-bewildered.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796096744614524051,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "c00c81db2b98b66aa9d4f38b0ce5a650a53a6ea3145b1591bc3975d0cdc5eb37",
+        "visualNotes": "고개와 눈썹을 비스듬히 올리고 허리 앞에 두 손바닥을 열어 의아함을 보여 줍니다. 앞쪽으로 올라가는 놀람의 손과 구분됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T03:45:44.614121+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "512×512 투명 감정 초상화. 기존 복장·얼굴·허리선과 대화 및 비서 공용 감정 ID를 유지합니다."
     },
     {
       "id": "kyle-portrait-confident",
@@ -68676,14 +68748,14 @@
       "revision": 0
     },
     "초상화": {
-      "done": 147,
+      "done": 155,
       "total": 728,
-      "framesDone": 147,
+      "framesDone": 155,
       "framesTotal": 728,
       "unscoped": 0,
-      "generated": 147,
-      "filePassed": 147,
-      "visualPassed": 147,
+      "generated": 155,
+      "filePassed": 155,
+      "visualPassed": 155,
       "failed": 0,
       "revision": 0
     },
@@ -68857,14 +68929,14 @@
     }
   },
   "totals": {
-    "done": 781,
+    "done": 789,
     "total": 2344,
-    "framesDone": 1821,
+    "framesDone": 1829,
     "framesTotal": 6438,
     "unscoped": 0,
-    "generated": 781,
-    "filePassed": 781,
-    "visualPassed": 781,
+    "generated": 789,
+    "filePassed": 789,
+    "visualPassed": 789,
     "failed": 0,
     "revision": 0
   },
@@ -69971,14 +70043,6 @@
       "monster-exclusive-01",
       "monster-exclusive-02",
       "monster-exclusive-03",
-      "bram-portrait-dissatisfied",
-      "bram-portrait-shy",
-      "bram-portrait-serious",
-      "bram-portrait-tired",
-      "bram-portrait-bewildered",
-      "bram-portrait-confident",
-      "kyle-portrait-dissatisfied",
-      "kyle-portrait-bewildered",
       "ethan-portrait-broad-laugh",
       "ethan-portrait-surprise",
       "ethan-portrait-flustered",
@@ -70437,14 +70501,19 @@
       "monster-17-portrait-moved"
     ],
     "next": [
-      "bram-portrait-dissatisfied",
-      "kyle-portrait-dissatisfied",
       "adventurer-01-idle-down",
+      "adventurer-01-idle-left",
+      "adventurer-01-idle-up",
+      "adventurer-01-idle-right",
       "secretary-01-portrait-01",
-      "secretary-01-portrait-02",
-      "secretary-01-portrait-03"
+      "secretary-01-portrait-02"
     ],
     "history": [
+      {
+        "at": "2026-12-01T03:47:10.027889+00:00",
+        "title": "브람·카일 공통 감정 검수 완료 및 전체 집계",
+        "detail": "이번 실행 신규 75개·173프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 789/2344개·1829/6438프레임. 브람의 남은 공통 감정 여섯 종과 카일의 불만·어이없음을 실제 512px와 176×192px에서 별도로 검수했습니다. 주인공·벨피나·브람·카일 공통 15종을 각각 기존 캐릭터 및 감정 ID와 대화·비서 공용 경로에 연결했습니다. 이슈 #14는 최신 댓글을 받아 기존 달리기 2개·12프레임을 재검수하고 해당 버전에 연결했습니다. 기존 그림 교체 0프레임입니다. 물주기·요리사 다지기·접시 운반과 주인공 화남의 초기 후보는 게시하지 않고 최종 수정분만 집계했습니다. 소품 손 장착·배치와 실제 게임 UI·호출은 미검증입니다. 다음 작업은 기존 모험가 1의 정지 기준을 이어받은 4방향 대기입니다. 신규 bram-portrait-06 1프레임, bram-portrait-07 1프레임, bram-portrait-09 1프레임, belpina-portrait-06 1프레임, belpina-portrait-07 1프레임, belpina-portrait-08 1프레임, kyle-portrait-03 1프레임, kyle-portrait-07 1프레임, kyle-portrait-08 1프레임, kyle-portrait-09 1프레임, player-portrait-02 1프레임, player-portrait-04 1프레임, player-portrait-06 1프레임, player-portrait-07 1프레임, player-portrait-08 1프레임, player-portrait-09 1프레임, cook-cooking-01 4프레임, cook-cooking-02 4프레임, cook-cooking-03 4프레임, cook-cooking-04 4프레임, cook-cooking-05 4프레임, cook-cooking-06 4프레임, player-cooking-01 4프레임, player-cooking-02 4프레임, player-cooking-03 4프레임, player-cooking-04 4프레임, player-cooking-05 4프레임, player-cooking-06 4프레임, player-work-01 4프레임, player-work-02 4프레임, player-work-03 4프레임, player-work-04 4프레임, player-work-05 4프레임, player-work-06 4프레임, player-work-07 4프레임, player-work-08 4프레임, player-work-09 4프레임, player-work-10 4프레임, player-work-11 4프레임, player-work-12 4프레임, player-work-13 4프레임, belpina-portrait-shy 1프레임, belpina-portrait-tired 1프레임, belpina-portrait-bewildered 1프레임, bram-portrait-dissatisfied 1프레임, bram-portrait-shy 1프레임, bram-portrait-serious 1프레임, bram-portrait-tired 1프레임, bram-portrait-bewildered 1프레임, bram-portrait-confident 1프레임, kyle-portrait-dissatisfied 1프레임, kyle-portrait-bewildered 1프레임, player-portrait-dissatisfied 1프레임, player-portrait-shy 1프레임, player-portrait-serious 1프레임, player-portrait-tired 1프레임, player-portrait-bewildered 1프레임, player-portrait-confident 1프레임, player-portrait-moved 1프레임, player-run-down 6프레임, player-run-left 6프레임, player-run-up 6프레임, player-run-right 6프레임, exp-kitchen-wooden-serving-tray 1프레임, exp-kitchen-dough-rolling-pin 1프레임, exp-kitchen-broth-steam-loop 4프레임, exp-kitchen-hearth-tongs 1프레임, exp-kitchen-earthen-bowl 1프레임, bram-dialogue-background 1프레임, kyle-dialogue-background 1프레임, player-dialogue-background 1프레임, cook-static-down 1프레임, cook-static-left 1프레임, cook-static-up 1프레임, cook-static-right 1프레임."
+      },
       {
         "at": "2026-12-01T03:43:14.590259+00:00",
         "title": "요리사 조리·배식 여섯 동작 게시",
@@ -72713,6 +72782,46 @@
     },
     "statusHistory": [
       {
+        "at": "2026-12-01T03:48:22.196123+00:00",
+        "title": "브람 · 불만 · 대기 → 완료",
+        "detail": "한쪽 눈썹을 올려 옆으로 바라보고 두 팔을 단단히 접어 불만을 드러냅니다. 근육질 어깨와 팔 길이가 유지됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T03:48:22.196123+00:00",
+        "title": "브람 · 부끄러움 · 대기 → 완료",
+        "detail": "비스듬한 시선과 홍조, 웃는 입매와 몸을 모으는 팔로 부끄러움을 보여 줍니다. 고개를 떨어뜨리는 슬픔과 구분됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T03:48:22.196123+00:00",
+        "title": "브람 · 진지함 · 대기 → 완료",
+        "detail": "정면을 응시하며 입을 다물고 한 손으로 가죽 끈을 잡습니다. 위팔과 손목이 이어지고 기본의 편한 입매·분노의 주먹과 구별됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T03:48:22.196123+00:00",
+        "title": "브람 · 피곤함 · 대기 → 완료",
+        "detail": "눈꺼풀을 내리고 관자놀이를 손으로 받칩니다. 두꺼운 위팔과 긴 전완이 맞고 뒷머리를 잡는 당황과 구분됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T03:48:22.196123+00:00",
+        "title": "브람 · 어이없음 · 대기 → 완료",
+        "detail": "눈썹 한쪽을 올리고 허리 앞에 한 손을 열어 의아함을 표현합니다. 손그립과 팔꿈치가 긴 근육질 팔과 이어집니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T03:48:22.196123+00:00",
+        "title": "브람 · 자신감 · 대기 → 완료",
+        "detail": "어깨를 편 자세에서 한 손을 허리에 짚고 반대 손을 낮게 둡니다. 윙크의 엄지 자세와 구분되며, 손목과 위팔, 금색 목수건이 기준과 맞습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T03:48:22.196123+00:00",
+        "title": "카일 · 불만 · 대기 → 완료",
+        "detail": "눈을 가늘게 뜨고 팔짱을 낀 자세와 입매가 침착한 불만을 표현합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T03:48:22.196123+00:00",
+        "title": "카일 · 어이없음 · 대기 → 완료",
+        "detail": "고개와 눈썹을 비스듬히 올리고 허리 앞에 두 손바닥을 열어 의아함을 보여 줍니다. 앞쪽으로 올라가는 놀람의 손과 구분됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
         "at": "2026-12-01T03:44:24.902101+00:00",
         "title": "조리대 요리 · 대기 → 완료",
         "detail": "목 가까이 손을 들어 준비하고 두 무릎에 하중을 실으며 아래로 내립니다. 두 손을 펼쳐 낮추는 회복은 준비 자세와 구분됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
@@ -72821,55 +72930,15 @@
         "at": "2026-12-01T03:34:06.481796+00:00",
         "title": "웃음 · 대기 → 완료",
         "detail": "후드를 뒤로 젖히고 한 손은 몸통, 다른 손은 바깥으로 열어 크게 웃는 자세를 표현합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T03:34:06.481796+00:00",
-        "title": "슬픔 · 대기 → 완료",
-        "detail": "후드와 어깨를 내리고 장갑으로 반대 팔을 감싸서 슬퍼하는 자세가 구분됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T03:34:06.481796+00:00",
-        "title": "윙크 · 대기 → 완료",
-        "detail": "후드를 기울여 외곽 금테에 글러브 낀 두 손가락을 대는 짧은 인사로 윙크에 대응합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T03:34:06.481796+00:00",
-        "title": "벨피나 정면 달리기 · 수정 필요 → 완료",
-        "detail": "검수 기준 커밋 `806fa8d1990f42bee77a8083cbec78a1d5793bf9` (2026-12-01). R09 / motion-v1. #2의 브람 수정과는 별개의 벨피나 신규 모션이며, 열린 이슈 및 벨피나 검색에서 동일 항목을 찾지 못함.\n\n- 기준: `docs/assets/belpina-static-down/belpina-static-down.png` (96×96 정면 정지).\n- 대상: `docs/assets/belpina-run-down/belpina_run_sheet.png`의 1~6번, 특히 `docs/assets/belpina-run-down/belpina_run_01.png`, `docs/assets/belpina-run-down/belpina_run_05.png` 실제 개별 PNG도 열어 비교. 정면 얼굴 주변 및 좌우 뿔 배치가 정지 기준보다 좁아 보임. 하중을 받는 5번에서도 머리 실루엣이 축소됨.\n- 실측: 시트의 각 96×96 셀 및 정지 PNG에서 alpha>127인 최상단부터 25행의 불투명 영역 가로 바운딩 폭을 동일 방식으로 측정. 정지 43px(전체 높이 85px), 달리기 1~6번 39/38/39/37/35/39px. 5번 전체 높이 83px인데 상단 폭 35px(-18.6%), 상단 영역 픽셀 수 793→570. 머리카락을 포함한 실루엣 측정이며 실제 두개골 크기/골격 변화의 직접 측정은 아님. 정상적인 달리기 기울임·머리카락 관성은 허용하되 정면에서 양쪽 뿔/얼굴 자체가 지나치게 좁아지는 외형 차이는 수정 대상으로 판단.\n- 수정 기준: 정면 기준 원화의 얼굴·뿔 간격·머리 비율 및 체형을 보존해 필요한 프레임만 재작화. 머리카락/의상의 자연스러운 움직임과 하중에 따른 높이 변화는 유지. 좌우/후면 달리기는 기준과 비교하되 정상 원근을 오류로 보지 말고 확인된 문제만 수정. PNG 개별 프레임·시트·GIF·JSON 및 확대/18px 출력과 루프를 재검수하고 수정 전후 증거를 남길 것. 다른 정상 에셋 재작업 불필요. 이번 검수의 실제 GIF 재생·게임 렌더링은 미검증."
-      },
-      {
-        "at": "2026-12-01T03:34:06.481796+00:00",
-        "title": "벨피나 후면 달리기 · 수정 필요 → 완료",
-        "detail": "검수 기준 커밋 `806fa8d1990f42bee77a8083cbec78a1d5793bf9` (2026-12-01). R09 / motion-v1. #2의 브람 수정과는 별개의 벨피나 신규 모션이며, 열린 이슈 및 벨피나 검색에서 동일 항목을 찾지 못함.\n\n- 기준: `docs/assets/belpina-static-down/belpina-static-down.png` (96×96 정면 정지).\n- 대상: `docs/assets/belpina-run-down/belpina_run_sheet.png`의 1~6번, 특히 `docs/assets/belpina-run-down/belpina_run_01.png`, `docs/assets/belpina-run-down/belpina_run_05.png` 실제 개별 PNG도 열어 비교. 정면 얼굴 주변 및 좌우 뿔 배치가 정지 기준보다 좁아 보임. 하중을 받는 5번에서도 머리 실루엣이 축소됨.\n- 실측: 시트의 각 96×96 셀 및 정지 PNG에서 alpha>127인 최상단부터 25행의 불투명 영역 가로 바운딩 폭을 동일 방식으로 측정. 정지 43px(전체 높이 85px), 달리기 1~6번 39/38/39/37/35/39px. 5번 전체 높이 83px인데 상단 폭 35px(-18.6%), 상단 영역 픽셀 수 793→570. 머리카락을 포함한 실루엣 측정이며 실제 두개골 크기/골격 변화의 직접 측정은 아님. 정상적인 달리기 기울임·머리카락 관성은 허용하되 정면에서 양쪽 뿔/얼굴 자체가 지나치게 좁아지는 외형 차이는 수정 대상으로 판단.\n- 수정 기준: 정면 기준 원화의 얼굴·뿔 간격·머리 비율 및 체형을 보존해 필요한 프레임만 재작화. 머리카락/의상의 자연스러운 움직임과 하중에 따른 높이 변화는 유지. 좌우/후면 달리기는 기준과 비교하되 정상 원근을 오류로 보지 말고 확인된 문제만 수정. PNG 개별 프레임·시트·GIF·JSON 및 확대/18px 출력과 루프를 재검수하고 수정 전후 증거를 남길 것. 다른 정상 에셋 재작업 불필요. 이번 검수의 실제 GIF 재생·게임 렌더링은 미검증."
-      },
-      {
-        "at": "2026-12-01T03:30:06.751003+00:00",
-        "title": "분노 · 대기 → 완료",
-        "detail": "뭉친 눈썹과 다문 이를 보이는 얼굴, 주먹이 분노를 드러냅니다. 몸이 옆으로 돌아갈 때도 양팔의 근육과 길이가 유지됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T03:30:06.751003+00:00",
-        "title": "웃음 · 대기 → 완료",
-        "detail": "넓은 어깨와 함께 앞으로 숙여 크게 웃고 양손으로 허리를 받칩니다. 기존 가슴에 손을 얹은 호탕한 웃음과 구분됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T03:30:06.751003+00:00",
-        "title": "윙크 · 대기 → 완료",
-        "detail": "한쪽 눈을 감고 엄지를 들어 올립니다. 앞쪽 팔꿈치와 손목이 이어지고 체형과 금색 목수건이 유지됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T03:30:06.751003+00:00",
-        "title": "놀람 · 대기 → 완료",
-        "detail": "올라간 눈썹과 열린 입, 물러선 어깨와 올라간 손으로 놀라는 순간을 보여 줍니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
       }
     ],
     "schedulerRun": {
-      "at": "2026-12-01T03:43:43.043771+00:00",
+      "at": "2026-12-01T03:47:39.142001+00:00",
       "status": "produced",
-      "detail": "이번 실행 신규 67개·165프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 781/2344개·1821/6438프레임. 요리사의 독립된 앞치마·머리싸개와 신체 비율을 적용해 다지기·팬·국자·접시 운반·전달·낮은 배식을 제작했습니다. 다지기는 들어올리기와 회수를 구분하도록 다시 그렸습니다. 접시 운반은 짧은 한 걸음으로 설계하고 원본·18px·GIF를 재검수했습니다. 게임에서의 손 장착, 이동 및 호출은 미검증입니다. 신규 bram-portrait-06 1프레임, bram-portrait-07 1프레임, bram-portrait-09 1프레임, belpina-portrait-06 1프레임, belpina-portrait-07 1프레임, belpina-portrait-08 1프레임, kyle-portrait-03 1프레임, kyle-portrait-07 1프레임, kyle-portrait-08 1프레임, kyle-portrait-09 1프레임, player-portrait-02 1프레임, player-portrait-04 1프레임, player-portrait-06 1프레임, player-portrait-07 1프레임, player-portrait-08 1프레임, player-portrait-09 1프레임, cook-cooking-01 4프레임, cook-cooking-02 4프레임, cook-cooking-03 4프레임, cook-cooking-04 4프레임, cook-cooking-05 4프레임, cook-cooking-06 4프레임, player-cooking-01 4프레임, player-cooking-02 4프레임, player-cooking-03 4프레임, player-cooking-04 4프레임, player-cooking-05 4프레임, player-cooking-06 4프레임, player-work-01 4프레임, player-work-02 4프레임, player-work-03 4프레임, player-work-04 4프레임, player-work-05 4프레임, player-work-06 4프레임, player-work-07 4프레임, player-work-08 4프레임, player-work-09 4프레임, player-work-10 4프레임, player-work-11 4프레임, player-work-12 4프레임, player-work-13 4프레임, belpina-portrait-shy 1프레임, belpina-portrait-tired 1프레임, belpina-portrait-bewildered 1프레임, player-portrait-dissatisfied 1프레임, player-portrait-shy 1프레임, player-portrait-serious 1프레임, player-portrait-tired 1프레임, player-portrait-bewildered 1프레임, player-portrait-confident 1프레임, player-portrait-moved 1프레임, player-run-down 6프레임, player-run-left 6프레임, player-run-up 6프레임, player-run-right 6프레임, exp-kitchen-wooden-serving-tray 1프레임, exp-kitchen-dough-rolling-pin 1프레임, exp-kitchen-broth-steam-loop 4프레임, exp-kitchen-hearth-tongs 1프레임, exp-kitchen-earthen-bowl 1프레임, bram-dialogue-background 1프레임, kyle-dialogue-background 1프레임, player-dialogue-background 1프레임, cook-static-down 1프레임, cook-static-left 1프레임, cook-static-up 1프레임, cook-static-right 1프레임.",
-      "verifiedAssets": 781,
-      "verifiedFrames": 1821
+      "detail": "이번 실행 신규 75개·173프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 789/2344개·1829/6438프레임. 브람의 남은 공통 감정 여섯 종과 카일의 불만·어이없음을 실제 512px와 176×192px에서 별도로 검수했습니다. 주인공·벨피나·브람·카일 공통 15종을 각각 기존 캐릭터 및 감정 ID와 대화·비서 공용 경로에 연결했습니다. 이슈 #14는 최신 댓글을 받아 기존 달리기 2개·12프레임을 재검수하고 해당 버전에 연결했습니다. 기존 그림 교체 0프레임입니다. 물주기·요리사 다지기·접시 운반과 주인공 화남의 초기 후보는 게시하지 않고 최종 수정분만 집계했습니다. 소품 손 장착·배치와 실제 게임 UI·호출은 미검증입니다. 다음 작업은 기존 모험가 1의 정지 기준을 이어받은 4방향 대기입니다. 신규 bram-portrait-06 1프레임, bram-portrait-07 1프레임, bram-portrait-09 1프레임, belpina-portrait-06 1프레임, belpina-portrait-07 1프레임, belpina-portrait-08 1프레임, kyle-portrait-03 1프레임, kyle-portrait-07 1프레임, kyle-portrait-08 1프레임, kyle-portrait-09 1프레임, player-portrait-02 1프레임, player-portrait-04 1프레임, player-portrait-06 1프레임, player-portrait-07 1프레임, player-portrait-08 1프레임, player-portrait-09 1프레임, cook-cooking-01 4프레임, cook-cooking-02 4프레임, cook-cooking-03 4프레임, cook-cooking-04 4프레임, cook-cooking-05 4프레임, cook-cooking-06 4프레임, player-cooking-01 4프레임, player-cooking-02 4프레임, player-cooking-03 4프레임, player-cooking-04 4프레임, player-cooking-05 4프레임, player-cooking-06 4프레임, player-work-01 4프레임, player-work-02 4프레임, player-work-03 4프레임, player-work-04 4프레임, player-work-05 4프레임, player-work-06 4프레임, player-work-07 4프레임, player-work-08 4프레임, player-work-09 4프레임, player-work-10 4프레임, player-work-11 4프레임, player-work-12 4프레임, player-work-13 4프레임, belpina-portrait-shy 1프레임, belpina-portrait-tired 1프레임, belpina-portrait-bewildered 1프레임, bram-portrait-dissatisfied 1프레임, bram-portrait-shy 1프레임, bram-portrait-serious 1프레임, bram-portrait-tired 1프레임, bram-portrait-bewildered 1프레임, bram-portrait-confident 1프레임, kyle-portrait-dissatisfied 1프레임, kyle-portrait-bewildered 1프레임, player-portrait-dissatisfied 1프레임, player-portrait-shy 1프레임, player-portrait-serious 1프레임, player-portrait-tired 1프레임, player-portrait-bewildered 1프레임, player-portrait-confident 1프레임, player-portrait-moved 1프레임, player-run-down 6프레임, player-run-left 6프레임, player-run-up 6프레임, player-run-right 6프레임, exp-kitchen-wooden-serving-tray 1프레임, exp-kitchen-dough-rolling-pin 1프레임, exp-kitchen-broth-steam-loop 4프레임, exp-kitchen-hearth-tongs 1프레임, exp-kitchen-earthen-bowl 1프레임, bram-dialogue-background 1프레임, kyle-dialogue-background 1프레임, player-dialogue-background 1프레임, cook-static-down 1프레임, cook-static-left 1프레임, cook-static-up 1프레임, cook-static-right 1프레임.",
+      "verifiedAssets": 789,
+      "verifiedFrames": 1829
     }
   },
-  "generatedAt": "2026-12-01T03:44:24.902101+00:00"
+  "generatedAt": "2026-12-01T03:48:22.196123+00:00"
 }

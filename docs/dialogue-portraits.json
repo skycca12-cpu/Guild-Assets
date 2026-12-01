@@ -277,27 +277,33 @@
         },
         "dissatisfied": {
           "assetId": "bram-portrait-dissatisfied",
-          "available": false
+          "available": true,
+          "image": "assets/bram-portrait-dissatisfied/bram-portrait-dissatisfied.png"
         },
         "shy": {
           "assetId": "bram-portrait-shy",
-          "available": false
+          "available": true,
+          "image": "assets/bram-portrait-shy/bram-portrait-shy.png"
         },
         "serious": {
           "assetId": "bram-portrait-serious",
-          "available": false
+          "available": true,
+          "image": "assets/bram-portrait-serious/bram-portrait-serious.png"
         },
         "tired": {
           "assetId": "bram-portrait-tired",
-          "available": false
+          "available": true,
+          "image": "assets/bram-portrait-tired/bram-portrait-tired.png"
         },
         "bewildered": {
           "assetId": "bram-portrait-bewildered",
-          "available": false
+          "available": true,
+          "image": "assets/bram-portrait-bewildered/bram-portrait-bewildered.png"
         },
         "confident": {
           "assetId": "bram-portrait-confident",
-          "available": false
+          "available": true,
+          "image": "assets/bram-portrait-confident/bram-portrait-confident.png"
         },
         "moved": {
           "assetId": "bram-portrait-moved",
@@ -485,7 +491,8 @@
         },
         "dissatisfied": {
           "assetId": "kyle-portrait-dissatisfied",
-          "available": false
+          "available": true,
+          "image": "assets/kyle-portrait-dissatisfied/kyle-portrait-dissatisfied.png"
         },
         "shy": {
           "assetId": "kyle-portrait-shy",
@@ -504,7 +511,8 @@
         },
         "bewildered": {
           "assetId": "kyle-portrait-bewildered",
-          "available": false
+          "available": true,
+          "image": "assets/kyle-portrait-bewildered/kyle-portrait-bewildered.png"
         },
         "confident": {
           "assetId": "kyle-portrait-confident",
