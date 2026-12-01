@@ -16396,16 +16396,43 @@
       ],
       "species": "dwarf",
       "role": "craft-courier",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "adventurer-03_walk_down_01.png",
+          "adventurer-03_walk_down_02.png",
+          "adventurer-03_walk_down_03.png",
+          "adventurer-03_walk_down_04.png",
+          "adventurer-03_walk_down_05.png",
+          "adventurer-03_walk_down_06.png"
+        ],
+        "metadata": "adventurer-03_walk_down_animation.json",
+        "sheet": "adventurer-03_walk_down_sheet.png",
+        "gif": "adventurer-03_walk_down_loop.gif",
+        "preview": "adventurer-03_walk_down_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796100072671099866,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "444be91ff2afedd44027d7c067c42d739e12f3a1b7220c5821839662257d3716",
+        "visualNotes": "앞뒤 두 박자의 지지 부츠가 번갈아 나타나며 반대팔과 파우치가 작게 반응합니다. 낮고 넓은 체형을 유지합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T04:41:12.670701+00:00"
+      },
+      "verifiedFrames": 6,
+      "timing": [
+        140,
+        110,
+        130,
+        140,
+        110,
+        130
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "adventurer-03-static-left",
@@ -16510,16 +16537,43 @@
       ],
       "species": "dwarf",
       "role": "craft-courier",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "adventurer-03_walk_left_01.png",
+          "adventurer-03_walk_left_02.png",
+          "adventurer-03_walk_left_03.png",
+          "adventurer-03_walk_left_04.png",
+          "adventurer-03_walk_left_05.png",
+          "adventurer-03_walk_left_06.png"
+        ],
+        "metadata": "adventurer-03_walk_left_animation.json",
+        "sheet": "adventurer-03_walk_left_sheet.png",
+        "gif": "adventurer-03_walk_left_loop.gif",
+        "preview": "adventurer-03_walk_left_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796100073355786470,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "0ddfb0e65d818e1a4080a82069ec428fca8f164f8e41fbb6b9b62fdcc792f77d",
+        "visualNotes": "세 번째 장을 재작화해 먼 쪽 부츠가 지지발을 지나고 다음 접지까지 자연스럽게 이어집니다. 머리 높이·수염·허리 주머니와 GIF 두 주기를 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T04:41:13.355435+00:00"
+      },
+      "verifiedFrames": 6,
+      "timing": [
+        140,
+        110,
+        130,
+        140,
+        110,
+        130
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "adventurer-03-static-up",
@@ -16624,16 +16678,43 @@
       ],
       "species": "dwarf",
       "role": "craft-courier",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "adventurer-03_walk_up_01.png",
+          "adventurer-03_walk_up_02.png",
+          "adventurer-03_walk_up_03.png",
+          "adventurer-03_walk_up_04.png",
+          "adventurer-03_walk_up_05.png",
+          "adventurer-03_walk_up_06.png"
+        ],
+        "metadata": "adventurer-03_walk_up_animation.json",
+        "sheet": "adventurer-03_walk_up_sheet.png",
+        "gif": "adventurer-03_walk_up_loop.gif",
+        "preview": "adventurer-03_walk_up_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796100072875847296,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "986b3fd31d644f5749e4640af21e44d27f06309c82bbae5f07daf96a6cf93cc2",
+        "visualNotes": "뒷모습 두 부츠의 바닥 지지가 한 박자씩 교대합니다. 허리 주머니와 오른 어깨 끈이 확대·18px에서 유지됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T04:41:12.875535+00:00"
+      },
+      "verifiedFrames": 6,
+      "timing": [
+        140,
+        110,
+        130,
+        140,
+        110,
+        130
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "adventurer-03-static-right",
@@ -16738,16 +16819,43 @@
       ],
       "species": "dwarf",
       "role": "craft-courier",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "adventurer-03_walk_right_01.png",
+          "adventurer-03_walk_right_02.png",
+          "adventurer-03_walk_right_03.png",
+          "adventurer-03_walk_right_04.png",
+          "adventurer-03_walk_right_05.png",
+          "adventurer-03_walk_right_06.png"
+        ],
+        "metadata": "adventurer-03_walk_right_animation.json",
+        "sheet": "adventurer-03_walk_right_sheet.png",
+        "gif": "adventurer-03_walk_right_loop.gif",
+        "preview": "adventurer-03_walk_right_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796100073116744289,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "ad9ca6c14a5837527878959a233911fe88eb81faf787315740a09d0ab1d030c1",
+        "visualNotes": "세 번째 장에서 가까운 발이 하중을 받고 먼 쪽 어두운 부츠는 골반 아래로 지나갑니다. 18px의 발끝 한 픽셀은 원본의 접지와 구분해 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T04:41:13.116475+00:00"
+      },
+      "verifiedFrames": 6,
+      "timing": [
+        140,
+        110,
+        130,
+        140,
+        110,
+        130
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "adventurer-03-portrait",
@@ -70733,7 +70841,7 @@
       ],
       "interaction": false,
       "designAssumption": "따뜻한 황갈색 잎 사이로 붉은 열매가 보이는 낮은 과수. 기존 성장한 마을 참나무와 수종과 과실 단계를 구분한다.",
-      "integration": "별도 PNG 또는 효과 레이어 규격입니다. 실제 타일·점등·배치는 미검증입니다.",
+      "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증",
       "status": "complete",
       "files": {
         "pngs": [
@@ -70766,7 +70874,7 @@
       ],
       "interaction": false,
       "designAssumption": "평평하게 자른 밝은 단면과 어두운 굵은 뿌리를 남기고 기존 마을 참나무의 수피 색에 맞추었다.",
-      "integration": "별도 PNG 또는 효과 레이어 규격입니다. 실제 타일·점등·배치는 미검증입니다.",
+      "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증",
       "status": "complete",
       "files": {
         "pngs": [
@@ -70799,7 +70907,7 @@
       ],
       "interaction": false,
       "designAssumption": "가을 과수원 바닥에 배치할 수 있는 바람에 떨어진 사과 두 개. 수확량과 획득 규칙은 미확정.",
-      "integration": "별도 PNG 또는 효과 레이어 규격입니다. 실제 타일·점등·배치는 미검증입니다.",
+      "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증",
       "status": "complete",
       "files": {
         "pngs": [
@@ -70833,7 +70941,7 @@
       "interaction": false,
       "designAssumption": "작은 실내 촛불의 심지 기준 합성용으로 그렸다. 벽 횃불의 정지 이미지와 기존 촛대 세트를 유지한다.",
       "action": "candle-flicker",
-      "integration": "별도 PNG 또는 효과 레이어 규격입니다. 실제 타일·점등·배치는 미검증입니다.",
+      "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증",
       "status": "complete",
       "files": {
         "pngs": [
@@ -70879,7 +70987,7 @@
       ],
       "interaction": false,
       "designAssumption": "길과 정원 사이의 낮은 가로 돌 경계. 회갈색 돌과 이끼를 맞추어 꺾임·세로 변형과 함께 쓴다.",
-      "integration": "별도 PNG 또는 효과 레이어 규격입니다. 실제 타일·점등·배치는 미검증입니다.",
+      "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증",
       "status": "complete",
       "files": {
         "pngs": [
@@ -70912,7 +71020,7 @@
       ],
       "interaction": false,
       "designAssumption": "가로와 깊이 방향으로 이어지는 정원 돌 경계. 바닥 소재와 충돌 마스크는 별개로 관리한다.",
-      "integration": "별도 PNG 또는 효과 레이어 규격입니다. 실제 타일·점등·배치는 미검증입니다.",
+      "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증",
       "status": "complete",
       "files": {
         "pngs": [
@@ -70945,7 +71053,7 @@
       ],
       "interaction": false,
       "designAssumption": "위쪽으로 뻗는 세로 돌 경계. 기존 던전 벽보다 낮으며 돌 경계의 두 방향과 꺾임을 맞춘다.",
-      "integration": "별도 PNG 또는 효과 레이어 규격입니다. 실제 타일·점등·배치는 미검증입니다.",
+      "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증",
       "status": "complete",
       "files": {
         "pngs": [
@@ -70978,7 +71086,7 @@
       ],
       "interaction": false,
       "designAssumption": "비가 잦아든 다음용 얕은 지면 레이어. 빗방울 충돌과 원형 물결 효과를 유지하고 별도로 쓴다.",
-      "integration": "별도 PNG 또는 효과 레이어 규격입니다. 실제 타일·점등·배치는 미검증입니다.",
+      "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증",
       "status": "complete",
       "files": {
         "pngs": [
@@ -71114,14 +71222,14 @@
       "revision": 0
     },
     "모험가 10직업": {
-      "done": 57,
+      "done": 61,
       "total": 350,
-      "framesDone": 204,
+      "framesDone": 228,
       "framesTotal": 1440,
       "unscoped": 0,
-      "generated": 57,
-      "filePassed": 57,
-      "visualPassed": 57,
+      "generated": 61,
+      "filePassed": 61,
+      "visualPassed": 61,
       "failed": 0,
       "revision": 0
     },
@@ -71271,14 +71379,14 @@
     }
   },
   "totals": {
-    "done": 899,
+    "done": 903,
     "total": 2355,
-    "framesDone": 2089,
+    "framesDone": 2113,
     "framesTotal": 6452,
     "unscoped": 0,
-    "generated": 899,
-    "filePassed": 899,
-    "visualPassed": 899,
+    "generated": 903,
+    "filePassed": 903,
+    "visualPassed": 903,
     "failed": 0,
     "revision": 0
   },
@@ -71396,10 +71504,6 @@
       "adventurer-02-common-408",
       "adventurer-02-common-410",
       "adventurer-02-common-411",
-      "adventurer-03-walk-down",
-      "adventurer-03-walk-left",
-      "adventurer-03-walk-up",
-      "adventurer-03-walk-right",
       "adventurer-03-action-01",
       "adventurer-03-action-02",
       "adventurer-03-action-03",
@@ -72744,14 +72848,19 @@
       "monster-17-portrait-moved"
     ],
     "next": [
-      "adventurer-03-walk-down",
-      "adventurer-03-walk-left",
-      "adventurer-03-walk-up",
-      "adventurer-03-walk-right",
+      "adventurer-04-walk-down",
+      "adventurer-04-walk-left",
+      "adventurer-04-walk-up",
+      "adventurer-04-walk-right",
       "secretary-02-portrait-01",
       "secretary-02-portrait-02"
     ],
     "history": [
+      {
+        "at": "2026-12-01T04:42:04.520205+00:00",
+        "title": "드워프 걷기 네 방향 및 예약 실행 실측 집계",
+        "detail": "이번 실행 신규 114개·284프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 903/2355개·2113/6452프레임. 드워프 네 방향 걷기를 검수했습니다. 좌·우 3번의 공중발이 몸 아래로 지나도록 다시 그리고 96px 원본, 18px와 GIF 두 주기를 대조했습니다. 이번 실행에서 호위병·엘프·드워프·토끼 수인의 기본 초상화와 정지·대기를 완성했으며 호위병과 엘프·드워프의 걷기, 호위병 공통 생활 동작 및 엘프의 업무 세 동작을 게시했습니다. 에단, 비서 후보 1, 인간 호위병의 공통 감정 15종과 별도 배경을 기존 대화·비서 경로에 연결했습니다. 오래된 에단·브람 좌향 걷기와 주인공 우향 달리기는 같은 발 반복과 머리 외곽을 재검수해 유지했습니다. 초기 교체 후보와 시각 보류 버전은 집계에서 제외했고 기존 완료 그림 교체는 0입니다. 최종 미게시 검수 후보 0입니다. 실제 게임 종족·직업 ID, 소품·가구 배치와 점등·충돌·UI 호출은 미검증입니다. 신규 secretary-01-portrait-01 1프레임, secretary-01-portrait-02 1프레임, secretary-01-portrait-03 1프레임, secretary-01-portrait-04 1프레임, secretary-01-portrait-05 1프레임, secretary-01-portrait-06 1프레임, secretary-01-portrait-07 1프레임, secretary-01-portrait-08 1프레임, secretary-01-portrait-09 1프레임, adventurer-01-static-down 1프레임, adventurer-01-idle-down 4프레임, adventurer-01-walk-down 6프레임, adventurer-01-static-left 1프레임, adventurer-01-idle-left 4프레임, adventurer-01-walk-left 6프레임, adventurer-01-static-up 1프레임, adventurer-01-idle-up 4프레임, adventurer-01-walk-up 6프레임, adventurer-01-static-right 1프레임, adventurer-01-idle-right 4프레임, adventurer-01-walk-right 6프레임, adventurer-01-portrait 1프레임, adventurer-01-action-01 4프레임, adventurer-01-common-363 4프레임, adventurer-01-common-364 4프레임, adventurer-01-common-365 4프레임, adventurer-01-common-366 6프레임, adventurer-01-common-367 6프레임, adventurer-01-common-368 4프레임, adventurer-01-common-369 4프레임, adventurer-01-common-370 4프레임, adventurer-01-common-371 4프레임, adventurer-01-common-372 4프레임, adventurer-01-common-373 4프레임, adventurer-01-common-374 6프레임, adventurer-01-common-375 6프레임, adventurer-02-static-down 1프레임, adventurer-02-idle-down 4프레임, adventurer-02-walk-down 6프레임, adventurer-02-static-left 1프레임, adventurer-02-idle-left 4프레임, adventurer-02-walk-left 6프레임, adventurer-02-static-up 1프레임, adventurer-02-idle-up 4프레임, adventurer-02-walk-up 6프레임, adventurer-02-static-right 1프레임, adventurer-02-idle-right 4프레임, adventurer-02-walk-right 6프레임, adventurer-02-portrait 1프레임, adventurer-02-action-01 4프레임, adventurer-02-action-02 4프레임, adventurer-02-common-409 4프레임, adventurer-03-static-down 1프레임, adventurer-03-idle-down 4프레임, adventurer-03-walk-down 6프레임, adventurer-03-static-left 1프레임, adventurer-03-idle-left 4프레임, adventurer-03-walk-left 6프레임, adventurer-03-static-up 1프레임, adventurer-03-idle-up 4프레임, adventurer-03-walk-up 6프레임, adventurer-03-static-right 1프레임, adventurer-03-idle-right 4프레임, adventurer-03-walk-right 6프레임, adventurer-03-portrait 1프레임, adventurer-04-static-down 1프레임, adventurer-04-idle-down 4프레임, adventurer-04-static-left 1프레임, adventurer-04-idle-left 4프레임, adventurer-04-static-up 1프레임, adventurer-04-idle-up 4프레임, adventurer-04-static-right 1프레임, adventurer-04-idle-right 4프레임, adventurer-04-portrait 1프레임, ethan-portrait-broad-laugh 1프레임, ethan-portrait-surprise 1프레임, ethan-portrait-flustered 1프레임, ethan-portrait-angry 1프레임, ethan-portrait-dissatisfied 1프레임, ethan-portrait-sad 1프레임, ethan-portrait-shy 1프레임, ethan-portrait-moved 1프레임, secretary-01-portrait-dissatisfied 1프레임, secretary-01-portrait-shy 1프레임, secretary-01-portrait-serious 1프레임, secretary-01-portrait-tired 1프레임, secretary-01-portrait-bewildered 1프레임, secretary-01-portrait-confident 1프레임, secretary-01-portrait-moved 1프레임, adventurer-01-portrait-gentle-smile 1프레임, adventurer-01-portrait-broad-laugh 1프레임, adventurer-01-portrait-surprise 1프레임, adventurer-01-portrait-flustered 1프레임, adventurer-01-portrait-angry 1프레임, adventurer-01-portrait-dissatisfied 1프레임, adventurer-01-portrait-sad 1프레임, adventurer-01-portrait-shy 1프레임, adventurer-01-portrait-serious 1프레임, adventurer-01-portrait-thoughtful 1프레임, adventurer-01-portrait-tired 1프레임, adventurer-01-portrait-bewildered 1프레임, adventurer-01-portrait-confident 1프레임, adventurer-01-portrait-moved 1프레임, ethan-dialogue-background 1프레임, exp-village-orchard-autumn-apple 1프레임, exp-village-oak-stump 1프레임, exp-village-orchard-fallen-apples 1프레임, exp-light-candle-wick-flicker 4프레임, exp-village-garden-edging-straight 1프레임, exp-village-garden-edging-corner 1프레임, exp-village-garden-edging-depth 1프레임, exp-weather-after-rain-puddle 1프레임, adventurer-01-dialogue-background 1프레임, secretary-01-dialogue-background 1프레임."
+      },
       {
         "at": "2026-12-01T04:37:55.610595+00:00",
         "title": "토끼 수인 대기와 호위병 감정 세트·엘프 업무 게시",
@@ -74014,16 +74123,11 @@
             "pending": []
           },
           "walk": {
-            "missing": [
-              "down",
-              "left",
-              "up",
-              "right"
-            ],
+            "missing": [],
             "pending": []
           }
         },
-        "actionsPending": 27
+        "actionsPending": 23
       },
       "adventurer-04": {
         "directions": {
@@ -75073,6 +75177,26 @@
     },
     "statusHistory": [
       {
+        "at": "2026-12-01T04:43:32.663123+00:00",
+        "title": "모험가 3 정면 걷기 · 대기 → 완료",
+        "detail": "앞뒤 두 박자의 지지 부츠가 번갈아 나타나며 반대팔과 파우치가 작게 반응합니다. 낮고 넓은 체형을 유지합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T04:43:32.663123+00:00",
+        "title": "모험가 3 좌측 걷기 · 대기 → 완료",
+        "detail": "세 번째 장을 재작화해 먼 쪽 부츠가 지지발을 지나고 다음 접지까지 자연스럽게 이어집니다. 머리 높이·수염·허리 주머니와 GIF 두 주기를 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T04:43:32.663123+00:00",
+        "title": "모험가 3 후면 걷기 · 대기 → 완료",
+        "detail": "뒷모습 두 부츠의 바닥 지지가 한 박자씩 교대합니다. 허리 주머니와 오른 어깨 끈이 확대·18px에서 유지됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T04:43:32.663123+00:00",
+        "title": "모험가 3 우측 걷기 · 대기 → 완료",
+        "detail": "세 번째 장에서 가까운 발이 하중을 받고 먼 쪽 어두운 부츠는 골반 아래로 지나갑니다. 18px의 발끝 한 픽셀은 원본의 접지와 구분해 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
         "at": "2026-12-01T04:39:26.528521+00:00",
         "title": "의뢰 게시판 열람 · 대기 → 완료",
         "detail": "고개가 높게 향하고 손가락이 눈 근처에서 글줄을 따라가다 내려옵니다. 바닥 지지와 헤어·귀를 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
@@ -75201,35 +75325,15 @@
         "at": "2026-12-01T04:35:48.623306+00:00",
         "title": "모험가 1 · 당황 · 대기 → 완료",
         "detail": "머리 뒤에 손을 올리고 반대 손을 벨트에 두며 뺨과 눈썹으로 당황을 드러냅니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T04:35:48.623306+00:00",
-        "title": "모험가 1 · 화남 · 대기 → 완료",
-        "detail": "굳은 눈썹과 위로 쥔 주먹, 직접적인 시선과 입매가 화남을 표현합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T04:35:48.623306+00:00",
-        "title": "모험가 1 · 불만 · 대기 → 완료",
-        "detail": "두 팔을 교차하고 시선을 비켜 굳은 입매로 불만을 표현합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T04:35:48.623306+00:00",
-        "title": "모험가 1 · 슬픔 · 대기 → 완료",
-        "detail": "눈과 고개를 내리고 낮은 위치에서 손목을 감싸 슬픔의 자세를 보입니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T04:35:48.623306+00:00",
-        "title": "모험가 1 · 부끄러움 · 대기 → 완료",
-        "detail": "비킨 시선과 홍조, 가볍게 망토를 쥔 손끝으로 부끄러움이 읽힙니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
       }
     ],
     "schedulerRun": {
-      "at": "2026-12-01T04:38:35.259534+00:00",
+      "at": "2026-12-01T04:42:42.321054+00:00",
       "status": "produced",
-      "detail": "이번 실행 신규 110개·260프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 899/2355개·2089/6452프레임. 토끼 수인 네 방향 대기에서 귀·꼬리·착지와 호흡의 반복을 확인했습니다. 엘프의 게시판 열람·서재 독서·전달은 소품이 없어도 시선과 팔의 높이로 구분됩니다. 호위병 공통 감정 15종 및 초소, 비서 후보 면담실 배경을 512 원본과 176×192 카드에서 검수하고 기존 대화·비서 감정 ID로 연결했습니다. 각 인물의 실제 게임 ID와 렌더링은 미검증입니다. 드워프 걷기를 이어서 검수하고 있습니다. 신규 secretary-01-portrait-01 1프레임, secretary-01-portrait-02 1프레임, secretary-01-portrait-03 1프레임, secretary-01-portrait-04 1프레임, secretary-01-portrait-05 1프레임, secretary-01-portrait-06 1프레임, secretary-01-portrait-07 1프레임, secretary-01-portrait-08 1프레임, secretary-01-portrait-09 1프레임, adventurer-01-static-down 1프레임, adventurer-01-idle-down 4프레임, adventurer-01-walk-down 6프레임, adventurer-01-static-left 1프레임, adventurer-01-idle-left 4프레임, adventurer-01-walk-left 6프레임, adventurer-01-static-up 1프레임, adventurer-01-idle-up 4프레임, adventurer-01-walk-up 6프레임, adventurer-01-static-right 1프레임, adventurer-01-idle-right 4프레임, adventurer-01-walk-right 6프레임, adventurer-01-portrait 1프레임, adventurer-01-action-01 4프레임, adventurer-01-common-363 4프레임, adventurer-01-common-364 4프레임, adventurer-01-common-365 4프레임, adventurer-01-common-366 6프레임, adventurer-01-common-367 6프레임, adventurer-01-common-368 4프레임, adventurer-01-common-369 4프레임, adventurer-01-common-370 4프레임, adventurer-01-common-371 4프레임, adventurer-01-common-372 4프레임, adventurer-01-common-373 4프레임, adventurer-01-common-374 6프레임, adventurer-01-common-375 6프레임, adventurer-02-static-down 1프레임, adventurer-02-idle-down 4프레임, adventurer-02-walk-down 6프레임, adventurer-02-static-left 1프레임, adventurer-02-idle-left 4프레임, adventurer-02-walk-left 6프레임, adventurer-02-static-up 1프레임, adventurer-02-idle-up 4프레임, adventurer-02-walk-up 6프레임, adventurer-02-static-right 1프레임, adventurer-02-idle-right 4프레임, adventurer-02-walk-right 6프레임, adventurer-02-portrait 1프레임, adventurer-02-action-01 4프레임, adventurer-02-action-02 4프레임, adventurer-02-common-409 4프레임, adventurer-03-static-down 1프레임, adventurer-03-idle-down 4프레임, adventurer-03-static-left 1프레임, adventurer-03-idle-left 4프레임, adventurer-03-static-up 1프레임, adventurer-03-idle-up 4프레임, adventurer-03-static-right 1프레임, adventurer-03-idle-right 4프레임, adventurer-03-portrait 1프레임, adventurer-04-static-down 1프레임, adventurer-04-idle-down 4프레임, adventurer-04-static-left 1프레임, adventurer-04-idle-left 4프레임, adventurer-04-static-up 1프레임, adventurer-04-idle-up 4프레임, adventurer-04-static-right 1프레임, adventurer-04-idle-right 4프레임, adventurer-04-portrait 1프레임, ethan-portrait-broad-laugh 1프레임, ethan-portrait-surprise 1프레임, ethan-portrait-flustered 1프레임, ethan-portrait-angry 1프레임, ethan-portrait-dissatisfied 1프레임, ethan-portrait-sad 1프레임, ethan-portrait-shy 1프레임, ethan-portrait-moved 1프레임, secretary-01-portrait-dissatisfied 1프레임, secretary-01-portrait-shy 1프레임, secretary-01-portrait-serious 1프레임, secretary-01-portrait-tired 1프레임, secretary-01-portrait-bewildered 1프레임, secretary-01-portrait-confident 1프레임, secretary-01-portrait-moved 1프레임, adventurer-01-portrait-gentle-smile 1프레임, adventurer-01-portrait-broad-laugh 1프레임, adventurer-01-portrait-surprise 1프레임, adventurer-01-portrait-flustered 1프레임, adventurer-01-portrait-angry 1프레임, adventurer-01-portrait-dissatisfied 1프레임, adventurer-01-portrait-sad 1프레임, adventurer-01-portrait-shy 1프레임, adventurer-01-portrait-serious 1프레임, adventurer-01-portrait-thoughtful 1프레임, adventurer-01-portrait-tired 1프레임, adventurer-01-portrait-bewildered 1프레임, adventurer-01-portrait-confident 1프레임, adventurer-01-portrait-moved 1프레임, ethan-dialogue-background 1프레임, exp-village-orchard-autumn-apple 1프레임, exp-village-oak-stump 1프레임, exp-village-orchard-fallen-apples 1프레임, exp-light-candle-wick-flicker 4프레임, exp-village-garden-edging-straight 1프레임, exp-village-garden-edging-corner 1프레임, exp-village-garden-edging-depth 1프레임, exp-weather-after-rain-puddle 1프레임, adventurer-01-dialogue-background 1프레임, secretary-01-dialogue-background 1프레임.",
-      "verifiedAssets": 899,
-      "verifiedFrames": 2089
+      "detail": "이번 실행 신규 114개·284프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 903/2355개·2113/6452프레임. 드워프 네 방향 걷기를 검수했습니다. 좌·우 3번의 공중발이 몸 아래로 지나도록 다시 그리고 96px 원본, 18px와 GIF 두 주기를 대조했습니다. 이번 실행에서 호위병·엘프·드워프·토끼 수인의 기본 초상화와 정지·대기를 완성했으며 호위병과 엘프·드워프의 걷기, 호위병 공통 생활 동작 및 엘프의 업무 세 동작을 게시했습니다. 에단, 비서 후보 1, 인간 호위병의 공통 감정 15종과 별도 배경을 기존 대화·비서 경로에 연결했습니다. 오래된 에단·브람 좌향 걷기와 주인공 우향 달리기는 같은 발 반복과 머리 외곽을 재검수해 유지했습니다. 초기 교체 후보와 시각 보류 버전은 집계에서 제외했고 기존 완료 그림 교체는 0입니다. 최종 미게시 검수 후보 0입니다. 실제 게임 종족·직업 ID, 소품·가구 배치와 점등·충돌·UI 호출은 미검증입니다. 신규 secretary-01-portrait-01 1프레임, secretary-01-portrait-02 1프레임, secretary-01-portrait-03 1프레임, secretary-01-portrait-04 1프레임, secretary-01-portrait-05 1프레임, secretary-01-portrait-06 1프레임, secretary-01-portrait-07 1프레임, secretary-01-portrait-08 1프레임, secretary-01-portrait-09 1프레임, adventurer-01-static-down 1프레임, adventurer-01-idle-down 4프레임, adventurer-01-walk-down 6프레임, adventurer-01-static-left 1프레임, adventurer-01-idle-left 4프레임, adventurer-01-walk-left 6프레임, adventurer-01-static-up 1프레임, adventurer-01-idle-up 4프레임, adventurer-01-walk-up 6프레임, adventurer-01-static-right 1프레임, adventurer-01-idle-right 4프레임, adventurer-01-walk-right 6프레임, adventurer-01-portrait 1프레임, adventurer-01-action-01 4프레임, adventurer-01-common-363 4프레임, adventurer-01-common-364 4프레임, adventurer-01-common-365 4프레임, adventurer-01-common-366 6프레임, adventurer-01-common-367 6프레임, adventurer-01-common-368 4프레임, adventurer-01-common-369 4프레임, adventurer-01-common-370 4프레임, adventurer-01-common-371 4프레임, adventurer-01-common-372 4프레임, adventurer-01-common-373 4프레임, adventurer-01-common-374 6프레임, adventurer-01-common-375 6프레임, adventurer-02-static-down 1프레임, adventurer-02-idle-down 4프레임, adventurer-02-walk-down 6프레임, adventurer-02-static-left 1프레임, adventurer-02-idle-left 4프레임, adventurer-02-walk-left 6프레임, adventurer-02-static-up 1프레임, adventurer-02-idle-up 4프레임, adventurer-02-walk-up 6프레임, adventurer-02-static-right 1프레임, adventurer-02-idle-right 4프레임, adventurer-02-walk-right 6프레임, adventurer-02-portrait 1프레임, adventurer-02-action-01 4프레임, adventurer-02-action-02 4프레임, adventurer-02-common-409 4프레임, adventurer-03-static-down 1프레임, adventurer-03-idle-down 4프레임, adventurer-03-walk-down 6프레임, adventurer-03-static-left 1프레임, adventurer-03-idle-left 4프레임, adventurer-03-walk-left 6프레임, adventurer-03-static-up 1프레임, adventurer-03-idle-up 4프레임, adventurer-03-walk-up 6프레임, adventurer-03-static-right 1프레임, adventurer-03-idle-right 4프레임, adventurer-03-walk-right 6프레임, adventurer-03-portrait 1프레임, adventurer-04-static-down 1프레임, adventurer-04-idle-down 4프레임, adventurer-04-static-left 1프레임, adventurer-04-idle-left 4프레임, adventurer-04-static-up 1프레임, adventurer-04-idle-up 4프레임, adventurer-04-static-right 1프레임, adventurer-04-idle-right 4프레임, adventurer-04-portrait 1프레임, ethan-portrait-broad-laugh 1프레임, ethan-portrait-surprise 1프레임, ethan-portrait-flustered 1프레임, ethan-portrait-angry 1프레임, ethan-portrait-dissatisfied 1프레임, ethan-portrait-sad 1프레임, ethan-portrait-shy 1프레임, ethan-portrait-moved 1프레임, secretary-01-portrait-dissatisfied 1프레임, secretary-01-portrait-shy 1프레임, secretary-01-portrait-serious 1프레임, secretary-01-portrait-tired 1프레임, secretary-01-portrait-bewildered 1프레임, secretary-01-portrait-confident 1프레임, secretary-01-portrait-moved 1프레임, adventurer-01-portrait-gentle-smile 1프레임, adventurer-01-portrait-broad-laugh 1프레임, adventurer-01-portrait-surprise 1프레임, adventurer-01-portrait-flustered 1프레임, adventurer-01-portrait-angry 1프레임, adventurer-01-portrait-dissatisfied 1프레임, adventurer-01-portrait-sad 1프레임, adventurer-01-portrait-shy 1프레임, adventurer-01-portrait-serious 1프레임, adventurer-01-portrait-thoughtful 1프레임, adventurer-01-portrait-tired 1프레임, adventurer-01-portrait-bewildered 1프레임, adventurer-01-portrait-confident 1프레임, adventurer-01-portrait-moved 1프레임, ethan-dialogue-background 1프레임, exp-village-orchard-autumn-apple 1프레임, exp-village-oak-stump 1프레임, exp-village-orchard-fallen-apples 1프레임, exp-light-candle-wick-flicker 4프레임, exp-village-garden-edging-straight 1프레임, exp-village-garden-edging-corner 1프레임, exp-village-garden-edging-depth 1프레임, exp-weather-after-rain-puddle 1프레임, adventurer-01-dialogue-background 1프레임, secretary-01-dialogue-background 1프레임.",
+      "verifiedAssets": 903,
+      "verifiedFrames": 2113
     }
   },
-  "generatedAt": "2026-12-01T04:39:26.528521+00:00"
+  "generatedAt": "2026-12-01T04:43:32.663123+00:00"
 }
