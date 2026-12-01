@@ -111,6 +111,7 @@ def expand_catalog(rows):
 PORTRAIT_BACKGROUNDS = {
     "adventurer-01": "모험가 1 · 길목 초소 배경",
     "secretary-01": "비서 후보 1 · 길드 면담실 배경",
+    "secretary-02": "비서 후보 2 · 길드 물품 기록실 배경",
     "ethan": "에단 · 길드 물품 준비실 배경",
     "player": "주인공 · 야간 집무실 배경",
     "bram": "브람 · 수리 작업대 배경",

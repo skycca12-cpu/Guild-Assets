@@ -537,7 +537,8 @@
         "sweat-after-mistake": {
           "assetId": "kyle-portrait-sweat-after-mistake",
           "available": true,
-          "image": "assets/kyle-portrait-sweat-after-mistake/kyle-portrait-sweat-after-mistake.png"
+          "image": "assets/kyle-portrait-sweat-after-mistake/kyle-portrait-sweat-after-mistake.png",
+          "crop": "waist-to-bottom-edge"
         }
       },
       "background": {
@@ -848,6 +849,18 @@
           "image": "assets/secretary-02-portrait-moved/secretary-02-portrait-moved.png",
           "crop": "waist-to-bottom-edge"
         }
+      },
+      "background": {
+        "assetId": "secretary-02-dialogue-background",
+        "image": "assets/secretary-02-dialogue-background/secretary-02-dialogue-background.png",
+        "size": [
+          512,
+          512
+        ],
+        "drawOrder": [
+          "background",
+          "portrait"
+        ]
       }
     },
     "secretary-03": {
@@ -3458,7 +3471,8 @@
         "serious": {
           "assetId": "ethan-portrait-serious",
           "available": true,
-          "image": "assets/ethan-portrait-serious/ethan-portrait-serious.png"
+          "image": "assets/ethan-portrait-serious/ethan-portrait-serious.png",
+          "crop": "waist-to-bottom-edge"
         },
         "thoughtful": {
           "assetId": "ethan-portrait-thoughtful",
@@ -3489,7 +3503,8 @@
         "sigh": {
           "assetId": "ethan-portrait-sigh",
           "available": true,
-          "image": "assets/ethan-portrait-sigh/ethan-portrait-sigh.png"
+          "image": "assets/ethan-portrait-sigh/ethan-portrait-sigh.png",
+          "crop": "waist-to-bottom-edge"
         },
         "resignation": {
           "assetId": "ethan-portrait-resignation",
@@ -3499,12 +3514,14 @@
         "absurdity": {
           "assetId": "ethan-portrait-absurdity",
           "available": true,
-          "image": "assets/ethan-portrait-absurdity/ethan-portrait-absurdity.png"
+          "image": "assets/ethan-portrait-absurdity/ethan-portrait-absurdity.png",
+          "crop": "waist-to-bottom-edge"
         },
         "deadpan": {
           "assetId": "ethan-portrait-deadpan",
           "available": true,
-          "image": "assets/ethan-portrait-deadpan/ethan-portrait-deadpan.png"
+          "image": "assets/ethan-portrait-deadpan/ethan-portrait-deadpan.png",
+          "crop": "waist-to-bottom-edge"
         }
       },
       "background": {

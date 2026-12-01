@@ -114,7 +114,8 @@
       ],
       "registered": [
         "adventurer-04-run-right",
-        "adventurer-04-run-up"
+        "adventurer-04-run-up",
+        "adventurer-04-run-left"
       ]
     },
     {
@@ -1109,6 +1110,24 @@
       "interaction": false,
       "character": "adventurer-04",
       "direction": "up",
+      "action": "run",
+      "size": [
+        96,
+        96
+      ],
+      "species": "rabbit-person",
+      "role": "herbalist",
+      "designAssumption": "토끼 수인 약초사의 짧은 질주. 현재 정지·걷기 외형과 발 기준점을 사용합니다."
+    },
+    {
+      "id": "adventurer-04-run-left",
+      "category": "모험가 10직업",
+      "title": "모험가 4 좌측 달리기",
+      "frames": 6,
+      "kind": "animation",
+      "interaction": false,
+      "character": "adventurer-04",
+      "direction": "left",
       "action": "run",
       "size": [
         96,

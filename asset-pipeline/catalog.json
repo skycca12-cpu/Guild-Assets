@@ -33541,5 +33541,37 @@
     "role": "herbalist",
     "designAssumption": "토끼 수인 약초사의 짧은 질주. 현재 정지·걷기 외형과 발 기준점을 사용합니다.",
     "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증"
+  },
+  {
+    "frames": 6,
+    "kind": "animation",
+    "interaction": false,
+    "id": "adventurer-04-run-left",
+    "category": "모험가 10직업",
+    "title": "모험가 4 좌측 달리기",
+    "character": "adventurer-04",
+    "direction": "left",
+    "action": "run",
+    "size": [
+      96,
+      96
+    ],
+    "species": "rabbit-person",
+    "role": "herbalist",
+    "designAssumption": "토끼 수인 약초사의 짧은 질주. 현재 정지·걷기 외형과 발 기준점을 사용합니다.",
+    "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증"
+  },
+  {
+    "id": "secretary-02-dialogue-background",
+    "category": "초상화",
+    "title": "비서 후보 2 · 길드 물품 기록실 배경",
+    "frames": 1,
+    "kind": "portrait-background",
+    "size": [
+      512,
+      512
+    ],
+    "interaction": false,
+    "character": "secretary-02"
   }
 ]

@@ -17900,16 +17900,43 @@
       ],
       "species": "rabbit-person",
       "role": "herbalist",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "adventurer-04_walk_down_01.png",
+          "adventurer-04_walk_down_02.png",
+          "adventurer-04_walk_down_03.png",
+          "adventurer-04_walk_down_04.png",
+          "adventurer-04_walk_down_05.png",
+          "adventurer-04_walk_down_06.png"
+        ],
+        "metadata": "adventurer-04_walk_down_animation.json",
+        "sheet": "adventurer-04_walk_down_sheet.png",
+        "gif": "adventurer-04_walk_down_loop.gif",
+        "preview": "adventurer-04_walk_down_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796102258964573609,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "e1d92fb73a14d4c8f84605b82cf959d59f848538e4fdebecd02e5dd5ee1e67d9",
+        "visualNotes": "두 발 디딤이 교대하며 2프레임에서 지지 다리의 반대 팔이 앞섭니다. 2프레임의 얼굴과 귀·의상 색을 앞뒤 원화와 조정해 밝기가 튀지 않습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T05:17:38.964286+00:00"
+      },
+      "verifiedFrames": 6,
+      "timing": [
+        140,
+        110,
+        130,
+        140,
+        110,
+        130
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "adventurer-04-static-left",
@@ -49631,17 +49658,18 @@
         "metadata": "asset.json"
       },
       "errors": [],
-      "updated": 1796027186778664479,
+      "updated": 1796102256199787960,
       "quality": {
         "filesGenerated": true,
         "fileCheck": "passed",
         "visualCheck": "passed",
-        "signature": "43059a5eb3a8b52d9d8c03305ee0242b13f3797dfbd11dcf2322455449e08da2",
-        "visualNotes": "고개를 숙이고 목 뒤로 손을 올리는 자세와 화면 오른쪽 관자놀이의 옅은 파란 땀방울이 확대와 약 150px에서 읽힙니다. 안경·목 핀·재킷이 기준과 일치합니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다.",
-        "visualCheckedAt": "2026-11-30T08:26:26.778374+00:00"
+        "signature": "6d731114d59bd6267a07ae032720a9806ac5e2bf9a49df7492784ce4c53e9135",
+        "visualNotes": "식은땀과 안경·머리 디자인, 머리 뒤에 손을 댄 포즈를 유지했습니다. 낮은 손은 허리에서 손가락 윤곽이 온전히 보입니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다.",
+        "visualCheckedAt": "2026-12-01T05:17:36.199460+00:00"
       },
       "verifiedFrames": 1,
-      "notes": "512×512 투명 대화·비서 공용 초상화. 실제 게임 연결 미검증."
+      "portraitCrop": "waist-to-bottom-edge",
+      "notes": "512×512 투명 대화·비서 공용 초상화. 실제 게임 연결 미검증. 하단에 의상이 자연스럽게 이어지고 손이 온전히 보이도록 제작했습니다."
     },
     {
       "id": "player-portrait-dissatisfied",
@@ -51562,17 +51590,18 @@
         "metadata": "asset.json"
       },
       "errors": [],
-      "updated": 1796027021959519432,
+      "updated": 1796102256676208911,
       "quality": {
         "filesGenerated": true,
         "fileCheck": "passed",
         "visualCheck": "passed",
-        "signature": "b3347560e76c0e9037e70027be1329e5db92f2e977514813dfc1b4f675e123a0",
-        "visualNotes": "초안보다 얼굴을 기본과 같은 크기로 두고 가슴·허리 위로 재구성했습니다. 가라앉은 눈썹과 정면의 집중 시선, 붉은 망토·고리 잠금·작업 앞치마를 확인했습니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다.",
-        "visualCheckedAt": "2026-11-30T08:23:41.959093+00:00"
+        "signature": "4c92c0db4c8df9dfa1336221e0a296dbbc871b4229b299ee84e616e6ac8e679b",
+        "visualNotes": "진지한 표정과 어깨 자세는 유지하며 가슴 앞 손과 반대 손목을 잡은 손을 모두 프레임 안에 그렸습니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다.",
+        "visualCheckedAt": "2026-12-01T05:17:36.673851+00:00"
       },
       "verifiedFrames": 1,
-      "notes": "512×512 투명 대화·비서 공용 초상화. 실제 게임 연결 미검증."
+      "portraitCrop": "waist-to-bottom-edge",
+      "notes": "512×512 투명 대화·비서 공용 초상화. 실제 게임 연결 미검증. 하단에 의상이 자연스럽게 이어지고 손이 온전히 보이도록 제작했습니다."
     },
     {
       "id": "ethan-portrait-thoughtful",
@@ -51788,17 +51817,18 @@
         "metadata": "asset.json"
       },
       "errors": [],
-      "updated": 1796027022373010167,
+      "updated": 1796102257837161804,
       "quality": {
         "filesGenerated": true,
         "fileCheck": "passed",
         "visualCheck": "passed",
-        "signature": "88296eb2bef755c7bfd79be3cd838ac964903f27dda898f6ace50747194d25fd",
-        "visualNotes": "고개와 어깨가 내려가고 눈을 감은 채 손이 이마 가까이 갑니다. 팔짱을 낀 체념과 구분하며 머리색·망토·고리·작업복을 확인했습니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다.",
-        "visualCheckedAt": "2026-11-30T08:23:42.372640+00:00"
+        "signature": "225ddcbe7836767a3f0656f3a9f4da6d353dae401560eb63b60038a6d7629569",
+        "visualNotes": "코 위를 짚은 손과 몸 앞으로 굽힌 반대 손의 윤곽이 온전하고 앞치마가 하단까지 이어집니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다.",
+        "visualCheckedAt": "2026-12-01T05:17:37.836651+00:00"
       },
       "verifiedFrames": 1,
-      "notes": "512×512 투명 대화·비서 공용 초상화. 실제 게임 연결 미검증."
+      "portraitCrop": "waist-to-bottom-edge",
+      "notes": "512×512 투명 대화·비서 공용 초상화. 실제 게임 연결 미검증. 하단에 의상이 자연스럽게 이어지고 손이 온전히 보이도록 제작했습니다."
     },
     {
       "id": "ethan-portrait-resignation",
@@ -51856,17 +51886,18 @@
         "metadata": "asset.json"
       },
       "errors": [],
-      "updated": 1796027469696654865,
+      "updated": 1796102258385968500,
       "quality": {
         "filesGenerated": true,
         "fileCheck": "passed",
         "visualCheck": "passed",
-        "signature": "975832c69e3fe24c8686a10899ee018052157e5c985973af08d7ff94fcd2ccaa",
-        "visualNotes": "고개를 젖히고 옆을 보면서 한 손바닥을 들어 올립니다. 팔짱이나 허리 짚기와 동작이 구별되며 갈색 머리, 붉은 망토와 고리, 패치 앞치마는 기준과 일치합니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다.",
-        "visualCheckedAt": "2026-11-30T08:31:09.696277+00:00"
+        "signature": "562a9ba093c787c7b4ca0b9b106352c3fa4b12114531ad62ed4e2866d833ade7",
+        "visualNotes": "위로 펼친 손을 유지하고 낮은 손이 앞치마를 조금 쥐는 모습으로 손가락을 모두 보이게 했습니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다.",
+        "visualCheckedAt": "2026-12-01T05:17:38.385569+00:00"
       },
       "verifiedFrames": 1,
-      "notes": "512×512 투명 대화·비서 공용 초상화. 실제 게임 연결 미검증."
+      "portraitCrop": "waist-to-bottom-edge",
+      "notes": "512×512 투명 대화·비서 공용 초상화. 실제 게임 연결 미검증. 하단에 의상이 자연스럽게 이어지고 손이 온전히 보이도록 제작했습니다."
     },
     {
       "id": "ethan-portrait-deadpan",
@@ -51890,17 +51921,18 @@
         "metadata": "asset.json"
       },
       "errors": [],
-      "updated": 1796027469982578266,
+      "updated": 1796102257214236867,
       "quality": {
         "filesGenerated": true,
         "fileCheck": "passed",
         "visualCheck": "passed",
-        "signature": "e7b09a9039efa787cdb03200326968cf850453dfd7dbe3ec5e7c61029b57d21d",
-        "visualNotes": "중립의 둥근 눈과 다르게 윗눈꺼풀을 낮추고 입·눈썹을 편평하게 유지한 절제된 무표정입니다. 같은 머리, 얼굴형, 색상·앞치마와 붉은 망토의 구도를 확인했습니다. 자체·독립 시각 검수에서 원본·표시 크기·투명 배경을 확인했습니다.",
-        "visualCheckedAt": "2026-11-30T08:31:09.982276+00:00"
+        "signature": "bc20cfe7e5a8f46a2babacc1fdebc95053134d6b78093277e2b2c3343fd5d8c3",
+        "visualNotes": "덤덤한 눈빛과 체형을 유지하고 허리에 있는 두 손의 손끝이 모두 보이게 했습니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다.",
+        "visualCheckedAt": "2026-12-01T05:17:37.213955+00:00"
       },
       "verifiedFrames": 1,
-      "notes": "512×512 투명 대화·비서 공용 초상화. 실제 게임 연결 미검증."
+      "portraitCrop": "waist-to-bottom-edge",
+      "notes": "512×512 투명 대화·비서 공용 초상화. 실제 게임 연결 미검증. 하단에 의상이 자연스럽게 이어지고 손이 온전히 보이도록 제작했습니다."
     },
     {
       "id": "secretary-01-portrait-dissatisfied",
@@ -72063,6 +72095,94 @@
         80
       ],
       "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
+    },
+    {
+      "frames": 6,
+      "kind": "animation",
+      "interaction": false,
+      "id": "adventurer-04-run-left",
+      "category": "모험가 10직업",
+      "title": "모험가 4 좌측 달리기",
+      "character": "adventurer-04",
+      "direction": "left",
+      "action": "run",
+      "size": [
+        96,
+        96
+      ],
+      "species": "rabbit-person",
+      "role": "herbalist",
+      "designAssumption": "토끼 수인 약초사의 짧은 질주. 현재 정지·걷기 외형과 발 기준점을 사용합니다.",
+      "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "adventurer-04_run_01.png",
+          "adventurer-04_run_02.png",
+          "adventurer-04_run_03.png",
+          "adventurer-04_run_04.png",
+          "adventurer-04_run_05.png",
+          "adventurer-04_run_06.png"
+        ],
+        "metadata": "adventurer-04_run_animation.json",
+        "sheet": "adventurer-04_run_sheet.png",
+        "gif": "adventurer-04_run_loop.gif",
+        "preview": "adventurer-04_run_preview.png"
+      },
+      "errors": [],
+      "updated": 1796102259164529213,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "ac8ea6017cf5d2da097bb26bfa80f703dfaee4ed9844b0c8d13f852e6dd39679",
+        "visualNotes": "두 차례 발이 땅에서 떨어지고 밝은 가까운 부츠와 먼 어두운 부츠가 하중을 번갈아 받습니다. 팔과 다리가 반대로 움직이며 귀와 꼬리가 이어집니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T05:17:39.164242+00:00"
+      },
+      "verifiedFrames": 6,
+      "timing": [
+        100,
+        90,
+        80,
+        100,
+        90,
+        80
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
+    },
+    {
+      "id": "secretary-02-dialogue-background",
+      "category": "초상화",
+      "title": "비서 후보 2 · 길드 물품 기록실 배경",
+      "frames": 1,
+      "kind": "portrait-background",
+      "size": [
+        512,
+        512
+      ],
+      "interaction": false,
+      "character": "secretary-02",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "secretary-02-dialogue-background.png"
+        ],
+        "metadata": "asset.json"
+      },
+      "errors": [],
+      "updated": 1796102259586708197,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "69280b6e132cc388563c32a56929c74457118b2059a5ff788e5e07a16161978c",
+        "visualNotes": "인물이 없는 장부·기록실의 어두운 양옆과 은은한 등을 그렸습니다. 비서의 전체 표정 16종을 합성해 작은 카드에서도 얼굴·손·옷자락의 대비를 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T05:17:39.583275+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "비서 후보 2의 서류·물품 보관 업무를 가정한 기록실. 양옆 장부와 벽등을 두어 표정과 손, 의상 윤곽을 가리지 않습니다."
     }
   ],
   "categories": {
@@ -72091,14 +72211,14 @@
       "revision": 0
     },
     "초상화": {
-      "done": 216,
-      "total": 731,
-      "framesDone": 216,
-      "framesTotal": 731,
+      "done": 217,
+      "total": 732,
+      "framesDone": 217,
+      "framesTotal": 732,
       "unscoped": 0,
-      "generated": 216,
-      "filePassed": 216,
-      "visualPassed": 216,
+      "generated": 217,
+      "filePassed": 217,
+      "visualPassed": 217,
       "failed": 0,
       "revision": 0
     },
@@ -72115,14 +72235,14 @@
       "revision": 0
     },
     "모험가 10직업": {
-      "done": 75,
-      "total": 352,
-      "framesDone": 298,
-      "framesTotal": 1452,
+      "done": 77,
+      "total": 353,
+      "framesDone": 310,
+      "framesTotal": 1458,
       "unscoped": 0,
-      "generated": 75,
-      "filePassed": 75,
-      "visualPassed": 75,
+      "generated": 77,
+      "filePassed": 77,
+      "visualPassed": 77,
       "failed": 0,
       "revision": 0
     },
@@ -72272,14 +72392,14 @@
     }
   },
   "totals": {
-    "done": 941,
-    "total": 2365,
-    "framesDone": 2212,
-    "framesTotal": 6477,
+    "done": 944,
+    "total": 2367,
+    "framesDone": 2225,
+    "framesTotal": 6484,
     "unscoped": 0,
-    "generated": 941,
-    "filePassed": 941,
-    "visualPassed": 941,
+    "generated": 944,
+    "filePassed": 944,
+    "visualPassed": 944,
     "failed": 0,
     "revision": 0
   },
@@ -72402,7 +72522,6 @@
       "adventurer-03-common-442",
       "adventurer-03-common-446",
       "adventurer-03-common-447",
-      "adventurer-04-walk-down",
       "adventurer-04-action-01",
       "adventurer-04-action-02",
       "adventurer-04-action-03",
@@ -73721,6 +73840,11 @@
       "secretary-03-portrait-06"
     ],
     "history": [
+      {
+        "at": "2026-12-01T05:18:44.636965+00:00",
+        "title": "카일·에단의 하단 반영, 비서 기록실, 토끼 수인 이동",
+        "detail": "이번 실행 신규 41개·112프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 29개·29프레임. 누적 944/2367개·2225/6484프레임. 카일 6종과 에단 6종의 손목·손끝 및 허리 옷자락이 실제 대화 카드에서 온전히 보이도록 수정했습니다. 비서 후보 2의 16개 표정은 새 기록실 배경과 공유합니다. 정면 걷기의 두 번째 프레임을 자세와 색으로 재수정했고 왼쪽 달리기를 추가했습니다. 신규 secretary-02-portrait-01 1프레임, secretary-02-portrait-02 1프레임, secretary-02-portrait-03 1프레임, secretary-02-portrait-04 1프레임, secretary-02-portrait-05 1프레임, secretary-02-portrait-06 1프레임, secretary-02-portrait-07 1프레임, secretary-02-portrait-08 1프레임, secretary-02-portrait-09 1프레임, adventurer-03-common-435 4프레임, adventurer-03-common-436 4프레임, adventurer-03-common-437 4프레임, adventurer-03-common-438 6프레임, adventurer-03-common-439 6프레임, adventurer-03-common-440 4프레임, adventurer-03-common-443 4프레임, adventurer-03-common-444 4프레임, adventurer-03-common-445 4프레임, adventurer-04-walk-down 6프레임, adventurer-04-walk-left 6프레임, adventurer-04-walk-up 6프레임, adventurer-04-walk-right 6프레임, secretary-02-portrait-dissatisfied 1프레임, secretary-02-portrait-shy 1프레임, secretary-02-portrait-serious 1프레임, secretary-02-portrait-tired 1프레임, secretary-02-portrait-bewildered 1프레임, secretary-02-portrait-confident 1프레임, secretary-02-portrait-moved 1프레임, exp-village-oak-felled-log 1프레임, exp-village-orchard-summer-pear 1프레임, exp-village-orchard-fallen-pears 1프레임, exp-weather-oak-leaf-fall 6프레임, exp-village-oak-sapling 1프레임, exp-village-orchard-frost-leaf-litter 1프레임, exp-village-oak-winter 1프레임, exp-farm-herb-drying-rack 1프레임, adventurer-04-run-right 6프레임, adventurer-04-run-up 6프레임, adventurer-04-run-left 6프레임, secretary-02-dialogue-background 1프레임. 교체 kyle-portrait-01 1프레임, kyle-portrait-02 1프레임, kyle-portrait-05 1프레임, secretary-01-portrait-08 1프레임, adventurer-01-portrait 1프레임, kyle-portrait-serious 1프레임, kyle-portrait-adjust-glasses 1프레임, kyle-portrait-sweat-after-mistake 1프레임, ethan-portrait-neutral 1프레임, ethan-portrait-serious 1프레임, ethan-portrait-confident 1프레임, ethan-portrait-sigh 1프레임, ethan-portrait-absurdity 1프레임, ethan-portrait-deadpan 1프레임, secretary-01-portrait-confident 1프레임, adventurer-01-portrait-gentle-smile 1프레임, adventurer-01-portrait-broad-laugh 1프레임, adventurer-01-portrait-surprise 1프레임, adventurer-01-portrait-flustered 1프레임, adventurer-01-portrait-angry 1프레임, adventurer-01-portrait-dissatisfied 1프레임, adventurer-01-portrait-sad 1프레임, adventurer-01-portrait-shy 1프레임, adventurer-01-portrait-serious 1프레임, adventurer-01-portrait-thoughtful 1프레임, adventurer-01-portrait-tired 1프레임, adventurer-01-portrait-bewildered 1프레임, adventurer-01-portrait-confident 1프레임, adventurer-01-portrait-moved 1프레임."
+      },
       {
         "at": "2026-12-01T05:15:37.265276+00:00",
         "title": "비서 후보 2 전 표정, 드워프 식사·음주 및 확장 환경 에셋",
@@ -75061,9 +75185,7 @@
             "pending": []
           },
           "walk": {
-            "missing": [
-              "down"
-            ],
+            "missing": [],
             "pending": []
           },
           "run": {
@@ -75071,7 +75193,7 @@
             "pending": []
           }
         },
-        "actionsPending": 24
+        "actionsPending": 23
       },
       "adventurer-05": {
         "directions": {
@@ -76095,9 +76217,24 @@
     "expansionScope": {
       "status": "partial",
       "totalAssets": null,
-      "registeredAssets": 70
+      "registeredAssets": 71
     },
     "statusHistory": [
+      {
+        "at": "2026-12-01T05:20:21.581334+00:00",
+        "title": "모험가 4 정면 걷기 · 대기 → 완료",
+        "detail": "두 발 디딤이 교대하며 2프레임에서 지지 다리의 반대 팔이 앞섭니다. 2프레임의 얼굴과 귀·의상 색을 앞뒤 원화와 조정해 밝기가 튀지 않습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T05:20:21.581334+00:00",
+        "title": "모험가 4 좌측 달리기 · 대기 → 완료",
+        "detail": "두 차례 발이 땅에서 떨어지고 밝은 가까운 부츠와 먼 어두운 부츠가 하중을 번갈아 받습니다. 팔과 다리가 반대로 움직이며 귀와 꼬리가 이어집니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T05:20:21.581334+00:00",
+        "title": "비서 후보 2 · 길드 물품 기록실 배경 · 대기 → 완료",
+        "detail": "인물이 없는 장부·기록실의 어두운 양옆과 은은한 등을 그렸습니다. 비서의 전체 표정 16종을 합성해 작은 카드에서도 얼굴·손·옷자락의 대비를 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
       {
         "at": "2026-12-01T05:17:15.256071+00:00",
         "title": "비서 후보 2 기쁨 · 대기 → 완료",
@@ -76232,30 +76369,15 @@
         "at": "2026-12-01T05:17:15.256071+00:00",
         "title": "모험가 4 후면 달리기 · 대기 → 완료",
         "detail": "왼발과 오른발이 차례로 지면을 밀고 두 발이 드는 순간이 두 차례 나타납니다. 등 뒤의 밝은 꼬리, 귀, 어깨 장식이 계속 붙어 있습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T05:13:55.210136+00:00",
-        "title": "모험가 3 착석 유지 · 대기 → 완료",
-        "detail": "앉은 골반과 지지 발의 위치를 유지하고 가슴이 들썩인 후 눈을 깜박이며 첫 자세로 돌아옵니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T05:13:55.210136+00:00",
-        "title": "모험가 3 일어서기 · 대기 → 완료",
-        "detail": "두 발이 고정된 상태에서 몸통을 먼저 앞으로 보내고 무릎과 골반이 펴지며 드워프가 일어섭니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T05:13:55.210136+00:00",
-        "title": "모험가 3 독서 · 대기 → 완료",
-        "detail": "소품을 빼도 낮은 받침 손과 페이지를 잡는 윗손의 위치, 아래로 향하는 시선이 구분됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
       }
     ],
     "schedulerRun": {
-      "at": "2026-12-01T05:16:20.940553+00:00",
+      "at": "2026-12-01T05:19:26.599770+00:00",
       "status": "produced",
-      "detail": "이번 실행 신규 38개·99프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 24개·24프레임. 누적 941/2365개·2212/6477프레임. 비서 후보 2 기본과 감정 15종을 기존 ID에 연결했습니다. 토끼 수인 뒤와 오른쪽 달리기, 드워프 식사·음주, 재검수한 낙엽 등 확장 환경 8개를 게시합니다. 신규 secretary-02-portrait-01 1프레임, secretary-02-portrait-02 1프레임, secretary-02-portrait-03 1프레임, secretary-02-portrait-04 1프레임, secretary-02-portrait-05 1프레임, secretary-02-portrait-06 1프레임, secretary-02-portrait-07 1프레임, secretary-02-portrait-08 1프레임, secretary-02-portrait-09 1프레임, adventurer-03-common-435 4프레임, adventurer-03-common-436 4프레임, adventurer-03-common-437 4프레임, adventurer-03-common-438 6프레임, adventurer-03-common-439 6프레임, adventurer-03-common-440 4프레임, adventurer-03-common-443 4프레임, adventurer-03-common-444 4프레임, adventurer-03-common-445 4프레임, adventurer-04-walk-left 6프레임, adventurer-04-walk-up 6프레임, adventurer-04-walk-right 6프레임, secretary-02-portrait-dissatisfied 1프레임, secretary-02-portrait-shy 1프레임, secretary-02-portrait-serious 1프레임, secretary-02-portrait-tired 1프레임, secretary-02-portrait-bewildered 1프레임, secretary-02-portrait-confident 1프레임, secretary-02-portrait-moved 1프레임, exp-village-oak-felled-log 1프레임, exp-village-orchard-summer-pear 1프레임, exp-village-orchard-fallen-pears 1프레임, exp-weather-oak-leaf-fall 6프레임, exp-village-oak-sapling 1프레임, exp-village-orchard-frost-leaf-litter 1프레임, exp-village-oak-winter 1프레임, exp-farm-herb-drying-rack 1프레임, adventurer-04-run-right 6프레임, adventurer-04-run-up 6프레임. 교체 kyle-portrait-01 1프레임, kyle-portrait-02 1프레임, kyle-portrait-05 1프레임, secretary-01-portrait-08 1프레임, adventurer-01-portrait 1프레임, kyle-portrait-serious 1프레임, kyle-portrait-adjust-glasses 1프레임, ethan-portrait-neutral 1프레임, ethan-portrait-confident 1프레임, secretary-01-portrait-confident 1프레임, adventurer-01-portrait-gentle-smile 1프레임, adventurer-01-portrait-broad-laugh 1프레임, adventurer-01-portrait-surprise 1프레임, adventurer-01-portrait-flustered 1프레임, adventurer-01-portrait-angry 1프레임, adventurer-01-portrait-dissatisfied 1프레임, adventurer-01-portrait-sad 1프레임, adventurer-01-portrait-shy 1프레임, adventurer-01-portrait-serious 1프레임, adventurer-01-portrait-thoughtful 1프레임, adventurer-01-portrait-tired 1프레임, adventurer-01-portrait-bewildered 1프레임, adventurer-01-portrait-confident 1프레임, adventurer-01-portrait-moved 1프레임.",
-      "verifiedAssets": 941,
-      "verifiedFrames": 2212
+      "detail": "이번 실행 신규 41개·112프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 29개·29프레임. 누적 944/2367개·2225/6484프레임. 카일 6종과 에단 6종의 손목·손끝 및 허리 옷자락이 실제 대화 카드에서 온전히 보이도록 수정했습니다. 비서 후보 2의 16개 표정은 새 기록실 배경과 공유합니다. 정면 걷기의 두 번째 프레임을 자세와 색으로 재수정했고 왼쪽 달리기를 추가했습니다. 신규 secretary-02-portrait-01 1프레임, secretary-02-portrait-02 1프레임, secretary-02-portrait-03 1프레임, secretary-02-portrait-04 1프레임, secretary-02-portrait-05 1프레임, secretary-02-portrait-06 1프레임, secretary-02-portrait-07 1프레임, secretary-02-portrait-08 1프레임, secretary-02-portrait-09 1프레임, adventurer-03-common-435 4프레임, adventurer-03-common-436 4프레임, adventurer-03-common-437 4프레임, adventurer-03-common-438 6프레임, adventurer-03-common-439 6프레임, adventurer-03-common-440 4프레임, adventurer-03-common-443 4프레임, adventurer-03-common-444 4프레임, adventurer-03-common-445 4프레임, adventurer-04-walk-down 6프레임, adventurer-04-walk-left 6프레임, adventurer-04-walk-up 6프레임, adventurer-04-walk-right 6프레임, secretary-02-portrait-dissatisfied 1프레임, secretary-02-portrait-shy 1프레임, secretary-02-portrait-serious 1프레임, secretary-02-portrait-tired 1프레임, secretary-02-portrait-bewildered 1프레임, secretary-02-portrait-confident 1프레임, secretary-02-portrait-moved 1프레임, exp-village-oak-felled-log 1프레임, exp-village-orchard-summer-pear 1프레임, exp-village-orchard-fallen-pears 1프레임, exp-weather-oak-leaf-fall 6프레임, exp-village-oak-sapling 1프레임, exp-village-orchard-frost-leaf-litter 1프레임, exp-village-oak-winter 1프레임, exp-farm-herb-drying-rack 1프레임, adventurer-04-run-right 6프레임, adventurer-04-run-up 6프레임, adventurer-04-run-left 6프레임, secretary-02-dialogue-background 1프레임. 교체 kyle-portrait-01 1프레임, kyle-portrait-02 1프레임, kyle-portrait-05 1프레임, secretary-01-portrait-08 1프레임, adventurer-01-portrait 1프레임, kyle-portrait-serious 1프레임, kyle-portrait-adjust-glasses 1프레임, kyle-portrait-sweat-after-mistake 1프레임, ethan-portrait-neutral 1프레임, ethan-portrait-serious 1프레임, ethan-portrait-confident 1프레임, ethan-portrait-sigh 1프레임, ethan-portrait-absurdity 1프레임, ethan-portrait-deadpan 1프레임, secretary-01-portrait-confident 1프레임, adventurer-01-portrait-gentle-smile 1프레임, adventurer-01-portrait-broad-laugh 1프레임, adventurer-01-portrait-surprise 1프레임, adventurer-01-portrait-flustered 1프레임, adventurer-01-portrait-angry 1프레임, adventurer-01-portrait-dissatisfied 1프레임, adventurer-01-portrait-sad 1프레임, adventurer-01-portrait-shy 1프레임, adventurer-01-portrait-serious 1프레임, adventurer-01-portrait-thoughtful 1프레임, adventurer-01-portrait-tired 1프레임, adventurer-01-portrait-bewildered 1프레임, adventurer-01-portrait-confident 1프레임, adventurer-01-portrait-moved 1프레임.",
+      "verifiedAssets": 944,
+      "verifiedFrames": 2225
     }
   },
-  "generatedAt": "2026-12-01T05:17:15.256071+00:00"
+  "generatedAt": "2026-12-01T05:20:21.581334+00:00"
 }

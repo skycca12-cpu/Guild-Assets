@@ -1,11 +1,15 @@
 {
   "next": [
-    "토끼 수인 정면 걷기 2프레임의 소재별 색상 보정 및 전후 루프 검수",
-    "토끼 수인 정면·왼쪽 달리기 독립 검수",
-    "카일 식은땀·에단 4종 수정 후 실제 대화 카드 재검수",
-    "비서 후보 2 물품 기록실 배경 배치 검수"
+    "토끼 수인 정면 달리기 5프레임 팔 교대 수정 및 실제 18px/GIF 재검수",
+    "드워프 수면·기상 및 쓰러지기·회복 후보",
+    "드워프 기본과 추가 표정의 하단 검수"
   ],
   "history": [
+    {
+      "at": "2026-12-01T05:18:44.636965+00:00",
+      "title": "카일·에단의 하단 반영, 비서 기록실, 토끼 수인 이동",
+      "detail": "이번 실행 신규 41개·112프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 29개·29프레임. 누적 944/2367개·2225/6484프레임. 카일 6종과 에단 6종의 손목·손끝 및 허리 옷자락이 실제 대화 카드에서 온전히 보이도록 수정했습니다. 비서 후보 2의 16개 표정은 새 기록실 배경과 공유합니다. 정면 걷기의 두 번째 프레임을 자세와 색으로 재수정했고 왼쪽 달리기를 추가했습니다. 신규 secretary-02-portrait-01 1프레임, secretary-02-portrait-02 1프레임, secretary-02-portrait-03 1프레임, secretary-02-portrait-04 1프레임, secretary-02-portrait-05 1프레임, secretary-02-portrait-06 1프레임, secretary-02-portrait-07 1프레임, secretary-02-portrait-08 1프레임, secretary-02-portrait-09 1프레임, adventurer-03-common-435 4프레임, adventurer-03-common-436 4프레임, adventurer-03-common-437 4프레임, adventurer-03-common-438 6프레임, adventurer-03-common-439 6프레임, adventurer-03-common-440 4프레임, adventurer-03-common-443 4프레임, adventurer-03-common-444 4프레임, adventurer-03-common-445 4프레임, adventurer-04-walk-down 6프레임, adventurer-04-walk-left 6프레임, adventurer-04-walk-up 6프레임, adventurer-04-walk-right 6프레임, secretary-02-portrait-dissatisfied 1프레임, secretary-02-portrait-shy 1프레임, secretary-02-portrait-serious 1프레임, secretary-02-portrait-tired 1프레임, secretary-02-portrait-bewildered 1프레임, secretary-02-portrait-confident 1프레임, secretary-02-portrait-moved 1프레임, exp-village-oak-felled-log 1프레임, exp-village-orchard-summer-pear 1프레임, exp-village-orchard-fallen-pears 1프레임, exp-weather-oak-leaf-fall 6프레임, exp-village-oak-sapling 1프레임, exp-village-orchard-frost-leaf-litter 1프레임, exp-village-oak-winter 1프레임, exp-farm-herb-drying-rack 1프레임, adventurer-04-run-right 6프레임, adventurer-04-run-up 6프레임, adventurer-04-run-left 6프레임, secretary-02-dialogue-background 1프레임. 교체 kyle-portrait-01 1프레임, kyle-portrait-02 1프레임, kyle-portrait-05 1프레임, secretary-01-portrait-08 1프레임, adventurer-01-portrait 1프레임, kyle-portrait-serious 1프레임, kyle-portrait-adjust-glasses 1프레임, kyle-portrait-sweat-after-mistake 1프레임, ethan-portrait-neutral 1프레임, ethan-portrait-serious 1프레임, ethan-portrait-confident 1프레임, ethan-portrait-sigh 1프레임, ethan-portrait-absurdity 1프레임, ethan-portrait-deadpan 1프레임, secretary-01-portrait-confident 1프레임, adventurer-01-portrait-gentle-smile 1프레임, adventurer-01-portrait-broad-laugh 1프레임, adventurer-01-portrait-surprise 1프레임, adventurer-01-portrait-flustered 1프레임, adventurer-01-portrait-angry 1프레임, adventurer-01-portrait-dissatisfied 1프레임, adventurer-01-portrait-sad 1프레임, adventurer-01-portrait-shy 1프레임, adventurer-01-portrait-serious 1프레임, adventurer-01-portrait-thoughtful 1프레임, adventurer-01-portrait-tired 1프레임, adventurer-01-portrait-bewildered 1프레임, adventurer-01-portrait-confident 1프레임, adventurer-01-portrait-moved 1프레임."
+    },
     {
       "at": "2026-12-01T05:15:37.265276+00:00",
       "title": "비서 후보 2 전 표정, 드워프 식사·음주 및 확장 환경 에셋",
