@@ -1,0 +1,24 @@
+{
+  "labels": {
+    "ko": "측량용 수직추와 감개",
+    "en": "Survey plumb line",
+    "ja": "測量用の下げ振り"
+  },
+  "pngs": [
+    "exp-cartography-plumb-line.png"
+  ],
+  "notes": "나무 감개를 감은 리넨 줄과 연결된 회색 금속 수직추를 그렸다. 잘 보이는 납작한 어깨와 꼭지 방향으로 무게추를 표현했다.",
+  "previewScale": 1,
+  "placementPreview": {
+    "anchor": {
+      "x": 48,
+      "y": 87
+    },
+    "state": "plumb-weight-and-winding-board",
+    "visualReferences": [
+      "exp-lich-copper-inlay-spool",
+      "exp-workshop-caliper"
+    ],
+    "integration": "정적 소품의 미리보기 위치를 표시한다. 맵 배치와 상호작용, 획득 방식은 미검증이다."
+  }
+}

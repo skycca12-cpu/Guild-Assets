@@ -1,0 +1,24 @@
+{
+  "labels": {
+    "ko": "빈 경로 기록용 석판",
+    "en": "Blank route slate",
+    "ja": "無地の経路記録用石板"
+  },
+  "pngs": [
+    "exp-cartography-blank-route-slate.png"
+  ],
+  "notes": "푸른 회색 석판, 삼나무 테두리와 기대어 둔 흰 분필을 그렸다. 글씨와 기호를 새기지 않았다.",
+  "previewScale": 1,
+  "placementPreview": {
+    "anchor": {
+      "x": 48,
+      "y": 83
+    },
+    "state": "slate-with-chalk",
+    "visualReferences": [
+      "exp-village-waymarker",
+      "exp-herbal-mortar-and-pestle"
+    ],
+    "integration": "정적 소품의 미리보기 위치를 표시한다. 맵 배치와 상호작용, 획득 방식은 미검증이다."
+  }
+}

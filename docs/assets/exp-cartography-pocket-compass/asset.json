@@ -1,0 +1,24 @@
+{
+  "labels": {
+    "ko": "지도 제작용 휴대 나침반",
+    "en": "Pocket compass",
+    "ja": "地図製作用の携帯方位磁針"
+  },
+  "pngs": [
+    "exp-cartography-pocket-compass.png"
+  ],
+  "notes": "황동 테두리 아래 옅은 바탕과 갈색·청록 양끝 바늘을 그렸다. 숫자, 방위 문자와 문장을 넣지 않았다.",
+  "previewScale": 1,
+  "placementPreview": {
+    "anchor": {
+      "x": 48,
+      "y": 81
+    },
+    "state": "brass-compass",
+    "visualReferences": [
+      "exp-workshop-oil-can",
+      "exp-archive-wax-seal-stamp"
+    ],
+    "integration": "정적 소품의 미리보기 위치를 표시한다. 맵 배치와 상호작용, 획득 방식은 미검증이다."
+  }
+}

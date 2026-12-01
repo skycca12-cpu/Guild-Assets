@@ -37,7 +37,13 @@
       "registered": [
         "exp-village-garden-edging-straight",
         "exp-village-garden-edging-corner",
-        "exp-village-garden-edging-depth"
+        "exp-village-garden-edging-depth",
+        "exp-cartography-straightedge",
+        "exp-cartography-folded-map-packet",
+        "exp-cartography-instrument-case",
+        "exp-cartography-blank-route-slate",
+        "exp-cartography-pocket-compass",
+        "exp-cartography-plumb-line"
       ]
     },
     {
@@ -77,7 +83,13 @@
         "exp-farm-wheat-winter-field",
         "exp-herbal-mortar-and-pestle",
         "exp-herbal-cloth-wrap",
-        "exp-herbal-small-scale"
+        "exp-herbal-small-scale",
+        "exp-garden-copper-watering-can",
+        "exp-garden-glass-cloche",
+        "exp-garden-wooden-seed-dibber",
+        "exp-garden-potted-single-seedling",
+        "exp-garden-willow-harvest-basket",
+        "exp-garden-three-tine-hand-fork"
       ]
     },
     {
@@ -1605,6 +1617,162 @@
       ],
       "interaction": false,
       "designAssumption": "조그만 손잡이가 달린 뚜껑과 띠 무늬가 있는 적갈색 저장 토기."
+    },
+    {
+      "id": "exp-cartography-straightedge",
+      "category": "생산 도구",
+      "title": "확장 · 지도 제작용 T자 곧은자",
+      "kind": "sprite",
+      "frames": 1,
+      "size": [
+        96,
+        96
+      ],
+      "interaction": false,
+      "designAssumption": "종이 모서리에 대고 직각을 잡는 참나무 고정 머리와 쇠로 만든 긴 자를 그렸다. 숫자 없이 길이 간격만 표시한다."
+    },
+    {
+      "id": "exp-cartography-folded-map-packet",
+      "category": "생산 도구",
+      "title": "확장 · 접은 빈 지도 꾸러미",
+      "kind": "sprite",
+      "frames": 1,
+      "size": [
+        96,
+        96
+      ],
+      "interaction": false,
+      "designAssumption": "서로 접힌 양피지 세 면과 눌린 모서리를 그렸다. 뒷면 및 접힘만 보이며 지명, 경로, 글자를 표시하지 않는다."
+    },
+    {
+      "id": "exp-cartography-instrument-case",
+      "category": "생산 도구",
+      "title": "확장 · 측량 도구용 소형 보관함",
+      "kind": "sprite",
+      "frames": 1,
+      "size": [
+        96,
+        96
+      ],
+      "interaction": false,
+      "designAssumption": "경첩에 열린 덮개, 고정 홈을 두른 초록 펠트 안감, 호두나무 외벽과 황동 잠금쇠로 구성된 빈 보관함을 그렸다."
+    },
+    {
+      "id": "exp-cartography-blank-route-slate",
+      "category": "생산 도구",
+      "title": "확장 · 빈 경로 기록용 석판",
+      "kind": "sprite",
+      "frames": 1,
+      "size": [
+        96,
+        96
+      ],
+      "interaction": false,
+      "designAssumption": "푸른 회색 석판, 삼나무 테두리와 기대어 둔 흰 분필을 그렸다. 글씨와 기호를 새기지 않았다."
+    },
+    {
+      "id": "exp-cartography-pocket-compass",
+      "category": "생산 도구",
+      "title": "확장 · 지도 제작용 휴대 나침반",
+      "kind": "sprite",
+      "frames": 1,
+      "size": [
+        96,
+        96
+      ],
+      "interaction": false,
+      "designAssumption": "황동 테두리 아래 옅은 바탕과 갈색·청록 양끝 바늘을 그렸다. 숫자, 방위 문자와 문장을 넣지 않았다."
+    },
+    {
+      "id": "exp-cartography-plumb-line",
+      "category": "생산 도구",
+      "title": "확장 · 측량용 수직추와 감개",
+      "kind": "sprite",
+      "frames": 1,
+      "size": [
+        96,
+        96
+      ],
+      "interaction": false,
+      "designAssumption": "나무 감개를 감은 리넨 줄과 연결된 회색 금속 수직추를 그렸다. 잘 보이는 납작한 어깨와 꼭지 방향으로 무게추를 표현했다."
+    },
+    {
+      "id": "exp-garden-copper-watering-can",
+      "category": "온실·텃밭 도구",
+      "title": "확장 · 구리 물뿌리개",
+      "kind": "sprite",
+      "frames": 1,
+      "size": [
+        96,
+        96
+      ],
+      "interaction": false,
+      "designAssumption": "큰 아치형 손잡이와 살수구가 달린 온실 물뿌리개."
+    },
+    {
+      "id": "exp-garden-glass-cloche",
+      "category": "온실·텃밭 도구",
+      "title": "확장 · 유리 모종 덮개",
+      "kind": "sprite",
+      "frames": 1,
+      "size": [
+        96,
+        96
+      ],
+      "interaction": false,
+      "designAssumption": "유리 곡면을 지나는 밝은 반사와 둥근 고리가 있는 단독 보호 덮개."
+    },
+    {
+      "id": "exp-garden-wooden-seed-dibber",
+      "category": "온실·텃밭 도구",
+      "title": "확장 · 목제 씨앗 구멍 송곳",
+      "kind": "sprite",
+      "frames": 1,
+      "size": [
+        96,
+        96
+      ],
+      "interaction": false,
+      "designAssumption": "짧은 목재 가로 그립과 작은 금속 끝이 있는 모종 식재용 손도구."
+    },
+    {
+      "id": "exp-garden-potted-single-seedling",
+      "category": "온실·텃밭 도구",
+      "title": "확장 · 토기 화분의 어린 모종",
+      "kind": "sprite",
+      "frames": 1,
+      "size": [
+        96,
+        96
+      ],
+      "interaction": false,
+      "designAssumption": "흙 위의 두 장 어린잎과 토기에 구워 낸 주황빛 가장자리."
+    },
+    {
+      "id": "exp-garden-willow-harvest-basket",
+      "category": "온실·텃밭 도구",
+      "title": "확장 · 손잡이 달린 버들 수확 바구니",
+      "kind": "sprite",
+      "frames": 1,
+      "size": [
+        96,
+        96
+      ],
+      "interaction": false,
+      "designAssumption": "깊은 버들 바구니에 높은 아치형 손잡이와 열린 윗부분."
+    },
+    {
+      "id": "exp-garden-three-tine-hand-fork",
+      "category": "온실·텃밭 도구",
+      "title": "확장 · 둥근 세 날 모종용 갈퀴",
+      "kind": "sprite",
+      "frames": 1,
+      "size": [
+        96,
+        96
+      ],
+      "interaction": false,
+      "designAssumption": "밭흙을 고르는 세 갈래 끝과 짧은 나무 손잡이."
     }
   ],
   "integrationPreflight": {

@@ -1,0 +1,19 @@
+{
+  "pngs": [
+    "exp-garden-potted-single-seedling.png"
+  ],
+  "notes": "흙 위의 두 장 어린잎과 토기에 구워 낸 주황빛 가장자리.",
+  "previewScale": 1,
+  "placementPreview": {
+    "anchor": {
+      "x": 48,
+      "y": 84
+    },
+    "state": "potted-single-seedling",
+    "visualReferences": [
+      "exp-greenhouse-seedling-tray",
+      "exp-village-garden-edging-straight"
+    ],
+    "integration": "온실 또는 텃밭 길목에 쓰는 소품입니다. 실제 위치와 작물 상호작용은 게임에서 검증합니다."
+  }
+}

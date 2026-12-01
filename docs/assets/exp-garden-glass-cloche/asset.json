@@ -1,0 +1,19 @@
+{
+  "pngs": [
+    "exp-garden-glass-cloche.png"
+  ],
+  "notes": "유리 곡면을 지나는 밝은 반사와 둥근 고리가 있는 단독 보호 덮개.",
+  "previewScale": 1,
+  "placementPreview": {
+    "anchor": {
+      "x": 48,
+      "y": 84
+    },
+    "state": "glass-cloche",
+    "visualReferences": [
+      "exp-greenhouse-seedling-tray",
+      "exp-village-garden-edging-straight"
+    ],
+    "integration": "온실 또는 텃밭 길목에 쓰는 소품입니다. 실제 위치와 작물 상호작용은 게임에서 검증합니다."
+  }
+}

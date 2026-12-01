@@ -1,0 +1,24 @@
+{
+  "labels": {
+    "ko": "지도 제작용 T자 곧은자",
+    "en": "Cartographer’s T-square",
+    "ja": "地図製作用のT定規"
+  },
+  "pngs": [
+    "exp-cartography-straightedge.png"
+  ],
+  "notes": "종이 모서리에 대고 직각을 잡는 참나무 고정 머리와 쇠로 만든 긴 자를 그렸다. 숫자 없이 길이 간격만 표시한다.",
+  "previewScale": 1,
+  "placementPreview": {
+    "anchor": {
+      "x": 48,
+      "y": 81
+    },
+    "state": "oak-t-square",
+    "visualReferences": [
+      "exp-workshop-caliper",
+      "exp-workshop-screw-clamp"
+    ],
+    "integration": "정적 소품의 미리보기 위치를 표시한다. 맵 배치와 상호작용, 획득 방식은 미검증이다."
+  }
+}

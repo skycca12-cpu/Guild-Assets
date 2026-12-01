@@ -1,14 +1,20 @@
 {
   "next": [
-    "adventurer-05-walk-down",
-    "adventurer-05-walk-left",
-    "adventurer-05-walk-right",
     "adventurer-05-action-01",
     "adventurer-05-action-02",
     "adventurer-05-action-04",
-    "adventurer-05-action-10"
+    "adventurer-05-action-10",
+    "adventurer-05-action-06",
+    "adventurer-05-action-07",
+    "adventurer-05-action-08",
+    "adventurer-05-action-09"
   ],
   "history": [
+    {
+      "at": "2026-12-01T08:31:45.578324+00:00",
+      "title": "모험가 5 네 방향 걷기와 지도·온실 소품",
+      "detail": "이번 실행 신규 24개·44프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 1178/2416개·2702/6538프레임. 정면 F4와 좌우 F4·F5의 발 지지를 수정했습니다. 네 방향은 승인된 다른 모험가와 같은 760ms 주기로 적용하고 원본·18px·실제 GIF 두 주기에서 확인했습니다. 지도 제작과 온실·텃밭 소품 12종을 기존 확장 분류에 추가했습니다. 실제 게임의 보행 속도와 배치는 이후 확인합니다. 신규 adventurer-05-walk-down 6프레임, adventurer-05-walk-left 6프레임, adventurer-05-walk-up 6프레임, adventurer-05-walk-right 6프레임, exp-kitchen-wooden-balloon-whisk 1프레임, exp-kitchen-carved-stirring-spoon 1프레임, exp-kitchen-handheld-flour-sieve 1프레임, exp-kitchen-wooden-hotpot-trivet 1프레임, exp-kitchen-dough-proofing-basket 1프레임, exp-kitchen-bench-dough-scraper 1프레임, exp-kitchen-bread-oven-wooden-peel 1프레임, exp-kitchen-lidded-clay-salt-jar 1프레임, exp-cartography-straightedge 1프레임, exp-cartography-folded-map-packet 1프레임, exp-cartography-instrument-case 1프레임, exp-cartography-blank-route-slate 1프레임, exp-cartography-pocket-compass 1프레임, exp-cartography-plumb-line 1프레임, exp-garden-copper-watering-can 1프레임, exp-garden-glass-cloche 1프레임, exp-garden-wooden-seed-dibber 1프레임, exp-garden-potted-single-seedling 1프레임, exp-garden-willow-harvest-basket 1프레임, exp-garden-three-tine-hand-fork 1프레임."
+    },
     {
       "at": "2026-12-01T08:26:18.270686+00:00",
       "title": "모험가 5 후면 걷기와 조리 소품 검수",

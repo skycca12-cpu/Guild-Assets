@@ -1,0 +1,24 @@
+{
+  "labels": {
+    "ko": "측량 도구용 소형 보관함",
+    "en": "Survey instrument case",
+    "ja": "測量器具用の小型収納箱"
+  },
+  "pngs": [
+    "exp-cartography-instrument-case.png"
+  ],
+  "notes": "경첩에 열린 덮개, 고정 홈을 두른 초록 펠트 안감, 호두나무 외벽과 황동 잠금쇠로 구성된 빈 보관함을 그렸다.",
+  "previewScale": 1,
+  "placementPreview": {
+    "anchor": {
+      "x": 48,
+      "y": 84
+    },
+    "state": "open-fitted-case",
+    "visualReferences": [
+      "exp-archive-book-cradle",
+      "exp-workshop-oil-can"
+    ],
+    "integration": "정적 소품의 미리보기 위치를 표시한다. 맵 배치와 상호작용, 획득 방식은 미검증이다."
+  }
+}

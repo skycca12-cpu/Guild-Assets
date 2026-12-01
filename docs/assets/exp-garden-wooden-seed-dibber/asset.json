@@ -1,0 +1,19 @@
+{
+  "pngs": [
+    "exp-garden-wooden-seed-dibber.png"
+  ],
+  "notes": "짧은 목재 가로 그립과 작은 금속 끝이 있는 모종 식재용 손도구.",
+  "previewScale": 1,
+  "placementPreview": {
+    "anchor": {
+      "x": 48,
+      "y": 84
+    },
+    "state": "wooden-seed-dibber",
+    "visualReferences": [
+      "exp-greenhouse-seedling-tray",
+      "exp-village-garden-edging-straight"
+    ],
+    "integration": "온실 또는 텃밭 길목에 쓰는 소품입니다. 실제 위치와 작물 상호작용은 게임에서 검증합니다."
+  }
+}

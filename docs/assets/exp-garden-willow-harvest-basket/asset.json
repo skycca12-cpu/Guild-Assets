@@ -1,0 +1,19 @@
+{
+  "pngs": [
+    "exp-garden-willow-harvest-basket.png"
+  ],
+  "notes": "깊은 버들 바구니에 높은 아치형 손잡이와 열린 윗부분.",
+  "previewScale": 1,
+  "placementPreview": {
+    "anchor": {
+      "x": 48,
+      "y": 84
+    },
+    "state": "willow-harvest-basket",
+    "visualReferences": [
+      "exp-greenhouse-seedling-tray",
+      "exp-village-garden-edging-straight"
+    ],
+    "integration": "온실 또는 텃밭 길목에 쓰는 소품입니다. 실제 위치와 작물 상호작용은 게임에서 검증합니다."
+  }
+}

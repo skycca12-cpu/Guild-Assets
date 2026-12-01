@@ -1,0 +1,24 @@
+{
+  "labels": {
+    "ko": "접은 빈 지도 꾸러미",
+    "en": "Folded blank map packet",
+    "ja": "折り畳んだ白地の地図"
+  },
+  "pngs": [
+    "exp-cartography-folded-map-packet.png"
+  ],
+  "notes": "서로 접힌 양피지 세 면과 눌린 모서리를 그렸다. 뒷면 및 접힘만 보이며 지명, 경로, 글자를 표시하지 않는다.",
+  "previewScale": 1,
+  "placementPreview": {
+    "anchor": {
+      "x": 48,
+      "y": 81
+    },
+    "state": "folded-blank-parchment",
+    "visualReferences": [
+      "exp-archive-document-roll-wrap",
+      "exp-open-ledger"
+    ],
+    "integration": "정적 소품의 미리보기 위치를 표시한다. 맵 배치와 상호작용, 획득 방식은 미검증이다."
+  }
+}
