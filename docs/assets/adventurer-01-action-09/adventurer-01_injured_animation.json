@@ -1,0 +1,70 @@
+{
+  "characterId": "adventurer-01",
+  "action": "injured",
+  "direction": "left",
+  "frameSize": {
+    "width": 96,
+    "height": 96
+  },
+  "frameCount": 4,
+  "frameOrder": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "frameDurationsMs": [
+    220,
+    200,
+    230,
+    330
+  ],
+  "cycleDurationMs": 980,
+  "poses": [
+    "hold-side",
+    "hinge-down",
+    "brace-knee",
+    "remain-hunched"
+  ],
+  "footAnchor": {
+    "x": 48,
+    "y": 92
+  },
+  "propAnchors": {},
+  "drawSize": 18,
+  "tileSize": 16,
+  "sampler": "nearest",
+  "loop": false,
+  "sheet": "adventurer-01_injured_sheet.png",
+  "frames": [
+    {
+      "x": 0,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "adventurer-01_injured_01.png"
+    },
+    {
+      "x": 96,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "adventurer-01_injured_02.png"
+    },
+    {
+      "x": 192,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "adventurer-01_injured_03.png"
+    },
+    {
+      "x": 288,
+      "y": 0,
+      "width": 96,
+      "height": 96,
+      "image": "adventurer-01_injured_04.png"
+    }
+  ],
+  "gameIntegration": "실제 게임 내 동작 트리거와 전환은 미검증입니다."
+}

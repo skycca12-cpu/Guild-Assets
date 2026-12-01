@@ -1,10 +1,14 @@
 {
   "next": [
-    "인간 경비 장비·갑옷과 피격·부상 리액션, 비서-06 추가 표정을 이어서 검수합니다.",
-    "약초 저울의 18px 연결을 수정하고 과거 후보와 비교합니다.",
-    "다음 작업은 비서-07과 모험가 설정별 나머지 동작입니다. 캐릭터 배경 제작은 보류합니다."
+    "비서 후보 7의 기본·첫 표정과 모험가 5 방향별 정지 원본을 제작·검수합니다.",
+    "다음 모험가의 동작과 남은 초상화 표정을 기존 ID로 이어갑니다."
   ],
   "history": [
+    {
+      "at": "2026-12-01T07:55:45.164234+00:00",
+      "title": "경비 동작·비서 후보 6 표정과 약초 작업대 저울",
+      "detail": "이번 실행 신규 46개·112프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 1141/2396개·2633/6518프레임. 비서 후보 6의 기본과 15개 표현을 두 소비자 공용 감정 ID에 연결했습니다. 경비 부상 F4를 다시 그려 18px 동작 차이를 확보했고, 약초 저울의 오른쪽 접시 끈을 4픽셀 보강해 18px에서 재검수했습니다. 기존 캐릭터 배경 작업 보류를 적용했습니다. 게임 트리거와 실제 배치는 미검증입니다. 신규 secretary-06-portrait-01 1프레임, secretary-06-portrait-02 1프레임, secretary-06-portrait-03 1프레임, secretary-06-portrait-04 1프레임, secretary-06-portrait-05 1프레임, secretary-06-portrait-06 1프레임, secretary-06-portrait-07 1프레임, secretary-06-portrait-08 1프레임, secretary-06-portrait-09 1프레임, adventurer-01-action-02 4프레임, adventurer-01-action-03 4프레임, adventurer-01-action-04 4프레임, adventurer-01-action-06 4프레임, adventurer-01-action-07 4프레임, adventurer-01-action-08 4프레임, adventurer-01-action-09 4프레임, adventurer-02-action-03 4프레임, adventurer-02-action-04 4프레임, adventurer-02-action-06 4프레임, adventurer-02-action-07 4프레임, adventurer-02-action-08 4프레임, adventurer-02-action-09 4프레임, adventurer-03-action-03 4프레임, adventurer-03-action-06 4프레임, adventurer-03-action-07 4프레임, adventurer-03-action-08 4프레임, adventurer-03-action-09 4프레임, adventurer-04-action-06 4프레임, adventurer-04-action-07 4프레임, adventurer-04-action-08 4프레임, adventurer-04-action-09 4프레임, secretary-06-portrait-dissatisfied 1프레임, secretary-06-portrait-shy 1프레임, secretary-06-portrait-serious 1프레임, secretary-06-portrait-tired 1프레임, secretary-06-portrait-bewildered 1프레임, secretary-06-portrait-confident 1프레임, secretary-06-portrait-moved 1프레임, exp-archive-document-roll-wrap 1프레임, exp-herbal-mortar-and-pestle 1프레임, exp-herbal-cloth-wrap 1프레임, exp-workshop-oil-can 1프레임, exp-workshop-caliper 1프레임, exp-archive-book-cradle 1프레임, exp-archive-wax-seal-stamp 1프레임, exp-herbal-small-scale 1프레임."
+    },
     {
       "at": "2026-12-01T07:51:51.868361+00:00",
       "title": "모험가 네 명의 동작·비서 표정·서고와 공방 소품 2차",

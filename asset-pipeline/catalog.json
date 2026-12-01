@@ -5373,7 +5373,9 @@
       96
     ],
     "species": "human",
-    "role": "road-guard"
+    "role": "road-guard",
+    "action": "gear-wipe",
+    "direction": "left"
   },
   {
     "id": "adventurer-01-action-04",
@@ -5388,7 +5390,9 @@
       96
     ],
     "species": "human",
-    "role": "road-guard"
+    "role": "road-guard",
+    "action": "armor-check",
+    "direction": "left"
   },
   {
     "id": "adventurer-01-action-05",
@@ -5452,7 +5456,9 @@
       96
     ],
     "species": "human",
-    "role": "road-guard"
+    "role": "road-guard",
+    "action": "hit-react",
+    "direction": "left"
   },
   {
     "id": "adventurer-01-action-09",
@@ -5467,7 +5473,9 @@
       96
     ],
     "species": "human",
-    "role": "road-guard"
+    "role": "road-guard",
+    "action": "injured",
+    "direction": "left"
   },
   {
     "id": "adventurer-01-action-10",
@@ -34084,6 +34092,20 @@
       96
     ],
     "designAssumption": "황동 인면과 호두나무 손잡이가 붙은 봉인용 도구. 인면에는 글자나 문양을 넣지 않았다.",
+    "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증"
+  },
+  {
+    "frames": 1,
+    "kind": "sprite",
+    "interaction": false,
+    "id": "exp-herbal-small-scale",
+    "category": "생산 도구",
+    "title": "확장 · 약초 작업용 소형 양팔저울",
+    "size": [
+      96,
+      96
+    ],
+    "designAssumption": "약초 준비 장소의 소형 양팔저울. 두 황동 접시와 나무 받침, 연결된 매다는 줄을 구분해서 그렸다.",
     "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증"
   }
 ]

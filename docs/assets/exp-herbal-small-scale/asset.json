@@ -1,0 +1,24 @@
+{
+  "labels": {
+    "ko": "약초 작업용 소형 양팔저울",
+    "en": "Small herbalist balance scale",
+    "ja": "薬草師の小型天秤"
+  },
+  "pngs": [
+    "exp-herbal-small-scale.png"
+  ],
+  "notes": "약초 준비 장소의 소형 양팔저울. 두 황동 접시와 나무 받침, 연결된 매다는 줄을 구분해서 그렸다.",
+  "previewScale": 1,
+  "placementPreview": {
+    "anchor": {
+      "x": 48,
+      "y": 85
+    },
+    "state": "herbal-balance",
+    "visualReferences": [
+      "guild-1-28",
+      "exp-farm-herb-bundle-dried"
+    ],
+    "integration": "그림의 미리보기 위치. 실제 장착 위치, 제작 재료, 수량과 상호작용 연동은 미검증입니다."
+  }
+}

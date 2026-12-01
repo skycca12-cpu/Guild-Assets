@@ -76,7 +76,8 @@
         "exp-farm-herb-bundle-fresh",
         "exp-farm-wheat-winter-field",
         "exp-herbal-mortar-and-pestle",
-        "exp-herbal-cloth-wrap"
+        "exp-herbal-cloth-wrap",
+        "exp-herbal-small-scale"
       ]
     },
     {
@@ -1479,6 +1480,19 @@
       ],
       "interaction": false,
       "designAssumption": "황동 인면과 호두나무 손잡이가 붙은 봉인용 도구. 인면에는 글자나 문양을 넣지 않았다."
+    },
+    {
+      "id": "exp-herbal-small-scale",
+      "category": "생산 도구",
+      "title": "확장 · 약초 작업용 소형 양팔저울",
+      "kind": "sprite",
+      "frames": 1,
+      "size": [
+        96,
+        96
+      ],
+      "interaction": false,
+      "designAssumption": "약초 준비 장소의 소형 양팔저울. 두 황동 접시와 나무 받침, 연결된 매다는 줄을 구분해서 그렸다."
     }
   ],
   "integrationPreflight": {
