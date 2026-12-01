@@ -171,7 +171,8 @@
         "exp-leisure-weight-rack",
         "exp-leisure-game-timer",
         "exp-lilith-feather-duster",
-        "exp-guild-dust-overlay"
+        "exp-guild-dust-overlay",
+        "exp-archive-document-roll-wrap"
       ]
     },
     {
@@ -1381,6 +1382,19 @@
       ],
       "interaction": false,
       "designAssumption": "목공과 수리에서 쓰는 소형 나사 조임쇠. 열려 있는 목제 가로틀과 나사 압착부의 빈 공간을 구조로 표현한다."
+    },
+    {
+      "id": "exp-archive-document-roll-wrap",
+      "category": "생산 도구",
+      "title": "확장 · 끈으로 묶은 문서 두루마리",
+      "kind": "sprite",
+      "frames": 1,
+      "size": [
+        96,
+        96
+      ],
+      "interaction": false,
+      "designAssumption": "길이가 다른 양피지 두루마리를 적갈색 끈으로 묶은 기록 보관용 소품. 종이에는 글자가 없다."
     }
   ],
   "integrationPreflight": {

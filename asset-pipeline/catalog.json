@@ -5416,7 +5416,9 @@
       96
     ],
     "species": "human",
-    "role": "road-guard"
+    "role": "road-guard",
+    "action": "cast",
+    "direction": "left"
   },
   {
     "id": "adventurer-01-action-07",
@@ -6048,7 +6050,9 @@
       96
     ],
     "species": "elf",
-    "role": "route-scout"
+    "role": "route-scout",
+    "action": "hit-react",
+    "direction": "left"
   },
   {
     "id": "adventurer-02-action-09",
@@ -33950,6 +33954,20 @@
       32
     ],
     "designAssumption": "목공과 수리에서 쓰는 소형 나사 조임쇠. 열려 있는 목제 가로틀과 나사 압착부의 빈 공간을 구조로 표현한다.",
+    "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증"
+  },
+  {
+    "frames": 1,
+    "kind": "sprite",
+    "interaction": false,
+    "id": "exp-archive-document-roll-wrap",
+    "category": "생산 도구",
+    "title": "확장 · 끈으로 묶은 문서 두루마리",
+    "size": [
+      96,
+      96
+    ],
+    "designAssumption": "길이가 다른 양피지 두루마리를 적갈색 끈으로 묶은 기록 보관용 소품. 종이에는 글자가 없다.",
     "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증"
   }
 ]

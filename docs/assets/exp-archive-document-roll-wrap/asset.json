@@ -1,0 +1,24 @@
+{
+  "labels": {
+    "ko": "끈으로 묶은 문서 두루마리",
+    "en": "Bound parchment rolls",
+    "ja": "紐で束ねた羊皮紙の巻物"
+  },
+  "pngs": [
+    "exp-archive-document-roll-wrap.png"
+  ],
+  "notes": "길이가 다른 양피지 두루마리를 적갈색 끈으로 묶은 기록 보관용 소품. 종이에는 글자가 없다.",
+  "previewScale": 1,
+  "placementPreview": {
+    "anchor": {
+      "x": 48,
+      "y": 80
+    },
+    "state": "bound-document-rolls",
+    "visualReferences": [
+      "guild-1-16",
+      "exp-open-ledger"
+    ],
+    "integration": "그림의 미리보기 위치. 실제 장착 위치, 제작 재료, 수량과 상호작용 연동은 미검증입니다."
+  }
+}

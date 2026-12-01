@@ -10549,16 +10549,26 @@
       ],
       "character": "secretary-06",
       "expression": "neutral",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "secretary-06-portrait-01.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796111136128543055,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "d5d3b0c2c11f86df6a10b34e3d80b4e8222fb49136f3eec15272753eec9db989",
+        "visualNotes": "익명의 성인 인간 장비 예약·열쇠 담당으로 설정했습니다. 짧게 민 머리와 뾰족한 턱수염, 청록색 옷과 황토색 사선 깃을 보존했습니다. 밝고 어두운 단색에 놓은 176×192 카드에서 두 손을 온전히 보였으며 하단까지 이어진 것은 옷감입니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다.",
+        "visualCheckedAt": "2026-12-01T07:45:36.128284+00:00"
+      },
+      "verifiedFrames": 1,
+      "portraitCrop": "waist-to-bottom-edge",
+      "notes": "512×512 투명 상반신 초상화. 의상이 카드 하단에 자연스럽게 이어집니다."
     },
     {
       "id": "secretary-06-portrait-02",
@@ -14635,16 +14645,41 @@
       ],
       "species": "human",
       "role": "road-guard",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "action": "cast",
+      "direction": "left",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "adventurer-01_cast_01.png",
+          "adventurer-01_cast_02.png",
+          "adventurer-01_cast_03.png",
+          "adventurer-01_cast_04.png"
+        ],
+        "metadata": "adventurer-01_cast_animation.json",
+        "sheet": "adventurer-01_cast_sheet.png",
+        "gif": "adventurer-01_cast_loop.gif",
+        "preview": "adventurer-01_cast_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796111135248406028,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "ddb20cf8f545f4bbc58d9f6192946b21c5248a9e0e9c155f9b2ce760e2ddeac9",
+        "visualNotes": "자체·독립 검수에서 아래 받침 손과 위 손이 가슴에서 모였다가 펼쳐지고 턱이 열린 손으로 올라가는 순서를 확인했습니다. 두 팔꿈치와 초록 어깨 망토가 18px까지 읽히고 F3에서 넓어진 발 지지 위로 상체가 안정됩니다. 실제 GIF 두 주기의 200/180/130/330ms와 시트·PNG를 대조했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T07:45:35.248191+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        200,
+        180,
+        130,
+        330
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "adventurer-01-action-07",
@@ -16277,16 +16312,41 @@
       ],
       "species": "elf",
       "role": "route-scout",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "action": "hit-react",
+      "direction": "left",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "adventurer-02_hit-react_01.png",
+          "adventurer-02_hit-react_02.png",
+          "adventurer-02_hit-react_03.png",
+          "adventurer-02_hit-react_04.png"
+        ],
+        "metadata": "adventurer-02_hit-react_animation.json",
+        "sheet": "adventurer-02_hit-react_sheet.png",
+        "gif": "adventurer-02_hit-react_loop.gif",
+        "preview": "adventurer-02_hit-react_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796111135434720913,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "caeb81bad648606005f410217270093ffbcb880f74f6b67318a384743a873b30",
+        "visualNotes": "자체·독립 검수에서 상체와 턱의 짧은 후퇴, 굽은 무릎과 들어 올린 손바닥이 확인됐습니다. F2 앞쪽 부츠에서 F3 뒤 부츠로 바닥 지지가 바뀌고 좌향 외곽이 돌아옵니다. 엘프 귀와 묶은 머리, 올리브색 옷을 18px까지 비교했고 실제 GIF 두 주기의 140/90/140/230ms를 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T07:45:35.434508+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        140,
+        90,
+        140,
+        230
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "adventurer-02-action-09",
@@ -74841,6 +74901,39 @@
       },
       "verifiedFrames": 1,
       "notes": "목공과 수리에서 쓰는 소형 나사 조임쇠. 열려 있는 목제 가로틀과 나사 압착부의 빈 공간을 구조로 표현한다."
+    },
+    {
+      "frames": 1,
+      "kind": "sprite",
+      "interaction": false,
+      "id": "exp-archive-document-roll-wrap",
+      "category": "생산 도구",
+      "title": "확장 · 끈으로 묶은 문서 두루마리",
+      "size": [
+        96,
+        96
+      ],
+      "designAssumption": "길이가 다른 양피지 두루마리를 적갈색 끈으로 묶은 기록 보관용 소품. 종이에는 글자가 없다.",
+      "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "exp-archive-document-roll-wrap.png"
+        ],
+        "metadata": "asset.json"
+      },
+      "errors": [],
+      "updated": 1796111135583252746,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "f1e9932f4da4856e3486ab7e4dba88996969d8c3a814f64974af4a01bcb15ce6",
+        "visualNotes": "자체·독립 검수에서 비스듬한 두 양피지 두루마리와 가운데 적갈색 끈을 확인했습니다. 96px 투명 원본과 18px에서 열린 장부와 구분됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T07:45:35.583017+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "길이가 다른 양피지 두루마리를 적갈색 끈으로 묶은 기록 보관용 소품. 종이에는 글자가 없다."
     }
   ],
   "categories": {
@@ -74869,14 +74962,14 @@
       "revision": 0
     },
     "초상화": {
-      "done": 311,
+      "done": 312,
       "total": 736,
-      "framesDone": 311,
+      "framesDone": 312,
       "framesTotal": 736,
       "unscoped": 0,
-      "generated": 311,
-      "filePassed": 311,
-      "visualPassed": 311,
+      "generated": 312,
+      "filePassed": 312,
+      "visualPassed": 312,
       "failed": 0,
       "revision": 0
     },
@@ -74893,14 +74986,14 @@
       "revision": 0
     },
     "모험가 10직업": {
-      "done": 118,
+      "done": 120,
       "total": 354,
-      "framesDone": 496,
+      "framesDone": 504,
       "framesTotal": 1464,
       "unscoped": 0,
-      "generated": 118,
-      "filePassed": 118,
-      "visualPassed": 118,
+      "generated": 120,
+      "filePassed": 120,
+      "visualPassed": 120,
       "failed": 0,
       "revision": 0
     },
@@ -74965,14 +75058,14 @@
       "revision": 0
     },
     "생산 도구": {
-      "done": 35,
-      "total": 35,
-      "framesDone": 35,
-      "framesTotal": 35,
+      "done": 36,
+      "total": 36,
+      "framesDone": 36,
+      "framesTotal": 36,
       "unscoped": 0,
-      "generated": 35,
-      "filePassed": 35,
-      "visualPassed": 35,
+      "generated": 36,
+      "filePassed": 36,
+      "visualPassed": 36,
       "failed": 0,
       "revision": 0
     },
@@ -75050,14 +75143,14 @@
     }
   },
   "totals": {
-    "done": 1095,
-    "total": 2388,
-    "framesDone": 2521,
-    "framesTotal": 6510,
+    "done": 1099,
+    "total": 2389,
+    "framesDone": 2531,
+    "framesTotal": 6511,
     "unscoped": 0,
-    "generated": 1095,
-    "filePassed": 1095,
-    "visualPassed": 1095,
+    "generated": 1099,
+    "filePassed": 1099,
+    "visualPassed": 1099,
     "failed": 0,
     "revision": 0
   },
@@ -75065,7 +75158,6 @@
     "active": [],
     "revisions": [],
     "remaining": [
-      "secretary-06-portrait-01",
       "secretary-06-portrait-02",
       "secretary-06-portrait-03",
       "secretary-06-portrait-04",
@@ -75114,7 +75206,6 @@
       "adventurer-01-action-03",
       "adventurer-01-action-04",
       "adventurer-01-action-05",
-      "adventurer-01-action-06",
       "adventurer-01-action-07",
       "adventurer-01-action-08",
       "adventurer-01-action-09",
@@ -75123,7 +75214,6 @@
       "adventurer-02-action-05",
       "adventurer-02-action-06",
       "adventurer-02-action-07",
-      "adventurer-02-action-08",
       "adventurer-02-action-09",
       "adventurer-03-action-03",
       "adventurer-03-action-05",
@@ -76360,14 +76450,19 @@
       "monster-17-portrait-moved"
     ],
     "next": [
-      "secretary-06-portrait-01",
       "secretary-06-portrait-02",
       "secretary-06-portrait-03",
       "secretary-06-portrait-04",
       "secretary-06-portrait-05",
-      "secretary-06-portrait-06"
+      "secretary-06-portrait-06",
+      "secretary-06-portrait-07"
     ],
     "history": [
+      {
+        "at": "2026-12-01T07:46:42.757954+00:00",
+        "title": "모험가 동작·비서 초상화·기록 보관 소품 1차",
+        "detail": "이번 실행 신규 4개·10프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 1099/2389개·2531/6511프레임. 기존 동작 네 큐를 확대·18px·GIF로 재검수했습니다. 기존 GitHub 수정 요청의 연결 버전은 동일합니다. 캐릭터 배경 작업은 후순위입니다. 현재 새 동작과 표정은 별도 검수 진행 중입니다. 신규 secretary-06-portrait-01 1프레임, adventurer-01-action-06 4프레임, adventurer-02-action-08 4프레임, exp-archive-document-roll-wrap 1프레임."
+      },
       {
         "at": "2026-12-01T07:27:34.659167+00:00",
         "title": "캐릭터 배경 보류 상태에서 비서 후보 5 표정 완성",
@@ -77625,6 +77720,10 @@
             "missing": [],
             "pending": []
           },
+          "cast": {
+            "missing": [],
+            "pending": []
+          },
           "open-chest": {
             "missing": [],
             "pending": []
@@ -77650,83 +77749,6 @@
             "pending": []
           },
           "read": {
-            "missing": [],
-            "pending": []
-          },
-          "sleep": {
-            "missing": [],
-            "pending": []
-          },
-          "wake": {
-            "missing": [],
-            "pending": []
-          },
-          "talk": {
-            "missing": [],
-            "pending": []
-          },
-          "carry": {
-            "missing": [],
-            "pending": []
-          },
-          "deliver": {
-            "missing": [],
-            "pending": []
-          },
-          "collapse": {
-            "missing": [],
-            "pending": []
-          },
-          "recover": {
-            "missing": [],
-            "pending": []
-          }
-        },
-        "actionsPending": 8
-      },
-      "adventurer-02": {
-        "directions": {
-          "static": {
-            "missing": [],
-            "pending": []
-          },
-          "idle": {
-            "missing": [],
-            "pending": []
-          },
-          "walk": {
-            "missing": [],
-            "pending": []
-          },
-          "board-read": {
-            "missing": [],
-            "pending": []
-          },
-          "read": {
-            "missing": [],
-            "pending": []
-          },
-          "open-chest": {
-            "missing": [],
-            "pending": []
-          },
-          "sit": {
-            "missing": [],
-            "pending": []
-          },
-          "seated": {
-            "missing": [],
-            "pending": []
-          },
-          "stand": {
-            "missing": [],
-            "pending": []
-          },
-          "eat": {
-            "missing": [],
-            "pending": []
-          },
-          "drink": {
             "missing": [],
             "pending": []
           },
@@ -77760,6 +77782,87 @@
           }
         },
         "actionsPending": 7
+      },
+      "adventurer-02": {
+        "directions": {
+          "static": {
+            "missing": [],
+            "pending": []
+          },
+          "idle": {
+            "missing": [],
+            "pending": []
+          },
+          "walk": {
+            "missing": [],
+            "pending": []
+          },
+          "board-read": {
+            "missing": [],
+            "pending": []
+          },
+          "read": {
+            "missing": [],
+            "pending": []
+          },
+          "hit-react": {
+            "missing": [],
+            "pending": []
+          },
+          "open-chest": {
+            "missing": [],
+            "pending": []
+          },
+          "sit": {
+            "missing": [],
+            "pending": []
+          },
+          "seated": {
+            "missing": [],
+            "pending": []
+          },
+          "stand": {
+            "missing": [],
+            "pending": []
+          },
+          "eat": {
+            "missing": [],
+            "pending": []
+          },
+          "drink": {
+            "missing": [],
+            "pending": []
+          },
+          "sleep": {
+            "missing": [],
+            "pending": []
+          },
+          "wake": {
+            "missing": [],
+            "pending": []
+          },
+          "talk": {
+            "missing": [],
+            "pending": []
+          },
+          "carry": {
+            "missing": [],
+            "pending": []
+          },
+          "deliver": {
+            "missing": [],
+            "pending": []
+          },
+          "collapse": {
+            "missing": [],
+            "pending": []
+          },
+          "recover": {
+            "missing": [],
+            "pending": []
+          }
+        },
+        "actionsPending": 6
       },
       "adventurer-03": {
         "directions": {
@@ -78961,9 +79064,29 @@
     "expansionScope": {
       "status": "partial",
       "totalAssets": null,
-      "registeredAssets": 88
+      "registeredAssets": 89
     },
     "statusHistory": [
+      {
+        "at": "2026-12-01T07:48:46.981229+00:00",
+        "title": "비서 후보 6 기본 · 대기 → 완료",
+        "detail": "익명의 성인 인간 장비 예약·열쇠 담당으로 설정했습니다. 짧게 민 머리와 뾰족한 턱수염, 청록색 옷과 황토색 사선 깃을 보존했습니다. 밝고 어두운 단색에 놓은 176×192 카드에서 두 손을 온전히 보였으며 하단까지 이어진 것은 옷감입니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
+      },
+      {
+        "at": "2026-12-01T07:48:46.981229+00:00",
+        "title": "마법 시전 · 대기 → 완료",
+        "detail": "자체·독립 검수에서 아래 받침 손과 위 손이 가슴에서 모였다가 펼쳐지고 턱이 열린 손으로 올라가는 순서를 확인했습니다. 두 팔꿈치와 초록 어깨 망토가 18px까지 읽히고 F3에서 넓어진 발 지지 위로 상체가 안정됩니다. 실제 GIF 두 주기의 200/180/130/330ms와 시트·PNG를 대조했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T07:48:46.981229+00:00",
+        "title": "피격 · 대기 → 완료",
+        "detail": "자체·독립 검수에서 상체와 턱의 짧은 후퇴, 굽은 무릎과 들어 올린 손바닥이 확인됐습니다. F2 앞쪽 부츠에서 F3 뒤 부츠로 바닥 지지가 바뀌고 좌향 외곽이 돌아옵니다. 엘프 귀와 묶은 머리, 올리브색 옷을 18px까지 비교했고 실제 GIF 두 주기의 140/90/140/230ms를 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T07:48:46.981229+00:00",
+        "title": "확장 · 끈으로 묶은 문서 두루마리 · 대기 → 완료",
+        "detail": "자체·독립 검수에서 비스듬한 두 양피지 두루마리와 가운데 적갈색 끈을 확인했습니다. 96px 투명 원본과 18px에서 열린 장부와 구분됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
       {
         "at": "2026-12-01T07:29:38.867257+00:00",
         "title": "비서 후보 5 기쁨 · 대기 → 완료",
@@ -79093,35 +79216,15 @@
         "at": "2026-12-01T07:15:46.694573+00:00",
         "title": "비서 후보 4 웃음 · 대기 → 완료",
         "detail": "눈을 감고 크게 웃으며 가슴 가까이에 얹은 손과 들린 턱이 가벼운 미소와 구분됩니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
-      },
-      {
-        "at": "2026-12-01T07:15:46.694573+00:00",
-        "title": "비서 후보 4 슬픔 · 대기 → 완료",
-        "detail": "낮춘 어깨와 시선, 허리 위의 느슨한 손과 반대 손목이 슬픔으로 읽힙니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
-      },
-      {
-        "at": "2026-12-01T07:15:46.694573+00:00",
-        "title": "비서 후보 4 윙크 · 대기 → 완료",
-        "detail": "한쪽 눈만 감고 손바닥을 내밉니다. 윙크의 손끝과 소매가 모두 보입니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
-      },
-      {
-        "at": "2026-12-01T07:15:46.694573+00:00",
-        "title": "모험가 2 독서 · 대기 → 완료",
-        "detail": "같은 착석 높이에서 두 발은 안정적이고 한 손이 낮게 받칩니다. 아래를 보는 눈과 윗손의 엄지·검지가 움직여 앉은 독서의 페이지 넘김이 읽힙니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T07:15:46.694573+00:00",
-        "title": "모험가 2 대화 · 대기 → 완료",
-        "detail": "두 발과 허리를 유지하며 한 손바닥을 펴 위로 올렸다가 앞으로 내밉니다. 고개가 따라 움직이고 손이 다시 낮아져 대화의 질의·응답이 읽힙니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
       }
     ],
     "schedulerRun": {
-      "at": "2026-12-01T07:28:29.641965+00:00",
+      "at": "2026-12-01T07:47:38.279809+00:00",
       "status": "produced",
-      "detail": "이번 실행 신규 58개·120프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 1095/2388개·2521/6510프레임. 비서 후보 5의 공통 표정 15종과 윙크를 기존 감정 ID로 등록했습니다. 짧은 곱슬머리와 아이보리색 앞옷, 와인색 소매의 기준 원화를 512px 투명 원본과 밝고 어두운 176×192 단색 시험 카드에서 나란히 검수했습니다. 피곤함과 당황은 다른 손 위치·고개 각도로 그려 구분했습니다. 비서 후보 4·5의 두 역할은 기존 무명 후보 ID에 가정한 역할입니다. 캐릭터별 배경이 비슷하다는 피드백과 신규 배경·재작화 보류를 제작 규정에 남겼습니다. 엘프 공통 생활 동작과 선정한 역할 동작은 18px 및 실제 GIF 두 주기, 수리·가공 소품은 투명 원본과 18px에서 검수했습니다. 실제 게임 배치·표정 전환·동작 트리거는 미검증입니다. 신규 secretary-04-portrait-01 1프레임, secretary-04-portrait-02 1프레임, secretary-04-portrait-03 1프레임, secretary-04-portrait-04 1프레임, secretary-04-portrait-05 1프레임, secretary-04-portrait-06 1프레임, secretary-04-portrait-07 1프레임, secretary-04-portrait-08 1프레임, secretary-04-portrait-09 1프레임, secretary-05-portrait-01 1프레임, secretary-05-portrait-02 1프레임, secretary-05-portrait-03 1프레임, secretary-05-portrait-04 1프레임, secretary-05-portrait-05 1프레임, secretary-05-portrait-06 1프레임, secretary-05-portrait-07 1프레임, secretary-05-portrait-08 1프레임, secretary-05-portrait-09 1프레임, adventurer-01-action-10 4프레임, adventurer-02-action-10 4프레임, adventurer-02-common-402 6프레임, adventurer-02-common-403 6프레임, adventurer-02-common-404 4프레임, adventurer-02-common-405 4프레임, adventurer-02-common-406 4프레임, adventurer-02-common-407 4프레임, adventurer-02-common-408 4프레임, adventurer-02-common-410 6프레임, adventurer-02-common-411 6프레임, adventurer-03-action-01 4프레임, adventurer-03-action-02 4프레임, adventurer-03-action-04 4프레임, adventurer-03-action-10 4프레임, adventurer-04-action-02 4프레임, adventurer-04-action-03 4프레임, adventurer-04-action-04 4프레임, secretary-04-portrait-dissatisfied 1프레임, secretary-04-portrait-shy 1프레임, secretary-04-portrait-serious 1프레임, secretary-04-portrait-tired 1프레임, secretary-04-portrait-bewildered 1프레임, secretary-04-portrait-confident 1프레임, secretary-04-portrait-moved 1프레임, secretary-05-portrait-dissatisfied 1프레임, secretary-05-portrait-shy 1프레임, secretary-05-portrait-serious 1프레임, secretary-05-portrait-tired 1프레임, secretary-05-portrait-bewildered 1프레임, secretary-05-portrait-confident 1프레임, secretary-05-portrait-moved 1프레임, exp-dwarf-charcoal-sack 1프레임, exp-repair-dressed-stone 1프레임, exp-repair-mason-trowel 1프레임, exp-repair-oak-crossbrace 1프레임, exp-lich-copper-inlay-spool 1프레임, exp-dwarf-iron-ingots 1프레임, exp-repair-bronze-hinge 1프레임, exp-workshop-screw-clamp 1프레임.",
-      "verifiedAssets": 1095,
-      "verifiedFrames": 2521
+      "detail": "이번 실행 신규 4개·10프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 1099/2389개·2531/6511프레임. 기존 동작 네 큐를 확대·18px·GIF로 재검수했습니다. 기존 GitHub 수정 요청의 연결 버전은 동일합니다. 캐릭터 배경 작업은 후순위입니다. 현재 새 동작과 표정은 별도 검수 진행 중입니다. 신규 secretary-06-portrait-01 1프레임, adventurer-01-action-06 4프레임, adventurer-02-action-08 4프레임, exp-archive-document-roll-wrap 1프레임.",
+      "verifiedAssets": 1099,
+      "verifiedFrames": 2531
     }
   },
-  "generatedAt": "2026-12-01T07:29:38.867257+00:00"
+  "generatedAt": "2026-12-01T07:48:46.981229+00:00"
 }

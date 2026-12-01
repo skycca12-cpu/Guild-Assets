@@ -1,0 +1,57 @@
+{
+  "ruleset": "motion-v1",
+  "reference": "production/assets/adventurer-02-static-left/adventurer-02-static-left.png",
+  "mechanics": "A short unarmed recoil shifts the head and chest away while hips ground toward the trailing foot. Knees absorb motion and shoulders recover.",
+  "criterion": "Fast backward profile lean, then weight recovery and hand settling; distinguish from voluntary guard by the timing and motion direction.",
+  "redraw": "All four are separate complete existing-character drawings with real folds and changed joints, overlap and highlights. Normalization scales the full cel isotropically and assigns an anchored floor.",
+  "phases": [
+    {
+      "phase": "preparation",
+      "frames": [
+        1
+      ],
+      "notes": "Quiet stance with low relaxed forearms"
+    },
+    {
+      "phase": "action",
+      "frames": [
+        2,
+        3
+      ],
+      "notes": "Shoulders and head react back, palm rises / Rear boot receives weight while knees catch"
+    },
+    {
+      "phase": "completion",
+      "frames": [
+        4
+      ],
+      "notes": "Recover stable upright silhouette"
+    }
+  ],
+  "checks": {
+    "anatomy": {
+      "passed": true,
+      "notes": "자체·독립 검수에서 상체와 턱의 짧은 후퇴, 굽은 무릎과 들어 올린 손바닥이 확인됐습니다. F2 앞쪽 부츠에서 F3 뒤 부츠로 바닥 지지가 바뀌고 좌향 외곽이 돌아옵니다. 엘프 귀와 묶은 머리, 올리브색 옷을 18px까지 비교했고 실제 GIF 두 주기의 140/90/140/230ms를 확인했습니다."
+    },
+    "identity": {
+      "passed": true,
+      "notes": "자체·독립 검수에서 상체와 턱의 짧은 후퇴, 굽은 무릎과 들어 올린 손바닥이 확인됐습니다. F2 앞쪽 부츠에서 F3 뒤 부츠로 바닥 지지가 바뀌고 좌향 외곽이 돌아옵니다. 엘프 귀와 묶은 머리, 올리브색 옷을 18px까지 비교했고 실제 GIF 두 주기의 140/90/140/230ms를 확인했습니다."
+    },
+    "propFree": {
+      "passed": true,
+      "notes": "추가 배경 및 배치 요소 없이 원본 프레임에서 동작을 확인했습니다. 자체·독립 검수에서 상체와 턱의 짧은 후퇴, 굽은 무릎과 들어 올린 손바닥이 확인됐습니다. F2 앞쪽 부츠에서 F3 뒤 부츠로 바닥 지지가 바뀌고 좌향 외곽이 돌아옵니다. 엘프 귀와 묶은 머리, 올리브색 옷을 18px까지 비교했고 실제 GIF 두 주기의 140/90/140/230ms를 확인했습니다."
+    },
+    "zoomed": {
+      "passed": true,
+      "notes": "실제 프레임 확대에서 자세, 팔·다리 겹침, 머리·의상 외곽을 확인했습니다. 자체·독립 검수에서 상체와 턱의 짧은 후퇴, 굽은 무릎과 들어 올린 손바닥이 확인됐습니다. F2 앞쪽 부츠에서 F3 뒤 부츠로 바닥 지지가 바뀌고 좌향 외곽이 돌아옵니다. 엘프 귀와 묶은 머리, 올리브색 옷을 18px까지 비교했고 실제 GIF 두 주기의 140/90/140/230ms를 확인했습니다."
+    },
+    "native": {
+      "passed": true,
+      "notes": "원본과 18px에서 동작 읽힘을 확인했습니다. 자체·독립 검수에서 상체와 턱의 짧은 후퇴, 굽은 무릎과 들어 올린 손바닥이 확인됐습니다. F2 앞쪽 부츠에서 F3 뒤 부츠로 바닥 지지가 바뀌고 좌향 외곽이 돌아옵니다. 엘프 귀와 묶은 머리, 올리브색 옷을 18px까지 비교했고 실제 GIF 두 주기의 140/90/140/230ms를 확인했습니다."
+    },
+    "gif": {
+      "passed": true,
+      "notes": "실제 GIF 두 주기를 디코딩·재생하면서 고유 포즈 순서와 재생 시간·연결을 자체 및 독립 검수했습니다."
+    }
+  }
+}
