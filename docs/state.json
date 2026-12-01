@@ -9019,16 +9019,26 @@
       ],
       "character": "secretary-01",
       "expression": "neutral",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "designAssumption": "기존 후보 1 ID를 유지한 비서 후보입니다. 어두운 옆땋은 머리, 잿빛 교차 숄과 주석 펜촉 브로치, 올리브 울 상의로 기존 직원과 구분합니다. 정식 직원 연결 및 확정 직책은 미검증입니다.",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "secretary-01-portrait-01.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796098487396754276,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "e133c159c9054ed14a5cfd9e1618ffc2bb7def5d5f9346293c02153db2d2d205",
+        "visualNotes": "옆땋은 머리와 주석 펜촉 핀, 올리브 울 상의와 회색 숄을 기준으로 잡았습니다. 다른 직원 포즈·복장과 구별됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T04:14:47.396008+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "옆땋은 머리와 주석 펜촉 핀, 올리브 울 상의와 회색 숄을 기준으로 잡았습니다. 다른 직원 포즈·복장과 구별됩니다."
     },
     {
       "id": "secretary-01-portrait-02",
@@ -9043,16 +9053,25 @@
       ],
       "character": "secretary-01",
       "expression": "gentle-smile",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "secretary-01-portrait-02.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796098487864321477,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "18661c522edc1a680ae0127012ded21aa86871551a74fde92652648070c61856",
+        "visualNotes": "고개를 기울이고 입꼬리를 올려 가벼운 미소를 드러냅니다. 두 손은 허리에서 편안하게 포갭니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T04:14:47.864004+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "고개를 기울이고 입꼬리를 올려 가벼운 미소를 드러냅니다. 두 손은 허리에서 편안하게 포갭니다."
     },
     {
       "id": "secretary-01-portrait-03",
@@ -9187,16 +9206,25 @@
       ],
       "character": "secretary-01",
       "expression": "sad",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "secretary-01-portrait-08.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796098488210946760,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "42fb8d10495337f1e0a852e3e1b727786a7f830cbe82334115e13801b721f4df",
+        "visualNotes": "시선과 어깨를 내리고 한 손으로 소매를 잡아 슬픔을 표현합니다. 핀, 옷과 땋은 머리 방향을 유지합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T04:14:48.210560+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "시선과 어깨를 내리고 한 손으로 소매를 잡아 슬픔을 표현합니다. 핀, 옷과 땋은 머리 방향을 유지합니다."
     },
     {
       "id": "secretary-01-portrait-09",
@@ -13434,16 +13462,28 @@
         96,
         96
       ],
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "species": "human",
+      "role": "road-guard",
+      "designAssumption": "기존 모험가 1은 중세 길드의 인간 호위병으로 가정합니다. 짙은 적갈색 머리, 구릿빛 피부, 거무스름한 사슬옷, 인물 기준 오른쪽의 청동 견갑과 왼쪽의 청록색 반망토를 유지합니다. 실제 종족·직업·게임 ID 연동은 미검증입니다.",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "adventurer-01-static-down.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796098488779781513,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "0e5f3bdcb999bfd69617eaaf257aff49b94bdc2dde923d20301edafbafd62b29",
+        "visualNotes": "정면의 머리와 청동 견갑·청록색 반망토 위치가 18px에서 구분됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T04:14:48.779514+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "정면의 머리와 청동 견갑·청록색 반망토 위치가 18px에서 구분됩니다."
     },
     {
       "id": "adventurer-01-idle-down",
@@ -13459,6 +13499,8 @@
         96,
         96
       ],
+      "species": "human",
+      "role": "road-guard",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -13484,6 +13526,8 @@
         96,
         96
       ],
+      "species": "human",
+      "role": "road-guard",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -13509,16 +13553,28 @@
         96,
         96
       ],
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "species": "human",
+      "role": "road-guard",
+      "designAssumption": "기존 모험가 1은 중세 길드의 인간 호위병으로 가정합니다. 짙은 적갈색 머리, 구릿빛 피부, 거무스름한 사슬옷, 인물 기준 오른쪽의 청동 견갑과 왼쪽의 청록색 반망토를 유지합니다. 실제 종족·직업·게임 ID 연동은 미검증입니다.",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "adventurer-01-static-left.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796098488871393508,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "030f79af91552943e72b98284c347878164dab73bf0a0ed8e1c4ad53206a8734",
+        "visualNotes": "왼쪽으로 향한 코·눈과 가까운 청록 반망토가 18px에서 읽힙니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T04:14:48.871195+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "왼쪽으로 향한 코·눈과 가까운 청록 반망토가 18px에서 읽힙니다."
     },
     {
       "id": "adventurer-01-idle-left",
@@ -13534,6 +13590,8 @@
         96,
         96
       ],
+      "species": "human",
+      "role": "road-guard",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -13559,6 +13617,8 @@
         96,
         96
       ],
+      "species": "human",
+      "role": "road-guard",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -13584,16 +13644,28 @@
         96,
         96
       ],
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "species": "human",
+      "role": "road-guard",
+      "designAssumption": "기존 모험가 1은 중세 길드의 인간 호위병으로 가정합니다. 짙은 적갈색 머리, 구릿빛 피부, 거무스름한 사슬옷, 인물 기준 오른쪽의 청동 견갑과 왼쪽의 청록색 반망토를 유지합니다. 실제 종족·직업·게임 ID 연동은 미검증입니다.",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "adventurer-01-static-up.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796098488960309249,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "154f7ea1d06ca23b62a4eb4a9da5313b3bca1df42b65a84e017eb2f6f574cdd3",
+        "visualNotes": "후면에서 얼굴이 보이지 않으며 청동 견갑과 반망토의 위치가 정면과 일치합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T04:14:48.960103+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "후면에서 얼굴이 보이지 않으며 청동 견갑과 반망토의 위치가 정면과 일치합니다."
     },
     {
       "id": "adventurer-01-idle-up",
@@ -13609,6 +13681,8 @@
         96,
         96
       ],
+      "species": "human",
+      "role": "road-guard",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -13634,6 +13708,8 @@
         96,
         96
       ],
+      "species": "human",
+      "role": "road-guard",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -13659,16 +13735,28 @@
         96,
         96
       ],
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "species": "human",
+      "role": "road-guard",
+      "designAssumption": "기존 모험가 1은 중세 길드의 인간 호위병으로 가정합니다. 짙은 적갈색 머리, 구릿빛 피부, 거무스름한 사슬옷, 인물 기준 오른쪽의 청동 견갑과 왼쪽의 청록색 반망토를 유지합니다. 실제 종족·직업·게임 ID 연동은 미검증입니다.",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "adventurer-01-static-right.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796098489049306742,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "be949bca840fd22aeebaf9b6830c247919cf1021c7262682f392a5683a3c9c75",
+        "visualNotes": "오른쪽을 바라볼 때 가까운 청동 견갑과 반대편 반망토, 부츠 지지가 유지됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T04:14:49.048970+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "오른쪽을 바라볼 때 가까운 청동 견갑과 반대편 반망토, 부츠 지지가 유지됩니다."
     },
     {
       "id": "adventurer-01-idle-right",
@@ -13684,6 +13772,8 @@
         96,
         96
       ],
+      "species": "human",
+      "role": "road-guard",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -13709,6 +13799,8 @@
         96,
         96
       ],
+      "species": "human",
+      "role": "road-guard",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -13733,6 +13825,9 @@
         512
       ],
       "expression": "neutral",
+      "species": "human",
+      "role": "road-guard",
+      "designAssumption": "기존 모험가 1은 중세 길드의 인간 호위병으로 가정합니다. 짙은 적갈색 머리, 구릿빛 피부, 거무스름한 사슬옷, 인물 기준 오른쪽의 청동 견갑과 왼쪽의 청록색 반망토를 유지합니다. 실제 종족·직업·게임 ID 연동은 미검증입니다.",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -13756,6 +13851,8 @@
         96,
         96
       ],
+      "species": "human",
+      "role": "road-guard",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -13779,6 +13876,8 @@
         96,
         96
       ],
+      "species": "human",
+      "role": "road-guard",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -13802,6 +13901,8 @@
         96,
         96
       ],
+      "species": "human",
+      "role": "road-guard",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -13825,6 +13926,8 @@
         96,
         96
       ],
+      "species": "human",
+      "role": "road-guard",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -13848,6 +13951,8 @@
         96,
         96
       ],
+      "species": "human",
+      "role": "road-guard",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -13871,6 +13976,8 @@
         96,
         96
       ],
+      "species": "human",
+      "role": "road-guard",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -13894,6 +14001,8 @@
         96,
         96
       ],
+      "species": "human",
+      "role": "road-guard",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -13917,6 +14026,8 @@
         96,
         96
       ],
+      "species": "human",
+      "role": "road-guard",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -13940,6 +14051,8 @@
         96,
         96
       ],
+      "species": "human",
+      "role": "road-guard",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -13963,6 +14076,8 @@
         96,
         96
       ],
+      "species": "human",
+      "role": "road-guard",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -13986,6 +14101,8 @@
         96,
         96
       ],
+      "species": "human",
+      "role": "road-guard",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -14009,6 +14126,8 @@
         96,
         96
       ],
+      "species": "human",
+      "role": "road-guard",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -14032,6 +14151,8 @@
         96,
         96
       ],
+      "species": "human",
+      "role": "road-guard",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -14055,6 +14176,8 @@
         96,
         96
       ],
+      "species": "human",
+      "role": "road-guard",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -14078,6 +14201,8 @@
         96,
         96
       ],
+      "species": "human",
+      "role": "road-guard",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -14101,6 +14226,8 @@
         96,
         96
       ],
+      "species": "human",
+      "role": "road-guard",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -14124,6 +14251,8 @@
         96,
         96
       ],
+      "species": "human",
+      "role": "road-guard",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -14147,6 +14276,8 @@
         96,
         96
       ],
+      "species": "human",
+      "role": "road-guard",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -14170,6 +14301,8 @@
         96,
         96
       ],
+      "species": "human",
+      "role": "road-guard",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -14193,6 +14326,8 @@
         96,
         96
       ],
+      "species": "human",
+      "role": "road-guard",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -14216,6 +14351,8 @@
         96,
         96
       ],
+      "species": "human",
+      "role": "road-guard",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -14239,6 +14376,8 @@
         96,
         96
       ],
+      "species": "human",
+      "role": "road-guard",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -14262,6 +14401,8 @@
         96,
         96
       ],
+      "species": "human",
+      "role": "road-guard",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -14287,16 +14428,28 @@
         96,
         96
       ],
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "species": "elf",
+      "role": "route-scout",
+      "designAssumption": "기존 모험가 2는 엘프 길잡이로 가정합니다. 뾰족한 귀, 묶은 적갈색 머리, 올리브 피부, 녹색 윗옷과 크림색 깃, 인물 기준 오른쪽의 적갈색 어깨 덮개를 유지합니다. 실제 종족·직업·게임 ID 연동은 미검증입니다.",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "adventurer-02-static-down.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796098489140977534,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "45854e69e0294142139e1ebe4c334ec0329eee2e740ec28be175715261cc53cd",
+        "visualNotes": "뾰족한 귀와 올리브색 피부, 갈색 어깨 덮개와 녹색 튜닉이 정면에서 읽힙니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T04:14:49.140726+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "뾰족한 귀와 올리브색 피부, 갈색 어깨 덮개와 녹색 튜닉이 정면에서 읽힙니다."
     },
     {
       "id": "adventurer-02-idle-down",
@@ -14312,6 +14465,8 @@
         96,
         96
       ],
+      "species": "elf",
+      "role": "route-scout",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -14337,6 +14492,8 @@
         96,
         96
       ],
+      "species": "elf",
+      "role": "route-scout",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -14362,16 +14519,28 @@
         96,
         96
       ],
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "species": "elf",
+      "role": "route-scout",
+      "designAssumption": "기존 모험가 2는 엘프 길잡이로 가정합니다. 뾰족한 귀, 묶은 적갈색 머리, 올리브 피부, 녹색 윗옷과 크림색 깃, 인물 기준 오른쪽의 적갈색 어깨 덮개를 유지합니다. 실제 종족·직업·게임 ID 연동은 미검증입니다.",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "adventurer-02-static-left.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796098489236083280,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "ec619826c0b81adaedcf2f9605ae73823e2dd6b4cfdcece9c1707ef6371c82b1",
+        "visualNotes": "왼쪽 코·귀와 묶은 머리, 반대쪽에 가려진 어깨 덮개가 원근에 맞습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T04:14:49.235823+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "왼쪽 코·귀와 묶은 머리, 반대쪽에 가려진 어깨 덮개가 원근에 맞습니다."
     },
     {
       "id": "adventurer-02-idle-left",
@@ -14387,6 +14556,8 @@
         96,
         96
       ],
+      "species": "elf",
+      "role": "route-scout",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -14412,6 +14583,8 @@
         96,
         96
       ],
+      "species": "elf",
+      "role": "route-scout",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -14437,16 +14610,28 @@
         96,
         96
       ],
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "species": "elf",
+      "role": "route-scout",
+      "designAssumption": "기존 모험가 2는 엘프 길잡이로 가정합니다. 뾰족한 귀, 묶은 적갈색 머리, 올리브 피부, 녹색 윗옷과 크림색 깃, 인물 기준 오른쪽의 적갈색 어깨 덮개를 유지합니다. 실제 종족·직업·게임 ID 연동은 미검증입니다.",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "adventurer-02-static-up.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796098489340297496,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "35a57c22b3ca8a3f5691f76d4837b3576f97e5c2631498cb51ffad5c28fa3930",
+        "visualNotes": "얼굴 없이 뒷머리 매듭과 오른쪽 어깨 덮개를 읽을 수 있습니다. 두 발 지지가 유지됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T04:14:49.340001+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "얼굴 없이 뒷머리 매듭과 오른쪽 어깨 덮개를 읽을 수 있습니다. 두 발 지지가 유지됩니다."
     },
     {
       "id": "adventurer-02-idle-up",
@@ -14462,6 +14647,8 @@
         96,
         96
       ],
+      "species": "elf",
+      "role": "route-scout",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -14487,6 +14674,8 @@
         96,
         96
       ],
+      "species": "elf",
+      "role": "route-scout",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -14512,16 +14701,28 @@
         96,
         96
       ],
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "species": "elf",
+      "role": "route-scout",
+      "designAssumption": "기존 모험가 2는 엘프 길잡이로 가정합니다. 뾰족한 귀, 묶은 적갈색 머리, 올리브 피부, 녹색 윗옷과 크림색 깃, 인물 기준 오른쪽의 적갈색 어깨 덮개를 유지합니다. 실제 종족·직업·게임 ID 연동은 미검증입니다.",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "adventurer-02-static-right.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796098489425368796,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "a6dafc8b6cd7645645464a31507a5dbf7c7272ba1be64a13cba615ac3bf68b38",
+        "visualNotes": "오른쪽을 바라볼 때 가까운 갈색 어깨 덮개가 보이고 귀·녹색 상의·부츠가 같은 인물로 읽힙니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T04:14:49.425164+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "오른쪽을 바라볼 때 가까운 갈색 어깨 덮개가 보이고 귀·녹색 상의·부츠가 같은 인물로 읽힙니다."
     },
     {
       "id": "adventurer-02-idle-right",
@@ -14537,6 +14738,8 @@
         96,
         96
       ],
+      "species": "elf",
+      "role": "route-scout",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -14562,6 +14765,8 @@
         96,
         96
       ],
+      "species": "elf",
+      "role": "route-scout",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -14586,6 +14791,9 @@
         512
       ],
       "expression": "neutral",
+      "species": "elf",
+      "role": "route-scout",
+      "designAssumption": "기존 모험가 2는 엘프 길잡이로 가정합니다. 뾰족한 귀, 묶은 적갈색 머리, 올리브 피부, 녹색 윗옷과 크림색 깃, 인물 기준 오른쪽의 적갈색 어깨 덮개를 유지합니다. 실제 종족·직업·게임 ID 연동은 미검증입니다.",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -14609,6 +14817,8 @@
         96,
         96
       ],
+      "species": "elf",
+      "role": "route-scout",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -14632,6 +14842,8 @@
         96,
         96
       ],
+      "species": "elf",
+      "role": "route-scout",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -14655,6 +14867,8 @@
         96,
         96
       ],
+      "species": "elf",
+      "role": "route-scout",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -14678,6 +14892,8 @@
         96,
         96
       ],
+      "species": "elf",
+      "role": "route-scout",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -14701,6 +14917,8 @@
         96,
         96
       ],
+      "species": "elf",
+      "role": "route-scout",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -14724,6 +14942,8 @@
         96,
         96
       ],
+      "species": "elf",
+      "role": "route-scout",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -14747,6 +14967,8 @@
         96,
         96
       ],
+      "species": "elf",
+      "role": "route-scout",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -14770,6 +14992,8 @@
         96,
         96
       ],
+      "species": "elf",
+      "role": "route-scout",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -14793,6 +15017,8 @@
         96,
         96
       ],
+      "species": "elf",
+      "role": "route-scout",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -14816,6 +15042,8 @@
         96,
         96
       ],
+      "species": "elf",
+      "role": "route-scout",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -14839,6 +15067,8 @@
         96,
         96
       ],
+      "species": "elf",
+      "role": "route-scout",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -14862,6 +15092,8 @@
         96,
         96
       ],
+      "species": "elf",
+      "role": "route-scout",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -14885,6 +15117,8 @@
         96,
         96
       ],
+      "species": "elf",
+      "role": "route-scout",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -14908,6 +15142,8 @@
         96,
         96
       ],
+      "species": "elf",
+      "role": "route-scout",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -14931,6 +15167,8 @@
         96,
         96
       ],
+      "species": "elf",
+      "role": "route-scout",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -14954,6 +15192,8 @@
         96,
         96
       ],
+      "species": "elf",
+      "role": "route-scout",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -14977,6 +15217,8 @@
         96,
         96
       ],
+      "species": "elf",
+      "role": "route-scout",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -15000,6 +15242,8 @@
         96,
         96
       ],
+      "species": "elf",
+      "role": "route-scout",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -15023,6 +15267,8 @@
         96,
         96
       ],
+      "species": "elf",
+      "role": "route-scout",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -15046,6 +15292,8 @@
         96,
         96
       ],
+      "species": "elf",
+      "role": "route-scout",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -15069,6 +15317,8 @@
         96,
         96
       ],
+      "species": "elf",
+      "role": "route-scout",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -15092,6 +15342,8 @@
         96,
         96
       ],
+      "species": "elf",
+      "role": "route-scout",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -15115,6 +15367,8 @@
         96,
         96
       ],
+      "species": "elf",
+      "role": "route-scout",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -49250,16 +49504,25 @@
       "character": "ethan",
       "expression": "flustered",
       "species": "human",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "ethan-portrait-flustered.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796098486685255424,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "9b7c57e35779abdf4bf623d3d1b277746737b3f9ccb270fc32ee288759f6910f",
+        "visualNotes": "머리 뒤에 손을 대고 옆으로 숙인 어깨, 홍조와 눈썹이 당황한 표정을 만듭니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T04:14:46.684956+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "머리 뒤에 손을 대고 옆으로 숙인 어깨, 홍조와 눈썹이 당황한 표정을 만듭니다."
     },
     {
       "id": "ethan-portrait-angry",
@@ -49566,16 +49829,25 @@
       "character": "ethan",
       "expression": "moved",
       "species": "human",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "ethan-portrait-moved.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796098486226026562,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "a41f56cf09bbea34c90e1ced415a3c28707074485828fdb7a3d0ba990678a135",
+        "visualNotes": "고개를 낮추고 가슴에 댄 손과 손목을 받쳐 감사하는 자세를 표현합니다. 핀과 앞치마 덧댐은 기존과 같습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T04:14:46.225696+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "고개를 낮추고 가슴에 댄 손과 손목을 받쳐 감사하는 자세를 표현합니다. 핀과 앞치마 덧댐은 기존과 같습니다."
     },
     {
       "id": "ethan-portrait-sigh",
@@ -49726,16 +49998,25 @@
       ],
       "character": "secretary-01",
       "expression": "dissatisfied",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "secretary-01-portrait-dissatisfied.png"
+        ],
+        "metadata": "asset.json"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796098488588557714,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "ec15ed08b413fc0ac2ef2cbaaef83e4658a9e693844e3e0a9f4dbcb637aacd6e",
+        "visualNotes": "두 팔을 단단히 접고 눈을 가늘게 떠 옆으로 보며 불만을 표현합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T04:14:48.588271+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "두 팔을 단단히 접고 눈을 가늘게 떠 옆으로 보며 불만을 표현합니다."
     },
     {
       "id": "secretary-01-portrait-shy",
@@ -51406,6 +51687,8 @@
       ],
       "character": "adventurer-01",
       "expression": "gentle-smile",
+      "species": "human",
+      "role": "road-guard",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -51430,6 +51713,8 @@
       ],
       "character": "adventurer-01",
       "expression": "broad-laugh",
+      "species": "human",
+      "role": "road-guard",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -51454,6 +51739,8 @@
       ],
       "character": "adventurer-01",
       "expression": "surprise",
+      "species": "human",
+      "role": "road-guard",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -51478,6 +51765,8 @@
       ],
       "character": "adventurer-01",
       "expression": "flustered",
+      "species": "human",
+      "role": "road-guard",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -51502,6 +51791,8 @@
       ],
       "character": "adventurer-01",
       "expression": "angry",
+      "species": "human",
+      "role": "road-guard",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -51526,6 +51817,8 @@
       ],
       "character": "adventurer-01",
       "expression": "dissatisfied",
+      "species": "human",
+      "role": "road-guard",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -51550,6 +51843,8 @@
       ],
       "character": "adventurer-01",
       "expression": "sad",
+      "species": "human",
+      "role": "road-guard",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -51574,6 +51869,8 @@
       ],
       "character": "adventurer-01",
       "expression": "shy",
+      "species": "human",
+      "role": "road-guard",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -51598,6 +51895,8 @@
       ],
       "character": "adventurer-01",
       "expression": "serious",
+      "species": "human",
+      "role": "road-guard",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -51622,6 +51921,8 @@
       ],
       "character": "adventurer-01",
       "expression": "thoughtful",
+      "species": "human",
+      "role": "road-guard",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -51646,6 +51947,8 @@
       ],
       "character": "adventurer-01",
       "expression": "tired",
+      "species": "human",
+      "role": "road-guard",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -51670,6 +51973,8 @@
       ],
       "character": "adventurer-01",
       "expression": "bewildered",
+      "species": "human",
+      "role": "road-guard",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -51694,6 +51999,8 @@
       ],
       "character": "adventurer-01",
       "expression": "confident",
+      "species": "human",
+      "role": "road-guard",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -51718,6 +52025,8 @@
       ],
       "character": "adventurer-01",
       "expression": "moved",
+      "species": "human",
+      "role": "road-guard",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -51742,6 +52051,8 @@
       ],
       "character": "adventurer-02",
       "expression": "gentle-smile",
+      "species": "elf",
+      "role": "route-scout",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -51766,6 +52077,8 @@
       ],
       "character": "adventurer-02",
       "expression": "broad-laugh",
+      "species": "elf",
+      "role": "route-scout",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -51790,6 +52103,8 @@
       ],
       "character": "adventurer-02",
       "expression": "surprise",
+      "species": "elf",
+      "role": "route-scout",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -51814,6 +52129,8 @@
       ],
       "character": "adventurer-02",
       "expression": "flustered",
+      "species": "elf",
+      "role": "route-scout",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -51838,6 +52155,8 @@
       ],
       "character": "adventurer-02",
       "expression": "angry",
+      "species": "elf",
+      "role": "route-scout",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -51862,6 +52181,8 @@
       ],
       "character": "adventurer-02",
       "expression": "dissatisfied",
+      "species": "elf",
+      "role": "route-scout",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -51886,6 +52207,8 @@
       ],
       "character": "adventurer-02",
       "expression": "sad",
+      "species": "elf",
+      "role": "route-scout",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -51910,6 +52233,8 @@
       ],
       "character": "adventurer-02",
       "expression": "shy",
+      "species": "elf",
+      "role": "route-scout",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -51934,6 +52259,8 @@
       ],
       "character": "adventurer-02",
       "expression": "serious",
+      "species": "elf",
+      "role": "route-scout",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -51958,6 +52285,8 @@
       ],
       "character": "adventurer-02",
       "expression": "thoughtful",
+      "species": "elf",
+      "role": "route-scout",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -51982,6 +52311,8 @@
       ],
       "character": "adventurer-02",
       "expression": "tired",
+      "species": "elf",
+      "role": "route-scout",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -52006,6 +52337,8 @@
       ],
       "character": "adventurer-02",
       "expression": "bewildered",
+      "species": "elf",
+      "role": "route-scout",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -52030,6 +52363,8 @@
       ],
       "character": "adventurer-02",
       "expression": "confident",
+      "species": "elf",
+      "role": "route-scout",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -52054,6 +52389,8 @@
       ],
       "character": "adventurer-02",
       "expression": "moved",
+      "species": "elf",
+      "role": "route-scout",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -68720,6 +69057,38 @@
       },
       "verifiedFrames": 1,
       "notes": "기존 cook 역할의 인간 조리 담당. 기존 정식 직원과 중복되지 않도록 별명과 신규 인물 ID는 두지 않습니다. 오트색 머리싸개와 짧은 검은 곱슬머리, 짙은 피부, 벽돌색 앞치마, 크림색 작업복, 짙은 바지와 갈색 부츠의 단단한 체형을 정지·업무 동작에 공유합니다. 96px 원본, 18px 표시."
+    },
+    {
+      "id": "ethan-dialogue-background",
+      "category": "초상화",
+      "title": "에단 · 길드 물품 준비실 배경",
+      "frames": 1,
+      "kind": "portrait-background",
+      "size": [
+        512,
+        512
+      ],
+      "interaction": false,
+      "character": "ethan",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "ethan-dialogue-background.png"
+        ],
+        "metadata": "asset.json"
+      },
+      "errors": [],
+      "updated": 1796098486980692547,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "fb05a8da694e25d210ae1e07c7be2d7e1247a67dcd1d0901665aed18bc120167",
+        "visualNotes": "물품 준비실의 낮은 상자와 옷감, 가장자리 붙박이장으로 역할을 드러냅니다. 단순한 회갈색 벽에서 머리와 적갈색 망토의 경계가 읽힙니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T04:14:46.980120+00:00"
+      },
+      "verifiedFrames": 1,
+      "notes": "물품 준비실의 낮은 상자와 옷감, 가장자리 붙박이장으로 역할을 드러냅니다. 단순한 회갈색 벽에서 머리와 적갈색 망토의 경계가 읽힙니다."
     }
   ],
   "categories": {
@@ -68748,14 +69117,14 @@
       "revision": 0
     },
     "초상화": {
-      "done": 155,
-      "total": 728,
-      "framesDone": 155,
-      "framesTotal": 728,
+      "done": 162,
+      "total": 729,
+      "framesDone": 162,
+      "framesTotal": 729,
       "unscoped": 0,
-      "generated": 155,
-      "filePassed": 155,
-      "visualPassed": 155,
+      "generated": 162,
+      "filePassed": 162,
+      "visualPassed": 162,
       "failed": 0,
       "revision": 0
     },
@@ -68772,14 +69141,14 @@
       "revision": 0
     },
     "모험가 10직업": {
-      "done": 0,
+      "done": 8,
       "total": 350,
-      "framesDone": 0,
+      "framesDone": 8,
       "framesTotal": 1440,
       "unscoped": 0,
-      "generated": 0,
-      "filePassed": 0,
-      "visualPassed": 0,
+      "generated": 8,
+      "filePassed": 8,
+      "visualPassed": 8,
       "failed": 0,
       "revision": 0
     },
@@ -68929,14 +69298,14 @@
     }
   },
   "totals": {
-    "done": 789,
-    "total": 2344,
-    "framesDone": 1829,
-    "framesTotal": 6438,
+    "done": 804,
+    "total": 2345,
+    "framesDone": 1844,
+    "framesTotal": 6439,
     "unscoped": 0,
-    "generated": 789,
-    "filePassed": 789,
-    "visualPassed": 789,
+    "generated": 804,
+    "filePassed": 804,
+    "visualPassed": 804,
     "failed": 0,
     "revision": 0
   },
@@ -68944,14 +69313,11 @@
     "active": [],
     "revisions": [],
     "remaining": [
-      "secretary-01-portrait-01",
-      "secretary-01-portrait-02",
       "secretary-01-portrait-03",
       "secretary-01-portrait-04",
       "secretary-01-portrait-05",
       "secretary-01-portrait-06",
       "secretary-01-portrait-07",
-      "secretary-01-portrait-08",
       "secretary-01-portrait-09",
       "secretary-02-portrait-01",
       "secretary-02-portrait-02",
@@ -69034,16 +69400,12 @@
       "secretary-10-portrait-07",
       "secretary-10-portrait-08",
       "secretary-10-portrait-09",
-      "adventurer-01-static-down",
       "adventurer-01-idle-down",
       "adventurer-01-walk-down",
-      "adventurer-01-static-left",
       "adventurer-01-idle-left",
       "adventurer-01-walk-left",
-      "adventurer-01-static-up",
       "adventurer-01-idle-up",
       "adventurer-01-walk-up",
-      "adventurer-01-static-right",
       "adventurer-01-idle-right",
       "adventurer-01-walk-right",
       "adventurer-01-portrait",
@@ -69070,16 +69432,12 @@
       "adventurer-01-common-373",
       "adventurer-01-common-374",
       "adventurer-01-common-375",
-      "adventurer-02-static-down",
       "adventurer-02-idle-down",
       "adventurer-02-walk-down",
-      "adventurer-02-static-left",
       "adventurer-02-idle-left",
       "adventurer-02-walk-left",
-      "adventurer-02-static-up",
       "adventurer-02-idle-up",
       "adventurer-02-walk-up",
-      "adventurer-02-static-right",
       "adventurer-02-idle-right",
       "adventurer-02-walk-right",
       "adventurer-02-portrait",
@@ -70045,13 +70403,10 @@
       "monster-exclusive-03",
       "ethan-portrait-broad-laugh",
       "ethan-portrait-surprise",
-      "ethan-portrait-flustered",
       "ethan-portrait-angry",
       "ethan-portrait-dissatisfied",
       "ethan-portrait-sad",
       "ethan-portrait-shy",
-      "ethan-portrait-moved",
-      "secretary-01-portrait-dissatisfied",
       "secretary-01-portrait-shy",
       "secretary-01-portrait-serious",
       "secretary-01-portrait-tired",
@@ -70502,13 +70857,18 @@
     ],
     "next": [
       "adventurer-01-idle-down",
-      "adventurer-01-idle-left",
-      "adventurer-01-idle-up",
-      "adventurer-01-idle-right",
-      "secretary-01-portrait-01",
-      "secretary-01-portrait-02"
+      "adventurer-02-idle-down",
+      "secretary-01-portrait-03",
+      "secretary-01-portrait-04",
+      "secretary-01-portrait-05",
+      "secretary-01-portrait-06"
     ],
     "history": [
+      {
+        "at": "2026-12-01T04:15:33.010776+00:00",
+        "title": "모험가 방향 기준과 비서·에단 초상화 1차 게시",
+        "detail": "이번 실행 신규 15개·15프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 804/2345개·1844/6439프레임. 모험가 1과 2의 기존 번호를 유지하고 인간 호위병과 엘프 길잡이로 외형을 설계해 네 방향씩 96px·18px에서 확인했습니다. 두 방향 기준은 독립 검수를 마쳤습니다. 모험가 1의 초기 후보에서 좁은 머리를 발견해 새 디자인으로 수정했습니다. 비서 후보 1 기본·미소·슬픔·불만, 에단 당황·감동과 물품 준비실 배경을 검수했습니다. 기존 직원 ID 및 게임 종족·직업 매핑은 미검증입니다. 신규 secretary-01-portrait-01 1프레임, secretary-01-portrait-02 1프레임, secretary-01-portrait-08 1프레임, adventurer-01-static-down 1프레임, adventurer-01-static-left 1프레임, adventurer-01-static-up 1프레임, adventurer-01-static-right 1프레임, adventurer-02-static-down 1프레임, adventurer-02-static-left 1프레임, adventurer-02-static-up 1프레임, adventurer-02-static-right 1프레임, ethan-portrait-flustered 1프레임, ethan-portrait-moved 1프레임, secretary-01-portrait-dissatisfied 1프레임, ethan-dialogue-background 1프레임."
+      },
       {
         "at": "2026-12-01T03:47:10.027889+00:00",
         "title": "브람·카일 공통 감정 검수 완료 및 전체 집계",
@@ -71631,12 +71991,7 @@
       "adventurer-01": {
         "directions": {
           "static": {
-            "missing": [
-              "down",
-              "left",
-              "up",
-              "right"
-            ],
+            "missing": [],
             "pending": []
           },
           "idle": {
@@ -71663,12 +72018,7 @@
       "adventurer-02": {
         "directions": {
           "static": {
-            "missing": [
-              "down",
-              "left",
-              "up",
-              "right"
-            ],
+            "missing": [],
             "pending": []
           },
           "idle": {
@@ -72782,6 +73132,81 @@
     },
     "statusHistory": [
       {
+        "at": "2026-12-01T04:16:49.080575+00:00",
+        "title": "비서 후보 1 기본 · 대기 → 완료",
+        "detail": "옆땋은 머리와 주석 펜촉 핀, 올리브 울 상의와 회색 숄을 기준으로 잡았습니다. 다른 직원 포즈·복장과 구별됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T04:16:49.080575+00:00",
+        "title": "비서 후보 1 기쁨 · 대기 → 완료",
+        "detail": "고개를 기울이고 입꼬리를 올려 가벼운 미소를 드러냅니다. 두 손은 허리에서 편안하게 포갭니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T04:16:49.080575+00:00",
+        "title": "비서 후보 1 슬픔 · 대기 → 완료",
+        "detail": "시선과 어깨를 내리고 한 손으로 소매를 잡아 슬픔을 표현합니다. 핀, 옷과 땋은 머리 방향을 유지합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T04:16:49.080575+00:00",
+        "title": "모험가 1 정면 정지 · 대기 → 완료",
+        "detail": "정면의 머리와 청동 견갑·청록색 반망토 위치가 18px에서 구분됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T04:16:49.080575+00:00",
+        "title": "모험가 1 좌측 정지 · 대기 → 완료",
+        "detail": "왼쪽으로 향한 코·눈과 가까운 청록 반망토가 18px에서 읽힙니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T04:16:49.080575+00:00",
+        "title": "모험가 1 후면 정지 · 대기 → 완료",
+        "detail": "후면에서 얼굴이 보이지 않으며 청동 견갑과 반망토의 위치가 정면과 일치합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T04:16:49.080575+00:00",
+        "title": "모험가 1 우측 정지 · 대기 → 완료",
+        "detail": "오른쪽을 바라볼 때 가까운 청동 견갑과 반대편 반망토, 부츠 지지가 유지됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T04:16:49.080575+00:00",
+        "title": "모험가 2 정면 정지 · 대기 → 완료",
+        "detail": "뾰족한 귀와 올리브색 피부, 갈색 어깨 덮개와 녹색 튜닉이 정면에서 읽힙니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T04:16:49.080575+00:00",
+        "title": "모험가 2 좌측 정지 · 대기 → 완료",
+        "detail": "왼쪽 코·귀와 묶은 머리, 반대쪽에 가려진 어깨 덮개가 원근에 맞습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T04:16:49.080575+00:00",
+        "title": "모험가 2 후면 정지 · 대기 → 완료",
+        "detail": "얼굴 없이 뒷머리 매듭과 오른쪽 어깨 덮개를 읽을 수 있습니다. 두 발 지지가 유지됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T04:16:49.080575+00:00",
+        "title": "모험가 2 우측 정지 · 대기 → 완료",
+        "detail": "오른쪽을 바라볼 때 가까운 갈색 어깨 덮개가 보이고 귀·녹색 상의·부츠가 같은 인물로 읽힙니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T04:16:49.080575+00:00",
+        "title": "에단 · 당황 · 대기 → 완료",
+        "detail": "머리 뒤에 손을 대고 옆으로 숙인 어깨, 홍조와 눈썹이 당황한 표정을 만듭니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T04:16:49.080575+00:00",
+        "title": "에단 · 감동 · 대기 → 완료",
+        "detail": "고개를 낮추고 가슴에 댄 손과 손목을 받쳐 감사하는 자세를 표현합니다. 핀과 앞치마 덧댐은 기존과 같습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T04:16:49.080575+00:00",
+        "title": "비서 후보 1 · 불만 · 대기 → 완료",
+        "detail": "두 팔을 단단히 접고 눈을 가늘게 떠 옆으로 보며 불만을 표현합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T04:16:49.080575+00:00",
+        "title": "에단 · 길드 물품 준비실 배경 · 대기 → 완료",
+        "detail": "물품 준비실의 낮은 상자와 옷감, 가장자리 붙박이장으로 역할을 드러냅니다. 단순한 회갈색 벽에서 머리와 적갈색 망토의 경계가 읽힙니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
         "at": "2026-12-01T03:48:22.196123+00:00",
         "title": "브람 · 불만 · 대기 → 완료",
         "detail": "한쪽 눈썹을 올려 옆으로 바라보고 두 팔을 단단히 접어 불만을 드러냅니다. 근육질 어깨와 팔 길이가 유지됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
@@ -72855,90 +73280,15 @@
         "at": "2026-12-01T03:38:31.931464+00:00",
         "title": "주인공 · 불만 · 대기 → 완료",
         "detail": "후드를 옆으로 돌리고 허리 가까이 팔짱을 단단히 잡아 불만을 표현합니다. 턱을 괴는 의견과 손 위치가 다릅니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T03:38:31.931464+00:00",
-        "title": "주인공 · 부끄러움 · 대기 → 완료",
-        "detail": "고개를 비켜 내리고 어깨를 모으면서 한 손을 가슴 가까이 둡니다. 기존 당황의 뒷목 동작과 구분됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T03:38:31.931464+00:00",
-        "title": "주인공 · 진지함 · 대기 → 완료",
-        "detail": "후드를 똑바로 두고 두 손을 허리 가까이 낮고 평평하게 펴는 자세입니다. 기본의 포갠 손과 구분됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T03:38:31.931464+00:00",
-        "title": "주인공 · 피곤함 · 대기 → 완료",
-        "detail": "후드 바깥 관자놀이를 받치는 손, 힘이 빠진 반대 팔과 어깨로 피곤함을 드러냅니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T03:38:31.931464+00:00",
-        "title": "주인공 · 어이없음 · 대기 → 완료",
-        "detail": "허리 앞에서 두 장갑을 열어 묻는 자세입니다. 한 손을 들어 멈추는 놀람과 구분됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T03:38:31.931464+00:00",
-        "title": "주인공 · 자신감 · 대기 → 완료",
-        "detail": "한 손을 허리에 대고 반대 손을 낮게 펴는 곧은 자세입니다. 중앙 금속 잠금쇠와 각진 벨트를 기본 디자인에 맞췄습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T03:38:31.931464+00:00",
-        "title": "주인공 · 감동 · 대기 → 완료",
-        "detail": "후드를 숙이고 두 손을 가슴 위에 포개어 감동을 표현합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T03:38:31.931464+00:00",
-        "title": "주인공 · 야간 집무실 배경 · 대기 → 완료",
-        "detail": "옅은 청록빛 중앙에 후드와 금테가 또렷하며 가장자리의 잠금장과 가죽 장부가 카일 기록실과 구분됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T03:38:31.931464+00:00",
-        "title": "요리사 정면 정지 · 대기 → 완료",
-        "detail": "오트색 머리싸개, 귀 옆 곱슬머리, 벽돌색 앞치마와 가는 허리끈이 18px에서 읽힙니다. 두 부츠가 지지합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T03:38:31.931464+00:00",
-        "title": "요리사 좌측 정지 · 대기 → 완료",
-        "detail": "코와 눈, 앞치마가 왼쪽으로 향하며 묶인 머리싸개와 부츠를 기존 인게임 비율에 맞췄습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T03:38:31.931464+00:00",
-        "title": "요리사 후면 정지 · 대기 → 완료",
-        "detail": "머리싸개 매듭과 곱슬머리, 등 쪽 붉은 끈과 허리 매듭으로 후면이 구분됩니다. 두 발의 기준이 유지됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T03:38:31.931464+00:00",
-        "title": "요리사 우측 정지 · 대기 → 완료",
-        "detail": "눈과 코, 앞치마가 오른쪽으로 향하도록 새로 그렸습니다. 머리싸개 매듭과 신발, 앞치마가 다른 방향과 일치합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T03:34:06.481796+00:00",
-        "title": "기쁨 · 대기 → 완료",
-        "detail": "후드를 살짝 기울이고 손바닥을 편 채 초대하듯 내미는 편안한 인사가 읽힙니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T03:34:06.481796+00:00",
-        "title": "당황 · 대기 → 완료",
-        "detail": "후드를 숙여 고개를 비키고 후드 바깥 목 뒤를 장갑 낀 손으로 잡아 당황을 표현합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T03:34:06.481796+00:00",
-        "title": "분노 · 대기 → 완료",
-        "detail": "어깨 비율을 기본 203px로 재작화했습니다. 얼굴을 드러내지 않은 채 올라간 주먹과 허리 앞 반대 손으로 화남을 보여 줍니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T03:34:06.481796+00:00",
-        "title": "웃음 · 대기 → 완료",
-        "detail": "후드를 뒤로 젖히고 한 손은 몸통, 다른 손은 바깥으로 열어 크게 웃는 자세를 표현합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
       }
     ],
     "schedulerRun": {
-      "at": "2026-12-01T03:47:39.142001+00:00",
+      "at": "2026-12-01T04:16:04.894564+00:00",
       "status": "produced",
-      "detail": "이번 실행 신규 75개·173프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 789/2344개·1829/6438프레임. 브람의 남은 공통 감정 여섯 종과 카일의 불만·어이없음을 실제 512px와 176×192px에서 별도로 검수했습니다. 주인공·벨피나·브람·카일 공통 15종을 각각 기존 캐릭터 및 감정 ID와 대화·비서 공용 경로에 연결했습니다. 이슈 #14는 최신 댓글을 받아 기존 달리기 2개·12프레임을 재검수하고 해당 버전에 연결했습니다. 기존 그림 교체 0프레임입니다. 물주기·요리사 다지기·접시 운반과 주인공 화남의 초기 후보는 게시하지 않고 최종 수정분만 집계했습니다. 소품 손 장착·배치와 실제 게임 UI·호출은 미검증입니다. 다음 작업은 기존 모험가 1의 정지 기준을 이어받은 4방향 대기입니다. 신규 bram-portrait-06 1프레임, bram-portrait-07 1프레임, bram-portrait-09 1프레임, belpina-portrait-06 1프레임, belpina-portrait-07 1프레임, belpina-portrait-08 1프레임, kyle-portrait-03 1프레임, kyle-portrait-07 1프레임, kyle-portrait-08 1프레임, kyle-portrait-09 1프레임, player-portrait-02 1프레임, player-portrait-04 1프레임, player-portrait-06 1프레임, player-portrait-07 1프레임, player-portrait-08 1프레임, player-portrait-09 1프레임, cook-cooking-01 4프레임, cook-cooking-02 4프레임, cook-cooking-03 4프레임, cook-cooking-04 4프레임, cook-cooking-05 4프레임, cook-cooking-06 4프레임, player-cooking-01 4프레임, player-cooking-02 4프레임, player-cooking-03 4프레임, player-cooking-04 4프레임, player-cooking-05 4프레임, player-cooking-06 4프레임, player-work-01 4프레임, player-work-02 4프레임, player-work-03 4프레임, player-work-04 4프레임, player-work-05 4프레임, player-work-06 4프레임, player-work-07 4프레임, player-work-08 4프레임, player-work-09 4프레임, player-work-10 4프레임, player-work-11 4프레임, player-work-12 4프레임, player-work-13 4프레임, belpina-portrait-shy 1프레임, belpina-portrait-tired 1프레임, belpina-portrait-bewildered 1프레임, bram-portrait-dissatisfied 1프레임, bram-portrait-shy 1프레임, bram-portrait-serious 1프레임, bram-portrait-tired 1프레임, bram-portrait-bewildered 1프레임, bram-portrait-confident 1프레임, kyle-portrait-dissatisfied 1프레임, kyle-portrait-bewildered 1프레임, player-portrait-dissatisfied 1프레임, player-portrait-shy 1프레임, player-portrait-serious 1프레임, player-portrait-tired 1프레임, player-portrait-bewildered 1프레임, player-portrait-confident 1프레임, player-portrait-moved 1프레임, player-run-down 6프레임, player-run-left 6프레임, player-run-up 6프레임, player-run-right 6프레임, exp-kitchen-wooden-serving-tray 1프레임, exp-kitchen-dough-rolling-pin 1프레임, exp-kitchen-broth-steam-loop 4프레임, exp-kitchen-hearth-tongs 1프레임, exp-kitchen-earthen-bowl 1프레임, bram-dialogue-background 1프레임, kyle-dialogue-background 1프레임, player-dialogue-background 1프레임, cook-static-down 1프레임, cook-static-left 1프레임, cook-static-up 1프레임, cook-static-right 1프레임.",
-      "verifiedAssets": 789,
-      "verifiedFrames": 1829
+      "detail": "이번 실행 신규 15개·15프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 804/2345개·1844/6439프레임. 모험가 1과 2의 기존 번호를 유지하고 인간 호위병과 엘프 길잡이로 외형을 설계해 네 방향씩 96px·18px에서 확인했습니다. 두 방향 기준은 독립 검수를 마쳤습니다. 모험가 1의 초기 후보에서 좁은 머리를 발견해 새 디자인으로 수정했습니다. 비서 후보 1 기본·미소·슬픔·불만, 에단 당황·감동과 물품 준비실 배경을 검수했습니다. 기존 직원 ID 및 게임 종족·직업 매핑은 미검증입니다. 신규 secretary-01-portrait-01 1프레임, secretary-01-portrait-02 1프레임, secretary-01-portrait-08 1프레임, adventurer-01-static-down 1프레임, adventurer-01-static-left 1프레임, adventurer-01-static-up 1프레임, adventurer-01-static-right 1프레임, adventurer-02-static-down 1프레임, adventurer-02-static-left 1프레임, adventurer-02-static-up 1프레임, adventurer-02-static-right 1프레임, ethan-portrait-flustered 1프레임, ethan-portrait-moved 1프레임, secretary-01-portrait-dissatisfied 1프레임, ethan-dialogue-background 1프레임.",
+      "verifiedAssets": 804,
+      "verifiedFrames": 1844
     }
   },
-  "generatedAt": "2026-12-01T03:48:22.196123+00:00"
+  "generatedAt": "2026-12-01T04:16:49.080575+00:00"
 }

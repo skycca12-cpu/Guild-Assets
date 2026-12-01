@@ -48,9 +48,30 @@
       "label": "모험가 종족",
       "existing": [
         "adventurer-01-static-down",
-        "marta-static-down"
+        "marta-static-down",
+        "adventurer-01-static-left",
+        "adventurer-01-static-up",
+        "adventurer-01-static-right",
+        "adventurer-02-static-down",
+        "adventurer-02-static-left",
+        "adventurer-02-static-up",
+        "adventurer-02-static-right"
       ],
-      "pending": "인간·엘프·드워프·수인의 신체 실루엣·외형 변형. 직업별 기존 캐릭터와 중복되지 않도록 종족·직업 조합과 게임 ID를 확인하고 4방향 정지·공용 움직임을 연결한다."
+      "pending": "기존 번호의 종족과 역할을 별도 메타데이터에 기록합니다. 모험가 1·2 외 미배정 종족(드워프·수인 포함), 추가 모션 수량과 실제 게임 ID는 확인이 필요합니다.",
+      "designAssumptions": [
+        {
+          "characterId": "adventurer-01",
+          "species": "human",
+          "role": "road-guard",
+          "notes": "기존 모험가 1은 중세 길드의 인간 호위병으로 가정합니다. 짙은 적갈색 머리, 구릿빛 피부, 거무스름한 사슬옷, 인물 기준 오른쪽의 청동 견갑과 왼쪽의 청록색 반망토를 유지합니다. 실제 종족·직업·게임 ID 연동은 미검증입니다."
+        },
+        {
+          "characterId": "adventurer-02",
+          "species": "elf",
+          "role": "route-scout",
+          "notes": "기존 모험가 2는 엘프 길잡이로 가정합니다. 뾰족한 귀, 묶은 적갈색 머리, 올리브 피부, 녹색 윗옷과 크림색 깃, 인물 기준 오른쪽의 적갈색 어깨 덮개를 유지합니다. 실제 종족·직업·게임 ID 연동은 미검증입니다."
+        }
+      ]
     },
     {
       "id": "crafting-chain",

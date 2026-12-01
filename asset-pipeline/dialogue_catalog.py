@@ -109,6 +109,7 @@ def expand_catalog(rows):
     return expanded
 
 PORTRAIT_BACKGROUNDS = {
+    "ethan": "에단 · 길드 물품 준비실 배경",
     "player": "주인공 · 야간 집무실 배경",
     "bram": "브람 · 수리 작업대 배경",
     "kyle": "카일 · 길드 기록실 배경",

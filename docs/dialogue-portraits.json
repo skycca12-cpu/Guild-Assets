@@ -650,11 +650,13 @@
       "expressions": {
         "neutral": {
           "assetId": "secretary-01-portrait-01",
-          "available": false
+          "available": true,
+          "image": "assets/secretary-01-portrait-01/secretary-01-portrait-01.png"
         },
         "gentle-smile": {
           "assetId": "secretary-01-portrait-02",
-          "available": false
+          "available": true,
+          "image": "assets/secretary-01-portrait-02/secretary-01-portrait-02.png"
         },
         "surprise": {
           "assetId": "secretary-01-portrait-03",
@@ -678,7 +680,8 @@
         },
         "sad": {
           "assetId": "secretary-01-portrait-08",
-          "available": false
+          "available": true,
+          "image": "assets/secretary-01-portrait-08/secretary-01-portrait-08.png"
         },
         "wink": {
           "assetId": "secretary-01-portrait-09",
@@ -686,7 +689,8 @@
         },
         "dissatisfied": {
           "assetId": "secretary-01-portrait-dissatisfied",
-          "available": false
+          "available": true,
+          "image": "assets/secretary-01-portrait-dissatisfied/secretary-01-portrait-dissatisfied.png"
         },
         "shy": {
           "assetId": "secretary-01-portrait-shy",
@@ -3317,7 +3321,8 @@
         },
         "flustered": {
           "assetId": "ethan-portrait-flustered",
-          "available": false
+          "available": true,
+          "image": "assets/ethan-portrait-flustered/ethan-portrait-flustered.png"
         },
         "angry": {
           "assetId": "ethan-portrait-angry",
@@ -3362,7 +3367,8 @@
         },
         "moved": {
           "assetId": "ethan-portrait-moved",
-          "available": false
+          "available": true,
+          "image": "assets/ethan-portrait-moved/ethan-portrait-moved.png"
         },
         "sigh": {
           "assetId": "ethan-portrait-sigh",
@@ -3384,6 +3390,18 @@
           "available": true,
           "image": "assets/ethan-portrait-deadpan/ethan-portrait-deadpan.png"
         }
+      },
+      "background": {
+        "assetId": "ethan-dialogue-background",
+        "image": "assets/ethan-dialogue-background/ethan-dialogue-background.png",
+        "size": [
+          512,
+          512
+        ],
+        "drawOrder": [
+          "background",
+          "portrait"
+        ]
       }
     }
   }

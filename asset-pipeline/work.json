@@ -1,11 +1,15 @@
 {
   "next": [
     "adventurer-01-idle-down",
-    "adventurer-01-idle-left",
-    "adventurer-01-idle-up",
-    "adventurer-01-idle-right"
+    "adventurer-02-idle-down",
+    "secretary-01-portrait-03"
   ],
   "history": [
+    {
+      "at": "2026-12-01T04:15:33.010776+00:00",
+      "title": "모험가 방향 기준과 비서·에단 초상화 1차 게시",
+      "detail": "이번 실행 신규 15개·15프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 804/2345개·1844/6439프레임. 모험가 1과 2의 기존 번호를 유지하고 인간 호위병과 엘프 길잡이로 외형을 설계해 네 방향씩 96px·18px에서 확인했습니다. 두 방향 기준은 독립 검수를 마쳤습니다. 모험가 1의 초기 후보에서 좁은 머리를 발견해 새 디자인으로 수정했습니다. 비서 후보 1 기본·미소·슬픔·불만, 에단 당황·감동과 물품 준비실 배경을 검수했습니다. 기존 직원 ID 및 게임 종족·직업 매핑은 미검증입니다. 신규 secretary-01-portrait-01 1프레임, secretary-01-portrait-02 1프레임, secretary-01-portrait-08 1프레임, adventurer-01-static-down 1프레임, adventurer-01-static-left 1프레임, adventurer-01-static-up 1프레임, adventurer-01-static-right 1프레임, adventurer-02-static-down 1프레임, adventurer-02-static-left 1프레임, adventurer-02-static-up 1프레임, adventurer-02-static-right 1프레임, ethan-portrait-flustered 1프레임, ethan-portrait-moved 1프레임, secretary-01-portrait-dissatisfied 1프레임, ethan-dialogue-background 1프레임."
+    },
     {
       "at": "2026-12-01T03:47:10.027889+00:00",
       "title": "브람·카일 공통 감정 검수 완료 및 전체 집계",

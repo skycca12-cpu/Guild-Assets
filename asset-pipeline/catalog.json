@@ -3112,7 +3112,8 @@
       512
     ],
     "character": "secretary-01",
-    "expression": "neutral"
+    "expression": "neutral",
+    "designAssumption": "기존 후보 1 ID를 유지한 비서 후보입니다. 어두운 옆땋은 머리, 잿빛 교차 숄과 주석 펜촉 브로치, 올리브 울 상의로 기존 직원과 구분합니다. 정식 직원 연결 및 확정 직책은 미검증입니다."
   },
   {
     "id": "secretary-01-portrait-02",
@@ -5109,7 +5110,10 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "human",
+    "role": "road-guard",
+    "designAssumption": "기존 모험가 1은 중세 길드의 인간 호위병으로 가정합니다. 짙은 적갈색 머리, 구릿빛 피부, 거무스름한 사슬옷, 인물 기준 오른쪽의 청동 견갑과 왼쪽의 청록색 반망토를 유지합니다. 실제 종족·직업·게임 ID 연동은 미검증입니다."
   },
   {
     "id": "adventurer-01-idle-down",
@@ -5124,7 +5128,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "human",
+    "role": "road-guard"
   },
   {
     "id": "adventurer-01-walk-down",
@@ -5139,7 +5145,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "human",
+    "role": "road-guard"
   },
   {
     "id": "adventurer-01-static-left",
@@ -5154,7 +5162,10 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "human",
+    "role": "road-guard",
+    "designAssumption": "기존 모험가 1은 중세 길드의 인간 호위병으로 가정합니다. 짙은 적갈색 머리, 구릿빛 피부, 거무스름한 사슬옷, 인물 기준 오른쪽의 청동 견갑과 왼쪽의 청록색 반망토를 유지합니다. 실제 종족·직업·게임 ID 연동은 미검증입니다."
   },
   {
     "id": "adventurer-01-idle-left",
@@ -5169,7 +5180,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "human",
+    "role": "road-guard"
   },
   {
     "id": "adventurer-01-walk-left",
@@ -5184,7 +5197,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "human",
+    "role": "road-guard"
   },
   {
     "id": "adventurer-01-static-up",
@@ -5199,7 +5214,10 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "human",
+    "role": "road-guard",
+    "designAssumption": "기존 모험가 1은 중세 길드의 인간 호위병으로 가정합니다. 짙은 적갈색 머리, 구릿빛 피부, 거무스름한 사슬옷, 인물 기준 오른쪽의 청동 견갑과 왼쪽의 청록색 반망토를 유지합니다. 실제 종족·직업·게임 ID 연동은 미검증입니다."
   },
   {
     "id": "adventurer-01-idle-up",
@@ -5214,7 +5232,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "human",
+    "role": "road-guard"
   },
   {
     "id": "adventurer-01-walk-up",
@@ -5229,7 +5249,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "human",
+    "role": "road-guard"
   },
   {
     "id": "adventurer-01-static-right",
@@ -5244,7 +5266,10 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "human",
+    "role": "road-guard",
+    "designAssumption": "기존 모험가 1은 중세 길드의 인간 호위병으로 가정합니다. 짙은 적갈색 머리, 구릿빛 피부, 거무스름한 사슬옷, 인물 기준 오른쪽의 청동 견갑과 왼쪽의 청록색 반망토를 유지합니다. 실제 종족·직업·게임 ID 연동은 미검증입니다."
   },
   {
     "id": "adventurer-01-idle-right",
@@ -5259,7 +5284,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "human",
+    "role": "road-guard"
   },
   {
     "id": "adventurer-01-walk-right",
@@ -5274,7 +5301,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "human",
+    "role": "road-guard"
   },
   {
     "id": "adventurer-01-portrait",
@@ -5288,7 +5317,10 @@
       512,
       512
     ],
-    "expression": "neutral"
+    "expression": "neutral",
+    "species": "human",
+    "role": "road-guard",
+    "designAssumption": "기존 모험가 1은 중세 길드의 인간 호위병으로 가정합니다. 짙은 적갈색 머리, 구릿빛 피부, 거무스름한 사슬옷, 인물 기준 오른쪽의 청동 견갑과 왼쪽의 청록색 반망토를 유지합니다. 실제 종족·직업·게임 ID 연동은 미검증입니다."
   },
   {
     "id": "adventurer-01-action-01",
@@ -5301,7 +5333,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "human",
+    "role": "road-guard"
   },
   {
     "id": "adventurer-01-action-02",
@@ -5314,7 +5348,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "human",
+    "role": "road-guard"
   },
   {
     "id": "adventurer-01-action-03",
@@ -5327,7 +5363,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "human",
+    "role": "road-guard"
   },
   {
     "id": "adventurer-01-action-04",
@@ -5340,7 +5378,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "human",
+    "role": "road-guard"
   },
   {
     "id": "adventurer-01-action-05",
@@ -5353,7 +5393,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "human",
+    "role": "road-guard"
   },
   {
     "id": "adventurer-01-action-06",
@@ -5366,7 +5408,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "human",
+    "role": "road-guard"
   },
   {
     "id": "adventurer-01-action-07",
@@ -5379,7 +5423,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "human",
+    "role": "road-guard"
   },
   {
     "id": "adventurer-01-action-08",
@@ -5392,7 +5438,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "human",
+    "role": "road-guard"
   },
   {
     "id": "adventurer-01-action-09",
@@ -5405,7 +5453,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "human",
+    "role": "road-guard"
   },
   {
     "id": "adventurer-01-action-10",
@@ -5418,7 +5468,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "human",
+    "role": "road-guard"
   },
   {
     "id": "adventurer-01-common-363",
@@ -5431,7 +5483,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "human",
+    "role": "road-guard"
   },
   {
     "id": "adventurer-01-common-364",
@@ -5444,7 +5498,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "human",
+    "role": "road-guard"
   },
   {
     "id": "adventurer-01-common-365",
@@ -5457,7 +5513,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "human",
+    "role": "road-guard"
   },
   {
     "id": "adventurer-01-common-366",
@@ -5470,7 +5528,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "human",
+    "role": "road-guard"
   },
   {
     "id": "adventurer-01-common-367",
@@ -5483,7 +5543,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "human",
+    "role": "road-guard"
   },
   {
     "id": "adventurer-01-common-368",
@@ -5496,7 +5558,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "human",
+    "role": "road-guard"
   },
   {
     "id": "adventurer-01-common-369",
@@ -5509,7 +5573,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "human",
+    "role": "road-guard"
   },
   {
     "id": "adventurer-01-common-370",
@@ -5522,7 +5588,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "human",
+    "role": "road-guard"
   },
   {
     "id": "adventurer-01-common-371",
@@ -5535,7 +5603,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "human",
+    "role": "road-guard"
   },
   {
     "id": "adventurer-01-common-372",
@@ -5548,7 +5618,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "human",
+    "role": "road-guard"
   },
   {
     "id": "adventurer-01-common-373",
@@ -5561,7 +5633,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "human",
+    "role": "road-guard"
   },
   {
     "id": "adventurer-01-common-374",
@@ -5574,7 +5648,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "human",
+    "role": "road-guard"
   },
   {
     "id": "adventurer-01-common-375",
@@ -5587,7 +5663,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "human",
+    "role": "road-guard"
   },
   {
     "id": "adventurer-02-static-down",
@@ -5602,7 +5680,10 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "elf",
+    "role": "route-scout",
+    "designAssumption": "기존 모험가 2는 엘프 길잡이로 가정합니다. 뾰족한 귀, 묶은 적갈색 머리, 올리브 피부, 녹색 윗옷과 크림색 깃, 인물 기준 오른쪽의 적갈색 어깨 덮개를 유지합니다. 실제 종족·직업·게임 ID 연동은 미검증입니다."
   },
   {
     "id": "adventurer-02-idle-down",
@@ -5617,7 +5698,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "elf",
+    "role": "route-scout"
   },
   {
     "id": "adventurer-02-walk-down",
@@ -5632,7 +5715,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "elf",
+    "role": "route-scout"
   },
   {
     "id": "adventurer-02-static-left",
@@ -5647,7 +5732,10 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "elf",
+    "role": "route-scout",
+    "designAssumption": "기존 모험가 2는 엘프 길잡이로 가정합니다. 뾰족한 귀, 묶은 적갈색 머리, 올리브 피부, 녹색 윗옷과 크림색 깃, 인물 기준 오른쪽의 적갈색 어깨 덮개를 유지합니다. 실제 종족·직업·게임 ID 연동은 미검증입니다."
   },
   {
     "id": "adventurer-02-idle-left",
@@ -5662,7 +5750,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "elf",
+    "role": "route-scout"
   },
   {
     "id": "adventurer-02-walk-left",
@@ -5677,7 +5767,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "elf",
+    "role": "route-scout"
   },
   {
     "id": "adventurer-02-static-up",
@@ -5692,7 +5784,10 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "elf",
+    "role": "route-scout",
+    "designAssumption": "기존 모험가 2는 엘프 길잡이로 가정합니다. 뾰족한 귀, 묶은 적갈색 머리, 올리브 피부, 녹색 윗옷과 크림색 깃, 인물 기준 오른쪽의 적갈색 어깨 덮개를 유지합니다. 실제 종족·직업·게임 ID 연동은 미검증입니다."
   },
   {
     "id": "adventurer-02-idle-up",
@@ -5707,7 +5802,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "elf",
+    "role": "route-scout"
   },
   {
     "id": "adventurer-02-walk-up",
@@ -5722,7 +5819,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "elf",
+    "role": "route-scout"
   },
   {
     "id": "adventurer-02-static-right",
@@ -5737,7 +5836,10 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "elf",
+    "role": "route-scout",
+    "designAssumption": "기존 모험가 2는 엘프 길잡이로 가정합니다. 뾰족한 귀, 묶은 적갈색 머리, 올리브 피부, 녹색 윗옷과 크림색 깃, 인물 기준 오른쪽의 적갈색 어깨 덮개를 유지합니다. 실제 종족·직업·게임 ID 연동은 미검증입니다."
   },
   {
     "id": "adventurer-02-idle-right",
@@ -5752,7 +5854,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "elf",
+    "role": "route-scout"
   },
   {
     "id": "adventurer-02-walk-right",
@@ -5767,7 +5871,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "elf",
+    "role": "route-scout"
   },
   {
     "id": "adventurer-02-portrait",
@@ -5781,7 +5887,10 @@
       512,
       512
     ],
-    "expression": "neutral"
+    "expression": "neutral",
+    "species": "elf",
+    "role": "route-scout",
+    "designAssumption": "기존 모험가 2는 엘프 길잡이로 가정합니다. 뾰족한 귀, 묶은 적갈색 머리, 올리브 피부, 녹색 윗옷과 크림색 깃, 인물 기준 오른쪽의 적갈색 어깨 덮개를 유지합니다. 실제 종족·직업·게임 ID 연동은 미검증입니다."
   },
   {
     "id": "adventurer-02-action-01",
@@ -5794,7 +5903,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "elf",
+    "role": "route-scout"
   },
   {
     "id": "adventurer-02-action-02",
@@ -5807,7 +5918,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "elf",
+    "role": "route-scout"
   },
   {
     "id": "adventurer-02-action-03",
@@ -5820,7 +5933,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "elf",
+    "role": "route-scout"
   },
   {
     "id": "adventurer-02-action-04",
@@ -5833,7 +5948,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "elf",
+    "role": "route-scout"
   },
   {
     "id": "adventurer-02-action-05",
@@ -5846,7 +5963,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "elf",
+    "role": "route-scout"
   },
   {
     "id": "adventurer-02-action-06",
@@ -5859,7 +5978,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "elf",
+    "role": "route-scout"
   },
   {
     "id": "adventurer-02-action-07",
@@ -5872,7 +5993,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "elf",
+    "role": "route-scout"
   },
   {
     "id": "adventurer-02-action-08",
@@ -5885,7 +6008,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "elf",
+    "role": "route-scout"
   },
   {
     "id": "adventurer-02-action-09",
@@ -5898,7 +6023,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "elf",
+    "role": "route-scout"
   },
   {
     "id": "adventurer-02-action-10",
@@ -5911,7 +6038,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "elf",
+    "role": "route-scout"
   },
   {
     "id": "adventurer-02-common-399",
@@ -5924,7 +6053,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "elf",
+    "role": "route-scout"
   },
   {
     "id": "adventurer-02-common-400",
@@ -5937,7 +6068,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "elf",
+    "role": "route-scout"
   },
   {
     "id": "adventurer-02-common-401",
@@ -5950,7 +6083,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "elf",
+    "role": "route-scout"
   },
   {
     "id": "adventurer-02-common-402",
@@ -5963,7 +6098,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "elf",
+    "role": "route-scout"
   },
   {
     "id": "adventurer-02-common-403",
@@ -5976,7 +6113,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "elf",
+    "role": "route-scout"
   },
   {
     "id": "adventurer-02-common-404",
@@ -5989,7 +6128,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "elf",
+    "role": "route-scout"
   },
   {
     "id": "adventurer-02-common-405",
@@ -6002,7 +6143,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "elf",
+    "role": "route-scout"
   },
   {
     "id": "adventurer-02-common-406",
@@ -6015,7 +6158,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "elf",
+    "role": "route-scout"
   },
   {
     "id": "adventurer-02-common-407",
@@ -6028,7 +6173,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "elf",
+    "role": "route-scout"
   },
   {
     "id": "adventurer-02-common-408",
@@ -6041,7 +6188,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "elf",
+    "role": "route-scout"
   },
   {
     "id": "adventurer-02-common-409",
@@ -6054,7 +6203,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "elf",
+    "role": "route-scout"
   },
   {
     "id": "adventurer-02-common-410",
@@ -6067,7 +6218,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "elf",
+    "role": "route-scout"
   },
   {
     "id": "adventurer-02-common-411",
@@ -6080,7 +6233,9 @@
     "size": [
       96,
       96
-    ]
+    ],
+    "species": "elf",
+    "role": "route-scout"
   },
   {
     "id": "adventurer-03-static-down",
@@ -24695,7 +24850,9 @@
       512
     ],
     "character": "adventurer-01",
-    "expression": "gentle-smile"
+    "expression": "gentle-smile",
+    "species": "human",
+    "role": "road-guard"
   },
   {
     "id": "adventurer-01-portrait-broad-laugh",
@@ -24709,7 +24866,9 @@
       512
     ],
     "character": "adventurer-01",
-    "expression": "broad-laugh"
+    "expression": "broad-laugh",
+    "species": "human",
+    "role": "road-guard"
   },
   {
     "id": "adventurer-01-portrait-surprise",
@@ -24723,7 +24882,9 @@
       512
     ],
     "character": "adventurer-01",
-    "expression": "surprise"
+    "expression": "surprise",
+    "species": "human",
+    "role": "road-guard"
   },
   {
     "id": "adventurer-01-portrait-flustered",
@@ -24737,7 +24898,9 @@
       512
     ],
     "character": "adventurer-01",
-    "expression": "flustered"
+    "expression": "flustered",
+    "species": "human",
+    "role": "road-guard"
   },
   {
     "id": "adventurer-01-portrait-angry",
@@ -24751,7 +24914,9 @@
       512
     ],
     "character": "adventurer-01",
-    "expression": "angry"
+    "expression": "angry",
+    "species": "human",
+    "role": "road-guard"
   },
   {
     "id": "adventurer-01-portrait-dissatisfied",
@@ -24765,7 +24930,9 @@
       512
     ],
     "character": "adventurer-01",
-    "expression": "dissatisfied"
+    "expression": "dissatisfied",
+    "species": "human",
+    "role": "road-guard"
   },
   {
     "id": "adventurer-01-portrait-sad",
@@ -24779,7 +24946,9 @@
       512
     ],
     "character": "adventurer-01",
-    "expression": "sad"
+    "expression": "sad",
+    "species": "human",
+    "role": "road-guard"
   },
   {
     "id": "adventurer-01-portrait-shy",
@@ -24793,7 +24962,9 @@
       512
     ],
     "character": "adventurer-01",
-    "expression": "shy"
+    "expression": "shy",
+    "species": "human",
+    "role": "road-guard"
   },
   {
     "id": "adventurer-01-portrait-serious",
@@ -24807,7 +24978,9 @@
       512
     ],
     "character": "adventurer-01",
-    "expression": "serious"
+    "expression": "serious",
+    "species": "human",
+    "role": "road-guard"
   },
   {
     "id": "adventurer-01-portrait-thoughtful",
@@ -24821,7 +24994,9 @@
       512
     ],
     "character": "adventurer-01",
-    "expression": "thoughtful"
+    "expression": "thoughtful",
+    "species": "human",
+    "role": "road-guard"
   },
   {
     "id": "adventurer-01-portrait-tired",
@@ -24835,7 +25010,9 @@
       512
     ],
     "character": "adventurer-01",
-    "expression": "tired"
+    "expression": "tired",
+    "species": "human",
+    "role": "road-guard"
   },
   {
     "id": "adventurer-01-portrait-bewildered",
@@ -24849,7 +25026,9 @@
       512
     ],
     "character": "adventurer-01",
-    "expression": "bewildered"
+    "expression": "bewildered",
+    "species": "human",
+    "role": "road-guard"
   },
   {
     "id": "adventurer-01-portrait-confident",
@@ -24863,7 +25042,9 @@
       512
     ],
     "character": "adventurer-01",
-    "expression": "confident"
+    "expression": "confident",
+    "species": "human",
+    "role": "road-guard"
   },
   {
     "id": "adventurer-01-portrait-moved",
@@ -24877,7 +25058,9 @@
       512
     ],
     "character": "adventurer-01",
-    "expression": "moved"
+    "expression": "moved",
+    "species": "human",
+    "role": "road-guard"
   },
   {
     "id": "adventurer-02-portrait-gentle-smile",
@@ -24891,7 +25074,9 @@
       512
     ],
     "character": "adventurer-02",
-    "expression": "gentle-smile"
+    "expression": "gentle-smile",
+    "species": "elf",
+    "role": "route-scout"
   },
   {
     "id": "adventurer-02-portrait-broad-laugh",
@@ -24905,7 +25090,9 @@
       512
     ],
     "character": "adventurer-02",
-    "expression": "broad-laugh"
+    "expression": "broad-laugh",
+    "species": "elf",
+    "role": "route-scout"
   },
   {
     "id": "adventurer-02-portrait-surprise",
@@ -24919,7 +25106,9 @@
       512
     ],
     "character": "adventurer-02",
-    "expression": "surprise"
+    "expression": "surprise",
+    "species": "elf",
+    "role": "route-scout"
   },
   {
     "id": "adventurer-02-portrait-flustered",
@@ -24933,7 +25122,9 @@
       512
     ],
     "character": "adventurer-02",
-    "expression": "flustered"
+    "expression": "flustered",
+    "species": "elf",
+    "role": "route-scout"
   },
   {
     "id": "adventurer-02-portrait-angry",
@@ -24947,7 +25138,9 @@
       512
     ],
     "character": "adventurer-02",
-    "expression": "angry"
+    "expression": "angry",
+    "species": "elf",
+    "role": "route-scout"
   },
   {
     "id": "adventurer-02-portrait-dissatisfied",
@@ -24961,7 +25154,9 @@
       512
     ],
     "character": "adventurer-02",
-    "expression": "dissatisfied"
+    "expression": "dissatisfied",
+    "species": "elf",
+    "role": "route-scout"
   },
   {
     "id": "adventurer-02-portrait-sad",
@@ -24975,7 +25170,9 @@
       512
     ],
     "character": "adventurer-02",
-    "expression": "sad"
+    "expression": "sad",
+    "species": "elf",
+    "role": "route-scout"
   },
   {
     "id": "adventurer-02-portrait-shy",
@@ -24989,7 +25186,9 @@
       512
     ],
     "character": "adventurer-02",
-    "expression": "shy"
+    "expression": "shy",
+    "species": "elf",
+    "role": "route-scout"
   },
   {
     "id": "adventurer-02-portrait-serious",
@@ -25003,7 +25202,9 @@
       512
     ],
     "character": "adventurer-02",
-    "expression": "serious"
+    "expression": "serious",
+    "species": "elf",
+    "role": "route-scout"
   },
   {
     "id": "adventurer-02-portrait-thoughtful",
@@ -25017,7 +25218,9 @@
       512
     ],
     "character": "adventurer-02",
-    "expression": "thoughtful"
+    "expression": "thoughtful",
+    "species": "elf",
+    "role": "route-scout"
   },
   {
     "id": "adventurer-02-portrait-tired",
@@ -25031,7 +25234,9 @@
       512
     ],
     "character": "adventurer-02",
-    "expression": "tired"
+    "expression": "tired",
+    "species": "elf",
+    "role": "route-scout"
   },
   {
     "id": "adventurer-02-portrait-bewildered",
@@ -25045,7 +25250,9 @@
       512
     ],
     "character": "adventurer-02",
-    "expression": "bewildered"
+    "expression": "bewildered",
+    "species": "elf",
+    "role": "route-scout"
   },
   {
     "id": "adventurer-02-portrait-confident",
@@ -25059,7 +25266,9 @@
       512
     ],
     "character": "adventurer-02",
-    "expression": "confident"
+    "expression": "confident",
+    "species": "elf",
+    "role": "route-scout"
   },
   {
     "id": "adventurer-02-portrait-moved",
@@ -25073,7 +25282,9 @@
       512
     ],
     "character": "adventurer-02",
-    "expression": "moved"
+    "expression": "moved",
+    "species": "elf",
+    "role": "route-scout"
   },
   {
     "id": "adventurer-03-portrait-gentle-smile",
@@ -32764,5 +32975,18 @@
     "interaction": false,
     "designAssumption": "기존 cook 역할의 인간 조리 담당. 기존 정식 직원과 중복되지 않도록 별명과 신규 인물 ID는 두지 않습니다. 오트색 머리싸개와 짧은 검은 곱슬머리, 짙은 피부, 벽돌색 앞치마, 크림색 작업복, 짙은 바지와 갈색 부츠의 단단한 체형을 정지·업무 동작에 공유합니다.",
     "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증"
+  },
+  {
+    "id": "ethan-dialogue-background",
+    "category": "초상화",
+    "title": "에단 · 길드 물품 준비실 배경",
+    "frames": 1,
+    "kind": "portrait-background",
+    "size": [
+      512,
+      512
+    ],
+    "interaction": false,
+    "character": "ethan"
   }
 ]
