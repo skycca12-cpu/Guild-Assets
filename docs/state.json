@@ -21249,16 +21249,39 @@
       ],
       "species": "human",
       "role": "trail-guide",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "adventurer-05_idle_up_01.png",
+          "adventurer-05_idle_up_02.png",
+          "adventurer-05_idle_up_03.png",
+          "adventurer-05_idle_up_04.png"
+        ],
+        "metadata": "adventurer-05_idle_up_animation.json",
+        "sheet": "adventurer-05_idle_up_sheet.png",
+        "gif": "adventurer-05_idle_up_loop.gif",
+        "preview": "adventurer-05_idle_up_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796112357076254184,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "8beaf9e29c7fe9c07b35599c84f787d00ebf00e25f3ccb9687aaa63ebd36dc85",
+        "visualNotes": "후면 네 자세에서 두 부츠와 뒤통수 높이가 고정됐습니다. 어깨 폭과 회청 망토의 주름이 조금 올라갔다 내려오며 첫 자세로 이어집니다. 뒤에서 오른쪽에 보이는 구리 머리핀과 왼쪽 지도 주머니가 96px와 18px에서 유지됐고 460/330/320/420ms 실제 GIF 두 주기를 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T08:05:57.076039+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        460,
+        330,
+        320,
+        420
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "adventurer-05-walk-up",
@@ -21340,16 +21363,39 @@
       ],
       "species": "human",
       "role": "trail-guide",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "adventurer-05_idle_right_01.png",
+          "adventurer-05_idle_right_02.png",
+          "adventurer-05_idle_right_03.png",
+          "adventurer-05_idle_right_04.png"
+        ],
+        "metadata": "adventurer-05_idle_right_animation.json",
+        "sheet": "adventurer-05_idle_right_sheet.png",
+        "gif": "adventurer-05_idle_right_loop.gif",
+        "preview": "adventurer-05_idle_right_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796112357237180888,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "864b9bc01141a027efe51055da61b5f630d191d7cbfaf55abd6c3867c238d990",
+        "visualNotes": "오른쪽 얼굴에서 세 번째 자세의 눈 깜빡임과 어깨·망토 호흡이 읽히고 양말 감은 부츠가 같은 지지 위치를 유지합니다. 보이는 구리 핀과 가려지는 왼쪽 주머니의 위치를 정지 원화와 18px에서 대조했습니다. 실제 GIF 두 주기의 460/330/220/420ms와 끝 자세에서 복귀할 때의 움직임을 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T08:05:57.236989+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        460,
+        330,
+        220,
+        420
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "adventurer-05-walk-right",
@@ -76103,14 +76149,14 @@
       "revision": 0
     },
     "모험가 10직업": {
-      "done": 146,
+      "done": 148,
       "total": 354,
-      "framesDone": 596,
+      "framesDone": 604,
       "framesTotal": 1464,
       "unscoped": 0,
-      "generated": 146,
-      "filePassed": 146,
-      "visualPassed": 146,
+      "generated": 148,
+      "filePassed": 148,
+      "visualPassed": 148,
       "failed": 0,
       "revision": 0
     },
@@ -76260,14 +76306,14 @@
     }
   },
   "totals": {
-    "done": 1152,
+    "done": 1154,
     "total": 2396,
-    "framesDone": 2650,
+    "framesDone": 2658,
     "framesTotal": 6518,
     "unscoped": 0,
-    "generated": 1152,
-    "filePassed": 1152,
-    "visualPassed": 1152,
+    "generated": 1154,
+    "filePassed": 1154,
+    "visualPassed": 1154,
     "failed": 0,
     "revision": 0
   },
@@ -76313,9 +76359,7 @@
       "adventurer-04-action-05",
       "adventurer-05-walk-down",
       "adventurer-05-walk-left",
-      "adventurer-05-idle-up",
       "adventurer-05-walk-up",
-      "adventurer-05-idle-right",
       "adventurer-05-walk-right",
       "adventurer-05-action-01",
       "adventurer-05-action-02",
@@ -77521,14 +77565,19 @@
       "monster-17-portrait-moved"
     ],
     "next": [
+      "adventurer-05-walk-down",
+      "adventurer-05-walk-left",
+      "adventurer-05-walk-up",
+      "adventurer-05-walk-right",
       "secretary-07-portrait-05",
-      "secretary-07-portrait-06",
-      "secretary-07-portrait-07",
-      "secretary-07-portrait-08",
-      "secretary-07-portrait-09",
-      "secretary-08-portrait-01"
+      "secretary-07-portrait-06"
     ],
     "history": [
+      {
+        "at": "2026-12-01T08:07:07.982700+00:00",
+        "title": "모험가 5 후면·우측 대기와 다음 제작 지점",
+        "detail": "이번 실행 신규 59개·137프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 1154/2396개·2658/6518프레임. 모험가 5의 후면·우측 대기를 추가해 정지와 대기를 네 방향에서 사용할 수 있게 기록했습니다. 기존 원화와 신규 에셋의 투명·발 위치·18px 가독성·실제 GIF 두 주기를 검수했습니다. 비서 후보 7은 16개 중 처음 네 표정을 연결했으며 05번부터의 12개 표정과 모험가 5 네 방향 걷기가 다음 제작 지점입니다. 캐릭터 배경은 사용자가 재개를 요청할 때 작업합니다. 실제 게임 연결과 배치는 확인 전입니다. 신규 secretary-06-portrait-01 1프레임, secretary-06-portrait-02 1프레임, secretary-06-portrait-03 1프레임, secretary-06-portrait-04 1프레임, secretary-06-portrait-05 1프레임, secretary-06-portrait-06 1프레임, secretary-06-portrait-07 1프레임, secretary-06-portrait-08 1프레임, secretary-06-portrait-09 1프레임, secretary-07-portrait-01 1프레임, secretary-07-portrait-02 1프레임, secretary-07-portrait-03 1프레임, secretary-07-portrait-04 1프레임, adventurer-01-action-02 4프레임, adventurer-01-action-03 4프레임, adventurer-01-action-04 4프레임, adventurer-01-action-06 4프레임, adventurer-01-action-07 4프레임, adventurer-01-action-08 4프레임, adventurer-01-action-09 4프레임, adventurer-02-action-03 4프레임, adventurer-02-action-04 4프레임, adventurer-02-action-06 4프레임, adventurer-02-action-07 4프레임, adventurer-02-action-08 4프레임, adventurer-02-action-09 4프레임, adventurer-03-action-03 4프레임, adventurer-03-action-06 4프레임, adventurer-03-action-07 4프레임, adventurer-03-action-08 4프레임, adventurer-03-action-09 4프레임, adventurer-04-action-06 4프레임, adventurer-04-action-07 4프레임, adventurer-04-action-08 4프레임, adventurer-04-action-09 4프레임, adventurer-05-static-down 1프레임, adventurer-05-idle-down 4프레임, adventurer-05-static-left 1프레임, adventurer-05-idle-left 4프레임, adventurer-05-static-up 1프레임, adventurer-05-idle-up 4프레임, adventurer-05-static-right 1프레임, adventurer-05-idle-right 4프레임, adventurer-05-portrait 1프레임, secretary-06-portrait-dissatisfied 1프레임, secretary-06-portrait-shy 1프레임, secretary-06-portrait-serious 1프레임, secretary-06-portrait-tired 1프레임, secretary-06-portrait-bewildered 1프레임, secretary-06-portrait-confident 1프레임, secretary-06-portrait-moved 1프레임, exp-archive-document-roll-wrap 1프레임, exp-herbal-mortar-and-pestle 1프레임, exp-herbal-cloth-wrap 1프레임, exp-workshop-oil-can 1프레임, exp-workshop-caliper 1프레임, exp-archive-book-cradle 1프레임, exp-archive-wax-seal-stamp 1프레임, exp-herbal-small-scale 1프레임."
+      },
       {
         "at": "2026-12-01T08:02:30.050685+00:00",
         "title": "모험가 5 외형·첫 대기 모션·비서 후보 7 첫 표정",
@@ -79215,10 +79264,7 @@
             "pending": []
           },
           "idle": {
-            "missing": [
-              "up",
-              "right"
-            ],
+            "missing": [],
             "pending": []
           },
           "walk": {
@@ -79231,7 +79277,7 @@
             "pending": []
           }
         },
-        "actionsPending": 29
+        "actionsPending": 27
       },
       "adventurer-06": {
         "directions": {
@@ -80227,6 +80273,16 @@
     },
     "statusHistory": [
       {
+        "at": "2026-12-01T08:10:05.494396+00:00",
+        "title": "모험가 5 후면 대기 · 대기 → 완료",
+        "detail": "후면 네 자세에서 두 부츠와 뒤통수 높이가 고정됐습니다. 어깨 폭과 회청 망토의 주름이 조금 올라갔다 내려오며 첫 자세로 이어집니다. 뒤에서 오른쪽에 보이는 구리 머리핀과 왼쪽 지도 주머니가 96px와 18px에서 유지됐고 460/330/320/420ms 실제 GIF 두 주기를 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T08:10:05.494396+00:00",
+        "title": "모험가 5 우측 대기 · 대기 → 완료",
+        "detail": "오른쪽 얼굴에서 세 번째 자세의 눈 깜빡임과 어깨·망토 호흡이 읽히고 양말 감은 부츠가 같은 지지 위치를 유지합니다. 보이는 구리 핀과 가려지는 왼쪽 주머니의 위치를 정지 원화와 18px에서 대조했습니다. 실제 GIF 두 주기의 460/330/220/420ms와 끝 자세에서 복귀할 때의 움직임을 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
         "at": "2026-12-01T08:04:47.252300+00:00",
         "title": "비서 후보 7 기본 · 대기 → 완료",
         "detail": "익명의 성인 인간 여성 전령 출발 기록 담당으로 디자인했습니다. 단정하게 높이 모은 곱슬머리와 짙은 피부, 장밋빛 소매와 두 개의 은빛 여밈을 확인했습니다. 옷 앞에서 맞잡은 손끝이 온전히 보였습니다. 밝고 어두운 단색의 176×192에서 머리·복장·손이 유지되고 조끼 아래 천이 하단까지 이어지는 점을 확인했습니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
@@ -80365,25 +80421,15 @@
         "at": "2026-12-01T07:53:56.773780+00:00",
         "title": "비서 후보 6 윙크 · 대기 → 완료",
         "detail": "감은 한쪽 눈과 펼친 손바닥, 허리를 받치는 다른 손을 화면 안에서 확인했습니다. 동일한 머리·턱수염·청록 옷·황토색 사선 깃을 확인했고, 밝고 어두운 단색의 실제 카드에서 손·소매의 윤곽과 하단까지 이어지는 옷감을 확인했습니다. 원본 512px와 실제 176×192 카드에서 자체·독립 검수했습니다."
-      },
-      {
-        "at": "2026-12-01T07:53:56.773780+00:00",
-        "title": "서재 독서 · 대기 → 완료",
-        "detail": "96px와 18px에서 두 발이 유지되고 아래 받침을 남긴 채 위 손이 책장을 집어 올리는 호를 만들며 시선이 아래를 따랐습니다. 손이 다시 낮아지며 착석 읽기와 구분됐습니다. 실제 GIF 두 주기의 230/220/200/330ms를 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T07:53:56.773780+00:00",
-        "title": "방어 · 대기 → 완료",
-        "detail": "양팔이 얼굴 가까이 올라가고 F3에서 무릎과 가슴이 함께 낮아진 뒤 손을 올린 채 반등합니다. 부츠 지지와 어깨 망토가 유지됐고 18px에서 선 자세와 가드가 구분됐습니다. 실제 GIF 두 주기를 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
       }
     ],
     "schedulerRun": {
-      "at": "2026-12-01T08:03:33.518933+00:00",
+      "at": "2026-12-01T08:08:52.305865+00:00",
       "status": "produced",
-      "detail": "이번 실행 신규 57개·129프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 1152/2396개·2650/6518프레임. 모험가 5는 인물 오른쪽 구리 머리핀과 왼쪽 지도 주머니를 지닌 인간 길잡이로 설정했습니다. 4방향 정지, 투명 기본 초상화, 정면·좌측 대기를 검수했습니다. 비서-07은 기존 네 감정 ID에 투명 PNG를 연결했습니다. 실제 게임 연동 미검증. 신규 secretary-06-portrait-01 1프레임, secretary-06-portrait-02 1프레임, secretary-06-portrait-03 1프레임, secretary-06-portrait-04 1프레임, secretary-06-portrait-05 1프레임, secretary-06-portrait-06 1프레임, secretary-06-portrait-07 1프레임, secretary-06-portrait-08 1프레임, secretary-06-portrait-09 1프레임, secretary-07-portrait-01 1프레임, secretary-07-portrait-02 1프레임, secretary-07-portrait-03 1프레임, secretary-07-portrait-04 1프레임, adventurer-01-action-02 4프레임, adventurer-01-action-03 4프레임, adventurer-01-action-04 4프레임, adventurer-01-action-06 4프레임, adventurer-01-action-07 4프레임, adventurer-01-action-08 4프레임, adventurer-01-action-09 4프레임, adventurer-02-action-03 4프레임, adventurer-02-action-04 4프레임, adventurer-02-action-06 4프레임, adventurer-02-action-07 4프레임, adventurer-02-action-08 4프레임, adventurer-02-action-09 4프레임, adventurer-03-action-03 4프레임, adventurer-03-action-06 4프레임, adventurer-03-action-07 4프레임, adventurer-03-action-08 4프레임, adventurer-03-action-09 4프레임, adventurer-04-action-06 4프레임, adventurer-04-action-07 4프레임, adventurer-04-action-08 4프레임, adventurer-04-action-09 4프레임, adventurer-05-static-down 1프레임, adventurer-05-idle-down 4프레임, adventurer-05-static-left 1프레임, adventurer-05-idle-left 4프레임, adventurer-05-static-up 1프레임, adventurer-05-static-right 1프레임, adventurer-05-portrait 1프레임, secretary-06-portrait-dissatisfied 1프레임, secretary-06-portrait-shy 1프레임, secretary-06-portrait-serious 1프레임, secretary-06-portrait-tired 1프레임, secretary-06-portrait-bewildered 1프레임, secretary-06-portrait-confident 1프레임, secretary-06-portrait-moved 1프레임, exp-archive-document-roll-wrap 1프레임, exp-herbal-mortar-and-pestle 1프레임, exp-herbal-cloth-wrap 1프레임, exp-workshop-oil-can 1프레임, exp-workshop-caliper 1프레임, exp-archive-book-cradle 1프레임, exp-archive-wax-seal-stamp 1프레임, exp-herbal-small-scale 1프레임.",
-      "verifiedAssets": 1152,
-      "verifiedFrames": 2650
+      "detail": "이번 실행 신규 59개·137프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 1154/2396개·2658/6518프레임. 모험가 5의 후면·우측 대기를 추가해 정지와 대기를 네 방향에서 사용할 수 있게 기록했습니다. 기존 원화와 신규 에셋의 투명·발 위치·18px 가독성·실제 GIF 두 주기를 검수했습니다. 비서 후보 7은 16개 중 처음 네 표정을 연결했으며 05번부터의 12개 표정과 모험가 5 네 방향 걷기가 다음 제작 지점입니다. 캐릭터 배경은 사용자가 재개를 요청할 때 작업합니다. 실제 게임 연결과 배치는 확인 전입니다. 신규 secretary-06-portrait-01 1프레임, secretary-06-portrait-02 1프레임, secretary-06-portrait-03 1프레임, secretary-06-portrait-04 1프레임, secretary-06-portrait-05 1프레임, secretary-06-portrait-06 1프레임, secretary-06-portrait-07 1프레임, secretary-06-portrait-08 1프레임, secretary-06-portrait-09 1프레임, secretary-07-portrait-01 1프레임, secretary-07-portrait-02 1프레임, secretary-07-portrait-03 1프레임, secretary-07-portrait-04 1프레임, adventurer-01-action-02 4프레임, adventurer-01-action-03 4프레임, adventurer-01-action-04 4프레임, adventurer-01-action-06 4프레임, adventurer-01-action-07 4프레임, adventurer-01-action-08 4프레임, adventurer-01-action-09 4프레임, adventurer-02-action-03 4프레임, adventurer-02-action-04 4프레임, adventurer-02-action-06 4프레임, adventurer-02-action-07 4프레임, adventurer-02-action-08 4프레임, adventurer-02-action-09 4프레임, adventurer-03-action-03 4프레임, adventurer-03-action-06 4프레임, adventurer-03-action-07 4프레임, adventurer-03-action-08 4프레임, adventurer-03-action-09 4프레임, adventurer-04-action-06 4프레임, adventurer-04-action-07 4프레임, adventurer-04-action-08 4프레임, adventurer-04-action-09 4프레임, adventurer-05-static-down 1프레임, adventurer-05-idle-down 4프레임, adventurer-05-static-left 1프레임, adventurer-05-idle-left 4프레임, adventurer-05-static-up 1프레임, adventurer-05-idle-up 4프레임, adventurer-05-static-right 1프레임, adventurer-05-idle-right 4프레임, adventurer-05-portrait 1프레임, secretary-06-portrait-dissatisfied 1프레임, secretary-06-portrait-shy 1프레임, secretary-06-portrait-serious 1프레임, secretary-06-portrait-tired 1프레임, secretary-06-portrait-bewildered 1프레임, secretary-06-portrait-confident 1프레임, secretary-06-portrait-moved 1프레임, exp-archive-document-roll-wrap 1프레임, exp-herbal-mortar-and-pestle 1프레임, exp-herbal-cloth-wrap 1프레임, exp-workshop-oil-can 1프레임, exp-workshop-caliper 1프레임, exp-archive-book-cradle 1프레임, exp-archive-wax-seal-stamp 1프레임, exp-herbal-small-scale 1프레임.",
+      "verifiedAssets": 1154,
+      "verifiedFrames": 2658
     }
   },
-  "generatedAt": "2026-12-01T08:04:47.252300+00:00"
+  "generatedAt": "2026-12-01T08:10:05.494396+00:00"
 }
