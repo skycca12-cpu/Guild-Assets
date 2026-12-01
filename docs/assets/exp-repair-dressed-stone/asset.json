@@ -1,0 +1,19 @@
+{
+  "pngs": [
+    "exp-repair-dressed-stone.png"
+  ],
+  "notes": "폐허의 벽을 복구할 때 쓰는 다듬은 돌 두 개. 모서리와 면을 기존 완성 벽의 회갈색 석재에 맞췄다.",
+  "previewScale": 1,
+  "placementPreview": {
+    "anchor": {
+      "x": 16,
+      "y": 28
+    },
+    "state": "prepared-masonry",
+    "visualReferences": [
+      "exp-dungeon-ruined-wall",
+      "exp-dungeon-restored-wall"
+    ],
+    "integration": "그림의 미리보기 위치. 실제 장착 위치, 제작 재료, 수량과 상호작용 연동은 미검증입니다."
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "pngs": [
+    "exp-lich-copper-inlay-spool.png"
+  ],
+  "notes": "리치 작업대에서 표면 장식에 쓰는 구리선 감개. 끊지 않은 선 끝과 감긴 구리층을 그렸다. 마법 효과와 별도로 관리한다.",
+  "previewScale": 1,
+  "placementPreview": {
+    "anchor": {
+      "x": 12,
+      "y": 21
+    },
+    "state": "inlay-wire",
+    "visualReferences": [
+      "exp-enchantment-bench"
+    ],
+    "integration": "그림의 미리보기 위치. 실제 장착 위치, 제작 재료, 수량과 상호작용 연동은 미검증입니다."
+  }
+}

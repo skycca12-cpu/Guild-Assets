@@ -1,0 +1,20 @@
+{
+  "pngs": [
+    "exp-dwarf-iron-ingots.png"
+  ],
+  "notes": "광석 다음 단계의 제련 결과물. 어두운 면에 식은 밝은 철 표면이 대비되는 두 개의 주괴를 그렸다.",
+  "previewScale": 1,
+  "placementPreview": {
+    "anchor": {
+      "x": 16,
+      "y": 26
+    },
+    "state": "smelted-iron",
+    "visualReferences": [
+      "tools-16",
+      "tools-21",
+      "exp-dwarf-quench-trough"
+    ],
+    "integration": "그림의 미리보기 위치. 실제 장착 위치, 제작 재료, 수량과 상호작용 연동은 미검증입니다."
+  }
+}

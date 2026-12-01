@@ -1,10 +1,15 @@
 {
   "next": [
-    "엘프 독서·대화·운반과 쓰러짐·회복 검수",
-    "비서 후보 4 공통 표정과 윙크의 투명 원본·단색 카드 검수",
-    "역할별 장비·보관 동작 및 수리 도구 소품 제작. 캐릭터 배경은 사용자 재개 요청 후 장소·시점·구도의 차이를 대조"
+    "보류된 엘프 운반 408과 경비 보물상자 열기 10은 머리·복장 외형을 승인 원화에 맞춰 다시 그린 뒤 재검수",
+    "엘프 상자 열기와 드워프 방어구 맞추기 후보의 자세·팔·발 지지 검수",
+    "배경은 다시 요청한 뒤 장소와 구도의 차이를 검토"
   ],
   "history": [
+    {
+      "at": "2026-12-01T07:13:39.107420+00:00",
+      "title": "비서 후보 4 표정 및 역할별 동작·제작 소품",
+      "detail": "이번 실행 신규 38개·88프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 1075/2388개·2489/6510프레임. 비서 후보 4의 공통 표정 15종과 윙크가 기존 ID에서 사용 가능하며 투명 원본과 밝고 어두운 176×192 단색 시험 카드로 검수했습니다. 엘프 좌정 독서·대화·쓰러짐·회복, 드워프 서재 읽기, 토끼 수인 서재 읽기·장비 닦기·방어구 맞추기가 18px와 실제 두 주기를 통과했습니다. 수리·제작 소품 8종을 등록했습니다. 캐릭터 배경 제작은 보류했습니다. 신규 secretary-04-portrait-01 1프레임, secretary-04-portrait-02 1프레임, secretary-04-portrait-03 1프레임, secretary-04-portrait-04 1프레임, secretary-04-portrait-05 1프레임, secretary-04-portrait-06 1프레임, secretary-04-portrait-07 1프레임, secretary-04-portrait-08 1프레임, secretary-04-portrait-09 1프레임, adventurer-02-common-402 6프레임, adventurer-02-common-403 6프레임, adventurer-02-common-404 4프레임, adventurer-02-common-405 4프레임, adventurer-02-common-406 4프레임, adventurer-02-common-407 4프레임, adventurer-02-common-410 6프레임, adventurer-02-common-411 6프레임, adventurer-03-action-01 4프레임, adventurer-03-action-02 4프레임, adventurer-03-action-10 4프레임, adventurer-04-action-02 4프레임, adventurer-04-action-03 4프레임, adventurer-04-action-04 4프레임, secretary-04-portrait-dissatisfied 1프레임, secretary-04-portrait-shy 1프레임, secretary-04-portrait-serious 1프레임, secretary-04-portrait-tired 1프레임, secretary-04-portrait-bewildered 1프레임, secretary-04-portrait-confident 1프레임, secretary-04-portrait-moved 1프레임, exp-dwarf-charcoal-sack 1프레임, exp-repair-dressed-stone 1프레임, exp-repair-mason-trowel 1프레임, exp-repair-oak-crossbrace 1프레임, exp-lich-copper-inlay-spool 1프레임, exp-dwarf-iron-ingots 1프레임, exp-repair-bronze-hinge 1프레임, exp-workshop-screw-clamp 1프레임."
+    },
     {
       "at": "2026-12-01T07:07:20.632515+00:00",
       "title": "캐릭터 배경 보류 및 엘프·드워프 동작",

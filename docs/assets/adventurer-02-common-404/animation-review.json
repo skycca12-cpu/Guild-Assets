@@ -1,0 +1,57 @@
+{
+  "ruleset": "motion-v1",
+  "reference": "production/assets/adventurer-02-static-left/adventurer-02-static-left.png",
+  "mechanics": "Both feet hold y92 and the seated pelvis matches A02 common-400. Hands support an invisible reading space above lap; neck flexion leads the gaze. Near thumb and index articulate a short page turn.",
+  "criterion": "Flexed seated thighs/shins and a lowered gaze anchor the posture; F3 hands show a page turn in empty space, distinct from standing archive action02.",
+  "redraw": "Every full pose redrawn independently, with separate silhouette, mesh of fabric folds and limb angles, intentional overlaps and fresh shading. Only whole-cel isotropic resampling/positioning for delivery.",
+  "phases": [
+    {
+      "phase": "preparation",
+      "frames": [
+        1
+      ],
+      "notes": "Settle with both forearms on an imaginary reading plane"
+    },
+    {
+      "phase": "action",
+      "frames": [
+        2,
+        3
+      ],
+      "notes": "Lower chin and track the near page / Near thumb and finger lift an imaginary leaf as other hand supports"
+    },
+    {
+      "phase": "completion",
+      "frames": [
+        4
+      ],
+      "notes": "Both forearms return to lap-level reading"
+    }
+  ],
+  "checks": {
+    "anatomy": {
+      "passed": true,
+      "notes": "같은 착석 높이에서 두 발은 안정적이고 한 손이 낮게 받칩니다. 아래를 보는 눈과 윗손의 엄지·검지가 움직여 앉은 독서의 페이지 넘김이 읽힙니다."
+    },
+    "identity": {
+      "passed": true,
+      "notes": "같은 착석 높이에서 두 발은 안정적이고 한 손이 낮게 받칩니다. 아래를 보는 눈과 윗손의 엄지·검지가 움직여 앉은 독서의 페이지 넘김이 읽힙니다."
+    },
+    "propFree": {
+      "passed": true,
+      "notes": "추가 배경 및 배치 요소 없이 원본 프레임에서 동작을 확인했습니다. 같은 착석 높이에서 두 발은 안정적이고 한 손이 낮게 받칩니다. 아래를 보는 눈과 윗손의 엄지·검지가 움직여 앉은 독서의 페이지 넘김이 읽힙니다."
+    },
+    "zoomed": {
+      "passed": true,
+      "notes": "실제 프레임 확대에서 자세, 팔·다리 겹침, 머리·의상 외곽을 확인했습니다. 같은 착석 높이에서 두 발은 안정적이고 한 손이 낮게 받칩니다. 아래를 보는 눈과 윗손의 엄지·검지가 움직여 앉은 독서의 페이지 넘김이 읽힙니다."
+    },
+    "native": {
+      "passed": true,
+      "notes": "원본과 18px에서 동작 읽힘을 확인했습니다. 같은 착석 높이에서 두 발은 안정적이고 한 손이 낮게 받칩니다. 아래를 보는 눈과 윗손의 엄지·검지가 움직여 앉은 독서의 페이지 넘김이 읽힙니다."
+    },
+    "gif": {
+      "passed": true,
+      "notes": "실제 GIF 두 주기를 디코딩·재생하면서 고유 포즈 순서와 재생 시간·연결을 자체 및 독립 검수했습니다."
+    }
+  }
+}

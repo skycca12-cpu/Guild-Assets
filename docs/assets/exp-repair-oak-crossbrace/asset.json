@@ -1,0 +1,19 @@
+{
+  "pngs": [
+    "exp-repair-oak-crossbrace.png"
+  ],
+  "notes": "참나무를 가공한 삼각 지지용 가새. 수평·수직 각재 및 대각 받침을 함께 그려 벌목 직후의 통나무와 구분한다.",
+  "previewScale": 1,
+  "placementPreview": {
+    "anchor": {
+      "x": 20,
+      "y": 37
+    },
+    "state": "replacement-brace",
+    "visualReferences": [
+      "exp-village-oak-felled-log",
+      "exp-guild-chair-left"
+    ],
+    "integration": "그림의 미리보기 위치. 실제 장착 위치, 제작 재료, 수량과 상호작용 연동은 미검증입니다."
+  }
+}

@@ -12,7 +12,13 @@
         "dungeon-06",
         "tools-24"
       ],
-      "pending": "폐허/복구 바닥·경계, 타일 연결 규칙과 길드 자유 건축용 재질 변형."
+      "pending": "폐허/복구 바닥·경계, 타일 연결 규칙과 길드 자유 건축용 재질 변형.",
+      "registered": [
+        "exp-repair-dressed-stone",
+        "exp-repair-mason-trowel",
+        "exp-repair-oak-crossbrace",
+        "exp-repair-bronze-hinge"
+      ]
     },
     {
       "id": "village-and-hidden-routes",
@@ -141,7 +147,11 @@
       ],
       "pending": "기존 오크 채굴과 도구를 재사용한다. 드워프 제련 및 리치 마법 부여의 도구·운반·장비 건네기와 장비 보관 상태를 작업 단계별로 구분한다. 리치 조작용 전용 작업대의 개별 규격을 등록한다.",
       "registered": [
-        "exp-dwarf-quench-trough"
+        "exp-dwarf-quench-trough",
+        "exp-dwarf-charcoal-sack",
+        "exp-lich-copper-inlay-spool",
+        "exp-dwarf-iron-ingots",
+        "exp-workshop-screw-clamp"
       ]
     },
     {
@@ -1267,6 +1277,110 @@
       ],
       "interaction": false,
       "designAssumption": "기존 성장기 밀과 같은 타일의 겨울 상태. 잎이 짧아지고 아래로 굽으며 흙 가장자리에 옅은 회청색 서리가 붙는다."
+    },
+    {
+      "id": "exp-dwarf-charcoal-sack",
+      "category": "생산 도구",
+      "title": "확장 · 제련 화로용 숯 자루",
+      "kind": "sprite",
+      "frames": 1,
+      "size": [
+        32,
+        32
+      ],
+      "interaction": false,
+      "designAssumption": "제련용 연료를 담아 입구가 열린 베 자루. 주머니의 따뜻한 갈색과 속의 차갑고 검은 숯 덩이를 구분한다."
+    },
+    {
+      "id": "exp-repair-dressed-stone",
+      "category": "생산 도구",
+      "title": "확장 · 복구용 다듬은 석재",
+      "kind": "sprite",
+      "frames": 1,
+      "size": [
+        32,
+        32
+      ],
+      "interaction": false,
+      "designAssumption": "폐허의 벽을 복구할 때 쓰는 다듬은 돌 두 개. 모서리와 면을 기존 완성 벽의 회갈색 석재에 맞췄다."
+    },
+    {
+      "id": "exp-repair-mason-trowel",
+      "category": "생산 도구",
+      "title": "확장 · 석공용 흙손",
+      "kind": "sprite",
+      "frames": 1,
+      "size": [
+        24,
+        24
+      ],
+      "interaction": false,
+      "designAssumption": "기존 던전 벽 보수 작업에 쓸 석공용 흙손. 앞이 둥글고 넓은 회색 판과 손잡이까지 연결되는 짧은 금속 목을 그렸다."
+    },
+    {
+      "id": "exp-repair-oak-crossbrace",
+      "category": "생산 도구",
+      "title": "확장 · 참나무 지지 가새",
+      "kind": "sprite",
+      "frames": 1,
+      "size": [
+        40,
+        40
+      ],
+      "interaction": false,
+      "designAssumption": "참나무를 가공한 삼각 지지용 가새. 수평·수직 각재 및 대각 받침을 함께 그려 벌목 직후의 통나무와 구분한다."
+    },
+    {
+      "id": "exp-lich-copper-inlay-spool",
+      "category": "생산 도구",
+      "title": "확장 · 마법 부여 작업용 구리선 감개",
+      "kind": "sprite",
+      "frames": 1,
+      "size": [
+        24,
+        24
+      ],
+      "interaction": false,
+      "designAssumption": "리치 작업대에서 표면 장식에 쓰는 구리선 감개. 끊지 않은 선 끝과 감긴 구리층을 그렸다. 마법 효과와 별도로 관리한다."
+    },
+    {
+      "id": "exp-dwarf-iron-ingots",
+      "category": "생산 도구",
+      "title": "확장 · 드워프 제련 철 주괴",
+      "kind": "sprite",
+      "frames": 1,
+      "size": [
+        32,
+        32
+      ],
+      "interaction": false,
+      "designAssumption": "광석 다음 단계의 제련 결과물. 어두운 면에 식은 밝은 철 표면이 대비되는 두 개의 주괴를 그렸다."
+    },
+    {
+      "id": "exp-repair-bronze-hinge",
+      "category": "생산 도구",
+      "title": "확장 · 청동 문 경첩",
+      "kind": "sprite",
+      "frames": 1,
+      "size": [
+        24,
+        24
+      ],
+      "interaction": false,
+      "designAssumption": "고쳐 쓰는 문의 경첩. 청동 판 두 개와 중앙 회전축의 연결을 알아볼 수 있게 그렸다."
+    },
+    {
+      "id": "exp-workshop-screw-clamp",
+      "category": "생산 도구",
+      "title": "확장 · 목공 작업용 나사 조임쇠",
+      "kind": "sprite",
+      "frames": 1,
+      "size": [
+        32,
+        32
+      ],
+      "interaction": false,
+      "designAssumption": "목공과 수리에서 쓰는 소형 나사 조임쇠. 열려 있는 목제 가로틀과 나사 압착부의 빈 공간을 구조로 표현한다."
     }
   ],
   "integrationPreflight": {

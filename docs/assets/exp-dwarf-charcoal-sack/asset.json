@@ -1,0 +1,19 @@
+{
+  "pngs": [
+    "exp-dwarf-charcoal-sack.png"
+  ],
+  "notes": "제련용 연료를 담아 입구가 열린 베 자루. 주머니의 따뜻한 갈색과 속의 차갑고 검은 숯 덩이를 구분한다.",
+  "previewScale": 1,
+  "placementPreview": {
+    "anchor": {
+      "x": 16,
+      "y": 29
+    },
+    "state": "kiln-fuel",
+    "visualReferences": [
+      "tools-21",
+      "exp-dwarf-quench-trough"
+    ],
+    "integration": "그림의 미리보기 위치. 실제 장착 위치, 제작 재료, 수량과 상호작용 연동은 미검증입니다."
+  }
+}

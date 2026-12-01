@@ -1,0 +1,18 @@
+{
+  "pngs": [
+    "exp-repair-mason-trowel.png"
+  ],
+  "notes": "기존 던전 벽 보수 작업에 쓸 석공용 흙손. 앞이 둥글고 넓은 회색 판과 손잡이까지 연결되는 짧은 금속 목을 그렸다.",
+  "previewScale": 1,
+  "placementPreview": {
+    "anchor": {
+      "x": 12,
+      "y": 21
+    },
+    "state": "mortar-trowel",
+    "visualReferences": [
+      "exp-dungeon-restored-wall"
+    ],
+    "integration": "그림의 미리보기 위치. 실제 장착 위치, 제작 재료, 수량과 상호작용 연동은 미검증입니다."
+  }
+}

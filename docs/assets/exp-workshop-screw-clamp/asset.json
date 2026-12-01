@@ -1,0 +1,19 @@
+{
+  "pngs": [
+    "exp-workshop-screw-clamp.png"
+  ],
+  "notes": "목공과 수리에서 쓰는 소형 나사 조임쇠. 열려 있는 목제 가로틀과 나사 압착부의 빈 공간을 구조로 표현한다.",
+  "previewScale": 1,
+  "placementPreview": {
+    "anchor": {
+      "x": 16,
+      "y": 29
+    },
+    "state": "woodworking-clamp",
+    "visualReferences": [
+      "exp-enchantment-bench",
+      "exp-guild-chair-left"
+    ],
+    "integration": "그림의 미리보기 위치. 실제 장착 위치, 제작 재료, 수량과 상호작용 연동은 미검증입니다."
+  }
+}

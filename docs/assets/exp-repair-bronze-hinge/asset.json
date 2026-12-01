@@ -1,0 +1,19 @@
+{
+  "pngs": [
+    "exp-repair-bronze-hinge.png"
+  ],
+  "notes": "고쳐 쓰는 문의 경첩. 청동 판 두 개와 중앙 회전축의 연결을 알아볼 수 있게 그렸다.",
+  "previewScale": 1,
+  "placementPreview": {
+    "anchor": {
+      "x": 12,
+      "y": 21
+    },
+    "state": "replacement-hinge",
+    "visualReferences": [
+      "exp-dungeon-restored-wall",
+      "exp-guild-chair-left"
+    ],
+    "integration": "그림의 미리보기 위치. 실제 장착 위치, 제작 재료, 수량과 상호작용 연동은 미검증입니다."
+  }
+}
