@@ -1,0 +1,25 @@
+{
+  "pngs": [
+    "kyle_wake_01.png",
+    "kyle_wake_02.png",
+    "kyle_wake_03.png",
+    "kyle_wake_04.png"
+  ],
+  "durationsMs": [
+    240,
+    180,
+    190,
+    380
+  ],
+  "footAnchor": {
+    "x": 48,
+    "y": 92
+  },
+  "sheet": "kyle_wake_sheet.png",
+  "gif": "kyle_wake_loop.gif",
+  "gifLayout": "elena-review",
+  "preview": "kyle_wake_preview.png",
+  "sourceMetadata": "kyle_wake_animation.json",
+  "loop": false,
+  "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
+}

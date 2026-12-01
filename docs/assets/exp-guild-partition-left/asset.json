@@ -1,0 +1,48 @@
+{
+  "pngs": [
+    "exp-guild-partition-left.png"
+  ],
+  "interaction": {
+    "size": {
+      "width": 48,
+      "height": 48
+    },
+    "anchor": {
+      "x": 24,
+      "y": 46
+    },
+    "placement": "floor",
+    "footprintTiles": [
+      1,
+      2
+    ],
+    "collision": {
+      "draftTiles": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    "approach": {
+      "side": "left",
+      "distanceTiles": 1
+    },
+    "facing": "left",
+    "visibility": {
+      "pivot": "bottom-center",
+      "separateOcclusionAsset": false
+    },
+    "integration": "기존 정면 시안에 맞춘 방향별 배치안. 실제 충돌, 접근과 가림 순서는 게임에서 검증해야 함."
+  },
+  "directionSet": {
+    "down": "guild-1-06",
+    "left": "exp-guild-partition-left",
+    "up": "exp-guild-partition-up",
+    "right": "exp-guild-partition-right"
+  }
+}

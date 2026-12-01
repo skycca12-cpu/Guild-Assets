@@ -1,0 +1,31 @@
+{
+  "pngs": [
+    "exp-ancient-knight-mana-wisp-01.png",
+    "exp-ancient-knight-mana-wisp-02.png",
+    "exp-ancient-knight-mana-wisp-03.png",
+    "exp-ancient-knight-mana-wisp-04.png"
+  ],
+  "durationsMs": [
+    200,
+    170,
+    180,
+    220
+  ],
+  "sheet": "exp-ancient-knight-mana-wisp-sheet.png",
+  "gif": "exp-ancient-knight-mana-wisp-loop.gif",
+  "gifLayout": "elena-review",
+  "loop": true,
+  "poses": [
+    "hover-low",
+    "lift",
+    "crest",
+    "ease-down"
+  ],
+  "placementPreview": {
+    "anchor": {
+      "x": 12,
+      "y": 20
+    },
+    "integration": "발동 및 게임 배치 미검증"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pngs": [
+    "ethan_sleep_01.png",
+    "ethan_sleep_02.png",
+    "ethan_sleep_03.png",
+    "ethan_sleep_04.png"
+  ],
+  "durationsMs": [
+    560,
+    430,
+    520,
+    440
+  ],
+  "footAnchor": {
+    "x": 48,
+    "y": 92
+  },
+  "sheet": "ethan_sleep_sheet.png",
+  "gif": "ethan_sleep_loop.gif",
+  "gifLayout": "elena-review",
+  "preview": "ethan_sleep_preview.png",
+  "sourceMetadata": "ethan_sleep_animation.json",
+  "loop": true,
+  "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
+}

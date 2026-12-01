@@ -1,0 +1,31 @@
+{
+  "pngs": [
+    "exp-weather-rain-splash-01.png",
+    "exp-weather-rain-splash-02.png",
+    "exp-weather-rain-splash-03.png",
+    "exp-weather-rain-splash-04.png"
+  ],
+  "durationsMs": [
+    90,
+    70,
+    100,
+    130
+  ],
+  "sheet": "exp-weather-rain-splash-sheet.png",
+  "gif": "exp-weather-rain-splash-loop.gif",
+  "gifLayout": "elena-review",
+  "loop": false,
+  "poses": [
+    "fall",
+    "impact",
+    "spread",
+    "dissipate"
+  ],
+  "placementPreview": {
+    "anchor": {
+      "x": 12,
+      "y": 19
+    },
+    "integration": "발동 및 게임 배치 미검증"
+  }
+}

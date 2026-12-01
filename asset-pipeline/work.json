@@ -1,14 +1,19 @@
 {
   "next": [
-    "kyle-sleep",
-    "kyle-wake",
-    "kyle-clean",
-    "kyle-run-down",
-    "kyle-run-left",
     "kyle-run-up",
-    "kyle-run-right"
+    "kyle-run-right",
+    "ethan-run-down",
+    "ethan-run-up",
+    "ethan-run-left",
+    "ethan-run-right",
+    "bram-wake"
   ],
   "history": [
+    {
+      "at": "2026-12-01T01:20:49.205763+00:00",
+      "title": "카일·에단·브람 생활 동작, 정면·좌향 달리기와 확장 원화",
+      "detail": "이번 실행 신규 18개·64프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 656/2327개·1404/6418프레임. 카일 수면·기상·청소와 정면·좌향 달리기, 에단 수면·기상과 착석/일어서기, 브람 수면과 착석/일어서기를 자동·독립 시각 검수했습니다. #4의 칸막이 좌·후·우 원화를 기존 정면과 비교했고 #5 빗방울 튐과 등불 기둥·고대기사 마력체도 게시합니다. 카일 우향 달리기 1–3번은 확인했으며 반대 발 하중과 상체 교차가 약한 4–6번을 재작업하고 있습니다. 카일 후향 2/5의 팔 스윙을 재작업하고 있습니다. 가구 및 날씨 실제 연동은 미검증입니다. 신규 bram-sit 4프레임, bram-stand 4프레임, bram-sleep 4프레임, kyle-sleep 4프레임, kyle-wake 4프레임, kyle-clean 4프레임, ethan-sit 4프레임, ethan-stand 4프레임, ethan-sleep 4프레임, ethan-wake 4프레임, kyle-run-down 6프레임, kyle-run-left 6프레임, exp-guild-partition-left 1프레임, exp-guild-partition-up 1프레임, exp-guild-partition-right 1프레임, exp-village-lantern-post 1프레임, exp-weather-rain-splash 4프레임, exp-ancient-knight-mana-wisp 4프레임."
+    },
     {
       "at": "2026-12-01T00:33:57.907178+00:00",
       "title": "리리스 좌향 착석·일어서기 이슈 #13 재검수",

@@ -3953,16 +3953,40 @@
         96
       ],
       "species": "human",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "direction": "left",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "bram_sit_01.png",
+          "bram_sit_02.png",
+          "bram_sit_03.png",
+          "bram_sit_04.png"
+        ],
+        "metadata": "bram_sit_animation.json",
+        "sheet": "bram_sit_sheet.png",
+        "gif": "bram_sit_loop.gif",
+        "preview": "bram_sit_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796088011533517675,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "4e61b34edb81e6d773a4d47fe53c575eb8c60fb05ae4dd253ccc7a6d29a63f47",
+        "visualNotes": "두꺼운 상완·전완과 넓은 어깨선을 유지하며 골반이 뒤로 가고 두 무릎이 낮아집니다. 마지막에 허벅지가 의자 좌면에 안착합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T01:20:11.533277+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        180,
+        130,
+        140,
+        340
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "bram-seated",
@@ -4003,16 +4027,40 @@
         96
       ],
       "species": "human",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "direction": "left",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "bram_stand_01.png",
+          "bram_stand_02.png",
+          "bram_stand_03.png",
+          "bram_stand_04.png"
+        ],
+        "metadata": "bram_stand_animation.json",
+        "sheet": "bram_stand_sheet.png",
+        "gif": "bram_stand_loop.gif",
+        "preview": "bram_stand_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796088011706205920,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "908c9f746b07a4038f20d0855526f2c4336b75c91124a11f1fab6df721e35251",
+        "visualNotes": "넓은 가슴이 발 쪽으로 먼저 이동한 뒤 골반과 무릎이 펴집니다. 착석 마지막과 같은 y92 접지로 시작하고 짙은 수염·노란 스카프·근육질 체형을 유지합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T01:20:11.705976+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        160,
+        170,
+        160,
+        270
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "bram-eat",
@@ -4126,16 +4174,40 @@
         96
       ],
       "species": "human",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "direction": "left",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "bram_sleep_01.png",
+          "bram_sleep_02.png",
+          "bram_sleep_03.png",
+          "bram_sleep_04.png"
+        ],
+        "metadata": "bram_sleep_animation.json",
+        "sheet": "bram_sleep_sheet.png",
+        "gif": "bram_sleep_loop.gif",
+        "preview": "bram_sleep_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796088011349101403,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "0aff3685b5a1ac2c5010eda8eb54aff2f32677ee766b918d9d8a24539abb3d64",
+        "visualNotes": "넓은 등과 두꺼운 위팔·아래팔이 드러나도록 옆으로 누워, 팔과 턱을 같은 매트리스에 받치고 어깨·흉곽으로 숨을 쉽니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T01:20:11.348839+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        560,
+        430,
+        520,
+        440
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "bram-wake",
@@ -6672,16 +6744,40 @@
         96
       ],
       "species": "human",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "direction": "left",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "kyle_sleep_01.png",
+          "kyle_sleep_02.png",
+          "kyle_sleep_03.png",
+          "kyle_sleep_04.png"
+        ],
+        "metadata": "kyle_sleep_animation.json",
+        "sheet": "kyle_sleep_sheet.png",
+        "gif": "kyle_sleep_loop.gif",
+        "preview": "kyle_sleep_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796088009830632696,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "8c22fb13391adde8cf02dea03af340fec8c6f907d6ccd74fa2964876631c3557",
+        "visualNotes": "연한 황동 안경과 남색 더블릿을 유지했습니다. 턱과 팔 지지가 침대 y76에서 안정되고 호흡이 깊어질 때 가슴과 위쪽 어깨가 소폭 올라왔다 내려옵니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T01:20:09.830312+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        560,
+        430,
+        520,
+        440
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "kyle-wake",
@@ -6697,16 +6793,40 @@
         96
       ],
       "species": "human",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "direction": "left",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "kyle_wake_01.png",
+          "kyle_wake_02.png",
+          "kyle_wake_03.png",
+          "kyle_wake_04.png"
+        ],
+        "metadata": "kyle_wake_animation.json",
+        "sheet": "kyle_wake_sheet.png",
+        "gif": "kyle_wake_loop.gif",
+        "preview": "kyle_wake_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796088009984680900,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "f32ef66be49c6b282a8ebee4ff6bad6b89846340d93b62f24a5fc8a392236bc4",
+        "visualNotes": "잠든 옆모습과 같은 y76에서 시작하고 팔꿈치로 상체를 세웁니다. 발이 y92에 내려온 뒤 뒤쪽 손에 얹었던 무게를 흉곽과 두 발로 받아 안정된 착석으로 연결됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T01:20:09.984258+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        240,
+        180,
+        190,
+        380
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "kyle-carry",
@@ -6866,16 +6986,40 @@
         96
       ],
       "species": "human",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "direction": "down",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "kyle_clean_01.png",
+          "kyle_clean_02.png",
+          "kyle_clean_03.png",
+          "kyle_clean_04.png"
+        ],
+        "metadata": "kyle_clean_animation.json",
+        "sheet": "kyle_clean_sheet.png",
+        "gif": "kyle_clean_loop.gif",
+        "preview": "kyle_clean_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796088010155971925,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "3095b02c3475c4f4a1097d03e42137474df84e1c1a097132347a9f3c7211fe3a",
+        "visualNotes": "두 손이 왼쪽에서 오른쪽 아래로 이동하며 어깨·골반이 반응하고 양 부츠는 y92 지면을 딛습니다. 안경과 깃을 유지했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T01:20:10.155705+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        200,
+        210,
+        250,
+        170
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "player-static-down",
@@ -61518,16 +61662,39 @@
       "direction": "left",
       "action": "sit",
       "species": "human",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "ethan_sit_01.png",
+          "ethan_sit_02.png",
+          "ethan_sit_03.png",
+          "ethan_sit_04.png"
+        ],
+        "metadata": "ethan_sit_animation.json",
+        "sheet": "ethan_sit_sheet.png",
+        "gif": "ethan_sit_loop.gif",
+        "preview": "ethan_sit_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796088011005948648,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "9b1a647ee32410a2a16f8337ffb0eb93839aea2c3ee4b14578a843666941809f",
+        "visualNotes": "골반을 뒤로 보내며 무릎과 발목을 접습니다. 정지 복장과 정상 체형을 유지하고 착석 마지막에서 허벅지 아래가 의자 좌면과 이어집니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T01:20:11.005523+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        180,
+        130,
+        140,
+        340
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "ethan-seated",
@@ -61570,16 +61737,39 @@
       "direction": "left",
       "action": "stand",
       "species": "human",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "ethan_stand_01.png",
+          "ethan_stand_02.png",
+          "ethan_stand_03.png",
+          "ethan_stand_04.png"
+        ],
+        "metadata": "ethan_stand_animation.json",
+        "sheet": "ethan_stand_sheet.png",
+        "gif": "ethan_stand_loop.gif",
+        "preview": "ethan_stand_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796088011157522386,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "c8528770405dc4b541b61560332b904f995c2c34fafdf3a8617959dd3167ca86",
+        "visualNotes": "좌면에서 발로 하중을 옮겨 상체가 먼저 앞으로 가고 뒤이어 무릎이 펴집니다. 착석 마지막과 발 지지가 겹치고 의상과 평범한 체형을 유지합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T01:20:11.157298+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        160,
+        170,
+        160,
+        270
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "ethan-eat",
@@ -61697,16 +61887,39 @@
       "direction": "left",
       "action": "sleep",
       "species": "human",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "ethan_sleep_01.png",
+          "ethan_sleep_02.png",
+          "ethan_sleep_03.png",
+          "ethan_sleep_04.png"
+        ],
+        "metadata": "ethan_sleep_animation.json",
+        "sheet": "ethan_sleep_sheet.png",
+        "gif": "ethan_sleep_loop.gif",
+        "preview": "ethan_sleep_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796088010703291249,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "ce05e223bdbe0e5a064098f15caa3d7ab5fe6943499e9527562c3494b3dd5338",
+        "visualNotes": "팔과 턱 및 부츠 지지가 y76에서 유지되고 어깨와 갈색 망토가 들숨·날숨을 따라 움직입니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T01:20:10.703050+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        560,
+        430,
+        520,
+        440
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "ethan-wake",
@@ -61723,16 +61936,39 @@
       "direction": "left",
       "action": "wake",
       "species": "human",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "ethan_wake_01.png",
+          "ethan_wake_02.png",
+          "ethan_wake_03.png",
+          "ethan_wake_04.png"
+        ],
+        "metadata": "ethan_wake_animation.json",
+        "sheet": "ethan_wake_sheet.png",
+        "gif": "ethan_wake_loop.gif",
+        "preview": "ethan_wake_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796088010855387357,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "36bda74335bf256d0268e5512019663693ddd86c855015cc03aaec0c63e47f19",
+        "visualNotes": "좌향 수면과 비슷한 평면에서 눈을 뜨고 팔꿈치와 손을 받칩니다. 두 발을 내리고 무릎을 굽혀 침대 쪽으로 안정되며 피곤한 눈과 망토를 유지합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T01:20:10.855111+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        240,
+        180,
+        190,
+        380
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "ethan-carry",
@@ -62594,16 +62830,43 @@
       "action": "run",
       "species": "human",
       "integration": "게임에서 달리기 속도·사용 여부 검증 필요",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "kyle_run_01.png",
+          "kyle_run_02.png",
+          "kyle_run_03.png",
+          "kyle_run_04.png",
+          "kyle_run_05.png",
+          "kyle_run_06.png"
+        ],
+        "metadata": "kyle_run_animation.json",
+        "sheet": "kyle_run_sheet.png",
+        "gif": "kyle_run_loop.gif",
+        "preview": "kyle_run_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796088010340743722,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "4c2d05590a549d2cc30016c6d1698a9d88f13f54469f06d7fd0e1bf1e8132d88",
+        "visualNotes": "첫 반주기와 두 번째 반주기의 접지 발·반대 팔이 교대합니다. 하중을 받아 골반이 내려오고 3/6장의 양 부츠가 동시에 지면을 뜹니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T01:20:10.340502+00:00"
+      },
+      "verifiedFrames": 6,
+      "timing": [
+        100,
+        90,
+        80,
+        100,
+        90,
+        80
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "kyle-run-left",
@@ -62621,16 +62884,43 @@
       "action": "run",
       "species": "human",
       "integration": "게임에서 달리기 속도·사용 여부 검증 필요",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "kyle_run_01.png",
+          "kyle_run_02.png",
+          "kyle_run_03.png",
+          "kyle_run_04.png",
+          "kyle_run_05.png",
+          "kyle_run_06.png"
+        ],
+        "metadata": "kyle_run_animation.json",
+        "sheet": "kyle_run_sheet.png",
+        "gif": "kyle_run_loop.gif",
+        "preview": "kyle_run_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796088010539842463,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "c12fe89665bb8c97f5fe8a4d0f329ad3377633170f2930a4a59c321a1efb7ee9",
+        "visualNotes": "1장과 4장에서 앞 주먹과 부츠의 명암·겹침이 바뀌어 지지발과 반대 팔이 교대합니다. 3/6장에서 두 발이 뜨며 안경과 옷이 유지됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T01:20:10.539593+00:00"
+      },
+      "verifiedFrames": 6,
+      "timing": [
+        100,
+        90,
+        80,
+        100,
+        90,
+        80
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "kyle-run-up",
@@ -65151,6 +65441,262 @@
       },
       "verifiedFrames": 1,
       "notes": "숲길을 바라보는 보급 창가의 512×512 대화 배경. 176×192 카드에서 여우 귀와 청록 계열 옷 대비를 검수합니다."
+    },
+    {
+      "frames": 1,
+      "kind": "sprite",
+      "interaction": true,
+      "id": "exp-guild-partition-left",
+      "category": "모험가 길드 시설",
+      "title": "확장 · 1단계 천 칸막이 좌향",
+      "size": [
+        48,
+        48
+      ],
+      "direction": "left",
+      "furnitureSet": "guild-stage-1-partition",
+      "designAssumption": "기존 1단계 칸막이의 크림 천 두 장과 나무 기둥 세 개 유지. 방향별 투영을 별도로 그렸다.",
+      "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "exp-guild-partition-left.png"
+        ],
+        "metadata": "asset.json"
+      },
+      "errors": [],
+      "updated": 1796088012997980346,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "6efd52f5d83a97cac8b1fbfb78ce071b73fcfb69d14274d223500bbe56de168f",
+        "visualNotes": "정면 원화와 같은 크림 천 두 장과 나무 기둥 세 곳입니다. 우향과 반대로 깊어지는 천 걸림, 발 끝, 뒤쪽 기둥을 원본 48px 및 18px에서 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T01:20:11.812720+00:00"
+      },
+      "verifiedFrames": 1,
+      "review": {
+        "pending": false,
+        "note": "사용자 확정 2026-11-30. 현재 인게임 가림막/가구가 길게 늘어나 보이고 의자 방향이 동일함. 원본 또는 렌더링 문제인지 확인 필요.\n\n- 건설 모드 정사각형 격자 표시, 평상시 숨김. 벽/문/바닥/울타리/농장/목장/가구/장식 동일 그리드 스냅. 배치 가능/불가 초록/빨강, 이동/철거/재배치.\n- 가구별 정수 타일 footprint와 그림 크기/앵커 분리, 원본 비율 유지(비균일 확대 금지). 1x1 의자, 2x2 원형 테이블 등은 예시이며 실제 규격 검수 후 결정.\n- 90도 4방향 회전, 방향별 원화/충돌/접근점/착석점/가림 순서 일치. 의자 착석/기립/식사/대화 방향 일치. 단순 이미지 회전으로 원근 왜곡 금지.\n- 이동/철거 시 예약 해제 및 경로 재계산, 저장/로드 및 협동 동기화 검수.\n- AI Studio 담당: 배치/렌더링/상호작용 구현 및 실제 스크린샷/영상 검수. 그래픽 담당: 필요한 방향별 원화와 footprint/anchor 메타데이터. 독립 검수: 4방향 실제 플레이 확인.\n- 공통 규격 오류는 대량 생산 전 수정, 개별 미관은 일괄 수정. 현재 미검증 상태. AI Studio 재개 시 이 이슈를 읽고 반영해야 함.",
+        "at": "2026-11-30T13:08:33Z",
+        "source": "github",
+        "url": "https://github.com/skycca12-cpu/Guild-Assets/issues/4"
+      }
+    },
+    {
+      "frames": 1,
+      "kind": "sprite",
+      "interaction": true,
+      "id": "exp-guild-partition-up",
+      "category": "모험가 길드 시설",
+      "title": "확장 · 1단계 천 칸막이 후향",
+      "size": [
+        48,
+        48
+      ],
+      "direction": "up",
+      "furnitureSet": "guild-stage-1-partition",
+      "designAssumption": "기존 1단계 칸막이의 크림 천 두 장과 나무 기둥 세 개 유지. 방향별 투영을 별도로 그렸다.",
+      "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "exp-guild-partition-up.png"
+        ],
+        "metadata": "asset.json"
+      },
+      "errors": [],
+      "updated": 1796088013746273811,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "0b96148ec10fc6ae33df23c459e210e9305168f552f450ea6bfc9f01d7d9ac4a",
+        "visualNotes": "정면과 높이·바닥 기준이 맞습니다. 뒤쪽 가로대와 천 이음새를 드러내는 실제 후면을 확인했습니다. 이슈 #4 방향별 원화. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T01:20:11.895066+00:00"
+      },
+      "verifiedFrames": 1,
+      "review": {
+        "pending": false,
+        "note": "사용자 확정 2026-11-30. 현재 인게임 가림막/가구가 길게 늘어나 보이고 의자 방향이 동일함. 원본 또는 렌더링 문제인지 확인 필요.\n\n- 건설 모드 정사각형 격자 표시, 평상시 숨김. 벽/문/바닥/울타리/농장/목장/가구/장식 동일 그리드 스냅. 배치 가능/불가 초록/빨강, 이동/철거/재배치.\n- 가구별 정수 타일 footprint와 그림 크기/앵커 분리, 원본 비율 유지(비균일 확대 금지). 1x1 의자, 2x2 원형 테이블 등은 예시이며 실제 규격 검수 후 결정.\n- 90도 4방향 회전, 방향별 원화/충돌/접근점/착석점/가림 순서 일치. 의자 착석/기립/식사/대화 방향 일치. 단순 이미지 회전으로 원근 왜곡 금지.\n- 이동/철거 시 예약 해제 및 경로 재계산, 저장/로드 및 협동 동기화 검수.\n- AI Studio 담당: 배치/렌더링/상호작용 구현 및 실제 스크린샷/영상 검수. 그래픽 담당: 필요한 방향별 원화와 footprint/anchor 메타데이터. 독립 검수: 4방향 실제 플레이 확인.\n- 공통 규격 오류는 대량 생산 전 수정, 개별 미관은 일괄 수정. 현재 미검증 상태. AI Studio 재개 시 이 이슈를 읽고 반영해야 함.",
+        "at": "2026-11-30T13:08:33Z",
+        "source": "github",
+        "url": "https://github.com/skycca12-cpu/Guild-Assets/issues/4"
+      }
+    },
+    {
+      "frames": 1,
+      "kind": "sprite",
+      "interaction": true,
+      "id": "exp-guild-partition-right",
+      "category": "모험가 길드 시설",
+      "title": "확장 · 1단계 천 칸막이 우향",
+      "size": [
+        48,
+        48
+      ],
+      "direction": "right",
+      "furnitureSet": "guild-stage-1-partition",
+      "designAssumption": "기존 1단계 칸막이의 크림 천 두 장과 나무 기둥 세 개 유지. 방향별 투영을 별도로 그렸다.",
+      "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "exp-guild-partition-right.png"
+        ],
+        "metadata": "asset.json"
+      },
+      "errors": [],
+      "updated": 1796088014626095283,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "044ddad5fdec7f1d1cde99e3ad8a37455922c8466d1216230fe2caf0b5f1ff97",
+        "visualNotes": "좌향과 다른 겹침 및 뒤로 물러나는 기둥 두께를 확인했습니다. 디자인과 앵커가 같은 정면 원화에 연결됩니다. 이슈 #4 방향별 원화. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T01:20:11.976681+00:00"
+      },
+      "verifiedFrames": 1,
+      "review": {
+        "pending": false,
+        "note": "사용자 확정 2026-11-30. 현재 인게임 가림막/가구가 길게 늘어나 보이고 의자 방향이 동일함. 원본 또는 렌더링 문제인지 확인 필요.\n\n- 건설 모드 정사각형 격자 표시, 평상시 숨김. 벽/문/바닥/울타리/농장/목장/가구/장식 동일 그리드 스냅. 배치 가능/불가 초록/빨강, 이동/철거/재배치.\n- 가구별 정수 타일 footprint와 그림 크기/앵커 분리, 원본 비율 유지(비균일 확대 금지). 1x1 의자, 2x2 원형 테이블 등은 예시이며 실제 규격 검수 후 결정.\n- 90도 4방향 회전, 방향별 원화/충돌/접근점/착석점/가림 순서 일치. 의자 착석/기립/식사/대화 방향 일치. 단순 이미지 회전으로 원근 왜곡 금지.\n- 이동/철거 시 예약 해제 및 경로 재계산, 저장/로드 및 협동 동기화 검수.\n- AI Studio 담당: 배치/렌더링/상호작용 구현 및 실제 스크린샷/영상 검수. 그래픽 담당: 필요한 방향별 원화와 footprint/anchor 메타데이터. 독립 검수: 4방향 실제 플레이 확인.\n- 공통 규격 오류는 대량 생산 전 수정, 개별 미관은 일괄 수정. 현재 미검증 상태. AI Studio 재개 시 이 이슈를 읽고 반영해야 함.",
+        "at": "2026-11-30T13:08:33Z",
+        "source": "github",
+        "url": "https://github.com/skycca12-cpu/Guild-Assets/issues/4"
+      }
+    },
+    {
+      "frames": 1,
+      "kind": "sprite",
+      "interaction": false,
+      "id": "exp-village-lantern-post",
+      "title": "확장 · 마을 길목 등불 기둥",
+      "category": "마을 및 환경",
+      "size": [
+        48,
+        48
+      ],
+      "designAssumption": "실외 길목을 비추는 독립 황동 등불. 아래 돌 받침을 지면에 놓습니다. 바닥 타일, 충돌 영역과 야간 발광 반경은 추후 게임에서 확인합니다.",
+      "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "exp-village-lantern-post.png"
+        ],
+        "metadata": "asset.json"
+      },
+      "errors": [],
+      "updated": 1796088012061559675,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "signature": "d36f5ad144e12c71f6b012f4aed0ff4360643d37c505cbc48c527a6aeef76861",
+        "visualNotes": "호박색 발광부, 금속 기둥과 질감이 다른 돌 받침, 투명 배경을 48px 및 실제 축소에서 확인했습니다. 외부 길목 단독 배치 시안입니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T01:20:12.061327+00:00"
+      },
+      "verifiedFrames": 1
+    },
+    {
+      "frames": 4,
+      "kind": "animation",
+      "interaction": false,
+      "id": "exp-weather-rain-splash",
+      "title": "확장 · 지면 빗방울 튐",
+      "category": "소품 및 이펙트",
+      "size": [
+        24,
+        24
+      ],
+      "action": "rain-splash",
+      "separateParticles": true,
+      "designAssumption": "비가 단단한 젖은 지면에 닿는 지점에서 한 차례 재생하는 보조 이펙트. 강수 빈도, 바닥 재질과 날씨 시스템 연결은 게임 연동 전입니다.",
+      "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "exp-weather-rain-splash-01.png",
+          "exp-weather-rain-splash-02.png",
+          "exp-weather-rain-splash-03.png",
+          "exp-weather-rain-splash-04.png"
+        ],
+        "metadata": "asset.json",
+        "sheet": "exp-weather-rain-splash-sheet.png",
+        "gif": "exp-weather-rain-splash-loop.gif"
+      },
+      "errors": [],
+      "updated": 1796088015400542648,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "0b5e22e781be14985d3a861a3efaeb93360f3045d73aaea63a467cc39643d9f8",
+        "visualNotes": "고정 충돌 위치로 낙하한 뒤 물기둥으로 갈라지고 어두워지는 수평 파문이 사라집니다. 실제 4프레임 GIF를 확대·18px에서 두 번 디코딩해 순서와 90/70/100/130ms를 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T01:20:12.177980+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        90,
+        70,
+        100,
+        130
+      ],
+      "review": {
+        "pending": false,
+        "note": "2026-11-30 사용자 플레이 피드백. 기존 4차 개발 작업을 중단하거나 덮어쓰지 말 것. 재개 후 현재 구현과 적용된 에셋, 기존 작업 목록을 먼저 대조하고 이미 해결된 항목은 증거 확인 후 중복 작업하지 않는다. 미적용 에셋 때문에 생긴 문제는 통합 후 재검수. #4 타일 건설 규격과 연계.\n1. 건축: 주인공이 배치 지정 위치에 인접해 직접 설치하는 짧은 동작/효과음/먼지 연출. 원거리 즉시 생성 방지, 연속 배치 편의, 접근 불가/취소/재료 차감/협동 충돌 검수. 구체 시간 및 조작은 미확정.\n2. 나무: 사용자 관찰상 움직임 부자연스러움. 줄기 고정, 잎/가지 중심 미세 흔들림, 바람 세기 연동. 비/눈/폭풍 환경 연출은 기존 날씨 시스템을 먼저 확인하고 확장. 스타듀밸리 등 유사 게임의 자연스러운 연출 참고하되 복제 금지.\n3. 축사: 스크린샷상 가축 대비 건물이 작아 보임. 원본 에셋/렌더링/임시 리소스 여부 확인. 캐릭터 규격을 건물에 강제하지 않고 가축 수용량, 타일 footprint, 실제 그림 비율, 입구/이동/상호작용 기준으로 결정. 구체 칸수 미확정.\n4. 검수: 기존 작업 완료 및 실제 에셋 통합 후 스크린샷/영상으로 비교. 공통 규격 오류가 확인되면 확산 방지 우선, 개별 미관은 일괄 수정. 현 상태는 사용자 관찰이며 원인 미검증. 기존 정상 기능 삭제 금지. 변경 전 충돌 여부 기록, 수정 후 회귀 검수.",
+        "at": "2026-11-30T13:16:18Z",
+        "source": "github",
+        "url": "https://github.com/skycca12-cpu/Guild-Assets/issues/5"
+      }
+    },
+    {
+      "frames": 4,
+      "kind": "animation",
+      "interaction": false,
+      "id": "exp-ancient-knight-mana-wisp",
+      "title": "확장 · 고대기사 갑옷 밖 마력체",
+      "category": "소품 및 이펙트",
+      "size": [
+        24,
+        24
+      ],
+      "action": "mana-hover",
+      "separateParticles": true,
+      "designAssumption": "갑옷을 벗은 고대기사의 작은 마력체 대기를 표현합니다. 실제 몬스터 ID, 갑옷 탈착 트리거, 장면 연결은 미확정입니다.",
+      "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "exp-ancient-knight-mana-wisp-01.png",
+          "exp-ancient-knight-mana-wisp-02.png",
+          "exp-ancient-knight-mana-wisp-03.png",
+          "exp-ancient-knight-mana-wisp-04.png"
+        ],
+        "metadata": "asset.json",
+        "sheet": "exp-ancient-knight-mana-wisp-sheet.png",
+        "gif": "exp-ancient-knight-mana-wisp-loop.gif"
+      },
+      "errors": [],
+      "updated": 1796088012304598475,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "4e0fd89ba0ee1c467f8d22f04201e26ab9e8597a3a466a01ec1fd3b050582077",
+        "visualNotes": "작은 투구형 눈과 청록색 핵은 높이만 소폭 이동하며 하단 꼬리가 늦게 굽습니다. 확대와 18px의 실제 4프레임 GIF 200/170/180/220ms를 두 주기 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T01:20:12.304373+00:00"
+      },
+      "verifiedFrames": 4,
+      "timing": [
+        200,
+        170,
+        180,
+        220
+      ]
     }
   ],
   "categories": {
@@ -65167,14 +65713,14 @@
       "revision": 0
     },
     "공통 생활 애니메이션": {
-      "done": 157,
+      "done": 169,
       "total": 216,
-      "framesDone": 752,
+      "framesDone": 804,
       "framesTotal": 1044,
       "unscoped": 0,
-      "generated": 157,
-      "filePassed": 157,
-      "visualPassed": 157,
+      "generated": 169,
+      "filePassed": 169,
+      "visualPassed": 169,
       "failed": 0,
       "revision": 0
     },
@@ -65227,14 +65773,14 @@
       "revision": 0
     },
     "모험가 길드 시설": {
-      "done": 98,
-      "total": 98,
-      "framesDone": 98,
-      "framesTotal": 98,
+      "done": 101,
+      "total": 101,
+      "framesDone": 101,
+      "framesTotal": 101,
       "unscoped": 0,
-      "generated": 98,
-      "filePassed": 98,
-      "visualPassed": 98,
+      "generated": 101,
+      "filePassed": 101,
+      "visualPassed": 101,
       "failed": 0,
       "revision": 0
     },
@@ -65323,26 +65869,26 @@
       "revision": 0
     },
     "소품 및 이펙트": {
-      "done": 17,
-      "total": 17,
-      "framesDone": 25,
-      "framesTotal": 25,
+      "done": 19,
+      "total": 19,
+      "framesDone": 33,
+      "framesTotal": 33,
       "unscoped": 0,
-      "generated": 17,
-      "filePassed": 17,
-      "visualPassed": 17,
+      "generated": 19,
+      "filePassed": 19,
+      "visualPassed": 19,
       "failed": 0,
       "revision": 0
     },
     "마을 및 환경": {
-      "done": 3,
-      "total": 3,
-      "framesDone": 6,
-      "framesTotal": 6,
+      "done": 4,
+      "total": 4,
+      "framesDone": 7,
+      "framesTotal": 7,
       "unscoped": 0,
-      "generated": 3,
-      "filePassed": 3,
-      "visualPassed": 3,
+      "generated": 4,
+      "filePassed": 4,
+      "visualPassed": 4,
       "failed": 0,
       "revision": 0
     },
@@ -65360,14 +65906,14 @@
     }
   },
   "totals": {
-    "done": 638,
-    "total": 2321,
-    "framesDone": 1340,
-    "framesTotal": 6406,
+    "done": 656,
+    "total": 2327,
+    "framesDone": 1404,
+    "framesTotal": 6418,
     "unscoped": 0,
-    "generated": 638,
-    "filePassed": 638,
-    "visualPassed": 638,
+    "generated": 656,
+    "filePassed": 656,
+    "visualPassed": 656,
     "failed": 0,
     "revision": 0
   },
@@ -65378,12 +65924,9 @@
       "bram-portrait-06",
       "bram-portrait-07",
       "bram-portrait-09",
-      "bram-sit",
       "bram-seated",
-      "bram-stand",
       "bram-eat",
       "bram-drink",
-      "bram-sleep",
       "bram-wake",
       "bram-deliver",
       "belpina-portrait-06",
@@ -65403,9 +65946,6 @@
       "kyle-portrait-07",
       "kyle-portrait-08",
       "kyle-portrait-09",
-      "kyle-sleep",
-      "kyle-wake",
-      "kyle-clean",
       "player-portrait-02",
       "player-portrait-04",
       "player-portrait-06",
@@ -67031,13 +67571,9 @@
       "monster-17-portrait-bewildered",
       "monster-17-portrait-confident",
       "monster-17-portrait-moved",
-      "ethan-sit",
       "ethan-seated",
-      "ethan-stand",
       "ethan-eat",
       "ethan-drink",
-      "ethan-sleep",
-      "ethan-wake",
       "belpina-run-down",
       "belpina-run-left",
       "belpina-run-up",
@@ -67046,8 +67582,6 @@
       "bram-run-left",
       "bram-run-up",
       "bram-run-right",
-      "kyle-run-down",
-      "kyle-run-left",
       "kyle-run-up",
       "kyle-run-right",
       "player-run-down",
@@ -67060,14 +67594,19 @@
       "ethan-run-right"
     ],
     "next": [
-      "kyle-sleep",
-      "kyle-wake",
-      "kyle-clean",
-      "kyle-run-down",
-      "kyle-run-left",
-      "kyle-run-up"
+      "kyle-run-up",
+      "kyle-run-right",
+      "ethan-run-down",
+      "ethan-run-up",
+      "ethan-run-left",
+      "ethan-run-right"
     ],
     "history": [
+      {
+        "at": "2026-12-01T01:20:49.205763+00:00",
+        "title": "카일·에단·브람 생활 동작, 정면·좌향 달리기와 확장 원화",
+        "detail": "이번 실행 신규 18개·64프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 656/2327개·1404/6418프레임. 카일 수면·기상·청소와 정면·좌향 달리기, 에단 수면·기상과 착석/일어서기, 브람 수면과 착석/일어서기를 자동·독립 시각 검수했습니다. #4의 칸막이 좌·후·우 원화를 기존 정면과 비교했고 #5 빗방울 튐과 등불 기둥·고대기사 마력체도 게시합니다. 카일 우향 달리기 1–3번은 확인했으며 반대 발 하중과 상체 교차가 약한 4–6번을 재작업하고 있습니다. 카일 후향 2/5의 팔 스윙을 재작업하고 있습니다. 가구 및 날씨 실제 연동은 미검증입니다. 신규 bram-sit 4프레임, bram-stand 4프레임, bram-sleep 4프레임, kyle-sleep 4프레임, kyle-wake 4프레임, kyle-clean 4프레임, ethan-sit 4프레임, ethan-stand 4프레임, ethan-sleep 4프레임, ethan-wake 4프레임, kyle-run-down 6프레임, kyle-run-left 6프레임, exp-guild-partition-left 1프레임, exp-guild-partition-up 1프레임, exp-guild-partition-right 1프레임, exp-village-lantern-post 1프레임, exp-weather-rain-splash 4프레임, exp-ancient-knight-mana-wisp 4프레임."
+      },
       {
         "at": "2026-12-01T00:33:57.907178+00:00",
         "title": "리리스 좌향 착석·일어서기 이슈 #13 재검수",
@@ -67705,6 +68244,18 @@
             "missing": [],
             "pending": []
           },
+          "sit": {
+            "missing": [],
+            "pending": []
+          },
+          "stand": {
+            "missing": [],
+            "pending": []
+          },
+          "sleep": {
+            "missing": [],
+            "pending": []
+          },
           "run": {
             "missing": [
               "down",
@@ -67719,7 +68270,7 @@
             "pending": []
           }
         },
-        "actionsPending": 12
+        "actionsPending": 9
       },
       "belpina": {
         "directions": {
@@ -67785,10 +68336,20 @@
             "missing": [],
             "pending": []
           },
+          "sleep": {
+            "missing": [],
+            "pending": []
+          },
+          "wake": {
+            "missing": [],
+            "pending": []
+          },
+          "clean": {
+            "missing": [],
+            "pending": []
+          },
           "run": {
             "missing": [
-              "down",
-              "left",
               "up",
               "right"
             ],
@@ -67799,7 +68360,7 @@
             "pending": []
           }
         },
-        "actionsPending": 7
+        "actionsPending": 2
       },
       "player": {
         "directions": {
@@ -68959,9 +69520,7 @@
             "pending": []
           },
           "sit": {
-            "missing": [
-              "left"
-            ],
+            "missing": [],
             "pending": []
           },
           "seated": {
@@ -68971,9 +69530,7 @@
             "pending": []
           },
           "stand": {
-            "missing": [
-              "left"
-            ],
+            "missing": [],
             "pending": []
           },
           "eat": {
@@ -68993,15 +69550,11 @@
             "pending": []
           },
           "sleep": {
-            "missing": [
-              "left"
-            ],
+            "missing": [],
             "pending": []
           },
           "wake": {
-            "missing": [
-              "left"
-            ],
+            "missing": [],
             "pending": []
           },
           "carry": {
@@ -69034,15 +69587,105 @@
             "pending": []
           }
         },
-        "actionsPending": 11
+        "actionsPending": 7
       }
     },
     "expansionScope": {
       "status": "partial",
       "totalAssets": null,
-      "registeredAssets": 33
+      "registeredAssets": 39
     },
     "statusHistory": [
+      {
+        "at": "2026-12-01T01:21:45.205738+00:00",
+        "title": "브람 앉기 · 대기 → 완료",
+        "detail": "두꺼운 상완·전완과 넓은 어깨선을 유지하며 골반이 뒤로 가고 두 무릎이 낮아집니다. 마지막에 허벅지가 의자 좌면에 안착합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T01:21:45.205738+00:00",
+        "title": "브람 일어서기 · 대기 → 완료",
+        "detail": "넓은 가슴이 발 쪽으로 먼저 이동한 뒤 골반과 무릎이 펴집니다. 착석 마지막과 같은 y92 접지로 시작하고 짙은 수염·노란 스카프·근육질 체형을 유지합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T01:21:45.205738+00:00",
+        "title": "브람 수면 · 대기 → 완료",
+        "detail": "넓은 등과 두꺼운 위팔·아래팔이 드러나도록 옆으로 누워, 팔과 턱을 같은 매트리스에 받치고 어깨·흉곽으로 숨을 쉽니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T01:21:45.205738+00:00",
+        "title": "카일 수면 · 대기 → 완료",
+        "detail": "연한 황동 안경과 남색 더블릿을 유지했습니다. 턱과 팔 지지가 침대 y76에서 안정되고 호흡이 깊어질 때 가슴과 위쪽 어깨가 소폭 올라왔다 내려옵니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T01:21:45.205738+00:00",
+        "title": "카일 기상 · 대기 → 완료",
+        "detail": "잠든 옆모습과 같은 y76에서 시작하고 팔꿈치로 상체를 세웁니다. 발이 y92에 내려온 뒤 뒤쪽 손에 얹었던 무게를 흉곽과 두 발로 받아 안정된 착석으로 연결됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T01:21:45.205738+00:00",
+        "title": "카일 청소 및 정리 · 대기 → 완료",
+        "detail": "두 손이 왼쪽에서 오른쪽 아래로 이동하며 어깨·골반이 반응하고 양 부츠는 y92 지면을 딛습니다. 안경과 깃을 유지했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T01:21:45.205738+00:00",
+        "title": "에단 앉기 · 대기 → 완료",
+        "detail": "골반을 뒤로 보내며 무릎과 발목을 접습니다. 정지 복장과 정상 체형을 유지하고 착석 마지막에서 허벅지 아래가 의자 좌면과 이어집니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T01:21:45.205738+00:00",
+        "title": "에단 일어서기 · 대기 → 완료",
+        "detail": "좌면에서 발로 하중을 옮겨 상체가 먼저 앞으로 가고 뒤이어 무릎이 펴집니다. 착석 마지막과 발 지지가 겹치고 의상과 평범한 체형을 유지합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T01:21:45.205738+00:00",
+        "title": "에단 수면 · 대기 → 완료",
+        "detail": "팔과 턱 및 부츠 지지가 y76에서 유지되고 어깨와 갈색 망토가 들숨·날숨을 따라 움직입니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T01:21:45.205738+00:00",
+        "title": "에단 기상 · 대기 → 완료",
+        "detail": "좌향 수면과 비슷한 평면에서 눈을 뜨고 팔꿈치와 손을 받칩니다. 두 발을 내리고 무릎을 굽혀 침대 쪽으로 안정되며 피곤한 눈과 망토를 유지합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T01:21:45.205738+00:00",
+        "title": "카일 정면 달리기 · 대기 → 완료",
+        "detail": "첫 반주기와 두 번째 반주기의 접지 발·반대 팔이 교대합니다. 하중을 받아 골반이 내려오고 3/6장의 양 부츠가 동시에 지면을 뜹니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T01:21:45.205738+00:00",
+        "title": "카일 좌측 달리기 · 대기 → 완료",
+        "detail": "1장과 4장에서 앞 주먹과 부츠의 명암·겹침이 바뀌어 지지발과 반대 팔이 교대합니다. 3/6장에서 두 발이 뜨며 안경과 옷이 유지됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T01:21:45.205738+00:00",
+        "title": "확장 · 1단계 천 칸막이 좌향 · 대기 → 완료",
+        "detail": "사용자 확정 2026-11-30. 현재 인게임 가림막/가구가 길게 늘어나 보이고 의자 방향이 동일함. 원본 또는 렌더링 문제인지 확인 필요.\n\n- 건설 모드 정사각형 격자 표시, 평상시 숨김. 벽/문/바닥/울타리/농장/목장/가구/장식 동일 그리드 스냅. 배치 가능/불가 초록/빨강, 이동/철거/재배치.\n- 가구별 정수 타일 footprint와 그림 크기/앵커 분리, 원본 비율 유지(비균일 확대 금지). 1x1 의자, 2x2 원형 테이블 등은 예시이며 실제 규격 검수 후 결정.\n- 90도 4방향 회전, 방향별 원화/충돌/접근점/착석점/가림 순서 일치. 의자 착석/기립/식사/대화 방향 일치. 단순 이미지 회전으로 원근 왜곡 금지.\n- 이동/철거 시 예약 해제 및 경로 재계산, 저장/로드 및 협동 동기화 검수.\n- AI Studio 담당: 배치/렌더링/상호작용 구현 및 실제 스크린샷/영상 검수. 그래픽 담당: 필요한 방향별 원화와 footprint/anchor 메타데이터. 독립 검수: 4방향 실제 플레이 확인.\n- 공통 규격 오류는 대량 생산 전 수정, 개별 미관은 일괄 수정. 현재 미검증 상태. AI Studio 재개 시 이 이슈를 읽고 반영해야 함."
+      },
+      {
+        "at": "2026-12-01T01:21:45.205738+00:00",
+        "title": "확장 · 1단계 천 칸막이 후향 · 대기 → 완료",
+        "detail": "사용자 확정 2026-11-30. 현재 인게임 가림막/가구가 길게 늘어나 보이고 의자 방향이 동일함. 원본 또는 렌더링 문제인지 확인 필요.\n\n- 건설 모드 정사각형 격자 표시, 평상시 숨김. 벽/문/바닥/울타리/농장/목장/가구/장식 동일 그리드 스냅. 배치 가능/불가 초록/빨강, 이동/철거/재배치.\n- 가구별 정수 타일 footprint와 그림 크기/앵커 분리, 원본 비율 유지(비균일 확대 금지). 1x1 의자, 2x2 원형 테이블 등은 예시이며 실제 규격 검수 후 결정.\n- 90도 4방향 회전, 방향별 원화/충돌/접근점/착석점/가림 순서 일치. 의자 착석/기립/식사/대화 방향 일치. 단순 이미지 회전으로 원근 왜곡 금지.\n- 이동/철거 시 예약 해제 및 경로 재계산, 저장/로드 및 협동 동기화 검수.\n- AI Studio 담당: 배치/렌더링/상호작용 구현 및 실제 스크린샷/영상 검수. 그래픽 담당: 필요한 방향별 원화와 footprint/anchor 메타데이터. 독립 검수: 4방향 실제 플레이 확인.\n- 공통 규격 오류는 대량 생산 전 수정, 개별 미관은 일괄 수정. 현재 미검증 상태. AI Studio 재개 시 이 이슈를 읽고 반영해야 함."
+      },
+      {
+        "at": "2026-12-01T01:21:45.205738+00:00",
+        "title": "확장 · 1단계 천 칸막이 우향 · 대기 → 완료",
+        "detail": "사용자 확정 2026-11-30. 현재 인게임 가림막/가구가 길게 늘어나 보이고 의자 방향이 동일함. 원본 또는 렌더링 문제인지 확인 필요.\n\n- 건설 모드 정사각형 격자 표시, 평상시 숨김. 벽/문/바닥/울타리/농장/목장/가구/장식 동일 그리드 스냅. 배치 가능/불가 초록/빨강, 이동/철거/재배치.\n- 가구별 정수 타일 footprint와 그림 크기/앵커 분리, 원본 비율 유지(비균일 확대 금지). 1x1 의자, 2x2 원형 테이블 등은 예시이며 실제 규격 검수 후 결정.\n- 90도 4방향 회전, 방향별 원화/충돌/접근점/착석점/가림 순서 일치. 의자 착석/기립/식사/대화 방향 일치. 단순 이미지 회전으로 원근 왜곡 금지.\n- 이동/철거 시 예약 해제 및 경로 재계산, 저장/로드 및 협동 동기화 검수.\n- AI Studio 담당: 배치/렌더링/상호작용 구현 및 실제 스크린샷/영상 검수. 그래픽 담당: 필요한 방향별 원화와 footprint/anchor 메타데이터. 독립 검수: 4방향 실제 플레이 확인.\n- 공통 규격 오류는 대량 생산 전 수정, 개별 미관은 일괄 수정. 현재 미검증 상태. AI Studio 재개 시 이 이슈를 읽고 반영해야 함."
+      },
+      {
+        "at": "2026-12-01T01:21:45.205738+00:00",
+        "title": "확장 · 마을 길목 등불 기둥 · 대기 → 완료",
+        "detail": "호박색 발광부, 금속 기둥과 질감이 다른 돌 받침, 투명 배경을 48px 및 실제 축소에서 확인했습니다. 외부 길목 단독 배치 시안입니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T01:21:45.205738+00:00",
+        "title": "확장 · 지면 빗방울 튐 · 대기 → 완료",
+        "detail": "2026-11-30 사용자 플레이 피드백. 기존 4차 개발 작업을 중단하거나 덮어쓰지 말 것. 재개 후 현재 구현과 적용된 에셋, 기존 작업 목록을 먼저 대조하고 이미 해결된 항목은 증거 확인 후 중복 작업하지 않는다. 미적용 에셋 때문에 생긴 문제는 통합 후 재검수. #4 타일 건설 규격과 연계.\n1. 건축: 주인공이 배치 지정 위치에 인접해 직접 설치하는 짧은 동작/효과음/먼지 연출. 원거리 즉시 생성 방지, 연속 배치 편의, 접근 불가/취소/재료 차감/협동 충돌 검수. 구체 시간 및 조작은 미확정.\n2. 나무: 사용자 관찰상 움직임 부자연스러움. 줄기 고정, 잎/가지 중심 미세 흔들림, 바람 세기 연동. 비/눈/폭풍 환경 연출은 기존 날씨 시스템을 먼저 확인하고 확장. 스타듀밸리 등 유사 게임의 자연스러운 연출 참고하되 복제 금지.\n3. 축사: 스크린샷상 가축 대비 건물이 작아 보임. 원본 에셋/렌더링/임시 리소스 여부 확인. 캐릭터 규격을 건물에 강제하지 않고 가축 수용량, 타일 footprint, 실제 그림 비율, 입구/이동/상호작용 기준으로 결정. 구체 칸수 미확정.\n4. 검수: 기존 작업 완료 및 실제 에셋 통합 후 스크린샷/영상으로 비교. 공통 규격 오류가 확인되면 확산 방지 우선, 개별 미관은 일괄 수정. 현 상태는 사용자 관찰이며 원인 미검증. 기존 정상 기능 삭제 금지. 변경 전 충돌 여부 기록, 수정 후 회귀 검수."
+      },
+      {
+        "at": "2026-12-01T01:21:45.205738+00:00",
+        "title": "확장 · 고대기사 갑옷 밖 마력체 · 대기 → 완료",
+        "detail": "작은 투구형 눈과 청록색 핵은 높이만 소폭 이동하며 하단 꼬리가 늦게 굽습니다. 확대와 18px의 실제 4프레임 GIF 200/170/180/220ms를 두 주기 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
       {
         "at": "2026-12-01T00:34:53.857436+00:00",
         "title": "리리스 앉기 · 수정 필요 → 완료",
@@ -69102,105 +69745,15 @@
         "at": "2026-12-01T00:33:10.914400+00:00",
         "title": "리리스 우측 정지 · 수정 필요 → 완료",
         "detail": "사용자 최신 관찰 및 결정: 소피아와 나머지 캐릭터들은 서로 비슷하나 엘레나와 새 리리스만 그림체가 다름. 기존 엘레나를 전체 기준으로 삼던 규칙을 이 범위에서 변경한다. 소피아 및 다수 기존 캐릭터의 실제 PNG/초상화/SD를 나란히 비교하여 공통 스타일을 기준으로 엘레나와 리리스만 수정. 엘레나 기존 외모/의상, 리리스 #8 승인 은발/뿔/꼬리/날개 없음 유지. 얼굴형/눈/비율/외곽선/명암/팔레트/도트 밀도/실제 18px 표시 및 렌더러 차이 검수. 초상화와 SD 각각 기준 비교, 기본 원화 먼저 검증 후 해당 감정/애니메이션에 반영. 단순 스케일 변경으로 해결하지 말고 실제 원인 확인, 렌더러 문제라면 렌더러 수정. 다른 캐릭터 전체 재제작 금지. 영향받는 두 캐릭터의 신규 파생 에셋은 기준 확립 후 제작, 다른 작업 계속. #6/#7/#8 유지. 사용자 관찰 기반이며 현재 대화에서 실제 이미지 비교는 미수행. 독립 검수에서 실제 파일 나란히 비교 및 수정 전후 증거 제출."
-      },
-      {
-        "at": "2026-12-01T00:33:10.914400+00:00",
-        "title": "리리스 앉기 · 완료 → 수정 필요",
-        "detail": "사용자 확정: #2의 날개 관련 지침을 대체한다. 리리스는 날개 없는 성인 악마 여성. 은발 장발, 연보라 피부, 보라 눈, 검은 뿔에 보라 포인트, 뾰족한 악마 꼬리, 검정/흰색/보라 고딕 중세 의상. 도도하고 당당하며 짓궂은 성격. 벨피나와 차별화. 신규 그림체 유지, 허리까지 상반신 및 감정별 몸짓(#6,#7). 정면/측면/후면 도트 및 관련 애니메이션에서 날개 제거, 기존 공통 규격 유지. 예시 이미지가 대화에서 생성되었으나 이 이슈에는 첨부되지 않았으므로 문서 기준으로 진행. 예시의 역할 문구는 확정 기획 아님. 다음 제작 묶음에서 우선 반영하고 실제 PNG/GIF 검수 및 커밋. 다른 캐릭터 재제작 금지."
-      },
-      {
-        "at": "2026-12-01T00:33:10.914400+00:00",
-        "title": "리리스 일어서기 · 완료 → 수정 필요",
-        "detail": "사용자 확정: #2의 날개 관련 지침을 대체한다. 리리스는 날개 없는 성인 악마 여성. 은발 장발, 연보라 피부, 보라 눈, 검은 뿔에 보라 포인트, 뾰족한 악마 꼬리, 검정/흰색/보라 고딕 중세 의상. 도도하고 당당하며 짓궂은 성격. 벨피나와 차별화. 신규 그림체 유지, 허리까지 상반신 및 감정별 몸짓(#6,#7). 정면/측면/후면 도트 및 관련 애니메이션에서 날개 제거, 기존 공통 규격 유지. 예시 이미지가 대화에서 생성되었으나 이 이슈에는 첨부되지 않았으므로 문서 기준으로 진행. 예시의 역할 문구는 확정 기획 아님. 다음 제작 묶음에서 우선 반영하고 실제 PNG/GIF 검수 및 커밋. 다른 캐릭터 재제작 금지."
-      },
-      {
-        "at": "2026-12-01T00:25:17.064055+00:00",
-        "title": "카일 앉기 · 대기 → 완료",
-        "detail": "양 발 위에서 무릎을 접고 상체를 조금 앞으로 두면서 골반을 뒤로 보냅니다. 마지막 허벅지와 좌향 의자의 높이를 맞추고 안경과 남색 복장을 18px에서 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T00:25:17.064055+00:00",
-        "title": "카일 착석 유지 · 대기 → 완료",
-        "detail": "착석한 골반과 부츠 위치를 유지하며 흉곽이 작게 호흡하고 눈을 잠깐 감습니다. 앉기 끝과 기립 시작 사이의 부츠 좌표 및 안경 실루엣이 이어집니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T00:25:17.064055+00:00",
-        "title": "카일 일어서기 · 대기 → 완료",
-        "detail": "앉은 골반을 들어 올리기 전에 고개와 어깨가 발 위로 이동합니다. 무릎과 허리가 펴지는 동안 부츠가 지지합니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T00:25:17.064055+00:00",
-        "title": "카일 식사 · 대기 → 완료",
-        "detail": "손이 무릎에서 입으로 올라오고 작은 목 굽힘이 이어진 뒤 빈 손을 거둡니다. 2·3번에만 빵을 붙인 합성에서 손 위치를 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T00:25:17.064055+00:00",
-        "title": "카일 음주 · 대기 → 완료",
-        "detail": "잔을 올리는 손과 고개를 뒤로 조금 기울이는 동작을 연결했습니다. 같은 부츠·좌면 위치에서 식사의 목 움직임과 구분되고 반복 재생도 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T00:22:13.404576+00:00",
-        "title": "마르타 좌측 달리기 · 대기 → 완료",
-        "detail": "먼쪽과 가까운 다리의 명암을 각 자세에 맞춰 다시 그렸습니다. 1번의 밝은 앞다리와 4번의 어두운 앞다리가 교대하며 3·6번 부츠가 동시에 들립니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T00:22:13.404576+00:00",
-        "title": "마르타 우측 달리기 · 대기 → 완료",
-        "detail": "앞쪽 부츠가 밝은 첫 접지와 먼쪽이 어두운 다음 접지를 번갈아 보여줍니다. 확대와 18px에서 부츠 지면, 꼬리 연결과 비행 단계를 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T00:19:59.949272+00:00",
-        "title": "소피아 좌측 달리기 · 대기 → 완료",
-        "detail": "왼쪽을 보며 두 지지발을 번갈아 디딥니다. 네 번째 접지의 먼쪽 부츠와 가까운 팔을 다시 그렸고 3·6번에 양 발이 들립니다. 확대·18px 및 두 반복을 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T00:19:59.949272+00:00",
-        "title": "소피아 후면 달리기 · 대기 → 완료",
-        "detail": "등을 보이는 상태에서 1·2번에 화면 왼쪽 발, 4·5번에 화면 오른쪽 발이 지면을 받칩니다. 허리끈과 옷자락이 무게 이동을 따릅니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T00:19:59.949272+00:00",
-        "title": "소피아 우측 달리기 · 대기 → 완료",
-        "detail": "가까운 색과 먼쪽 그림자가 두 접지에서 서로 바뀌어 어느 다리가 향하는지 구분됩니다. 3·6번의 부츠가 지면에서 들린 뒤 달리기 속도로 이어집니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T00:19:59.949272+00:00",
-        "title": "마르타 정면 달리기 · 대기 → 완료",
-        "detail": "정면의 첫 접지는 화면 왼쪽, 두 번째는 화면 오른쪽 부츠입니다. 여우 꼬리와 양 귀가 몸통을 따라 움직이고 두 비행 단계가 18px에서도 구분됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T00:19:59.949272+00:00",
-        "title": "마르타 후면 달리기 · 대기 → 완료",
-        "detail": "후면의 좌우 지지 교대를 18px에서 확인했습니다. 꼬리가 한 곳에서 자연스럽게 감기고 옷자락을 보존했으며 3·6번 두 발이 지면에서 떨어집니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T00:18:28.987457+00:00",
-        "title": "마르타 앉기 · 대기 → 완료",
-        "detail": "부츠를 디딘 채 골반이 뒤로 내려가고 무릎과 발목이 굽습니다. 끝 자세의 허벅지와 꼬리는 좌향 의자의 자리와 맞았고 18px에서 허리가 멈추는 지점이 구분됩니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T00:18:28.987457+00:00",
-        "title": "마르타 착석 유지 · 대기 → 완료",
-        "detail": "앉은 골반과 부츠 위치를 유지하며 호흡에 맞춰 어깨와 귀를 작게 움직이고 한 번 눈을 감습니다. 꼬리의 연결과 기립 직전 높이를 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T00:18:28.987457+00:00",
-        "title": "마르타 일어서기 · 대기 → 완료",
-        "detail": "처음에 상체가 발 위로 이동하고 무릎과 골반이 차례로 펴집니다. 부츠는 지면 y92에 붙고 꼬리는 허리의 균형을 따라갑니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T00:18:28.987457+00:00",
-        "title": "마르타 식사 · 대기 → 완료",
-        "detail": "한 손이 음식을 향해 올라가고 손가락이 입으로 향하면 목이 살짝 숙습니다. 합성에서 작은 빵은 2·3번에만 들려 있고 이후 팔이 낮아집니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
       }
     ],
     "schedulerRun": {
-      "at": "2026-12-01T00:34:19.168965+00:00",
+      "at": "2026-12-01T01:21:12.025548+00:00",
       "status": "produced",
-      "detail": "신규 검수 통과 31개·136프레임. kyle-sit 4, kyle-seated 4, kyle-stand 4, kyle-eat 6, kyle-drink 6, marta-run-left 6, marta-run-right 6, sophia-sleep 4, sophia-wake 4, sophia-reception-02 4, sophia-reception-04 4, sophia-reception-05 4, sophia-reception-06 4, sophia-reception-07 4, exp-guild-chair-down 1, sophia-run-down 6, marta-dialogue-background 1, marta-portrait-tired 1, marta-portrait-bewildered 1, sophia-run-left 6, sophia-run-up 6, sophia-run-right 6, marta-run-down 6, marta-run-up 6, marta-sit 4, marta-seated 4, marta-stand 4, marta-eat 6, marta-drink 6, marta-sleep 4, marta-wake 4. 기존 완료 에셋 2개에서 PNG 2프레임 교체(lilith-sit 1번과 lilith-stand 4번, 이슈 #13), 신규 집계 제외. 기존 승인 10개의 파일과 검수 서명 일치 확인. 최종 미게시 후보 0개. 소피아 기상의 마지막 발 위치와 보상 전달의 발 높이, 마르타 표정 크롭과 달리기 접지를 수정했습니다. 확대·18px, 실제 저장 GIF와 분리 소품 합성을 확인했습니다. 다음은 카일 수면·기상·청소 및 달리기입니다.",
-      "verifiedAssets": 638,
-      "verifiedFrames": 1340
+      "detail": "이번 실행 신규 18개·64프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 656/2327개·1404/6418프레임. 카일 수면·기상·청소와 정면·좌향 달리기, 에단 수면·기상과 착석/일어서기, 브람 수면과 착석/일어서기를 자동·독립 시각 검수했습니다. #4의 칸막이 좌·후·우 원화를 기존 정면과 비교했고 #5 빗방울 튐과 등불 기둥·고대기사 마력체도 게시합니다. 카일 우향 달리기 1–3번은 확인했으며 반대 발 하중과 상체 교차가 약한 4–6번을 재작업하고 있습니다. 카일 후향 2/5의 팔 스윙을 재작업하고 있습니다. 가구 및 날씨 실제 연동은 미검증입니다. 신규 bram-sit 4프레임, bram-stand 4프레임, bram-sleep 4프레임, kyle-sleep 4프레임, kyle-wake 4프레임, kyle-clean 4프레임, ethan-sit 4프레임, ethan-stand 4프레임, ethan-sleep 4프레임, ethan-wake 4프레임, kyle-run-down 6프레임, kyle-run-left 6프레임, exp-guild-partition-left 1프레임, exp-guild-partition-up 1프레임, exp-guild-partition-right 1프레임, exp-village-lantern-post 1프레임, exp-weather-rain-splash 4프레임, exp-ancient-knight-mana-wisp 4프레임.",
+      "verifiedAssets": 656,
+      "verifiedFrames": 1404
     }
   },
-  "generatedAt": "2026-12-01T00:34:53.857436+00:00"
+  "generatedAt": "2026-12-01T01:21:45.205738+00:00"
 }

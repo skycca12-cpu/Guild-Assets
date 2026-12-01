@@ -1375,7 +1375,8 @@
       96,
       96
     ],
-    "species": "human"
+    "species": "human",
+    "direction": "left"
   },
   {
     "id": "bram-seated",
@@ -1405,7 +1406,8 @@
       96,
       96
     ],
-    "species": "human"
+    "species": "human",
+    "direction": "left"
   },
   {
     "id": "bram-eat",
@@ -1465,7 +1467,8 @@
       96,
       96
     ],
-    "species": "human"
+    "species": "human",
+    "direction": "left"
   },
   {
     "id": "bram-wake",
@@ -2484,7 +2487,8 @@
       96,
       96
     ],
-    "species": "human"
+    "species": "human",
+    "direction": "left"
   },
   {
     "id": "kyle-wake",
@@ -2499,7 +2503,8 @@
       96,
       96
     ],
-    "species": "human"
+    "species": "human",
+    "direction": "left"
   },
   {
     "id": "kyle-carry",
@@ -2559,7 +2564,8 @@
       96,
       96
     ],
-    "species": "human"
+    "species": "human",
+    "direction": "down"
   },
   {
     "id": "player-static-down",
@@ -32304,5 +32310,99 @@
     ],
     "interaction": false,
     "character": "marta"
+  },
+  {
+    "frames": 1,
+    "kind": "sprite",
+    "interaction": true,
+    "id": "exp-guild-partition-left",
+    "category": "모험가 길드 시설",
+    "title": "확장 · 1단계 천 칸막이 좌향",
+    "size": [
+      48,
+      48
+    ],
+    "direction": "left",
+    "furnitureSet": "guild-stage-1-partition",
+    "designAssumption": "기존 1단계 칸막이의 크림 천 두 장과 나무 기둥 세 개 유지. 방향별 투영을 별도로 그렸다.",
+    "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증"
+  },
+  {
+    "frames": 1,
+    "kind": "sprite",
+    "interaction": true,
+    "id": "exp-guild-partition-up",
+    "category": "모험가 길드 시설",
+    "title": "확장 · 1단계 천 칸막이 후향",
+    "size": [
+      48,
+      48
+    ],
+    "direction": "up",
+    "furnitureSet": "guild-stage-1-partition",
+    "designAssumption": "기존 1단계 칸막이의 크림 천 두 장과 나무 기둥 세 개 유지. 방향별 투영을 별도로 그렸다.",
+    "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증"
+  },
+  {
+    "frames": 1,
+    "kind": "sprite",
+    "interaction": true,
+    "id": "exp-guild-partition-right",
+    "category": "모험가 길드 시설",
+    "title": "확장 · 1단계 천 칸막이 우향",
+    "size": [
+      48,
+      48
+    ],
+    "direction": "right",
+    "furnitureSet": "guild-stage-1-partition",
+    "designAssumption": "기존 1단계 칸막이의 크림 천 두 장과 나무 기둥 세 개 유지. 방향별 투영을 별도로 그렸다.",
+    "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증"
+  },
+  {
+    "frames": 1,
+    "kind": "sprite",
+    "interaction": false,
+    "id": "exp-village-lantern-post",
+    "title": "확장 · 마을 길목 등불 기둥",
+    "category": "마을 및 환경",
+    "size": [
+      48,
+      48
+    ],
+    "designAssumption": "실외 길목을 비추는 독립 황동 등불. 아래 돌 받침을 지면에 놓습니다. 바닥 타일, 충돌 영역과 야간 발광 반경은 추후 게임에서 확인합니다.",
+    "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증"
+  },
+  {
+    "frames": 4,
+    "kind": "animation",
+    "interaction": false,
+    "id": "exp-weather-rain-splash",
+    "title": "확장 · 지면 빗방울 튐",
+    "category": "소품 및 이펙트",
+    "size": [
+      24,
+      24
+    ],
+    "action": "rain-splash",
+    "separateParticles": true,
+    "designAssumption": "비가 단단한 젖은 지면에 닿는 지점에서 한 차례 재생하는 보조 이펙트. 강수 빈도, 바닥 재질과 날씨 시스템 연결은 게임 연동 전입니다.",
+    "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증"
+  },
+  {
+    "frames": 4,
+    "kind": "animation",
+    "interaction": false,
+    "id": "exp-ancient-knight-mana-wisp",
+    "title": "확장 · 고대기사 갑옷 밖 마력체",
+    "category": "소품 및 이펙트",
+    "size": [
+      24,
+      24
+    ],
+    "action": "mana-hover",
+    "separateParticles": true,
+    "designAssumption": "갑옷을 벗은 고대기사의 작은 마력체 대기를 표현합니다. 실제 몬스터 ID, 갑옷 탈착 트리거, 장면 연결은 미확정입니다.",
+    "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증"
   }
 ]
