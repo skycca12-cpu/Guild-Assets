@@ -60290,7 +60290,7 @@
       "direction": "left",
       "action": "sit",
       "species": "demon",
-      "status": "revision",
+      "status": "complete",
       "files": {
         "pngs": [
           "lilith_sit_01.png",
@@ -60304,7 +60304,7 @@
         "preview": "lilith_sit_preview.png"
       },
       "errors": [],
-      "updated": 1796085100377801588,
+      "updated": 1796085203113439646,
       "quality": {
         "filesGenerated": true,
         "fileCheck": "passed",
@@ -60324,11 +60324,11 @@
       ],
       "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다.",
       "review": {
-        "pending": true,
-        "note": "사용자 확정: #2의 날개 관련 지침을 대체한다. 리리스는 날개 없는 성인 악마 여성. 은발 장발, 연보라 피부, 보라 눈, 검은 뿔에 보라 포인트, 뾰족한 악마 꼬리, 검정/흰색/보라 고딕 중세 의상. 도도하고 당당하며 짓궂은 성격. 벨피나와 차별화. 신규 그림체 유지, 허리까지 상반신 및 감정별 몸짓(#6,#7). 정면/측면/후면 도트 및 관련 애니메이션에서 날개 제거, 기존 공통 규격 유지. 예시 이미지가 대화에서 생성되었으나 이 이슈에는 첨부되지 않았으므로 문서 기준으로 진행. 예시의 역할 문구는 확정 기획 아님. 다음 제작 묶음에서 우선 반영하고 실제 PNG/GIF 검수 및 커밋. 다른 캐릭터 재제작 금지.",
-        "at": "2026-11-30T19:58:24Z",
+        "pending": false,
+        "note": "사용자 최신 관찰 및 결정: 소피아와 나머지 캐릭터들은 서로 비슷하나 엘레나와 새 리리스만 그림체가 다름. 기존 엘레나를 전체 기준으로 삼던 규칙을 이 범위에서 변경한다. 소피아 및 다수 기존 캐릭터의 실제 PNG/초상화/SD를 나란히 비교하여 공통 스타일을 기준으로 엘레나와 리리스만 수정. 엘레나 기존 외모/의상, 리리스 #8 승인 은발/뿔/꼬리/날개 없음 유지. 얼굴형/눈/비율/외곽선/명암/팔레트/도트 밀도/실제 18px 표시 및 렌더러 차이 검수. 초상화와 SD 각각 기준 비교, 기본 원화 먼저 검증 후 해당 감정/애니메이션에 반영. 단순 스케일 변경으로 해결하지 말고 실제 원인 확인, 렌더러 문제라면 렌더러 수정. 다른 캐릭터 전체 재제작 금지. 영향받는 두 캐릭터의 신규 파생 에셋은 기준 확립 후 제작, 다른 작업 계속. #6/#7/#8 유지. 사용자 관찰 기반이며 현재 대화에서 실제 이미지 비교는 미수행. 독립 검수에서 실제 파일 나란히 비교 및 수정 전후 증거 제출.",
+        "at": "2026-12-01T00:13:16Z",
         "source": "github",
-        "url": "https://github.com/skycca12-cpu/Guild-Assets/issues/8"
+        "url": "https://github.com/skycca12-cpu/Guild-Assets/issues/13"
       }
     },
     {
@@ -60402,7 +60402,7 @@
       "direction": "left",
       "action": "stand",
       "species": "demon",
-      "status": "revision",
+      "status": "complete",
       "files": {
         "pngs": [
           "lilith_stand_01.png",
@@ -60416,7 +60416,7 @@
         "preview": "lilith_stand_preview.png"
       },
       "errors": [],
-      "updated": 1796085101134479818,
+      "updated": 1796085203699776661,
       "quality": {
         "filesGenerated": true,
         "fileCheck": "passed",
@@ -60436,11 +60436,11 @@
       ],
       "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다.",
       "review": {
-        "pending": true,
-        "note": "사용자 확정: #2의 날개 관련 지침을 대체한다. 리리스는 날개 없는 성인 악마 여성. 은발 장발, 연보라 피부, 보라 눈, 검은 뿔에 보라 포인트, 뾰족한 악마 꼬리, 검정/흰색/보라 고딕 중세 의상. 도도하고 당당하며 짓궂은 성격. 벨피나와 차별화. 신규 그림체 유지, 허리까지 상반신 및 감정별 몸짓(#6,#7). 정면/측면/후면 도트 및 관련 애니메이션에서 날개 제거, 기존 공통 규격 유지. 예시 이미지가 대화에서 생성되었으나 이 이슈에는 첨부되지 않았으므로 문서 기준으로 진행. 예시의 역할 문구는 확정 기획 아님. 다음 제작 묶음에서 우선 반영하고 실제 PNG/GIF 검수 및 커밋. 다른 캐릭터 재제작 금지.",
-        "at": "2026-11-30T19:58:24Z",
+        "pending": false,
+        "note": "사용자 최신 관찰 및 결정: 소피아와 나머지 캐릭터들은 서로 비슷하나 엘레나와 새 리리스만 그림체가 다름. 기존 엘레나를 전체 기준으로 삼던 규칙을 이 범위에서 변경한다. 소피아 및 다수 기존 캐릭터의 실제 PNG/초상화/SD를 나란히 비교하여 공통 스타일을 기준으로 엘레나와 리리스만 수정. 엘레나 기존 외모/의상, 리리스 #8 승인 은발/뿔/꼬리/날개 없음 유지. 얼굴형/눈/비율/외곽선/명암/팔레트/도트 밀도/실제 18px 표시 및 렌더러 차이 검수. 초상화와 SD 각각 기준 비교, 기본 원화 먼저 검증 후 해당 감정/애니메이션에 반영. 단순 스케일 변경으로 해결하지 말고 실제 원인 확인, 렌더러 문제라면 렌더러 수정. 다른 캐릭터 전체 재제작 금지. 영향받는 두 캐릭터의 신규 파생 에셋은 기준 확립 후 제작, 다른 작업 계속. #6/#7/#8 유지. 사용자 관찰 기반이며 현재 대화에서 실제 이미지 비교는 미수행. 독립 검수에서 실제 파일 나란히 비교 및 수정 전후 증거 제출.",
+        "at": "2026-12-01T00:13:16Z",
         "source": "github",
-        "url": "https://github.com/skycca12-cpu/Guild-Assets/issues/8"
+        "url": "https://github.com/skycca12-cpu/Guild-Assets/issues/13"
       }
     },
     {
@@ -65167,16 +65167,16 @@
       "revision": 0
     },
     "공통 생활 애니메이션": {
-      "done": 155,
+      "done": 157,
       "total": 216,
-      "framesDone": 744,
+      "framesDone": 752,
       "framesTotal": 1044,
       "unscoped": 0,
       "generated": 157,
       "filePassed": 157,
       "visualPassed": 157,
       "failed": 0,
-      "revision": 2
+      "revision": 0
     },
     "초상화": {
       "done": 114,
@@ -65360,23 +65360,20 @@
     }
   },
   "totals": {
-    "done": 636,
+    "done": 638,
     "total": 2321,
-    "framesDone": 1332,
+    "framesDone": 1340,
     "framesTotal": 6406,
     "unscoped": 0,
     "generated": 638,
     "filePassed": 638,
     "visualPassed": 638,
     "failed": 0,
-    "revision": 2
+    "revision": 0
   },
   "briefing": {
     "active": [],
-    "revisions": [
-      "lilith-sit",
-      "lilith-stand"
-    ],
+    "revisions": [],
     "remaining": [
       "bram-portrait-06",
       "bram-portrait-07",
@@ -67063,18 +67060,18 @@
       "ethan-run-right"
     ],
     "next": [
-      "lilith-sit",
-      "lilith-stand",
       "kyle-sleep",
       "kyle-wake",
       "kyle-clean",
-      "kyle-run-down"
+      "kyle-run-down",
+      "kyle-run-left",
+      "kyle-run-up"
     ],
     "history": [
       {
-        "at": "2026-12-01T00:32:13.766966+00:00",
-        "title": "리리스 좌향 착석·기상 이슈 #13 재검수",
-        "detail": "이번 실행 신규 31개·136프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 636/2321개·1332/6406프레임. 리리스 착석 1번과 일어서기 4번을 다시 그렸습니다. 좌향 정지, 착석 유지와 대기 연결을 96px와 18px에서 보고 실제 저장 GIF 두 주기를 확인했습니다. 이번 이슈의 다른 승인 에셋 10개는 기존 파일과 검수 서명이 일치해 새 이슈 버전에 연결했습니다. 최종 미게시 후보 0개. 접수 소품 및 가구 결합은 미리보기에서 확인했으며 실제 게임 연동은 미검증입니다. 신규 sophia-sleep 4프레임, sophia-wake 4프레임, kyle-sit 4프레임, kyle-seated 4프레임, kyle-stand 4프레임, kyle-eat 6프레임, kyle-drink 6프레임, sophia-reception-02 4프레임, sophia-reception-04 4프레임, sophia-reception-05 4프레임, sophia-reception-06 4프레임, sophia-reception-07 4프레임, marta-portrait-tired 1프레임, marta-portrait-bewildered 1프레임, marta-sit 4프레임, marta-seated 4프레임, marta-stand 4프레임, marta-eat 6프레임, marta-drink 6프레임, marta-sleep 4프레임, marta-wake 4프레임, sophia-run-down 6프레임, sophia-run-left 6프레임, sophia-run-up 6프레임, sophia-run-right 6프레임, marta-run-down 6프레임, marta-run-left 6프레임, marta-run-up 6프레임, marta-run-right 6프레임, exp-guild-chair-down 1프레임, marta-dialogue-background 1프레임."
+        "at": "2026-12-01T00:33:57.907178+00:00",
+        "title": "리리스 좌향 착석·일어서기 이슈 #13 재검수",
+        "detail": "이번 실행 신규 31개·136프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 2개·2프레임. 누적 638/2321개·1340/6406프레임. 리리스 착석 1번과 일어서기 4번을 다시 그렸습니다. 좌향 정지, 착석 유지와 대기 연결을 96px와 18px에서 보고 실제 저장 GIF 두 주기를 확인했습니다. 새 프레임도 날개 없는 은발 악마 외형을 유지해 이슈 #8의 기존 디자인 검수에 연결했습니다. 이슈 #13의 다른 승인 에셋 10개는 기존 파일과 검수 서명이 일치해 최신 이슈 버전에 연결했습니다. 미게시 후보 0개. 접수 소품·가구 결합은 미리보기에서 확인했으며 실제 게임 연동은 미검증입니다. 신규 sophia-sleep 4프레임, sophia-wake 4프레임, kyle-sit 4프레임, kyle-seated 4프레임, kyle-stand 4프레임, kyle-eat 6프레임, kyle-drink 6프레임, sophia-reception-02 4프레임, sophia-reception-04 4프레임, sophia-reception-05 4프레임, sophia-reception-06 4프레임, sophia-reception-07 4프레임, marta-portrait-tired 1프레임, marta-portrait-bewildered 1프레임, marta-sit 4프레임, marta-seated 4프레임, marta-stand 4프레임, marta-eat 6프레임, marta-drink 6프레임, marta-sleep 4프레임, marta-wake 4프레임, sophia-run-down 6프레임, sophia-run-left 6프레임, sophia-run-up 6프레임, sophia-run-right 6프레임, marta-run-down 6프레임, marta-run-left 6프레임, marta-run-up 6프레임, marta-run-right 6프레임, exp-guild-chair-down 1프레임, marta-dialogue-background 1프레임. 교체 lilith-sit 1프레임, lilith-stand 1프레임."
       },
       {
         "at": "2026-12-01T00:24:19.405224+00:00",
@@ -68882,9 +68879,7 @@
           },
           "sit": {
             "missing": [],
-            "pending": [
-              "left"
-            ]
+            "pending": []
           },
           "seated": {
             "missing": [],
@@ -68892,9 +68887,7 @@
           },
           "stand": {
             "missing": [],
-            "pending": [
-              "left"
-            ]
+            "pending": []
           },
           "eat": {
             "missing": [],
@@ -68949,7 +68942,7 @@
             "pending": []
           }
         },
-        "actionsPending": 2
+        "actionsPending": 0
       },
       "ethan": {
         "directions": {
@@ -69050,6 +69043,16 @@
       "registeredAssets": 33
     },
     "statusHistory": [
+      {
+        "at": "2026-12-01T00:34:53.857436+00:00",
+        "title": "리리스 앉기 · 수정 필요 → 완료",
+        "detail": "사용자 최신 관찰 및 결정: 소피아와 나머지 캐릭터들은 서로 비슷하나 엘레나와 새 리리스만 그림체가 다름. 기존 엘레나를 전체 기준으로 삼던 규칙을 이 범위에서 변경한다. 소피아 및 다수 기존 캐릭터의 실제 PNG/초상화/SD를 나란히 비교하여 공통 스타일을 기준으로 엘레나와 리리스만 수정. 엘레나 기존 외모/의상, 리리스 #8 승인 은발/뿔/꼬리/날개 없음 유지. 얼굴형/눈/비율/외곽선/명암/팔레트/도트 밀도/실제 18px 표시 및 렌더러 차이 검수. 초상화와 SD 각각 기준 비교, 기본 원화 먼저 검증 후 해당 감정/애니메이션에 반영. 단순 스케일 변경으로 해결하지 말고 실제 원인 확인, 렌더러 문제라면 렌더러 수정. 다른 캐릭터 전체 재제작 금지. 영향받는 두 캐릭터의 신규 파생 에셋은 기준 확립 후 제작, 다른 작업 계속. #6/#7/#8 유지. 사용자 관찰 기반이며 현재 대화에서 실제 이미지 비교는 미수행. 독립 검수에서 실제 파일 나란히 비교 및 수정 전후 증거 제출."
+      },
+      {
+        "at": "2026-12-01T00:34:53.857436+00:00",
+        "title": "리리스 일어서기 · 수정 필요 → 완료",
+        "detail": "사용자 최신 관찰 및 결정: 소피아와 나머지 캐릭터들은 서로 비슷하나 엘레나와 새 리리스만 그림체가 다름. 기존 엘레나를 전체 기준으로 삼던 규칙을 이 범위에서 변경한다. 소피아 및 다수 기존 캐릭터의 실제 PNG/초상화/SD를 나란히 비교하여 공통 스타일을 기준으로 엘레나와 리리스만 수정. 엘레나 기존 외모/의상, 리리스 #8 승인 은발/뿔/꼬리/날개 없음 유지. 얼굴형/눈/비율/외곽선/명암/팔레트/도트 밀도/실제 18px 표시 및 렌더러 차이 검수. 초상화와 SD 각각 기준 비교, 기본 원화 먼저 검증 후 해당 감정/애니메이션에 반영. 단순 스케일 변경으로 해결하지 말고 실제 원인 확인, 렌더러 문제라면 렌더러 수정. 다른 캐릭터 전체 재제작 금지. 영향받는 두 캐릭터의 신규 파생 에셋은 기준 확립 후 제작, 다른 작업 계속. #6/#7/#8 유지. 사용자 관찰 기반이며 현재 대화에서 실제 이미지 비교는 미수행. 독립 검수에서 실제 파일 나란히 비교 및 수정 전후 증거 제출."
+      },
       {
         "at": "2026-12-01T00:33:10.914400+00:00",
         "title": "엘레나 정면 정지 · 수정 필요 → 완료",
@@ -69189,25 +69192,15 @@
         "at": "2026-12-01T00:18:28.987457+00:00",
         "title": "마르타 식사 · 대기 → 완료",
         "detail": "한 손이 음식을 향해 올라가고 손가락이 입으로 향하면 목이 살짝 숙습니다. 합성에서 작은 빵은 2·3번에만 들려 있고 이후 팔이 낮아집니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T00:18:28.987457+00:00",
-        "title": "마르타 음주 · 대기 → 완료",
-        "detail": "잔을 든 손을 입까지 올리고 턱을 뒤로 기울여 한 모금 마신 다음 팔을 내립니다. 식사와 다른 목과 손 높이를 소품 없는 포즈 및 합성에서 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T00:18:28.987457+00:00",
-        "title": "마르타 수면 · 대기 → 완료",
-        "detail": "감은 눈, 접은 팔과 골반이 매트리스 y76에 놓인 상태로 귀와 몸통이 작게 호흡합니다. 여우 꼬리가 옆면에서 안정적입니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
       }
     ],
     "schedulerRun": {
-      "at": "2026-12-01T00:32:35.598689+00:00",
+      "at": "2026-12-01T00:34:19.168965+00:00",
       "status": "produced",
       "detail": "신규 검수 통과 31개·136프레임. kyle-sit 4, kyle-seated 4, kyle-stand 4, kyle-eat 6, kyle-drink 6, marta-run-left 6, marta-run-right 6, sophia-sleep 4, sophia-wake 4, sophia-reception-02 4, sophia-reception-04 4, sophia-reception-05 4, sophia-reception-06 4, sophia-reception-07 4, exp-guild-chair-down 1, sophia-run-down 6, marta-dialogue-background 1, marta-portrait-tired 1, marta-portrait-bewildered 1, sophia-run-left 6, sophia-run-up 6, sophia-run-right 6, marta-run-down 6, marta-run-up 6, marta-sit 4, marta-seated 4, marta-stand 4, marta-eat 6, marta-drink 6, marta-sleep 4, marta-wake 4. 기존 완료 에셋 2개에서 PNG 2프레임 교체(lilith-sit 1번과 lilith-stand 4번, 이슈 #13), 신규 집계 제외. 기존 승인 10개의 파일과 검수 서명 일치 확인. 최종 미게시 후보 0개. 소피아 기상의 마지막 발 위치와 보상 전달의 발 높이, 마르타 표정 크롭과 달리기 접지를 수정했습니다. 확대·18px, 실제 저장 GIF와 분리 소품 합성을 확인했습니다. 다음은 카일 수면·기상·청소 및 달리기입니다.",
-      "verifiedAssets": 636,
-      "verifiedFrames": 1332
+      "verifiedAssets": 638,
+      "verifiedFrames": 1340
     }
   },
-  "generatedAt": "2026-12-01T00:33:10.914400+00:00"
+  "generatedAt": "2026-12-01T00:34:53.857436+00:00"
 }
