@@ -4002,6 +4002,7 @@
         96
       ],
       "species": "human",
+      "direction": "left",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -4076,6 +4077,7 @@
         96
       ],
       "species": "human",
+      "direction": "left",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -4101,6 +4103,7 @@
         96
       ],
       "species": "human",
+      "direction": "left",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -4223,6 +4226,7 @@
         96
       ],
       "species": "human",
+      "direction": "left",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -4296,6 +4300,7 @@
         96
       ],
       "species": "human",
+      "direction": "left",
       "status": "waiting",
       "files": {},
       "errors": [],
@@ -62938,16 +62943,43 @@
       "action": "run",
       "species": "human",
       "integration": "게임에서 달리기 속도·사용 여부 검증 필요",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "kyle_run_01.png",
+          "kyle_run_02.png",
+          "kyle_run_03.png",
+          "kyle_run_04.png",
+          "kyle_run_05.png",
+          "kyle_run_06.png"
+        ],
+        "metadata": "kyle_run_animation.json",
+        "sheet": "kyle_run_sheet.png",
+        "gif": "kyle_run_loop.gif",
+        "preview": "kyle_run_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796088489948686252,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "f5f0466161885972557dc98a5b93bcd891fbfbf087d4f0643105e1e5a9d6bd05",
+        "visualNotes": "2장과 5장을 다시 그려 접지 뒤 중간 하중에서 팔이 제자리로 튀는 현상을 제거했습니다. 방금 디딘 발 반대편의 팔이 앞으로 흐르고 두 비행이 y92보다 높으며 안경은 뒷모습에서 가려집니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T01:28:09.948418+00:00"
+      },
+      "verifiedFrames": 6,
+      "timing": [
+        100,
+        90,
+        80,
+        100,
+        90,
+        80
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "kyle-run-right",
@@ -62965,16 +62997,43 @@
       "action": "run",
       "species": "human",
       "integration": "게임에서 달리기 속도·사용 여부 검증 필요",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "kyle_run_01.png",
+          "kyle_run_02.png",
+          "kyle_run_03.png",
+          "kyle_run_04.png",
+          "kyle_run_05.png",
+          "kyle_run_06.png"
+        ],
+        "metadata": "kyle_run_animation.json",
+        "sheet": "kyle_run_sheet.png",
+        "gif": "kyle_run_loop.gif",
+        "preview": "kyle_run_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796088490153091631,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "35f63b6d0d6f6b0cfe72cea36768f1b0851eb3d6b4924357bebc150b42f1b467",
+        "visualNotes": "4~6장을 다시 그렸습니다. 두 번째 접지에 앞선 발과 가까운 소매가 뒤로 교대하고 어두운 발이 하중을 받습니다. 두 반주기의 가까운 부츠와 밝은 주먹 차이를 18px에서 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T01:28:10.152815+00:00"
+      },
+      "verifiedFrames": 6,
+      "timing": [
+        100,
+        90,
+        80,
+        100,
+        90,
+        80
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "player-run-down",
@@ -63560,16 +63619,43 @@
       "action": "run",
       "species": "human",
       "integration": "게임에서 달리기 속도·사용 여부 검증 필요",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "ethan_run_01.png",
+          "ethan_run_02.png",
+          "ethan_run_03.png",
+          "ethan_run_04.png",
+          "ethan_run_05.png",
+          "ethan_run_06.png"
+        ],
+        "metadata": "ethan_run_animation.json",
+        "sheet": "ethan_run_sheet.png",
+        "gif": "ethan_run_loop.gif",
+        "preview": "ethan_run_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796088490371287438,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "14a9251db101ebfb8c25b92fe35b1e3ed6390fa10830396287ec1312b989bbd6",
+        "visualNotes": "정면에서 반주기마다 좌우 지지발을 교대하며 반대 팔이 앞에 옵니다. 3·6번 두 부츠가 공중에 뜨고 어깨 망토와 올리브 앞치마가 자세에 따라 읽힙니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T01:28:10.371039+00:00"
+      },
+      "verifiedFrames": 6,
+      "timing": [
+        100,
+        90,
+        80,
+        100,
+        90,
+        80
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "ethan-run-left",
@@ -63587,16 +63673,43 @@
       "action": "run",
       "species": "human",
       "integration": "게임에서 달리기 속도·사용 여부 검증 필요",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "ethan_run_01.png",
+          "ethan_run_02.png",
+          "ethan_run_03.png",
+          "ethan_run_04.png",
+          "ethan_run_05.png",
+          "ethan_run_06.png"
+        ],
+        "metadata": "ethan_run_animation.json",
+        "sheet": "ethan_run_sheet.png",
+        "gif": "ethan_run_loop.gif",
+        "preview": "ethan_run_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796088490796032257,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "734c651caab68e4394fed22e41d78f15188556a620a80154602b5c9c5052920a",
+        "visualNotes": "좌향에서 반주기마다 크림 소매와 갈색 부츠의 앞뒤 겹침이 바뀌며 3·6장에는 지면을 뗍니다. 승인 머리와 올리브 앞치마를 유지했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T01:28:10.795691+00:00"
+      },
+      "verifiedFrames": 6,
+      "timing": [
+        100,
+        90,
+        80,
+        100,
+        90,
+        80
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "ethan-run-up",
@@ -63614,16 +63727,43 @@
       "action": "run",
       "species": "human",
       "integration": "게임에서 달리기 속도·사용 여부 검증 필요",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "ethan_run_01.png",
+          "ethan_run_02.png",
+          "ethan_run_03.png",
+          "ethan_run_04.png",
+          "ethan_run_05.png",
+          "ethan_run_06.png"
+        ],
+        "metadata": "ethan_run_animation.json",
+        "sheet": "ethan_run_sheet.png",
+        "gif": "ethan_run_loop.gif",
+        "preview": "ethan_run_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796088490600805362,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "967d6762da0b162fe394a6ba185dac4ff45798c8bfe72c3fa2e710562fe7b937",
+        "visualNotes": "후향에서는 부츠 지지와 팔 스윙을 유지하며 반대발의 하중으로 이어집니다. 망토와 머리 외형을 유지했고 3·6장에 공중 높이가 읽힙니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T01:28:10.600567+00:00"
+      },
+      "verifiedFrames": 6,
+      "timing": [
+        100,
+        90,
+        80,
+        100,
+        90,
+        80
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "ethan-run-right",
@@ -63641,16 +63781,43 @@
       "action": "run",
       "species": "human",
       "integration": "게임에서 달리기 속도·사용 여부 검증 필요",
-      "status": "waiting",
-      "files": {},
-      "errors": [],
-      "updated": 0,
-      "quality": {
-        "filesGenerated": false,
-        "fileCheck": "waiting",
-        "visualCheck": "waiting"
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "ethan_run_01.png",
+          "ethan_run_02.png",
+          "ethan_run_03.png",
+          "ethan_run_04.png",
+          "ethan_run_05.png",
+          "ethan_run_06.png"
+        ],
+        "metadata": "ethan_run_animation.json",
+        "sheet": "ethan_run_sheet.png",
+        "gif": "ethan_run_loop.gif",
+        "preview": "ethan_run_preview.png"
       },
-      "verifiedFrames": 0
+      "errors": [],
+      "updated": 1796088490986864427,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "cb2d9126c20ad747f33e3ceb75e1576f5abdcd2332c5a2930fae827d9f9e4cf3",
+        "visualNotes": "우향에서 앞 지지 발과 반대편 손이 자연스럽게 바뀝니다. 압축에서 두 발 비행으로 넘어가고 망토 끝과 소매가 속도에 맞게 따라옵니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다.",
+        "visualCheckedAt": "2026-12-01T01:28:10.986593+00:00"
+      },
+      "verifiedFrames": 6,
+      "timing": [
+        100,
+        90,
+        80,
+        100,
+        90,
+        80
+      ],
+      "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
     },
     {
       "id": "crop-wheat-seedling",
@@ -65713,14 +65880,14 @@
       "revision": 0
     },
     "공통 생활 애니메이션": {
-      "done": 169,
+      "done": 175,
       "total": 216,
-      "framesDone": 804,
+      "framesDone": 840,
       "framesTotal": 1044,
       "unscoped": 0,
-      "generated": 169,
-      "filePassed": 169,
-      "visualPassed": 169,
+      "generated": 175,
+      "filePassed": 175,
+      "visualPassed": 175,
       "failed": 0,
       "revision": 0
     },
@@ -65906,14 +66073,14 @@
     }
   },
   "totals": {
-    "done": 656,
+    "done": 662,
     "total": 2327,
-    "framesDone": 1404,
+    "framesDone": 1440,
     "framesTotal": 6418,
     "unscoped": 0,
-    "generated": 656,
-    "filePassed": 656,
-    "visualPassed": 656,
+    "generated": 662,
+    "filePassed": 662,
+    "visualPassed": 662,
     "failed": 0,
     "revision": 0
   },
@@ -67582,26 +67749,25 @@
       "bram-run-left",
       "bram-run-up",
       "bram-run-right",
-      "kyle-run-up",
-      "kyle-run-right",
       "player-run-down",
       "player-run-left",
       "player-run-up",
-      "player-run-right",
-      "ethan-run-down",
-      "ethan-run-left",
-      "ethan-run-up",
-      "ethan-run-right"
+      "player-run-right"
     ],
     "next": [
-      "kyle-run-up",
-      "kyle-run-right",
-      "ethan-run-down",
-      "ethan-run-up",
-      "ethan-run-left",
-      "ethan-run-right"
+      "bram-wake",
+      "bram-seated",
+      "bram-deliver",
+      "bram-eat",
+      "bram-drink",
+      "ethan-seated"
     ],
     "history": [
+      {
+        "at": "2026-12-01T01:28:45.977051+00:00",
+        "title": "카일·에단 4방향 달리기",
+        "detail": "이번 실행 신규 24개·100프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 662/2327개·1440/6418프레임. 카일 후향 팔 스윙 2/5번과 우향 반대 발 4~6번 수정본이 통과했습니다. 에단 4방향은 각 6프레임으로 접지·하중·비행과 어깨 망토 일관성을 독립 검수했습니다. 브람 기상·착석 유지·전달·식사·음주와 에단 착석 유지·식사·음주는 검수 중입니다. 신규 bram-sit 4프레임, bram-stand 4프레임, bram-sleep 4프레임, kyle-sleep 4프레임, kyle-wake 4프레임, kyle-clean 4프레임, ethan-sit 4프레임, ethan-stand 4프레임, ethan-sleep 4프레임, ethan-wake 4프레임, kyle-run-down 6프레임, kyle-run-left 6프레임, kyle-run-up 6프레임, kyle-run-right 6프레임, ethan-run-down 6프레임, ethan-run-left 6프레임, ethan-run-up 6프레임, ethan-run-right 6프레임, exp-guild-partition-left 1프레임, exp-guild-partition-up 1프레임, exp-guild-partition-right 1프레임, exp-village-lantern-post 1프레임, exp-weather-rain-splash 4프레임, exp-ancient-knight-mana-wisp 4프레임."
+      },
       {
         "at": "2026-12-01T01:20:49.205763+00:00",
         "title": "카일·에단·브람 생활 동작, 정면·좌향 달리기와 확장 원화",
@@ -68248,12 +68414,42 @@
             "missing": [],
             "pending": []
           },
+          "seated": {
+            "missing": [
+              "left"
+            ],
+            "pending": []
+          },
           "stand": {
             "missing": [],
             "pending": []
           },
+          "eat": {
+            "missing": [
+              "left"
+            ],
+            "pending": []
+          },
+          "drink": {
+            "missing": [
+              "left"
+            ],
+            "pending": []
+          },
           "sleep": {
             "missing": [],
+            "pending": []
+          },
+          "wake": {
+            "missing": [
+              "left"
+            ],
+            "pending": []
+          },
+          "deliver": {
+            "missing": [
+              "left"
+            ],
             "pending": []
           },
           "run": {
@@ -68349,10 +68545,7 @@
             "pending": []
           },
           "run": {
-            "missing": [
-              "up",
-              "right"
-            ],
+            "missing": [],
             "pending": []
           },
           "adjust-glasses": {
@@ -68360,7 +68553,7 @@
             "pending": []
           }
         },
-        "actionsPending": 2
+        "actionsPending": 0
       },
       "player": {
         "directions": {
@@ -69574,12 +69767,7 @@
             "pending": []
           },
           "run": {
-            "missing": [
-              "down",
-              "left",
-              "up",
-              "right"
-            ],
+            "missing": [],
             "pending": []
           },
           "yawn": {
@@ -69587,7 +69775,7 @@
             "pending": []
           }
         },
-        "actionsPending": 7
+        "actionsPending": 3
       }
     },
     "expansionScope": {
@@ -69596,6 +69784,36 @@
       "registeredAssets": 39
     },
     "statusHistory": [
+      {
+        "at": "2026-12-01T01:29:44.486651+00:00",
+        "title": "카일 후면 달리기 · 대기 → 완료",
+        "detail": "2장과 5장을 다시 그려 접지 뒤 중간 하중에서 팔이 제자리로 튀는 현상을 제거했습니다. 방금 디딘 발 반대편의 팔이 앞으로 흐르고 두 비행이 y92보다 높으며 안경은 뒷모습에서 가려집니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T01:29:44.486651+00:00",
+        "title": "카일 우측 달리기 · 대기 → 완료",
+        "detail": "4~6장을 다시 그렸습니다. 두 번째 접지에 앞선 발과 가까운 소매가 뒤로 교대하고 어두운 발이 하중을 받습니다. 두 반주기의 가까운 부츠와 밝은 주먹 차이를 18px에서 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T01:29:44.486651+00:00",
+        "title": "에단 정면 달리기 · 대기 → 완료",
+        "detail": "정면에서 반주기마다 좌우 지지발을 교대하며 반대 팔이 앞에 옵니다. 3·6번 두 부츠가 공중에 뜨고 어깨 망토와 올리브 앞치마가 자세에 따라 읽힙니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T01:29:44.486651+00:00",
+        "title": "에단 좌측 달리기 · 대기 → 완료",
+        "detail": "좌향에서 반주기마다 크림 소매와 갈색 부츠의 앞뒤 겹침이 바뀌며 3·6장에는 지면을 뗍니다. 승인 머리와 올리브 앞치마를 유지했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T01:29:44.486651+00:00",
+        "title": "에단 후면 달리기 · 대기 → 완료",
+        "detail": "후향에서는 부츠 지지와 팔 스윙을 유지하며 반대발의 하중으로 이어집니다. 망토와 머리 외형을 유지했고 3·6장에 공중 높이가 읽힙니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
+      {
+        "at": "2026-12-01T01:29:44.486651+00:00",
+        "title": "에단 우측 달리기 · 대기 → 완료",
+        "detail": "우향에서 앞 지지 발과 반대편 손이 자연스럽게 바뀝니다. 압축에서 두 발 비행으로 넘어가고 망토 끝과 소매가 속도에 맞게 따라옵니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
+      },
       {
         "at": "2026-12-01T01:21:45.205738+00:00",
         "title": "브람 앉기 · 대기 → 완료",
@@ -69715,45 +69933,15 @@
         "at": "2026-12-01T00:33:10.914400+00:00",
         "title": "엘레나 우측 정지 · 수정 필요 → 완료",
         "detail": "사용자 최신 관찰 및 결정: 소피아와 나머지 캐릭터들은 서로 비슷하나 엘레나와 새 리리스만 그림체가 다름. 기존 엘레나를 전체 기준으로 삼던 규칙을 이 범위에서 변경한다. 소피아 및 다수 기존 캐릭터의 실제 PNG/초상화/SD를 나란히 비교하여 공통 스타일을 기준으로 엘레나와 리리스만 수정. 엘레나 기존 외모/의상, 리리스 #8 승인 은발/뿔/꼬리/날개 없음 유지. 얼굴형/눈/비율/외곽선/명암/팔레트/도트 밀도/실제 18px 표시 및 렌더러 차이 검수. 초상화와 SD 각각 기준 비교, 기본 원화 먼저 검증 후 해당 감정/애니메이션에 반영. 단순 스케일 변경으로 해결하지 말고 실제 원인 확인, 렌더러 문제라면 렌더러 수정. 다른 캐릭터 전체 재제작 금지. 영향받는 두 캐릭터의 신규 파생 에셋은 기준 확립 후 제작, 다른 작업 계속. #6/#7/#8 유지. 사용자 관찰 기반이며 현재 대화에서 실제 이미지 비교는 미수행. 독립 검수에서 실제 파일 나란히 비교 및 수정 전후 증거 제출."
-      },
-      {
-        "at": "2026-12-01T00:33:10.914400+00:00",
-        "title": "기본 · 수정 필요 → 완료",
-        "detail": "사용자 최신 관찰 및 결정: 소피아와 나머지 캐릭터들은 서로 비슷하나 엘레나와 새 리리스만 그림체가 다름. 기존 엘레나를 전체 기준으로 삼던 규칙을 이 범위에서 변경한다. 소피아 및 다수 기존 캐릭터의 실제 PNG/초상화/SD를 나란히 비교하여 공통 스타일을 기준으로 엘레나와 리리스만 수정. 엘레나 기존 외모/의상, 리리스 #8 승인 은발/뿔/꼬리/날개 없음 유지. 얼굴형/눈/비율/외곽선/명암/팔레트/도트 밀도/실제 18px 표시 및 렌더러 차이 검수. 초상화와 SD 각각 기준 비교, 기본 원화 먼저 검증 후 해당 감정/애니메이션에 반영. 단순 스케일 변경으로 해결하지 말고 실제 원인 확인, 렌더러 문제라면 렌더러 수정. 다른 캐릭터 전체 재제작 금지. 영향받는 두 캐릭터의 신규 파생 에셋은 기준 확립 후 제작, 다른 작업 계속. #6/#7/#8 유지. 사용자 관찰 기반이며 현재 대화에서 실제 이미지 비교는 미수행. 독립 검수에서 실제 파일 나란히 비교 및 수정 전후 증거 제출."
-      },
-      {
-        "at": "2026-12-01T00:33:10.914400+00:00",
-        "title": "리리스 · 기본 · 수정 필요 → 완료",
-        "detail": "사용자 최신 관찰 및 결정: 소피아와 나머지 캐릭터들은 서로 비슷하나 엘레나와 새 리리스만 그림체가 다름. 기존 엘레나를 전체 기준으로 삼던 규칙을 이 범위에서 변경한다. 소피아 및 다수 기존 캐릭터의 실제 PNG/초상화/SD를 나란히 비교하여 공통 스타일을 기준으로 엘레나와 리리스만 수정. 엘레나 기존 외모/의상, 리리스 #8 승인 은발/뿔/꼬리/날개 없음 유지. 얼굴형/눈/비율/외곽선/명암/팔레트/도트 밀도/실제 18px 표시 및 렌더러 차이 검수. 초상화와 SD 각각 기준 비교, 기본 원화 먼저 검증 후 해당 감정/애니메이션에 반영. 단순 스케일 변경으로 해결하지 말고 실제 원인 확인, 렌더러 문제라면 렌더러 수정. 다른 캐릭터 전체 재제작 금지. 영향받는 두 캐릭터의 신규 파생 에셋은 기준 확립 후 제작, 다른 작업 계속. #6/#7/#8 유지. 사용자 관찰 기반이며 현재 대화에서 실제 이미지 비교는 미수행. 독립 검수에서 실제 파일 나란히 비교 및 수정 전후 증거 제출."
-      },
-      {
-        "at": "2026-12-01T00:33:10.914400+00:00",
-        "title": "리리스 정면 정지 · 수정 필요 → 완료",
-        "detail": "사용자 최신 관찰 및 결정: 소피아와 나머지 캐릭터들은 서로 비슷하나 엘레나와 새 리리스만 그림체가 다름. 기존 엘레나를 전체 기준으로 삼던 규칙을 이 범위에서 변경한다. 소피아 및 다수 기존 캐릭터의 실제 PNG/초상화/SD를 나란히 비교하여 공통 스타일을 기준으로 엘레나와 리리스만 수정. 엘레나 기존 외모/의상, 리리스 #8 승인 은발/뿔/꼬리/날개 없음 유지. 얼굴형/눈/비율/외곽선/명암/팔레트/도트 밀도/실제 18px 표시 및 렌더러 차이 검수. 초상화와 SD 각각 기준 비교, 기본 원화 먼저 검증 후 해당 감정/애니메이션에 반영. 단순 스케일 변경으로 해결하지 말고 실제 원인 확인, 렌더러 문제라면 렌더러 수정. 다른 캐릭터 전체 재제작 금지. 영향받는 두 캐릭터의 신규 파생 에셋은 기준 확립 후 제작, 다른 작업 계속. #6/#7/#8 유지. 사용자 관찰 기반이며 현재 대화에서 실제 이미지 비교는 미수행. 독립 검수에서 실제 파일 나란히 비교 및 수정 전후 증거 제출."
-      },
-      {
-        "at": "2026-12-01T00:33:10.914400+00:00",
-        "title": "리리스 좌측 정지 · 수정 필요 → 완료",
-        "detail": "사용자 최신 관찰 및 결정: 소피아와 나머지 캐릭터들은 서로 비슷하나 엘레나와 새 리리스만 그림체가 다름. 기존 엘레나를 전체 기준으로 삼던 규칙을 이 범위에서 변경한다. 소피아 및 다수 기존 캐릭터의 실제 PNG/초상화/SD를 나란히 비교하여 공통 스타일을 기준으로 엘레나와 리리스만 수정. 엘레나 기존 외모/의상, 리리스 #8 승인 은발/뿔/꼬리/날개 없음 유지. 얼굴형/눈/비율/외곽선/명암/팔레트/도트 밀도/실제 18px 표시 및 렌더러 차이 검수. 초상화와 SD 각각 기준 비교, 기본 원화 먼저 검증 후 해당 감정/애니메이션에 반영. 단순 스케일 변경으로 해결하지 말고 실제 원인 확인, 렌더러 문제라면 렌더러 수정. 다른 캐릭터 전체 재제작 금지. 영향받는 두 캐릭터의 신규 파생 에셋은 기준 확립 후 제작, 다른 작업 계속. #6/#7/#8 유지. 사용자 관찰 기반이며 현재 대화에서 실제 이미지 비교는 미수행. 독립 검수에서 실제 파일 나란히 비교 및 수정 전후 증거 제출."
-      },
-      {
-        "at": "2026-12-01T00:33:10.914400+00:00",
-        "title": "리리스 후면 정지 · 수정 필요 → 완료",
-        "detail": "사용자 최신 관찰 및 결정: 소피아와 나머지 캐릭터들은 서로 비슷하나 엘레나와 새 리리스만 그림체가 다름. 기존 엘레나를 전체 기준으로 삼던 규칙을 이 범위에서 변경한다. 소피아 및 다수 기존 캐릭터의 실제 PNG/초상화/SD를 나란히 비교하여 공통 스타일을 기준으로 엘레나와 리리스만 수정. 엘레나 기존 외모/의상, 리리스 #8 승인 은발/뿔/꼬리/날개 없음 유지. 얼굴형/눈/비율/외곽선/명암/팔레트/도트 밀도/실제 18px 표시 및 렌더러 차이 검수. 초상화와 SD 각각 기준 비교, 기본 원화 먼저 검증 후 해당 감정/애니메이션에 반영. 단순 스케일 변경으로 해결하지 말고 실제 원인 확인, 렌더러 문제라면 렌더러 수정. 다른 캐릭터 전체 재제작 금지. 영향받는 두 캐릭터의 신규 파생 에셋은 기준 확립 후 제작, 다른 작업 계속. #6/#7/#8 유지. 사용자 관찰 기반이며 현재 대화에서 실제 이미지 비교는 미수행. 독립 검수에서 실제 파일 나란히 비교 및 수정 전후 증거 제출."
-      },
-      {
-        "at": "2026-12-01T00:33:10.914400+00:00",
-        "title": "리리스 우측 정지 · 수정 필요 → 완료",
-        "detail": "사용자 최신 관찰 및 결정: 소피아와 나머지 캐릭터들은 서로 비슷하나 엘레나와 새 리리스만 그림체가 다름. 기존 엘레나를 전체 기준으로 삼던 규칙을 이 범위에서 변경한다. 소피아 및 다수 기존 캐릭터의 실제 PNG/초상화/SD를 나란히 비교하여 공통 스타일을 기준으로 엘레나와 리리스만 수정. 엘레나 기존 외모/의상, 리리스 #8 승인 은발/뿔/꼬리/날개 없음 유지. 얼굴형/눈/비율/외곽선/명암/팔레트/도트 밀도/실제 18px 표시 및 렌더러 차이 검수. 초상화와 SD 각각 기준 비교, 기본 원화 먼저 검증 후 해당 감정/애니메이션에 반영. 단순 스케일 변경으로 해결하지 말고 실제 원인 확인, 렌더러 문제라면 렌더러 수정. 다른 캐릭터 전체 재제작 금지. 영향받는 두 캐릭터의 신규 파생 에셋은 기준 확립 후 제작, 다른 작업 계속. #6/#7/#8 유지. 사용자 관찰 기반이며 현재 대화에서 실제 이미지 비교는 미수행. 독립 검수에서 실제 파일 나란히 비교 및 수정 전후 증거 제출."
       }
     ],
     "schedulerRun": {
-      "at": "2026-12-01T01:21:12.025548+00:00",
+      "at": "2026-12-01T01:29:08.803985+00:00",
       "status": "produced",
-      "detail": "이번 실행 신규 18개·64프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 656/2327개·1404/6418프레임. 카일 수면·기상·청소와 정면·좌향 달리기, 에단 수면·기상과 착석/일어서기, 브람 수면과 착석/일어서기를 자동·독립 시각 검수했습니다. #4의 칸막이 좌·후·우 원화를 기존 정면과 비교했고 #5 빗방울 튐과 등불 기둥·고대기사 마력체도 게시합니다. 카일 우향 달리기 1–3번은 확인했으며 반대 발 하중과 상체 교차가 약한 4–6번을 재작업하고 있습니다. 카일 후향 2/5의 팔 스윙을 재작업하고 있습니다. 가구 및 날씨 실제 연동은 미검증입니다. 신규 bram-sit 4프레임, bram-stand 4프레임, bram-sleep 4프레임, kyle-sleep 4프레임, kyle-wake 4프레임, kyle-clean 4프레임, ethan-sit 4프레임, ethan-stand 4프레임, ethan-sleep 4프레임, ethan-wake 4프레임, kyle-run-down 6프레임, kyle-run-left 6프레임, exp-guild-partition-left 1프레임, exp-guild-partition-up 1프레임, exp-guild-partition-right 1프레임, exp-village-lantern-post 1프레임, exp-weather-rain-splash 4프레임, exp-ancient-knight-mana-wisp 4프레임.",
-      "verifiedAssets": 656,
-      "verifiedFrames": 1404
+      "detail": "이번 실행 신규 24개·100프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 662/2327개·1440/6418프레임. 카일 후향 팔 스윙 2/5번과 우향 반대 발 4~6번 수정본이 통과했습니다. 에단 4방향은 각 6프레임으로 접지·하중·비행과 어깨 망토 일관성을 독립 검수했습니다. 브람 기상·착석 유지·전달·식사·음주와 에단 착석 유지·식사·음주는 검수 중입니다. 신규 bram-sit 4프레임, bram-stand 4프레임, bram-sleep 4프레임, kyle-sleep 4프레임, kyle-wake 4프레임, kyle-clean 4프레임, ethan-sit 4프레임, ethan-stand 4프레임, ethan-sleep 4프레임, ethan-wake 4프레임, kyle-run-down 6프레임, kyle-run-left 6프레임, kyle-run-up 6프레임, kyle-run-right 6프레임, ethan-run-down 6프레임, ethan-run-left 6프레임, ethan-run-up 6프레임, ethan-run-right 6프레임, exp-guild-partition-left 1프레임, exp-guild-partition-up 1프레임, exp-guild-partition-right 1프레임, exp-village-lantern-post 1프레임, exp-weather-rain-splash 4프레임, exp-ancient-knight-mana-wisp 4프레임.",
+      "verifiedAssets": 662,
+      "verifiedFrames": 1440
     }
   },
-  "generatedAt": "2026-12-01T01:21:45.205738+00:00"
+  "generatedAt": "2026-12-01T01:29:44.486651+00:00"
 }

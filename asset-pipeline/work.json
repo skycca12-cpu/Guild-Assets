@@ -1,14 +1,20 @@
 {
   "next": [
-    "kyle-run-up",
-    "kyle-run-right",
-    "ethan-run-down",
-    "ethan-run-up",
-    "ethan-run-left",
-    "ethan-run-right",
-    "bram-wake"
+    "bram-wake",
+    "bram-seated",
+    "bram-deliver",
+    "bram-eat",
+    "bram-drink",
+    "ethan-seated",
+    "ethan-eat",
+    "ethan-drink"
   ],
   "history": [
+    {
+      "at": "2026-12-01T01:28:45.977051+00:00",
+      "title": "카일·에단 4방향 달리기",
+      "detail": "이번 실행 신규 24개·100프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 662/2327개·1440/6418프레임. 카일 후향 팔 스윙 2/5번과 우향 반대 발 4~6번 수정본이 통과했습니다. 에단 4방향은 각 6프레임으로 접지·하중·비행과 어깨 망토 일관성을 독립 검수했습니다. 브람 기상·착석 유지·전달·식사·음주와 에단 착석 유지·식사·음주는 검수 중입니다. 신규 bram-sit 4프레임, bram-stand 4프레임, bram-sleep 4프레임, kyle-sleep 4프레임, kyle-wake 4프레임, kyle-clean 4프레임, ethan-sit 4프레임, ethan-stand 4프레임, ethan-sleep 4프레임, ethan-wake 4프레임, kyle-run-down 6프레임, kyle-run-left 6프레임, kyle-run-up 6프레임, kyle-run-right 6프레임, ethan-run-down 6프레임, ethan-run-left 6프레임, ethan-run-up 6프레임, ethan-run-right 6프레임, exp-guild-partition-left 1프레임, exp-guild-partition-up 1프레임, exp-guild-partition-right 1프레임, exp-village-lantern-post 1프레임, exp-weather-rain-splash 4프레임, exp-ancient-knight-mana-wisp 4프레임."
+    },
     {
       "at": "2026-12-01T01:20:49.205763+00:00",
       "title": "카일·에단·브람 생활 동작, 정면·좌향 달리기와 확장 원화",

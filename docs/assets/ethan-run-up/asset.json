@@ -1,0 +1,29 @@
+{
+  "pngs": [
+    "ethan_run_01.png",
+    "ethan_run_02.png",
+    "ethan_run_03.png",
+    "ethan_run_04.png",
+    "ethan_run_05.png",
+    "ethan_run_06.png"
+  ],
+  "durationsMs": [
+    100,
+    90,
+    80,
+    100,
+    90,
+    80
+  ],
+  "footAnchor": {
+    "x": 48,
+    "y": 92
+  },
+  "sheet": "ethan_run_sheet.png",
+  "gif": "ethan_run_loop.gif",
+  "gifLayout": "elena-review",
+  "preview": "ethan_run_preview.png",
+  "sourceMetadata": "ethan_run_animation.json",
+  "loop": true,
+  "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
+}
