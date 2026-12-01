@@ -1,7 +1,7 @@
 {
-  "at": "2026-12-01T01:36:51.534303+00:00",
+  "at": "2026-12-01T02:15:26.819146+00:00",
   "status": "produced",
-  "detail": "이번 실행 신규 36개·164프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 674/2327개·1504/6418프레임. 브람의 정면 3~5장을 다시 그려 팔과 다리가 서로 반대편에서 하중을 받도록 수정했고, 네 방향에서 넓은 어깨와 두꺼운 팔·조끼·스카프를 실제 PNG와 두 주기 GIF로 확인했습니다. 카일 후향 2/5장과 우향 4~6장 초기 후보, 에단 식사 손 픽셀 초기 후보, 브람 정면 초기 후보는 최종 교체 후 통과했습니다. 신규 합계에는 게시한 최종 파일만 포함했습니다. 기존 완료 에셋 교체 없음, 최종 미게시 후보 0개. #4의 칸막이 좌·후·우와 #5의 지면 빗방울 튐을 해당 이슈 버전에 연결했습니다. 배치, 충돌, 소품 장착과 날씨 트리거는 실제 게임 검증이 남았습니다. 다음 묶음은 벨피나의 착석과 생활 동작입니다. 신규 bram-sit 4프레임, bram-seated 4프레임, bram-stand 4프레임, bram-eat 6프레임, bram-drink 6프레임, bram-sleep 4프레임, bram-wake 4프레임, bram-deliver 4프레임, kyle-sleep 4프레임, kyle-wake 4프레임, kyle-clean 4프레임, ethan-sit 4프레임, ethan-seated 4프레임, ethan-stand 4프레임, ethan-eat 6프레임, ethan-drink 6프레임, ethan-sleep 4프레임, ethan-wake 4프레임, bram-run-down 6프레임, bram-run-left 6프레임, bram-run-up 6프레임, bram-run-right 6프레임, kyle-run-down 6프레임, kyle-run-left 6프레임, kyle-run-up 6프레임, kyle-run-right 6프레임, ethan-run-down 6프레임, ethan-run-left 6프레임, ethan-run-up 6프레임, ethan-run-right 6프레임, exp-guild-partition-left 1프레임, exp-guild-partition-up 1프레임, exp-guild-partition-right 1프레임, exp-village-lantern-post 1프레임, exp-weather-rain-splash 4프레임, exp-ancient-knight-mana-wisp 4프레임.",
-  "verifiedAssets": 674,
-  "verifiedFrames": 1504
+  "detail": "이번 실행 신규 13개·62프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 5개·24프레임. 누적 687/2327개·1566/6418프레임. 브람 착석·일어서기 경계뿐 아니라 착석 유지·식사·음주의 머리와 어깨·팔을 함께 재작화했습니다. 출발 시점과 비교해 기존 5개 교체분 24프레임을 신규에서 제외했습니다. 이슈 #2의 나머지 12개는 기존 원본·서명이 일치하는 것을 확인했습니다. 벨피나의 좌향 생활 행동 9개와 4방향 달리기를 검수했습니다. 벨피나 음주 4번의 고개·그립, 접수 업무와 축사 후보를 재검수합니다. 신규 belpina-sit 4프레임, belpina-seated 4프레임, belpina-stand 4프레임, belpina-eat 6프레임, belpina-read 4프레임, belpina-sleep 4프레임, belpina-wake 4프레임, belpina-carry 4프레임, belpina-deliver 4프레임, belpina-run-down 6프레임, belpina-run-left 6프레임, belpina-run-up 6프레임, belpina-run-right 6프레임. 교체 bram-sit 4프레임, bram-seated 4프레임, bram-stand 4프레임, bram-eat 6프레임, bram-drink 6프레임.",
+  "verifiedAssets": 687,
+  "verifiedFrames": 1566
 }

@@ -1,0 +1,25 @@
+{
+  "pngs": [
+    "belpina_wake_01.png",
+    "belpina_wake_02.png",
+    "belpina_wake_03.png",
+    "belpina_wake_04.png"
+  ],
+  "durationsMs": [
+    240,
+    180,
+    190,
+    380
+  ],
+  "footAnchor": {
+    "x": 48,
+    "y": 92
+  },
+  "sheet": "belpina_wake_sheet.png",
+  "gif": "belpina_wake_loop.gif",
+  "gifLayout": "elena-review",
+  "preview": "belpina_wake_preview.png",
+  "sourceMetadata": "belpina_wake_animation.json",
+  "loop": false,
+  "notes": "발 기준 (48,92), 게임 표시 18px. 실제 이동, 동작 트리거 및 연결은 게임에서 미검증입니다."
+}

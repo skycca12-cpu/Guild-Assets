@@ -1,14 +1,20 @@
 {
   "next": [
-    "belpina-sit",
-    "belpina-seated",
-    "belpina-stand",
-    "belpina-eat",
     "belpina-drink",
-    "belpina-sleep",
-    "belpina-wake"
+    "belpina-reception-01",
+    "belpina-reception-02",
+    "belpina-reception-03",
+    "belpina-reception-04",
+    "belpina-reception-05",
+    "belpina-reception-06",
+    "belpina-reception-07"
   ],
   "history": [
+    {
+      "at": "2026-12-01T02:15:02.424020+00:00",
+      "title": "브람 이슈 #2 수정과 벨피나 생활·달리기 검수",
+      "detail": "이번 실행 신규 13개·62프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 5개·24프레임. 누적 687/2327개·1566/6418프레임. 브람 착석·일어서기 경계뿐 아니라 착석 유지·식사·음주의 머리와 어깨·팔을 함께 재작화했습니다. 출발 시점과 비교해 기존 5개 교체분 24프레임을 신규에서 제외했습니다. 이슈 #2의 나머지 12개는 기존 원본·서명이 일치하는 것을 확인했습니다. 벨피나의 좌향 생활 행동 9개와 4방향 달리기를 검수했습니다. 벨피나 음주 4번의 고개·그립, 접수 업무와 축사 후보를 재검수합니다. 신규 belpina-sit 4프레임, belpina-seated 4프레임, belpina-stand 4프레임, belpina-eat 6프레임, belpina-read 4프레임, belpina-sleep 4프레임, belpina-wake 4프레임, belpina-carry 4프레임, belpina-deliver 4프레임, belpina-run-down 6프레임, belpina-run-left 6프레임, belpina-run-up 6프레임, belpina-run-right 6프레임. 교체 bram-sit 4프레임, bram-seated 4프레임, bram-stand 4프레임, bram-eat 6프레임, bram-drink 6프레임."
+    },
     {
       "at": "2026-12-01T01:36:29.205404+00:00",
       "title": "브람 4방향 달리기와 예약 실행 완료 기록",
