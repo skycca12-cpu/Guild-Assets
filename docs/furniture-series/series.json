@@ -206,7 +206,11 @@
           ]
         }
       },
-      "gamePlacementReview": "actual cat_stool: 1x1, non-solid, four real single-seat offsets verified"
+      "gamePlacementReview": "actual cat_stool: 1x1, non-solid, four real single-seat offsets verified",
+      "userVisualReview": {
+        "status": "conditional_pass",
+        "scope": "existing graphics"
+      }
     },
     {
       "id": "noble-velvet-bench",
@@ -470,7 +474,11 @@
           ]
         }
       },
-      "gamePlacementReview": "2x1 / 1x2 actual game canvas; cat_dining_table footprint stand-in; two bench seats are proposed"
+      "gamePlacementReview": "2x1 / 1x2 actual game canvas; cat_dining_table footprint stand-in; two bench seats are proposed",
+      "userVisualReview": {
+        "status": "conditional_pass",
+        "scope": "existing graphics"
+      }
     },
     {
       "id": "table-natural-leaf-glass",
@@ -641,7 +649,182 @@
         "evidence": "evidence/surface-bread-zoom.png",
         "intendedUse": "Low lounge table; proposed small props up to 8 × 5 logical pixels at center.",
         "rotatedPropRender": "pending"
+      },
+      "userVisualReview": {
+        "status": "conditional_pass",
+        "scope": "existing graphics"
       }
+    },
+    {
+      "id": "adventurer-field-file-rack",
+      "nameKo": "모험가풍 지도·서류 분류함",
+      "themeKo": "모험가풍",
+      "family": "서류함",
+      "plannedSlot": 1,
+      "selfVisualReview": "passed",
+      "userApproval": "pending",
+      "productionBinding": null,
+      "existingCatalogForReview": "cat_locker",
+      "solid": true,
+      "placementLayer": "object",
+      "seatCount": 0,
+      "ownCatalogBehavior": "Proposed front view activation, no existing catalog role inherited",
+      "occlusion": "Sort at the back of the footprint for tall side planes; verify wrap at door access before binding.",
+      "views": {
+        "down": {
+          "file": "adventurer-field-file-rack-down.png",
+          "sha256": "0cf0baf9c766ff1e01c8cfc4583a17d5b1c5a13c275d9eb2274fd5ce985ced6f",
+          "pixelSize": [
+            32,
+            42
+          ],
+          "pixelBounds": [
+            7,
+            6,
+            25,
+            27
+          ],
+          "tileFootprint": [
+            1,
+            1
+          ],
+          "floorPivot2x": [
+            16,
+            23
+          ],
+          "drawOffsetLogical": [
+            0,
+            0
+          ],
+          "logicalDrawSize": [
+            16.0,
+            21.0
+          ],
+          "direction": "down",
+          "interaction": {
+            "proposedActivation": "inspect_file",
+            "frontApproachTileOffset": [
+              0,
+              1
+            ]
+          }
+        },
+        "left": {
+          "file": "adventurer-field-file-rack-left.png",
+          "sha256": "0dbf0e1c60930f2258b1c266561e4b2a44953c605ef2a2a3beb57338894eec34",
+          "pixelSize": [
+            32,
+            42
+          ],
+          "pixelBounds": [
+            9,
+            5,
+            23,
+            29
+          ],
+          "tileFootprint": [
+            1,
+            1
+          ],
+          "floorPivot2x": [
+            16,
+            23
+          ],
+          "drawOffsetLogical": [
+            0,
+            0
+          ],
+          "logicalDrawSize": [
+            16.0,
+            21.0
+          ],
+          "direction": "left",
+          "interaction": {
+            "proposedActivation": "inspect_file",
+            "frontApproachTileOffset": [
+              -1,
+              0
+            ]
+          }
+        },
+        "up": {
+          "file": "adventurer-field-file-rack-up.png",
+          "sha256": "3510ea7d0b321e1271b35ab18782ca70a7437cb4b8bb2daf2b22747c2bd78f82",
+          "pixelSize": [
+            32,
+            42
+          ],
+          "pixelBounds": [
+            7,
+            6,
+            25,
+            27
+          ],
+          "tileFootprint": [
+            1,
+            1
+          ],
+          "floorPivot2x": [
+            16,
+            23
+          ],
+          "drawOffsetLogical": [
+            0,
+            0
+          ],
+          "logicalDrawSize": [
+            16.0,
+            21.0
+          ],
+          "direction": "up",
+          "interaction": {
+            "proposedActivation": "inspect_file",
+            "frontApproachTileOffset": [
+              0,
+              -1
+            ]
+          }
+        },
+        "right": {
+          "file": "adventurer-field-file-rack-right.png",
+          "sha256": "71c9cfc29342c2eeb90325247ca1862f98fd432eef017389de9786d182bfb813",
+          "pixelSize": [
+            32,
+            42
+          ],
+          "pixelBounds": [
+            9,
+            5,
+            23,
+            29
+          ],
+          "tileFootprint": [
+            1,
+            1
+          ],
+          "floorPivot2x": [
+            16,
+            23
+          ],
+          "drawOffsetLogical": [
+            0,
+            0
+          ],
+          "logicalDrawSize": [
+            16.0,
+            21.0
+          ],
+          "direction": "right",
+          "interaction": {
+            "proposedActivation": "inspect_file",
+            "frontApproachTileOffset": [
+              1,
+              0
+            ]
+          }
+        }
+      },
+      "gamePlacementReview": "Existing 1×1 cat_locker stand-in; four directions seen at normal game scale and 3× zoom."
     }
   ],
   "plan": {
@@ -653,6 +836,24 @@
     "frontRightClick": "functional",
     "leftUpRightRightClick": "blocked",
     "transitionVisualReview": "revision_required",
-    "userApproval": "pending"
+    "userApproval": "pending",
+    "frontTransitionCandidateNewFrames": 6
+  },
+  "bench": {
+    "reservationFixtureFourDirections": "passed",
+    "canonicalSeatedVisual": "pending",
+    "gameBinding": "pending"
+  },
+  "surface": {
+    "approvedBreadSourceVisible": [
+      11,
+      8
+    ],
+    "approvedBreadFittedVisible": [
+      6.875,
+      5
+    ],
+    "fixtureFourDirections": "passed",
+    "gameBinding": "pending"
   }
 }
