@@ -1,0 +1,324 @@
+{
+  "status": "candidate",
+  "independentReview": "pending",
+  "gameRuntime": "pending",
+  "source": "docs/furniture-review/assets.json:dresser",
+  "assumptions": "보관 가구 외형을 제작했다. 용도·배치·기능 바인딩은 Google 담당.",
+  "directions": {
+    "down": {
+      "cabinet": {
+        "file": "oak-dresser-down.png",
+        "sha256": "05dbfdac7d365f54d5d7cdefe351d256b97c5d4258ce092adf94c17318943945",
+        "size": [
+          64,
+          40
+        ],
+        "bbox": [
+          5,
+          3,
+          59,
+          29
+        ],
+        "tileFootprint": [
+          2,
+          1
+        ],
+        "logicalDrawSize": [
+          32.0,
+          20.0
+        ],
+        "floorPivot2x": [
+          32,
+          22
+        ],
+        "drawOffsetLogical": [
+          0,
+          0
+        ],
+        "originalSHA256": "5c71683ffe53423ed7342ddfd498ace6c51c0d63d0f09c933fc249fa8a8914d1"
+      },
+      "textile": {
+        "file": "blank-runner-down.png",
+        "sha256": "80591f3e39de65ca02185c1f319b370f700a1276edbf82492ed9e8714477651e",
+        "size": [
+          32,
+          32
+        ],
+        "bbox": [
+          3,
+          11,
+          30,
+          20
+        ],
+        "propPivot2x": [
+          16,
+          16
+        ],
+        "cabinetAnchor2x": [
+          31,
+          8
+        ]
+      },
+      "tray": {
+        "file": "brass-tray-down.png",
+        "sha256": "6991c074018edfd815e05638a9ea4606ad5d5c9107f2a3c712cb3962770e1aef",
+        "size": [
+          32,
+          32
+        ],
+        "bbox": [
+          6,
+          9,
+          26,
+          21
+        ],
+        "propPivot2x": [
+          16,
+          17
+        ],
+        "cabinetAnchor2x": [
+          42,
+          9
+        ]
+      },
+      "composition": "surface-test-down.png"
+    },
+    "left": {
+      "cabinet": {
+        "file": "oak-dresser-left.png",
+        "sha256": "14a4020f15f5ae281ad8e89acea64f77533f9f5c5b8b4b275fa58e8ccca687e4",
+        "size": [
+          32,
+          68
+        ],
+        "bbox": [
+          6,
+          11,
+          27,
+          56
+        ],
+        "tileFootprint": [
+          1,
+          2
+        ],
+        "logicalDrawSize": [
+          16.0,
+          34.0
+        ],
+        "floorPivot2x": [
+          16,
+          40
+        ],
+        "drawOffsetLogical": [
+          0,
+          -1
+        ],
+        "originalSHA256": "619b31946d98abc00c85db657b0634c6039b545cb0d86ec397edb244ed242858"
+      },
+      "textile": {
+        "file": "blank-runner-left.png",
+        "sha256": "0b8ba2beeb19c324426c46fc2326d03bddd050e9ef3b0a6e41fce2c06cf88fe7",
+        "size": [
+          32,
+          32
+        ],
+        "bbox": [
+          10,
+          4,
+          22,
+          28
+        ],
+        "propPivot2x": [
+          16,
+          16
+        ],
+        "cabinetAnchor2x": [
+          16,
+          27
+        ]
+      },
+      "tray": {
+        "file": "brass-tray-left.png",
+        "sha256": "69188690e2f8387f2471ea4a7a4432507f05b6bc29a5bb64ebb532d19232da83",
+        "size": [
+          32,
+          32
+        ],
+        "bbox": [
+          9,
+          7,
+          23,
+          24
+        ],
+        "propPivot2x": [
+          16,
+          17
+        ],
+        "cabinetAnchor2x": [
+          16,
+          18
+        ]
+      },
+      "composition": "surface-test-left.png"
+    },
+    "up": {
+      "cabinet": {
+        "file": "oak-dresser-up.png",
+        "sha256": "4ea5711f9cab3b8288c06e25f254595f2908c3610d71c17b090fdc6fc67cce11",
+        "size": [
+          64,
+          40
+        ],
+        "bbox": [
+          5,
+          3,
+          59,
+          29
+        ],
+        "tileFootprint": [
+          2,
+          1
+        ],
+        "logicalDrawSize": [
+          32.0,
+          20.0
+        ],
+        "floorPivot2x": [
+          32,
+          22
+        ],
+        "drawOffsetLogical": [
+          0,
+          0
+        ],
+        "originalSHA256": "83e3892709f1bc3313e0830559e3fff5bec6948c78b2605cc8f8ed3846f83ec9"
+      },
+      "textile": {
+        "file": "blank-runner-up.png",
+        "sha256": "a0f3fb13057eb851708ddf301dd86bbd6e2990507479c86cefc15a093fc4bc83",
+        "size": [
+          32,
+          32
+        ],
+        "bbox": [
+          3,
+          11,
+          30,
+          20
+        ],
+        "propPivot2x": [
+          16,
+          16
+        ],
+        "cabinetAnchor2x": [
+          31,
+          8
+        ]
+      },
+      "tray": {
+        "file": "brass-tray-up.png",
+        "sha256": "d412a2e1d0c62165145cb0c227da946b3b82d366b6b5ae4d4f49dba463de3ab4",
+        "size": [
+          32,
+          32
+        ],
+        "bbox": [
+          6,
+          9,
+          26,
+          21
+        ],
+        "propPivot2x": [
+          16,
+          17
+        ],
+        "cabinetAnchor2x": [
+          42,
+          9
+        ]
+      },
+      "composition": "surface-test-up.png"
+    },
+    "right": {
+      "cabinet": {
+        "file": "oak-dresser-right.png",
+        "sha256": "b5f2c1de5b33609f8bfff5457a52cd9e2e0b447f84b061012b836eeea9019377",
+        "size": [
+          32,
+          68
+        ],
+        "bbox": [
+          6,
+          11,
+          27,
+          56
+        ],
+        "tileFootprint": [
+          1,
+          2
+        ],
+        "logicalDrawSize": [
+          16.0,
+          34.0
+        ],
+        "floorPivot2x": [
+          16,
+          40
+        ],
+        "drawOffsetLogical": [
+          0,
+          -1
+        ],
+        "originalSHA256": "bde7a62497ddb331f9efd19c88b220150e9aeb4332cd6ad72db2692a0c26a967"
+      },
+      "textile": {
+        "file": "blank-runner-right.png",
+        "sha256": "da28526996daba6ae4f6f4f573f2fbf1bec95e621f7056093b177f33a6c6d92f",
+        "size": [
+          32,
+          32
+        ],
+        "bbox": [
+          10,
+          4,
+          22,
+          28
+        ],
+        "propPivot2x": [
+          16,
+          16
+        ],
+        "cabinetAnchor2x": [
+          16,
+          27
+        ]
+      },
+      "tray": {
+        "file": "brass-tray-right.png",
+        "sha256": "48ec9330bdd57e572ecbd5584a4bea1a886daab82f43ab6a0baede78a0e9adcf",
+        "size": [
+          32,
+          32
+        ],
+        "bbox": [
+          9,
+          7,
+          23,
+          24
+        ],
+        "propPivot2x": [
+          16,
+          17
+        ],
+        "cabinetAnchor2x": [
+          16,
+          18
+        ]
+      },
+      "composition": "surface-test-right.png"
+    }
+  },
+  "figures": [
+    "modular-storage-comparison.png"
+  ]
+}
