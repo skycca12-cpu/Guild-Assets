@@ -34,6 +34,19 @@
       "bath_tub",
       "bookshelf"
     ],
-    "twoIndependentBathSlotsInAllFourDirections": true
+    "twoIndependentBathSlotsInAllFourDirections": true,
+    "individualInGameUsePngCount": 20
+  },
+  "characterAudit": {
+    "sampledCharacters": 10,
+    "statesPerCharacter": 6,
+    "fullPopulationAudit": "pending"
+  },
+  "regression": {
+    "passed": 15,
+    "failed": 0,
+    "unverified": 0,
+    "typeCheck": "passed",
+    "productionBuild": "passed"
   }
 }
