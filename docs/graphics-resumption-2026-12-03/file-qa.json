@@ -1,0 +1,420 @@
+{
+  "sourceCommit": "15b4ce68a23cb661d8e409943170259f224c932e",
+  "ruleset": "motion-v1",
+  "adventurer": {
+    "01": {
+      "frameCount": 4,
+      "durationsMs": [
+        230,
+        190,
+        260,
+        320
+      ],
+      "sheetMatches": true,
+      "gifDiffPx": [
+        7021,
+        7364,
+        7292,
+        6957
+      ],
+      "gifMeanChannelDelta": [
+        0.041,
+        0.044,
+        0.045,
+        0.04
+      ],
+      "gifDeltaOver35Px": [
+        18,
+        18,
+        18,
+        18
+      ],
+      "sha256": {
+        "adventurer-05_board-read_01.png": "e5c3e7430b990d85754e52a8edd88e58cab2e3697402c77b4f728a58bc2f174d",
+        "adventurer-05_board-read_02.png": "80056cba41e5a5d68b104f4c0729e07653bd6eb6d74ec6caec2d5fb48ce33144",
+        "adventurer-05_board-read_03.png": "3bc865c59062c6bad67f25826ca96a5c971707eb3265f367b60d5707dbb62510",
+        "adventurer-05_board-read_04.png": "25bce23688039a0fc08fe21faf126a7afa335762fa102218aa0bd214f65326f6",
+        "adventurer-05_board-read_sheet.png": "d9a02eca7e4ec46abaf9562125243c17df54e24350d924e122771fa5bd2a371d",
+        "adventurer-05_board-read_loop.gif": "d0206eff26259ecb39789e268c32c6d2173d5a7a63b9b3810955cdbc5a3be821"
+      },
+      "assetId": "adventurer-05-action-01",
+      "footAnchor": {
+        "x": 48,
+        "y": 92
+      },
+      "runtimeLoop": false,
+      "replacedFrames": 4
+    },
+    "02": {
+      "frameCount": 4,
+      "durationsMs": [
+        240,
+        210,
+        190,
+        330
+      ],
+      "sheetMatches": true,
+      "gifDiffPx": [
+        7769,
+        8268,
+        8303,
+        7652
+      ],
+      "gifMeanChannelDelta": [
+        0.044,
+        0.048,
+        0.047,
+        0.045
+      ],
+      "gifDeltaOver35Px": [
+        18,
+        18,
+        18,
+        18
+      ],
+      "sha256": {
+        "adventurer-05_archive-read_01.png": "c390720172a744bcda80bac007f903b9710f2e18c08b4eae3b2e899d40db16bd",
+        "adventurer-05_archive-read_02.png": "ef644f69903974786352e4d72e3fb92f2bb3804eeddb27791b8df57331bebfbf",
+        "adventurer-05_archive-read_03.png": "c090837db7751714ce476247cf010a4a6799d0c69192e70c27c6ed312f548c57",
+        "adventurer-05_archive-read_04.png": "d5c702eb20914b82d13232916743054e05d23ef50a00062048635bcc694d5240",
+        "adventurer-05_archive-read_sheet.png": "dc7254d5ec350d6275a0b55f43400715c2fad4a2f9e8f84c408a56246ecc72f8",
+        "adventurer-05_archive-read_loop.gif": "a92f01f529a2b76840bd23a5891b8921f2a2c909dbb433db254d4cfff1ff727a"
+      },
+      "assetId": "adventurer-05-action-02",
+      "footAnchor": {
+        "x": 48,
+        "y": 92
+      },
+      "runtimeLoop": true,
+      "replacedFrames": 4
+    },
+    "04": {
+      "frameCount": 4,
+      "durationsMs": [
+        230,
+        160,
+        220,
+        260
+      ],
+      "sheetMatches": true,
+      "gifDiffPx": [
+        7158,
+        7447,
+        7950,
+        7094
+      ],
+      "gifMeanChannelDelta": [
+        0.042,
+        0.042,
+        0.044,
+        0.041
+      ],
+      "gifDeltaOver35Px": [
+        18,
+        18,
+        18,
+        18
+      ],
+      "sha256": {
+        "adventurer-05_armor-check_01.png": "f27eae4cfe9fc91d1259f0332636665b30e25f1b3ad0d70f1e6d3f7f413c3a87",
+        "adventurer-05_armor-check_02.png": "9256563ac8f4a3144d4ebb1c9eed29a206513cb250ea7c45067dc9c6c47ea42b",
+        "adventurer-05_armor-check_03.png": "cf6c865acad721587ffe351c8e2e90167fc395c0c2d1dbdfad791383bb65bb4b",
+        "adventurer-05_armor-check_04.png": "55cc6c3f5f77bea9bcac39f79fff8af0733ff1fbebe87425df3d20c9b7bf32e0",
+        "adventurer-05_armor-check_sheet.png": "cac90674a868693b3b4850cffcd078fef5cc750d775909cceea565e055efd7e7",
+        "adventurer-05_armor-check_loop.gif": "7a02d1362274a4374a84595768382bb9a9439fab6a7f610548d8755b494b0970"
+      },
+      "assetId": "adventurer-05-action-04",
+      "footAnchor": {
+        "x": 48,
+        "y": 92
+      },
+      "runtimeLoop": false,
+      "replacedFrames": 4
+    },
+    "10": {
+      "frameCount": 4,
+      "durationsMs": [
+        240,
+        190,
+        220,
+        350
+      ],
+      "sheetMatches": true,
+      "gifDiffPx": [
+        6832,
+        6636,
+        6102,
+        6588
+      ],
+      "gifMeanChannelDelta": [
+        0.039,
+        0.033,
+        0.032,
+        0.034
+      ],
+      "gifDeltaOver35Px": [
+        18,
+        0,
+        9,
+        9
+      ],
+      "sha256": {
+        "adventurer-05_open-chest_01.png": "822c24bfa8e96f8a8346c9e84f2a8c18051fb5c513e5c38ca3264ee7d95928d7",
+        "adventurer-05_open-chest_02.png": "e0b1ed674a95983ad0a36ce45c338e6c0fd353f2c59255279222a735122edb56",
+        "adventurer-05_open-chest_03.png": "7c5357b6c5e09000dcba6fe0400fa5920b297dc425f9efb1d1782bba51aa67b8",
+        "adventurer-05_open-chest_04.png": "f8dd354fbb2010aa512a5ad89f2810f254d96f3de45e88215dc002a7a9ddbc4f",
+        "adventurer-05_open-chest_sheet.png": "843d7db3c4917725ba7c07163498a741d628dc85d9cfe6761f0a22115f400e97",
+        "adventurer-05_open-chest_loop.gif": "ac158b1267b49ca53381de06be3ed402741c7edcf6c6a98a7cc6e1b012ecf555"
+      },
+      "assetId": "adventurer-05-action-10",
+      "footAnchor": {
+        "x": 48,
+        "y": 92
+      },
+      "runtimeLoop": false,
+      "replacedFrames": 4
+    }
+  },
+  "belpina": {
+    "down": {
+      "frameCount": 6,
+      "durationsMs": [
+        100,
+        90,
+        80,
+        100,
+        90,
+        80
+      ],
+      "sheetMatches": true,
+      "gifDiffPx": [
+        27755,
+        25855,
+        29593,
+        28190,
+        26515,
+        30365
+      ],
+      "gifMeanChannelDelta": [
+        0.313,
+        0.289,
+        0.355,
+        0.32,
+        0.307,
+        0.353
+      ],
+      "gifDeltaOver35Px": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sha256": {
+        "down-01.png": "f6efdb40aca5c32d5464ffbefb18fd4d4cc88f3bd075ec74eb86c46875be9a6d",
+        "down-02.png": "e7511b69ac377ad17de3aebdcf5e572b368b7d1aa4b17d41f88db0c533c7fdcc",
+        "down-03.png": "760ab2842e1dbdc1c450483f85276b49dbf9d39b002c8372073a55cd247367a8",
+        "down-04.png": "7aa400fc90277d3b5fd0cb0a98411ace61be9625f0d97a99a37d8a6bb22b136c",
+        "down-05.png": "7cdd868363f72a0fa7478865a7fbe88d51e2cd4713cc13122dde9b4c1e3e73b1",
+        "down-06.png": "18870458392ba7dc8e154dcf595c2f408e447ccd454751839b273f0a0a44d64f",
+        "down-sheet.png": "3f3442610b55bab06268805557acc6481f530c795874a7049c1a461368a660bf",
+        "down.gif": "2a16f6b1e99a4849b8805ab513086d2e105a16a878c9dfe9a31123812dddb772"
+      },
+      "headRegionStaticWidth": 43,
+      "headRegionFrameWidths": [
+        41,
+        40,
+        44,
+        41,
+        40,
+        45
+      ],
+      "footAnchor": {
+        "x": 48,
+        "y": 92
+      },
+      "filesChanged": 0
+    },
+    "up": {
+      "frameCount": 6,
+      "durationsMs": [
+        100,
+        90,
+        80,
+        100,
+        90,
+        80
+      ],
+      "sheetMatches": true,
+      "gifDiffPx": [
+        27474,
+        27232,
+        26615,
+        28746,
+        27897,
+        27223
+      ],
+      "gifMeanChannelDelta": [
+        0.271,
+        0.255,
+        0.252,
+        0.273,
+        0.264,
+        0.259
+      ],
+      "gifDeltaOver35Px": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sha256": {
+        "up-01.png": "0d1a0ca6542cc594dd61fd0d08f8c0d8eda9bd9c1bab47c1db1059f698bbdc31",
+        "up-02.png": "b4316a65d142977601ef4bc0c8669ce62f222446158ad296813ec2d06749f6aa",
+        "up-03.png": "4c4b5adecde311a569ff53fa43fc223a4554384729a76be743ed1e3b4ca6c55b",
+        "up-04.png": "5dc19427b6d2fa4f4f62a8dfd933e8992a22013ea3764a39d46fdaf2efca1b0e",
+        "up-05.png": "7ee76f77b651ab1b0e70fbd294134887e43fd4a235177ad41d6296ab2b12c651",
+        "up-06.png": "0382ce8143221e163103bb3ff58b3a9e701952544c9d7510cfd6d3edfdf7a05f",
+        "up-sheet.png": "c19c091c2ba51058bdd3b84f70f711b4748d36146d62326e2b739d91ca8e3797",
+        "up.gif": "0ea276bee3c4eec88c4ca7900b43b524e4fb60e790150d3054db49a120df4087"
+      },
+      "headRegionStaticWidth": 44,
+      "headRegionFrameWidths": [
+        40,
+        41,
+        41,
+        42,
+        42,
+        42
+      ],
+      "footAnchor": {
+        "x": 48,
+        "y": 92
+      },
+      "filesChanged": 0
+    },
+    "left": {
+      "frameCount": 6,
+      "durationsMs": [
+        100,
+        90,
+        80,
+        100,
+        90,
+        80
+      ],
+      "sheetMatches": true,
+      "gifDiffPx": [
+        20405,
+        19015,
+        18884,
+        21119,
+        18788,
+        19897
+      ],
+      "gifMeanChannelDelta": [
+        0.204,
+        0.193,
+        0.18,
+        0.208,
+        0.188,
+        0.203
+      ],
+      "gifDeltaOver35Px": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sha256": {
+        "left-01.png": "32d18366ac6da3a752b46fc499f05dbddaa3900f007e62b9543519fb917cd896",
+        "left-02.png": "4f7fdb3aefee74f6a6112894ab7809520cbb37c7c78f9fcdc2545ad13e657f9c",
+        "left-03.png": "dba2c2cee32569a177a4b20d16349c983dd571fbaf209a149b95347b7f9e51bb",
+        "left-04.png": "d95639d636cf34146d2b18cefdd0796b0d94d9639e9ca5bf7eb80e6579e75775",
+        "left-05.png": "38fae32eaaa2ce0b37e73316d38245a78d742d489c7c5eb554f70a6807ea4cb3",
+        "left-06.png": "a31d60be7653e93ada5574a50f5e02debb3a74e4e5c7249c2e8ded573c10ccef",
+        "left-sheet.png": "80d2008f9fe6582787b83b4ec1b67c3cdd235f97ddc0171aad3b9f71f5382e10",
+        "left.gif": "40ed2ae5b21219d98a3213bc12660452b226d040488ad970a9f443a18643d85b"
+      },
+      "headRegionStaticWidth": 43,
+      "headRegionFrameWidths": [
+        38,
+        37,
+        40,
+        37,
+        38,
+        41
+      ],
+      "footAnchor": {
+        "x": 48,
+        "y": 92
+      },
+      "filesChanged": 0
+    },
+    "right": {
+      "frameCount": 6,
+      "durationsMs": [
+        100,
+        90,
+        80,
+        100,
+        90,
+        80
+      ],
+      "sheetMatches": true,
+      "gifDiffPx": [
+        21233,
+        19327,
+        20875,
+        21670,
+        18958,
+        20276
+      ],
+      "gifMeanChannelDelta": [
+        0.203,
+        0.187,
+        0.206,
+        0.214,
+        0.175,
+        0.2
+      ],
+      "gifDeltaOver35Px": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sha256": {
+        "right-01.png": "b6e0b9f570f6a240d4971992da75b69b44950970cb05b04f58130fac27b9e774",
+        "right-02.png": "efd4f385401aa712086dc2887030d3c97b32b48df5d873cf9fd131aaf16054be",
+        "right-03.png": "d0003d72081f00faa537f49d76faac3965aac3047596b5099a0c2fc62f110f80",
+        "right-04.png": "0e2c36bfc9243d9c5edb600d124709cdc19aca1efc07d70dfaf87287d59dad14",
+        "right-05.png": "9f341886b043dbc534f716bce2afda62ea5c957e89cbb2cf94f97bc791268104",
+        "right-06.png": "4ac5e61971fc5e5b95c9d1772ac00bb7c5be3d0e37184269652896d57484b531",
+        "right-sheet.png": "bc17cd4129a4ed65187cba0570f159d4a4bac28e1b29c2c24122f7812ac5d305",
+        "right.gif": "5ae23399d93ab4bb8ad4824fd81f8bacf01c56e08d00c6d89f76da8bf4f64d60"
+      },
+      "headRegionStaticWidth": 43,
+      "headRegionFrameWidths": [
+        40,
+        41,
+        43,
+        44,
+        43,
+        44
+      ],
+      "footAnchor": {
+        "x": 48,
+        "y": 92
+      },
+      "filesChanged": 0
+    }
+  }
+}
