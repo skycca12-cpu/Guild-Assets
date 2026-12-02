@@ -57,6 +57,33 @@
     "gameRendererFrameCaptures": 79,
     "gameActionIntegration": "pending",
     "independentVisualApproval": "pending",
-    "userApproval": "pending"
+    "userApproval": "pending",
+    "peerReuse": {
+      "charactersChecked": 8,
+      "signedClipsReused": 18,
+      "newKarenActions": 3,
+      "newKarenCels": 9,
+      "retainedIssueHolds": 5
+    },
+    "facilityPoseCandidates": {
+      "items": 4,
+      "orientationCases": 16,
+      "candidateStageCaptures": 48,
+      "bookshelfSideRevisionCaptures": 6,
+      "currentCustomChairRightClick": {
+        "down": "works",
+        "left": "blocked",
+        "up": "blocked",
+        "right": "blocked"
+      },
+      "currentEngineBedBathBookshelfDirectionMatches": "one of four each",
+      "productionConnection": "pending"
+    },
+    "furnitureModelAdded": "adventurer-brass-map-compass",
+    "regression": {
+      "passed": 15,
+      "failed": 0,
+      "unverified": 0
+    }
   }
 }
