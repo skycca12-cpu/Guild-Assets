@@ -1,0 +1,17 @@
+{
+  "mode": "independent candidate comparison",
+  "result": "candidate-retained",
+  "runtimeVerified": false,
+  "storageBatch": {
+    "dresser": "확대에서 정면 황동 손잡이와 후면 판재가 구분되었습니다. 기존 대비 논리 폭은 앞뒤 5px 및 측면 2px 커졌고, 바닥 끝은 원본 PNG 기준 2px 이동했습니다. 좌우 방향 식별과 실제 슬롯 정렬은 배치 실측이 필요합니다.",
+    "cloth": "무문양 중심과 접힌 끝이 읽혔으며 어두운 바닥에서 가장자리 띠는 남지만 대비가 약합니다.",
+    "tray": "작은 표시에서 황동 테두리와 어두운 내부가 분리됩니다."
+  },
+  "joinBatch": {
+    "comparison": "맞댄 수평 경계열의 48/48 RGBA가 일치합니다. 좌측 모서리를 후면 판재에 맞춰 수정한 뒤 확대·논리 크기 화면에서 접합을 다시 확인했습니다.",
+    "south": "지정 조합 Up/Right corner + oak-link-right의 겹친 y36 18px가 일치하며 순서를 바꾸어도 합성 결과가 동일합니다.",
+    "north": "북쪽 직선을 먼저 그려야 끝판과 발이 모서리 상판을 가리지 않습니다. 실제 엔진에서 배치와 z-sort 검증이 필요합니다."
+  },
+  "pending": ["실제 타일 그리기 순서와 가림", "다른 회전 조합의 접촉", "서랍장 외곽·바닥 정렬 실측"],
+  "canonicalApprovalChanged": false
+}

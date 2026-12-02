@@ -1,0 +1,14 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>오크 연결형·모서리 모듈</title>
+<style>:root{color-scheme:dark}body{background:#242521;color:#f0e7d6;font:1rem/1.65 system-ui;margin:auto;max-width:1010px;padding:2rem 1rem 4rem}h1{line-height:1.2}a{color:#edc682}img{display:block;width:100%}table{border-collapse:collapse}td,th{padding:.5rem;border-bottom:1px solid #655545;text-align:left}figure{margin:0}nav{margin-bottom:1rem}.scroll{overflow:auto}</style>
+<nav><a href="../storage-candidates-2026-12-03-0403/">서랍장과 상판 소품</a> · <a href="../">제작 현황판</a></nav>
+<h1>오크 연결형·모서리 모듈</h1>
+<p>서랍장 후보의 오크 팔레트와 2배 픽셀 밀도로 모서리 모듈과 연결형 한 종씩을 만들었습니다. 각 1×1칸을 가정한 후보이며, 장비나 시설 기능이 없는 외형입니다.</p>
+<figure><a href="join-comparison.png"><img src="join-comparison.png" alt="연결형과 모서리의 네 방향, 정사각형 타일의 조립 확대와 동일 논리 픽셀 크기"></a><figcaption>중앙은 2배 접합 조립, 맨 아래는 수평으로 이웃한 칸의 접합과 작은 표시 크기입니다.</figcaption></figure>
+<p>2배 스프라이트 좌표에서 타일 간 간격은 32픽셀입니다. 수평 연결 부재 양쪽의 경계열이 동일한지 자동으로 검사했습니다. 모서리는 서로 다른 두 접속면을 직접 작화했습니다. 수직 접합에서 상판 단차와 앞·뒤 가림은 실제 게임 엔진에서 확인해야 합니다.</p>
+<div class="scroll"><table><thead><tr><th>파일</th><th>정면</th><th>좌측</th><th>후면</th><th>우측</th></tr></thead><tbody>
+<tr><th>연결형</th><td><a href="oak-link-down.png">PNG</a></td><td><a href="oak-link-left.png">PNG</a></td><td><a href="oak-link-up.png">PNG</a></td><td><a href="oak-link-right.png">PNG</a></td></tr>
+<tr><th>모서리</th><td><a href="oak-corner-down.png">PNG</a></td><td><a href="oak-corner-left.png">PNG</a></td><td><a href="oak-corner-up.png">PNG</a></td><td><a href="oak-corner-right.png">PNG</a></td></tr>
+<tr><th>접합 시험</th><td><a href="mount-study-down.png">PNG</a></td><td><a href="mount-study-left.png">PNG</a></td><td><a href="mount-study-up.png">PNG</a></td><td><a href="mount-study-right.png">PNG</a></td></tr>
+</tbody></table></div>
+<p><a href="modules.json">피벗과 접속면 JSON</a> · <a href="file-qa.json">공식 파일 검사</a> · <a href="review.json">독립 시각 검수 관찰</a></p>
+</html>
