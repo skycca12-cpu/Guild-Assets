@@ -1995,5 +1995,46 @@
     ],
     "fixtureFourDirections": "passed",
     "gameBinding": "pending"
+  },
+  "qualityReview": {
+    "bulkProduction": "paused_for_quality_review",
+    "existingArtCounts": {
+      "불합격": 6,
+      "수정 필요": 154,
+      "합격": 3
+    },
+    "originalsPreserved": true,
+    "candidates": {
+      "adventurer-brass-map-compass": {
+        "baseline": "불합격",
+        "candidate": "합격",
+        "production": "pending"
+      },
+      "monster-basalt-serving-table": {
+        "baseline": "불합격",
+        "candidate": "합격",
+        "production": "pending"
+      },
+      "nature-bronze-crane": {
+        "baseline": "불합격",
+        "candidate": "합격",
+        "production": "pending"
+      },
+      "nature-firefly-lantern": {
+        "baseline": "불합격",
+        "candidate": "합격",
+        "production": "pending"
+      },
+      "adventurer-field-file-rack": {
+        "baseline": "불합격",
+        "candidate": "수정 필요",
+        "production": "pending"
+      },
+      "monster-iron-curio-case": {
+        "baseline": "불합격",
+        "candidate": "수정 필요",
+        "production": "pending"
+      }
+    }
   }
 }
