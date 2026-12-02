@@ -12711,7 +12711,7 @@
       "review": {
         "pending": true,
         "note": "검수 기준 커밋 `806fa8d1990f42bee77a8083cbec78a1d5793bf9` (2026-12-01). R09 / motion-v1. #2의 브람 수정과는 별개의 벨피나 신규 모션이며, 열린 이슈 및 벨피나 검색에서 동일 항목을 찾지 못함.\n\n- 기준: `docs/assets/belpina-static-down/belpina-static-down.png` (96×96 정면 정지).\n- 대상: `docs/assets/belpina-run-down/belpina_run_sheet.png`의 1~6번, 특히 `docs/assets/belpina-run-down/belpina_run_01.png`, `docs/assets/belpina-run-down/belpina_run_05.png` 실제 개별 PNG도 열어 비교. 정면 얼굴 주변 및 좌우 뿔 배치가 정지 기준보다 좁아 보임. 하중을 받는 5번에서도 머리 실루엣이 축소됨.\n- 실측: 시트의 각 96×96 셀 및 정지 PNG에서 alpha>127인 최상단부터 25행의 불투명 영역 가로 바운딩 폭을 동일 방식으로 측정. 정지 43px(전체 높이 85px), 달리기 1~6번 39/38/39/37/35/39px. 5번 전체 높이 83px인데 상단 폭 35px(-18.6%), 상단 영역 픽셀 수 793→570. 머리카락을 포함한 실루엣 측정이며 실제 두개골 크기/골격 변화의 직접 측정은 아님. 정상적인 달리기 기울임·머리카락 관성은 허용하되 정면에서 양쪽 뿔/얼굴 자체가 지나치게 좁아지는 외형 차이는 수정 대상으로 판단.\n- 수정 기준: 정면 기준 원화의 얼굴·뿔 간격·머리 비율 및 체형을 보존해 필요한 프레임만 재작화. 머리카락/의상의 자연스러운 움직임과 하중에 따른 높이 변화는 유지. 좌우/후면 달리기는 기준과 비교하되 정상 원근을 오류로 보지 말고 확인된 문제만 수정. PNG 개별 프레임·시트·GIF·JSON 및 확대/18px 출력과 루프를 재검수하고 수정 전후 증거를 남길 것. 다른 정상 에셋 재작업 불필요. 이번 검수의 실제 GIF 재생·게임 렌더링은 미검증.",
-        "at": "2026-12-01T18:34:18Z",
+        "at": "2026-12-02T16:28:51Z",
         "source": "github",
         "url": "https://github.com/skycca12-cpu/Guild-Assets/issues/14"
       }
@@ -12767,7 +12767,7 @@
       "review": {
         "pending": true,
         "note": "검수 기준 커밋 `806fa8d1990f42bee77a8083cbec78a1d5793bf9` (2026-12-01). R09 / motion-v1. #2의 브람 수정과는 별개의 벨피나 신규 모션이며, 열린 이슈 및 벨피나 검색에서 동일 항목을 찾지 못함.\n\n- 기준: `docs/assets/belpina-static-down/belpina-static-down.png` (96×96 정면 정지).\n- 대상: `docs/assets/belpina-run-down/belpina_run_sheet.png`의 1~6번, 특히 `docs/assets/belpina-run-down/belpina_run_01.png`, `docs/assets/belpina-run-down/belpina_run_05.png` 실제 개별 PNG도 열어 비교. 정면 얼굴 주변 및 좌우 뿔 배치가 정지 기준보다 좁아 보임. 하중을 받는 5번에서도 머리 실루엣이 축소됨.\n- 실측: 시트의 각 96×96 셀 및 정지 PNG에서 alpha>127인 최상단부터 25행의 불투명 영역 가로 바운딩 폭을 동일 방식으로 측정. 정지 43px(전체 높이 85px), 달리기 1~6번 39/38/39/37/35/39px. 5번 전체 높이 83px인데 상단 폭 35px(-18.6%), 상단 영역 픽셀 수 793→570. 머리카락을 포함한 실루엣 측정이며 실제 두개골 크기/골격 변화의 직접 측정은 아님. 정상적인 달리기 기울임·머리카락 관성은 허용하되 정면에서 양쪽 뿔/얼굴 자체가 지나치게 좁아지는 외형 차이는 수정 대상으로 판단.\n- 수정 기준: 정면 기준 원화의 얼굴·뿔 간격·머리 비율 및 체형을 보존해 필요한 프레임만 재작화. 머리카락/의상의 자연스러운 움직임과 하중에 따른 높이 변화는 유지. 좌우/후면 달리기는 기준과 비교하되 정상 원근을 오류로 보지 말고 확인된 문제만 수정. PNG 개별 프레임·시트·GIF·JSON 및 확대/18px 출력과 루프를 재검수하고 수정 전후 증거를 남길 것. 다른 정상 에셋 재작업 불필요. 이번 검수의 실제 GIF 재생·게임 렌더링은 미검증.",
-        "at": "2026-12-01T18:34:18Z",
+        "at": "2026-12-02T16:28:51Z",
         "source": "github",
         "url": "https://github.com/skycca12-cpu/Guild-Assets/issues/14"
       }
@@ -12823,7 +12823,7 @@
       "review": {
         "pending": true,
         "note": "검수 기준 커밋 `806fa8d1990f42bee77a8083cbec78a1d5793bf9` (2026-12-01). R09 / motion-v1. #2의 브람 수정과는 별개의 벨피나 신규 모션이며, 열린 이슈 및 벨피나 검색에서 동일 항목을 찾지 못함.\n\n- 기준: `docs/assets/belpina-static-down/belpina-static-down.png` (96×96 정면 정지).\n- 대상: `docs/assets/belpina-run-down/belpina_run_sheet.png`의 1~6번, 특히 `docs/assets/belpina-run-down/belpina_run_01.png`, `docs/assets/belpina-run-down/belpina_run_05.png` 실제 개별 PNG도 열어 비교. 정면 얼굴 주변 및 좌우 뿔 배치가 정지 기준보다 좁아 보임. 하중을 받는 5번에서도 머리 실루엣이 축소됨.\n- 실측: 시트의 각 96×96 셀 및 정지 PNG에서 alpha>127인 최상단부터 25행의 불투명 영역 가로 바운딩 폭을 동일 방식으로 측정. 정지 43px(전체 높이 85px), 달리기 1~6번 39/38/39/37/35/39px. 5번 전체 높이 83px인데 상단 폭 35px(-18.6%), 상단 영역 픽셀 수 793→570. 머리카락을 포함한 실루엣 측정이며 실제 두개골 크기/골격 변화의 직접 측정은 아님. 정상적인 달리기 기울임·머리카락 관성은 허용하되 정면에서 양쪽 뿔/얼굴 자체가 지나치게 좁아지는 외형 차이는 수정 대상으로 판단.\n- 수정 기준: 정면 기준 원화의 얼굴·뿔 간격·머리 비율 및 체형을 보존해 필요한 프레임만 재작화. 머리카락/의상의 자연스러운 움직임과 하중에 따른 높이 변화는 유지. 좌우/후면 달리기는 기준과 비교하되 정상 원근을 오류로 보지 말고 확인된 문제만 수정. PNG 개별 프레임·시트·GIF·JSON 및 확대/18px 출력과 루프를 재검수하고 수정 전후 증거를 남길 것. 다른 정상 에셋 재작업 불필요. 이번 검수의 실제 GIF 재생·게임 렌더링은 미검증.",
-        "at": "2026-12-01T18:34:18Z",
+        "at": "2026-12-02T16:28:51Z",
         "source": "github",
         "url": "https://github.com/skycca12-cpu/Guild-Assets/issues/14"
       }
@@ -70798,7 +70798,7 @@
       "review": {
         "pending": true,
         "note": "검수 기준 커밋 `806fa8d1990f42bee77a8083cbec78a1d5793bf9` (2026-12-01). R09 / motion-v1. #2의 브람 수정과는 별개의 벨피나 신규 모션이며, 열린 이슈 및 벨피나 검색에서 동일 항목을 찾지 못함.\n\n- 기준: `docs/assets/belpina-static-down/belpina-static-down.png` (96×96 정면 정지).\n- 대상: `docs/assets/belpina-run-down/belpina_run_sheet.png`의 1~6번, 특히 `docs/assets/belpina-run-down/belpina_run_01.png`, `docs/assets/belpina-run-down/belpina_run_05.png` 실제 개별 PNG도 열어 비교. 정면 얼굴 주변 및 좌우 뿔 배치가 정지 기준보다 좁아 보임. 하중을 받는 5번에서도 머리 실루엣이 축소됨.\n- 실측: 시트의 각 96×96 셀 및 정지 PNG에서 alpha>127인 최상단부터 25행의 불투명 영역 가로 바운딩 폭을 동일 방식으로 측정. 정지 43px(전체 높이 85px), 달리기 1~6번 39/38/39/37/35/39px. 5번 전체 높이 83px인데 상단 폭 35px(-18.6%), 상단 영역 픽셀 수 793→570. 머리카락을 포함한 실루엣 측정이며 실제 두개골 크기/골격 변화의 직접 측정은 아님. 정상적인 달리기 기울임·머리카락 관성은 허용하되 정면에서 양쪽 뿔/얼굴 자체가 지나치게 좁아지는 외형 차이는 수정 대상으로 판단.\n- 수정 기준: 정면 기준 원화의 얼굴·뿔 간격·머리 비율 및 체형을 보존해 필요한 프레임만 재작화. 머리카락/의상의 자연스러운 움직임과 하중에 따른 높이 변화는 유지. 좌우/후면 달리기는 기준과 비교하되 정상 원근을 오류로 보지 말고 확인된 문제만 수정. PNG 개별 프레임·시트·GIF·JSON 및 확대/18px 출력과 루프를 재검수하고 수정 전후 증거를 남길 것. 다른 정상 에셋 재작업 불필요. 이번 검수의 실제 GIF 재생·게임 렌더링은 미검증.",
-        "at": "2026-12-01T18:34:18Z",
+        "at": "2026-12-02T16:28:51Z",
         "source": "github",
         "url": "https://github.com/skycca12-cpu/Guild-Assets/issues/14"
       }
@@ -70913,7 +70913,7 @@
       "review": {
         "pending": true,
         "note": "검수 기준 커밋 `806fa8d1990f42bee77a8083cbec78a1d5793bf9` (2026-12-01). R09 / motion-v1. #2의 브람 수정과는 별개의 벨피나 신규 모션이며, 열린 이슈 및 벨피나 검색에서 동일 항목을 찾지 못함.\n\n- 기준: `docs/assets/belpina-static-down/belpina-static-down.png` (96×96 정면 정지).\n- 대상: `docs/assets/belpina-run-down/belpina_run_sheet.png`의 1~6번, 특히 `docs/assets/belpina-run-down/belpina_run_01.png`, `docs/assets/belpina-run-down/belpina_run_05.png` 실제 개별 PNG도 열어 비교. 정면 얼굴 주변 및 좌우 뿔 배치가 정지 기준보다 좁아 보임. 하중을 받는 5번에서도 머리 실루엣이 축소됨.\n- 실측: 시트의 각 96×96 셀 및 정지 PNG에서 alpha>127인 최상단부터 25행의 불투명 영역 가로 바운딩 폭을 동일 방식으로 측정. 정지 43px(전체 높이 85px), 달리기 1~6번 39/38/39/37/35/39px. 5번 전체 높이 83px인데 상단 폭 35px(-18.6%), 상단 영역 픽셀 수 793→570. 머리카락을 포함한 실루엣 측정이며 실제 두개골 크기/골격 변화의 직접 측정은 아님. 정상적인 달리기 기울임·머리카락 관성은 허용하되 정면에서 양쪽 뿔/얼굴 자체가 지나치게 좁아지는 외형 차이는 수정 대상으로 판단.\n- 수정 기준: 정면 기준 원화의 얼굴·뿔 간격·머리 비율 및 체형을 보존해 필요한 프레임만 재작화. 머리카락/의상의 자연스러운 움직임과 하중에 따른 높이 변화는 유지. 좌우/후면 달리기는 기준과 비교하되 정상 원근을 오류로 보지 말고 확인된 문제만 수정. PNG 개별 프레임·시트·GIF·JSON 및 확대/18px 출력과 루프를 재검수하고 수정 전후 증거를 남길 것. 다른 정상 에셋 재작업 불필요. 이번 검수의 실제 GIF 재생·게임 렌더링은 미검증.",
-        "at": "2026-12-01T18:34:18Z",
+        "at": "2026-12-02T16:28:51Z",
         "source": "github",
         "url": "https://github.com/skycca12-cpu/Guild-Assets/issues/14"
       }
@@ -77873,6 +77873,68 @@
         240
       ],
       "notes": "고정된 수분 점에서 얼음 결정의 뿌리가 먼저 붙고, 가장자리를 따라 짧은 줄기 끝이 성장한 후 양쪽 가지가 뻗습니다. 이미 성장한 줄기의 위치는 고정되고 끝의 밝기만 가라앉습니다."
+    },
+    {
+      "frames": 1,
+      "kind": "sprite",
+      "interaction": false,
+      "id": "exp-dwarf-ore-assay-tray",
+      "category": "생산 도구",
+      "title": "확장 · 드워프 광석 선별 시료함",
+      "size": [
+        32,
+        32
+      ],
+      "designAssumption": "세 칸의 얕은 목제 시료함에 자철석·갈철석·황철석 표본을 놓는다. 제련 전 선별용 소품이며 철 주괴와 기능을 구별한다.",
+      "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증",
+      "status": "active",
+      "files": {
+        "pngs": [
+          "exp-dwarf-ore-assay-tray.png"
+        ],
+        "metadata": "asset.json"
+      },
+      "errors": [],
+      "updated": 1796231484326105684,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "waiting",
+        "signature": "e3e8c8543890b61f9000130149f9a23162bba0e8bb560bfa18dabef6d7d21aa8"
+      },
+      "verifiedFrames": 1,
+      "notes": "세 칸의 얕은 목제 시료함에 자철석·갈철석·황철석 표본을 놓는다. 제련 전 선별용 소품이며 철 주괴와 기능을 구별한다."
+    },
+    {
+      "frames": 1,
+      "kind": "sprite",
+      "interaction": false,
+      "id": "exp-lich-calibration-tile",
+      "category": "생산 도구",
+      "title": "확장 · 리치 마법 영점 검사용 판석",
+      "size": [
+        32,
+        32
+      ],
+      "designAssumption": "마법 부여 작업 전 강도를 조회하는 청록색 판석. 청동 모서리, 무문자 방사형 무늬와 점 표식을 사용하며 전개 중 마법 효과는 별도 에셋이다.",
+      "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증",
+      "status": "active",
+      "files": {
+        "pngs": [
+          "exp-lich-calibration-tile.png"
+        ],
+        "metadata": "asset.json"
+      },
+      "errors": [],
+      "updated": 1796231484328614625,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "waiting",
+        "signature": "ce2b43ccd670458b4111907fe89771e92cce7382daec0326f008b0a2957576ea"
+      },
+      "verifiedFrames": 1,
+      "notes": "마법 부여 작업 전 강도를 조회하는 청록색 판석. 청동 모서리, 무문자 방사형 무늬와 점 표식을 사용하며 전개 중 마법 효과는 별도 에셋이다."
     }
   ],
   "categories": {
@@ -77998,12 +78060,12 @@
     },
     "생산 도구": {
       "done": 49,
-      "total": 49,
+      "total": 51,
       "framesDone": 49,
-      "framesTotal": 49,
+      "framesTotal": 51,
       "unscoped": 0,
-      "generated": 49,
-      "filePassed": 49,
+      "generated": 51,
+      "filePassed": 51,
       "visualPassed": 49,
       "failed": 0,
       "revision": 0
@@ -78107,18 +78169,21 @@
   },
   "totals": {
     "done": 1196,
-    "total": 2424,
+    "total": 2426,
     "framesDone": 2790,
-    "framesTotal": 6586,
+    "framesTotal": 6588,
     "unscoped": 0,
-    "generated": 1205,
-    "filePassed": 1205,
+    "generated": 1207,
+    "filePassed": 1207,
     "visualPassed": 1205,
     "failed": 0,
     "revision": 9
   },
   "briefing": {
-    "active": [],
+    "active": [
+      "exp-dwarf-ore-assay-tray",
+      "exp-lich-calibration-tile"
+    ],
     "revisions": [
       "belpina-reception-05",
       "belpina-reception-06",
@@ -82169,9 +82234,19 @@
     "expansionScope": {
       "status": "partial",
       "totalAssets": null,
-      "registeredAssets": 124
+      "registeredAssets": 126
     },
     "statusHistory": [
+      {
+        "at": "2026-12-02T17:17:29.852391+00:00",
+        "title": "확장 · 드워프 광석 선별 시료함 · 대기 → 제작 중",
+        "detail": "제작 중"
+      },
+      {
+        "at": "2026-12-02T17:17:29.852391+00:00",
+        "title": "확장 · 리치 마법 영점 검사용 판석 · 대기 → 제작 중",
+        "detail": "제작 중"
+      },
       {
         "at": "2026-12-01T19:14:32.675747+00:00",
         "title": "접수 업무 · 완료 → 수정 필요",
@@ -82311,25 +82386,15 @@
         "at": "2026-12-01T08:41:03.045303+00:00",
         "title": "의뢰 게시판 열람 · 대기 → 완료",
         "detail": "정지 원화의 둥근 곱슬머리와 겹쳐진 회청색 망토를 살리도록 외곽과 명암을 수정했습니다. 높이 든 팔을 앞으로 뻗어 글줄을 짚고 거두는 실루엣과 두 발의 지지를 96px·18px와 두 주기의 실제 GIF에서 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
-      },
-      {
-        "at": "2026-12-01T08:41:03.045303+00:00",
-        "title": "서재 독서 · 대기 → 수정 필요",
-        "detail": "독서 F3에서 움직이는 손이 얼굴 가까이 올라가고 책장 높이의 수평 흐름이 18px에서 약합니다. 낮은 받침과 수평으로 넘기는 손을 다시 그립니다. 검수 후보 GIF 1c6c0255257e."
-      },
-      {
-        "at": "2026-12-01T08:41:03.045303+00:00",
-        "title": "방어구 정비 · 대기 → 수정 필요",
-        "detail": "방어구 정비 F2에서 F3로 넘어갈 때 18px에서 지지하는 손이 깃·소매와 겹쳐 손목을 고정하는 모양이 약합니다. 두 손의 높이와 손목의 위치를 다시 그립니다. 검수 후보 GIF 2380f8b01756."
       }
     ],
     "schedulerRun": {
-      "at": "2026-12-01T19:13:20.914779+00:00",
+      "at": "2026-12-02T17:16:06.789293+00:00",
       "status": "produced",
-      "detail": "이번 실행 신규 검수 통과 11개·52프레임. adventurer-05-common-508 4프레임, adventurer-05-common-509 4프레임, adventurer-05-common-512 4프레임, adventurer-05-common-513 4프레임, adventurer-05-common-515 4프레임, adventurer-05-common-516 4프레임, adventurer-05-common-517 4프레임, exp-light-torch-ember-release 6프레임, exp-weather-courtyard-breath-wisp 6프레임, exp-livestock-heater-heat-ripple 6프레임, exp-weather-window-rime-spread 6프레임. 기존 완료 교체 0개·0프레임. 교체 없음. 새 수정 필요: belpina-reception-05, belpina-reception-06, belpina-reception-07, adventurer-05-action-01, adventurer-05-action-02, adventurer-05-action-04, adventurer-05-action-10, belpina-run-down, belpina-run-up. 첫 묶음 게시. 이전 실행의 미게시 후보 중 최신 기준 및 해시가 일치한 파일을 복구했고, 운반은 새 독립 검수도 마쳤다. #14 신규 접수 3종과 #15 새 코멘트의 좌측 4종은 재작화 중이다. 이전의 착석 시작은 3→4프레임 도약 및 얼굴 톤 차이로 보류. 실제 게임 연동 미검증.",
+      "detail": "신규 자동·독립 시각 검수 및 원격 완료 에셋 0종·0프레임. 신규 등록 후보 exp-dwarf-ore-assay-tray, exp-lich-calibration-tile 각 정지 1프레임은 자동 QA 및 원본·18px 자체 검수 통과, 독립 시각 검수 대기. 기존 가구 나침반·청동 학의 4방향씩 8 PNG는 별도 교체 후보로 게시하고 기존 집계에서 제외. #13·14·15의 직전 수정 후보 독립 재검수 대기. 다음은 후보 검수와 공개 확장 배치 검증.",
       "verifiedAssets": 1196,
       "verifiedFrames": 2790
     }
   },
-  "generatedAt": "2026-12-01T19:14:32.675747+00:00"
+  "generatedAt": "2026-12-02T17:17:29.852391+00:00"
 }

@@ -1,0 +1,19 @@
+{
+  "pngs": [
+    "exp-lich-calibration-tile.png"
+  ],
+  "notes": "마법 부여 작업 전 강도를 조회하는 청록색 판석. 청동 모서리, 무문자 방사형 무늬와 점 표식을 사용하며 전개 중 마법 효과는 별도 에셋이다.",
+  "previewScale": 1,
+  "placementPreview": {
+    "anchor": {
+      "x": 16,
+      "y": 26
+    },
+    "state": "blank-calibration",
+    "visualReferences": [
+      "exp-enchantment-bench",
+      "exp-lich-copper-inlay-spool"
+    ],
+    "integration": "미리보기 기준. 실제 시설 배치, 제작 조건과 재료 ID 미검증."
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "schedulerRun": {
+    "at": "2026-12-02T17:16:06.789293+00:00",
+    "status": "produced",
+    "detail": "신규 자동·독립 시각 검수 및 원격 완료 에셋 0종·0프레임. 신규 등록 후보 exp-dwarf-ore-assay-tray, exp-lich-calibration-tile 각 정지 1프레임은 자동 QA 및 원본·18px 자체 검수 통과, 독립 시각 검수 대기. 기존 가구 나침반·청동 학의 4방향씩 8 PNG는 별도 교체 후보로 게시하고 기존 집계에서 제외. #13·14·15의 직전 수정 후보 독립 재검수 대기. 다음은 후보 검수와 공개 확장 배치 검증.",
+    "verifiedAssets": 1196,
+    "verifiedFrames": 2790
+  },
+  "start": {
+    "done": 1196,
+    "total": 2424,
+    "framesDone": 2790,
+    "framesTotal": 6586,
+    "unscoped": 0,
+    "generated": 1205,
+    "filePassed": 1205,
+    "visualPassed": 1205,
+    "failed": 0,
+    "revision": 9
+  },
+  "final": {
+    "done": 1196,
+    "total": 2426,
+    "framesDone": 2790,
+    "framesTotal": 6588,
+    "unscoped": 0,
+    "generated": 1207,
+    "filePassed": 1207,
+    "visualPassed": 1205,
+    "failed": 0,
+    "revision": 9
+  },
+  "newFinalAssets": 0,
+  "newFinalFrames": 0,
+  "candidateFramesByAsset": {
+    "exp-dwarf-ore-assay-tray": 1,
+    "exp-lich-calibration-tile": 1
+  },
+  "furnitureReplacementCandidates": {
+    "adventurer-brass-map-compass": 4,
+    "nature-bronze-crane": 4
+  },
+  "pendingIndependent": [
+    "#13",
+    "#14",
+    "#15"
+  ]
+}

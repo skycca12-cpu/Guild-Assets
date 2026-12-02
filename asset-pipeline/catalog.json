@@ -34709,5 +34709,33 @@
     "designAssumption": "고정된 수분 점에서 얼음 결정의 뿌리가 먼저 붙고, 가장자리를 따라 짧은 줄기 끝이 성장한 후 양쪽 가지가 뻗습니다. 이미 성장한 줄기의 위치는 고정되고 끝의 밝기만 가라앉습니다.",
     "action": "weather-window-rime-spread",
     "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증"
+  },
+  {
+    "frames": 1,
+    "kind": "sprite",
+    "interaction": false,
+    "id": "exp-dwarf-ore-assay-tray",
+    "category": "생산 도구",
+    "title": "확장 · 드워프 광석 선별 시료함",
+    "size": [
+      32,
+      32
+    ],
+    "designAssumption": "세 칸의 얕은 목제 시료함에 자철석·갈철석·황철석 표본을 놓는다. 제련 전 선별용 소품이며 철 주괴와 기능을 구별한다.",
+    "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증"
+  },
+  {
+    "frames": 1,
+    "kind": "sprite",
+    "interaction": false,
+    "id": "exp-lich-calibration-tile",
+    "category": "생산 도구",
+    "title": "확장 · 리치 마법 영점 검사용 판석",
+    "size": [
+      32,
+      32
+    ],
+    "designAssumption": "마법 부여 작업 전 강도를 조회하는 청록색 판석. 청동 모서리, 무문자 방사형 무늬와 점 표식을 사용하며 전개 중 마법 효과는 별도 에셋이다.",
+    "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증"
   }
 ]
