@@ -825,6 +825,177 @@
         }
       },
       "gamePlacementReview": "Existing 1×1 cat_locker stand-in; four directions seen at normal game scale and 3× zoom."
+    },
+    {
+      "id": "monster-iron-curio-case",
+      "nameKo": "몬스터풍 철제 녹유리 진열장",
+      "themeKo": "몬스터풍",
+      "family": "진열장",
+      "plannedSlot": 1,
+      "selfVisualReview": "passed",
+      "userApproval": "pending",
+      "productionBinding": null,
+      "existingCatalogForReview": "cat_bookshelf",
+      "solid": true,
+      "placementLayer": "object",
+      "seatCount": 0,
+      "ownCatalogBehavior": "Proposed front view activation, no existing catalog role inherited",
+      "occlusion": "Sort at the back of the footprint for tall side planes; verify wrap at door access before binding.",
+      "views": {
+        "down": {
+          "file": "monster-iron-curio-case-down.png",
+          "sha256": "ae6b8d5b5a160b7d9cb8355aa1537e04b48c927cb5f56a6933ef29037a7afeb2",
+          "pixelSize": [
+            64,
+            54
+          ],
+          "pixelBounds": [
+            12,
+            6,
+            52,
+            37
+          ],
+          "tileFootprint": [
+            2,
+            1
+          ],
+          "floorPivot2x": [
+            32,
+            32
+          ],
+          "drawOffsetLogical": [
+            0,
+            -5
+          ],
+          "logicalDrawSize": [
+            32.0,
+            27.0
+          ],
+          "direction": "down",
+          "interaction": {
+            "proposedActivation": "inspect_display",
+            "frontApproachTileOffset": [
+              0,
+              1
+            ]
+          }
+        },
+        "left": {
+          "file": "monster-iron-curio-case-left.png",
+          "sha256": "0fa67414f52db5d1101b3471c96728999bfd01fdf348dc5f36ac1077386ecc5d",
+          "pixelSize": [
+            32,
+            78
+          ],
+          "pixelBounds": [
+            8,
+            9,
+            24,
+            56
+          ],
+          "tileFootprint": [
+            1,
+            2
+          ],
+          "floorPivot2x": [
+            16,
+            43
+          ],
+          "drawOffsetLogical": [
+            0,
+            -2
+          ],
+          "logicalDrawSize": [
+            16.0,
+            39.0
+          ],
+          "direction": "left",
+          "interaction": {
+            "proposedActivation": "inspect_display",
+            "frontApproachTileOffset": [
+              -1,
+              0
+            ]
+          }
+        },
+        "up": {
+          "file": "monster-iron-curio-case-up.png",
+          "sha256": "6dff98e0b621ad5df79f9c2080d968bad32bccc5c38f191afd7fe99ad0b54565",
+          "pixelSize": [
+            64,
+            54
+          ],
+          "pixelBounds": [
+            12,
+            6,
+            52,
+            37
+          ],
+          "tileFootprint": [
+            2,
+            1
+          ],
+          "floorPivot2x": [
+            32,
+            32
+          ],
+          "drawOffsetLogical": [
+            0,
+            -5
+          ],
+          "logicalDrawSize": [
+            32.0,
+            27.0
+          ],
+          "direction": "up",
+          "interaction": {
+            "proposedActivation": "inspect_display",
+            "frontApproachTileOffset": [
+              0,
+              -1
+            ]
+          }
+        },
+        "right": {
+          "file": "monster-iron-curio-case-right.png",
+          "sha256": "35ae4cec2d46713b50660a8b35f09873738531725aff051a4132fdd5aed73107",
+          "pixelSize": [
+            32,
+            78
+          ],
+          "pixelBounds": [
+            8,
+            9,
+            24,
+            56
+          ],
+          "tileFootprint": [
+            1,
+            2
+          ],
+          "floorPivot2x": [
+            16,
+            43
+          ],
+          "drawOffsetLogical": [
+            0,
+            -2
+          ],
+          "logicalDrawSize": [
+            16.0,
+            39.0
+          ],
+          "direction": "right",
+          "interaction": {
+            "proposedActivation": "inspect_display",
+            "frontApproachTileOffset": [
+              1,
+              0
+            ]
+          }
+        }
+      },
+      "gamePlacementReview": "Existing 2×1 / 1×2 footprint stand-in on approved floor. Normal and 3× game captures verified."
     }
   ],
   "plan": {
