@@ -207,6 +207,270 @@
         }
       },
       "gamePlacementReview": "actual cat_stool: 1x1, non-solid, four real single-seat offsets verified"
+    },
+    {
+      "id": "noble-velvet-bench",
+      "nameKo": "귀족풍 청록 벨벳 벤치",
+      "themeKo": "고급 귀족풍",
+      "family": "벤치",
+      "plannedSlot": 1,
+      "userApproval": "pending",
+      "selfVisualReview": "passed",
+      "source": "Original dimensional construction with four orthographic views",
+      "productionBinding": null,
+      "existingCatalogForReview": "cat_dining_table",
+      "ownCatalogBehavior": "proposed; verify two NPC routes and simultaneous reservations",
+      "solid": false,
+      "placementLayer": "object",
+      "seatCount": 2,
+      "occlusion": "For the bench validate each raised arm at the near side before seated integration.",
+      "views": {
+        "down": {
+          "file": "noble-velvet-bench-down.png",
+          "sha256": "8f5763644816f45b3d66c5e32c395df11d35725c511fdd81bba998bb38fa3c42",
+          "pixelSize": [
+            64,
+            40
+          ],
+          "pixelBounds": [
+            10,
+            11,
+            54,
+            26
+          ],
+          "tileFootprint": [
+            2,
+            1
+          ],
+          "floorPivot2x": [
+            32,
+            22
+          ],
+          "drawOffsetLogical": [
+            0,
+            0
+          ],
+          "logicalDrawSize": [
+            32.0,
+            20.0
+          ],
+          "direction": "down",
+          "seats": [
+            {
+              "tileOffset": [
+                0,
+                0
+              ],
+              "logicalOffsetFromTileCenter": [
+                3,
+                2
+              ],
+              "adjacentApproachTileOffset": [
+                0,
+                1
+              ]
+            },
+            {
+              "tileOffset": [
+                1,
+                0
+              ],
+              "logicalOffsetFromTileCenter": [
+                -3,
+                2
+              ],
+              "adjacentApproachTileOffset": [
+                0,
+                1
+              ]
+            }
+          ]
+        },
+        "left": {
+          "file": "noble-velvet-bench-left.png",
+          "sha256": "27c62489e0bff81d86dc59001abe695e5d9056cb7be989d7fdac95ab11c6b2ce",
+          "pixelSize": [
+            32,
+            68
+          ],
+          "pixelBounds": [
+            8,
+            18,
+            23,
+            53
+          ],
+          "tileFootprint": [
+            1,
+            2
+          ],
+          "floorPivot2x": [
+            16,
+            40
+          ],
+          "drawOffsetLogical": [
+            0,
+            -1
+          ],
+          "logicalDrawSize": [
+            16.0,
+            34.0
+          ],
+          "direction": "left",
+          "seats": [
+            {
+              "tileOffset": [
+                0,
+                0
+              ],
+              "logicalOffsetFromTileCenter": [
+                -2,
+                3
+              ],
+              "adjacentApproachTileOffset": [
+                -1,
+                0
+              ]
+            },
+            {
+              "tileOffset": [
+                0,
+                1
+              ],
+              "logicalOffsetFromTileCenter": [
+                -2,
+                -3
+              ],
+              "adjacentApproachTileOffset": [
+                -1,
+                0
+              ]
+            }
+          ]
+        },
+        "up": {
+          "file": "noble-velvet-bench-up.png",
+          "sha256": "49e0aac2f8e8e1908880ff430902685e0c1c8c911d0a0df4201f6e94a990dbc3",
+          "pixelSize": [
+            64,
+            40
+          ],
+          "pixelBounds": [
+            10,
+            11,
+            54,
+            26
+          ],
+          "tileFootprint": [
+            2,
+            1
+          ],
+          "floorPivot2x": [
+            32,
+            22
+          ],
+          "drawOffsetLogical": [
+            0,
+            0
+          ],
+          "logicalDrawSize": [
+            32.0,
+            20.0
+          ],
+          "direction": "up",
+          "seats": [
+            {
+              "tileOffset": [
+                0,
+                0
+              ],
+              "logicalOffsetFromTileCenter": [
+                3,
+                -2
+              ],
+              "adjacentApproachTileOffset": [
+                0,
+                -1
+              ]
+            },
+            {
+              "tileOffset": [
+                1,
+                0
+              ],
+              "logicalOffsetFromTileCenter": [
+                -3,
+                -2
+              ],
+              "adjacentApproachTileOffset": [
+                0,
+                -1
+              ]
+            }
+          ]
+        },
+        "right": {
+          "file": "noble-velvet-bench-right.png",
+          "sha256": "fee6262e0a2afd1a77f18f17728c30cd38243d2cf7b490cc425f140523a1f0e8",
+          "pixelSize": [
+            32,
+            68
+          ],
+          "pixelBounds": [
+            9,
+            18,
+            24,
+            53
+          ],
+          "tileFootprint": [
+            1,
+            2
+          ],
+          "floorPivot2x": [
+            16,
+            40
+          ],
+          "drawOffsetLogical": [
+            0,
+            -1
+          ],
+          "logicalDrawSize": [
+            16.0,
+            34.0
+          ],
+          "direction": "right",
+          "seats": [
+            {
+              "tileOffset": [
+                0,
+                0
+              ],
+              "logicalOffsetFromTileCenter": [
+                2,
+                3
+              ],
+              "adjacentApproachTileOffset": [
+                1,
+                0
+              ]
+            },
+            {
+              "tileOffset": [
+                0,
+                1
+              ],
+              "logicalOffsetFromTileCenter": [
+                2,
+                -3
+              ],
+              "adjacentApproachTileOffset": [
+                1,
+                0
+              ]
+            }
+          ]
+        }
+      },
+      "gamePlacementReview": "2x1 / 1x2 actual game canvas; cat_dining_table footprint stand-in; two bench seats are proposed"
     }
   ],
   "plan": {
