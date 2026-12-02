@@ -22,6 +22,18 @@
     "familiesCompared": 16,
     "buyableFamilies": 9,
     "placementAndRotationDirectionsVerified": 36,
-    "fullInteractionVerification": "pending"
+    "fullInteractionVerification": "pending",
+    "useLifecycleFamilies": 5,
+    "useLifecycleDirections": 20,
+    "fourDirectionSlotFacingMatch": [
+      "locker",
+      "arcade_machine"
+    ],
+    "directionIssues": [
+      "bed",
+      "bath_tub",
+      "bookshelf"
+    ],
+    "twoIndependentBathSlotsInAllFourDirections": true
   }
 }
