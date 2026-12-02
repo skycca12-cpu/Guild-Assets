@@ -1,0 +1,27 @@
+{
+  "elena": {
+    "standingViews": 4,
+    "visualSelfReview": "passed",
+    "productionBinding": "pending",
+    "userApproval": "pending",
+    "idle": {
+      "views": 4,
+      "newVariantFrames": 8,
+      "independentReview": "pending"
+    },
+    "walk": {
+      "views": 4,
+      "repaintedExistingFrames": 24,
+      "newGaitPoses": 0,
+      "status": "revision_required"
+    },
+    "verifiedGameRendererCells": 36,
+    "productionActionTransition": "pending"
+  },
+  "facilityAudit": {
+    "familiesCompared": 16,
+    "buyableFamilies": 9,
+    "placementAndRotationDirectionsVerified": 36,
+    "fullInteractionVerification": "pending"
+  }
+}
