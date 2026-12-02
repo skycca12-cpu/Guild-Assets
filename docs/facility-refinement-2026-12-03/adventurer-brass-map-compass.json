@@ -1,0 +1,136 @@
+{
+  "id": "adventurer-brass-map-compass",
+  "revision": "황동 테두리의 평행 띠를 분리. 밝은 적동 바늘과 어두운 문자판의 대비를 강화.",
+  "views": {
+    "down": {
+      "file": "adventurer-brass-map-compass-down.png",
+      "beforeSHA256": "6ad07823457176b3d498af52d2d4a70c48d6fd6cde698f2b2c21d000e55c93c8",
+      "afterSHA256": "ba493d24984af958ef6d3fd18418b34110fe7ab0bbb6e748eb47ce0be3f53c92",
+      "pixelBounds": [
+        5,
+        17,
+        27,
+        32
+      ],
+      "sourceCanvas": [
+        32,
+        46
+      ],
+      "tileFootprint": [
+        1,
+        1
+      ],
+      "floorPivot2x": [
+        16,
+        27
+      ],
+      "drawOffsetLogical": [
+        0,
+        -2.5
+      ],
+      "logicalDrawSize": [
+        16,
+        23
+      ]
+    },
+    "left": {
+      "file": "adventurer-brass-map-compass-left.png",
+      "beforeSHA256": "24677d1fd4625a37cedc8f493ec5f844a3957a4460bae6a52d83e89b00079cae",
+      "afterSHA256": "482f0a6513d2e61f6d264fe709d61b9fc97048df1d11dd4e7317f214ffc5a33c",
+      "pixelBounds": [
+        5,
+        15,
+        27,
+        32
+      ],
+      "sourceCanvas": [
+        32,
+        46
+      ],
+      "tileFootprint": [
+        1,
+        1
+      ],
+      "floorPivot2x": [
+        16,
+        27
+      ],
+      "drawOffsetLogical": [
+        0,
+        -2.5
+      ],
+      "logicalDrawSize": [
+        16,
+        23
+      ]
+    },
+    "up": {
+      "file": "adventurer-brass-map-compass-up.png",
+      "beforeSHA256": "10a57701ffeda1e5e6c5e2ec734c07a2c12641d34b01fe8c5ecc4788c4795dee",
+      "afterSHA256": "55c2036486288c5fb53aa17df48b0521e14b4eb33f01c9fa0473f3e0cc03b227",
+      "pixelBounds": [
+        5,
+        16,
+        27,
+        32
+      ],
+      "sourceCanvas": [
+        32,
+        46
+      ],
+      "tileFootprint": [
+        1,
+        1
+      ],
+      "floorPivot2x": [
+        16,
+        27
+      ],
+      "drawOffsetLogical": [
+        0,
+        -2.5
+      ],
+      "logicalDrawSize": [
+        16,
+        23
+      ]
+    },
+    "right": {
+      "file": "adventurer-brass-map-compass-right.png",
+      "beforeSHA256": "e551a993a3116b9600c49f79430fc5bd1e4b0f2670fe7c4ddd2b0e81bde4cdf6",
+      "afterSHA256": "662fe60a68313bbd9e1a71fd83f36c0cfe9b4cebb28e8404e9f01a1d910aa6b7",
+      "pixelBounds": [
+        5,
+        15,
+        27,
+        32
+      ],
+      "sourceCanvas": [
+        32,
+        46
+      ],
+      "tileFootprint": [
+        1,
+        1
+      ],
+      "floorPivot2x": [
+        16,
+        27
+      ],
+      "drawOffsetLogical": [
+        0,
+        -2.5
+      ],
+      "logicalDrawSize": [
+        16,
+        23
+      ]
+    }
+  },
+  "approvedOriginalsPreserved": true,
+  "pngVerification": "passed",
+  "selfVisualReview": "native_and_3x",
+  "independentVisualReview": "pending",
+  "productionBinding": "unchanged",
+  "gamePlacement": null
+}
