@@ -996,6 +996,193 @@
         }
       },
       "gamePlacementReview": "Existing 2×1 / 1×2 footprint stand-in on approved floor. Normal and 3× game captures verified."
+    },
+    {
+      "id": "nature-bronze-crane",
+      "nameKo": "자연풍 청동 학 조각상",
+      "themeKo": "자연풍",
+      "family": "조각상",
+      "plannedSlot": 1,
+      "userApproval": "pending",
+      "selfVisualReview": "passed",
+      "productionBinding": null,
+      "existingCatalogForReview": "cat_potted_plant",
+      "solid": true,
+      "placementLayer": "object",
+      "isDecorOnly": true,
+      "views": {
+        "down": {
+          "file": "nature-bronze-crane-down.png",
+          "sha256": "278029f5be85720ec9084bae9360cccea67db9b156fa02cf2f71003e186a4741",
+          "pixelSize": [
+            32,
+            46
+          ],
+          "pixelBounds": [
+            6,
+            14,
+            26,
+            31
+          ],
+          "tileFootprint": [
+            1,
+            1
+          ],
+          "floorPivot2x": [
+            16,
+            27
+          ],
+          "drawOffsetLogical": [
+            0,
+            -2.5
+          ],
+          "logicalDrawSize": [
+            16,
+            23
+          ],
+          "direction": "down",
+          "collision": "solid footprint",
+          "approachTiles": [],
+          "interactionAnchor": null,
+          "characterDirection": null,
+          "seatAnchor": null,
+          "sleepAnchor": null,
+          "surface": null,
+          "foregroundOcclusion": "whole solid ornament at footprint sort boundary",
+          "backgroundOcclusion": null,
+          "maxUsers": 0,
+          "requiredAnimations": []
+        },
+        "left": {
+          "file": "nature-bronze-crane-left.png",
+          "sha256": "784e28605b763cacd1a48018bb59a3ae5a872356d0fc0df84830e12dbea65ac9",
+          "pixelSize": [
+            32,
+            46
+          ],
+          "pixelBounds": [
+            9,
+            9,
+            25,
+            33
+          ],
+          "tileFootprint": [
+            1,
+            1
+          ],
+          "floorPivot2x": [
+            16,
+            27
+          ],
+          "drawOffsetLogical": [
+            0,
+            -2.5
+          ],
+          "logicalDrawSize": [
+            16,
+            23
+          ],
+          "direction": "left",
+          "collision": "solid footprint",
+          "approachTiles": [],
+          "interactionAnchor": null,
+          "characterDirection": null,
+          "seatAnchor": null,
+          "sleepAnchor": null,
+          "surface": null,
+          "foregroundOcclusion": "whole solid ornament at footprint sort boundary",
+          "backgroundOcclusion": null,
+          "maxUsers": 0,
+          "requiredAnimations": []
+        },
+        "up": {
+          "file": "nature-bronze-crane-up.png",
+          "sha256": "eed7f2427de83e4b30916533b60bf7e6bed03e0126d8703e186173b06aa42834",
+          "pixelSize": [
+            32,
+            46
+          ],
+          "pixelBounds": [
+            6,
+            8,
+            26,
+            31
+          ],
+          "tileFootprint": [
+            1,
+            1
+          ],
+          "floorPivot2x": [
+            16,
+            27
+          ],
+          "drawOffsetLogical": [
+            0,
+            -2.5
+          ],
+          "logicalDrawSize": [
+            16,
+            23
+          ],
+          "direction": "up",
+          "collision": "solid footprint",
+          "approachTiles": [],
+          "interactionAnchor": null,
+          "characterDirection": null,
+          "seatAnchor": null,
+          "sleepAnchor": null,
+          "surface": null,
+          "foregroundOcclusion": "whole solid ornament at footprint sort boundary",
+          "backgroundOcclusion": null,
+          "maxUsers": 0,
+          "requiredAnimations": []
+        },
+        "right": {
+          "file": "nature-bronze-crane-right.png",
+          "sha256": "eb559585b5e4db6d577df88219460e39b8c617ebf753cb1d5207aebcdad1d82b",
+          "pixelSize": [
+            32,
+            46
+          ],
+          "pixelBounds": [
+            7,
+            13,
+            23,
+            33
+          ],
+          "tileFootprint": [
+            1,
+            1
+          ],
+          "floorPivot2x": [
+            16,
+            27
+          ],
+          "drawOffsetLogical": [
+            0,
+            -2.5
+          ],
+          "logicalDrawSize": [
+            16,
+            23
+          ],
+          "direction": "right",
+          "collision": "solid footprint",
+          "approachTiles": [],
+          "interactionAnchor": null,
+          "characterDirection": null,
+          "seatAnchor": null,
+          "sleepAnchor": null,
+          "surface": null,
+          "foregroundOcclusion": "whole solid ornament at footprint sort boundary",
+          "backgroundOcclusion": null,
+          "maxUsers": 0,
+          "requiredAnimations": []
+        }
+      },
+      "directionArtReview": "passed",
+      "visualPreview": "live_development_game_fixture",
+      "interactionStatus": "decor_only"
     }
   ],
   "plan": {
