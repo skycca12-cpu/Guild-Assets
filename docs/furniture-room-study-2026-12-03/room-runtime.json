@@ -1,0 +1,2597 @@
+{
+  "rotation": {
+    "position": [
+      10,
+      10
+    ],
+    "stages": [
+      {
+        "ok": true,
+        "dims": [
+          1,
+          2
+        ],
+        "direction": "left",
+        "rotation": 90,
+        "reason": null
+      },
+      {
+        "ok": true,
+        "dims": [
+          2,
+          1
+        ],
+        "direction": "up",
+        "rotation": 180,
+        "reason": null
+      },
+      {
+        "ok": true,
+        "dims": [
+          1,
+          2
+        ],
+        "direction": "right",
+        "rotation": 270,
+        "reason": null
+      },
+      {
+        "ok": true,
+        "dims": [
+          2,
+          1
+        ],
+        "direction": "down",
+        "rotation": 0,
+        "reason": null
+      }
+    ]
+  },
+  "gameBuild": "36f14945749a7ef03ea09029e6563e834dfe7231",
+  "scope": "Development-only route interception; no game files edited",
+  "fixture": {
+    "ids": {
+      "table": "custom_dining_table_49",
+      "chairs": [
+        "custom_chair_52",
+        "custom_chair_67",
+        "custom_chair_58",
+        "custom_chair_64",
+        "custom_chair_55",
+        "custom_chair_61"
+      ],
+      "cabinet": "qa-dresser-static"
+    },
+    "table": [
+      12,
+      7
+    ],
+    "cabinet": [
+      9,
+      6
+    ],
+    "chair": {
+      "down": {
+        "id": "custom_chair_52",
+        "spot": {
+          "id": "custom_chair_52_s1",
+          "tileX": 12,
+          "tileY": 6,
+          "facing": "down",
+          "seatOffsetX": 0,
+          "seatOffsetY": 2,
+          "occupiedBy": null
+        }
+      },
+      "left": {
+        "id": "custom_chair_67",
+        "spot": {
+          "id": "custom_chair_67_s1",
+          "tileX": 14,
+          "tileY": 7,
+          "facing": "left",
+          "seatOffsetX": -2,
+          "seatOffsetY": 0,
+          "occupiedBy": null
+        }
+      },
+      "up": {
+        "id": "custom_chair_58",
+        "spot": {
+          "id": "custom_chair_58_s1",
+          "tileX": 12,
+          "tileY": 8,
+          "facing": "up",
+          "seatOffsetX": 0,
+          "seatOffsetY": -2,
+          "occupiedBy": null
+        }
+      },
+      "right": {
+        "id": "custom_chair_64",
+        "spot": {
+          "id": "custom_chair_64_s1",
+          "tileX": 11,
+          "tileY": 7,
+          "facing": "right",
+          "seatOffsetX": 2,
+          "seatOffsetY": 0,
+          "occupiedBy": null
+        }
+      }
+    },
+    "actor": "adv_1"
+  },
+  "stages": {
+    "down": {
+      "arrival": {
+        "facing": "down",
+        "stage": "arrival",
+        "dir": "down",
+        "state": "eating",
+        "task": "finish_meal",
+        "x": 200,
+        "y": 106,
+        "reservation": {
+          "mapId": "adventurer_guild",
+          "furnitureId": "custom_chair_52",
+          "spotId": "custom_chair_52_s1"
+        },
+        "occupant": "adv_1",
+        "spot": {
+          "id": "custom_chair_52_s1",
+          "tileX": 12,
+          "tileY": 6,
+          "facing": "down",
+          "seatOffsetX": 0,
+          "seatOffsetY": 2,
+          "occupiedBy": "adv_1"
+        },
+        "dishes": [
+          {
+            "food": "bread",
+            "ownerId": "adv_1",
+            "offsetX": 8,
+            "offsetY": 4
+          }
+        ]
+      },
+      "finish": {
+        "facing": "down",
+        "stage": "exit",
+        "dir": "down",
+        "state": "idle",
+        "task": "prepare_dungeon",
+        "x": 200,
+        "y": 106,
+        "reservation": null,
+        "occupant": null,
+        "spot": {
+          "id": "custom_chair_52_s1",
+          "tileX": 12,
+          "tileY": 6,
+          "facing": "down",
+          "seatOffsetX": 0,
+          "seatOffsetY": 2,
+          "occupiedBy": null
+        },
+        "dishes": []
+      },
+      "remainingDish": false
+    },
+    "left": {
+      "arrival": {
+        "facing": "left",
+        "stage": "arrival",
+        "dir": "left",
+        "state": "eating",
+        "task": "finish_meal",
+        "x": 230,
+        "y": 120,
+        "reservation": {
+          "mapId": "adventurer_guild",
+          "furnitureId": "custom_chair_67",
+          "spotId": "custom_chair_67_s1"
+        },
+        "occupant": "adv_1",
+        "spot": {
+          "id": "custom_chair_67_s1",
+          "tileX": 14,
+          "tileY": 7,
+          "facing": "left",
+          "seatOffsetX": -2,
+          "seatOffsetY": 0,
+          "occupiedBy": "adv_1"
+        },
+        "dishes": [
+          {
+            "food": "bread",
+            "ownerId": "adv_1",
+            "offsetX": 25,
+            "offsetY": 6
+          }
+        ]
+      },
+      "finish": {
+        "facing": "left",
+        "stage": "exit",
+        "dir": "left",
+        "state": "idle",
+        "task": "prepare_dungeon",
+        "x": 230,
+        "y": 120,
+        "reservation": null,
+        "occupant": null,
+        "spot": {
+          "id": "custom_chair_67_s1",
+          "tileX": 14,
+          "tileY": 7,
+          "facing": "left",
+          "seatOffsetX": -2,
+          "seatOffsetY": 0,
+          "occupiedBy": null
+        },
+        "dishes": []
+      },
+      "remainingDish": false
+    },
+    "up": {
+      "arrival": {
+        "facing": "up",
+        "stage": "arrival",
+        "dir": "up",
+        "state": "eating",
+        "task": "finish_meal",
+        "x": 200,
+        "y": 134,
+        "reservation": {
+          "mapId": "adventurer_guild",
+          "furnitureId": "custom_chair_58",
+          "spotId": "custom_chair_58_s1"
+        },
+        "occupant": "adv_1",
+        "spot": {
+          "id": "custom_chair_58_s1",
+          "tileX": 12,
+          "tileY": 8,
+          "facing": "up",
+          "seatOffsetX": 0,
+          "seatOffsetY": -2,
+          "occupiedBy": "adv_1"
+        },
+        "dishes": [
+          {
+            "food": "bread",
+            "ownerId": "adv_1",
+            "offsetX": 8,
+            "offsetY": 8
+          }
+        ]
+      },
+      "finish": {
+        "facing": "up",
+        "stage": "exit",
+        "dir": "up",
+        "state": "idle",
+        "task": "prepare_dungeon",
+        "x": 200,
+        "y": 134,
+        "reservation": null,
+        "occupant": null,
+        "spot": {
+          "id": "custom_chair_58_s1",
+          "tileX": 12,
+          "tileY": 8,
+          "facing": "up",
+          "seatOffsetX": 0,
+          "seatOffsetY": -2,
+          "occupiedBy": null
+        },
+        "dishes": []
+      },
+      "remainingDish": false
+    },
+    "right": {
+      "arrival": {
+        "facing": "right",
+        "stage": "arrival",
+        "dir": "right",
+        "state": "eating",
+        "task": "finish_meal",
+        "x": 186,
+        "y": 120,
+        "reservation": {
+          "mapId": "adventurer_guild",
+          "furnitureId": "custom_chair_64",
+          "spotId": "custom_chair_64_s1"
+        },
+        "occupant": "adv_1",
+        "spot": {
+          "id": "custom_chair_64_s1",
+          "tileX": 11,
+          "tileY": 7,
+          "facing": "right",
+          "seatOffsetX": 2,
+          "seatOffsetY": 0,
+          "occupiedBy": "adv_1"
+        },
+        "dishes": [
+          {
+            "food": "bread",
+            "ownerId": "adv_1",
+            "offsetX": 6,
+            "offsetY": 6
+          }
+        ]
+      },
+      "finish": {
+        "facing": "right",
+        "stage": "exit",
+        "dir": "right",
+        "state": "idle",
+        "task": "prepare_dungeon",
+        "x": 186,
+        "y": 120,
+        "reservation": null,
+        "occupant": null,
+        "spot": {
+          "id": "custom_chair_64_s1",
+          "tileX": 11,
+          "tileY": 7,
+          "facing": "right",
+          "seatOffsetX": 2,
+          "seatOffsetY": 0,
+          "occupiedBy": null
+        },
+        "dishes": []
+      },
+      "remainingDish": false
+    }
+  },
+  "shots": {
+    "room-baseline-1x": {
+      "file": "room-baseline-1x.png",
+      "sha256": "a06dd1fbeb4452ffc2cc63eebcc92467b30022b973d5e151da75be2237f73616",
+      "clip": {
+        "x": 177,
+        "y": 45,
+        "width": 860,
+        "height": 530
+      },
+      "camera": {
+        "zoom": 1,
+        "baseScale": 3.5,
+        "scale": 3.5,
+        "dpr": 1.5,
+        "offsetX": 232,
+        "offsetY": 25,
+        "viewportW": 1280,
+        "viewportH": 772,
+        "canvasW": 1920,
+        "canvasH": 1158
+      },
+      "center": [
+        607.3333333333334,
+        309.6666666666667
+      ],
+      "render": [
+        {
+          "entityId": "custom_chair_52",
+          "kind": "chair",
+          "location": "adventurer_guild",
+          "tileX": 12,
+          "tileY": 6,
+          "widthTiles": 1,
+          "heightTiles": 1,
+          "facing": "down",
+          "renderTier": "external_approved",
+          "assetId": "guild-1-12",
+          "assetVersion": "local-unversioned",
+          "fallbackUsed": false,
+          "fallbackReason": "none",
+          "isDevTemporaryFallback": false
+        },
+        {
+          "entityId": "custom_chair_55",
+          "kind": "chair",
+          "location": "adventurer_guild",
+          "tileX": 13,
+          "tileY": 6,
+          "widthTiles": 1,
+          "heightTiles": 1,
+          "facing": "down",
+          "renderTier": "external_approved",
+          "assetId": "guild-1-12",
+          "assetVersion": "local-unversioned",
+          "fallbackUsed": false,
+          "fallbackReason": "none",
+          "isDevTemporaryFallback": false
+        },
+        {
+          "entityId": "custom_chair_64",
+          "kind": "chair",
+          "location": "adventurer_guild",
+          "tileX": 11,
+          "tileY": 7,
+          "widthTiles": 1,
+          "heightTiles": 1,
+          "facing": "right",
+          "renderTier": "dev_fallback_procedural",
+          "assetId": "dev_fallback:guild-1-12",
+          "assetVersion": "dev-only",
+          "fallbackUsed": true,
+          "fallbackReason": "loading",
+          "isDevTemporaryFallback": true,
+          "suppressedByStrictGate": false
+        },
+        {
+          "entityId": "custom_chair_67",
+          "kind": "chair",
+          "location": "adventurer_guild",
+          "tileX": 14,
+          "tileY": 7,
+          "widthTiles": 1,
+          "heightTiles": 1,
+          "facing": "left",
+          "renderTier": "dev_fallback_procedural",
+          "assetId": "dev_fallback:guild-1-12",
+          "assetVersion": "dev-only",
+          "fallbackUsed": true,
+          "fallbackReason": "loading",
+          "isDevTemporaryFallback": true,
+          "suppressedByStrictGate": false
+        },
+        {
+          "entityId": "custom_dining_table_49",
+          "kind": "dining_table",
+          "location": "adventurer_guild",
+          "tileX": 12,
+          "tileY": 7,
+          "widthTiles": 2,
+          "heightTiles": 1,
+          "facing": "down",
+          "renderTier": "external_approved",
+          "assetId": "guild-1-11",
+          "assetVersion": "local-unversioned",
+          "fallbackUsed": false,
+          "fallbackReason": "none",
+          "isDevTemporaryFallback": false
+        },
+        {
+          "entityId": "custom_chair_58",
+          "kind": "chair",
+          "location": "adventurer_guild",
+          "tileX": 12,
+          "tileY": 8,
+          "widthTiles": 1,
+          "heightTiles": 1,
+          "facing": "up",
+          "renderTier": "dev_fallback_procedural",
+          "assetId": "dev_fallback:guild-1-12",
+          "assetVersion": "dev-only",
+          "fallbackUsed": true,
+          "fallbackReason": "loading",
+          "isDevTemporaryFallback": true,
+          "suppressedByStrictGate": false
+        },
+        {
+          "entityId": "custom_chair_61",
+          "kind": "chair",
+          "location": "adventurer_guild",
+          "tileX": 13,
+          "tileY": 8,
+          "widthTiles": 1,
+          "heightTiles": 1,
+          "facing": "up",
+          "renderTier": "dev_fallback_procedural",
+          "assetId": "dev_fallback:guild-1-12",
+          "assetVersion": "dev-only",
+          "fallbackUsed": true,
+          "fallbackReason": "loading",
+          "isDevTemporaryFallback": true,
+          "suppressedByStrictGate": false
+        }
+      ],
+      "replacement": {
+        "qa-dresser-static": {
+          "file": "legacy-dresser-down.png",
+          "source": [
+            64,
+            40
+          ],
+          "dest": [
+            144,
+            88,
+            32,
+            20
+          ]
+        }
+      },
+      "floor": [
+        {
+          "location": "adventurer_guild",
+          "tileKind": "wood_floor",
+          "count": 128,
+          "renderTier": "approved_procedural_floor_master",
+          "generatorId": "sprites.ts:drawTile/hd_wood_floor_v3_{0,1}",
+          "isApprovedFloorMaster": true
+        },
+        {
+          "location": "adventurer_guild",
+          "tileKind": "wood_floor_dark",
+          "count": 186,
+          "renderTier": "approved_procedural_floor_master",
+          "generatorId": "sprites.ts:drawTile/hd_wood_dark_v3_{0,1}",
+          "isApprovedFloorMaster": true
+        }
+      ]
+    },
+    "room-footprint-1x": {
+      "file": "room-footprint-1x.png",
+      "sha256": "a8932dc143f87182da90e0a309b3a6a397d95aac39a9743ccb1090adc81744e0",
+      "clip": {
+        "x": 177,
+        "y": 45,
+        "width": 860,
+        "height": 530
+      },
+      "camera": {
+        "zoom": 1,
+        "baseScale": 3.5,
+        "scale": 3.5,
+        "dpr": 1.5,
+        "offsetX": 232,
+        "offsetY": 25,
+        "viewportW": 1280,
+        "viewportH": 772,
+        "canvasW": 1920,
+        "canvasH": 1158
+      },
+      "center": [
+        607.3333333333334,
+        309.6666666666667
+      ],
+      "render": [],
+      "replacement": {
+        "custom_chair_52": {
+          "file": "room-chair-down.png",
+          "source": [
+            32,
+            36
+          ],
+          "dest": [
+            192,
+            96,
+            16,
+            16
+          ]
+        },
+        "custom_chair_55": {
+          "file": "room-chair-down.png",
+          "source": [
+            32,
+            36
+          ],
+          "dest": [
+            208,
+            96,
+            16,
+            16
+          ]
+        },
+        "qa-dresser-static": {
+          "file": "aligned-dresser-down.png",
+          "source": [
+            64,
+            40
+          ],
+          "dest": [
+            144,
+            88,
+            32,
+            20
+          ]
+        },
+        "custom_chair_64": {
+          "file": "room-chair-right.png",
+          "source": [
+            32,
+            36
+          ],
+          "dest": [
+            176,
+            112,
+            16,
+            16
+          ]
+        },
+        "custom_chair_67": {
+          "file": "room-chair-left.png",
+          "source": [
+            32,
+            36
+          ],
+          "dest": [
+            224,
+            112,
+            16,
+            16
+          ]
+        },
+        "custom_dining_table_49": {
+          "file": "room-table-down.png",
+          "source": [
+            64,
+            40
+          ],
+          "dest": [
+            192,
+            112,
+            32,
+            16
+          ]
+        },
+        "custom_chair_58": {
+          "file": "room-chair-up.png",
+          "source": [
+            32,
+            36
+          ],
+          "dest": [
+            192,
+            128,
+            16,
+            16
+          ]
+        },
+        "custom_chair_61": {
+          "file": "room-chair-up.png",
+          "source": [
+            32,
+            36
+          ],
+          "dest": [
+            208,
+            128,
+            16,
+            16
+          ]
+        }
+      },
+      "floor": [
+        {
+          "location": "adventurer_guild",
+          "tileKind": "wood_floor",
+          "count": 128,
+          "renderTier": "approved_procedural_floor_master",
+          "generatorId": "sprites.ts:drawTile/hd_wood_floor_v3_{0,1}",
+          "isApprovedFloorMaster": true
+        },
+        {
+          "location": "adventurer_guild",
+          "tileKind": "wood_floor_dark",
+          "count": 186,
+          "renderTier": "approved_procedural_floor_master",
+          "generatorId": "sprites.ts:drawTile/hd_wood_dark_v3_{0,1}",
+          "isApprovedFloorMaster": true
+        }
+      ]
+    },
+    "room-native-1x": {
+      "file": "room-native-1x.png",
+      "sha256": "fcbc1878bd79e7d821fc1c6119b980b472ec0a77ce368032ad2b1e39631a1430",
+      "clip": {
+        "x": 177,
+        "y": 45,
+        "width": 860,
+        "height": 530
+      },
+      "camera": {
+        "zoom": 1,
+        "baseScale": 3.5,
+        "scale": 3.5,
+        "dpr": 1.5,
+        "offsetX": 232,
+        "offsetY": 25,
+        "viewportW": 1280,
+        "viewportH": 772,
+        "canvasW": 1920,
+        "canvasH": 1158
+      },
+      "center": [
+        607.3333333333334,
+        309.6666666666667
+      ],
+      "render": [],
+      "replacement": {
+        "custom_chair_52": {
+          "file": "room-chair-down.png",
+          "source": [
+            32,
+            36
+          ],
+          "dest": [
+            192,
+            94,
+            16,
+            18
+          ]
+        },
+        "custom_chair_55": {
+          "file": "room-chair-down.png",
+          "source": [
+            32,
+            36
+          ],
+          "dest": [
+            208,
+            94,
+            16,
+            18
+          ]
+        },
+        "qa-dresser-static": {
+          "file": "aligned-dresser-down.png",
+          "source": [
+            64,
+            40
+          ],
+          "dest": [
+            144,
+            88,
+            32,
+            20
+          ]
+        },
+        "custom_chair_64": {
+          "file": "room-chair-right.png",
+          "source": [
+            32,
+            36
+          ],
+          "dest": [
+            176,
+            110,
+            16,
+            18
+          ]
+        },
+        "custom_chair_67": {
+          "file": "room-chair-left.png",
+          "source": [
+            32,
+            36
+          ],
+          "dest": [
+            224,
+            110,
+            16,
+            18
+          ]
+        },
+        "custom_dining_table_49": {
+          "file": "room-table-down.png",
+          "source": [
+            64,
+            40
+          ],
+          "dest": [
+            192,
+            108,
+            32,
+            20
+          ]
+        },
+        "custom_chair_58": {
+          "file": "room-chair-up.png",
+          "source": [
+            32,
+            36
+          ],
+          "dest": [
+            192,
+            126,
+            16,
+            18
+          ]
+        },
+        "custom_chair_61": {
+          "file": "room-chair-up.png",
+          "source": [
+            32,
+            36
+          ],
+          "dest": [
+            208,
+            126,
+            16,
+            18
+          ]
+        }
+      },
+      "floor": [
+        {
+          "location": "adventurer_guild",
+          "tileKind": "wood_floor",
+          "count": 128,
+          "renderTier": "approved_procedural_floor_master",
+          "generatorId": "sprites.ts:drawTile/hd_wood_floor_v3_{0,1}",
+          "isApprovedFloorMaster": true
+        },
+        {
+          "location": "adventurer_guild",
+          "tileKind": "wood_floor_dark",
+          "count": 186,
+          "renderTier": "approved_procedural_floor_master",
+          "generatorId": "sprites.ts:drawTile/hd_wood_dark_v3_{0,1}",
+          "isApprovedFloorMaster": true
+        }
+      ]
+    },
+    "room-baseline-zoom": {
+      "file": "room-baseline-zoom.png",
+      "sha256": "6eff0bd2b1f7db08c655fc5affc14adf36cb84546d5b5ab8d7b2d1eb168e748a",
+      "clip": {
+        "x": 183,
+        "y": 53,
+        "width": 850,
+        "height": 520
+      },
+      "camera": {
+        "zoom": 2.3,
+        "baseScale": 3.5,
+        "scale": 8,
+        "dpr": 1.5,
+        "offsetX": -640,
+        "offsetY": -442,
+        "viewportW": 1280,
+        "viewportH": 772,
+        "canvasW": 1920,
+        "canvasH": 1158
+      },
+      "center": [
+        608,
+        313.3333333333333
+      ],
+      "render": [
+        {
+          "entityId": "custom_chair_52",
+          "kind": "chair",
+          "location": "adventurer_guild",
+          "tileX": 12,
+          "tileY": 6,
+          "widthTiles": 1,
+          "heightTiles": 1,
+          "facing": "down",
+          "renderTier": "external_approved",
+          "assetId": "guild-1-12",
+          "assetVersion": "local-unversioned",
+          "fallbackUsed": false,
+          "fallbackReason": "none",
+          "isDevTemporaryFallback": false
+        },
+        {
+          "entityId": "custom_chair_55",
+          "kind": "chair",
+          "location": "adventurer_guild",
+          "tileX": 13,
+          "tileY": 6,
+          "widthTiles": 1,
+          "heightTiles": 1,
+          "facing": "down",
+          "renderTier": "external_approved",
+          "assetId": "guild-1-12",
+          "assetVersion": "local-unversioned",
+          "fallbackUsed": false,
+          "fallbackReason": "none",
+          "isDevTemporaryFallback": false
+        },
+        {
+          "entityId": "custom_chair_64",
+          "kind": "chair",
+          "location": "adventurer_guild",
+          "tileX": 11,
+          "tileY": 7,
+          "widthTiles": 1,
+          "heightTiles": 1,
+          "facing": "right",
+          "renderTier": "dev_fallback_procedural",
+          "assetId": "dev_fallback:guild-1-12",
+          "assetVersion": "dev-only",
+          "fallbackUsed": true,
+          "fallbackReason": "loading",
+          "isDevTemporaryFallback": true,
+          "suppressedByStrictGate": false
+        },
+        {
+          "entityId": "custom_chair_67",
+          "kind": "chair",
+          "location": "adventurer_guild",
+          "tileX": 14,
+          "tileY": 7,
+          "widthTiles": 1,
+          "heightTiles": 1,
+          "facing": "left",
+          "renderTier": "dev_fallback_procedural",
+          "assetId": "dev_fallback:guild-1-12",
+          "assetVersion": "dev-only",
+          "fallbackUsed": true,
+          "fallbackReason": "loading",
+          "isDevTemporaryFallback": true,
+          "suppressedByStrictGate": false
+        },
+        {
+          "entityId": "custom_dining_table_49",
+          "kind": "dining_table",
+          "location": "adventurer_guild",
+          "tileX": 12,
+          "tileY": 7,
+          "widthTiles": 2,
+          "heightTiles": 1,
+          "facing": "down",
+          "renderTier": "external_approved",
+          "assetId": "guild-1-11",
+          "assetVersion": "local-unversioned",
+          "fallbackUsed": false,
+          "fallbackReason": "none",
+          "isDevTemporaryFallback": false
+        },
+        {
+          "entityId": "custom_chair_58",
+          "kind": "chair",
+          "location": "adventurer_guild",
+          "tileX": 12,
+          "tileY": 8,
+          "widthTiles": 1,
+          "heightTiles": 1,
+          "facing": "up",
+          "renderTier": "dev_fallback_procedural",
+          "assetId": "dev_fallback:guild-1-12",
+          "assetVersion": "dev-only",
+          "fallbackUsed": true,
+          "fallbackReason": "loading",
+          "isDevTemporaryFallback": true,
+          "suppressedByStrictGate": false
+        },
+        {
+          "entityId": "custom_chair_61",
+          "kind": "chair",
+          "location": "adventurer_guild",
+          "tileX": 13,
+          "tileY": 8,
+          "widthTiles": 1,
+          "heightTiles": 1,
+          "facing": "up",
+          "renderTier": "dev_fallback_procedural",
+          "assetId": "dev_fallback:guild-1-12",
+          "assetVersion": "dev-only",
+          "fallbackUsed": true,
+          "fallbackReason": "loading",
+          "isDevTemporaryFallback": true,
+          "suppressedByStrictGate": false
+        }
+      ],
+      "replacement": {
+        "qa-dresser-static": {
+          "file": "legacy-dresser-down.png",
+          "source": [
+            64,
+            40
+          ],
+          "dest": [
+            144,
+            88,
+            32,
+            20
+          ]
+        }
+      },
+      "floor": [
+        {
+          "location": "adventurer_guild",
+          "tileKind": "wood_floor",
+          "count": 128,
+          "renderTier": "approved_procedural_floor_master",
+          "generatorId": "sprites.ts:drawTile/hd_wood_floor_v3_{0,1}",
+          "isApprovedFloorMaster": true
+        },
+        {
+          "location": "adventurer_guild",
+          "tileKind": "wood_floor_dark",
+          "count": 186,
+          "renderTier": "approved_procedural_floor_master",
+          "generatorId": "sprites.ts:drawTile/hd_wood_dark_v3_{0,1}",
+          "isApprovedFloorMaster": true
+        }
+      ]
+    },
+    "room-footprint-zoom": {
+      "file": "room-footprint-zoom.png",
+      "sha256": "de277f19d9f8f43644ab14b3da818b2eb2a281109201993247080fbaf67d1d39",
+      "clip": {
+        "x": 183,
+        "y": 53,
+        "width": 850,
+        "height": 520
+      },
+      "camera": {
+        "zoom": 2.3,
+        "baseScale": 3.5,
+        "scale": 8,
+        "dpr": 1.5,
+        "offsetX": -640,
+        "offsetY": -442,
+        "viewportW": 1280,
+        "viewportH": 772,
+        "canvasW": 1920,
+        "canvasH": 1158
+      },
+      "center": [
+        608,
+        313.3333333333333
+      ],
+      "render": [],
+      "replacement": {
+        "custom_chair_52": {
+          "file": "room-chair-down.png",
+          "source": [
+            32,
+            36
+          ],
+          "dest": [
+            192,
+            96,
+            16,
+            16
+          ]
+        },
+        "custom_chair_55": {
+          "file": "room-chair-down.png",
+          "source": [
+            32,
+            36
+          ],
+          "dest": [
+            208,
+            96,
+            16,
+            16
+          ]
+        },
+        "qa-dresser-static": {
+          "file": "aligned-dresser-down.png",
+          "source": [
+            64,
+            40
+          ],
+          "dest": [
+            144,
+            88,
+            32,
+            20
+          ]
+        },
+        "custom_chair_64": {
+          "file": "room-chair-right.png",
+          "source": [
+            32,
+            36
+          ],
+          "dest": [
+            176,
+            112,
+            16,
+            16
+          ]
+        },
+        "custom_chair_67": {
+          "file": "room-chair-left.png",
+          "source": [
+            32,
+            36
+          ],
+          "dest": [
+            224,
+            112,
+            16,
+            16
+          ]
+        },
+        "custom_dining_table_49": {
+          "file": "room-table-down.png",
+          "source": [
+            64,
+            40
+          ],
+          "dest": [
+            192,
+            112,
+            32,
+            16
+          ]
+        },
+        "custom_chair_58": {
+          "file": "room-chair-up.png",
+          "source": [
+            32,
+            36
+          ],
+          "dest": [
+            192,
+            128,
+            16,
+            16
+          ]
+        },
+        "custom_chair_61": {
+          "file": "room-chair-up.png",
+          "source": [
+            32,
+            36
+          ],
+          "dest": [
+            208,
+            128,
+            16,
+            16
+          ]
+        }
+      },
+      "floor": [
+        {
+          "location": "adventurer_guild",
+          "tileKind": "wood_floor",
+          "count": 128,
+          "renderTier": "approved_procedural_floor_master",
+          "generatorId": "sprites.ts:drawTile/hd_wood_floor_v3_{0,1}",
+          "isApprovedFloorMaster": true
+        },
+        {
+          "location": "adventurer_guild",
+          "tileKind": "wood_floor_dark",
+          "count": 186,
+          "renderTier": "approved_procedural_floor_master",
+          "generatorId": "sprites.ts:drawTile/hd_wood_dark_v3_{0,1}",
+          "isApprovedFloorMaster": true
+        }
+      ]
+    },
+    "room-native-zoom": {
+      "file": "room-native-zoom.png",
+      "sha256": "b46d9176f0797bf33a296eac71624f93a87b129d5044c46446047cfa030a254b",
+      "clip": {
+        "x": 183,
+        "y": 53,
+        "width": 850,
+        "height": 520
+      },
+      "camera": {
+        "zoom": 2.3,
+        "baseScale": 3.5,
+        "scale": 8,
+        "dpr": 1.5,
+        "offsetX": -640,
+        "offsetY": -442,
+        "viewportW": 1280,
+        "viewportH": 772,
+        "canvasW": 1920,
+        "canvasH": 1158
+      },
+      "center": [
+        608,
+        313.3333333333333
+      ],
+      "render": [],
+      "replacement": {
+        "custom_chair_52": {
+          "file": "room-chair-down.png",
+          "source": [
+            32,
+            36
+          ],
+          "dest": [
+            192,
+            94,
+            16,
+            18
+          ]
+        },
+        "custom_chair_55": {
+          "file": "room-chair-down.png",
+          "source": [
+            32,
+            36
+          ],
+          "dest": [
+            208,
+            94,
+            16,
+            18
+          ]
+        },
+        "qa-dresser-static": {
+          "file": "aligned-dresser-down.png",
+          "source": [
+            64,
+            40
+          ],
+          "dest": [
+            144,
+            88,
+            32,
+            20
+          ]
+        },
+        "custom_chair_64": {
+          "file": "room-chair-right.png",
+          "source": [
+            32,
+            36
+          ],
+          "dest": [
+            176,
+            110,
+            16,
+            18
+          ]
+        },
+        "custom_chair_67": {
+          "file": "room-chair-left.png",
+          "source": [
+            32,
+            36
+          ],
+          "dest": [
+            224,
+            110,
+            16,
+            18
+          ]
+        },
+        "custom_dining_table_49": {
+          "file": "room-table-down.png",
+          "source": [
+            64,
+            40
+          ],
+          "dest": [
+            192,
+            108,
+            32,
+            20
+          ]
+        },
+        "custom_chair_58": {
+          "file": "room-chair-up.png",
+          "source": [
+            32,
+            36
+          ],
+          "dest": [
+            192,
+            126,
+            16,
+            18
+          ]
+        },
+        "custom_chair_61": {
+          "file": "room-chair-up.png",
+          "source": [
+            32,
+            36
+          ],
+          "dest": [
+            208,
+            126,
+            16,
+            18
+          ]
+        }
+      },
+      "floor": [
+        {
+          "location": "adventurer_guild",
+          "tileKind": "wood_floor",
+          "count": 128,
+          "renderTier": "approved_procedural_floor_master",
+          "generatorId": "sprites.ts:drawTile/hd_wood_floor_v3_{0,1}",
+          "isApprovedFloorMaster": true
+        },
+        {
+          "location": "adventurer_guild",
+          "tileKind": "wood_floor_dark",
+          "count": 186,
+          "renderTier": "approved_procedural_floor_master",
+          "generatorId": "sprites.ts:drawTile/hd_wood_dark_v3_{0,1}",
+          "isApprovedFloorMaster": true
+        }
+      ]
+    },
+    "meal-down": {
+      "file": "meal-down.png",
+      "sha256": "b88e66ee45cc41fd926e14450bfceab545d2521d7f90d23be01d7b55447b8bc8",
+      "clip": {
+        "x": 183,
+        "y": 53,
+        "width": 850,
+        "height": 520
+      },
+      "camera": {
+        "zoom": 2.3,
+        "baseScale": 3.5,
+        "scale": 8,
+        "dpr": 1.5,
+        "offsetX": -640,
+        "offsetY": -442,
+        "viewportW": 1280,
+        "viewportH": 772,
+        "canvasW": 1920,
+        "canvasH": 1158
+      },
+      "center": [
+        608,
+        313.3333333333333
+      ],
+      "render": [],
+      "replacement": {
+        "custom_chair_52": {
+          "file": "room-chair-down.png",
+          "source": [
+            32,
+            36
+          ],
+          "dest": [
+            192,
+            94,
+            16,
+            18
+          ]
+        },
+        "custom_chair_55": {
+          "file": "room-chair-down.png",
+          "source": [
+            32,
+            36
+          ],
+          "dest": [
+            208,
+            94,
+            16,
+            18
+          ]
+        },
+        "qa-dresser-static": {
+          "file": "aligned-dresser-down.png",
+          "source": [
+            64,
+            40
+          ],
+          "dest": [
+            144,
+            88,
+            32,
+            20
+          ]
+        },
+        "custom_chair_64": {
+          "file": "room-chair-right.png",
+          "source": [
+            32,
+            36
+          ],
+          "dest": [
+            176,
+            110,
+            16,
+            18
+          ]
+        },
+        "custom_chair_67": {
+          "file": "room-chair-left.png",
+          "source": [
+            32,
+            36
+          ],
+          "dest": [
+            224,
+            110,
+            16,
+            18
+          ]
+        },
+        "custom_dining_table_49": {
+          "file": "room-table-down.png",
+          "source": [
+            64,
+            40
+          ],
+          "dest": [
+            192,
+            108,
+            32,
+            20
+          ]
+        },
+        "custom_chair_58": {
+          "file": "room-chair-up.png",
+          "source": [
+            32,
+            36
+          ],
+          "dest": [
+            192,
+            126,
+            16,
+            18
+          ]
+        },
+        "custom_chair_61": {
+          "file": "room-chair-up.png",
+          "source": [
+            32,
+            36
+          ],
+          "dest": [
+            208,
+            126,
+            16,
+            18
+          ]
+        }
+      },
+      "floor": [
+        {
+          "location": "adventurer_guild",
+          "tileKind": "wood_floor",
+          "count": 128,
+          "renderTier": "approved_procedural_floor_master",
+          "generatorId": "sprites.ts:drawTile/hd_wood_floor_v3_{0,1}",
+          "isApprovedFloorMaster": true
+        },
+        {
+          "location": "adventurer_guild",
+          "tileKind": "wood_floor_dark",
+          "count": 186,
+          "renderTier": "approved_procedural_floor_master",
+          "generatorId": "sprites.ts:drawTile/hd_wood_dark_v3_{0,1}",
+          "isApprovedFloorMaster": true
+        }
+      ]
+    },
+    "meal-fit-down": {
+      "file": "meal-fit-down.png",
+      "sha256": "abde97b80d098fb67ad505f6eb85bf26ccc16b4730bd54ed58fa555a8b60fd10",
+      "clip": {
+        "x": 183,
+        "y": 53,
+        "width": 850,
+        "height": 520
+      },
+      "camera": {
+        "zoom": 2.3,
+        "baseScale": 3.5,
+        "scale": 8,
+        "dpr": 1.5,
+        "offsetX": -640,
+        "offsetY": -442,
+        "viewportW": 1280,
+        "viewportH": 772,
+        "canvasW": 1920,
+        "canvasH": 1158
+      },
+      "center": [
+        608,
+        313.3333333333333
+      ],
+      "render": [],
+      "replacement": {
+        "custom_chair_52": {
+          "file": "room-chair-down.png",
+          "source": [
+            32,
+            36
+          ],
+          "dest": [
+            192,
+            94,
+            16,
+            18
+          ]
+        },
+        "custom_chair_55": {
+          "file": "room-chair-down.png",
+          "source": [
+            32,
+            36
+          ],
+          "dest": [
+            208,
+            94,
+            16,
+            18
+          ]
+        },
+        "qa-dresser-static": {
+          "file": "aligned-dresser-down.png",
+          "source": [
+            64,
+            40
+          ],
+          "dest": [
+            144,
+            88,
+            32,
+            20
+          ]
+        },
+        "custom_chair_64": {
+          "file": "room-chair-right.png",
+          "source": [
+            32,
+            36
+          ],
+          "dest": [
+            176,
+            110,
+            16,
+            18
+          ]
+        },
+        "custom_chair_67": {
+          "file": "room-chair-left.png",
+          "source": [
+            32,
+            36
+          ],
+          "dest": [
+            224,
+            110,
+            16,
+            18
+          ]
+        },
+        "custom_dining_table_49": {
+          "file": "room-table-down.png",
+          "source": [
+            64,
+            40
+          ],
+          "dest": [
+            192,
+            108,
+            32,
+            20
+          ],
+          "mealVisualStudy": {
+            "source": [
+              12,
+              12
+            ],
+            "logicalDraw": [
+              8,
+              8
+            ],
+            "originalAnchor": [
+              200,
+              116
+            ],
+            "displayAnchor": [
+              200,
+              116
+            ]
+          }
+        },
+        "custom_chair_58": {
+          "file": "room-chair-up.png",
+          "source": [
+            32,
+            36
+          ],
+          "dest": [
+            192,
+            126,
+            16,
+            18
+          ]
+        },
+        "custom_chair_61": {
+          "file": "room-chair-up.png",
+          "source": [
+            32,
+            36
+          ],
+          "dest": [
+            208,
+            126,
+            16,
+            18
+          ]
+        }
+      },
+      "floor": [
+        {
+          "location": "adventurer_guild",
+          "tileKind": "wood_floor",
+          "count": 128,
+          "renderTier": "approved_procedural_floor_master",
+          "generatorId": "sprites.ts:drawTile/hd_wood_floor_v3_{0,1}",
+          "isApprovedFloorMaster": true
+        },
+        {
+          "location": "adventurer_guild",
+          "tileKind": "wood_floor_dark",
+          "count": 186,
+          "renderTier": "approved_procedural_floor_master",
+          "generatorId": "sprites.ts:drawTile/hd_wood_dark_v3_{0,1}",
+          "isApprovedFloorMaster": true
+        }
+      ]
+    },
+    "meal-left": {
+      "file": "meal-left.png",
+      "sha256": "67854ecb82f106f0cf7f6e188832d685199916487a621cb1df7fc9a76476b01b",
+      "clip": {
+        "x": 183,
+        "y": 53,
+        "width": 850,
+        "height": 520
+      },
+      "camera": {
+        "zoom": 2.3,
+        "baseScale": 3.5,
+        "scale": 8,
+        "dpr": 1.5,
+        "offsetX": -640,
+        "offsetY": -442,
+        "viewportW": 1280,
+        "viewportH": 772,
+        "canvasW": 1920,
+        "canvasH": 1158
+      },
+      "center": [
+        608,
+        313.3333333333333
+      ],
+      "render": [],
+      "replacement": {
+        "custom_chair_52": {
+          "file": "room-chair-down.png",
+          "source": [
+            32,
+            36
+          ],
+          "dest": [
+            192,
+            94,
+            16,
+            18
+          ]
+        },
+        "custom_chair_55": {
+          "file": "room-chair-down.png",
+          "source": [
+            32,
+            36
+          ],
+          "dest": [
+            208,
+            94,
+            16,
+            18
+          ]
+        },
+        "qa-dresser-static": {
+          "file": "aligned-dresser-down.png",
+          "source": [
+            64,
+            40
+          ],
+          "dest": [
+            144,
+            88,
+            32,
+            20
+          ]
+        },
+        "custom_chair_64": {
+          "file": "room-chair-right.png",
+          "source": [
+            32,
+            36
+          ],
+          "dest": [
+            176,
+            110,
+            16,
+            18
+          ]
+        },
+        "custom_chair_67": {
+          "file": "room-chair-left.png",
+          "source": [
+            32,
+            36
+          ],
+          "dest": [
+            224,
+            110,
+            16,
+            18
+          ]
+        },
+        "custom_dining_table_49": {
+          "file": "room-table-down.png",
+          "source": [
+            64,
+            40
+          ],
+          "dest": [
+            192,
+            108,
+            32,
+            20
+          ]
+        },
+        "custom_chair_58": {
+          "file": "room-chair-up.png",
+          "source": [
+            32,
+            36
+          ],
+          "dest": [
+            192,
+            126,
+            16,
+            18
+          ]
+        },
+        "custom_chair_61": {
+          "file": "room-chair-up.png",
+          "source": [
+            32,
+            36
+          ],
+          "dest": [
+            208,
+            126,
+            16,
+            18
+          ]
+        }
+      },
+      "floor": [
+        {
+          "location": "adventurer_guild",
+          "tileKind": "wood_floor",
+          "count": 128,
+          "renderTier": "approved_procedural_floor_master",
+          "generatorId": "sprites.ts:drawTile/hd_wood_floor_v3_{0,1}",
+          "isApprovedFloorMaster": true
+        },
+        {
+          "location": "adventurer_guild",
+          "tileKind": "wood_floor_dark",
+          "count": 186,
+          "renderTier": "approved_procedural_floor_master",
+          "generatorId": "sprites.ts:drawTile/hd_wood_dark_v3_{0,1}",
+          "isApprovedFloorMaster": true
+        }
+      ]
+    },
+    "meal-fit-left": {
+      "file": "meal-fit-left.png",
+      "sha256": "3dada31d5d69dc4ea7641cc26c2ed6d317542b1dea73b184ecd9f806b3c115a8",
+      "clip": {
+        "x": 183,
+        "y": 53,
+        "width": 850,
+        "height": 520
+      },
+      "camera": {
+        "zoom": 2.3,
+        "baseScale": 3.5,
+        "scale": 8,
+        "dpr": 1.5,
+        "offsetX": -640,
+        "offsetY": -442,
+        "viewportW": 1280,
+        "viewportH": 772,
+        "canvasW": 1920,
+        "canvasH": 1158
+      },
+      "center": [
+        608,
+        313.3333333333333
+      ],
+      "render": [],
+      "replacement": {
+        "custom_chair_52": {
+          "file": "room-chair-down.png",
+          "source": [
+            32,
+            36
+          ],
+          "dest": [
+            192,
+            94,
+            16,
+            18
+          ]
+        },
+        "custom_chair_55": {
+          "file": "room-chair-down.png",
+          "source": [
+            32,
+            36
+          ],
+          "dest": [
+            208,
+            94,
+            16,
+            18
+          ]
+        },
+        "qa-dresser-static": {
+          "file": "aligned-dresser-down.png",
+          "source": [
+            64,
+            40
+          ],
+          "dest": [
+            144,
+            88,
+            32,
+            20
+          ]
+        },
+        "custom_chair_64": {
+          "file": "room-chair-right.png",
+          "source": [
+            32,
+            36
+          ],
+          "dest": [
+            176,
+            110,
+            16,
+            18
+          ]
+        },
+        "custom_chair_67": {
+          "file": "room-chair-left.png",
+          "source": [
+            32,
+            36
+          ],
+          "dest": [
+            224,
+            110,
+            16,
+            18
+          ]
+        },
+        "custom_dining_table_49": {
+          "file": "room-table-down.png",
+          "source": [
+            64,
+            40
+          ],
+          "dest": [
+            192,
+            108,
+            32,
+            20
+          ],
+          "mealVisualStudy": {
+            "source": [
+              12,
+              12
+            ],
+            "logicalDraw": [
+              8,
+              8
+            ],
+            "originalAnchor": [
+              217,
+              118
+            ],
+            "displayAnchor": [
+              217,
+              117
+            ]
+          }
+        },
+        "custom_chair_58": {
+          "file": "room-chair-up.png",
+          "source": [
+            32,
+            36
+          ],
+          "dest": [
+            192,
+            126,
+            16,
+            18
+          ]
+        },
+        "custom_chair_61": {
+          "file": "room-chair-up.png",
+          "source": [
+            32,
+            36
+          ],
+          "dest": [
+            208,
+            126,
+            16,
+            18
+          ]
+        }
+      },
+      "floor": [
+        {
+          "location": "adventurer_guild",
+          "tileKind": "wood_floor",
+          "count": 128,
+          "renderTier": "approved_procedural_floor_master",
+          "generatorId": "sprites.ts:drawTile/hd_wood_floor_v3_{0,1}",
+          "isApprovedFloorMaster": true
+        },
+        {
+          "location": "adventurer_guild",
+          "tileKind": "wood_floor_dark",
+          "count": 186,
+          "renderTier": "approved_procedural_floor_master",
+          "generatorId": "sprites.ts:drawTile/hd_wood_dark_v3_{0,1}",
+          "isApprovedFloorMaster": true
+        }
+      ]
+    },
+    "meal-up": {
+      "file": "meal-up.png",
+      "sha256": "1e7d8aaa587a6a667023752ab704595212ccf8057af7640f91b3695db73eaf8b",
+      "clip": {
+        "x": 183,
+        "y": 53,
+        "width": 850,
+        "height": 520
+      },
+      "camera": {
+        "zoom": 2.3,
+        "baseScale": 3.5,
+        "scale": 8,
+        "dpr": 1.5,
+        "offsetX": -640,
+        "offsetY": -442,
+        "viewportW": 1280,
+        "viewportH": 772,
+        "canvasW": 1920,
+        "canvasH": 1158
+      },
+      "center": [
+        608,
+        313.3333333333333
+      ],
+      "render": [],
+      "replacement": {
+        "custom_chair_52": {
+          "file": "room-chair-down.png",
+          "source": [
+            32,
+            36
+          ],
+          "dest": [
+            192,
+            94,
+            16,
+            18
+          ]
+        },
+        "custom_chair_55": {
+          "file": "room-chair-down.png",
+          "source": [
+            32,
+            36
+          ],
+          "dest": [
+            208,
+            94,
+            16,
+            18
+          ]
+        },
+        "qa-dresser-static": {
+          "file": "aligned-dresser-down.png",
+          "source": [
+            64,
+            40
+          ],
+          "dest": [
+            144,
+            88,
+            32,
+            20
+          ]
+        },
+        "custom_chair_64": {
+          "file": "room-chair-right.png",
+          "source": [
+            32,
+            36
+          ],
+          "dest": [
+            176,
+            110,
+            16,
+            18
+          ]
+        },
+        "custom_chair_67": {
+          "file": "room-chair-left.png",
+          "source": [
+            32,
+            36
+          ],
+          "dest": [
+            224,
+            110,
+            16,
+            18
+          ]
+        },
+        "custom_dining_table_49": {
+          "file": "room-table-down.png",
+          "source": [
+            64,
+            40
+          ],
+          "dest": [
+            192,
+            108,
+            32,
+            20
+          ]
+        },
+        "custom_chair_58": {
+          "file": "room-chair-up.png",
+          "source": [
+            32,
+            36
+          ],
+          "dest": [
+            192,
+            126,
+            16,
+            18
+          ]
+        },
+        "custom_chair_61": {
+          "file": "room-chair-up.png",
+          "source": [
+            32,
+            36
+          ],
+          "dest": [
+            208,
+            126,
+            16,
+            18
+          ]
+        }
+      },
+      "floor": [
+        {
+          "location": "adventurer_guild",
+          "tileKind": "wood_floor",
+          "count": 128,
+          "renderTier": "approved_procedural_floor_master",
+          "generatorId": "sprites.ts:drawTile/hd_wood_floor_v3_{0,1}",
+          "isApprovedFloorMaster": true
+        },
+        {
+          "location": "adventurer_guild",
+          "tileKind": "wood_floor_dark",
+          "count": 186,
+          "renderTier": "approved_procedural_floor_master",
+          "generatorId": "sprites.ts:drawTile/hd_wood_dark_v3_{0,1}",
+          "isApprovedFloorMaster": true
+        }
+      ]
+    },
+    "meal-fit-up": {
+      "file": "meal-fit-up.png",
+      "sha256": "120499eff500e5927ca95cf747ba2ab9e496041b8cf487f6b9044c3d1ae2b62b",
+      "clip": {
+        "x": 183,
+        "y": 53,
+        "width": 850,
+        "height": 520
+      },
+      "camera": {
+        "zoom": 2.3,
+        "baseScale": 3.5,
+        "scale": 8,
+        "dpr": 1.5,
+        "offsetX": -640,
+        "offsetY": -442,
+        "viewportW": 1280,
+        "viewportH": 772,
+        "canvasW": 1920,
+        "canvasH": 1158
+      },
+      "center": [
+        608,
+        313.3333333333333
+      ],
+      "render": [],
+      "replacement": {
+        "custom_chair_52": {
+          "file": "room-chair-down.png",
+          "source": [
+            32,
+            36
+          ],
+          "dest": [
+            192,
+            94,
+            16,
+            18
+          ]
+        },
+        "custom_chair_55": {
+          "file": "room-chair-down.png",
+          "source": [
+            32,
+            36
+          ],
+          "dest": [
+            208,
+            94,
+            16,
+            18
+          ]
+        },
+        "qa-dresser-static": {
+          "file": "aligned-dresser-down.png",
+          "source": [
+            64,
+            40
+          ],
+          "dest": [
+            144,
+            88,
+            32,
+            20
+          ]
+        },
+        "custom_chair_64": {
+          "file": "room-chair-right.png",
+          "source": [
+            32,
+            36
+          ],
+          "dest": [
+            176,
+            110,
+            16,
+            18
+          ]
+        },
+        "custom_chair_67": {
+          "file": "room-chair-left.png",
+          "source": [
+            32,
+            36
+          ],
+          "dest": [
+            224,
+            110,
+            16,
+            18
+          ]
+        },
+        "custom_dining_table_49": {
+          "file": "room-table-down.png",
+          "source": [
+            64,
+            40
+          ],
+          "dest": [
+            192,
+            108,
+            32,
+            20
+          ],
+          "mealVisualStudy": {
+            "source": [
+              12,
+              12
+            ],
+            "logicalDraw": [
+              8,
+              8
+            ],
+            "originalAnchor": [
+              200,
+              120
+            ],
+            "displayAnchor": [
+              200,
+              117
+            ]
+          }
+        },
+        "custom_chair_58": {
+          "file": "room-chair-up.png",
+          "source": [
+            32,
+            36
+          ],
+          "dest": [
+            192,
+            126,
+            16,
+            18
+          ]
+        },
+        "custom_chair_61": {
+          "file": "room-chair-up.png",
+          "source": [
+            32,
+            36
+          ],
+          "dest": [
+            208,
+            126,
+            16,
+            18
+          ]
+        }
+      },
+      "floor": [
+        {
+          "location": "adventurer_guild",
+          "tileKind": "wood_floor",
+          "count": 128,
+          "renderTier": "approved_procedural_floor_master",
+          "generatorId": "sprites.ts:drawTile/hd_wood_floor_v3_{0,1}",
+          "isApprovedFloorMaster": true
+        },
+        {
+          "location": "adventurer_guild",
+          "tileKind": "wood_floor_dark",
+          "count": 186,
+          "renderTier": "approved_procedural_floor_master",
+          "generatorId": "sprites.ts:drawTile/hd_wood_dark_v3_{0,1}",
+          "isApprovedFloorMaster": true
+        }
+      ]
+    },
+    "meal-right": {
+      "file": "meal-right.png",
+      "sha256": "df8255f0eac6bbaa771d654a6931137a42b182d041dba17228911a31f24dfc37",
+      "clip": {
+        "x": 183,
+        "y": 53,
+        "width": 850,
+        "height": 520
+      },
+      "camera": {
+        "zoom": 2.3,
+        "baseScale": 3.5,
+        "scale": 8,
+        "dpr": 1.5,
+        "offsetX": -640,
+        "offsetY": -442,
+        "viewportW": 1280,
+        "viewportH": 772,
+        "canvasW": 1920,
+        "canvasH": 1158
+      },
+      "center": [
+        608,
+        313.3333333333333
+      ],
+      "render": [],
+      "replacement": {
+        "custom_chair_52": {
+          "file": "room-chair-down.png",
+          "source": [
+            32,
+            36
+          ],
+          "dest": [
+            192,
+            94,
+            16,
+            18
+          ]
+        },
+        "custom_chair_55": {
+          "file": "room-chair-down.png",
+          "source": [
+            32,
+            36
+          ],
+          "dest": [
+            208,
+            94,
+            16,
+            18
+          ]
+        },
+        "qa-dresser-static": {
+          "file": "aligned-dresser-down.png",
+          "source": [
+            64,
+            40
+          ],
+          "dest": [
+            144,
+            88,
+            32,
+            20
+          ]
+        },
+        "custom_chair_64": {
+          "file": "room-chair-right.png",
+          "source": [
+            32,
+            36
+          ],
+          "dest": [
+            176,
+            110,
+            16,
+            18
+          ]
+        },
+        "custom_chair_67": {
+          "file": "room-chair-left.png",
+          "source": [
+            32,
+            36
+          ],
+          "dest": [
+            224,
+            110,
+            16,
+            18
+          ]
+        },
+        "custom_dining_table_49": {
+          "file": "room-table-down.png",
+          "source": [
+            64,
+            40
+          ],
+          "dest": [
+            192,
+            108,
+            32,
+            20
+          ]
+        },
+        "custom_chair_58": {
+          "file": "room-chair-up.png",
+          "source": [
+            32,
+            36
+          ],
+          "dest": [
+            192,
+            126,
+            16,
+            18
+          ]
+        },
+        "custom_chair_61": {
+          "file": "room-chair-up.png",
+          "source": [
+            32,
+            36
+          ],
+          "dest": [
+            208,
+            126,
+            16,
+            18
+          ]
+        }
+      },
+      "floor": [
+        {
+          "location": "adventurer_guild",
+          "tileKind": "wood_floor",
+          "count": 128,
+          "renderTier": "approved_procedural_floor_master",
+          "generatorId": "sprites.ts:drawTile/hd_wood_floor_v3_{0,1}",
+          "isApprovedFloorMaster": true
+        },
+        {
+          "location": "adventurer_guild",
+          "tileKind": "wood_floor_dark",
+          "count": 186,
+          "renderTier": "approved_procedural_floor_master",
+          "generatorId": "sprites.ts:drawTile/hd_wood_dark_v3_{0,1}",
+          "isApprovedFloorMaster": true
+        }
+      ]
+    },
+    "meal-fit-right": {
+      "file": "meal-fit-right.png",
+      "sha256": "f1034c21c8042293c8604f1524285d11fb8e91a4c0e6756687394973fab244f1",
+      "clip": {
+        "x": 183,
+        "y": 53,
+        "width": 850,
+        "height": 520
+      },
+      "camera": {
+        "zoom": 2.3,
+        "baseScale": 3.5,
+        "scale": 8,
+        "dpr": 1.5,
+        "offsetX": -640,
+        "offsetY": -442,
+        "viewportW": 1280,
+        "viewportH": 772,
+        "canvasW": 1920,
+        "canvasH": 1158
+      },
+      "center": [
+        608,
+        313.3333333333333
+      ],
+      "render": [],
+      "replacement": {
+        "custom_chair_52": {
+          "file": "room-chair-down.png",
+          "source": [
+            32,
+            36
+          ],
+          "dest": [
+            192,
+            94,
+            16,
+            18
+          ]
+        },
+        "custom_chair_55": {
+          "file": "room-chair-down.png",
+          "source": [
+            32,
+            36
+          ],
+          "dest": [
+            208,
+            94,
+            16,
+            18
+          ]
+        },
+        "qa-dresser-static": {
+          "file": "aligned-dresser-down.png",
+          "source": [
+            64,
+            40
+          ],
+          "dest": [
+            144,
+            88,
+            32,
+            20
+          ]
+        },
+        "custom_chair_64": {
+          "file": "room-chair-right.png",
+          "source": [
+            32,
+            36
+          ],
+          "dest": [
+            176,
+            110,
+            16,
+            18
+          ]
+        },
+        "custom_chair_67": {
+          "file": "room-chair-left.png",
+          "source": [
+            32,
+            36
+          ],
+          "dest": [
+            224,
+            110,
+            16,
+            18
+          ]
+        },
+        "custom_dining_table_49": {
+          "file": "room-table-down.png",
+          "source": [
+            64,
+            40
+          ],
+          "dest": [
+            192,
+            108,
+            32,
+            20
+          ],
+          "mealVisualStudy": {
+            "source": [
+              12,
+              12
+            ],
+            "logicalDraw": [
+              8,
+              8
+            ],
+            "originalAnchor": [
+              198,
+              118
+            ],
+            "displayAnchor": [
+              198,
+              117
+            ]
+          }
+        },
+        "custom_chair_58": {
+          "file": "room-chair-up.png",
+          "source": [
+            32,
+            36
+          ],
+          "dest": [
+            192,
+            126,
+            16,
+            18
+          ]
+        },
+        "custom_chair_61": {
+          "file": "room-chair-up.png",
+          "source": [
+            32,
+            36
+          ],
+          "dest": [
+            208,
+            126,
+            16,
+            18
+          ]
+        }
+      },
+      "floor": [
+        {
+          "location": "adventurer_guild",
+          "tileKind": "wood_floor",
+          "count": 128,
+          "renderTier": "approved_procedural_floor_master",
+          "generatorId": "sprites.ts:drawTile/hd_wood_floor_v3_{0,1}",
+          "isApprovedFloorMaster": true
+        },
+        {
+          "location": "adventurer_guild",
+          "tileKind": "wood_floor_dark",
+          "count": 186,
+          "renderTier": "approved_procedural_floor_master",
+          "generatorId": "sprites.ts:drawTile/hd_wood_dark_v3_{0,1}",
+          "isApprovedFloorMaster": true
+        }
+      ]
+    }
+  },
+  "errors": [
+    {
+      "message": "The source image cannot be decoded.",
+      "stack": ""
+    }
+  ]
+}

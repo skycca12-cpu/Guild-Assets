@@ -1,0 +1,115 @@
+{
+  "sourceMain": "f5abce9233e46071848b24aaf4283f9c8d4e1f01",
+  "gameCodeRevision": "36f14945749a7ef03ea09029e6563e834dfe7231",
+  "state": "candidate / review evidence",
+  "runtime": "four-direction meal arrival and exit ran through stepWorld; reservation at arrival was fixture-seeded",
+  "reference": "actual lounge preset on approved wood floor, compared within one camera and scene",
+  "rootCauses": [
+    {
+      "issue": "projection disagrees with grid",
+      "evidence": "previous Eevee candidate yaw 12 degrees produced slanted front/rear top; left/right used same 48×16 box",
+      "trial": "horizontal front planes; tall asset canvas for the rotated footprint"
+    },
+    {
+      "issue": "collision footprint used as draw box",
+      "source": "src/game/externalAssetSync.ts tryDrawApprovedExternalFurniture",
+      "evidence": "the identical source sprites yield the following actual screenshot destination boxes",
+      "boxes": {
+        "table": {
+          "footprint": [
+            32,
+            16
+          ],
+          "native": [
+            32,
+            20
+          ]
+        },
+        "chair": {
+          "footprint": [
+            16,
+            16
+          ],
+          "native": [
+            16,
+            18
+          ]
+        }
+      }
+    },
+    {
+      "issue": "missing directional source produces mixed placeholder artwork",
+      "evidence": [
+        {
+          "facing": "down",
+          "tier": "external_approved",
+          "asset": "guild-1-12"
+        },
+        {
+          "facing": "down",
+          "tier": "external_approved",
+          "asset": "guild-1-12"
+        },
+        {
+          "facing": "right",
+          "tier": "dev_fallback_procedural",
+          "asset": "dev_fallback:guild-1-12"
+        },
+        {
+          "facing": "left",
+          "tier": "dev_fallback_procedural",
+          "asset": "dev_fallback:guild-1-12"
+        },
+        {
+          "facing": "down",
+          "tier": "external_approved",
+          "asset": "guild-1-11"
+        },
+        {
+          "facing": "up",
+          "tier": "dev_fallback_procedural",
+          "asset": "dev_fallback:guild-1-12"
+        },
+        {
+          "facing": "up",
+          "tier": "dev_fallback_procedural",
+          "asset": "dev_fallback:guild-1-12"
+        }
+      ]
+    },
+    {
+      "issue": "dish draw dimensions and anchor coupled to seat direction",
+      "source": "src/game/externalAssetSync.ts tryDrawApprovedExternalFood and simulation.ts walking_to_seat",
+      "evidence": "12×12 offer crosses the 2×1 study table at the sides/rear; visual-only trial kept exactly the food origin and format but drew 8×8 at independent contact y",
+      "note": "food entity location is unchanged. draw anchor differs only in the review overlay."
+    }
+  ],
+  "functionalRoles": {
+    "table": "functional; real rotate, dining and exit; production renderer replacement unapproved",
+    "chair": "functional; four real dining state directions, visual left/right seating contact unresolved",
+    "dresser": "decorative fixture with no interaction; real room visual placement only"
+  },
+  "shots": [
+    "room-baseline-1x",
+    "room-footprint-1x",
+    "room-native-1x",
+    "room-baseline-zoom",
+    "room-footprint-zoom",
+    "room-native-zoom",
+    "meal-down",
+    "meal-fit-down",
+    "meal-left",
+    "meal-fit-left",
+    "meal-up",
+    "meal-fit-up",
+    "meal-right",
+    "meal-fit-right"
+  ],
+  "runtimeWarnings": [
+    {
+      "message": "The source image cannot be decoded.",
+      "stack": ""
+    }
+  ],
+  "approval": "not granted; independent review and remaining pose/runtime issues"
+}

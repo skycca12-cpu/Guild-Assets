@@ -1,0 +1,266 @@
+{
+  "room-table-down": {
+    "file": "room-table-down.png",
+    "sha256": "a1beb3bf1ec912bb352ae9b6979b2576bbdab823d99a3cee1480f051325cd199",
+    "pngDimensions": [
+      64,
+      40
+    ],
+    "logicalSize": [
+      32,
+      20
+    ],
+    "visibleBounds": [
+      4,
+      8,
+      60,
+      35
+    ],
+    "paletteColors": 9,
+    "fileCheck": "passed",
+    "errors": [],
+    "role": "approved-game furniture study"
+  },
+  "room-table-up": {
+    "file": "room-table-up.png",
+    "sha256": "44fb34e49490ce98ba2cd844ce147c0369d8566e985614385d00de549614d7ac",
+    "pngDimensions": [
+      64,
+      40
+    ],
+    "logicalSize": [
+      32,
+      20
+    ],
+    "visibleBounds": [
+      4,
+      8,
+      60,
+      35
+    ],
+    "paletteColors": 9,
+    "fileCheck": "passed",
+    "errors": [],
+    "role": "approved-game furniture study"
+  },
+  "room-table-left": {
+    "file": "room-table-left.png",
+    "sha256": "9ce9cfaa2c8d7d43c7892c96c97fcc37fb16e5330ae69331d8b64348a575d094",
+    "pngDimensions": [
+      32,
+      72
+    ],
+    "logicalSize": [
+      16,
+      36
+    ],
+    "visibleBounds": [
+      5,
+      7,
+      27,
+      66
+    ],
+    "paletteColors": 9,
+    "fileCheck": "passed",
+    "errors": [],
+    "role": "approved-game furniture study"
+  },
+  "room-table-right": {
+    "file": "room-table-right.png",
+    "sha256": "62475c8a690b4cf395c054ba31f4dc4c78e749f897036c7a7827bce54f85522c",
+    "pngDimensions": [
+      32,
+      72
+    ],
+    "logicalSize": [
+      16,
+      36
+    ],
+    "visibleBounds": [
+      5,
+      7,
+      27,
+      66
+    ],
+    "paletteColors": 8,
+    "fileCheck": "passed",
+    "errors": [],
+    "role": "approved-game furniture study"
+  },
+  "room-chair-down": {
+    "file": "room-chair-down.png",
+    "sha256": "387ebe68e2386dc1be26d9966bb2c0e3596f6c061f82453f44ad4e5a8d59ce47",
+    "pngDimensions": [
+      32,
+      36
+    ],
+    "logicalSize": [
+      16,
+      18
+    ],
+    "visibleBounds": [
+      5,
+      2,
+      27,
+      34
+    ],
+    "paletteColors": 11,
+    "fileCheck": "passed",
+    "errors": [],
+    "role": "approved-game furniture study"
+  },
+  "room-chair-left": {
+    "file": "room-chair-left.png",
+    "sha256": "9b0cd215cacbf6a9c9c84f95d072e5914225aed4e0057485e21f10d004430b84",
+    "pngDimensions": [
+      32,
+      36
+    ],
+    "logicalSize": [
+      16,
+      18
+    ],
+    "visibleBounds": [
+      7,
+      3,
+      28,
+      34
+    ],
+    "paletteColors": 10,
+    "fileCheck": "passed",
+    "errors": [],
+    "role": "approved-game furniture study"
+  },
+  "room-chair-up": {
+    "file": "room-chair-up.png",
+    "sha256": "42385d21cf603939262b651c05868b1e3c9781f40c63d78f8afd047e2e7cb561",
+    "pngDimensions": [
+      32,
+      36
+    ],
+    "logicalSize": [
+      16,
+      18
+    ],
+    "visibleBounds": [
+      5,
+      11,
+      27,
+      34
+    ],
+    "paletteColors": 8,
+    "fileCheck": "passed",
+    "errors": [],
+    "role": "approved-game furniture study"
+  },
+  "room-chair-right": {
+    "file": "room-chair-right.png",
+    "sha256": "9eb5620c1fc1f4e72bbe2f3c02c76721c0269cf9ffd17d50210bbe10d814a2c2",
+    "pngDimensions": [
+      32,
+      36
+    ],
+    "logicalSize": [
+      16,
+      18
+    ],
+    "visibleBounds": [
+      6,
+      3,
+      27,
+      34
+    ],
+    "paletteColors": 10,
+    "fileCheck": "passed",
+    "errors": [],
+    "role": "approved-game furniture study"
+  },
+  "aligned-dresser-down": {
+    "file": "aligned-dresser-down.png",
+    "sha256": "869b4c9d6fec0ec3c211c3b2fd8bedb770901ea62e697af08c490857f7fb21a5",
+    "pngDimensions": [
+      64,
+      40
+    ],
+    "logicalSize": [
+      32,
+      20
+    ],
+    "visibleBounds": [
+      10,
+      2,
+      54,
+      27
+    ],
+    "paletteColors": 12,
+    "fileCheck": "passed",
+    "errors": [],
+    "role": "decor fixture with no game interactions"
+  },
+  "aligned-dresser-up": {
+    "file": "aligned-dresser-up.png",
+    "sha256": "77d55e0baba924a3b3c715b70e850d802371db78ecd2591dbf9a07bce7c9311a",
+    "pngDimensions": [
+      64,
+      40
+    ],
+    "logicalSize": [
+      32,
+      20
+    ],
+    "visibleBounds": [
+      10,
+      2,
+      54,
+      27
+    ],
+    "paletteColors": 9,
+    "fileCheck": "passed",
+    "errors": [],
+    "role": "decor fixture with no game interactions"
+  },
+  "aligned-dresser-left": {
+    "file": "aligned-dresser-left.png",
+    "sha256": "4d98f72b6bc965a555535295bdeac0c48eea4124d3a58852ea05c05131d51de0",
+    "pngDimensions": [
+      32,
+      68
+    ],
+    "logicalSize": [
+      16,
+      34
+    ],
+    "visibleBounds": [
+      8,
+      11,
+      24,
+      54
+    ],
+    "paletteColors": 12,
+    "fileCheck": "passed",
+    "errors": [],
+    "role": "decor fixture with no game interactions"
+  },
+  "aligned-dresser-right": {
+    "file": "aligned-dresser-right.png",
+    "sha256": "e1584a3e240bd335f1eb309054500f84c5f9bf07653ec48b018f183d81a98530",
+    "pngDimensions": [
+      32,
+      68
+    ],
+    "logicalSize": [
+      16,
+      34
+    ],
+    "visibleBounds": [
+      8,
+      11,
+      24,
+      54
+    ],
+    "paletteColors": 12,
+    "fileCheck": "passed",
+    "errors": [],
+    "role": "decor fixture with no game interactions"
+  }
+}

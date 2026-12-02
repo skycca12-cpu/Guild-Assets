@@ -1,0 +1,42 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>가구 공간 품질과 실제 식사 검수</title>
+<style>:root{color-scheme:dark}body{margin:auto;max-width:1200px;padding:2rem 1rem 4rem;background:#241f1a;color:#f3e9d8;font:1rem/1.65 system-ui}a{color:#f5c788}p,li{max-width:82ch}h1,h2{line-height:1.24;word-break:keep-all}h1{font-size:clamp(2.2rem,5vw,3.7rem);margin:1rem 0}h2{margin-top:2.7rem}figure{margin:1rem 0;border:1px solid #756146;border-radius:.35rem;overflow:hidden;background:#312a24}figure img{display:block;width:100%;height:auto}figcaption{padding:.6rem .8rem}.wide{overflow:auto}.wide figure{min-width:700px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:.8rem}table{border-collapse:collapse;min-width:525px}th,td{padding:.45rem .65rem;text-align:left;border-bottom:1px solid #68543d}code{color:#ffe2aa}summary{cursor:pointer;color:#f5c788}</style>
+<nav><a href="../furniture-series/">가구 제작 현황</a> · <a href="../storage-alignment-2026-12-03-0503/">서랍장 배치 보정</a></nav>
+<header><h1>가구 공간 품질과 실제 식사 검수</h1><p>서랍장·식탁·의자를 승인 목재 바닥과 기존 캐릭터가 있는 실제 게임 방에서 비교했습니다. 원화와 상태 전이는 후보 검수에 사용했습니다. 최종 승인 대기입니다.</p></header>
+<section><h2>실제 방 비교</h2>
+<div class="wide"><figure><a href="room-comparison.png"><img src="room-comparison.png" alt="같은 방, 배율과 피벗에서 기존 게임과 동일 원화 두 가지 표시 상자 비교"></a><figcaption>기존 게임, 동일 원화를 점유 칸에 맞춘 대조군, 원화 비율 유지 후보의 순서입니다.</figcaption></figure></div>
+<div class="grid">
+<figure><a href="room-baseline-1x.png"><img src="room-baseline-1x.png" alt="실제 게임의 기존 식탁, 의자와 서랍장 기준" loading="lazy"></a><figcaption>기존 · 기본 배율</figcaption></figure>
+<figure><a href="room-footprint-1x.png"><img src="room-footprint-1x.png" alt="동일 장면에서 점유 칸에 맞춘 대조군" loading="lazy"></a><figcaption>점유 칸에 맞춘 대조군 · 기본 배율</figcaption></figure>
+<figure><a href="room-native-1x.png"><img src="room-native-1x.png" alt="후보 원화 비율을 유지한 실제 게임 검수 장면" loading="lazy"></a><figcaption>비율 유지 후보 · 기본 배율</figcaption></figure>
+</div>
+<p>새 후보는 앞뒤 긴 모서리를 바닥 격자와 수평으로 맞추고, 멀리 있는 다리는 어둡게, 가까운 다리와 모서리는 밝게 그렸습니다. 상판, 골조, 직물, 금속의 명암을 분리하고 나뭇결은 짧은 픽셀 덩어리로 제한했습니다.</p>
+<p>[확대 원본] <a href="room-baseline-zoom.png">기존</a> · <a href="room-footprint-zoom.png">점유 칸 대조군</a> · <a href="room-native-zoom.png">비율 유지</a></p>
+</section>
+<section><h2>품질이 낮아진 원인</h2>
+<ol>
+<li>원본 투영과 실제 방 격자의 불일치. 이전 Blender 접수대는 정면이 수평에서 12도 돌아가 있었고, 측면까지 같은 48×16 상자로 압축했습니다. 이번 2D 후보는 수평 전면과 긴 측면 캔버스를 별도로 그렸습니다.</li>
+<li>타일 점유와 표시 영역의 결합. 같은 PNG를 식탁 32×16, 의자 16×16에 그리자 상판 깊이와 다리, 등받이가 납작해졌습니다. 32×20과 16×18로 그리되 바닥 기준을 유지한 대조에서는 체적과 재질이 살아났습니다.</li>
+<li>방향별 승인 원화 공백. 기존 방에서는 정면 의자 <code>guild-1-12</code>가 로드됐고 좌우·후면은 임시 그래픽으로 출력됐습니다. 단일 물체가 방향마다 다르게 보였던 원인입니다.</li>
+<li>음식 크기와 의자 방향 좌표의 결합. 12×12 음식은 좌우 끝과 앞 가장자리에서 넘쳤습니다. 기존 배치 상태를 그대로 두고 표시 크기와 상판 접촉 위치만 분리해 8×8로 비교했습니다.</li>
+</ol></section>
+<section><h2>기능 가구의 실제 상태 검수</h2>
+<div class="wide"><figure><a href="meal-comparison.png"><img src="meal-comparison.png" alt="네 방향의 실제 식사 장면, 음식 12 논리픽셀과 8 논리픽셀 비교" loading="lazy"></a><figcaption>위쪽은 기존 12px 음식, 아래쪽은 상판 위치를 보정한 8px 시험입니다. 음식 원본과 좌석 상태는 같습니다.</figcaption></figure></div>
+<p>식탁을 실제 배치 함수로 설치해 90도씩 네 번 회전했습니다. 2×1과 1×2 점유가 번갈아 적용됐습니다. 의자 주변에서는 좌석 예약을 시험 장면에 설정한 뒤 기존 게임 루프로 네 방향 모두 도착, 식사, 일어섬, 좌석 반환과 음식 제거를 실행했습니다. 좌우의 착석 포즈와 가림은 시각 재검수 대상으로 남았습니다. 서랍장은 실내 장식 비교용으로 배치했으며 상호작용 슬롯이 없습니다.</p>
+<details><summary>네 방향 식사 원본 PNG</summary><div class="wide"><table><thead><tr><th>방향</th><th>기존 표시</th><th>상판 표시 시험</th></tr></thead><tbody>
+<tr><th>정면</th><td><a href="meal-down.png">12px PNG</a></td><td><a href="meal-fit-down.png">8px PNG</a></td></tr>
+<tr><th>좌측</th><td><a href="meal-left.png">12px PNG</a></td><td><a href="meal-fit-left.png">8px PNG</a></td></tr>
+<tr><th>후면</th><td><a href="meal-up.png">12px PNG</a></td><td><a href="meal-fit-up.png">8px PNG</a></td></tr>
+<tr><th>우측</th><td><a href="meal-right.png">12px PNG</a></td><td><a href="meal-fit-right.png">8px PNG</a></td></tr>
+</tbody></table></div></details>
+</section>
+<section><h2>원화와 검수 근거</h2>
+<div class="wide"><table><thead><tr><th>가구</th><th>정면</th><th>좌측</th><th>후면</th><th>우측</th></tr></thead><tbody>
+<tr><th>식탁</th><td><a href="room-table-down.png">PNG</a></td><td><a href="room-table-left.png">PNG</a></td><td><a href="room-table-up.png">PNG</a></td><td><a href="room-table-right.png">PNG</a></td></tr>
+<tr><th>의자</th><td><a href="room-chair-down.png">PNG</a></td><td><a href="room-chair-left.png">PNG</a></td><td><a href="room-chair-up.png">PNG</a></td><td><a href="room-chair-right.png">PNG</a></td></tr>
+<tr><th>서랍장 기준 보정본</th><td><a href="aligned-dresser-down.png">PNG</a></td><td><a href="aligned-dresser-left.png">PNG</a></td><td><a href="aligned-dresser-up.png">PNG</a></td><td><a href="aligned-dresser-right.png">PNG</a></td></tr>
+</tbody></table></div>
+<p><a href="pipeline-findings.json">원인과 표시 규격</a> · <a href="room-runtime.json">기능 검수 실행 기록</a> · <a href="art-qa.json">공식 파일 검사</a> · <a href="review.json">독립 검수 근거</a> · <a href="files-sha256.json">파일 해시</a> · <a href="paint-room-assets.py" download>작화 재현 스크립트</a></p>
+<p>브라우저 검수에서 이미지 디코딩 경고 한 건이 남았습니다. 대상 원화 PNG와 장면 캡처의 파일 해시를 확인했습니다. 게임 코드와 기존 승인 에셋을 보존하고 검수 페이지에 후보를 게시합니다.</p>
+</section>
+</html>
