@@ -1370,6 +1370,405 @@
       "directionArtReview": "passed",
       "visualPreview": "live_development_game_fixture",
       "interactionStatus": "decor_only"
+    },
+    {
+      "id": "monster-basalt-serving-table",
+      "nameKo": "몬스터풍 현무암 2인 배식대",
+      "themeKo": "몬스터풍",
+      "family": "현무암 배식대",
+      "plannedSlot": 1,
+      "solid": true,
+      "selfVisualReview": "passed",
+      "userApproval": "pending",
+      "productionBinding": null,
+      "existingCatalogForReview": "cat_dining_table",
+      "occlusion": "Use the two wall-free external stools; the near resident draws after the tabletop. Food stays in its own tray.",
+      "views": {
+        "down": {
+          "file": "monster-basalt-serving-table-down.png",
+          "sha256": "428885a538609cb873f66d32b705face14569ad162b823663480ae609b1fd120",
+          "pixelSize": [
+            64,
+            43
+          ],
+          "pixelBounds": [
+            6,
+            5,
+            58,
+            30
+          ],
+          "tileFootprint": [
+            2,
+            1
+          ],
+          "floorPivot2x": [
+            32,
+            25
+          ],
+          "drawOffsetLogical": [
+            0,
+            -1.5
+          ],
+          "logicalDrawSize": [
+            32.0,
+            21.5
+          ],
+          "direction": "down",
+          "collisionTiles": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "maxUsers": 2,
+          "usePlaces": [
+            {
+              "id": "place-1",
+              "accessTileLocal": [
+                0,
+                -1
+              ],
+              "userAnchorLogical": [
+                8,
+                -8
+              ],
+              "userFacing": "down",
+              "mustUseSeparateStool": true,
+              "surfaceAnchorLogical": [
+                9.82,
+                4.048
+              ],
+              "maxVisiblePropSize": [
+                6,
+                3.75
+              ]
+            },
+            {
+              "id": "place-2",
+              "accessTileLocal": [
+                1,
+                -1
+              ],
+              "userAnchorLogical": [
+                24,
+                -8
+              ],
+              "userFacing": "down",
+              "mustUseSeparateStool": true,
+              "surfaceAnchorLogical": [
+                22.18,
+                4.048
+              ],
+              "maxVisiblePropSize": [
+                6,
+                3.75
+              ]
+            }
+          ],
+          "layerOrder": [
+            "far-stool/actor",
+            "table/stone tabletop",
+            "food at independent tray anchors",
+            "near-stool/actor"
+          ],
+          "objectSortLogicalY": 14
+        },
+        "left": {
+          "file": "monster-basalt-serving-table-left.png",
+          "sha256": "bd97e79f47e7ff8097c98f93f9e48e62771b05833f0a0c5aa5073af63ecd4fdd",
+          "pixelSize": [
+            32,
+            68
+          ],
+          "pixelBounds": [
+            5,
+            11,
+            27,
+            53
+          ],
+          "tileFootprint": [
+            1,
+            2
+          ],
+          "floorPivot2x": [
+            16,
+            40
+          ],
+          "drawOffsetLogical": [
+            0,
+            -1
+          ],
+          "logicalDrawSize": [
+            16.0,
+            34.0
+          ],
+          "direction": "left",
+          "collisionTiles": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "maxUsers": 2,
+          "usePlaces": [
+            {
+              "id": "place-1",
+              "accessTileLocal": [
+                1,
+                0
+              ],
+              "userAnchorLogical": [
+                24,
+                8
+              ],
+              "userFacing": "left",
+              "mustUseSeparateStool": true,
+              "surfaceAnchorLogical": [
+                8.0,
+                8.243
+              ],
+              "maxVisiblePropSize": [
+                6,
+                3.75
+              ]
+            },
+            {
+              "id": "place-2",
+              "accessTileLocal": [
+                1,
+                1
+              ],
+              "userAnchorLogical": [
+                24,
+                24
+              ],
+              "userFacing": "left",
+              "mustUseSeparateStool": true,
+              "surfaceAnchorLogical": [
+                8.0,
+                15.853
+              ],
+              "maxVisiblePropSize": [
+                6,
+                3.75
+              ]
+            }
+          ],
+          "layerOrder": [
+            "far-stool/actor",
+            "table/stone tabletop",
+            "food at independent tray anchors",
+            "near-stool/actor"
+          ],
+          "objectSortLogicalY": 30
+        },
+        "up": {
+          "file": "monster-basalt-serving-table-up.png",
+          "sha256": "ab41fd8a676fe8d1b329a59e5c1345fbe0f40e092775f7184dbd73389f46e4ca",
+          "pixelSize": [
+            64,
+            43
+          ],
+          "pixelBounds": [
+            6,
+            5,
+            58,
+            30
+          ],
+          "tileFootprint": [
+            2,
+            1
+          ],
+          "floorPivot2x": [
+            32,
+            25
+          ],
+          "drawOffsetLogical": [
+            0,
+            -1.5
+          ],
+          "logicalDrawSize": [
+            32.0,
+            21.5
+          ],
+          "direction": "up",
+          "collisionTiles": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "maxUsers": 2,
+          "usePlaces": [
+            {
+              "id": "place-1",
+              "accessTileLocal": [
+                1,
+                1
+              ],
+              "userAnchorLogical": [
+                24,
+                24
+              ],
+              "userFacing": "up",
+              "mustUseSeparateStool": true,
+              "surfaceAnchorLogical": [
+                22.18,
+                4.048
+              ],
+              "maxVisiblePropSize": [
+                6,
+                3.75
+              ]
+            },
+            {
+              "id": "place-2",
+              "accessTileLocal": [
+                0,
+                1
+              ],
+              "userAnchorLogical": [
+                8,
+                24
+              ],
+              "userFacing": "up",
+              "mustUseSeparateStool": true,
+              "surfaceAnchorLogical": [
+                9.82,
+                4.048
+              ],
+              "maxVisiblePropSize": [
+                6,
+                3.75
+              ]
+            }
+          ],
+          "layerOrder": [
+            "far-stool/actor",
+            "table/stone tabletop",
+            "food at independent tray anchors",
+            "near-stool/actor"
+          ],
+          "objectSortLogicalY": 14
+        },
+        "right": {
+          "file": "monster-basalt-serving-table-right.png",
+          "sha256": "1b7af1c0031db72b65d85f733a2cffa32a74cf432d5a5c915892a6482b5272cd",
+          "pixelSize": [
+            32,
+            68
+          ],
+          "pixelBounds": [
+            5,
+            11,
+            27,
+            53
+          ],
+          "tileFootprint": [
+            1,
+            2
+          ],
+          "floorPivot2x": [
+            16,
+            40
+          ],
+          "drawOffsetLogical": [
+            0,
+            -1
+          ],
+          "logicalDrawSize": [
+            16.0,
+            34.0
+          ],
+          "direction": "right",
+          "collisionTiles": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "maxUsers": 2,
+          "usePlaces": [
+            {
+              "id": "place-1",
+              "accessTileLocal": [
+                -1,
+                1
+              ],
+              "userAnchorLogical": [
+                -8,
+                24
+              ],
+              "userFacing": "right",
+              "mustUseSeparateStool": true,
+              "surfaceAnchorLogical": [
+                8.0,
+                15.853
+              ],
+              "maxVisiblePropSize": [
+                6,
+                3.75
+              ]
+            },
+            {
+              "id": "place-2",
+              "accessTileLocal": [
+                -1,
+                0
+              ],
+              "userAnchorLogical": [
+                -8,
+                8
+              ],
+              "userFacing": "right",
+              "mustUseSeparateStool": true,
+              "surfaceAnchorLogical": [
+                8.0,
+                8.243
+              ],
+              "maxVisiblePropSize": [
+                6,
+                3.75
+              ]
+            }
+          ],
+          "layerOrder": [
+            "far-stool/actor",
+            "table/stone tabletop",
+            "food at independent tray anchors",
+            "near-stool/actor"
+          ],
+          "objectSortLogicalY": 30
+        }
+      },
+      "surfaceFixture": {
+        "testedDirections": 4,
+        "separatePropBounds": true,
+        "physicalSlotIdsRotate": true,
+        "gapLogicalPx": {
+          "down": 7.907,
+          "left": 3.86,
+          "up": 7.907,
+          "right": 3.86
+        },
+        "scope": "QA candidate anchors only"
+      }
     }
   ],
   "plan": {
