@@ -1,0 +1,93 @@
+{
+  "issue": 5,
+  "views": {
+    "down": {
+      "sourceAsset": "exp-livestock-shelter-wide-down",
+      "sourceSHA256": "2b277dcfa7e73027a3065adf421e5e6e7bedec6f89c0b2c2d2ab7cc21ac6e3b5",
+      "candidate": {
+        "filename": "exp-livestock-shelter-wide-down.png",
+        "sha256": "10566295cc7a91c3e8b2f8b2a077fa5fb9546127c978e9e077c037a2d1950351"
+      },
+      "paintedPixels": 681,
+      "sourceAnchor": {
+        "x": 48,
+        "y": 94
+      },
+      "entranceAnchor": {
+        "x": 48,
+        "y": 91
+      },
+      "footprintTiles": [
+        3,
+        2
+      ],
+      "editedWithinDoorway": true
+    },
+    "left": {
+      "sourceAsset": "exp-livestock-shelter-wide-left",
+      "sourceSHA256": "e407e9cc1baabb2a6782ca0e68c8935b6222e9652e57e912470145e6a15ec309",
+      "candidate": {
+        "filename": "exp-livestock-shelter-wide-left.png",
+        "sha256": "33aafde20ea3a75c3cdd529d50a546f7708936557b266c940e37138382a04a60"
+      },
+      "paintedPixels": 158,
+      "sourceAnchor": {
+        "x": 48,
+        "y": 94
+      },
+      "entranceAnchor": {
+        "x": 22,
+        "y": 90
+      },
+      "footprintTiles": [
+        2,
+        3
+      ],
+      "editedWithinDoorway": true
+    },
+    "up": {
+      "sourceAsset": "exp-livestock-shelter-wide-up",
+      "sourceSHA256": "c59fdbad2e4f8988c24c9672cc3618f13d0d26fb3851603b98c80632a5a3d0d4",
+      "candidate": null,
+      "paintedPixels": 0,
+      "sourceAnchor": {
+        "x": 48,
+        "y": 94
+      },
+      "entranceAnchor": null,
+      "footprintTiles": [
+        3,
+        2
+      ],
+      "editedWithinDoorway": true
+    },
+    "right": {
+      "sourceAsset": "exp-livestock-shelter-wide-right",
+      "sourceSHA256": "38fa24bf3d2e0bbe50928fb581b5311b98c8a9cc2622fd41bfe21c638540ad05",
+      "candidate": {
+        "filename": "exp-livestock-shelter-wide-right.png",
+        "sha256": "4cdcc2fe12eaf9a93a70951d785c3e6a4fdcd00b1d88bdfc90ce519aa299e78c"
+      },
+      "paintedPixels": 49,
+      "sourceAnchor": {
+        "x": 48,
+        "y": 94
+      },
+      "entranceAnchor": {
+        "x": 75,
+        "y": 89
+      },
+      "footprintTiles": [
+        2,
+        3
+      ],
+      "editedWithinDoorway": true
+    }
+  },
+  "sameAlpha": true,
+  "sameRegisteredFootprintAndAnchor": true,
+  "independentReview": "pending",
+  "runtimePlacement": null,
+  "overlayScope": "Public approved chicken composited on the reported entry anchor for graphic comparison only; capacity and navigation untested.",
+  "artReference": "Exterior shell and original floor pivot preserved. Three dark doorway apertures were retouched for floor and threshold visibility."
+}

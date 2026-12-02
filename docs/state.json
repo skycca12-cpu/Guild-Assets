@@ -12711,7 +12711,7 @@
       "review": {
         "pending": true,
         "note": "검수 기준 커밋 `806fa8d1990f42bee77a8083cbec78a1d5793bf9` (2026-12-01). R09 / motion-v1. #2의 브람 수정과는 별개의 벨피나 신규 모션이며, 열린 이슈 및 벨피나 검색에서 동일 항목을 찾지 못함.\n\n- 기준: `docs/assets/belpina-static-down/belpina-static-down.png` (96×96 정면 정지).\n- 대상: `docs/assets/belpina-run-down/belpina_run_sheet.png`의 1~6번, 특히 `docs/assets/belpina-run-down/belpina_run_01.png`, `docs/assets/belpina-run-down/belpina_run_05.png` 실제 개별 PNG도 열어 비교. 정면 얼굴 주변 및 좌우 뿔 배치가 정지 기준보다 좁아 보임. 하중을 받는 5번에서도 머리 실루엣이 축소됨.\n- 실측: 시트의 각 96×96 셀 및 정지 PNG에서 alpha>127인 최상단부터 25행의 불투명 영역 가로 바운딩 폭을 동일 방식으로 측정. 정지 43px(전체 높이 85px), 달리기 1~6번 39/38/39/37/35/39px. 5번 전체 높이 83px인데 상단 폭 35px(-18.6%), 상단 영역 픽셀 수 793→570. 머리카락을 포함한 실루엣 측정이며 실제 두개골 크기/골격 변화의 직접 측정은 아님. 정상적인 달리기 기울임·머리카락 관성은 허용하되 정면에서 양쪽 뿔/얼굴 자체가 지나치게 좁아지는 외형 차이는 수정 대상으로 판단.\n- 수정 기준: 정면 기준 원화의 얼굴·뿔 간격·머리 비율 및 체형을 보존해 필요한 프레임만 재작화. 머리카락/의상의 자연스러운 움직임과 하중에 따른 높이 변화는 유지. 좌우/후면 달리기는 기준과 비교하되 정상 원근을 오류로 보지 말고 확인된 문제만 수정. PNG 개별 프레임·시트·GIF·JSON 및 확대/18px 출력과 루프를 재검수하고 수정 전후 증거를 남길 것. 다른 정상 에셋 재작업 불필요. 이번 검수의 실제 GIF 재생·게임 렌더링은 미검증.",
-        "at": "2026-12-02T16:28:51Z",
+        "at": "2026-12-02T17:39:39Z",
         "source": "github",
         "url": "https://github.com/skycca12-cpu/Guild-Assets/issues/14"
       }
@@ -12767,7 +12767,7 @@
       "review": {
         "pending": true,
         "note": "검수 기준 커밋 `806fa8d1990f42bee77a8083cbec78a1d5793bf9` (2026-12-01). R09 / motion-v1. #2의 브람 수정과는 별개의 벨피나 신규 모션이며, 열린 이슈 및 벨피나 검색에서 동일 항목을 찾지 못함.\n\n- 기준: `docs/assets/belpina-static-down/belpina-static-down.png` (96×96 정면 정지).\n- 대상: `docs/assets/belpina-run-down/belpina_run_sheet.png`의 1~6번, 특히 `docs/assets/belpina-run-down/belpina_run_01.png`, `docs/assets/belpina-run-down/belpina_run_05.png` 실제 개별 PNG도 열어 비교. 정면 얼굴 주변 및 좌우 뿔 배치가 정지 기준보다 좁아 보임. 하중을 받는 5번에서도 머리 실루엣이 축소됨.\n- 실측: 시트의 각 96×96 셀 및 정지 PNG에서 alpha>127인 최상단부터 25행의 불투명 영역 가로 바운딩 폭을 동일 방식으로 측정. 정지 43px(전체 높이 85px), 달리기 1~6번 39/38/39/37/35/39px. 5번 전체 높이 83px인데 상단 폭 35px(-18.6%), 상단 영역 픽셀 수 793→570. 머리카락을 포함한 실루엣 측정이며 실제 두개골 크기/골격 변화의 직접 측정은 아님. 정상적인 달리기 기울임·머리카락 관성은 허용하되 정면에서 양쪽 뿔/얼굴 자체가 지나치게 좁아지는 외형 차이는 수정 대상으로 판단.\n- 수정 기준: 정면 기준 원화의 얼굴·뿔 간격·머리 비율 및 체형을 보존해 필요한 프레임만 재작화. 머리카락/의상의 자연스러운 움직임과 하중에 따른 높이 변화는 유지. 좌우/후면 달리기는 기준과 비교하되 정상 원근을 오류로 보지 말고 확인된 문제만 수정. PNG 개별 프레임·시트·GIF·JSON 및 확대/18px 출력과 루프를 재검수하고 수정 전후 증거를 남길 것. 다른 정상 에셋 재작업 불필요. 이번 검수의 실제 GIF 재생·게임 렌더링은 미검증.",
-        "at": "2026-12-02T16:28:51Z",
+        "at": "2026-12-02T17:39:39Z",
         "source": "github",
         "url": "https://github.com/skycca12-cpu/Guild-Assets/issues/14"
       }
@@ -12823,7 +12823,7 @@
       "review": {
         "pending": true,
         "note": "검수 기준 커밋 `806fa8d1990f42bee77a8083cbec78a1d5793bf9` (2026-12-01). R09 / motion-v1. #2의 브람 수정과는 별개의 벨피나 신규 모션이며, 열린 이슈 및 벨피나 검색에서 동일 항목을 찾지 못함.\n\n- 기준: `docs/assets/belpina-static-down/belpina-static-down.png` (96×96 정면 정지).\n- 대상: `docs/assets/belpina-run-down/belpina_run_sheet.png`의 1~6번, 특히 `docs/assets/belpina-run-down/belpina_run_01.png`, `docs/assets/belpina-run-down/belpina_run_05.png` 실제 개별 PNG도 열어 비교. 정면 얼굴 주변 및 좌우 뿔 배치가 정지 기준보다 좁아 보임. 하중을 받는 5번에서도 머리 실루엣이 축소됨.\n- 실측: 시트의 각 96×96 셀 및 정지 PNG에서 alpha>127인 최상단부터 25행의 불투명 영역 가로 바운딩 폭을 동일 방식으로 측정. 정지 43px(전체 높이 85px), 달리기 1~6번 39/38/39/37/35/39px. 5번 전체 높이 83px인데 상단 폭 35px(-18.6%), 상단 영역 픽셀 수 793→570. 머리카락을 포함한 실루엣 측정이며 실제 두개골 크기/골격 변화의 직접 측정은 아님. 정상적인 달리기 기울임·머리카락 관성은 허용하되 정면에서 양쪽 뿔/얼굴 자체가 지나치게 좁아지는 외형 차이는 수정 대상으로 판단.\n- 수정 기준: 정면 기준 원화의 얼굴·뿔 간격·머리 비율 및 체형을 보존해 필요한 프레임만 재작화. 머리카락/의상의 자연스러운 움직임과 하중에 따른 높이 변화는 유지. 좌우/후면 달리기는 기준과 비교하되 정상 원근을 오류로 보지 말고 확인된 문제만 수정. PNG 개별 프레임·시트·GIF·JSON 및 확대/18px 출력과 루프를 재검수하고 수정 전후 증거를 남길 것. 다른 정상 에셋 재작업 불필요. 이번 검수의 실제 GIF 재생·게임 렌더링은 미검증.",
-        "at": "2026-12-02T16:28:51Z",
+        "at": "2026-12-02T17:39:39Z",
         "source": "github",
         "url": "https://github.com/skycca12-cpu/Guild-Assets/issues/14"
       }
@@ -21673,7 +21673,7 @@
       "review": {
         "pending": true,
         "note": "2026-12-01 독립 QA / R09 / 기준 main 커밋 `673ad9a21487b5922856a57da2b0cd994b36aa63`. 전체 이슈 목록 및 `adventurer-05` 검색에서 동일 대상 이슈 없음.\n\n## 실제 관찰\n기준 `docs/assets/adventurer-05-static-left/adventurer-05-static-left.png`, `docs/assets/adventurer-05-idle-left/adventurer-05_idle_left_sheet.png` 및 `docs/assets/adventurer-05-walk-left/adventurer-05_walk_left_sheet.png` 실제 PNG를 아래 4개 실제 시트와 비교했다. 방향은 모든 애니메이션 JSON에서 `left`.\n\n- `docs/assets/adventurer-05-action-01/adventurer-05_board-read_sheet.png` F1–4 (특히 중립 F1/F4).\n- `docs/assets/adventurer-05-action-02/adventurer-05_archive-read_sheet.png` F1–4.\n- `docs/assets/adventurer-05-action-04/adventurer-05_armor-check_sheet.png` F1–4 (개별 `adventurer-05_armor-check_01.png` 직접 확인, 중립 F1/F4).\n- `docs/assets/adventurer-05-action-10/adventurer-05_open-chest_sheet.png` F1–4 (개별 `adventurer-05_open-chest_04.png` 직접 확인, 중립 F1).\n\n기준의 짙은 곱슬머리에는 밝은 테두리와 굵은 물결형 컬이 있으며 큰 눈 및 밝은 얼굴 명암이 특징이다. 위 4개 행동에서는 머리 전체가 작은 둥근 덩어리 패턴으로 바뀌고 컬 하이라이트·외곽이 다르며 눈과 코/볼 윤곽, 망토의 접힘/명암도 달라진다. 확대 프리뷰(01/04/10)와 하단 18px 예시에서 확인. 고개 회전이나 굽힘이 없는 중립 F1에서도 나타나므로 단순 원근·자연스러운 머리카락 움직임으로 설명되지 않는다. 실제 골격의 길이 변화는 측정하지 않았으므로 단정하지 않는다. 비교용 `docs/assets/adventurer-05-action-03/adventurer-05_gear-wipe_sheet.png` 및 06–09의 시트는 기준과 유사한 굵은 컬/얼굴을 보존하고 있다. 4개 대상의 animation-review.json은 identity=true로 기록돼 있어 재검수가 필요하다.\n\n## 수정/합격 기준\n좌측 정지 및 대기 기준의 눈·얼굴 윤곽·곱슬머리 컬 크기와 밝은 테두리·머리 볼륨·망토/의상 명암을 유지하고, 해당 4개 동작의 필요한 프레임만 재작화. 중립 F1/F4(해당 시)부터 기준과 일치시킨 후 중간 프레임의 자연스러운 손/무릎 움직임 및 겹침은 보존. 다른 정상 동작/종족 전체 재작업 금지. PNG/시트/GIF/JSON과 확대 및 18px, 실제 재생에서 수정 전후를 나란히 확인하고 identity 검수 근거를 갱신. GIF 4개는 현재 각 4프레임 및 프레임별 시간 JSON 일치(실제 GIF의 블록 파싱); GIF 픽셀 및 연속 재생, 실제 게임 검수는 독립 QA 미검증. GIF는 프리뷰 무한 반복이므로 게임 JSON의 loop=false와 차이 자체를 결함으로 등록하지 않음.\n\n원본 및 main은 독립 QA가 수정하지 않았다.",
-        "at": "2026-12-01T18:26:24Z",
+        "at": "2026-12-02T17:39:41Z",
         "source": "github",
         "url": "https://github.com/skycca12-cpu/Guild-Assets/issues/15"
       }
@@ -21730,7 +21730,7 @@
       "review": {
         "pending": true,
         "note": "2026-12-01 독립 QA / R09 / 기준 main 커밋 `673ad9a21487b5922856a57da2b0cd994b36aa63`. 전체 이슈 목록 및 `adventurer-05` 검색에서 동일 대상 이슈 없음.\n\n## 실제 관찰\n기준 `docs/assets/adventurer-05-static-left/adventurer-05-static-left.png`, `docs/assets/adventurer-05-idle-left/adventurer-05_idle_left_sheet.png` 및 `docs/assets/adventurer-05-walk-left/adventurer-05_walk_left_sheet.png` 실제 PNG를 아래 4개 실제 시트와 비교했다. 방향은 모든 애니메이션 JSON에서 `left`.\n\n- `docs/assets/adventurer-05-action-01/adventurer-05_board-read_sheet.png` F1–4 (특히 중립 F1/F4).\n- `docs/assets/adventurer-05-action-02/adventurer-05_archive-read_sheet.png` F1–4.\n- `docs/assets/adventurer-05-action-04/adventurer-05_armor-check_sheet.png` F1–4 (개별 `adventurer-05_armor-check_01.png` 직접 확인, 중립 F1/F4).\n- `docs/assets/adventurer-05-action-10/adventurer-05_open-chest_sheet.png` F1–4 (개별 `adventurer-05_open-chest_04.png` 직접 확인, 중립 F1).\n\n기준의 짙은 곱슬머리에는 밝은 테두리와 굵은 물결형 컬이 있으며 큰 눈 및 밝은 얼굴 명암이 특징이다. 위 4개 행동에서는 머리 전체가 작은 둥근 덩어리 패턴으로 바뀌고 컬 하이라이트·외곽이 다르며 눈과 코/볼 윤곽, 망토의 접힘/명암도 달라진다. 확대 프리뷰(01/04/10)와 하단 18px 예시에서 확인. 고개 회전이나 굽힘이 없는 중립 F1에서도 나타나므로 단순 원근·자연스러운 머리카락 움직임으로 설명되지 않는다. 실제 골격의 길이 변화는 측정하지 않았으므로 단정하지 않는다. 비교용 `docs/assets/adventurer-05-action-03/adventurer-05_gear-wipe_sheet.png` 및 06–09의 시트는 기준과 유사한 굵은 컬/얼굴을 보존하고 있다. 4개 대상의 animation-review.json은 identity=true로 기록돼 있어 재검수가 필요하다.\n\n## 수정/합격 기준\n좌측 정지 및 대기 기준의 눈·얼굴 윤곽·곱슬머리 컬 크기와 밝은 테두리·머리 볼륨·망토/의상 명암을 유지하고, 해당 4개 동작의 필요한 프레임만 재작화. 중립 F1/F4(해당 시)부터 기준과 일치시킨 후 중간 프레임의 자연스러운 손/무릎 움직임 및 겹침은 보존. 다른 정상 동작/종족 전체 재작업 금지. PNG/시트/GIF/JSON과 확대 및 18px, 실제 재생에서 수정 전후를 나란히 확인하고 identity 검수 근거를 갱신. GIF 4개는 현재 각 4프레임 및 프레임별 시간 JSON 일치(실제 GIF의 블록 파싱); GIF 픽셀 및 연속 재생, 실제 게임 검수는 독립 QA 미검증. GIF는 프리뷰 무한 반복이므로 게임 JSON의 loop=false와 차이 자체를 결함으로 등록하지 않음.\n\n원본 및 main은 독립 QA가 수정하지 않았다.",
-        "at": "2026-12-01T18:26:24Z",
+        "at": "2026-12-02T17:39:41Z",
         "source": "github",
         "url": "https://github.com/skycca12-cpu/Guild-Assets/issues/15"
       }
@@ -21837,7 +21837,7 @@
       "review": {
         "pending": true,
         "note": "2026-12-01 독립 QA / R09 / 기준 main 커밋 `673ad9a21487b5922856a57da2b0cd994b36aa63`. 전체 이슈 목록 및 `adventurer-05` 검색에서 동일 대상 이슈 없음.\n\n## 실제 관찰\n기준 `docs/assets/adventurer-05-static-left/adventurer-05-static-left.png`, `docs/assets/adventurer-05-idle-left/adventurer-05_idle_left_sheet.png` 및 `docs/assets/adventurer-05-walk-left/adventurer-05_walk_left_sheet.png` 실제 PNG를 아래 4개 실제 시트와 비교했다. 방향은 모든 애니메이션 JSON에서 `left`.\n\n- `docs/assets/adventurer-05-action-01/adventurer-05_board-read_sheet.png` F1–4 (특히 중립 F1/F4).\n- `docs/assets/adventurer-05-action-02/adventurer-05_archive-read_sheet.png` F1–4.\n- `docs/assets/adventurer-05-action-04/adventurer-05_armor-check_sheet.png` F1–4 (개별 `adventurer-05_armor-check_01.png` 직접 확인, 중립 F1/F4).\n- `docs/assets/adventurer-05-action-10/adventurer-05_open-chest_sheet.png` F1–4 (개별 `adventurer-05_open-chest_04.png` 직접 확인, 중립 F1).\n\n기준의 짙은 곱슬머리에는 밝은 테두리와 굵은 물결형 컬이 있으며 큰 눈 및 밝은 얼굴 명암이 특징이다. 위 4개 행동에서는 머리 전체가 작은 둥근 덩어리 패턴으로 바뀌고 컬 하이라이트·외곽이 다르며 눈과 코/볼 윤곽, 망토의 접힘/명암도 달라진다. 확대 프리뷰(01/04/10)와 하단 18px 예시에서 확인. 고개 회전이나 굽힘이 없는 중립 F1에서도 나타나므로 단순 원근·자연스러운 머리카락 움직임으로 설명되지 않는다. 실제 골격의 길이 변화는 측정하지 않았으므로 단정하지 않는다. 비교용 `docs/assets/adventurer-05-action-03/adventurer-05_gear-wipe_sheet.png` 및 06–09의 시트는 기준과 유사한 굵은 컬/얼굴을 보존하고 있다. 4개 대상의 animation-review.json은 identity=true로 기록돼 있어 재검수가 필요하다.\n\n## 수정/합격 기준\n좌측 정지 및 대기 기준의 눈·얼굴 윤곽·곱슬머리 컬 크기와 밝은 테두리·머리 볼륨·망토/의상 명암을 유지하고, 해당 4개 동작의 필요한 프레임만 재작화. 중립 F1/F4(해당 시)부터 기준과 일치시킨 후 중간 프레임의 자연스러운 손/무릎 움직임 및 겹침은 보존. 다른 정상 동작/종족 전체 재작업 금지. PNG/시트/GIF/JSON과 확대 및 18px, 실제 재생에서 수정 전후를 나란히 확인하고 identity 검수 근거를 갱신. GIF 4개는 현재 각 4프레임 및 프레임별 시간 JSON 일치(실제 GIF의 블록 파싱); GIF 픽셀 및 연속 재생, 실제 게임 검수는 독립 QA 미검증. GIF는 프리뷰 무한 반복이므로 게임 JSON의 loop=false와 차이 자체를 결함으로 등록하지 않음.\n\n원본 및 main은 독립 QA가 수정하지 않았다.",
-        "at": "2026-12-01T18:26:24Z",
+        "at": "2026-12-02T17:39:41Z",
         "source": "github",
         "url": "https://github.com/skycca12-cpu/Guild-Assets/issues/15"
       }
@@ -22144,7 +22144,7 @@
       "review": {
         "pending": true,
         "note": "2026-12-01 독립 QA / R09 / 기준 main 커밋 `673ad9a21487b5922856a57da2b0cd994b36aa63`. 전체 이슈 목록 및 `adventurer-05` 검색에서 동일 대상 이슈 없음.\n\n## 실제 관찰\n기준 `docs/assets/adventurer-05-static-left/adventurer-05-static-left.png`, `docs/assets/adventurer-05-idle-left/adventurer-05_idle_left_sheet.png` 및 `docs/assets/adventurer-05-walk-left/adventurer-05_walk_left_sheet.png` 실제 PNG를 아래 4개 실제 시트와 비교했다. 방향은 모든 애니메이션 JSON에서 `left`.\n\n- `docs/assets/adventurer-05-action-01/adventurer-05_board-read_sheet.png` F1–4 (특히 중립 F1/F4).\n- `docs/assets/adventurer-05-action-02/adventurer-05_archive-read_sheet.png` F1–4.\n- `docs/assets/adventurer-05-action-04/adventurer-05_armor-check_sheet.png` F1–4 (개별 `adventurer-05_armor-check_01.png` 직접 확인, 중립 F1/F4).\n- `docs/assets/adventurer-05-action-10/adventurer-05_open-chest_sheet.png` F1–4 (개별 `adventurer-05_open-chest_04.png` 직접 확인, 중립 F1).\n\n기준의 짙은 곱슬머리에는 밝은 테두리와 굵은 물결형 컬이 있으며 큰 눈 및 밝은 얼굴 명암이 특징이다. 위 4개 행동에서는 머리 전체가 작은 둥근 덩어리 패턴으로 바뀌고 컬 하이라이트·외곽이 다르며 눈과 코/볼 윤곽, 망토의 접힘/명암도 달라진다. 확대 프리뷰(01/04/10)와 하단 18px 예시에서 확인. 고개 회전이나 굽힘이 없는 중립 F1에서도 나타나므로 단순 원근·자연스러운 머리카락 움직임으로 설명되지 않는다. 실제 골격의 길이 변화는 측정하지 않았으므로 단정하지 않는다. 비교용 `docs/assets/adventurer-05-action-03/adventurer-05_gear-wipe_sheet.png` 및 06–09의 시트는 기준과 유사한 굵은 컬/얼굴을 보존하고 있다. 4개 대상의 animation-review.json은 identity=true로 기록돼 있어 재검수가 필요하다.\n\n## 수정/합격 기준\n좌측 정지 및 대기 기준의 눈·얼굴 윤곽·곱슬머리 컬 크기와 밝은 테두리·머리 볼륨·망토/의상 명암을 유지하고, 해당 4개 동작의 필요한 프레임만 재작화. 중립 F1/F4(해당 시)부터 기준과 일치시킨 후 중간 프레임의 자연스러운 손/무릎 움직임 및 겹침은 보존. 다른 정상 동작/종족 전체 재작업 금지. PNG/시트/GIF/JSON과 확대 및 18px, 실제 재생에서 수정 전후를 나란히 확인하고 identity 검수 근거를 갱신. GIF 4개는 현재 각 4프레임 및 프레임별 시간 JSON 일치(실제 GIF의 블록 파싱); GIF 픽셀 및 연속 재생, 실제 게임 검수는 독립 QA 미검증. GIF는 프리뷰 무한 반복이므로 게임 JSON의 loop=false와 차이 자체를 결함으로 등록하지 않음.\n\n원본 및 main은 독립 QA가 수정하지 않았다.",
-        "at": "2026-12-01T18:26:24Z",
+        "at": "2026-12-02T17:39:41Z",
         "source": "github",
         "url": "https://github.com/skycca12-cpu/Guild-Assets/issues/15"
       }
@@ -70798,7 +70798,7 @@
       "review": {
         "pending": true,
         "note": "검수 기준 커밋 `806fa8d1990f42bee77a8083cbec78a1d5793bf9` (2026-12-01). R09 / motion-v1. #2의 브람 수정과는 별개의 벨피나 신규 모션이며, 열린 이슈 및 벨피나 검색에서 동일 항목을 찾지 못함.\n\n- 기준: `docs/assets/belpina-static-down/belpina-static-down.png` (96×96 정면 정지).\n- 대상: `docs/assets/belpina-run-down/belpina_run_sheet.png`의 1~6번, 특히 `docs/assets/belpina-run-down/belpina_run_01.png`, `docs/assets/belpina-run-down/belpina_run_05.png` 실제 개별 PNG도 열어 비교. 정면 얼굴 주변 및 좌우 뿔 배치가 정지 기준보다 좁아 보임. 하중을 받는 5번에서도 머리 실루엣이 축소됨.\n- 실측: 시트의 각 96×96 셀 및 정지 PNG에서 alpha>127인 최상단부터 25행의 불투명 영역 가로 바운딩 폭을 동일 방식으로 측정. 정지 43px(전체 높이 85px), 달리기 1~6번 39/38/39/37/35/39px. 5번 전체 높이 83px인데 상단 폭 35px(-18.6%), 상단 영역 픽셀 수 793→570. 머리카락을 포함한 실루엣 측정이며 실제 두개골 크기/골격 변화의 직접 측정은 아님. 정상적인 달리기 기울임·머리카락 관성은 허용하되 정면에서 양쪽 뿔/얼굴 자체가 지나치게 좁아지는 외형 차이는 수정 대상으로 판단.\n- 수정 기준: 정면 기준 원화의 얼굴·뿔 간격·머리 비율 및 체형을 보존해 필요한 프레임만 재작화. 머리카락/의상의 자연스러운 움직임과 하중에 따른 높이 변화는 유지. 좌우/후면 달리기는 기준과 비교하되 정상 원근을 오류로 보지 말고 확인된 문제만 수정. PNG 개별 프레임·시트·GIF·JSON 및 확대/18px 출력과 루프를 재검수하고 수정 전후 증거를 남길 것. 다른 정상 에셋 재작업 불필요. 이번 검수의 실제 GIF 재생·게임 렌더링은 미검증.",
-        "at": "2026-12-02T16:28:51Z",
+        "at": "2026-12-02T17:39:39Z",
         "source": "github",
         "url": "https://github.com/skycca12-cpu/Guild-Assets/issues/14"
       }
@@ -70913,7 +70913,7 @@
       "review": {
         "pending": true,
         "note": "검수 기준 커밋 `806fa8d1990f42bee77a8083cbec78a1d5793bf9` (2026-12-01). R09 / motion-v1. #2의 브람 수정과는 별개의 벨피나 신규 모션이며, 열린 이슈 및 벨피나 검색에서 동일 항목을 찾지 못함.\n\n- 기준: `docs/assets/belpina-static-down/belpina-static-down.png` (96×96 정면 정지).\n- 대상: `docs/assets/belpina-run-down/belpina_run_sheet.png`의 1~6번, 특히 `docs/assets/belpina-run-down/belpina_run_01.png`, `docs/assets/belpina-run-down/belpina_run_05.png` 실제 개별 PNG도 열어 비교. 정면 얼굴 주변 및 좌우 뿔 배치가 정지 기준보다 좁아 보임. 하중을 받는 5번에서도 머리 실루엣이 축소됨.\n- 실측: 시트의 각 96×96 셀 및 정지 PNG에서 alpha>127인 최상단부터 25행의 불투명 영역 가로 바운딩 폭을 동일 방식으로 측정. 정지 43px(전체 높이 85px), 달리기 1~6번 39/38/39/37/35/39px. 5번 전체 높이 83px인데 상단 폭 35px(-18.6%), 상단 영역 픽셀 수 793→570. 머리카락을 포함한 실루엣 측정이며 실제 두개골 크기/골격 변화의 직접 측정은 아님. 정상적인 달리기 기울임·머리카락 관성은 허용하되 정면에서 양쪽 뿔/얼굴 자체가 지나치게 좁아지는 외형 차이는 수정 대상으로 판단.\n- 수정 기준: 정면 기준 원화의 얼굴·뿔 간격·머리 비율 및 체형을 보존해 필요한 프레임만 재작화. 머리카락/의상의 자연스러운 움직임과 하중에 따른 높이 변화는 유지. 좌우/후면 달리기는 기준과 비교하되 정상 원근을 오류로 보지 말고 확인된 문제만 수정. PNG 개별 프레임·시트·GIF·JSON 및 확대/18px 출력과 루프를 재검수하고 수정 전후 증거를 남길 것. 다른 정상 에셋 재작업 불필요. 이번 검수의 실제 GIF 재생·게임 렌더링은 미검증.",
-        "at": "2026-12-02T16:28:51Z",
+        "at": "2026-12-02T17:39:39Z",
         "source": "github",
         "url": "https://github.com/skycca12-cpu/Guild-Assets/issues/14"
       }
@@ -82389,12 +82389,12 @@
       }
     ],
     "schedulerRun": {
-      "at": "2026-12-02T17:16:06.789293+00:00",
+      "at": "2026-12-02T18:07:51.464978+00:00",
       "status": "produced",
-      "detail": "신규 자동·독립 시각 검수 및 원격 완료 에셋 0종·0프레임. 신규 등록 후보 exp-dwarf-ore-assay-tray, exp-lich-calibration-tile 각 정지 1프레임은 자동 QA 및 원본·18px 자체 검수 통과, 독립 시각 검수 대기. 기존 가구 나침반·청동 학의 4방향씩 8 PNG는 별도 교체 후보로 게시하고 기존 집계에서 제외. #13·14·15의 직전 수정 후보 독립 재검수 대기. 다음은 후보 검수와 공개 확장 배치 검증.",
+      "detail": "신규 최종 완료 0종, 0프레임. 원장 022에 따라 exp-dwarf-ore-assay-tray·exp-lich-calibration-tile 등 기존 소품 정지 보정 후보 각 1장과 #5 축사 정면·좌측·우측 출입구 3장 별도 게시. 후면은 원본 비교. PNG 자동 검사와 자체 시각 확인은 후보 근거에 기록. 독립 재검수와 실제 배치·가축 진입은 대기. 다음은 시료함과 판석 실제 작업대 배치, 축사 입구 3방향 접촉 및 가림 검수.",
       "verifiedAssets": 1196,
       "verifiedFrames": 2790
     }
   },
-  "generatedAt": "2026-12-02T17:17:29.852391+00:00"
+  "generatedAt": "2026-12-02T18:09:20.053505+00:00"
 }

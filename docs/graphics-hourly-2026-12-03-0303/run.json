@@ -1,0 +1,56 @@
+{
+  "source": "382dd56e9c0b7deda31b937836064a6b57dfd3fb",
+  "schedulerRun": {
+    "at": "2026-12-02T18:07:51.464978+00:00",
+    "status": "produced",
+    "detail": "신규 최종 완료 0종, 0프레임. 원장 022에 따라 exp-dwarf-ore-assay-tray·exp-lich-calibration-tile 등 기존 소품 정지 보정 후보 각 1장과 #5 축사 정면·좌측·우측 출입구 3장 별도 게시. 후면은 원본 비교. PNG 자동 검사와 자체 시각 확인은 후보 근거에 기록. 독립 재검수와 실제 배치·가축 진입은 대기. 다음은 시료함과 판석 실제 작업대 배치, 축사 입구 3방향 접촉 및 가림 검수.",
+    "verifiedAssets": 1196,
+    "verifiedFrames": 2790
+  },
+  "before": {
+    "done": 1196,
+    "total": 2426,
+    "framesDone": 2790,
+    "framesTotal": 6588,
+    "unscoped": 0,
+    "generated": 1207,
+    "filePassed": 1207,
+    "visualPassed": 1205,
+    "failed": 0,
+    "revision": 9
+  },
+  "after": {
+    "done": 1196,
+    "total": 2426,
+    "framesDone": 2790,
+    "framesTotal": 6588,
+    "unscoped": 0,
+    "generated": 1207,
+    "filePassed": 1207,
+    "visualPassed": 1205,
+    "failed": 0,
+    "revision": 9
+  },
+  "newVerifiedAssetIds": [],
+  "newVerifiedFramesByAction": {},
+  "newVerifiedFrames": 0,
+  "revisedCandidatePngByAsset": {
+    "exp-dwarf-ore-assay-tray": 1,
+    "exp-lich-calibration-tile": 1,
+    "exp-livestock-shelter-wide-down": 1,
+    "exp-livestock-shelter-wide-left": 1,
+    "exp-livestock-shelter-wide-right": 1
+  },
+  "fileQAPassedAtCandidate": [
+    "exp-dwarf-ore-assay-tray",
+    "exp-lich-calibration-tile",
+    "exp-livestock-shelter-wide-down",
+    "exp-livestock-shelter-wide-left",
+    "exp-livestock-shelter-wide-right"
+  ],
+  "rearReference": "exp-livestock-shelter-wide-up",
+  "reviewPending": {
+    "craft": "원장 022 후속 독립 재검수",
+    "shelter": "출입구 접촉·가림과 실제 배치"
+  }
+}
