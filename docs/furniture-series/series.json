@@ -2007,34 +2007,59 @@
     "candidates": {
       "adventurer-brass-map-compass": {
         "baseline": "불합격",
-        "candidate": "합격",
-        "production": "pending"
+        "candidate": "중간 개선 후보",
+        "production": "pending",
+        "previousCandidate": "합격",
+        "graphicQuality": "reinspection_pending",
+        "functionalQuality": "not_applicable",
+        "room": "접수실"
       },
       "monster-basalt-serving-table": {
         "baseline": "불합격",
-        "candidate": "합격",
-        "production": "pending"
+        "candidate": "중간 개선 후보",
+        "production": "pending",
+        "previousCandidate": "합격",
+        "graphicQuality": "reinspection_pending",
+        "functionalQuality": "partial",
+        "room": "식당"
       },
       "nature-bronze-crane": {
         "baseline": "불합격",
-        "candidate": "합격",
-        "production": "pending"
+        "candidate": "중간 개선 후보",
+        "production": "pending",
+        "previousCandidate": "합격",
+        "graphicQuality": "reinspection_pending",
+        "functionalQuality": "not_applicable",
+        "room": "휴게실"
       },
       "nature-firefly-lantern": {
         "baseline": "불합격",
-        "candidate": "합격",
-        "production": "pending"
+        "candidate": "중간 개선 후보",
+        "production": "pending",
+        "previousCandidate": "합격",
+        "graphicQuality": "reinspection_pending",
+        "functionalQuality": "not_applicable",
+        "room": "침실"
       },
       "adventurer-field-file-rack": {
         "baseline": "불합격",
-        "candidate": "수정 필요",
-        "production": "pending"
+        "candidate": "중간 개선 후보",
+        "production": "pending",
+        "previousCandidate": "수정 필요",
+        "graphicQuality": "reinspection_pending",
+        "functionalQuality": "pending",
+        "room": "접수실"
       },
       "monster-iron-curio-case": {
         "baseline": "불합격",
-        "candidate": "수정 필요",
-        "production": "pending"
+        "candidate": "중간 개선 후보",
+        "production": "pending",
+        "previousCandidate": "수정 필요",
+        "graphicQuality": "reinspection_pending",
+        "functionalQuality": "pending",
+        "room": "휴게실"
       }
-    }
+    },
+    "standard": "asset-pipeline/GRAPHICS-STANDARD.md"
   }
 }
