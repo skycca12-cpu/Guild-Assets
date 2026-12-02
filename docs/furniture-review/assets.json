@@ -1,8 +1,154 @@
 {
-  "table-2": {
+  "arcade": {
     "down": {
-      "file": "table-2-down.png",
-      "sha256": "ffac4296ad8addf4ce803bb17da1ec61b70c8cbf4bc34be8111bc85dfcd546d0",
+      "file": "arcade-down.png",
+      "sha256": "10901b180de8ea80931da6de0a932877e71e445b37869bc6f6c4927b8c795e44",
+      "tileFootprint": [
+        1,
+        1
+      ],
+      "pixelSize": [
+        32,
+        44
+      ],
+      "logicalDrawSize": [
+        16.0,
+        22.0
+      ],
+      "pixelBounds": [
+        7,
+        6,
+        25,
+        37
+      ],
+      "opaqueColors": 12,
+      "medianRgb": [
+        121,
+        77,
+        51
+      ],
+      "floorPivot2x": [
+        16,
+        32
+      ],
+      "drawOffsetLogical": [
+        0,
+        -3
+      ]
+    },
+    "left": {
+      "file": "arcade-left.png",
+      "sha256": "fd224484639c4803bdc72124bc18f3cdcef048b6d4980bca3aa59c66f3bc7dc5",
+      "tileFootprint": [
+        1,
+        1
+      ],
+      "pixelSize": [
+        32,
+        44
+      ],
+      "logicalDrawSize": [
+        16.0,
+        22.0
+      ],
+      "pixelBounds": [
+        7,
+        6,
+        25,
+        37
+      ],
+      "opaqueColors": 7,
+      "medianRgb": [
+        105,
+        66,
+        44
+      ],
+      "floorPivot2x": [
+        16,
+        32
+      ],
+      "drawOffsetLogical": [
+        0,
+        -3
+      ]
+    },
+    "up": {
+      "file": "arcade-up.png",
+      "sha256": "357dc231888ec6eee0864e00b1c08d85d8392a13991cb9dcf29a8ed92a7bd2a9",
+      "tileFootprint": [
+        1,
+        1
+      ],
+      "pixelSize": [
+        32,
+        44
+      ],
+      "logicalDrawSize": [
+        16.0,
+        22.0
+      ],
+      "pixelBounds": [
+        7,
+        10,
+        25,
+        37
+      ],
+      "opaqueColors": 7,
+      "medianRgb": [
+        105,
+        66,
+        44
+      ],
+      "floorPivot2x": [
+        16,
+        32
+      ],
+      "drawOffsetLogical": [
+        0,
+        -3
+      ]
+    },
+    "right": {
+      "file": "arcade-right.png",
+      "sha256": "3049afc85617a7c6db3805f097fe4f64a41a0fd71430cccd4f1267052f131a79",
+      "tileFootprint": [
+        1,
+        1
+      ],
+      "pixelSize": [
+        32,
+        44
+      ],
+      "logicalDrawSize": [
+        16.0,
+        22.0
+      ],
+      "pixelBounds": [
+        7,
+        6,
+        25,
+        37
+      ],
+      "opaqueColors": 7,
+      "medianRgb": [
+        105,
+        66,
+        44
+      ],
+      "floorPivot2x": [
+        16,
+        32
+      ],
+      "drawOffsetLogical": [
+        0,
+        -3
+      ]
+    }
+  },
+  "bath": {
+    "down": {
+      "file": "bath-down.png",
+      "sha256": "1840d1265d646d4bd9b04cfdac15ed0bafcc1bd70ef29f79f4ad46f771021f41",
       "tileFootprint": [
         2,
         1
@@ -16,10 +162,156 @@
         20.0
       ],
       "pixelBounds": [
-        13,
-        3,
-        51,
-        26
+        9,
+        7,
+        55,
+        27
+      ],
+      "opaqueColors": 15,
+      "medianRgb": [
+        110,
+        77,
+        51
+      ],
+      "floorPivot2x": [
+        32,
+        22
+      ],
+      "drawOffsetLogical": [
+        0,
+        0
+      ]
+    },
+    "left": {
+      "file": "bath-left.png",
+      "sha256": "8b0673586f373a93335fd4647a0885bac00823468d230b3653182da7d8997540",
+      "tileFootprint": [
+        1,
+        2
+      ],
+      "pixelSize": [
+        32,
+        68
+      ],
+      "logicalDrawSize": [
+        16.0,
+        34.0
+      ],
+      "pixelBounds": [
+        5,
+        18,
+        27,
+        52
+      ],
+      "opaqueColors": 15,
+      "medianRgb": [
+        110,
+        88,
+        60
+      ],
+      "floorPivot2x": [
+        16,
+        40
+      ],
+      "drawOffsetLogical": [
+        0,
+        -1
+      ]
+    },
+    "up": {
+      "file": "bath-up.png",
+      "sha256": "edb7fa197cc304e257989b9363e4f8509d79651eddfee3d913b98a96f9c9498b",
+      "tileFootprint": [
+        2,
+        1
+      ],
+      "pixelSize": [
+        64,
+        40
+      ],
+      "logicalDrawSize": [
+        32.0,
+        20.0
+      ],
+      "pixelBounds": [
+        9,
+        7,
+        55,
+        27
+      ],
+      "opaqueColors": 15,
+      "medianRgb": [
+        110,
+        77,
+        51
+      ],
+      "floorPivot2x": [
+        32,
+        22
+      ],
+      "drawOffsetLogical": [
+        0,
+        0
+      ]
+    },
+    "right": {
+      "file": "bath-right.png",
+      "sha256": "90bee193daec0615bbb9ba5b5b3fc51c9818572e909e0237ad8bf2e5d640898e",
+      "tileFootprint": [
+        1,
+        2
+      ],
+      "pixelSize": [
+        32,
+        68
+      ],
+      "logicalDrawSize": [
+        16.0,
+        34.0
+      ],
+      "pixelBounds": [
+        5,
+        18,
+        27,
+        52
+      ],
+      "opaqueColors": 19,
+      "medianRgb": [
+        110,
+        88,
+        60
+      ],
+      "floorPivot2x": [
+        16,
+        40
+      ],
+      "drawOffsetLogical": [
+        0,
+        -1
+      ]
+    }
+  },
+  "chest-large": {
+    "down": {
+      "file": "chest-large-down.png",
+      "sha256": "5e50b828cb433b03dbfe75b765197e5df2a25cbe75b19a12904d947f0cdf18e9",
+      "tileFootprint": [
+        2,
+        1
+      ],
+      "pixelSize": [
+        64,
+        40
+      ],
+      "logicalDrawSize": [
+        32.0,
+        20.0
+      ],
+      "pixelBounds": [
+        12,
+        7,
+        52,
+        28
       ],
       "opaqueColors": 9,
       "medianRgb": [
@@ -37,8 +329,8 @@
       ]
     },
     "left": {
-      "file": "table-2-left.png",
-      "sha256": "3b347bb2f434ac2f0f74dff865cb2ec51c85a159a79553b370eebba3944dc79e",
+      "file": "chest-large-left.png",
+      "sha256": "38df48d6fdbe19ad43450625897626c2905972c3e058468d3486e9a2f4d8a96a",
       "tileFootprint": [
         1,
         2
@@ -52,12 +344,12 @@
         34.0
       ],
       "pixelBounds": [
-        8,
-        14,
-        24,
-        50
+        6,
+        17,
+        26,
+        52
       ],
-      "opaqueColors": 10,
+      "opaqueColors": 11,
       "medianRgb": [
         152,
         103,
@@ -73,8 +365,8 @@
       ]
     },
     "up": {
-      "file": "table-2-up.png",
-      "sha256": "677ac74c67467732dcc5efcfeec35c3505a42ed0cb8caa5402729bf395ea7481",
+      "file": "chest-large-up.png",
+      "sha256": "d4a3a15d6c22c7f8249ab4f287e897c9ea6cb064db4b27ff457255379db25168",
       "tileFootprint": [
         2,
         1
@@ -88,10 +380,10 @@
         20.0
       ],
       "pixelBounds": [
-        13,
-        3,
-        51,
-        26
+        12,
+        7,
+        52,
+        28
       ],
       "opaqueColors": 9,
       "medianRgb": [
@@ -109,8 +401,8 @@
       ]
     },
     "right": {
-      "file": "table-2-right.png",
-      "sha256": "2df020dd5be815fdd153d4f6bf6c8bb6e5ed6c1c1418e3f426bb47fef4137ffb",
+      "file": "chest-large-right.png",
+      "sha256": "e9c365f4c6da0b9990971d24d1979a1db8c681a4c33f9c30d114c8e96c58552d",
       "tileFootprint": [
         1,
         2
@@ -124,12 +416,12 @@
         34.0
       ],
       "pixelBounds": [
-        8,
-        14,
-        24,
-        50
+        6,
+        17,
+        26,
+        52
       ],
-      "opaqueColors": 9,
+      "opaqueColors": 10,
       "medianRgb": [
         152,
         103,
@@ -145,10 +437,302 @@
       ]
     }
   },
-  "table-4": {
+  "chest-small": {
     "down": {
-      "file": "table-4-down.png",
-      "sha256": "c3f07ed3c94f50a567299cf250049860a71138e8aa68f960c83f59a49dcfb17c",
+      "file": "chest-small-down.png",
+      "sha256": "98ca706caa5ba26a5aa5f82474a3c7bbc6963cb13f3d2076f02710438ad1562f",
+      "tileFootprint": [
+        1,
+        1
+      ],
+      "pixelSize": [
+        32,
+        40
+      ],
+      "logicalDrawSize": [
+        16.0,
+        20.0
+      ],
+      "pixelBounds": [
+        9,
+        13,
+        23,
+        25
+      ],
+      "opaqueColors": 11,
+      "medianRgb": [
+        152,
+        103,
+        69
+      ],
+      "floorPivot2x": [
+        16,
+        22
+      ],
+      "drawOffsetLogical": [
+        0,
+        0
+      ]
+    },
+    "left": {
+      "file": "chest-small-left.png",
+      "sha256": "e96e8a5a34d9f20085a4579e75e80fab99d8ff8733aae7c013204cfdf6163590",
+      "tileFootprint": [
+        1,
+        1
+      ],
+      "pixelSize": [
+        32,
+        40
+      ],
+      "logicalDrawSize": [
+        16.0,
+        20.0
+      ],
+      "pixelBounds": [
+        10,
+        11,
+        22,
+        27
+      ],
+      "opaqueColors": 8,
+      "medianRgb": [
+        152,
+        103,
+        69
+      ],
+      "floorPivot2x": [
+        16,
+        22
+      ],
+      "drawOffsetLogical": [
+        0,
+        0
+      ]
+    },
+    "up": {
+      "file": "chest-small-up.png",
+      "sha256": "d390b1a4b9ad8fcd4c83b4d3eef222f5b63e9e588b9397cfb1727d1c67ead4c4",
+      "tileFootprint": [
+        1,
+        1
+      ],
+      "pixelSize": [
+        32,
+        40
+      ],
+      "logicalDrawSize": [
+        16.0,
+        20.0
+      ],
+      "pixelBounds": [
+        9,
+        13,
+        23,
+        25
+      ],
+      "opaqueColors": 8,
+      "medianRgb": [
+        152,
+        103,
+        69
+      ],
+      "floorPivot2x": [
+        16,
+        22
+      ],
+      "drawOffsetLogical": [
+        0,
+        0
+      ]
+    },
+    "right": {
+      "file": "chest-small-right.png",
+      "sha256": "a8d88ea783ec47b5abc50405402fc3dbbb6841b62e0c0f1294ee03ce3db6b840",
+      "tileFootprint": [
+        1,
+        1
+      ],
+      "pixelSize": [
+        32,
+        40
+      ],
+      "logicalDrawSize": [
+        16.0,
+        20.0
+      ],
+      "pixelBounds": [
+        10,
+        11,
+        22,
+        27
+      ],
+      "opaqueColors": 8,
+      "medianRgb": [
+        135,
+        88,
+        60
+      ],
+      "floorPivot2x": [
+        16,
+        22
+      ],
+      "drawOffsetLogical": [
+        0,
+        0
+      ]
+    }
+  },
+  "chest-standard": {
+    "down": {
+      "file": "chest-standard-down.png",
+      "sha256": "d073b6efb15ab75bb6acec6c439be7b258a03b93460c635b206d21fbcdd08bf6",
+      "tileFootprint": [
+        1,
+        1
+      ],
+      "pixelSize": [
+        32,
+        40
+      ],
+      "logicalDrawSize": [
+        16.0,
+        20.0
+      ],
+      "pixelBounds": [
+        4,
+        10,
+        28,
+        27
+      ],
+      "opaqueColors": 9,
+      "medianRgb": [
+        152,
+        103,
+        69
+      ],
+      "floorPivot2x": [
+        16,
+        22
+      ],
+      "drawOffsetLogical": [
+        0,
+        0
+      ]
+    },
+    "left": {
+      "file": "chest-standard-left.png",
+      "sha256": "af69c60c9d86320cd94d89c119adb9cea463af26c788a2ab7654d1a7b62c14f3",
+      "tileFootprint": [
+        1,
+        1
+      ],
+      "pixelSize": [
+        32,
+        40
+      ],
+      "logicalDrawSize": [
+        16.0,
+        20.0
+      ],
+      "pixelBounds": [
+        8,
+        6,
+        24,
+        29
+      ],
+      "opaqueColors": 9,
+      "medianRgb": [
+        152,
+        103,
+        69
+      ],
+      "floorPivot2x": [
+        16,
+        22
+      ],
+      "drawOffsetLogical": [
+        0,
+        0
+      ]
+    },
+    "up": {
+      "file": "chest-standard-up.png",
+      "sha256": "ff21ca841a1d2f18ca8e26ce63c44cb1bd1bc86c447e7b7a050429315035cbec",
+      "tileFootprint": [
+        1,
+        1
+      ],
+      "pixelSize": [
+        32,
+        40
+      ],
+      "logicalDrawSize": [
+        16.0,
+        20.0
+      ],
+      "pixelBounds": [
+        4,
+        10,
+        28,
+        27
+      ],
+      "opaqueColors": 8,
+      "medianRgb": [
+        152,
+        103,
+        69
+      ],
+      "floorPivot2x": [
+        16,
+        22
+      ],
+      "drawOffsetLogical": [
+        0,
+        0
+      ]
+    },
+    "right": {
+      "file": "chest-standard-right.png",
+      "sha256": "b7fc1c3e621456cc35d25d60dc8e4c534c2e7b8b3dcb908633bd59f724fc6544",
+      "tileFootprint": [
+        1,
+        1
+      ],
+      "pixelSize": [
+        32,
+        40
+      ],
+      "logicalDrawSize": [
+        16.0,
+        20.0
+      ],
+      "pixelBounds": [
+        8,
+        6,
+        24,
+        29
+      ],
+      "opaqueColors": 8,
+      "medianRgb": [
+        152,
+        103,
+        69
+      ],
+      "floorPivot2x": [
+        16,
+        22
+      ],
+      "drawOffsetLogical": [
+        0,
+        0
+      ]
+    }
+  },
+  "desk": {
+    "down": {
+      "file": "desk-down.png",
+      "sha256": "96f3a2a0731b7655455ad20b8e527adf557af4b85fb81493cb3000c55010a947",
       "tileFootprint": [
         2,
         1
@@ -162,16 +746,16 @@
         20.0
       ],
       "pixelBounds": [
-        5,
-        2,
-        59,
+        7,
+        1,
+        57,
         27
       ],
-      "opaqueColors": 10,
+      "opaqueColors": 14,
       "medianRgb": [
-        152,
-        103,
-        69
+        135,
+        88,
+        60
       ],
       "floorPivot2x": [
         32,
@@ -183,8 +767,80 @@
       ]
     },
     "left": {
-      "file": "table-4-left.png",
-      "sha256": "9ac1b9621a026ef1eae70affc01cc511dd8ec000819cfdf7f1ee127b2529e87f",
+      "file": "desk-left.png",
+      "sha256": "0cafc81b5c662622bbff67a4400a41e2efcdcfc84d4576e99596b2956245b572",
+      "tileFootprint": [
+        1,
+        2
+      ],
+      "pixelSize": [
+        32,
+        68
+      ],
+      "logicalDrawSize": [
+        16.0,
+        34.0
+      ],
+      "pixelBounds": [
+        6,
+        10,
+        25,
+        54
+      ],
+      "opaqueColors": 13,
+      "medianRgb": [
+        135,
+        88,
+        60
+      ],
+      "floorPivot2x": [
+        16,
+        40
+      ],
+      "drawOffsetLogical": [
+        0,
+        -1
+      ]
+    },
+    "up": {
+      "file": "desk-up.png",
+      "sha256": "c8b1e7cf9ca4d0027c97903368245d3043abf625c81aac3f0ea0622230752ffa",
+      "tileFootprint": [
+        2,
+        1
+      ],
+      "pixelSize": [
+        64,
+        40
+      ],
+      "logicalDrawSize": [
+        32.0,
+        20.0
+      ],
+      "pixelBounds": [
+        7,
+        2,
+        57,
+        27
+      ],
+      "opaqueColors": 14,
+      "medianRgb": [
+        135,
+        88,
+        60
+      ],
+      "floorPivot2x": [
+        32,
+        22
+      ],
+      "drawOffsetLogical": [
+        0,
+        0
+      ]
+    },
+    "right": {
+      "file": "desk-right.png",
+      "sha256": "e8008a4e8b520d00b6b6f52957f36e57689eb4eaf0449aee97ee1bf49db03b4f",
       "tileFootprint": [
         1,
         2
@@ -199,11 +855,85 @@
       ],
       "pixelBounds": [
         7,
-        9,
-        25,
-        56
+        10,
+        26,
+        54
       ],
-      "opaqueColors": 10,
+      "opaqueColors": 14,
+      "medianRgb": [
+        135,
+        88,
+        60
+      ],
+      "floorPivot2x": [
+        16,
+        40
+      ],
+      "drawOffsetLogical": [
+        0,
+        -1
+      ]
+    }
+  },
+  "dresser": {
+    "down": {
+      "file": "dresser-down.png",
+      "sha256": "5c71683ffe53423ed7342ddfd498ace6c51c0d63d0f09c933fc249fa8a8914d1",
+      "tileFootprint": [
+        2,
+        1
+      ],
+      "pixelSize": [
+        64,
+        40
+      ],
+      "logicalDrawSize": [
+        32.0,
+        20.0
+      ],
+      "pixelBounds": [
+        10,
+        2,
+        54,
+        27
+      ],
+      "opaqueColors": 9,
+      "medianRgb": [
+        121,
+        77,
+        51
+      ],
+      "floorPivot2x": [
+        32,
+        22
+      ],
+      "drawOffsetLogical": [
+        0,
+        0
+      ]
+    },
+    "left": {
+      "file": "dresser-left.png",
+      "sha256": "619b31946d98abc00c85db657b0634c6039b545cb0d86ec397edb244ed242858",
+      "tileFootprint": [
+        1,
+        2
+      ],
+      "pixelSize": [
+        32,
+        68
+      ],
+      "logicalDrawSize": [
+        16.0,
+        34.0
+      ],
+      "pixelBounds": [
+        8,
+        11,
+        24,
+        54
+      ],
+      "opaqueColors": 9,
       "medianRgb": [
         152,
         103,
@@ -219,8 +949,8 @@
       ]
     },
     "up": {
-      "file": "table-4-up.png",
-      "sha256": "f9fc7c6cf07e403287d795e308483871562135ff1b56d615ed98976c467353a3",
+      "file": "dresser-up.png",
+      "sha256": "83e3892709f1bc3313e0830559e3fff5bec6948c78b2605cc8f8ed3846f83ec9",
       "tileFootprint": [
         2,
         1
@@ -234,16 +964,16 @@
         20.0
       ],
       "pixelBounds": [
-        5,
+        10,
         2,
-        59,
+        54,
         27
       ],
-      "opaqueColors": 10,
+      "opaqueColors": 9,
       "medianRgb": [
-        152,
-        103,
-        69
+        105,
+        66,
+        44
       ],
       "floorPivot2x": [
         32,
@@ -255,8 +985,8 @@
       ]
     },
     "right": {
-      "file": "table-4-right.png",
-      "sha256": "a7872bddbd56753f1d671cb738061267221293bf0a4686f5045b2e0d1f81e551",
+      "file": "dresser-right.png",
+      "sha256": "bde7a62497ddb331f9efd19c88b220150e9aeb4332cd6ad72db2692a0c26a967",
       "tileFootprint": [
         1,
         2
@@ -270,12 +1000,12 @@
         34.0
       ],
       "pixelBounds": [
-        7,
-        9,
-        25,
-        56
+        8,
+        11,
+        24,
+        54
       ],
-      "opaqueColors": 10,
+      "opaqueColors": 11,
       "medianRgb": [
         152,
         103,
@@ -284,6 +1014,444 @@
       "floorPivot2x": [
         16,
         40
+      ],
+      "drawOffsetLogical": [
+        0,
+        -1
+      ]
+    }
+  },
+  "kitchen": {
+    "down": {
+      "file": "kitchen-down.png",
+      "sha256": "7b2ede204a04489b2728ae57901d2ee5c8eef7e8da573642d6af9becd975f9fe",
+      "tileFootprint": [
+        3,
+        1
+      ],
+      "pixelSize": [
+        96,
+        42
+      ],
+      "logicalDrawSize": [
+        48.0,
+        21.0
+      ],
+      "pixelBounds": [
+        6,
+        7,
+        90,
+        35
+      ],
+      "opaqueColors": 16,
+      "medianRgb": [
+        105,
+        66,
+        44
+      ],
+      "floorPivot2x": [
+        48,
+        30
+      ],
+      "drawOffsetLogical": [
+        0,
+        -2
+      ]
+    },
+    "left": {
+      "file": "kitchen-left.png",
+      "sha256": "b33c0bfbb3464a28238ee37dd57547debc8be46450d61c159922b0198fa5b1c5",
+      "tileFootprint": [
+        1,
+        3
+      ],
+      "pixelSize": [
+        32,
+        100
+      ],
+      "logicalDrawSize": [
+        16.0,
+        50.0
+      ],
+      "pixelBounds": [
+        4,
+        13,
+        26,
+        81
+      ],
+      "opaqueColors": 16,
+      "medianRgb": [
+        152,
+        103,
+        69
+      ],
+      "floorPivot2x": [
+        16,
+        56
+      ],
+      "drawOffsetLogical": [
+        0,
+        -1
+      ]
+    },
+    "up": {
+      "file": "kitchen-up.png",
+      "sha256": "dff06ad0e28da49cc108dbeac8511c3c9ca5f257607dbd4e5ef960013db97550",
+      "tileFootprint": [
+        3,
+        1
+      ],
+      "pixelSize": [
+        96,
+        42
+      ],
+      "logicalDrawSize": [
+        48.0,
+        21.0
+      ],
+      "pixelBounds": [
+        6,
+        7,
+        90,
+        35
+      ],
+      "opaqueColors": 16,
+      "medianRgb": [
+        105,
+        66,
+        44
+      ],
+      "floorPivot2x": [
+        48,
+        30
+      ],
+      "drawOffsetLogical": [
+        0,
+        -2
+      ]
+    },
+    "right": {
+      "file": "kitchen-right.png",
+      "sha256": "0febb50c6c0e595994e3d47499ec0f2f315ad8466c8193ce4e9ad5dc20855494",
+      "tileFootprint": [
+        1,
+        3
+      ],
+      "pixelSize": [
+        32,
+        100
+      ],
+      "logicalDrawSize": [
+        16.0,
+        50.0
+      ],
+      "pixelBounds": [
+        6,
+        13,
+        28,
+        81
+      ],
+      "opaqueColors": 17,
+      "medianRgb": [
+        135,
+        88,
+        60
+      ],
+      "floorPivot2x": [
+        16,
+        56
+      ],
+      "drawOffsetLogical": [
+        0,
+        -1
+      ]
+    }
+  },
+  "poker": {
+    "down": {
+      "file": "poker-down.png",
+      "sha256": "b02eab7a191ecca6e7f271ead1c295a1585723f6f18098e80a903d6103c5565f",
+      "tileFootprint": [
+        2,
+        1
+      ],
+      "pixelSize": [
+        64,
+        40
+      ],
+      "logicalDrawSize": [
+        32.0,
+        20.0
+      ],
+      "pixelBounds": [
+        9,
+        1,
+        55,
+        27
+      ],
+      "opaqueColors": 17,
+      "medianRgb": [
+        105,
+        103,
+        69
+      ],
+      "floorPivot2x": [
+        32,
+        22
+      ],
+      "drawOffsetLogical": [
+        0,
+        0
+      ]
+    },
+    "left": {
+      "file": "poker-left.png",
+      "sha256": "8c00c188c05e672d7fcb227a97aea15f2c0e6ab3cf9bf38b9587615f5782e5be",
+      "tileFootprint": [
+        1,
+        2
+      ],
+      "pixelSize": [
+        32,
+        68
+      ],
+      "logicalDrawSize": [
+        16.0,
+        34.0
+      ],
+      "pixelBounds": [
+        5,
+        11,
+        27,
+        50
+      ],
+      "opaqueColors": 18,
+      "medianRgb": [
+        92,
+        105,
+        69
+      ],
+      "floorPivot2x": [
+        16,
+        40
+      ],
+      "drawOffsetLogical": [
+        0,
+        -1
+      ]
+    },
+    "up": {
+      "file": "poker-up.png",
+      "sha256": "23634ee71ac868b28993ef69f4619786095c85653600ebc06a1a2a403431562d",
+      "tileFootprint": [
+        2,
+        1
+      ],
+      "pixelSize": [
+        64,
+        40
+      ],
+      "logicalDrawSize": [
+        32.0,
+        20.0
+      ],
+      "pixelBounds": [
+        9,
+        1,
+        55,
+        27
+      ],
+      "opaqueColors": 18,
+      "medianRgb": [
+        105,
+        103,
+        69
+      ],
+      "floorPivot2x": [
+        32,
+        22
+      ],
+      "drawOffsetLogical": [
+        0,
+        0
+      ]
+    },
+    "right": {
+      "file": "poker-right.png",
+      "sha256": "22f48568db60d4b4e858a04c8080821e6db2ddbf7b51e093c426d49c36546ba0",
+      "tileFootprint": [
+        1,
+        2
+      ],
+      "pixelSize": [
+        32,
+        68
+      ],
+      "logicalDrawSize": [
+        16.0,
+        34.0
+      ],
+      "pixelBounds": [
+        5,
+        11,
+        27,
+        50
+      ],
+      "opaqueColors": 18,
+      "medianRgb": [
+        98,
+        104,
+        73
+      ],
+      "floorPivot2x": [
+        16,
+        40
+      ],
+      "drawOffsetLogical": [
+        0,
+        -1
+      ]
+    }
+  },
+  "reception": {
+    "down": {
+      "file": "reception-down.png",
+      "sha256": "d5a9d0ab3043bc47cda3c73a9e429b173418f99c69b2042e10c08e095392da3f",
+      "tileFootprint": [
+        3,
+        1
+      ],
+      "pixelSize": [
+        96,
+        42
+      ],
+      "logicalDrawSize": [
+        48.0,
+        21.0
+      ],
+      "pixelBounds": [
+        6,
+        7,
+        90,
+        35
+      ],
+      "opaqueColors": 15,
+      "medianRgb": [
+        105,
+        66,
+        44
+      ],
+      "floorPivot2x": [
+        48,
+        30
+      ],
+      "drawOffsetLogical": [
+        0,
+        -2
+      ]
+    },
+    "left": {
+      "file": "reception-left.png",
+      "sha256": "b8549981405fd2951f3b6fe9bfa4766c3fa2043616334cbf12b36466ebaf1606",
+      "tileFootprint": [
+        1,
+        3
+      ],
+      "pixelSize": [
+        32,
+        100
+      ],
+      "logicalDrawSize": [
+        16.0,
+        50.0
+      ],
+      "pixelBounds": [
+        5,
+        13,
+        26,
+        81
+      ],
+      "opaqueColors": 16,
+      "medianRgb": [
+        152,
+        103,
+        69
+      ],
+      "floorPivot2x": [
+        16,
+        56
+      ],
+      "drawOffsetLogical": [
+        0,
+        -1
+      ]
+    },
+    "up": {
+      "file": "reception-up.png",
+      "sha256": "cdbc5187d74f75b43951930fadc5c4807181c2474b5d20e826917a359856a223",
+      "tileFootprint": [
+        3,
+        1
+      ],
+      "pixelSize": [
+        96,
+        42
+      ],
+      "logicalDrawSize": [
+        48.0,
+        21.0
+      ],
+      "pixelBounds": [
+        6,
+        7,
+        90,
+        35
+      ],
+      "opaqueColors": 15,
+      "medianRgb": [
+        105,
+        66,
+        44
+      ],
+      "floorPivot2x": [
+        48,
+        30
+      ],
+      "drawOffsetLogical": [
+        0,
+        -2
+      ]
+    },
+    "right": {
+      "file": "reception-right.png",
+      "sha256": "eef1ea455110a0b0d6e77c121a2314dc69e9d75d1eb02545518973b5e1c92b2c",
+      "tileFootprint": [
+        1,
+        3
+      ],
+      "pixelSize": [
+        32,
+        100
+      ],
+      "logicalDrawSize": [
+        16.0,
+        50.0
+      ],
+      "pixelBounds": [
+        6,
+        13,
+        27,
+        81
+      ],
+      "opaqueColors": 16,
+      "medianRgb": [
+        152,
+        103,
+        69
+      ],
+      "floorPivot2x": [
+        16,
+        56
       ],
       "drawOffsetLogical": [
         0,
@@ -572,6 +1740,298 @@
         101,
         64,
         85
+      ],
+      "floorPivot2x": [
+        16,
+        40
+      ],
+      "drawOffsetLogical": [
+        0,
+        -1
+      ]
+    }
+  },
+  "table-2": {
+    "down": {
+      "file": "table-2-down.png",
+      "sha256": "ffac4296ad8addf4ce803bb17da1ec61b70c8cbf4bc34be8111bc85dfcd546d0",
+      "tileFootprint": [
+        2,
+        1
+      ],
+      "pixelSize": [
+        64,
+        40
+      ],
+      "logicalDrawSize": [
+        32.0,
+        20.0
+      ],
+      "pixelBounds": [
+        13,
+        3,
+        51,
+        26
+      ],
+      "opaqueColors": 9,
+      "medianRgb": [
+        152,
+        103,
+        69
+      ],
+      "floorPivot2x": [
+        32,
+        22
+      ],
+      "drawOffsetLogical": [
+        0,
+        0
+      ]
+    },
+    "left": {
+      "file": "table-2-left.png",
+      "sha256": "3b347bb2f434ac2f0f74dff865cb2ec51c85a159a79553b370eebba3944dc79e",
+      "tileFootprint": [
+        1,
+        2
+      ],
+      "pixelSize": [
+        32,
+        68
+      ],
+      "logicalDrawSize": [
+        16.0,
+        34.0
+      ],
+      "pixelBounds": [
+        8,
+        14,
+        24,
+        50
+      ],
+      "opaqueColors": 10,
+      "medianRgb": [
+        152,
+        103,
+        69
+      ],
+      "floorPivot2x": [
+        16,
+        40
+      ],
+      "drawOffsetLogical": [
+        0,
+        -1
+      ]
+    },
+    "up": {
+      "file": "table-2-up.png",
+      "sha256": "677ac74c67467732dcc5efcfeec35c3505a42ed0cb8caa5402729bf395ea7481",
+      "tileFootprint": [
+        2,
+        1
+      ],
+      "pixelSize": [
+        64,
+        40
+      ],
+      "logicalDrawSize": [
+        32.0,
+        20.0
+      ],
+      "pixelBounds": [
+        13,
+        3,
+        51,
+        26
+      ],
+      "opaqueColors": 9,
+      "medianRgb": [
+        152,
+        103,
+        69
+      ],
+      "floorPivot2x": [
+        32,
+        22
+      ],
+      "drawOffsetLogical": [
+        0,
+        0
+      ]
+    },
+    "right": {
+      "file": "table-2-right.png",
+      "sha256": "2df020dd5be815fdd153d4f6bf6c8bb6e5ed6c1c1418e3f426bb47fef4137ffb",
+      "tileFootprint": [
+        1,
+        2
+      ],
+      "pixelSize": [
+        32,
+        68
+      ],
+      "logicalDrawSize": [
+        16.0,
+        34.0
+      ],
+      "pixelBounds": [
+        8,
+        14,
+        24,
+        50
+      ],
+      "opaqueColors": 9,
+      "medianRgb": [
+        152,
+        103,
+        69
+      ],
+      "floorPivot2x": [
+        16,
+        40
+      ],
+      "drawOffsetLogical": [
+        0,
+        -1
+      ]
+    }
+  },
+  "table-4": {
+    "down": {
+      "file": "table-4-down.png",
+      "sha256": "c3f07ed3c94f50a567299cf250049860a71138e8aa68f960c83f59a49dcfb17c",
+      "tileFootprint": [
+        2,
+        1
+      ],
+      "pixelSize": [
+        64,
+        40
+      ],
+      "logicalDrawSize": [
+        32.0,
+        20.0
+      ],
+      "pixelBounds": [
+        5,
+        2,
+        59,
+        27
+      ],
+      "opaqueColors": 10,
+      "medianRgb": [
+        152,
+        103,
+        69
+      ],
+      "floorPivot2x": [
+        32,
+        22
+      ],
+      "drawOffsetLogical": [
+        0,
+        0
+      ]
+    },
+    "left": {
+      "file": "table-4-left.png",
+      "sha256": "9ac1b9621a026ef1eae70affc01cc511dd8ec000819cfdf7f1ee127b2529e87f",
+      "tileFootprint": [
+        1,
+        2
+      ],
+      "pixelSize": [
+        32,
+        68
+      ],
+      "logicalDrawSize": [
+        16.0,
+        34.0
+      ],
+      "pixelBounds": [
+        7,
+        9,
+        25,
+        56
+      ],
+      "opaqueColors": 10,
+      "medianRgb": [
+        152,
+        103,
+        69
+      ],
+      "floorPivot2x": [
+        16,
+        40
+      ],
+      "drawOffsetLogical": [
+        0,
+        -1
+      ]
+    },
+    "up": {
+      "file": "table-4-up.png",
+      "sha256": "f9fc7c6cf07e403287d795e308483871562135ff1b56d615ed98976c467353a3",
+      "tileFootprint": [
+        2,
+        1
+      ],
+      "pixelSize": [
+        64,
+        40
+      ],
+      "logicalDrawSize": [
+        32.0,
+        20.0
+      ],
+      "pixelBounds": [
+        5,
+        2,
+        59,
+        27
+      ],
+      "opaqueColors": 10,
+      "medianRgb": [
+        152,
+        103,
+        69
+      ],
+      "floorPivot2x": [
+        32,
+        22
+      ],
+      "drawOffsetLogical": [
+        0,
+        0
+      ]
+    },
+    "right": {
+      "file": "table-4-right.png",
+      "sha256": "a7872bddbd56753f1d671cb738061267221293bf0a4686f5045b2e0d1f81e551",
+      "tileFootprint": [
+        1,
+        2
+      ],
+      "pixelSize": [
+        32,
+        68
+      ],
+      "logicalDrawSize": [
+        16.0,
+        34.0
+      ],
+      "pixelBounds": [
+        7,
+        9,
+        25,
+        56
+      ],
+      "opaqueColors": 10,
+      "medianRgb": [
+        152,
+        103,
+        69
       ],
       "floorPivot2x": [
         16,
