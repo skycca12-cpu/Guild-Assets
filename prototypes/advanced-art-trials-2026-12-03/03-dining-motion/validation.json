@@ -1,0 +1,201 @@
+{
+  "left": {
+    "gif": "sophia-left.gif",
+    "captures": 27,
+    "gifFrames": 27,
+    "runtimeStatePhases": {
+      "approach": {
+        "frames": 6,
+        "signed": 6,
+        "png": "left-approach.png",
+        "fallback": false
+      },
+      "sit": {
+        "frames": 4,
+        "signed": 4,
+        "png": "left-sit.png",
+        "fallback": false
+      },
+      "eat": {
+        "frames": 6,
+        "signed": 6,
+        "png": "left-eat.png",
+        "fallback": false
+      },
+      "end": {
+        "frames": 1,
+        "signed": 1,
+        "png": "left-end.png",
+        "fallback": false
+      },
+      "stand": {
+        "frames": 4,
+        "signed": 4,
+        "png": "left-stand.png",
+        "fallback": false
+      },
+      "leave": {
+        "frames": 6,
+        "signed": 6,
+        "png": "left-leave.png",
+        "fallback": false
+      }
+    },
+    "seatLogical": [
+      230,
+      136
+    ],
+    "leftSettledSeatAnchorLogical": [
+      233.0,
+      133.19
+    ],
+    "verdict": "dev composite using approved left motions; physical quality pending independent review"
+  },
+  "down": {
+    "gif": "sophia-down.gif",
+    "captures": 19,
+    "gifFrames": 19,
+    "runtimeStatePhases": {
+      "approach": {
+        "frames": 6,
+        "signed": 6,
+        "png": "down-approach.png",
+        "fallback": false
+      },
+      "sit": {
+        "frames": 1,
+        "signed": 0,
+        "png": "down-sit.png",
+        "fallback": true
+      },
+      "eat": {
+        "frames": 4,
+        "signed": 0,
+        "png": "down-eat.png",
+        "fallback": true
+      },
+      "end": {
+        "frames": 1,
+        "signed": 0,
+        "png": "down-end.png",
+        "fallback": true
+      },
+      "stand": {
+        "frames": 1,
+        "signed": 0,
+        "png": "down-stand.png",
+        "fallback": true
+      },
+      "leave": {
+        "frames": 6,
+        "signed": 6,
+        "png": "down-leave.png",
+        "fallback": false
+      }
+    },
+    "seatLogical": [
+      200,
+      122
+    ],
+    "leftSettledSeatAnchorLogical": null,
+    "verdict": "blocked for action art; native trace falls back to idle during use"
+  },
+  "right": {
+    "gif": "sophia-right.gif",
+    "captures": 19,
+    "gifFrames": 17,
+    "runtimeStatePhases": {
+      "approach": {
+        "frames": 6,
+        "signed": 6,
+        "png": "right-approach.png",
+        "fallback": false
+      },
+      "sit": {
+        "frames": 1,
+        "signed": 0,
+        "png": "right-sit.png",
+        "fallback": true
+      },
+      "eat": {
+        "frames": 4,
+        "signed": 0,
+        "png": "right-eat.png",
+        "fallback": true
+      },
+      "end": {
+        "frames": 1,
+        "signed": 0,
+        "png": "right-end.png",
+        "fallback": true
+      },
+      "stand": {
+        "frames": 1,
+        "signed": 0,
+        "png": "right-stand.png",
+        "fallback": true
+      },
+      "leave": {
+        "frames": 6,
+        "signed": 6,
+        "png": "right-leave.png",
+        "fallback": false
+      }
+    },
+    "seatLogical": [
+      186,
+      136
+    ],
+    "leftSettledSeatAnchorLogical": null,
+    "verdict": "blocked for action art; native trace falls back to idle during use"
+  },
+  "up": {
+    "gif": "sophia-up.gif",
+    "captures": 19,
+    "gifFrames": 18,
+    "runtimeStatePhases": {
+      "approach": {
+        "frames": 6,
+        "signed": 6,
+        "png": "up-approach.png",
+        "fallback": false
+      },
+      "sit": {
+        "frames": 1,
+        "signed": 0,
+        "png": "up-sit.png",
+        "fallback": true
+      },
+      "eat": {
+        "frames": 4,
+        "signed": 0,
+        "png": "up-eat.png",
+        "fallback": true
+      },
+      "end": {
+        "frames": 1,
+        "signed": 0,
+        "png": "up-end.png",
+        "fallback": true
+      },
+      "stand": {
+        "frames": 1,
+        "signed": 0,
+        "png": "up-stand.png",
+        "fallback": true
+      },
+      "leave": {
+        "frames": 6,
+        "signed": 6,
+        "png": "up-leave.png",
+        "fallback": false
+      }
+    },
+    "seatLogical": [
+      216,
+      150
+    ],
+    "leftSettledSeatAnchorLogical": null,
+    "verdict": "blocked for action art; native trace falls back to idle during use"
+  }
+}

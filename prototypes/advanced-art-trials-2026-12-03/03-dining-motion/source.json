@@ -1,0 +1,210 @@
+{
+  "walk-down": {
+    "images": [
+      "03-dining-motion/frames/sophia_walk_down_01.png",
+      "03-dining-motion/frames/sophia_walk_down_02.png",
+      "03-dining-motion/frames/sophia_walk_down_03.png",
+      "03-dining-motion/frames/sophia_walk_down_04.png",
+      "03-dining-motion/frames/sophia_walk_down_05.png",
+      "03-dining-motion/frames/sophia_walk_down_06.png"
+    ],
+    "duration": [
+      130,
+      120,
+      110,
+      130,
+      120,
+      110
+    ],
+    "direction": "down",
+    "anchor": [
+      48,
+      92
+    ],
+    "seatAnchor": null,
+    "drawSize": 18,
+    "source": "docs/assets/sophia-walk-down/"
+  },
+  "walk-left": {
+    "images": [
+      "03-dining-motion/frames/sophia_walk_left_01.png",
+      "03-dining-motion/frames/sophia_walk_left_02.png",
+      "03-dining-motion/frames/sophia_walk_left_03.png",
+      "03-dining-motion/frames/sophia_walk_left_04.png",
+      "03-dining-motion/frames/sophia_walk_left_05.png",
+      "03-dining-motion/frames/sophia_walk_left_06.png"
+    ],
+    "duration": [
+      130,
+      120,
+      110,
+      130,
+      120,
+      110
+    ],
+    "direction": "left",
+    "anchor": [
+      48,
+      92
+    ],
+    "seatAnchor": null,
+    "drawSize": 18,
+    "source": "docs/assets/sophia-walk-left/"
+  },
+  "walk-right": {
+    "images": [
+      "03-dining-motion/frames/sophia_walk_right_01.png",
+      "03-dining-motion/frames/sophia_walk_right_02.png",
+      "03-dining-motion/frames/sophia_walk_right_03.png",
+      "03-dining-motion/frames/sophia_walk_right_04.png",
+      "03-dining-motion/frames/sophia_walk_right_05.png",
+      "03-dining-motion/frames/sophia_walk_right_06.png"
+    ],
+    "duration": [
+      130,
+      120,
+      110,
+      130,
+      120,
+      110
+    ],
+    "direction": "right",
+    "anchor": [
+      48,
+      92
+    ],
+    "seatAnchor": null,
+    "drawSize": 18,
+    "source": "docs/assets/sophia-walk-right/"
+  },
+  "walk-up": {
+    "images": [
+      "03-dining-motion/frames/sophia_walk_up_01.png",
+      "03-dining-motion/frames/sophia_walk_up_02.png",
+      "03-dining-motion/frames/sophia_walk_up_03.png",
+      "03-dining-motion/frames/sophia_walk_up_04.png",
+      "03-dining-motion/frames/sophia_walk_up_05.png",
+      "03-dining-motion/frames/sophia_walk_up_06.png"
+    ],
+    "duration": [
+      130,
+      120,
+      110,
+      130,
+      120,
+      110
+    ],
+    "direction": "up",
+    "anchor": [
+      48,
+      92
+    ],
+    "seatAnchor": null,
+    "drawSize": 18,
+    "source": "docs/assets/sophia-walk-up/"
+  },
+  "sit": {
+    "images": [
+      "03-dining-motion/frames/sophia_sit_01.png",
+      "03-dining-motion/frames/sophia_sit_02.png",
+      "03-dining-motion/frames/sophia_sit_03.png",
+      "03-dining-motion/frames/sophia_sit_04.png"
+    ],
+    "duration": [
+      200,
+      120,
+      130,
+      320
+    ],
+    "direction": "left",
+    "anchor": [
+      48,
+      92
+    ],
+    "seatAnchor": {
+      "x": 64,
+      "y": 77
+    },
+    "drawSize": 18,
+    "source": "docs/assets/sophia-sit/"
+  },
+  "seated": {
+    "images": [
+      "03-dining-motion/frames/sophia_seated_01.png",
+      "03-dining-motion/frames/sophia_seated_02.png",
+      "03-dining-motion/frames/sophia_seated_03.png",
+      "03-dining-motion/frames/sophia_seated_04.png"
+    ],
+    "duration": [
+      570,
+      350,
+      110,
+      300
+    ],
+    "direction": "left",
+    "anchor": [
+      48,
+      92
+    ],
+    "seatAnchor": {
+      "x": 64,
+      "y": 77
+    },
+    "drawSize": 18,
+    "source": "docs/assets/sophia-seated/"
+  },
+  "eat": {
+    "images": [
+      "03-dining-motion/frames/sophia_eat_01.png",
+      "03-dining-motion/frames/sophia_eat_02.png",
+      "03-dining-motion/frames/sophia_eat_03.png",
+      "03-dining-motion/frames/sophia_eat_04.png",
+      "03-dining-motion/frames/sophia_eat_05.png",
+      "03-dining-motion/frames/sophia_eat_06.png"
+    ],
+    "duration": [
+      180,
+      120,
+      120,
+      220,
+      200,
+      260
+    ],
+    "direction": "left",
+    "anchor": [
+      48,
+      92
+    ],
+    "seatAnchor": {
+      "x": 64,
+      "y": 77
+    },
+    "drawSize": 18,
+    "source": "docs/assets/sophia-eat/"
+  },
+  "stand": {
+    "images": [
+      "03-dining-motion/frames/sophia_stand_01.png",
+      "03-dining-motion/frames/sophia_stand_02.png",
+      "03-dining-motion/frames/sophia_stand_03.png",
+      "03-dining-motion/frames/sophia_stand_04.png"
+    ],
+    "duration": [
+      150,
+      190,
+      160,
+      260
+    ],
+    "direction": "left",
+    "anchor": [
+      48,
+      92
+    ],
+    "seatAnchor": {
+      "x": 64,
+      "y": 77
+    },
+    "drawSize": 18,
+    "source": "docs/assets/sophia-stand/"
+  }
+}

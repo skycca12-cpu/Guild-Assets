@@ -1,0 +1,6290 @@
+{
+  "gameCommit": "36f14945749a7ef03ea09029e6563e834dfe7231",
+  "probe": "GameCanvas dev route fixture; real game draw, camera, scale and ordering. No source file changed.",
+  "suite": "all",
+  "timing": [
+    {
+      "mode": "dining-old",
+      "frames": 47,
+      "medianMs": 16.700000000000728,
+      "p95Ms": 33.400000000001455,
+      "maxMs": 50
+    },
+    {
+      "mode": "dining-new",
+      "frames": 47,
+      "medianMs": 16.799999999999272,
+      "p95Ms": 33.399999999999636,
+      "maxMs": 49.899999999999636
+    },
+    {
+      "mode": "dining-new-night",
+      "frames": 47,
+      "medianMs": 33.20000000000073,
+      "p95Ms": 33.400000000001455,
+      "maxMs": 50.100000000000364
+    },
+    {
+      "mode": "birch-crossing",
+      "frames": 47,
+      "medianMs": 16.699999999999818,
+      "p95Ms": 33.30000000000109,
+      "maxMs": 50
+    },
+    {
+      "mode": "pond-loop",
+      "frames": 47,
+      "medianMs": 16.700000000000728,
+      "p95Ms": 33.400000000001455,
+      "maxMs": 116.60000000000036
+    }
+  ],
+  "errors": [],
+  "records": [
+    {
+      "file": "02-dining/dining-old.png",
+      "bytes": 123612,
+      "ms": 272,
+      "clip": {
+        "x": 170,
+        "y": 142,
+        "width": 870,
+        "height": 526
+      },
+      "camera": {
+        "zoom": 1.12,
+        "baseScale": 3.5,
+        "scale": 4,
+        "dpr": 1.5,
+        "offsetX": 56,
+        "offsetY": -7,
+        "viewportW": 1100,
+        "viewportH": 742,
+        "canvasW": 1650,
+        "canvasH": 1113
+      },
+      "order": [
+        [
+          "actor",
+          "npc_rec_a"
+        ],
+        [
+          "actor",
+          "npc_rec_b"
+        ],
+        [
+          "actor",
+          "npc_manager"
+        ]
+      ],
+      "characters": [
+        {
+          "id": "npc_rec_a",
+          "name": "엘레나",
+          "action": "eat#f0",
+          "asset": "local:elena_v2_sheet",
+          "drawSize": 18,
+          "fallback": false,
+          "x": 237,
+          "y": 135
+        },
+        {
+          "id": "npc_rec_b",
+          "name": "소피아",
+          "action": "idle",
+          "asset": "local:npc_receptionist_b",
+          "drawSize": 18,
+          "fallback": true,
+          "x": 184,
+          "y": 136
+        },
+        {
+          "id": "npc_manager",
+          "name": "관리자",
+          "action": "idle",
+          "asset": "local:npc_manager",
+          "drawSize": 18.75,
+          "fallback": false,
+          "x": 225,
+          "y": 178
+        }
+      ]
+    },
+    {
+      "file": "02-dining/dining-new.png",
+      "bytes": 184486,
+      "ms": 323,
+      "clip": {
+        "x": 170,
+        "y": 142,
+        "width": 870,
+        "height": 526
+      },
+      "camera": {
+        "zoom": 1.12,
+        "baseScale": 3.5,
+        "scale": 4,
+        "dpr": 1.5,
+        "offsetX": 56,
+        "offsetY": -7,
+        "viewportW": 1100,
+        "viewportH": 742,
+        "canvasW": 1650,
+        "canvasH": 1113
+      },
+      "order": [
+        [
+          "actor",
+          "npc_rec_a"
+        ],
+        [
+          "actor",
+          "npc_rec_b"
+        ],
+        [
+          "actor",
+          "npc_manager"
+        ]
+      ],
+      "characters": [
+        {
+          "id": "npc_rec_a",
+          "name": "엘레나",
+          "action": "eat#f0",
+          "asset": "local:elena_v2_sheet",
+          "drawSize": 18,
+          "fallback": false,
+          "x": 237,
+          "y": 135
+        },
+        {
+          "id": "npc_rec_b",
+          "name": "소피아",
+          "action": "idle",
+          "asset": "local:npc_receptionist_b",
+          "drawSize": 18,
+          "fallback": true,
+          "x": 184,
+          "y": 136
+        },
+        {
+          "id": "npc_manager",
+          "name": "관리자",
+          "action": "idle",
+          "asset": "local:npc_manager",
+          "drawSize": 18.75,
+          "fallback": false,
+          "x": 225,
+          "y": 178
+        }
+      ]
+    },
+    {
+      "file": "02-dining/dining-night.png",
+      "bytes": 183935,
+      "ms": 297,
+      "clip": {
+        "x": 170,
+        "y": 142,
+        "width": 870,
+        "height": 526
+      },
+      "camera": {
+        "zoom": 1.12,
+        "baseScale": 3.5,
+        "scale": 4,
+        "dpr": 1.5,
+        "offsetX": 56,
+        "offsetY": -7,
+        "viewportW": 1100,
+        "viewportH": 742,
+        "canvasW": 1650,
+        "canvasH": 1113
+      },
+      "order": [
+        [
+          "actor",
+          "npc_rec_a"
+        ],
+        [
+          "actor",
+          "npc_rec_b"
+        ],
+        [
+          "actor",
+          "npc_manager"
+        ]
+      ],
+      "characters": [
+        {
+          "id": "npc_rec_a",
+          "name": "엘레나",
+          "action": "eat#f0",
+          "asset": "local:elena_v2_sheet",
+          "drawSize": 18,
+          "fallback": false,
+          "x": 237,
+          "y": 135
+        },
+        {
+          "id": "npc_rec_b",
+          "name": "소피아",
+          "action": "idle",
+          "asset": "local:npc_receptionist_b",
+          "drawSize": 18,
+          "fallback": true,
+          "x": 184,
+          "y": 136
+        },
+        {
+          "id": "npc_manager",
+          "name": "관리자",
+          "action": "idle",
+          "asset": "local:npc_manager",
+          "drawSize": 18.75,
+          "fallback": false,
+          "x": 225,
+          "y": 178
+        }
+      ]
+    },
+    {
+      "file": "04-storage/straight-game.png",
+      "bytes": 11199,
+      "ms": 64,
+      "clip": {
+        "x": 316,
+        "y": 183,
+        "width": 464,
+        "height": 299
+      },
+      "camera": {
+        "zoom": 1.65,
+        "baseScale": 3.5,
+        "scale": 5.75,
+        "dpr": 1.5,
+        "offsetX": -336,
+        "offsetY": -211,
+        "viewportW": 1100,
+        "viewportH": 742,
+        "canvasW": 1650,
+        "canvasH": 1113
+      },
+      "order": [
+        [
+          "prop",
+          "straight-0"
+        ],
+        [
+          "prop",
+          "straight-1"
+        ],
+        [
+          "prop",
+          "straight-2"
+        ],
+        [
+          "prop",
+          "straight-3"
+        ],
+        [
+          "prop",
+          "straight-4"
+        ],
+        [
+          "actor",
+          "npc_rec_b"
+        ]
+      ],
+      "characters": [
+        {
+          "id": "npc_rec_b",
+          "name": "소피아",
+          "action": "idle",
+          "asset": "local:npc_receptionist_b",
+          "drawSize": 18,
+          "fallback": true,
+          "x": 200,
+          "y": 137
+        }
+      ]
+    },
+    {
+      "file": "04-storage/elbow-game.png",
+      "bytes": 11736,
+      "ms": 73,
+      "clip": {
+        "x": 316,
+        "y": 183,
+        "width": 464,
+        "height": 299
+      },
+      "camera": {
+        "zoom": 1.65,
+        "baseScale": 3.5,
+        "scale": 5.75,
+        "dpr": 1.5,
+        "offsetX": -336,
+        "offsetY": -211,
+        "viewportW": 1100,
+        "viewportH": 742,
+        "canvasW": 1650,
+        "canvasH": 1113
+      },
+      "order": [
+        [
+          "prop",
+          "elbow-0"
+        ],
+        [
+          "prop",
+          "elbow-1"
+        ],
+        [
+          "prop",
+          "elbow-2"
+        ],
+        [
+          "prop",
+          "elbow-3"
+        ],
+        [
+          "prop",
+          "elbow-4"
+        ],
+        [
+          "actor",
+          "npc_rec_b"
+        ]
+      ],
+      "characters": [
+        {
+          "id": "npc_rec_b",
+          "name": "소피아",
+          "action": "idle",
+          "asset": "local:npc_receptionist_b",
+          "drawSize": 18,
+          "fallback": true,
+          "x": 192,
+          "y": 138
+        }
+      ]
+    },
+    {
+      "file": "04-storage/wrap-game.png",
+      "bytes": 12006,
+      "ms": 99,
+      "clip": {
+        "x": 316,
+        "y": 183,
+        "width": 464,
+        "height": 299
+      },
+      "camera": {
+        "zoom": 1.65,
+        "baseScale": 3.5,
+        "scale": 5.75,
+        "dpr": 1.5,
+        "offsetX": -336,
+        "offsetY": -211,
+        "viewportW": 1100,
+        "viewportH": 742,
+        "canvasW": 1650,
+        "canvasH": 1113
+      },
+      "order": [
+        [
+          "prop",
+          "wrap-0"
+        ],
+        [
+          "prop",
+          "wrap-8"
+        ],
+        [
+          "prop",
+          "wrap-1"
+        ],
+        [
+          "prop",
+          "wrap-7"
+        ],
+        [
+          "prop",
+          "wrap-2"
+        ],
+        [
+          "prop",
+          "wrap-3"
+        ],
+        [
+          "prop",
+          "wrap-4"
+        ],
+        [
+          "prop",
+          "wrap-5"
+        ],
+        [
+          "prop",
+          "wrap-6"
+        ],
+        [
+          "actor",
+          "npc_rec_b"
+        ]
+      ],
+      "characters": [
+        {
+          "id": "npc_rec_b",
+          "name": "소피아",
+          "action": "idle",
+          "asset": "local:npc_receptionist_b",
+          "drawSize": 18,
+          "fallback": true,
+          "x": 200,
+          "y": 138
+        }
+      ]
+    },
+    {
+      "file": "06-fix/side-before-game.png",
+      "bytes": 10928,
+      "ms": 67,
+      "clip": {
+        "x": 316,
+        "y": 183,
+        "width": 464,
+        "height": 299
+      },
+      "camera": {
+        "zoom": 1.65,
+        "baseScale": 3.5,
+        "scale": 5.75,
+        "dpr": 1.5,
+        "offsetX": -336,
+        "offsetY": -211,
+        "viewportW": 1100,
+        "viewportH": 742,
+        "canvasW": 1650,
+        "canvasH": 1113
+      },
+      "order": [
+        [
+          "prop",
+          "dresser-left"
+        ],
+        [
+          "prop",
+          "dresser-right"
+        ],
+        [
+          "actor",
+          "npc_rec_b"
+        ]
+      ],
+      "characters": [
+        {
+          "id": "npc_rec_b",
+          "name": "소피아",
+          "action": "idle",
+          "asset": "local:npc_receptionist_b",
+          "drawSize": 18,
+          "fallback": true,
+          "x": 160,
+          "y": 119
+        }
+      ]
+    },
+    {
+      "file": "06-fix/side-after-game.png",
+      "bytes": 11214,
+      "ms": 68,
+      "clip": {
+        "x": 316,
+        "y": 183,
+        "width": 464,
+        "height": 299
+      },
+      "camera": {
+        "zoom": 1.65,
+        "baseScale": 3.5,
+        "scale": 5.75,
+        "dpr": 1.5,
+        "offsetX": -336,
+        "offsetY": -211,
+        "viewportW": 1100,
+        "viewportH": 742,
+        "canvasW": 1650,
+        "canvasH": 1113
+      },
+      "order": [
+        [
+          "prop",
+          "dresser-left"
+        ],
+        [
+          "prop",
+          "dresser-right"
+        ],
+        [
+          "actor",
+          "npc_rec_b"
+        ]
+      ],
+      "characters": [
+        {
+          "id": "npc_rec_b",
+          "name": "소피아",
+          "action": "idle",
+          "asset": "local:npc_receptionist_b",
+          "drawSize": 18,
+          "fallback": true,
+          "x": 160,
+          "y": 119
+        }
+      ]
+    },
+    {
+      "file": "05-maps/birch-crossing-game.png",
+      "bytes": 183799,
+      "ms": 230,
+      "clip": {
+        "x": 64,
+        "y": 50,
+        "width": 971,
+        "height": 635
+      },
+      "camera": {
+        "zoom": 1,
+        "baseScale": 3.5,
+        "scale": 3.5,
+        "dpr": 1.5,
+        "offsetX": 97,
+        "offsetY": 3,
+        "viewportW": 1100,
+        "viewportH": 742,
+        "canvasW": 1650,
+        "canvasH": 1113
+      },
+      "order": [
+        [
+          "prop",
+          "prop-11"
+        ],
+        [
+          "prop",
+          "prop-32"
+        ],
+        [
+          "prop",
+          "prop-12"
+        ],
+        [
+          "prop",
+          "prop-23"
+        ],
+        [
+          "actor",
+          "npc_rec_a"
+        ],
+        [
+          "prop",
+          "prop-18"
+        ],
+        [
+          "prop",
+          "prop-21"
+        ],
+        [
+          "prop",
+          "prop-13"
+        ],
+        [
+          "prop",
+          "prop-0"
+        ],
+        [
+          "prop",
+          "prop-1"
+        ],
+        [
+          "prop",
+          "prop-30"
+        ],
+        [
+          "prop",
+          "prop-24"
+        ],
+        [
+          "prop",
+          "prop-17"
+        ],
+        [
+          "prop",
+          "prop-34"
+        ],
+        [
+          "prop",
+          "prop-28"
+        ],
+        [
+          "prop",
+          "prop-22"
+        ],
+        [
+          "prop",
+          "prop-7"
+        ],
+        [
+          "prop",
+          "prop-5"
+        ],
+        [
+          "prop",
+          "prop-2"
+        ],
+        [
+          "prop",
+          "prop-36"
+        ],
+        [
+          "prop",
+          "prop-25"
+        ],
+        [
+          "prop",
+          "prop-14"
+        ],
+        [
+          "actor",
+          "npc_rec_b"
+        ],
+        [
+          "actor",
+          "npc_manager"
+        ],
+        [
+          "actor",
+          "mon_6"
+        ],
+        [
+          "prop",
+          "prop-3"
+        ],
+        [
+          "prop",
+          "prop-16"
+        ],
+        [
+          "actor",
+          "mon_5"
+        ],
+        [
+          "prop",
+          "prop-19"
+        ],
+        [
+          "prop",
+          "prop-37"
+        ],
+        [
+          "prop",
+          "prop-31"
+        ],
+        [
+          "prop",
+          "prop-4"
+        ],
+        [
+          "prop",
+          "prop-8"
+        ],
+        [
+          "prop",
+          "prop-27"
+        ],
+        [
+          "prop",
+          "prop-26"
+        ],
+        [
+          "prop",
+          "prop-29"
+        ],
+        [
+          "prop",
+          "prop-35"
+        ],
+        [
+          "prop",
+          "prop-15"
+        ],
+        [
+          "prop",
+          "prop-6"
+        ],
+        [
+          "prop",
+          "prop-9"
+        ],
+        [
+          "prop",
+          "prop-10"
+        ],
+        [
+          "prop",
+          "prop-33"
+        ],
+        [
+          "prop",
+          "prop-20"
+        ]
+      ],
+      "characters": [
+        {
+          "id": "npc_rec_a",
+          "name": "엘레나",
+          "action": "idle_down#f0",
+          "asset": "local:elena_v2_sheet",
+          "drawSize": 18,
+          "fallback": false,
+          "x": 36,
+          "y": 43
+        },
+        {
+          "id": "npc_rec_b",
+          "name": "소피아",
+          "action": "idle",
+          "asset": "local:npc_receptionist_b",
+          "drawSize": 18,
+          "fallback": true,
+          "x": 220,
+          "y": 160
+        },
+        {
+          "id": "npc_manager",
+          "name": "관리자",
+          "action": "idle",
+          "asset": "local:npc_manager",
+          "drawSize": 18.75,
+          "fallback": false,
+          "x": 192,
+          "y": 160
+        },
+        {
+          "id": "mon_6",
+          "name": "그릭",
+          "action": "idle",
+          "asset": "local:mon_goblin",
+          "drawSize": 24,
+          "fallback": true,
+          "x": 248,
+          "y": 160
+        },
+        {
+          "id": "mon_5",
+          "name": "말랑이",
+          "action": "idle",
+          "asset": "local:mon_slime",
+          "drawSize": 18,
+          "fallback": true,
+          "x": 234,
+          "y": 173
+        }
+      ]
+    },
+    {
+      "file": "05-maps/birch-crossing-occlusion.png",
+      "bytes": 161022,
+      "ms": 279,
+      "clip": {
+        "x": 48,
+        "y": 53,
+        "width": 1052,
+        "height": 717
+      },
+      "camera": {
+        "zoom": 1.7,
+        "baseScale": 3.5,
+        "scale": 6,
+        "dpr": 1.5,
+        "offsetX": 72,
+        "offsetY": 8,
+        "viewportW": 1100,
+        "viewportH": 742,
+        "canvasW": 1650,
+        "canvasH": 1113
+      },
+      "order": [
+        [
+          "prop",
+          "prop-11"
+        ],
+        [
+          "prop",
+          "prop-32"
+        ],
+        [
+          "prop",
+          "prop-12"
+        ],
+        [
+          "prop",
+          "prop-23"
+        ],
+        [
+          "actor",
+          "npc_rec_a"
+        ],
+        [
+          "prop",
+          "prop-18"
+        ],
+        [
+          "prop",
+          "prop-21"
+        ],
+        [
+          "prop",
+          "prop-13"
+        ],
+        [
+          "prop",
+          "prop-0"
+        ],
+        [
+          "prop",
+          "prop-1"
+        ],
+        [
+          "prop",
+          "prop-30"
+        ],
+        [
+          "prop",
+          "prop-24"
+        ],
+        [
+          "prop",
+          "prop-17"
+        ],
+        [
+          "prop",
+          "prop-34"
+        ],
+        [
+          "prop",
+          "prop-28"
+        ],
+        [
+          "prop",
+          "prop-22"
+        ],
+        [
+          "prop",
+          "prop-7"
+        ],
+        [
+          "prop",
+          "prop-5"
+        ],
+        [
+          "prop",
+          "prop-2"
+        ],
+        [
+          "prop",
+          "prop-36"
+        ],
+        [
+          "prop",
+          "prop-25"
+        ],
+        [
+          "prop",
+          "prop-14"
+        ],
+        [
+          "actor",
+          "npc_rec_b"
+        ],
+        [
+          "actor",
+          "npc_manager"
+        ],
+        [
+          "actor",
+          "mon_6"
+        ],
+        [
+          "prop",
+          "prop-3"
+        ],
+        [
+          "prop",
+          "prop-16"
+        ],
+        [
+          "actor",
+          "mon_5"
+        ],
+        [
+          "prop",
+          "prop-19"
+        ],
+        [
+          "prop",
+          "prop-37"
+        ],
+        [
+          "prop",
+          "prop-31"
+        ],
+        [
+          "prop",
+          "prop-4"
+        ],
+        [
+          "prop",
+          "prop-8"
+        ],
+        [
+          "prop",
+          "prop-27"
+        ],
+        [
+          "prop",
+          "prop-26"
+        ],
+        [
+          "prop",
+          "prop-29"
+        ],
+        [
+          "prop",
+          "prop-35"
+        ],
+        [
+          "prop",
+          "prop-15"
+        ],
+        [
+          "prop",
+          "prop-6"
+        ],
+        [
+          "prop",
+          "prop-9"
+        ],
+        [
+          "prop",
+          "prop-10"
+        ],
+        [
+          "prop",
+          "prop-33"
+        ],
+        [
+          "prop",
+          "prop-20"
+        ]
+      ],
+      "characters": [
+        {
+          "id": "npc_rec_a",
+          "name": "엘레나",
+          "action": "idle_down#f0",
+          "asset": "local:elena_v2_sheet",
+          "drawSize": 18,
+          "fallback": false,
+          "x": 36,
+          "y": 43
+        },
+        {
+          "id": "npc_rec_b",
+          "name": "소피아",
+          "action": "idle",
+          "asset": "local:npc_receptionist_b",
+          "drawSize": 18,
+          "fallback": true,
+          "x": 220,
+          "y": 160
+        },
+        {
+          "id": "npc_manager",
+          "name": "관리자",
+          "action": "idle",
+          "asset": "local:npc_manager",
+          "drawSize": 18.75,
+          "fallback": false,
+          "x": 192,
+          "y": 160
+        },
+        {
+          "id": "mon_6",
+          "name": "그릭",
+          "action": "idle",
+          "asset": "local:mon_goblin",
+          "drawSize": 24,
+          "fallback": true,
+          "x": 248,
+          "y": 160
+        },
+        {
+          "id": "mon_5",
+          "name": "말랑이",
+          "action": "idle",
+          "asset": "local:mon_slime",
+          "drawSize": 18,
+          "fallback": true,
+          "x": 234,
+          "y": 173
+        }
+      ]
+    },
+    {
+      "file": "05-maps/pond-loop-game.png",
+      "bytes": 186474,
+      "ms": 254,
+      "clip": {
+        "x": 64,
+        "y": 50,
+        "width": 971,
+        "height": 635
+      },
+      "camera": {
+        "zoom": 1,
+        "baseScale": 3.5,
+        "scale": 3.5,
+        "dpr": 1.5,
+        "offsetX": 97,
+        "offsetY": 3,
+        "viewportW": 1100,
+        "viewportH": 742,
+        "canvasW": 1650,
+        "canvasH": 1113
+      },
+      "order": [
+        [
+          "prop",
+          "prop-12"
+        ],
+        [
+          "actor",
+          "npc_rec_a"
+        ],
+        [
+          "prop",
+          "prop-13"
+        ],
+        [
+          "prop",
+          "prop-0"
+        ],
+        [
+          "prop",
+          "prop-7"
+        ],
+        [
+          "prop",
+          "prop-1"
+        ],
+        [
+          "prop",
+          "prop-37"
+        ],
+        [
+          "prop",
+          "prop-21"
+        ],
+        [
+          "prop",
+          "prop-39"
+        ],
+        [
+          "prop",
+          "prop-33"
+        ],
+        [
+          "prop",
+          "prop-8"
+        ],
+        [
+          "prop",
+          "prop-19"
+        ],
+        [
+          "prop",
+          "prop-18"
+        ],
+        [
+          "prop",
+          "prop-5"
+        ],
+        [
+          "prop",
+          "prop-26"
+        ],
+        [
+          "prop",
+          "prop-2"
+        ],
+        [
+          "prop",
+          "prop-32"
+        ],
+        [
+          "prop",
+          "prop-23"
+        ],
+        [
+          "prop",
+          "prop-35"
+        ],
+        [
+          "prop",
+          "prop-34"
+        ],
+        [
+          "prop",
+          "prop-27"
+        ],
+        [
+          "prop",
+          "prop-24"
+        ],
+        [
+          "prop",
+          "prop-15"
+        ],
+        [
+          "prop",
+          "prop-14"
+        ],
+        [
+          "prop",
+          "prop-38"
+        ],
+        [
+          "prop",
+          "prop-3"
+        ],
+        [
+          "actor",
+          "npc_rec_b"
+        ],
+        [
+          "actor",
+          "npc_manager"
+        ],
+        [
+          "actor",
+          "mon_6"
+        ],
+        [
+          "prop",
+          "prop-41"
+        ],
+        [
+          "prop",
+          "prop-17"
+        ],
+        [
+          "prop",
+          "prop-30"
+        ],
+        [
+          "actor",
+          "mon_5"
+        ],
+        [
+          "prop",
+          "prop-40"
+        ],
+        [
+          "prop",
+          "prop-25"
+        ],
+        [
+          "prop",
+          "prop-20"
+        ],
+        [
+          "prop",
+          "prop-4"
+        ],
+        [
+          "prop",
+          "prop-9"
+        ],
+        [
+          "prop",
+          "prop-36"
+        ],
+        [
+          "prop",
+          "prop-22"
+        ],
+        [
+          "prop",
+          "prop-28"
+        ],
+        [
+          "prop",
+          "prop-31"
+        ],
+        [
+          "prop",
+          "prop-29"
+        ],
+        [
+          "prop",
+          "prop-6"
+        ],
+        [
+          "prop",
+          "prop-10"
+        ],
+        [
+          "prop",
+          "prop-11"
+        ],
+        [
+          "prop",
+          "prop-16"
+        ]
+      ],
+      "characters": [
+        {
+          "id": "npc_rec_a",
+          "name": "엘레나",
+          "action": "idle_down#f0",
+          "asset": "local:elena_v2_sheet",
+          "drawSize": 18,
+          "fallback": false,
+          "x": 36,
+          "y": 43
+        },
+        {
+          "id": "npc_rec_b",
+          "name": "소피아",
+          "action": "idle",
+          "asset": "local:npc_receptionist_b",
+          "drawSize": 18,
+          "fallback": true,
+          "x": 316,
+          "y": 176
+        },
+        {
+          "id": "npc_manager",
+          "name": "관리자",
+          "action": "idle",
+          "asset": "local:npc_manager",
+          "drawSize": 18.75,
+          "fallback": false,
+          "x": 288,
+          "y": 176
+        },
+        {
+          "id": "mon_6",
+          "name": "그릭",
+          "action": "idle",
+          "asset": "local:mon_goblin",
+          "drawSize": 24,
+          "fallback": true,
+          "x": 344,
+          "y": 176
+        },
+        {
+          "id": "mon_5",
+          "name": "말랑이",
+          "action": "idle",
+          "asset": "local:mon_slime",
+          "drawSize": 18,
+          "fallback": true,
+          "x": 330,
+          "y": 189
+        }
+      ]
+    },
+    {
+      "file": "05-maps/pond-loop-occlusion.png",
+      "bytes": 141512,
+      "ms": 264,
+      "clip": {
+        "x": 48,
+        "y": 53,
+        "width": 1052,
+        "height": 717
+      },
+      "camera": {
+        "zoom": 1.7,
+        "baseScale": 3.5,
+        "scale": 6,
+        "dpr": 1.5,
+        "offsetX": 72,
+        "offsetY": 8,
+        "viewportW": 1100,
+        "viewportH": 742,
+        "canvasW": 1650,
+        "canvasH": 1113
+      },
+      "order": [
+        [
+          "prop",
+          "prop-12"
+        ],
+        [
+          "actor",
+          "npc_rec_a"
+        ],
+        [
+          "prop",
+          "prop-13"
+        ],
+        [
+          "prop",
+          "prop-0"
+        ],
+        [
+          "prop",
+          "prop-7"
+        ],
+        [
+          "prop",
+          "prop-1"
+        ],
+        [
+          "prop",
+          "prop-37"
+        ],
+        [
+          "prop",
+          "prop-21"
+        ],
+        [
+          "prop",
+          "prop-39"
+        ],
+        [
+          "prop",
+          "prop-33"
+        ],
+        [
+          "prop",
+          "prop-8"
+        ],
+        [
+          "prop",
+          "prop-19"
+        ],
+        [
+          "prop",
+          "prop-18"
+        ],
+        [
+          "prop",
+          "prop-5"
+        ],
+        [
+          "prop",
+          "prop-26"
+        ],
+        [
+          "prop",
+          "prop-2"
+        ],
+        [
+          "prop",
+          "prop-32"
+        ],
+        [
+          "prop",
+          "prop-23"
+        ],
+        [
+          "prop",
+          "prop-35"
+        ],
+        [
+          "prop",
+          "prop-34"
+        ],
+        [
+          "prop",
+          "prop-27"
+        ],
+        [
+          "prop",
+          "prop-24"
+        ],
+        [
+          "prop",
+          "prop-15"
+        ],
+        [
+          "prop",
+          "prop-14"
+        ],
+        [
+          "prop",
+          "prop-38"
+        ],
+        [
+          "prop",
+          "prop-3"
+        ],
+        [
+          "actor",
+          "npc_rec_b"
+        ],
+        [
+          "actor",
+          "npc_manager"
+        ],
+        [
+          "actor",
+          "mon_6"
+        ],
+        [
+          "prop",
+          "prop-41"
+        ],
+        [
+          "prop",
+          "prop-17"
+        ],
+        [
+          "prop",
+          "prop-30"
+        ],
+        [
+          "actor",
+          "mon_5"
+        ],
+        [
+          "prop",
+          "prop-40"
+        ],
+        [
+          "prop",
+          "prop-25"
+        ],
+        [
+          "prop",
+          "prop-20"
+        ],
+        [
+          "prop",
+          "prop-4"
+        ],
+        [
+          "prop",
+          "prop-9"
+        ],
+        [
+          "prop",
+          "prop-36"
+        ],
+        [
+          "prop",
+          "prop-22"
+        ],
+        [
+          "prop",
+          "prop-28"
+        ],
+        [
+          "prop",
+          "prop-31"
+        ],
+        [
+          "prop",
+          "prop-29"
+        ],
+        [
+          "prop",
+          "prop-6"
+        ],
+        [
+          "prop",
+          "prop-10"
+        ],
+        [
+          "prop",
+          "prop-11"
+        ],
+        [
+          "prop",
+          "prop-16"
+        ]
+      ],
+      "characters": [
+        {
+          "id": "npc_rec_a",
+          "name": "엘레나",
+          "action": "idle_down#f0",
+          "asset": "local:elena_v2_sheet",
+          "drawSize": 18,
+          "fallback": false,
+          "x": 36,
+          "y": 43
+        },
+        {
+          "id": "npc_rec_b",
+          "name": "소피아",
+          "action": "idle",
+          "asset": "local:npc_receptionist_b",
+          "drawSize": 18,
+          "fallback": true,
+          "x": 316,
+          "y": 176
+        },
+        {
+          "id": "npc_manager",
+          "name": "관리자",
+          "action": "idle",
+          "asset": "local:npc_manager",
+          "drawSize": 18.75,
+          "fallback": false,
+          "x": 288,
+          "y": 176
+        },
+        {
+          "id": "mon_6",
+          "name": "그릭",
+          "action": "idle",
+          "asset": "local:mon_goblin",
+          "drawSize": 24,
+          "fallback": true,
+          "x": 344,
+          "y": 176
+        },
+        {
+          "id": "mon_5",
+          "name": "말랑이",
+          "action": "idle",
+          "asset": "local:mon_slime",
+          "drawSize": 18,
+          "fallback": true,
+          "x": 330,
+          "y": 189
+        }
+      ]
+    }
+  ],
+  "motion": {
+    "gameCommit": "36f14945749a7ef03ea09029e6563e834dfe7231",
+    "probe": "GameCanvas dev route fixture; real game draw, camera, scale and ordering. No source file changed.",
+    "suite": "motion",
+    "timing": [],
+    "errors": [],
+    "records": [
+      {
+        "file": "03-dining-motion/down-00.png",
+        "bytes": 18289,
+        "ms": 85,
+        "clip": {
+          "x": 423,
+          "y": 254,
+          "width": 257,
+          "height": 207
+        },
+        "camera": {
+          "zoom": 1.4,
+          "baseScale": 3.5,
+          "scale": 5,
+          "dpr": 1.5,
+          "offsetX": -215,
+          "offsetY": -221,
+          "viewportW": 1100,
+          "viewportH": 742,
+          "canvasW": 1650,
+          "canvasH": 1113
+        },
+        "order": [
+          [
+            "signed-frame",
+            "walk-down_0"
+          ],
+          [
+            "actor",
+            "npc_rec_b"
+          ]
+        ],
+        "characters": [],
+        "contact": {
+          "phase": "approach",
+          "t": 0,
+          "state": "moving",
+          "animation": [
+            "walk-down",
+            0
+          ],
+          "seat": [
+            200,
+            122
+          ],
+          "character": [
+            200,
+            106
+          ],
+          "chair": "qa-down",
+          "direction": "down"
+        },
+        "holdMs": 106,
+        "sha256": "3f670e1ed1c4f1357f66f8b3202e8c863fb3a4783975489faf0d256e1f3b50d4"
+      },
+      {
+        "file": "03-dining-motion/down-01.png",
+        "bytes": 18551,
+        "ms": 133,
+        "clip": {
+          "x": 423,
+          "y": 254,
+          "width": 257,
+          "height": 207
+        },
+        "camera": {
+          "zoom": 1.4,
+          "baseScale": 3.5,
+          "scale": 5,
+          "dpr": 1.5,
+          "offsetX": -215,
+          "offsetY": -221,
+          "viewportW": 1100,
+          "viewportH": 742,
+          "canvasW": 1650,
+          "canvasH": 1113
+        },
+        "order": [
+          [
+            "signed-frame",
+            "walk-down_1"
+          ],
+          [
+            "actor",
+            "npc_rec_b"
+          ]
+        ],
+        "characters": [],
+        "contact": {
+          "phase": "approach",
+          "t": 0.2,
+          "state": "moving",
+          "animation": [
+            "walk-down",
+            1
+          ],
+          "seat": [
+            200,
+            122
+          ],
+          "character": [
+            200,
+            109.2
+          ],
+          "chair": "qa-down",
+          "direction": "down"
+        },
+        "holdMs": 106,
+        "sha256": "a8fe12ffa37dc3c0b8e290b6a158a21c3df234e2b300fcb2ab2654f861912a81"
+      },
+      {
+        "file": "03-dining-motion/down-02.png",
+        "bytes": 19121,
+        "ms": 159,
+        "clip": {
+          "x": 423,
+          "y": 254,
+          "width": 257,
+          "height": 207
+        },
+        "camera": {
+          "zoom": 1.4,
+          "baseScale": 3.5,
+          "scale": 5,
+          "dpr": 1.5,
+          "offsetX": -215,
+          "offsetY": -221,
+          "viewportW": 1100,
+          "viewportH": 742,
+          "canvasW": 1650,
+          "canvasH": 1113
+        },
+        "order": [
+          [
+            "signed-frame",
+            "walk-down_2"
+          ],
+          [
+            "actor",
+            "npc_rec_b"
+          ]
+        ],
+        "characters": [],
+        "contact": {
+          "phase": "approach",
+          "t": 0.4,
+          "state": "moving",
+          "animation": [
+            "walk-down",
+            2
+          ],
+          "seat": [
+            200,
+            122
+          ],
+          "character": [
+            200,
+            112.4
+          ],
+          "chair": "qa-down",
+          "direction": "down"
+        },
+        "holdMs": 106,
+        "sha256": "94240d778b3ba020b54ac40bbed19529956eb65ca8ec96db55186ccb570504fd"
+      },
+      {
+        "file": "03-dining-motion/down-03.png",
+        "bytes": 19382,
+        "ms": 90,
+        "clip": {
+          "x": 423,
+          "y": 254,
+          "width": 257,
+          "height": 207
+        },
+        "camera": {
+          "zoom": 1.4,
+          "baseScale": 3.5,
+          "scale": 5,
+          "dpr": 1.5,
+          "offsetX": -215,
+          "offsetY": -221,
+          "viewportW": 1100,
+          "viewportH": 742,
+          "canvasW": 1650,
+          "canvasH": 1113
+        },
+        "order": [
+          [
+            "signed-frame",
+            "walk-down_3"
+          ],
+          [
+            "actor",
+            "npc_rec_b"
+          ]
+        ],
+        "characters": [],
+        "contact": {
+          "phase": "approach",
+          "t": 0.6,
+          "state": "moving",
+          "animation": [
+            "walk-down",
+            3
+          ],
+          "seat": [
+            200,
+            122
+          ],
+          "character": [
+            200,
+            115.6
+          ],
+          "chair": "qa-down",
+          "direction": "down"
+        },
+        "holdMs": 106,
+        "sha256": "3b5eeab28cbf54debc3fabe378cf07eb4a0e3a7ae9118c286bf942bb6149e39e"
+      },
+      {
+        "file": "03-dining-motion/down-04.png",
+        "bytes": 19637,
+        "ms": 92,
+        "clip": {
+          "x": 423,
+          "y": 254,
+          "width": 257,
+          "height": 207
+        },
+        "camera": {
+          "zoom": 1.4,
+          "baseScale": 3.5,
+          "scale": 5,
+          "dpr": 1.5,
+          "offsetX": -215,
+          "offsetY": -221,
+          "viewportW": 1100,
+          "viewportH": 742,
+          "canvasW": 1650,
+          "canvasH": 1113
+        },
+        "order": [
+          [
+            "signed-frame",
+            "walk-down_4"
+          ],
+          [
+            "actor",
+            "npc_rec_b"
+          ]
+        ],
+        "characters": [],
+        "contact": {
+          "phase": "approach",
+          "t": 0.8,
+          "state": "moving",
+          "animation": [
+            "walk-down",
+            4
+          ],
+          "seat": [
+            200,
+            122
+          ],
+          "character": [
+            200,
+            118.8
+          ],
+          "chair": "qa-down",
+          "direction": "down"
+        },
+        "holdMs": 106,
+        "sha256": "d28bdabc736c6bb8d7c2ca47497d12b6d5d22aeaf8fa14a90014a0164263c6e7"
+      },
+      {
+        "file": "03-dining-motion/down-05.png",
+        "bytes": 19661,
+        "ms": 73,
+        "clip": {
+          "x": 423,
+          "y": 254,
+          "width": 257,
+          "height": 207
+        },
+        "camera": {
+          "zoom": 1.4,
+          "baseScale": 3.5,
+          "scale": 5,
+          "dpr": 1.5,
+          "offsetX": -215,
+          "offsetY": -221,
+          "viewportW": 1100,
+          "viewportH": 742,
+          "canvasW": 1650,
+          "canvasH": 1113
+        },
+        "order": [
+          [
+            "signed-frame",
+            "walk-down_5"
+          ],
+          [
+            "actor",
+            "npc_rec_b"
+          ]
+        ],
+        "characters": [],
+        "contact": {
+          "phase": "approach",
+          "t": 1,
+          "state": "moving",
+          "animation": [
+            "walk-down",
+            5
+          ],
+          "seat": [
+            200,
+            122
+          ],
+          "character": [
+            200,
+            122
+          ],
+          "chair": "qa-down",
+          "direction": "down"
+        },
+        "holdMs": 106,
+        "sha256": "ce445da796b7129d75163777377076a723c34065d122c0618ccc5fe56112e444"
+      },
+      {
+        "file": "03-dining-motion/down-06.png",
+        "bytes": 20021,
+        "ms": 151,
+        "clip": {
+          "x": 423,
+          "y": 254,
+          "width": 257,
+          "height": 207
+        },
+        "camera": {
+          "zoom": 1.4,
+          "baseScale": 3.5,
+          "scale": 5,
+          "dpr": 1.5,
+          "offsetX": -215,
+          "offsetY": -221,
+          "viewportW": 1100,
+          "viewportH": 742,
+          "canvasW": 1650,
+          "canvasH": 1113
+        },
+        "order": [
+          [
+            "actor",
+            "npc_rec_b"
+          ]
+        ],
+        "characters": [
+          {
+            "id": "npc_rec_b",
+            "name": "소피아",
+            "action": "idle",
+            "asset": "local:npc_receptionist_b",
+            "drawSize": 18,
+            "fallback": true,
+            "x": 200,
+            "y": 122
+          }
+        ],
+        "contact": {
+          "phase": "sit",
+          "t": 0,
+          "state": "sitting",
+          "animation": null,
+          "seat": [
+            200,
+            122
+          ],
+          "character": [
+            200,
+            122
+          ],
+          "chair": "qa-down",
+          "direction": "down"
+        },
+        "holdMs": 280,
+        "sha256": "d8734fd88c7fb94bacd8e97a7d6f62fd2e9cf4f2508b3197462c493e438ec564"
+      },
+      {
+        "file": "03-dining-motion/down-07.png",
+        "bytes": 19495,
+        "ms": 90,
+        "clip": {
+          "x": 423,
+          "y": 254,
+          "width": 257,
+          "height": 207
+        },
+        "camera": {
+          "zoom": 1.4,
+          "baseScale": 3.5,
+          "scale": 5,
+          "dpr": 1.5,
+          "offsetX": -215,
+          "offsetY": -221,
+          "viewportW": 1100,
+          "viewportH": 742,
+          "canvasW": 1650,
+          "canvasH": 1113
+        },
+        "order": [
+          [
+            "actor",
+            "npc_rec_b"
+          ]
+        ],
+        "characters": [
+          {
+            "id": "npc_rec_b",
+            "name": "소피아",
+            "action": "idle",
+            "asset": "local:npc_receptionist_b",
+            "drawSize": 18,
+            "fallback": true,
+            "x": 200,
+            "y": 122
+          }
+        ],
+        "contact": {
+          "phase": "eat",
+          "t": 0,
+          "state": "eating",
+          "animation": null,
+          "seat": [
+            200,
+            122
+          ],
+          "character": [
+            200,
+            122
+          ],
+          "chair": "qa-down",
+          "direction": "down"
+        },
+        "holdMs": 220,
+        "sha256": "057aed5bb4e87a1fa63458f59d64b655ead16949734a389aeb93f410eadbb75f"
+      },
+      {
+        "file": "03-dining-motion/down-08.png",
+        "bytes": 19495,
+        "ms": 112,
+        "clip": {
+          "x": 423,
+          "y": 254,
+          "width": 257,
+          "height": 207
+        },
+        "camera": {
+          "zoom": 1.4,
+          "baseScale": 3.5,
+          "scale": 5,
+          "dpr": 1.5,
+          "offsetX": -215,
+          "offsetY": -221,
+          "viewportW": 1100,
+          "viewportH": 742,
+          "canvasW": 1650,
+          "canvasH": 1113
+        },
+        "order": [
+          [
+            "actor",
+            "npc_rec_b"
+          ]
+        ],
+        "characters": [
+          {
+            "id": "npc_rec_b",
+            "name": "소피아",
+            "action": "idle",
+            "asset": "local:npc_receptionist_b",
+            "drawSize": 18,
+            "fallback": true,
+            "x": 200,
+            "y": 122
+          }
+        ],
+        "contact": {
+          "phase": "eat",
+          "t": 0.33,
+          "state": "eating",
+          "animation": null,
+          "seat": [
+            200,
+            122
+          ],
+          "character": [
+            200,
+            122
+          ],
+          "chair": "qa-down",
+          "direction": "down"
+        },
+        "holdMs": 260,
+        "sha256": "df2084ca2934f030e408c1f5b5d95ab3419797129084d98ca9ff0017dbc05962"
+      },
+      {
+        "file": "03-dining-motion/down-09.png",
+        "bytes": 19434,
+        "ms": 100,
+        "clip": {
+          "x": 423,
+          "y": 254,
+          "width": 257,
+          "height": 207
+        },
+        "camera": {
+          "zoom": 1.4,
+          "baseScale": 3.5,
+          "scale": 5,
+          "dpr": 1.5,
+          "offsetX": -215,
+          "offsetY": -221,
+          "viewportW": 1100,
+          "viewportH": 742,
+          "canvasW": 1650,
+          "canvasH": 1113
+        },
+        "order": [
+          [
+            "actor",
+            "npc_rec_b"
+          ]
+        ],
+        "characters": [
+          {
+            "id": "npc_rec_b",
+            "name": "소피아",
+            "action": "idle",
+            "asset": "local:npc_receptionist_b",
+            "drawSize": 18,
+            "fallback": true,
+            "x": 200,
+            "y": 122
+          }
+        ],
+        "contact": {
+          "phase": "eat",
+          "t": 0.65,
+          "state": "eating",
+          "animation": null,
+          "seat": [
+            200,
+            122
+          ],
+          "character": [
+            200,
+            122
+          ],
+          "chair": "qa-down",
+          "direction": "down"
+        },
+        "holdMs": 260,
+        "sha256": "cf43a6bc487be87689ba393576f5a6838d4ca3f1f4906cfe0df49da918f2b572"
+      },
+      {
+        "file": "03-dining-motion/down-10.png",
+        "bytes": 19392,
+        "ms": 151,
+        "clip": {
+          "x": 423,
+          "y": 254,
+          "width": 257,
+          "height": 207
+        },
+        "camera": {
+          "zoom": 1.4,
+          "baseScale": 3.5,
+          "scale": 5,
+          "dpr": 1.5,
+          "offsetX": -215,
+          "offsetY": -221,
+          "viewportW": 1100,
+          "viewportH": 742,
+          "canvasW": 1650,
+          "canvasH": 1113
+        },
+        "order": [
+          [
+            "actor",
+            "npc_rec_b"
+          ]
+        ],
+        "characters": [
+          {
+            "id": "npc_rec_b",
+            "name": "소피아",
+            "action": "idle",
+            "asset": "local:npc_receptionist_b",
+            "drawSize": 18,
+            "fallback": true,
+            "x": 200,
+            "y": 122
+          }
+        ],
+        "contact": {
+          "phase": "eat",
+          "t": 0.9,
+          "state": "eating",
+          "animation": null,
+          "seat": [
+            200,
+            122
+          ],
+          "character": [
+            200,
+            122
+          ],
+          "chair": "qa-down",
+          "direction": "down"
+        },
+        "holdMs": 250,
+        "sha256": "725b48932884f8bebb9d2f4a261657e31235457aa5ce8bc3726276cbed94e723"
+      },
+      {
+        "file": "03-dining-motion/down-11.png",
+        "bytes": 19451,
+        "ms": 173,
+        "clip": {
+          "x": 423,
+          "y": 254,
+          "width": 257,
+          "height": 207
+        },
+        "camera": {
+          "zoom": 1.4,
+          "baseScale": 3.5,
+          "scale": 5,
+          "dpr": 1.5,
+          "offsetX": -215,
+          "offsetY": -221,
+          "viewportW": 1100,
+          "viewportH": 742,
+          "canvasW": 1650,
+          "canvasH": 1113
+        },
+        "order": [
+          [
+            "actor",
+            "npc_rec_b"
+          ]
+        ],
+        "characters": [
+          {
+            "id": "npc_rec_b",
+            "name": "소피아",
+            "action": "idle",
+            "asset": "local:npc_receptionist_b",
+            "drawSize": 18,
+            "fallback": true,
+            "x": 200,
+            "y": 122
+          }
+        ],
+        "contact": {
+          "phase": "end",
+          "t": 0.1,
+          "state": "sitting",
+          "animation": null,
+          "seat": [
+            200,
+            122
+          ],
+          "character": [
+            200,
+            122
+          ],
+          "chair": "qa-down",
+          "direction": "down"
+        },
+        "holdMs": 320,
+        "sha256": "d47fe9aecda676461c45822e3060edfb768d167504ddd0bced4aa592b0c0a765"
+      },
+      {
+        "file": "03-dining-motion/down-12.png",
+        "bytes": 19756,
+        "ms": 147,
+        "clip": {
+          "x": 423,
+          "y": 254,
+          "width": 257,
+          "height": 207
+        },
+        "camera": {
+          "zoom": 1.4,
+          "baseScale": 3.5,
+          "scale": 5,
+          "dpr": 1.5,
+          "offsetX": -215,
+          "offsetY": -221,
+          "viewportW": 1100,
+          "viewportH": 742,
+          "canvasW": 1650,
+          "canvasH": 1113
+        },
+        "order": [
+          [
+            "actor",
+            "npc_rec_b"
+          ]
+        ],
+        "characters": [
+          {
+            "id": "npc_rec_b",
+            "name": "소피아",
+            "action": "idle",
+            "asset": "local:npc_receptionist_b",
+            "drawSize": 18,
+            "fallback": true,
+            "x": 200,
+            "y": 122
+          }
+        ],
+        "contact": {
+          "phase": "stand",
+          "t": 0.2,
+          "state": "idle",
+          "animation": null,
+          "seat": [
+            200,
+            122
+          ],
+          "character": [
+            200,
+            122
+          ],
+          "chair": "qa-down",
+          "direction": "down"
+        },
+        "holdMs": 260,
+        "sha256": "7483f5cb90736641b4a4a06e35ecb3b3478eebed33da32f8f8e39b54c13e2921"
+      },
+      {
+        "file": "03-dining-motion/down-13.png",
+        "bytes": 19028,
+        "ms": 158,
+        "clip": {
+          "x": 423,
+          "y": 254,
+          "width": 257,
+          "height": 207
+        },
+        "camera": {
+          "zoom": 1.4,
+          "baseScale": 3.5,
+          "scale": 5,
+          "dpr": 1.5,
+          "offsetX": -215,
+          "offsetY": -221,
+          "viewportW": 1100,
+          "viewportH": 742,
+          "canvasW": 1650,
+          "canvasH": 1113
+        },
+        "order": [
+          [
+            "signed-frame",
+            "walk-up_0"
+          ],
+          [
+            "actor",
+            "npc_rec_b"
+          ]
+        ],
+        "characters": [],
+        "contact": {
+          "phase": "leave",
+          "t": 0,
+          "state": "moving",
+          "animation": [
+            "walk-up",
+            0
+          ],
+          "seat": [
+            200,
+            122
+          ],
+          "character": [
+            200,
+            122
+          ],
+          "chair": "qa-down",
+          "direction": "up"
+        },
+        "holdMs": 106,
+        "sha256": "2f07b847eeaa5f8e8ecc5f7b28ed2980092d2d686db14167ceecb1f70edf1138"
+      },
+      {
+        "file": "03-dining-motion/down-14.png",
+        "bytes": 18944,
+        "ms": 150,
+        "clip": {
+          "x": 423,
+          "y": 254,
+          "width": 257,
+          "height": 207
+        },
+        "camera": {
+          "zoom": 1.4,
+          "baseScale": 3.5,
+          "scale": 5,
+          "dpr": 1.5,
+          "offsetX": -215,
+          "offsetY": -221,
+          "viewportW": 1100,
+          "viewportH": 742,
+          "canvasW": 1650,
+          "canvasH": 1113
+        },
+        "order": [
+          [
+            "signed-frame",
+            "walk-up_1"
+          ],
+          [
+            "actor",
+            "npc_rec_b"
+          ]
+        ],
+        "characters": [],
+        "contact": {
+          "phase": "leave",
+          "t": 0.2,
+          "state": "moving",
+          "animation": [
+            "walk-up",
+            1
+          ],
+          "seat": [
+            200,
+            122
+          ],
+          "character": [
+            200,
+            118.8
+          ],
+          "chair": "qa-down",
+          "direction": "up"
+        },
+        "holdMs": 106,
+        "sha256": "1def7a7ef001fcf3aa26ff888ce264e6d43aaf55c078e809b7594760912e058a"
+      },
+      {
+        "file": "03-dining-motion/down-15.png",
+        "bytes": 18845,
+        "ms": 100,
+        "clip": {
+          "x": 423,
+          "y": 254,
+          "width": 257,
+          "height": 207
+        },
+        "camera": {
+          "zoom": 1.4,
+          "baseScale": 3.5,
+          "scale": 5,
+          "dpr": 1.5,
+          "offsetX": -215,
+          "offsetY": -221,
+          "viewportW": 1100,
+          "viewportH": 742,
+          "canvasW": 1650,
+          "canvasH": 1113
+        },
+        "order": [
+          [
+            "signed-frame",
+            "walk-up_2"
+          ],
+          [
+            "actor",
+            "npc_rec_b"
+          ]
+        ],
+        "characters": [],
+        "contact": {
+          "phase": "leave",
+          "t": 0.4,
+          "state": "moving",
+          "animation": [
+            "walk-up",
+            2
+          ],
+          "seat": [
+            200,
+            122
+          ],
+          "character": [
+            200,
+            115.6
+          ],
+          "chair": "qa-down",
+          "direction": "up"
+        },
+        "holdMs": 106,
+        "sha256": "58d4257d57f5b7b9813cdcb7b9d7bca8a1e23d70d6ab788fb152b64b242be886"
+      },
+      {
+        "file": "03-dining-motion/down-16.png",
+        "bytes": 18537,
+        "ms": 106,
+        "clip": {
+          "x": 423,
+          "y": 254,
+          "width": 257,
+          "height": 207
+        },
+        "camera": {
+          "zoom": 1.4,
+          "baseScale": 3.5,
+          "scale": 5,
+          "dpr": 1.5,
+          "offsetX": -215,
+          "offsetY": -221,
+          "viewportW": 1100,
+          "viewportH": 742,
+          "canvasW": 1650,
+          "canvasH": 1113
+        },
+        "order": [
+          [
+            "signed-frame",
+            "walk-up_3"
+          ],
+          [
+            "actor",
+            "npc_rec_b"
+          ]
+        ],
+        "characters": [],
+        "contact": {
+          "phase": "leave",
+          "t": 0.6,
+          "state": "moving",
+          "animation": [
+            "walk-up",
+            3
+          ],
+          "seat": [
+            200,
+            122
+          ],
+          "character": [
+            200,
+            112.4
+          ],
+          "chair": "qa-down",
+          "direction": "up"
+        },
+        "holdMs": 106,
+        "sha256": "b904a5c3124654f0695d84b80a414295a2c752b5fed1d236cf980852d4782d9b"
+      },
+      {
+        "file": "03-dining-motion/down-17.png",
+        "bytes": 18002,
+        "ms": 180,
+        "clip": {
+          "x": 423,
+          "y": 254,
+          "width": 257,
+          "height": 207
+        },
+        "camera": {
+          "zoom": 1.4,
+          "baseScale": 3.5,
+          "scale": 5,
+          "dpr": 1.5,
+          "offsetX": -215,
+          "offsetY": -221,
+          "viewportW": 1100,
+          "viewportH": 742,
+          "canvasW": 1650,
+          "canvasH": 1113
+        },
+        "order": [
+          [
+            "signed-frame",
+            "walk-up_4"
+          ],
+          [
+            "actor",
+            "npc_rec_b"
+          ]
+        ],
+        "characters": [],
+        "contact": {
+          "phase": "leave",
+          "t": 0.8,
+          "state": "moving",
+          "animation": [
+            "walk-up",
+            4
+          ],
+          "seat": [
+            200,
+            122
+          ],
+          "character": [
+            200,
+            109.2
+          ],
+          "chair": "qa-down",
+          "direction": "up"
+        },
+        "holdMs": 106,
+        "sha256": "041088f8f7e026c070e62f988697f497ea67a3f11c54278c96c5b19ff7975af5"
+      },
+      {
+        "file": "03-dining-motion/down-18.png",
+        "bytes": 17698,
+        "ms": 167,
+        "clip": {
+          "x": 423,
+          "y": 254,
+          "width": 257,
+          "height": 207
+        },
+        "camera": {
+          "zoom": 1.4,
+          "baseScale": 3.5,
+          "scale": 5,
+          "dpr": 1.5,
+          "offsetX": -215,
+          "offsetY": -221,
+          "viewportW": 1100,
+          "viewportH": 742,
+          "canvasW": 1650,
+          "canvasH": 1113
+        },
+        "order": [
+          [
+            "signed-frame",
+            "walk-up_5"
+          ],
+          [
+            "actor",
+            "npc_rec_b"
+          ]
+        ],
+        "characters": [],
+        "contact": {
+          "phase": "leave",
+          "t": 1,
+          "state": "moving",
+          "animation": [
+            "walk-up",
+            5
+          ],
+          "seat": [
+            200,
+            122
+          ],
+          "character": [
+            200,
+            106
+          ],
+          "chair": "qa-down",
+          "direction": "up"
+        },
+        "holdMs": 106,
+        "sha256": "7e5fc9735e9e7551719e51919b19dcf4c583eae7b3caea8cba3c93e5751c4195"
+      },
+      {
+        "file": "03-dining-motion/left-00.png",
+        "bytes": 19619,
+        "ms": 152,
+        "clip": {
+          "x": 423,
+          "y": 254,
+          "width": 257,
+          "height": 207
+        },
+        "camera": {
+          "zoom": 1.4,
+          "baseScale": 3.5,
+          "scale": 5,
+          "dpr": 1.5,
+          "offsetX": -215,
+          "offsetY": -221,
+          "viewportW": 1100,
+          "viewportH": 742,
+          "canvasW": 1650,
+          "canvasH": 1113
+        },
+        "order": [
+          [
+            "signed-frame",
+            "walk-left_0"
+          ],
+          [
+            "actor",
+            "npc_rec_b"
+          ]
+        ],
+        "characters": [],
+        "contact": {
+          "phase": "approach",
+          "t": 0,
+          "state": "moving",
+          "animation": [
+            "walk-left",
+            0
+          ],
+          "seat": [
+            230,
+            136
+          ],
+          "character": [
+            246,
+            136
+          ],
+          "chair": "qa-left",
+          "direction": "left"
+        },
+        "holdMs": 106,
+        "sha256": "3b853f6b74f8f860c57e694a9502ec0137354cf5cb9898b2f117f0ee3d1b9f46"
+      },
+      {
+        "file": "03-dining-motion/left-01.png",
+        "bytes": 20507,
+        "ms": 143,
+        "clip": {
+          "x": 423,
+          "y": 254,
+          "width": 257,
+          "height": 207
+        },
+        "camera": {
+          "zoom": 1.4,
+          "baseScale": 3.5,
+          "scale": 5,
+          "dpr": 1.5,
+          "offsetX": -215,
+          "offsetY": -221,
+          "viewportW": 1100,
+          "viewportH": 742,
+          "canvasW": 1650,
+          "canvasH": 1113
+        },
+        "order": [
+          [
+            "signed-frame",
+            "walk-left_1"
+          ],
+          [
+            "actor",
+            "npc_rec_b"
+          ]
+        ],
+        "characters": [],
+        "contact": {
+          "phase": "approach",
+          "t": 0.2,
+          "state": "moving",
+          "animation": [
+            "walk-left",
+            1
+          ],
+          "seat": [
+            230,
+            136
+          ],
+          "character": [
+            242.8,
+            136
+          ],
+          "chair": "qa-left",
+          "direction": "left"
+        },
+        "holdMs": 106,
+        "sha256": "383b91fb401d6eddbcbe510f89cfa41a414983c6c1771e1b8531347ed6a86e75"
+      },
+      {
+        "file": "03-dining-motion/left-02.png",
+        "bytes": 20718,
+        "ms": 171,
+        "clip": {
+          "x": 423,
+          "y": 254,
+          "width": 257,
+          "height": 207
+        },
+        "camera": {
+          "zoom": 1.4,
+          "baseScale": 3.5,
+          "scale": 5,
+          "dpr": 1.5,
+          "offsetX": -215,
+          "offsetY": -221,
+          "viewportW": 1100,
+          "viewportH": 742,
+          "canvasW": 1650,
+          "canvasH": 1113
+        },
+        "order": [
+          [
+            "signed-frame",
+            "walk-left_2"
+          ],
+          [
+            "actor",
+            "npc_rec_b"
+          ]
+        ],
+        "characters": [],
+        "contact": {
+          "phase": "approach",
+          "t": 0.4,
+          "state": "moving",
+          "animation": [
+            "walk-left",
+            2
+          ],
+          "seat": [
+            230,
+            136
+          ],
+          "character": [
+            239.6,
+            136
+          ],
+          "chair": "qa-left",
+          "direction": "left"
+        },
+        "holdMs": 106,
+        "sha256": "d437a053ac2a770a5644889010c007e9e9bb0c6f4920c08daf373b1caf10e59e"
+      },
+      {
+        "file": "03-dining-motion/left-03.png",
+        "bytes": 20380,
+        "ms": 88,
+        "clip": {
+          "x": 423,
+          "y": 254,
+          "width": 257,
+          "height": 207
+        },
+        "camera": {
+          "zoom": 1.4,
+          "baseScale": 3.5,
+          "scale": 5,
+          "dpr": 1.5,
+          "offsetX": -215,
+          "offsetY": -221,
+          "viewportW": 1100,
+          "viewportH": 742,
+          "canvasW": 1650,
+          "canvasH": 1113
+        },
+        "order": [
+          [
+            "signed-frame",
+            "walk-left_3"
+          ],
+          [
+            "actor",
+            "npc_rec_b"
+          ]
+        ],
+        "characters": [],
+        "contact": {
+          "phase": "approach",
+          "t": 0.6,
+          "state": "moving",
+          "animation": [
+            "walk-left",
+            3
+          ],
+          "seat": [
+            230,
+            136
+          ],
+          "character": [
+            236.4,
+            136
+          ],
+          "chair": "qa-left",
+          "direction": "left"
+        },
+        "holdMs": 106,
+        "sha256": "64c50f97fb88550fa91b5f27cada9791f5e61db68b25dd153d075bde39c08587"
+      },
+      {
+        "file": "03-dining-motion/left-04.png",
+        "bytes": 19856,
+        "ms": 107,
+        "clip": {
+          "x": 423,
+          "y": 254,
+          "width": 257,
+          "height": 207
+        },
+        "camera": {
+          "zoom": 1.4,
+          "baseScale": 3.5,
+          "scale": 5,
+          "dpr": 1.5,
+          "offsetX": -215,
+          "offsetY": -221,
+          "viewportW": 1100,
+          "viewportH": 742,
+          "canvasW": 1650,
+          "canvasH": 1113
+        },
+        "order": [
+          [
+            "signed-frame",
+            "walk-left_4"
+          ],
+          [
+            "actor",
+            "npc_rec_b"
+          ]
+        ],
+        "characters": [],
+        "contact": {
+          "phase": "approach",
+          "t": 0.8,
+          "state": "moving",
+          "animation": [
+            "walk-left",
+            4
+          ],
+          "seat": [
+            230,
+            136
+          ],
+          "character": [
+            233.2,
+            136
+          ],
+          "chair": "qa-left",
+          "direction": "left"
+        },
+        "holdMs": 106,
+        "sha256": "d28df0d4072525fc19fd2045f7584203d6a40691306cf3c6dcb95d92ba4a9032"
+      },
+      {
+        "file": "03-dining-motion/left-05.png",
+        "bytes": 19933,
+        "ms": 167,
+        "clip": {
+          "x": 423,
+          "y": 254,
+          "width": 257,
+          "height": 207
+        },
+        "camera": {
+          "zoom": 1.4,
+          "baseScale": 3.5,
+          "scale": 5,
+          "dpr": 1.5,
+          "offsetX": -215,
+          "offsetY": -221,
+          "viewportW": 1100,
+          "viewportH": 742,
+          "canvasW": 1650,
+          "canvasH": 1113
+        },
+        "order": [
+          [
+            "signed-frame",
+            "walk-left_5"
+          ],
+          [
+            "actor",
+            "npc_rec_b"
+          ]
+        ],
+        "characters": [],
+        "contact": {
+          "phase": "approach",
+          "t": 1,
+          "state": "moving",
+          "animation": [
+            "walk-left",
+            5
+          ],
+          "seat": [
+            230,
+            136
+          ],
+          "character": [
+            230,
+            136
+          ],
+          "chair": "qa-left",
+          "direction": "left"
+        },
+        "holdMs": 106,
+        "sha256": "e66b6c43df06e380482bdac3e45e565ab7bc71ebb1fb250e6d9a1c14634803c8"
+      },
+      {
+        "file": "03-dining-motion/left-06.png",
+        "bytes": 19549,
+        "ms": 148,
+        "clip": {
+          "x": 423,
+          "y": 254,
+          "width": 257,
+          "height": 207
+        },
+        "camera": {
+          "zoom": 1.4,
+          "baseScale": 3.5,
+          "scale": 5,
+          "dpr": 1.5,
+          "offsetX": -215,
+          "offsetY": -221,
+          "viewportW": 1100,
+          "viewportH": 742,
+          "canvasW": 1650,
+          "canvasH": 1113
+        },
+        "order": [
+          [
+            "signed-frame",
+            "sit_0"
+          ],
+          [
+            "actor",
+            "npc_rec_b"
+          ]
+        ],
+        "characters": [],
+        "contact": {
+          "phase": "sit",
+          "t": 0,
+          "state": "sitting",
+          "animation": [
+            "sit",
+            0
+          ],
+          "seat": [
+            230,
+            136
+          ],
+          "character": [
+            230,
+            136
+          ],
+          "chair": "qa-left",
+          "direction": "left"
+        },
+        "holdMs": 200,
+        "sha256": "54b872f63caa07f302693d049ad1cd8533d5fc9be454bd644c78141130cb947a"
+      },
+      {
+        "file": "03-dining-motion/left-07.png",
+        "bytes": 19779,
+        "ms": 106,
+        "clip": {
+          "x": 423,
+          "y": 254,
+          "width": 257,
+          "height": 207
+        },
+        "camera": {
+          "zoom": 1.4,
+          "baseScale": 3.5,
+          "scale": 5,
+          "dpr": 1.5,
+          "offsetX": -215,
+          "offsetY": -221,
+          "viewportW": 1100,
+          "viewportH": 742,
+          "canvasW": 1650,
+          "canvasH": 1113
+        },
+        "order": [
+          [
+            "signed-frame",
+            "sit_1"
+          ],
+          [
+            "actor",
+            "npc_rec_b"
+          ]
+        ],
+        "characters": [],
+        "contact": {
+          "phase": "sit",
+          "t": 0.16666666666666666,
+          "state": "sitting",
+          "animation": [
+            "sit",
+            1
+          ],
+          "seat": [
+            230,
+            136
+          ],
+          "character": [
+            230,
+            136
+          ],
+          "chair": "qa-left",
+          "direction": "left"
+        },
+        "holdMs": 120,
+        "sha256": "d01301d51bec281d21fe271262ac0a56f1d7da0584746503f9fa0f5d8cb9fb4c"
+      },
+      {
+        "file": "03-dining-motion/left-08.png",
+        "bytes": 19385,
+        "ms": 88,
+        "clip": {
+          "x": 423,
+          "y": 254,
+          "width": 257,
+          "height": 207
+        },
+        "camera": {
+          "zoom": 1.4,
+          "baseScale": 3.5,
+          "scale": 5,
+          "dpr": 1.5,
+          "offsetX": -215,
+          "offsetY": -221,
+          "viewportW": 1100,
+          "viewportH": 742,
+          "canvasW": 1650,
+          "canvasH": 1113
+        },
+        "order": [
+          [
+            "signed-frame",
+            "sit_2"
+          ],
+          [
+            "actor",
+            "npc_rec_b"
+          ]
+        ],
+        "characters": [],
+        "contact": {
+          "phase": "sit",
+          "t": 0.3333333333333333,
+          "state": "sitting",
+          "animation": [
+            "sit",
+            2
+          ],
+          "seat": [
+            230,
+            136
+          ],
+          "character": [
+            230,
+            136
+          ],
+          "chair": "qa-left",
+          "direction": "left"
+        },
+        "holdMs": 130,
+        "sha256": "c725e7768e4b1f18a2a402d53fa473e4c080b329aa085e115aadafc17cf61d60"
+      },
+      {
+        "file": "03-dining-motion/left-09.png",
+        "bytes": 19121,
+        "ms": 91,
+        "clip": {
+          "x": 423,
+          "y": 254,
+          "width": 257,
+          "height": 207
+        },
+        "camera": {
+          "zoom": 1.4,
+          "baseScale": 3.5,
+          "scale": 5,
+          "dpr": 1.5,
+          "offsetX": -215,
+          "offsetY": -221,
+          "viewportW": 1100,
+          "viewportH": 742,
+          "canvasW": 1650,
+          "canvasH": 1113
+        },
+        "order": [
+          [
+            "signed-frame",
+            "sit_3"
+          ],
+          [
+            "actor",
+            "npc_rec_b"
+          ]
+        ],
+        "characters": [],
+        "contact": {
+          "phase": "sit",
+          "t": 0.5,
+          "state": "sitting",
+          "animation": [
+            "sit",
+            3
+          ],
+          "seat": [
+            230,
+            136
+          ],
+          "character": [
+            230,
+            136
+          ],
+          "chair": "qa-left",
+          "direction": "left"
+        },
+        "holdMs": 320,
+        "sha256": "fee5336abb8731fcbcc00eefefcf316d72c5c1e9120b17fd7a96f1c7182f4764"
+      },
+      {
+        "file": "03-dining-motion/left-10.png",
+        "bytes": 18556,
+        "ms": 112,
+        "clip": {
+          "x": 423,
+          "y": 254,
+          "width": 257,
+          "height": 207
+        },
+        "camera": {
+          "zoom": 1.4,
+          "baseScale": 3.5,
+          "scale": 5,
+          "dpr": 1.5,
+          "offsetX": -215,
+          "offsetY": -221,
+          "viewportW": 1100,
+          "viewportH": 742,
+          "canvasW": 1650,
+          "canvasH": 1113
+        },
+        "order": [
+          [
+            "signed-frame",
+            "eat_0"
+          ],
+          [
+            "actor",
+            "npc_rec_b"
+          ]
+        ],
+        "characters": [],
+        "contact": {
+          "phase": "eat",
+          "t": 0,
+          "state": "eating",
+          "animation": [
+            "eat",
+            0
+          ],
+          "seat": [
+            230,
+            136
+          ],
+          "character": [
+            230,
+            136
+          ],
+          "chair": "qa-left",
+          "direction": "left"
+        },
+        "holdMs": 180,
+        "sha256": "fba5eb7a84e2833fc00053c7ec5f79f5a3dd6b03a44c51be60c5b83a91d0c8aa"
+      },
+      {
+        "file": "03-dining-motion/left-11.png",
+        "bytes": 18644,
+        "ms": 129,
+        "clip": {
+          "x": 423,
+          "y": 254,
+          "width": 257,
+          "height": 207
+        },
+        "camera": {
+          "zoom": 1.4,
+          "baseScale": 3.5,
+          "scale": 5,
+          "dpr": 1.5,
+          "offsetX": -215,
+          "offsetY": -221,
+          "viewportW": 1100,
+          "viewportH": 742,
+          "canvasW": 1650,
+          "canvasH": 1113
+        },
+        "order": [
+          [
+            "signed-frame",
+            "eat_1"
+          ],
+          [
+            "actor",
+            "npc_rec_b"
+          ]
+        ],
+        "characters": [],
+        "contact": {
+          "phase": "eat",
+          "t": 0.16666666666666666,
+          "state": "eating",
+          "animation": [
+            "eat",
+            1
+          ],
+          "seat": [
+            230,
+            136
+          ],
+          "character": [
+            230,
+            136
+          ],
+          "chair": "qa-left",
+          "direction": "left"
+        },
+        "holdMs": 120,
+        "sha256": "e89886e188077aeaf0291756706f5f11989646d6e9708fc349a8f66ad150a1dc"
+      },
+      {
+        "file": "03-dining-motion/left-12.png",
+        "bytes": 18651,
+        "ms": 127,
+        "clip": {
+          "x": 423,
+          "y": 254,
+          "width": 257,
+          "height": 207
+        },
+        "camera": {
+          "zoom": 1.4,
+          "baseScale": 3.5,
+          "scale": 5,
+          "dpr": 1.5,
+          "offsetX": -215,
+          "offsetY": -221,
+          "viewportW": 1100,
+          "viewportH": 742,
+          "canvasW": 1650,
+          "canvasH": 1113
+        },
+        "order": [
+          [
+            "signed-frame",
+            "eat_2"
+          ],
+          [
+            "actor",
+            "npc_rec_b"
+          ]
+        ],
+        "characters": [],
+        "contact": {
+          "phase": "eat",
+          "t": 0.3333333333333333,
+          "state": "eating",
+          "animation": [
+            "eat",
+            2
+          ],
+          "seat": [
+            230,
+            136
+          ],
+          "character": [
+            230,
+            136
+          ],
+          "chair": "qa-left",
+          "direction": "left"
+        },
+        "holdMs": 120,
+        "sha256": "0dcfb45175344895cd90a76b62f4b85737e0b66372a84e61f8fd5bb2173c65e3"
+      },
+      {
+        "file": "03-dining-motion/left-13.png",
+        "bytes": 18617,
+        "ms": 87,
+        "clip": {
+          "x": 423,
+          "y": 254,
+          "width": 257,
+          "height": 207
+        },
+        "camera": {
+          "zoom": 1.4,
+          "baseScale": 3.5,
+          "scale": 5,
+          "dpr": 1.5,
+          "offsetX": -215,
+          "offsetY": -221,
+          "viewportW": 1100,
+          "viewportH": 742,
+          "canvasW": 1650,
+          "canvasH": 1113
+        },
+        "order": [
+          [
+            "signed-frame",
+            "eat_3"
+          ],
+          [
+            "actor",
+            "npc_rec_b"
+          ]
+        ],
+        "characters": [],
+        "contact": {
+          "phase": "eat",
+          "t": 0.5,
+          "state": "eating",
+          "animation": [
+            "eat",
+            3
+          ],
+          "seat": [
+            230,
+            136
+          ],
+          "character": [
+            230,
+            136
+          ],
+          "chair": "qa-left",
+          "direction": "left"
+        },
+        "holdMs": 220,
+        "sha256": "bd2bb1b8d26ceee1f85a7753f0566f1a634d643c9528df4b6486bfe016c4e1c5"
+      },
+      {
+        "file": "03-dining-motion/left-14.png",
+        "bytes": 18556,
+        "ms": 80,
+        "clip": {
+          "x": 423,
+          "y": 254,
+          "width": 257,
+          "height": 207
+        },
+        "camera": {
+          "zoom": 1.4,
+          "baseScale": 3.5,
+          "scale": 5,
+          "dpr": 1.5,
+          "offsetX": -215,
+          "offsetY": -221,
+          "viewportW": 1100,
+          "viewportH": 742,
+          "canvasW": 1650,
+          "canvasH": 1113
+        },
+        "order": [
+          [
+            "signed-frame",
+            "eat_4"
+          ],
+          [
+            "actor",
+            "npc_rec_b"
+          ]
+        ],
+        "characters": [],
+        "contact": {
+          "phase": "eat",
+          "t": 0.6666666666666666,
+          "state": "eating",
+          "animation": [
+            "eat",
+            4
+          ],
+          "seat": [
+            230,
+            136
+          ],
+          "character": [
+            230,
+            136
+          ],
+          "chair": "qa-left",
+          "direction": "left"
+        },
+        "holdMs": 200,
+        "sha256": "e517b1f21065cbf0cb2a03863cae56259d2ed90aacc0ff1b36b1e532d86e7d4f"
+      },
+      {
+        "file": "03-dining-motion/left-15.png",
+        "bytes": 18531,
+        "ms": 105,
+        "clip": {
+          "x": 423,
+          "y": 254,
+          "width": 257,
+          "height": 207
+        },
+        "camera": {
+          "zoom": 1.4,
+          "baseScale": 3.5,
+          "scale": 5,
+          "dpr": 1.5,
+          "offsetX": -215,
+          "offsetY": -221,
+          "viewportW": 1100,
+          "viewportH": 742,
+          "canvasW": 1650,
+          "canvasH": 1113
+        },
+        "order": [
+          [
+            "signed-frame",
+            "eat_5"
+          ],
+          [
+            "actor",
+            "npc_rec_b"
+          ]
+        ],
+        "characters": [],
+        "contact": {
+          "phase": "eat",
+          "t": 0.8333333333333334,
+          "state": "eating",
+          "animation": [
+            "eat",
+            5
+          ],
+          "seat": [
+            230,
+            136
+          ],
+          "character": [
+            230,
+            136
+          ],
+          "chair": "qa-left",
+          "direction": "left"
+        },
+        "holdMs": 260,
+        "sha256": "189aba5ead7843a0eb7af257dacb57fd6159cf426fab878e53f034c56d678c7b"
+      },
+      {
+        "file": "03-dining-motion/left-16.png",
+        "bytes": 18487,
+        "ms": 126,
+        "clip": {
+          "x": 423,
+          "y": 254,
+          "width": 257,
+          "height": 207
+        },
+        "camera": {
+          "zoom": 1.4,
+          "baseScale": 3.5,
+          "scale": 5,
+          "dpr": 1.5,
+          "offsetX": -215,
+          "offsetY": -221,
+          "viewportW": 1100,
+          "viewportH": 742,
+          "canvasW": 1650,
+          "canvasH": 1113
+        },
+        "order": [
+          [
+            "signed-frame",
+            "seated_0"
+          ],
+          [
+            "actor",
+            "npc_rec_b"
+          ]
+        ],
+        "characters": [],
+        "contact": {
+          "phase": "end",
+          "t": 0,
+          "state": "sitting",
+          "animation": [
+            "seated",
+            0
+          ],
+          "seat": [
+            230,
+            136
+          ],
+          "character": [
+            230,
+            136
+          ],
+          "chair": "qa-left",
+          "direction": "left"
+        },
+        "holdMs": 570,
+        "sha256": "686639ef4d27faf3e4060efcf4768a3dc5566f33133b950aa33f56559e59b10c"
+      },
+      {
+        "file": "03-dining-motion/left-17.png",
+        "bytes": 18478,
+        "ms": 122,
+        "clip": {
+          "x": 423,
+          "y": 254,
+          "width": 257,
+          "height": 207
+        },
+        "camera": {
+          "zoom": 1.4,
+          "baseScale": 3.5,
+          "scale": 5,
+          "dpr": 1.5,
+          "offsetX": -215,
+          "offsetY": -221,
+          "viewportW": 1100,
+          "viewportH": 742,
+          "canvasW": 1650,
+          "canvasH": 1113
+        },
+        "order": [
+          [
+            "signed-frame",
+            "stand_0"
+          ],
+          [
+            "actor",
+            "npc_rec_b"
+          ]
+        ],
+        "characters": [],
+        "contact": {
+          "phase": "stand",
+          "t": 0,
+          "state": "idle",
+          "animation": [
+            "stand",
+            0
+          ],
+          "seat": [
+            230,
+            136
+          ],
+          "character": [
+            230,
+            136
+          ],
+          "chair": "qa-left",
+          "direction": "left"
+        },
+        "holdMs": 150,
+        "sha256": "16916c74b68d8a209e309498571656fb020fb20fdf51067c61f3c063dfd5eda3"
+      },
+      {
+        "file": "03-dining-motion/left-18.png",
+        "bytes": 18523,
+        "ms": 114,
+        "clip": {
+          "x": 423,
+          "y": 254,
+          "width": 257,
+          "height": 207
+        },
+        "camera": {
+          "zoom": 1.4,
+          "baseScale": 3.5,
+          "scale": 5,
+          "dpr": 1.5,
+          "offsetX": -215,
+          "offsetY": -221,
+          "viewportW": 1100,
+          "viewportH": 742,
+          "canvasW": 1650,
+          "canvasH": 1113
+        },
+        "order": [
+          [
+            "signed-frame",
+            "stand_1"
+          ],
+          [
+            "actor",
+            "npc_rec_b"
+          ]
+        ],
+        "characters": [],
+        "contact": {
+          "phase": "stand",
+          "t": 0.16666666666666666,
+          "state": "idle",
+          "animation": [
+            "stand",
+            1
+          ],
+          "seat": [
+            230,
+            136
+          ],
+          "character": [
+            230,
+            136
+          ],
+          "chair": "qa-left",
+          "direction": "left"
+        },
+        "holdMs": 190,
+        "sha256": "a3ab1ce26a90676c73a64bf3d950b9ccf87a4f868350becb91e60ffdc2310ddf"
+      },
+      {
+        "file": "03-dining-motion/left-19.png",
+        "bytes": 18725,
+        "ms": 199,
+        "clip": {
+          "x": 423,
+          "y": 254,
+          "width": 257,
+          "height": 207
+        },
+        "camera": {
+          "zoom": 1.4,
+          "baseScale": 3.5,
+          "scale": 5,
+          "dpr": 1.5,
+          "offsetX": -215,
+          "offsetY": -221,
+          "viewportW": 1100,
+          "viewportH": 742,
+          "canvasW": 1650,
+          "canvasH": 1113
+        },
+        "order": [
+          [
+            "signed-frame",
+            "stand_2"
+          ],
+          [
+            "actor",
+            "npc_rec_b"
+          ]
+        ],
+        "characters": [],
+        "contact": {
+          "phase": "stand",
+          "t": 0.3333333333333333,
+          "state": "idle",
+          "animation": [
+            "stand",
+            2
+          ],
+          "seat": [
+            230,
+            136
+          ],
+          "character": [
+            230,
+            136
+          ],
+          "chair": "qa-left",
+          "direction": "left"
+        },
+        "holdMs": 160,
+        "sha256": "f8cf436b19526aa44a67c660eb69993257f06887fe64f419c2fc169027b62100"
+      },
+      {
+        "file": "03-dining-motion/left-20.png",
+        "bytes": 18636,
+        "ms": 106,
+        "clip": {
+          "x": 423,
+          "y": 254,
+          "width": 257,
+          "height": 207
+        },
+        "camera": {
+          "zoom": 1.4,
+          "baseScale": 3.5,
+          "scale": 5,
+          "dpr": 1.5,
+          "offsetX": -215,
+          "offsetY": -221,
+          "viewportW": 1100,
+          "viewportH": 742,
+          "canvasW": 1650,
+          "canvasH": 1113
+        },
+        "order": [
+          [
+            "signed-frame",
+            "stand_3"
+          ],
+          [
+            "actor",
+            "npc_rec_b"
+          ]
+        ],
+        "characters": [],
+        "contact": {
+          "phase": "stand",
+          "t": 0.5,
+          "state": "idle",
+          "animation": [
+            "stand",
+            3
+          ],
+          "seat": [
+            230,
+            136
+          ],
+          "character": [
+            230,
+            136
+          ],
+          "chair": "qa-left",
+          "direction": "left"
+        },
+        "holdMs": 260,
+        "sha256": "f2a86e93e24a68e97f333e20e9028f488bd099b76194239bc68d8656ffab5621"
+      },
+      {
+        "file": "03-dining-motion/left-21.png",
+        "bytes": 19311,
+        "ms": 121,
+        "clip": {
+          "x": 423,
+          "y": 254,
+          "width": 257,
+          "height": 207
+        },
+        "camera": {
+          "zoom": 1.4,
+          "baseScale": 3.5,
+          "scale": 5,
+          "dpr": 1.5,
+          "offsetX": -215,
+          "offsetY": -221,
+          "viewportW": 1100,
+          "viewportH": 742,
+          "canvasW": 1650,
+          "canvasH": 1113
+        },
+        "order": [
+          [
+            "signed-frame",
+            "walk-right_0"
+          ],
+          [
+            "actor",
+            "npc_rec_b"
+          ]
+        ],
+        "characters": [],
+        "contact": {
+          "phase": "leave",
+          "t": 0,
+          "state": "moving",
+          "animation": [
+            "walk-right",
+            0
+          ],
+          "seat": [
+            230,
+            136
+          ],
+          "character": [
+            230,
+            136
+          ],
+          "chair": "qa-left",
+          "direction": "right"
+        },
+        "holdMs": 106,
+        "sha256": "34ccbeaee5af4f933277c236307fd22cc259588d73ff5ec57a8a9af589dcec7d"
+      },
+      {
+        "file": "03-dining-motion/left-22.png",
+        "bytes": 19051,
+        "ms": 90,
+        "clip": {
+          "x": 423,
+          "y": 254,
+          "width": 257,
+          "height": 207
+        },
+        "camera": {
+          "zoom": 1.4,
+          "baseScale": 3.5,
+          "scale": 5,
+          "dpr": 1.5,
+          "offsetX": -215,
+          "offsetY": -221,
+          "viewportW": 1100,
+          "viewportH": 742,
+          "canvasW": 1650,
+          "canvasH": 1113
+        },
+        "order": [
+          [
+            "signed-frame",
+            "walk-right_1"
+          ],
+          [
+            "actor",
+            "npc_rec_b"
+          ]
+        ],
+        "characters": [],
+        "contact": {
+          "phase": "leave",
+          "t": 0.2,
+          "state": "moving",
+          "animation": [
+            "walk-right",
+            1
+          ],
+          "seat": [
+            230,
+            136
+          ],
+          "character": [
+            233.2,
+            136
+          ],
+          "chair": "qa-left",
+          "direction": "right"
+        },
+        "holdMs": 106,
+        "sha256": "401ed89ac22609968db44b650af231d0d78082c9c698837d61f2ad8fcbdb2e90"
+      },
+      {
+        "file": "03-dining-motion/left-23.png",
+        "bytes": 19524,
+        "ms": 129,
+        "clip": {
+          "x": 423,
+          "y": 254,
+          "width": 257,
+          "height": 207
+        },
+        "camera": {
+          "zoom": 1.4,
+          "baseScale": 3.5,
+          "scale": 5,
+          "dpr": 1.5,
+          "offsetX": -215,
+          "offsetY": -221,
+          "viewportW": 1100,
+          "viewportH": 742,
+          "canvasW": 1650,
+          "canvasH": 1113
+        },
+        "order": [
+          [
+            "signed-frame",
+            "walk-right_2"
+          ],
+          [
+            "actor",
+            "npc_rec_b"
+          ]
+        ],
+        "characters": [],
+        "contact": {
+          "phase": "leave",
+          "t": 0.4,
+          "state": "moving",
+          "animation": [
+            "walk-right",
+            2
+          ],
+          "seat": [
+            230,
+            136
+          ],
+          "character": [
+            236.4,
+            136
+          ],
+          "chair": "qa-left",
+          "direction": "right"
+        },
+        "holdMs": 106,
+        "sha256": "02ab059767dd3c794cff9ed3a021ca3e811beee1c0322111529edc2d71cbcdf9"
+      },
+      {
+        "file": "03-dining-motion/left-24.png",
+        "bytes": 19823,
+        "ms": 113,
+        "clip": {
+          "x": 423,
+          "y": 254,
+          "width": 257,
+          "height": 207
+        },
+        "camera": {
+          "zoom": 1.4,
+          "baseScale": 3.5,
+          "scale": 5,
+          "dpr": 1.5,
+          "offsetX": -215,
+          "offsetY": -221,
+          "viewportW": 1100,
+          "viewportH": 742,
+          "canvasW": 1650,
+          "canvasH": 1113
+        },
+        "order": [
+          [
+            "signed-frame",
+            "walk-right_3"
+          ],
+          [
+            "actor",
+            "npc_rec_b"
+          ]
+        ],
+        "characters": [],
+        "contact": {
+          "phase": "leave",
+          "t": 0.6,
+          "state": "moving",
+          "animation": [
+            "walk-right",
+            3
+          ],
+          "seat": [
+            230,
+            136
+          ],
+          "character": [
+            239.6,
+            136
+          ],
+          "chair": "qa-left",
+          "direction": "right"
+        },
+        "holdMs": 106,
+        "sha256": "a53a0a7b86d2fe130069a712112c2dac3f20f699c1ed12c55673defb55151acc"
+      },
+      {
+        "file": "03-dining-motion/left-25.png",
+        "bytes": 19672,
+        "ms": 104,
+        "clip": {
+          "x": 423,
+          "y": 254,
+          "width": 257,
+          "height": 207
+        },
+        "camera": {
+          "zoom": 1.4,
+          "baseScale": 3.5,
+          "scale": 5,
+          "dpr": 1.5,
+          "offsetX": -215,
+          "offsetY": -221,
+          "viewportW": 1100,
+          "viewportH": 742,
+          "canvasW": 1650,
+          "canvasH": 1113
+        },
+        "order": [
+          [
+            "signed-frame",
+            "walk-right_4"
+          ],
+          [
+            "actor",
+            "npc_rec_b"
+          ]
+        ],
+        "characters": [],
+        "contact": {
+          "phase": "leave",
+          "t": 0.8,
+          "state": "moving",
+          "animation": [
+            "walk-right",
+            4
+          ],
+          "seat": [
+            230,
+            136
+          ],
+          "character": [
+            242.8,
+            136
+          ],
+          "chair": "qa-left",
+          "direction": "right"
+        },
+        "holdMs": 106,
+        "sha256": "6e4ef3ecabbaf25a45443b4ceabf3de51e920ee39e98d2813cad6195732a6d82"
+      },
+      {
+        "file": "03-dining-motion/left-26.png",
+        "bytes": 18989,
+        "ms": 111,
+        "clip": {
+          "x": 423,
+          "y": 254,
+          "width": 257,
+          "height": 207
+        },
+        "camera": {
+          "zoom": 1.4,
+          "baseScale": 3.5,
+          "scale": 5,
+          "dpr": 1.5,
+          "offsetX": -215,
+          "offsetY": -221,
+          "viewportW": 1100,
+          "viewportH": 742,
+          "canvasW": 1650,
+          "canvasH": 1113
+        },
+        "order": [
+          [
+            "signed-frame",
+            "walk-right_5"
+          ],
+          [
+            "actor",
+            "npc_rec_b"
+          ]
+        ],
+        "characters": [],
+        "contact": {
+          "phase": "leave",
+          "t": 1,
+          "state": "moving",
+          "animation": [
+            "walk-right",
+            5
+          ],
+          "seat": [
+            230,
+            136
+          ],
+          "character": [
+            246,
+            136
+          ],
+          "chair": "qa-left",
+          "direction": "right"
+        },
+        "holdMs": 106,
+        "sha256": "f114814e04779ba6ff38b5dfaf47d1faca6ebc9b4e664c811c3aeb69eb4099f1"
+      },
+      {
+        "file": "03-dining-motion/right-00.png",
+        "bytes": 19372,
+        "ms": 112,
+        "clip": {
+          "x": 423,
+          "y": 254,
+          "width": 257,
+          "height": 207
+        },
+        "camera": {
+          "zoom": 1.4,
+          "baseScale": 3.5,
+          "scale": 5,
+          "dpr": 1.5,
+          "offsetX": -215,
+          "offsetY": -221,
+          "viewportW": 1100,
+          "viewportH": 742,
+          "canvasW": 1650,
+          "canvasH": 1113
+        },
+        "order": [
+          [
+            "signed-frame",
+            "walk-right_0"
+          ],
+          [
+            "actor",
+            "npc_rec_b"
+          ]
+        ],
+        "characters": [],
+        "contact": {
+          "phase": "approach",
+          "t": 0,
+          "state": "moving",
+          "animation": [
+            "walk-right",
+            0
+          ],
+          "seat": [
+            186,
+            136
+          ],
+          "character": [
+            170,
+            136
+          ],
+          "chair": "qa-right",
+          "direction": "right"
+        },
+        "holdMs": 106,
+        "sha256": "a6a788549e178b661f1aa4a9a8347e21ab4c0cbd970ffe7eb876529b792dc9b3"
+      },
+      {
+        "file": "03-dining-motion/right-01.png",
+        "bytes": 20366,
+        "ms": 95,
+        "clip": {
+          "x": 423,
+          "y": 254,
+          "width": 257,
+          "height": 207
+        },
+        "camera": {
+          "zoom": 1.4,
+          "baseScale": 3.5,
+          "scale": 5,
+          "dpr": 1.5,
+          "offsetX": -215,
+          "offsetY": -221,
+          "viewportW": 1100,
+          "viewportH": 742,
+          "canvasW": 1650,
+          "canvasH": 1113
+        },
+        "order": [
+          [
+            "signed-frame",
+            "walk-right_1"
+          ],
+          [
+            "actor",
+            "npc_rec_b"
+          ]
+        ],
+        "characters": [],
+        "contact": {
+          "phase": "approach",
+          "t": 0.2,
+          "state": "moving",
+          "animation": [
+            "walk-right",
+            1
+          ],
+          "seat": [
+            186,
+            136
+          ],
+          "character": [
+            173.2,
+            136
+          ],
+          "chair": "qa-right",
+          "direction": "right"
+        },
+        "holdMs": 106,
+        "sha256": "8b0127cf7fe04e12a2773d22c5ca1eb45a75d329946ffc75c21169d72a22b96f"
+      },
+      {
+        "file": "03-dining-motion/right-02.png",
+        "bytes": 20445,
+        "ms": 115,
+        "clip": {
+          "x": 423,
+          "y": 254,
+          "width": 257,
+          "height": 207
+        },
+        "camera": {
+          "zoom": 1.4,
+          "baseScale": 3.5,
+          "scale": 5,
+          "dpr": 1.5,
+          "offsetX": -215,
+          "offsetY": -221,
+          "viewportW": 1100,
+          "viewportH": 742,
+          "canvasW": 1650,
+          "canvasH": 1113
+        },
+        "order": [
+          [
+            "signed-frame",
+            "walk-right_2"
+          ],
+          [
+            "actor",
+            "npc_rec_b"
+          ]
+        ],
+        "characters": [],
+        "contact": {
+          "phase": "approach",
+          "t": 0.4,
+          "state": "moving",
+          "animation": [
+            "walk-right",
+            2
+          ],
+          "seat": [
+            186,
+            136
+          ],
+          "character": [
+            176.4,
+            136
+          ],
+          "chair": "qa-right",
+          "direction": "right"
+        },
+        "holdMs": 106,
+        "sha256": "f480e8673389251e4b3fa13781e7a6d88edc9e5b367db854b7d52d46f45cd77f"
+      },
+      {
+        "file": "03-dining-motion/right-03.png",
+        "bytes": 20182,
+        "ms": 74,
+        "clip": {
+          "x": 423,
+          "y": 254,
+          "width": 257,
+          "height": 207
+        },
+        "camera": {
+          "zoom": 1.4,
+          "baseScale": 3.5,
+          "scale": 5,
+          "dpr": 1.5,
+          "offsetX": -215,
+          "offsetY": -221,
+          "viewportW": 1100,
+          "viewportH": 742,
+          "canvasW": 1650,
+          "canvasH": 1113
+        },
+        "order": [
+          [
+            "signed-frame",
+            "walk-right_3"
+          ],
+          [
+            "actor",
+            "npc_rec_b"
+          ]
+        ],
+        "characters": [],
+        "contact": {
+          "phase": "approach",
+          "t": 0.6,
+          "state": "moving",
+          "animation": [
+            "walk-right",
+            3
+          ],
+          "seat": [
+            186,
+            136
+          ],
+          "character": [
+            179.6,
+            136
+          ],
+          "chair": "qa-right",
+          "direction": "right"
+        },
+        "holdMs": 106,
+        "sha256": "90b8e7d13bcbe0334c0c8284f554576ae7be7584e1d7fd142033fc98243532fa"
+      },
+      {
+        "file": "03-dining-motion/right-04.png",
+        "bytes": 19883,
+        "ms": 176,
+        "clip": {
+          "x": 423,
+          "y": 254,
+          "width": 257,
+          "height": 207
+        },
+        "camera": {
+          "zoom": 1.4,
+          "baseScale": 3.5,
+          "scale": 5,
+          "dpr": 1.5,
+          "offsetX": -215,
+          "offsetY": -221,
+          "viewportW": 1100,
+          "viewportH": 742,
+          "canvasW": 1650,
+          "canvasH": 1113
+        },
+        "order": [
+          [
+            "signed-frame",
+            "walk-right_4"
+          ],
+          [
+            "actor",
+            "npc_rec_b"
+          ]
+        ],
+        "characters": [],
+        "contact": {
+          "phase": "approach",
+          "t": 0.8,
+          "state": "moving",
+          "animation": [
+            "walk-right",
+            4
+          ],
+          "seat": [
+            186,
+            136
+          ],
+          "character": [
+            182.8,
+            136
+          ],
+          "chair": "qa-right",
+          "direction": "right"
+        },
+        "holdMs": 106,
+        "sha256": "dc9015cc96e5f17c5c3f183ef37b3d0ccb669c1b8b52e093ffd73c1f328fd9d3"
+      },
+      {
+        "file": "03-dining-motion/right-05.png",
+        "bytes": 20024,
+        "ms": 128,
+        "clip": {
+          "x": 423,
+          "y": 254,
+          "width": 257,
+          "height": 207
+        },
+        "camera": {
+          "zoom": 1.4,
+          "baseScale": 3.5,
+          "scale": 5,
+          "dpr": 1.5,
+          "offsetX": -215,
+          "offsetY": -221,
+          "viewportW": 1100,
+          "viewportH": 742,
+          "canvasW": 1650,
+          "canvasH": 1113
+        },
+        "order": [
+          [
+            "signed-frame",
+            "walk-right_5"
+          ],
+          [
+            "actor",
+            "npc_rec_b"
+          ]
+        ],
+        "characters": [],
+        "contact": {
+          "phase": "approach",
+          "t": 1,
+          "state": "moving",
+          "animation": [
+            "walk-right",
+            5
+          ],
+          "seat": [
+            186,
+            136
+          ],
+          "character": [
+            186,
+            136
+          ],
+          "chair": "qa-right",
+          "direction": "right"
+        },
+        "holdMs": 106,
+        "sha256": "cddd3e263bdd65a8f657d07dd55bcdea896725be53205e62b77d1f041a886935"
+      },
+      {
+        "file": "03-dining-motion/right-06.png",
+        "bytes": 20503,
+        "ms": 138,
+        "clip": {
+          "x": 423,
+          "y": 254,
+          "width": 257,
+          "height": 207
+        },
+        "camera": {
+          "zoom": 1.4,
+          "baseScale": 3.5,
+          "scale": 5,
+          "dpr": 1.5,
+          "offsetX": -215,
+          "offsetY": -221,
+          "viewportW": 1100,
+          "viewportH": 742,
+          "canvasW": 1650,
+          "canvasH": 1113
+        },
+        "order": [
+          [
+            "actor",
+            "npc_rec_b"
+          ]
+        ],
+        "characters": [
+          {
+            "id": "npc_rec_b",
+            "name": "소피아",
+            "action": "idle",
+            "asset": "local:npc_receptionist_b",
+            "drawSize": 18,
+            "fallback": true,
+            "x": 186,
+            "y": 136
+          }
+        ],
+        "contact": {
+          "phase": "sit",
+          "t": 0,
+          "state": "sitting",
+          "animation": null,
+          "seat": [
+            186,
+            136
+          ],
+          "character": [
+            186,
+            136
+          ],
+          "chair": "qa-right",
+          "direction": "right"
+        },
+        "holdMs": 280,
+        "sha256": "7b5e01fd0ea462eece27ee82671dec1869a0bd6b89cd2ef233d45e916cef20b0"
+      },
+      {
+        "file": "03-dining-motion/right-07.png",
+        "bytes": 19818,
+        "ms": 49,
+        "clip": {
+          "x": 423,
+          "y": 254,
+          "width": 257,
+          "height": 207
+        },
+        "camera": {
+          "zoom": 1.4,
+          "baseScale": 3.5,
+          "scale": 5,
+          "dpr": 1.5,
+          "offsetX": -215,
+          "offsetY": -221,
+          "viewportW": 1100,
+          "viewportH": 742,
+          "canvasW": 1650,
+          "canvasH": 1113
+        },
+        "order": [
+          [
+            "actor",
+            "npc_rec_b"
+          ]
+        ],
+        "characters": [
+          {
+            "id": "npc_rec_b",
+            "name": "소피아",
+            "action": "idle",
+            "asset": "local:npc_receptionist_b",
+            "drawSize": 18,
+            "fallback": true,
+            "x": 186,
+            "y": 136
+          }
+        ],
+        "contact": {
+          "phase": "eat",
+          "t": 0,
+          "state": "eating",
+          "animation": null,
+          "seat": [
+            186,
+            136
+          ],
+          "character": [
+            186,
+            136
+          ],
+          "chair": "qa-right",
+          "direction": "right"
+        },
+        "holdMs": 220,
+        "sha256": "d25335cac0132d703df3e4a78137c57b3e0c2e55ed694019f2acdc7629625f8a"
+      },
+      {
+        "file": "03-dining-motion/right-08.png",
+        "bytes": 19818,
+        "ms": 61,
+        "clip": {
+          "x": 423,
+          "y": 254,
+          "width": 257,
+          "height": 207
+        },
+        "camera": {
+          "zoom": 1.4,
+          "baseScale": 3.5,
+          "scale": 5,
+          "dpr": 1.5,
+          "offsetX": -215,
+          "offsetY": -221,
+          "viewportW": 1100,
+          "viewportH": 742,
+          "canvasW": 1650,
+          "canvasH": 1113
+        },
+        "order": [
+          [
+            "actor",
+            "npc_rec_b"
+          ]
+        ],
+        "characters": [
+          {
+            "id": "npc_rec_b",
+            "name": "소피아",
+            "action": "idle",
+            "asset": "local:npc_receptionist_b",
+            "drawSize": 18,
+            "fallback": true,
+            "x": 186,
+            "y": 136
+          }
+        ],
+        "contact": {
+          "phase": "eat",
+          "t": 0.33,
+          "state": "eating",
+          "animation": null,
+          "seat": [
+            186,
+            136
+          ],
+          "character": [
+            186,
+            136
+          ],
+          "chair": "qa-right",
+          "direction": "right"
+        },
+        "holdMs": 260,
+        "sha256": "783853b89fb578651987bc371809d02ba6665aebfde82bf5ee9f765e5315ca02"
+      },
+      {
+        "file": "03-dining-motion/right-09.png",
+        "bytes": 19818,
+        "ms": 59,
+        "clip": {
+          "x": 423,
+          "y": 254,
+          "width": 257,
+          "height": 207
+        },
+        "camera": {
+          "zoom": 1.4,
+          "baseScale": 3.5,
+          "scale": 5,
+          "dpr": 1.5,
+          "offsetX": -215,
+          "offsetY": -221,
+          "viewportW": 1100,
+          "viewportH": 742,
+          "canvasW": 1650,
+          "canvasH": 1113
+        },
+        "order": [
+          [
+            "actor",
+            "npc_rec_b"
+          ]
+        ],
+        "characters": [
+          {
+            "id": "npc_rec_b",
+            "name": "소피아",
+            "action": "idle",
+            "asset": "local:npc_receptionist_b",
+            "drawSize": 18,
+            "fallback": true,
+            "x": 186,
+            "y": 136
+          }
+        ],
+        "contact": {
+          "phase": "eat",
+          "t": 0.65,
+          "state": "eating",
+          "animation": null,
+          "seat": [
+            186,
+            136
+          ],
+          "character": [
+            186,
+            136
+          ],
+          "chair": "qa-right",
+          "direction": "right"
+        },
+        "holdMs": 260,
+        "sha256": "c817330a2cb7943b142b06852263286d7c7f21c024a50f70d0c5b179a0a6d80b"
+      },
+      {
+        "file": "03-dining-motion/right-10.png",
+        "bytes": 19791,
+        "ms": 139,
+        "clip": {
+          "x": 423,
+          "y": 254,
+          "width": 257,
+          "height": 207
+        },
+        "camera": {
+          "zoom": 1.4,
+          "baseScale": 3.5,
+          "scale": 5,
+          "dpr": 1.5,
+          "offsetX": -215,
+          "offsetY": -221,
+          "viewportW": 1100,
+          "viewportH": 742,
+          "canvasW": 1650,
+          "canvasH": 1113
+        },
+        "order": [
+          [
+            "actor",
+            "npc_rec_b"
+          ]
+        ],
+        "characters": [
+          {
+            "id": "npc_rec_b",
+            "name": "소피아",
+            "action": "idle",
+            "asset": "local:npc_receptionist_b",
+            "drawSize": 18,
+            "fallback": true,
+            "x": 186,
+            "y": 136
+          }
+        ],
+        "contact": {
+          "phase": "eat",
+          "t": 0.9,
+          "state": "eating",
+          "animation": null,
+          "seat": [
+            186,
+            136
+          ],
+          "character": [
+            186,
+            136
+          ],
+          "chair": "qa-right",
+          "direction": "right"
+        },
+        "holdMs": 250,
+        "sha256": "62de1273f4d5870d785d12c63bb997b0c59d88b803adbc63e83c741d0ca61786"
+      },
+      {
+        "file": "03-dining-motion/right-11.png",
+        "bytes": 19775,
+        "ms": 158,
+        "clip": {
+          "x": 423,
+          "y": 254,
+          "width": 257,
+          "height": 207
+        },
+        "camera": {
+          "zoom": 1.4,
+          "baseScale": 3.5,
+          "scale": 5,
+          "dpr": 1.5,
+          "offsetX": -215,
+          "offsetY": -221,
+          "viewportW": 1100,
+          "viewportH": 742,
+          "canvasW": 1650,
+          "canvasH": 1113
+        },
+        "order": [
+          [
+            "actor",
+            "npc_rec_b"
+          ]
+        ],
+        "characters": [
+          {
+            "id": "npc_rec_b",
+            "name": "소피아",
+            "action": "idle",
+            "asset": "local:npc_receptionist_b",
+            "drawSize": 18,
+            "fallback": true,
+            "x": 186,
+            "y": 136
+          }
+        ],
+        "contact": {
+          "phase": "end",
+          "t": 0.1,
+          "state": "sitting",
+          "animation": null,
+          "seat": [
+            186,
+            136
+          ],
+          "character": [
+            186,
+            136
+          ],
+          "chair": "qa-right",
+          "direction": "right"
+        },
+        "holdMs": 320,
+        "sha256": "f01f752eaefa4b93cd0d727fd185be6838f05a5e6233bee42a5a3227d0e199ff"
+      },
+      {
+        "file": "03-dining-motion/right-12.png",
+        "bytes": 20017,
+        "ms": 159,
+        "clip": {
+          "x": 423,
+          "y": 254,
+          "width": 257,
+          "height": 207
+        },
+        "camera": {
+          "zoom": 1.4,
+          "baseScale": 3.5,
+          "scale": 5,
+          "dpr": 1.5,
+          "offsetX": -215,
+          "offsetY": -221,
+          "viewportW": 1100,
+          "viewportH": 742,
+          "canvasW": 1650,
+          "canvasH": 1113
+        },
+        "order": [
+          [
+            "actor",
+            "npc_rec_b"
+          ]
+        ],
+        "characters": [
+          {
+            "id": "npc_rec_b",
+            "name": "소피아",
+            "action": "idle",
+            "asset": "local:npc_receptionist_b",
+            "drawSize": 18,
+            "fallback": true,
+            "x": 186,
+            "y": 136
+          }
+        ],
+        "contact": {
+          "phase": "stand",
+          "t": 0.2,
+          "state": "idle",
+          "animation": null,
+          "seat": [
+            186,
+            136
+          ],
+          "character": [
+            186,
+            136
+          ],
+          "chair": "qa-right",
+          "direction": "right"
+        },
+        "holdMs": 260,
+        "sha256": "cd6c6a2e4e426632f7591506fc3d9e9a0d7cf9f54ce4ec16b52e5364a7f3e486"
+      },
+      {
+        "file": "03-dining-motion/right-13.png",
+        "bytes": 19399,
+        "ms": 127,
+        "clip": {
+          "x": 423,
+          "y": 254,
+          "width": 257,
+          "height": 207
+        },
+        "camera": {
+          "zoom": 1.4,
+          "baseScale": 3.5,
+          "scale": 5,
+          "dpr": 1.5,
+          "offsetX": -215,
+          "offsetY": -221,
+          "viewportW": 1100,
+          "viewportH": 742,
+          "canvasW": 1650,
+          "canvasH": 1113
+        },
+        "order": [
+          [
+            "signed-frame",
+            "walk-left_0"
+          ],
+          [
+            "actor",
+            "npc_rec_b"
+          ]
+        ],
+        "characters": [],
+        "contact": {
+          "phase": "leave",
+          "t": 0,
+          "state": "moving",
+          "animation": [
+            "walk-left",
+            0
+          ],
+          "seat": [
+            186,
+            136
+          ],
+          "character": [
+            186,
+            136
+          ],
+          "chair": "qa-right",
+          "direction": "left"
+        },
+        "holdMs": 106,
+        "sha256": "f979e0762a3b26ebb07c28a8bdbad49ffb5aa937173de5bdccda49d61ebd9cb3"
+      },
+      {
+        "file": "03-dining-motion/right-14.png",
+        "bytes": 19147,
+        "ms": 92,
+        "clip": {
+          "x": 423,
+          "y": 254,
+          "width": 257,
+          "height": 207
+        },
+        "camera": {
+          "zoom": 1.4,
+          "baseScale": 3.5,
+          "scale": 5,
+          "dpr": 1.5,
+          "offsetX": -215,
+          "offsetY": -221,
+          "viewportW": 1100,
+          "viewportH": 742,
+          "canvasW": 1650,
+          "canvasH": 1113
+        },
+        "order": [
+          [
+            "signed-frame",
+            "walk-left_1"
+          ],
+          [
+            "actor",
+            "npc_rec_b"
+          ]
+        ],
+        "characters": [],
+        "contact": {
+          "phase": "leave",
+          "t": 0.2,
+          "state": "moving",
+          "animation": [
+            "walk-left",
+            1
+          ],
+          "seat": [
+            186,
+            136
+          ],
+          "character": [
+            182.8,
+            136
+          ],
+          "chair": "qa-right",
+          "direction": "left"
+        },
+        "holdMs": 106,
+        "sha256": "ae6c4a8468fdc1bb85406238aa347e008ceebc39c26492bf72fe2a0eb5bd8dec"
+      },
+      {
+        "file": "03-dining-motion/right-15.png",
+        "bytes": 19639,
+        "ms": 157,
+        "clip": {
+          "x": 423,
+          "y": 254,
+          "width": 257,
+          "height": 207
+        },
+        "camera": {
+          "zoom": 1.4,
+          "baseScale": 3.5,
+          "scale": 5,
+          "dpr": 1.5,
+          "offsetX": -215,
+          "offsetY": -221,
+          "viewportW": 1100,
+          "viewportH": 742,
+          "canvasW": 1650,
+          "canvasH": 1113
+        },
+        "order": [
+          [
+            "signed-frame",
+            "walk-left_2"
+          ],
+          [
+            "actor",
+            "npc_rec_b"
+          ]
+        ],
+        "characters": [],
+        "contact": {
+          "phase": "leave",
+          "t": 0.4,
+          "state": "moving",
+          "animation": [
+            "walk-left",
+            2
+          ],
+          "seat": [
+            186,
+            136
+          ],
+          "character": [
+            179.6,
+            136
+          ],
+          "chair": "qa-right",
+          "direction": "left"
+        },
+        "holdMs": 106,
+        "sha256": "fdf18db5158b8f70783482771578977331f6790508f084e4140d62cf5ceb92ab"
+      },
+      {
+        "file": "03-dining-motion/right-16.png",
+        "bytes": 19875,
+        "ms": 100,
+        "clip": {
+          "x": 423,
+          "y": 254,
+          "width": 257,
+          "height": 207
+        },
+        "camera": {
+          "zoom": 1.4,
+          "baseScale": 3.5,
+          "scale": 5,
+          "dpr": 1.5,
+          "offsetX": -215,
+          "offsetY": -221,
+          "viewportW": 1100,
+          "viewportH": 742,
+          "canvasW": 1650,
+          "canvasH": 1113
+        },
+        "order": [
+          [
+            "signed-frame",
+            "walk-left_3"
+          ],
+          [
+            "actor",
+            "npc_rec_b"
+          ]
+        ],
+        "characters": [],
+        "contact": {
+          "phase": "leave",
+          "t": 0.6,
+          "state": "moving",
+          "animation": [
+            "walk-left",
+            3
+          ],
+          "seat": [
+            186,
+            136
+          ],
+          "character": [
+            176.4,
+            136
+          ],
+          "chair": "qa-right",
+          "direction": "left"
+        },
+        "holdMs": 106,
+        "sha256": "253f99f9a0fbeb1e6c1a04767165d2499ed0fe91a3f51d11f890ff8f37aae27c"
+      },
+      {
+        "file": "03-dining-motion/right-17.png",
+        "bytes": 19696,
+        "ms": 115,
+        "clip": {
+          "x": 423,
+          "y": 254,
+          "width": 257,
+          "height": 207
+        },
+        "camera": {
+          "zoom": 1.4,
+          "baseScale": 3.5,
+          "scale": 5,
+          "dpr": 1.5,
+          "offsetX": -215,
+          "offsetY": -221,
+          "viewportW": 1100,
+          "viewportH": 742,
+          "canvasW": 1650,
+          "canvasH": 1113
+        },
+        "order": [
+          [
+            "signed-frame",
+            "walk-left_4"
+          ],
+          [
+            "actor",
+            "npc_rec_b"
+          ]
+        ],
+        "characters": [],
+        "contact": {
+          "phase": "leave",
+          "t": 0.8,
+          "state": "moving",
+          "animation": [
+            "walk-left",
+            4
+          ],
+          "seat": [
+            186,
+            136
+          ],
+          "character": [
+            173.2,
+            136
+          ],
+          "chair": "qa-right",
+          "direction": "left"
+        },
+        "holdMs": 106,
+        "sha256": "592abcc313c16476c4a25c8f52a67e441ae813d495d19047bab7218246d8fa53"
+      },
+      {
+        "file": "03-dining-motion/right-18.png",
+        "bytes": 18597,
+        "ms": 133,
+        "clip": {
+          "x": 423,
+          "y": 254,
+          "width": 257,
+          "height": 207
+        },
+        "camera": {
+          "zoom": 1.4,
+          "baseScale": 3.5,
+          "scale": 5,
+          "dpr": 1.5,
+          "offsetX": -215,
+          "offsetY": -221,
+          "viewportW": 1100,
+          "viewportH": 742,
+          "canvasW": 1650,
+          "canvasH": 1113
+        },
+        "order": [
+          [
+            "signed-frame",
+            "walk-left_5"
+          ],
+          [
+            "actor",
+            "npc_rec_b"
+          ]
+        ],
+        "characters": [],
+        "contact": {
+          "phase": "leave",
+          "t": 1,
+          "state": "moving",
+          "animation": [
+            "walk-left",
+            5
+          ],
+          "seat": [
+            186,
+            136
+          ],
+          "character": [
+            170,
+            136
+          ],
+          "chair": "qa-right",
+          "direction": "left"
+        },
+        "holdMs": 106,
+        "sha256": "57522e549c84ef26bf320bfc46035e243882f327c9ae3d1b22524aa8390d72d2"
+      },
+      {
+        "file": "03-dining-motion/up-00.png",
+        "bytes": 19729,
+        "ms": 162,
+        "clip": {
+          "x": 423,
+          "y": 254,
+          "width": 257,
+          "height": 207
+        },
+        "camera": {
+          "zoom": 1.4,
+          "baseScale": 3.5,
+          "scale": 5,
+          "dpr": 1.5,
+          "offsetX": -215,
+          "offsetY": -221,
+          "viewportW": 1100,
+          "viewportH": 742,
+          "canvasW": 1650,
+          "canvasH": 1113
+        },
+        "order": [
+          [
+            "signed-frame",
+            "walk-up_0"
+          ],
+          [
+            "actor",
+            "npc_rec_b"
+          ]
+        ],
+        "characters": [],
+        "contact": {
+          "phase": "approach",
+          "t": 0,
+          "state": "moving",
+          "animation": [
+            "walk-up",
+            0
+          ],
+          "seat": [
+            216,
+            150
+          ],
+          "character": [
+            216,
+            166
+          ],
+          "chair": "qa-up",
+          "direction": "up"
+        },
+        "holdMs": 106,
+        "sha256": "d2ff00a403b13d43f8898c537e438ba531acbc7cf01b02c7706dbf09a63c6b44"
+      },
+      {
+        "file": "03-dining-motion/up-01.png",
+        "bytes": 19244,
+        "ms": 184,
+        "clip": {
+          "x": 423,
+          "y": 254,
+          "width": 257,
+          "height": 207
+        },
+        "camera": {
+          "zoom": 1.4,
+          "baseScale": 3.5,
+          "scale": 5,
+          "dpr": 1.5,
+          "offsetX": -215,
+          "offsetY": -221,
+          "viewportW": 1100,
+          "viewportH": 742,
+          "canvasW": 1650,
+          "canvasH": 1113
+        },
+        "order": [
+          [
+            "signed-frame",
+            "walk-up_1"
+          ],
+          [
+            "actor",
+            "npc_rec_b"
+          ]
+        ],
+        "characters": [],
+        "contact": {
+          "phase": "approach",
+          "t": 0.2,
+          "state": "moving",
+          "animation": [
+            "walk-up",
+            1
+          ],
+          "seat": [
+            216,
+            150
+          ],
+          "character": [
+            216,
+            162.8
+          ],
+          "chair": "qa-up",
+          "direction": "up"
+        },
+        "holdMs": 106,
+        "sha256": "c6274a8d43e410bfdd65dd6b8bef9fa75af3f9348c870fee5ee2fb6dde781333"
+      },
+      {
+        "file": "03-dining-motion/up-02.png",
+        "bytes": 19093,
+        "ms": 94,
+        "clip": {
+          "x": 423,
+          "y": 254,
+          "width": 257,
+          "height": 207
+        },
+        "camera": {
+          "zoom": 1.4,
+          "baseScale": 3.5,
+          "scale": 5,
+          "dpr": 1.5,
+          "offsetX": -215,
+          "offsetY": -221,
+          "viewportW": 1100,
+          "viewportH": 742,
+          "canvasW": 1650,
+          "canvasH": 1113
+        },
+        "order": [
+          [
+            "signed-frame",
+            "walk-up_2"
+          ],
+          [
+            "actor",
+            "npc_rec_b"
+          ]
+        ],
+        "characters": [],
+        "contact": {
+          "phase": "approach",
+          "t": 0.4,
+          "state": "moving",
+          "animation": [
+            "walk-up",
+            2
+          ],
+          "seat": [
+            216,
+            150
+          ],
+          "character": [
+            216,
+            159.6
+          ],
+          "chair": "qa-up",
+          "direction": "up"
+        },
+        "holdMs": 106,
+        "sha256": "d4cef1dba02a15322f508f9b46f27f39cc29025a8bf4011449b34f3e88b9e5fa"
+      },
+      {
+        "file": "03-dining-motion/up-03.png",
+        "bytes": 18897,
+        "ms": 147,
+        "clip": {
+          "x": 423,
+          "y": 254,
+          "width": 257,
+          "height": 207
+        },
+        "camera": {
+          "zoom": 1.4,
+          "baseScale": 3.5,
+          "scale": 5,
+          "dpr": 1.5,
+          "offsetX": -215,
+          "offsetY": -221,
+          "viewportW": 1100,
+          "viewportH": 742,
+          "canvasW": 1650,
+          "canvasH": 1113
+        },
+        "order": [
+          [
+            "signed-frame",
+            "walk-up_3"
+          ],
+          [
+            "actor",
+            "npc_rec_b"
+          ]
+        ],
+        "characters": [],
+        "contact": {
+          "phase": "approach",
+          "t": 0.6,
+          "state": "moving",
+          "animation": [
+            "walk-up",
+            3
+          ],
+          "seat": [
+            216,
+            150
+          ],
+          "character": [
+            216,
+            156.4
+          ],
+          "chair": "qa-up",
+          "direction": "up"
+        },
+        "holdMs": 106,
+        "sha256": "f8eff06d04378811d8a4e71b59ad9ac375258cdcd3d5711a235753fde68d278e"
+      },
+      {
+        "file": "03-dining-motion/up-04.png",
+        "bytes": 19022,
+        "ms": 64,
+        "clip": {
+          "x": 423,
+          "y": 254,
+          "width": 257,
+          "height": 207
+        },
+        "camera": {
+          "zoom": 1.4,
+          "baseScale": 3.5,
+          "scale": 5,
+          "dpr": 1.5,
+          "offsetX": -215,
+          "offsetY": -221,
+          "viewportW": 1100,
+          "viewportH": 742,
+          "canvasW": 1650,
+          "canvasH": 1113
+        },
+        "order": [
+          [
+            "signed-frame",
+            "walk-up_4"
+          ],
+          [
+            "actor",
+            "npc_rec_b"
+          ]
+        ],
+        "characters": [],
+        "contact": {
+          "phase": "approach",
+          "t": 0.8,
+          "state": "moving",
+          "animation": [
+            "walk-up",
+            4
+          ],
+          "seat": [
+            216,
+            150
+          ],
+          "character": [
+            216,
+            153.2
+          ],
+          "chair": "qa-up",
+          "direction": "up"
+        },
+        "holdMs": 106,
+        "sha256": "574a0420e759c86604cb970bda176d3cff15d9123ad6f3f22f375e3ab21c21d3"
+      },
+      {
+        "file": "03-dining-motion/up-05.png",
+        "bytes": 19231,
+        "ms": 108,
+        "clip": {
+          "x": 423,
+          "y": 254,
+          "width": 257,
+          "height": 207
+        },
+        "camera": {
+          "zoom": 1.4,
+          "baseScale": 3.5,
+          "scale": 5,
+          "dpr": 1.5,
+          "offsetX": -215,
+          "offsetY": -221,
+          "viewportW": 1100,
+          "viewportH": 742,
+          "canvasW": 1650,
+          "canvasH": 1113
+        },
+        "order": [
+          [
+            "signed-frame",
+            "walk-up_5"
+          ],
+          [
+            "actor",
+            "npc_rec_b"
+          ]
+        ],
+        "characters": [],
+        "contact": {
+          "phase": "approach",
+          "t": 1,
+          "state": "moving",
+          "animation": [
+            "walk-up",
+            5
+          ],
+          "seat": [
+            216,
+            150
+          ],
+          "character": [
+            216,
+            150
+          ],
+          "chair": "qa-up",
+          "direction": "up"
+        },
+        "holdMs": 106,
+        "sha256": "56483dc5e39fb64a0f6f6cfeb0aa245cdd90818144111be02cd8ce363392a685"
+      },
+      {
+        "file": "03-dining-motion/up-06.png",
+        "bytes": 19416,
+        "ms": 90,
+        "clip": {
+          "x": 423,
+          "y": 254,
+          "width": 257,
+          "height": 207
+        },
+        "camera": {
+          "zoom": 1.4,
+          "baseScale": 3.5,
+          "scale": 5,
+          "dpr": 1.5,
+          "offsetX": -215,
+          "offsetY": -221,
+          "viewportW": 1100,
+          "viewportH": 742,
+          "canvasW": 1650,
+          "canvasH": 1113
+        },
+        "order": [
+          [
+            "actor",
+            "npc_rec_b"
+          ]
+        ],
+        "characters": [
+          {
+            "id": "npc_rec_b",
+            "name": "소피아",
+            "action": "idle",
+            "asset": "local:npc_receptionist_b",
+            "drawSize": 18,
+            "fallback": true,
+            "x": 216,
+            "y": 150
+          }
+        ],
+        "contact": {
+          "phase": "sit",
+          "t": 0,
+          "state": "sitting",
+          "animation": null,
+          "seat": [
+            216,
+            150
+          ],
+          "character": [
+            216,
+            150
+          ],
+          "chair": "qa-up",
+          "direction": "up"
+        },
+        "holdMs": 280,
+        "sha256": "71faf07dc55e1a372d868b3832ea41305d684bb5e0067135783ef68fae938dd9"
+      },
+      {
+        "file": "03-dining-motion/up-07.png",
+        "bytes": 19045,
+        "ms": 56,
+        "clip": {
+          "x": 423,
+          "y": 254,
+          "width": 257,
+          "height": 207
+        },
+        "camera": {
+          "zoom": 1.4,
+          "baseScale": 3.5,
+          "scale": 5,
+          "dpr": 1.5,
+          "offsetX": -215,
+          "offsetY": -221,
+          "viewportW": 1100,
+          "viewportH": 742,
+          "canvasW": 1650,
+          "canvasH": 1113
+        },
+        "order": [
+          [
+            "actor",
+            "npc_rec_b"
+          ]
+        ],
+        "characters": [
+          {
+            "id": "npc_rec_b",
+            "name": "소피아",
+            "action": "idle",
+            "asset": "local:npc_receptionist_b",
+            "drawSize": 18,
+            "fallback": true,
+            "x": 216,
+            "y": 150
+          }
+        ],
+        "contact": {
+          "phase": "eat",
+          "t": 0,
+          "state": "eating",
+          "animation": null,
+          "seat": [
+            216,
+            150
+          ],
+          "character": [
+            216,
+            150
+          ],
+          "chair": "qa-up",
+          "direction": "up"
+        },
+        "holdMs": 220,
+        "sha256": "e548e60d84992a5042f4363370b22d0a9de6daac2c140baf59c141fb670e96ef"
+      },
+      {
+        "file": "03-dining-motion/up-08.png",
+        "bytes": 19018,
+        "ms": 73,
+        "clip": {
+          "x": 423,
+          "y": 254,
+          "width": 257,
+          "height": 207
+        },
+        "camera": {
+          "zoom": 1.4,
+          "baseScale": 3.5,
+          "scale": 5,
+          "dpr": 1.5,
+          "offsetX": -215,
+          "offsetY": -221,
+          "viewportW": 1100,
+          "viewportH": 742,
+          "canvasW": 1650,
+          "canvasH": 1113
+        },
+        "order": [
+          [
+            "actor",
+            "npc_rec_b"
+          ]
+        ],
+        "characters": [
+          {
+            "id": "npc_rec_b",
+            "name": "소피아",
+            "action": "idle",
+            "asset": "local:npc_receptionist_b",
+            "drawSize": 18,
+            "fallback": true,
+            "x": 216,
+            "y": 150
+          }
+        ],
+        "contact": {
+          "phase": "eat",
+          "t": 0.33,
+          "state": "eating",
+          "animation": null,
+          "seat": [
+            216,
+            150
+          ],
+          "character": [
+            216,
+            150
+          ],
+          "chair": "qa-up",
+          "direction": "up"
+        },
+        "holdMs": 260,
+        "sha256": "185bba50c7330feb67cdfe28b421796fd1cd9d33e84265f988a41679c5dc3136"
+      },
+      {
+        "file": "03-dining-motion/up-09.png",
+        "bytes": 18982,
+        "ms": 49,
+        "clip": {
+          "x": 423,
+          "y": 254,
+          "width": 257,
+          "height": 207
+        },
+        "camera": {
+          "zoom": 1.4,
+          "baseScale": 3.5,
+          "scale": 5,
+          "dpr": 1.5,
+          "offsetX": -215,
+          "offsetY": -221,
+          "viewportW": 1100,
+          "viewportH": 742,
+          "canvasW": 1650,
+          "canvasH": 1113
+        },
+        "order": [
+          [
+            "actor",
+            "npc_rec_b"
+          ]
+        ],
+        "characters": [
+          {
+            "id": "npc_rec_b",
+            "name": "소피아",
+            "action": "idle",
+            "asset": "local:npc_receptionist_b",
+            "drawSize": 18,
+            "fallback": true,
+            "x": 216,
+            "y": 150
+          }
+        ],
+        "contact": {
+          "phase": "eat",
+          "t": 0.65,
+          "state": "eating",
+          "animation": null,
+          "seat": [
+            216,
+            150
+          ],
+          "character": [
+            216,
+            150
+          ],
+          "chair": "qa-up",
+          "direction": "up"
+        },
+        "holdMs": 260,
+        "sha256": "1c737b643bdcf26c99d9588a1e11ac35aa2c444bc237f05f346c3da2d33a3b9f"
+      },
+      {
+        "file": "03-dining-motion/up-10.png",
+        "bytes": 18982,
+        "ms": 59,
+        "clip": {
+          "x": 423,
+          "y": 254,
+          "width": 257,
+          "height": 207
+        },
+        "camera": {
+          "zoom": 1.4,
+          "baseScale": 3.5,
+          "scale": 5,
+          "dpr": 1.5,
+          "offsetX": -215,
+          "offsetY": -221,
+          "viewportW": 1100,
+          "viewportH": 742,
+          "canvasW": 1650,
+          "canvasH": 1113
+        },
+        "order": [
+          [
+            "actor",
+            "npc_rec_b"
+          ]
+        ],
+        "characters": [
+          {
+            "id": "npc_rec_b",
+            "name": "소피아",
+            "action": "idle",
+            "asset": "local:npc_receptionist_b",
+            "drawSize": 18,
+            "fallback": true,
+            "x": 216,
+            "y": 150
+          }
+        ],
+        "contact": {
+          "phase": "eat",
+          "t": 0.9,
+          "state": "eating",
+          "animation": null,
+          "seat": [
+            216,
+            150
+          ],
+          "character": [
+            216,
+            150
+          ],
+          "chair": "qa-up",
+          "direction": "up"
+        },
+        "holdMs": 250,
+        "sha256": "5898a6d52c455a66a202b24fd12f521eddd8884f14401aef3cc3c0cd6a34b31e"
+      },
+      {
+        "file": "03-dining-motion/up-11.png",
+        "bytes": 18972,
+        "ms": 96,
+        "clip": {
+          "x": 423,
+          "y": 254,
+          "width": 257,
+          "height": 207
+        },
+        "camera": {
+          "zoom": 1.4,
+          "baseScale": 3.5,
+          "scale": 5,
+          "dpr": 1.5,
+          "offsetX": -215,
+          "offsetY": -221,
+          "viewportW": 1100,
+          "viewportH": 742,
+          "canvasW": 1650,
+          "canvasH": 1113
+        },
+        "order": [
+          [
+            "actor",
+            "npc_rec_b"
+          ]
+        ],
+        "characters": [
+          {
+            "id": "npc_rec_b",
+            "name": "소피아",
+            "action": "idle",
+            "asset": "local:npc_receptionist_b",
+            "drawSize": 18,
+            "fallback": true,
+            "x": 216,
+            "y": 150
+          }
+        ],
+        "contact": {
+          "phase": "end",
+          "t": 0.1,
+          "state": "sitting",
+          "animation": null,
+          "seat": [
+            216,
+            150
+          ],
+          "character": [
+            216,
+            150
+          ],
+          "chair": "qa-up",
+          "direction": "up"
+        },
+        "holdMs": 320,
+        "sha256": "aea2606346567cca1ec367abc30bc9d5755b44966aef9c6adf4c72cbd94496e4"
+      },
+      {
+        "file": "03-dining-motion/up-12.png",
+        "bytes": 19179,
+        "ms": 113,
+        "clip": {
+          "x": 423,
+          "y": 254,
+          "width": 257,
+          "height": 207
+        },
+        "camera": {
+          "zoom": 1.4,
+          "baseScale": 3.5,
+          "scale": 5,
+          "dpr": 1.5,
+          "offsetX": -215,
+          "offsetY": -221,
+          "viewportW": 1100,
+          "viewportH": 742,
+          "canvasW": 1650,
+          "canvasH": 1113
+        },
+        "order": [
+          [
+            "actor",
+            "npc_rec_b"
+          ]
+        ],
+        "characters": [
+          {
+            "id": "npc_rec_b",
+            "name": "소피아",
+            "action": "idle",
+            "asset": "local:npc_receptionist_b",
+            "drawSize": 18,
+            "fallback": true,
+            "x": 216,
+            "y": 150
+          }
+        ],
+        "contact": {
+          "phase": "stand",
+          "t": 0.2,
+          "state": "idle",
+          "animation": null,
+          "seat": [
+            216,
+            150
+          ],
+          "character": [
+            216,
+            150
+          ],
+          "chair": "qa-up",
+          "direction": "up"
+        },
+        "holdMs": 260,
+        "sha256": "0e48fe861808affa7d687b19a4ba64b8b1fa747e1b00458eebcb9102689a1c55"
+      },
+      {
+        "file": "03-dining-motion/up-13.png",
+        "bytes": 18935,
+        "ms": 115,
+        "clip": {
+          "x": 423,
+          "y": 254,
+          "width": 257,
+          "height": 207
+        },
+        "camera": {
+          "zoom": 1.4,
+          "baseScale": 3.5,
+          "scale": 5,
+          "dpr": 1.5,
+          "offsetX": -215,
+          "offsetY": -221,
+          "viewportW": 1100,
+          "viewportH": 742,
+          "canvasW": 1650,
+          "canvasH": 1113
+        },
+        "order": [
+          [
+            "signed-frame",
+            "walk-down_0"
+          ],
+          [
+            "actor",
+            "npc_rec_b"
+          ]
+        ],
+        "characters": [],
+        "contact": {
+          "phase": "leave",
+          "t": 0,
+          "state": "moving",
+          "animation": [
+            "walk-down",
+            0
+          ],
+          "seat": [
+            216,
+            150
+          ],
+          "character": [
+            216,
+            150
+          ],
+          "chair": "qa-up",
+          "direction": "down"
+        },
+        "holdMs": 106,
+        "sha256": "000987c01b82ca8671e978815523d8dac16ce9ea3394eb96e9f9b671f6f34760"
+      },
+      {
+        "file": "03-dining-motion/up-14.png",
+        "bytes": 18561,
+        "ms": 102,
+        "clip": {
+          "x": 423,
+          "y": 254,
+          "width": 257,
+          "height": 207
+        },
+        "camera": {
+          "zoom": 1.4,
+          "baseScale": 3.5,
+          "scale": 5,
+          "dpr": 1.5,
+          "offsetX": -215,
+          "offsetY": -221,
+          "viewportW": 1100,
+          "viewportH": 742,
+          "canvasW": 1650,
+          "canvasH": 1113
+        },
+        "order": [
+          [
+            "signed-frame",
+            "walk-down_1"
+          ],
+          [
+            "actor",
+            "npc_rec_b"
+          ]
+        ],
+        "characters": [],
+        "contact": {
+          "phase": "leave",
+          "t": 0.2,
+          "state": "moving",
+          "animation": [
+            "walk-down",
+            1
+          ],
+          "seat": [
+            216,
+            150
+          ],
+          "character": [
+            216,
+            153.2
+          ],
+          "chair": "qa-up",
+          "direction": "down"
+        },
+        "holdMs": 106,
+        "sha256": "e81eb3d1750e795469bb10fbca7cfebec8203e46cb59f0be005d74a0de6c2666"
+      },
+      {
+        "file": "03-dining-motion/up-15.png",
+        "bytes": 18413,
+        "ms": 73,
+        "clip": {
+          "x": 423,
+          "y": 254,
+          "width": 257,
+          "height": 207
+        },
+        "camera": {
+          "zoom": 1.4,
+          "baseScale": 3.5,
+          "scale": 5,
+          "dpr": 1.5,
+          "offsetX": -215,
+          "offsetY": -221,
+          "viewportW": 1100,
+          "viewportH": 742,
+          "canvasW": 1650,
+          "canvasH": 1113
+        },
+        "order": [
+          [
+            "signed-frame",
+            "walk-down_2"
+          ],
+          [
+            "actor",
+            "npc_rec_b"
+          ]
+        ],
+        "characters": [],
+        "contact": {
+          "phase": "leave",
+          "t": 0.4,
+          "state": "moving",
+          "animation": [
+            "walk-down",
+            2
+          ],
+          "seat": [
+            216,
+            150
+          ],
+          "character": [
+            216,
+            156.4
+          ],
+          "chair": "qa-up",
+          "direction": "down"
+        },
+        "holdMs": 106,
+        "sha256": "53c244579e80743ba6a3fd1c96392ed34bf3598aa28bd7de8766ed5d9a7d700f"
+      },
+      {
+        "file": "03-dining-motion/up-16.png",
+        "bytes": 18574,
+        "ms": 98,
+        "clip": {
+          "x": 423,
+          "y": 254,
+          "width": 257,
+          "height": 207
+        },
+        "camera": {
+          "zoom": 1.4,
+          "baseScale": 3.5,
+          "scale": 5,
+          "dpr": 1.5,
+          "offsetX": -215,
+          "offsetY": -221,
+          "viewportW": 1100,
+          "viewportH": 742,
+          "canvasW": 1650,
+          "canvasH": 1113
+        },
+        "order": [
+          [
+            "signed-frame",
+            "walk-down_3"
+          ],
+          [
+            "actor",
+            "npc_rec_b"
+          ]
+        ],
+        "characters": [],
+        "contact": {
+          "phase": "leave",
+          "t": 0.6,
+          "state": "moving",
+          "animation": [
+            "walk-down",
+            3
+          ],
+          "seat": [
+            216,
+            150
+          ],
+          "character": [
+            216,
+            159.6
+          ],
+          "chair": "qa-up",
+          "direction": "down"
+        },
+        "holdMs": 106,
+        "sha256": "6eaf94df2c349ca188f668e1cb8b8bdf8eb0eb4056a6d8355ab4de397605e732"
+      },
+      {
+        "file": "03-dining-motion/up-17.png",
+        "bytes": 18774,
+        "ms": 48,
+        "clip": {
+          "x": 423,
+          "y": 254,
+          "width": 257,
+          "height": 207
+        },
+        "camera": {
+          "zoom": 1.4,
+          "baseScale": 3.5,
+          "scale": 5,
+          "dpr": 1.5,
+          "offsetX": -215,
+          "offsetY": -221,
+          "viewportW": 1100,
+          "viewportH": 742,
+          "canvasW": 1650,
+          "canvasH": 1113
+        },
+        "order": [
+          [
+            "signed-frame",
+            "walk-down_4"
+          ],
+          [
+            "actor",
+            "npc_rec_b"
+          ]
+        ],
+        "characters": [],
+        "contact": {
+          "phase": "leave",
+          "t": 0.8,
+          "state": "moving",
+          "animation": [
+            "walk-down",
+            4
+          ],
+          "seat": [
+            216,
+            150
+          ],
+          "character": [
+            216,
+            162.8
+          ],
+          "chair": "qa-up",
+          "direction": "down"
+        },
+        "holdMs": 106,
+        "sha256": "4881c5b364142a3ea957576ba8de2d7c90c2a18f6928399eed09fa7287e18e81"
+      },
+      {
+        "file": "03-dining-motion/up-18.png",
+        "bytes": 19088,
+        "ms": 61,
+        "clip": {
+          "x": 423,
+          "y": 254,
+          "width": 257,
+          "height": 207
+        },
+        "camera": {
+          "zoom": 1.4,
+          "baseScale": 3.5,
+          "scale": 5,
+          "dpr": 1.5,
+          "offsetX": -215,
+          "offsetY": -221,
+          "viewportW": 1100,
+          "viewportH": 742,
+          "canvasW": 1650,
+          "canvasH": 1113
+        },
+        "order": [
+          [
+            "signed-frame",
+            "walk-down_5"
+          ],
+          [
+            "actor",
+            "npc_rec_b"
+          ]
+        ],
+        "characters": [],
+        "contact": {
+          "phase": "leave",
+          "t": 1,
+          "state": "moving",
+          "animation": [
+            "walk-down",
+            5
+          ],
+          "seat": [
+            216,
+            150
+          ],
+          "character": [
+            216,
+            166
+          ],
+          "chair": "qa-up",
+          "direction": "down"
+        },
+        "holdMs": 106,
+        "sha256": "d2017786312436d8a4132b77af2aa58535c19c1ddc47c7943db3f6ad7955af10"
+      }
+    ]
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "birch-crossing": {
+    "totalTiles": 442,
+    "uniqueAtlasTiles": 49,
+    "exactAtlasReconstruction": true,
+    "comparedTileEdges": 841,
+    "pixelIdenticalEdges": 841,
+    "largestEdgeDelta": 0,
+    "pathTiles": 141,
+    "connectedPathTiles": 141,
+    "engineCanopyAfterElena": true,
+    "occlusionProp": "prop-0",
+    "camera": {
+      "zoom": 1,
+      "baseScale": 3.5,
+      "scale": 3.5,
+      "dpr": 1.5,
+      "offsetX": 97,
+      "offsetY": 3,
+      "viewportW": 1100,
+      "viewportH": 742,
+      "canvasW": 1650,
+      "canvasH": 1113
+    }
+  },
+  "pond-loop": {
+    "totalTiles": 442,
+    "uniqueAtlasTiles": 47,
+    "exactAtlasReconstruction": true,
+    "comparedTileEdges": 841,
+    "pixelIdenticalEdges": 841,
+    "largestEdgeDelta": 0,
+    "pathTiles": 139,
+    "connectedPathTiles": 139,
+    "engineCanopyAfterElena": true,
+    "occlusionProp": "prop-0",
+    "camera": {
+      "zoom": 1,
+      "baseScale": 3.5,
+      "scale": 3.5,
+      "dpr": 1.5,
+      "offsetX": 97,
+      "offsetY": 3,
+      "viewportW": 1100,
+      "viewportH": 742,
+      "canvasW": 1650,
+      "canvasH": 1113
+    }
+  },
+  "sharedAtlasTiles": 38
+}

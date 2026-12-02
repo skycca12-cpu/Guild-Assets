@@ -1,0 +1,518 @@
+{
+  "files": {
+    "storage-cloth": "04-storage/storage-cloth.png",
+    "storage-tray": "04-storage/storage-tray.png",
+    "oak-link-down": "04-storage/oak-link-down.png",
+    "oak-link-up": "04-storage/oak-link-up.png",
+    "vertical-left-join": "04-storage/vertical-left-join.png",
+    "vertical-left-corner": "04-storage/vertical-left-corner.png",
+    "oak-corner-down": "04-storage/oak-corner-down.png",
+    "oak-corner-left": "04-storage/oak-corner-left.png",
+    "side-before-left": "06-fix/prior-side-left.png",
+    "side-after-left": "06-fix/oak-dresser-side-left.png",
+    "side-before-right": "06-fix/prior-side-right.png",
+    "side-after-right": "06-fix/oak-dresser-side-right.png"
+  },
+  "plans": {
+    "straight": {
+      "rows": [
+        {
+          "id": "straight-0",
+          "sprite": "oak-link-down",
+          "foot": [
+            168,
+            119
+          ],
+          "pivot": [
+            16,
+            30
+          ]
+        },
+        {
+          "id": "straight-1",
+          "sprite": "oak-link-down",
+          "foot": [
+            184,
+            119
+          ],
+          "pivot": [
+            16,
+            30
+          ],
+          "top": {
+            "sprite": "storage-cloth",
+            "foot": [
+              184,
+              108.5
+            ],
+            "pivot": [
+              16,
+              16
+            ]
+          }
+        },
+        {
+          "id": "straight-2",
+          "sprite": "oak-link-down",
+          "foot": [
+            200,
+            119
+          ],
+          "pivot": [
+            16,
+            30
+          ]
+        },
+        {
+          "id": "straight-3",
+          "sprite": "oak-link-down",
+          "foot": [
+            216,
+            119
+          ],
+          "pivot": [
+            16,
+            30
+          ],
+          "top": {
+            "sprite": "storage-tray",
+            "foot": [
+              216,
+              108.5
+            ],
+            "pivot": [
+              16,
+              17
+            ]
+          }
+        },
+        {
+          "id": "straight-4",
+          "sprite": "oak-link-down",
+          "foot": [
+            232,
+            119
+          ],
+          "pivot": [
+            16,
+            30
+          ]
+        }
+      ],
+      "approach": [
+        {
+          "point": [
+            200,
+            137
+          ],
+          "facing": "up"
+        }
+      ]
+    },
+    "elbow": {
+      "rows": [
+        {
+          "id": "elbow-0",
+          "sprite": "vertical-left-join",
+          "foot": [
+            176,
+            87
+          ],
+          "pivot": [
+            16,
+            30
+          ]
+        },
+        {
+          "id": "elbow-1",
+          "sprite": "vertical-left-corner",
+          "foot": [
+            176,
+            103
+          ],
+          "pivot": [
+            16,
+            30
+          ]
+        },
+        {
+          "id": "elbow-2",
+          "sprite": "oak-corner-down",
+          "foot": [
+            176,
+            119
+          ],
+          "pivot": [
+            16,
+            30
+          ]
+        },
+        {
+          "id": "elbow-3",
+          "sprite": "oak-link-down",
+          "foot": [
+            192,
+            119
+          ],
+          "pivot": [
+            16,
+            30
+          ],
+          "top": {
+            "sprite": "storage-cloth",
+            "foot": [
+              192,
+              108.5
+            ],
+            "pivot": [
+              16,
+              16
+            ]
+          }
+        },
+        {
+          "id": "elbow-4",
+          "sprite": "oak-link-down",
+          "foot": [
+            208,
+            119
+          ],
+          "pivot": [
+            16,
+            30
+          ],
+          "top": {
+            "sprite": "storage-tray",
+            "foot": [
+              208,
+              108.5
+            ],
+            "pivot": [
+              16,
+              17
+            ]
+          }
+        }
+      ],
+      "approach": [
+        {
+          "point": [
+            192,
+            138
+          ],
+          "facing": "up"
+        },
+        {
+          "point": [
+            158,
+            103
+          ],
+          "facing": "right"
+        }
+      ]
+    },
+    "wrap": {
+      "rows": [
+        {
+          "id": "wrap-0",
+          "sprite": "vertical-left-join",
+          "foot": [
+            168,
+            87
+          ],
+          "pivot": [
+            16,
+            30
+          ]
+        },
+        {
+          "id": "wrap-1",
+          "sprite": "vertical-left-corner",
+          "foot": [
+            168,
+            103
+          ],
+          "pivot": [
+            16,
+            30
+          ]
+        },
+        {
+          "id": "wrap-2",
+          "sprite": "oak-corner-down",
+          "foot": [
+            168,
+            119
+          ],
+          "pivot": [
+            16,
+            30
+          ]
+        },
+        {
+          "id": "wrap-3",
+          "sprite": "oak-link-down",
+          "foot": [
+            184,
+            119
+          ],
+          "pivot": [
+            16,
+            30
+          ],
+          "top": {
+            "sprite": "storage-cloth",
+            "foot": [
+              184,
+              108.5
+            ],
+            "pivot": [
+              16,
+              16
+            ]
+          }
+        },
+        {
+          "id": "wrap-4",
+          "sprite": "oak-link-down",
+          "foot": [
+            200,
+            119
+          ],
+          "pivot": [
+            16,
+            30
+          ]
+        },
+        {
+          "id": "wrap-5",
+          "sprite": "oak-link-down",
+          "foot": [
+            216,
+            119
+          ],
+          "pivot": [
+            16,
+            30
+          ],
+          "top": {
+            "sprite": "storage-tray",
+            "foot": [
+              216,
+              108.5
+            ],
+            "pivot": [
+              16,
+              17
+            ]
+          }
+        },
+        {
+          "id": "wrap-6",
+          "sprite": "oak-corner-left",
+          "foot": [
+            232,
+            119
+          ],
+          "pivot": [
+            16,
+            30
+          ]
+        },
+        {
+          "id": "wrap-7",
+          "sprite": "vertical-left-corner",
+          "foot": [
+            232,
+            103
+          ],
+          "pivot": [
+            16,
+            30
+          ]
+        },
+        {
+          "id": "wrap-8",
+          "sprite": "vertical-left-join",
+          "foot": [
+            232,
+            87
+          ],
+          "pivot": [
+            16,
+            30
+          ]
+        }
+      ],
+      "approach": [
+        {
+          "point": [
+            200,
+            138
+          ],
+          "facing": "up"
+        },
+        {
+          "point": [
+            152,
+            100
+          ],
+          "facing": "right"
+        },
+        {
+          "point": [
+            249,
+            100
+          ],
+          "facing": "left"
+        }
+      ]
+    },
+    "side-before": {
+      "rows": [
+        {
+          "id": "dresser-left",
+          "sprite": "side-before-left",
+          "foot": [
+            180,
+            117
+          ],
+          "pivot": [
+            20,
+            44
+          ]
+        },
+        {
+          "id": "dresser-right",
+          "sprite": "side-before-right",
+          "foot": [
+            228,
+            117
+          ],
+          "pivot": [
+            20,
+            44
+          ]
+        }
+      ],
+      "approach": [
+        {
+          "point": [
+            160,
+            119
+          ],
+          "facing": "right"
+        }
+      ]
+    },
+    "side-after": {
+      "rows": [
+        {
+          "id": "dresser-left",
+          "sprite": "side-after-left",
+          "foot": [
+            180,
+            117
+          ],
+          "pivot": [
+            20,
+            44
+          ]
+        },
+        {
+          "id": "dresser-right",
+          "sprite": "side-after-right",
+          "foot": [
+            228,
+            117
+          ],
+          "pivot": [
+            20,
+            44
+          ]
+        }
+      ],
+      "approach": [
+        {
+          "point": [
+            160,
+            119
+          ],
+          "facing": "right"
+        }
+      ]
+    }
+  },
+  "proof": {
+    "straight": {
+      "reversedPixelDifferences": 0,
+      "moduleCount": 5,
+      "storageTargets": [
+        {
+          "target": [
+            200,
+            119
+          ],
+          "logicalDistance": 18.0,
+          "approachTileFree": true
+        }
+      ],
+      "staticAnchorOnly": true
+    },
+    "elbow": {
+      "reversedPixelDifferences": 0,
+      "moduleCount": 5,
+      "storageTargets": [
+        {
+          "target": [
+            192,
+            119
+          ],
+          "logicalDistance": 19.0,
+          "approachTileFree": true
+        },
+        {
+          "target": [
+            176,
+            103
+          ],
+          "logicalDistance": 18.0,
+          "approachTileFree": true
+        }
+      ],
+      "staticAnchorOnly": true
+    },
+    "wrap": {
+      "reversedPixelDifferences": 0,
+      "moduleCount": 9,
+      "storageTargets": [
+        {
+          "target": [
+            200,
+            119
+          ],
+          "logicalDistance": 19.0,
+          "approachTileFree": true
+        },
+        {
+          "target": [
+            168,
+            103
+          ],
+          "logicalDistance": 16.28,
+          "approachTileFree": true
+        },
+        {
+          "target": [
+            232,
+            103
+          ],
+          "logicalDistance": 17.26,
+          "approachTileFree": true
+        }
+      ],
+      "staticAnchorOnly": true
+    }
+  },
+  "limitations": "Approach points are visual test coordinates. Collision, use actions and prop ownership are not production bindings."
+}

@@ -1,0 +1,21 @@
+{
+  "runtimeCommit": "36f14945749a7ef03ea09029e6563e834dfe7231",
+  "remoteMainAtLease": "7d926ac4bad55a5cdc3b18c1ba6ae62618c425f7",
+  "identicalTreeIDs": {
+    "src": false,
+    "public": true,
+    "server.ts": true,
+    "package.json": true,
+    "vite.config.ts": true,
+    "electron": true
+  },
+  "sourcePathDifferences": [
+    "components/SecretaryAffinityModal.tsx",
+    "game/maps.ts",
+    "game/multiplayerClient.ts",
+    "game/npcAutonomy.ts",
+    "game/pathfinding.ts"
+  ],
+  "src": "78727c1e3c22c37fab52e90518b9aa608b4d2070",
+  "public": "147f9c506c118d157e0bf7370a42e710db0f72e5"
+}
