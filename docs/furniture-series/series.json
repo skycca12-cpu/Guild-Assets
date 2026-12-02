@@ -1769,6 +1769,202 @@
         },
         "scope": "QA candidate anchors only"
       }
+    },
+    {
+      "id": "nature-firefly-lantern",
+      "nameKo": "자연풍 반딧불 초롱",
+      "themeKo": "자연풍",
+      "family": "실내 조명",
+      "plannedSlot": 1,
+      "userApproval": "pending",
+      "selfVisualReview": "passed",
+      "productionBinding": null,
+      "existingCatalogForReview": "cat_lantern_post",
+      "solid": true,
+      "placementLayer": "object",
+      "isDecorOnly": true,
+      "views": {
+        "down": {
+          "file": "nature-firefly-lantern-down.png",
+          "sha256": "9cdaac27324ab0c236a5f0af3d5ca110c5f79d7a0e55c4e226651e9759c85303",
+          "pixelSize": [
+            32,
+            46
+          ],
+          "pixelBounds": [
+            7,
+            7,
+            25,
+            32
+          ],
+          "tileFootprint": [
+            1,
+            1
+          ],
+          "floorPivot2x": [
+            16,
+            27
+          ],
+          "drawOffsetLogical": [
+            0,
+            -2.5
+          ],
+          "logicalDrawSize": [
+            16,
+            23
+          ],
+          "direction": "down",
+          "collision": "solid footprint",
+          "approachTiles": [],
+          "interactionAnchor": null,
+          "characterDirection": null,
+          "seatAnchor": null,
+          "sleepAnchor": null,
+          "surface": null,
+          "foregroundOcclusion": "whole solid ornament at footprint sort boundary",
+          "backgroundOcclusion": null,
+          "maxUsers": 0,
+          "requiredAnimations": []
+        },
+        "left": {
+          "file": "nature-firefly-lantern-left.png",
+          "sha256": "4e624cef53a0673029c3c67b2b89c18374a1daeecaf6ef46de67b66dca4a8dad",
+          "pixelSize": [
+            32,
+            46
+          ],
+          "pixelBounds": [
+            9,
+            7,
+            23,
+            33
+          ],
+          "tileFootprint": [
+            1,
+            1
+          ],
+          "floorPivot2x": [
+            16,
+            27
+          ],
+          "drawOffsetLogical": [
+            0,
+            -2.5
+          ],
+          "logicalDrawSize": [
+            16,
+            23
+          ],
+          "direction": "left",
+          "collision": "solid footprint",
+          "approachTiles": [],
+          "interactionAnchor": null,
+          "characterDirection": null,
+          "seatAnchor": null,
+          "sleepAnchor": null,
+          "surface": null,
+          "foregroundOcclusion": "whole solid ornament at footprint sort boundary",
+          "backgroundOcclusion": null,
+          "maxUsers": 0,
+          "requiredAnimations": []
+        },
+        "up": {
+          "file": "nature-firefly-lantern-up.png",
+          "sha256": "25fcc6ffa2bf32df62a2de40d5f947387d79198d9a2511b956b6e8299f6d19ca",
+          "pixelSize": [
+            32,
+            46
+          ],
+          "pixelBounds": [
+            7,
+            7,
+            25,
+            32
+          ],
+          "tileFootprint": [
+            1,
+            1
+          ],
+          "floorPivot2x": [
+            16,
+            27
+          ],
+          "drawOffsetLogical": [
+            0,
+            -2.5
+          ],
+          "logicalDrawSize": [
+            16,
+            23
+          ],
+          "direction": "up",
+          "collision": "solid footprint",
+          "approachTiles": [],
+          "interactionAnchor": null,
+          "characterDirection": null,
+          "seatAnchor": null,
+          "sleepAnchor": null,
+          "surface": null,
+          "foregroundOcclusion": "whole solid ornament at footprint sort boundary",
+          "backgroundOcclusion": null,
+          "maxUsers": 0,
+          "requiredAnimations": []
+        },
+        "right": {
+          "file": "nature-firefly-lantern-right.png",
+          "sha256": "44245c53d8818c9661503fc7cbda719318ba9f29c727be79e02221d819ac6df6",
+          "pixelSize": [
+            32,
+            46
+          ],
+          "pixelBounds": [
+            9,
+            7,
+            23,
+            33
+          ],
+          "tileFootprint": [
+            1,
+            1
+          ],
+          "floorPivot2x": [
+            16,
+            27
+          ],
+          "drawOffsetLogical": [
+            0,
+            -2.5
+          ],
+          "logicalDrawSize": [
+            16,
+            23
+          ],
+          "direction": "right",
+          "collision": "solid footprint",
+          "approachTiles": [],
+          "interactionAnchor": null,
+          "characterDirection": null,
+          "seatAnchor": null,
+          "sleepAnchor": null,
+          "surface": null,
+          "foregroundOcclusion": "whole solid ornament at footprint sort boundary",
+          "backgroundOcclusion": null,
+          "maxUsers": 0,
+          "requiredAnimations": []
+        }
+      },
+      "runtimeReview": {
+        "catalog": "cat_lantern_post",
+        "validatedDirections": 4,
+        "worldMinutes": [
+          720,
+          1320
+        ],
+        "captures": 16,
+        "separateProductionBinding": true,
+        "activeLightSource": "stock warm lantern",
+        "knownCondition": "the light profile is tied to the existing catalog kind; purple magic lamp tint is incompatible with this palette"
+      }
     }
   ],
   "plan": {
