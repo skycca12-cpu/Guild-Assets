@@ -94,5 +94,28 @@
     "verifiedCompletedFrames": 0,
     "runtimeScreenshots": 120,
     "approval": "pending"
+  },
+  "elenaBedTransitions": {
+    "directions": [
+      "left",
+      "right"
+    ],
+    "candidateClips": 4,
+    "newCandidateFrames": 16,
+    "retainedSleepingHolds": 2,
+    "runtimeScreenshots": 20,
+    "drawPx": 18,
+    "approval": "pending"
+  },
+  "sophiaSideLedger": {
+    "directions": [
+      "left",
+      "right"
+    ],
+    "candidateClips": 2,
+    "newCandidateFrames": 8,
+    "runtimeScreenshots": 15,
+    "drawPx": 18,
+    "approval": "pending"
   }
 }
