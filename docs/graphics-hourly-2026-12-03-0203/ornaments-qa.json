@@ -1,0 +1,120 @@
+{
+  "adventurer-brass-map-compass": {
+    "directions": {
+      "down": {
+        "file": "adventurer-brass-map-compass-down.png",
+        "sha256": "6ad07823457176b3d498af52d2d4a70c48d6fd6cde698f2b2c21d000e55c93c8",
+        "alphaBounds": [
+          5,
+          17,
+          27,
+          32
+        ]
+      },
+      "left": {
+        "file": "adventurer-brass-map-compass-left.png",
+        "sha256": "24677d1fd4625a37cedc8f493ec5f844a3957a4460bae6a52d83e89b00079cae",
+        "alphaBounds": [
+          5,
+          15,
+          27,
+          32
+        ]
+      },
+      "up": {
+        "file": "adventurer-brass-map-compass-up.png",
+        "sha256": "10a57701ffeda1e5e6c5e2ec734c07a2c12641d34b01fe8c5ecc4788c4795dee",
+        "alphaBounds": [
+          5,
+          16,
+          27,
+          32
+        ]
+      },
+      "right": {
+        "file": "adventurer-brass-map-compass-right.png",
+        "sha256": "e551a993a3116b9600c49f79430fc5bd1e4b0f2670fe7c4ddd2b0e81bde4cdf6",
+        "alphaBounds": [
+          5,
+          15,
+          27,
+          32
+        ]
+      }
+    },
+    "canvas": [
+      32,
+      46
+    ],
+    "footprint": [
+      1,
+      1
+    ],
+    "drawSize": [
+      16,
+      23
+    ],
+    "candidate": true,
+    "independentReview": "pending",
+    "productionBinding": "pending"
+  },
+  "nature-bronze-crane": {
+    "directions": {
+      "down": {
+        "file": "nature-bronze-crane-down.png",
+        "sha256": "5e76dce0bc56c20d5e0ba42eb9785e2fbe03ea63a1b64c59d4a14fb7d0dba784",
+        "alphaBounds": [
+          5,
+          9,
+          28,
+          32
+        ]
+      },
+      "left": {
+        "file": "nature-bronze-crane-left.png",
+        "sha256": "4f6062e849b6695509747559f32fa99c1299517752bf55a24c22120b73d9116e",
+        "alphaBounds": [
+          5,
+          8,
+          26,
+          33
+        ]
+      },
+      "up": {
+        "file": "nature-bronze-crane-up.png",
+        "sha256": "a5d7e89ddfa182388f94a2988a37222bb4aad22f63d4e3fb48ddb0b8f3e34e68",
+        "alphaBounds": [
+          5,
+          7,
+          28,
+          32
+        ]
+      },
+      "right": {
+        "file": "nature-bronze-crane-right.png",
+        "sha256": "91df7216a9b0f7730de6027354a01cb4a011965a843b87eb5d252bbdbc97b7dd",
+        "alphaBounds": [
+          7,
+          8,
+          28,
+          33
+        ]
+      }
+    },
+    "canvas": [
+      32,
+      46
+    ],
+    "footprint": [
+      1,
+      1
+    ],
+    "drawSize": [
+      16,
+      23
+    ],
+    "candidate": true,
+    "independentReview": "pending",
+    "productionBinding": "pending"
+  }
+}
