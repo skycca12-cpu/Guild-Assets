@@ -471,6 +471,177 @@
         }
       },
       "gamePlacementReview": "2x1 / 1x2 actual game canvas; cat_dining_table footprint stand-in; two bench seats are proposed"
+    },
+    {
+      "id": "table-natural-leaf-glass",
+      "nameKo": "자연풍 잎맥 유리 낮은 탁자",
+      "themeKo": "자연풍",
+      "family": "낮은 탁자",
+      "plannedSlot": 1,
+      "userApproval": "pending",
+      "selfVisualReview": "passed",
+      "source": "Original dimensional construction with four orthographic views",
+      "productionBinding": null,
+      "existingCatalogForReview": "cat_dining_table",
+      "ownCatalogBehavior": "Proposed low placement surface; no internal seating slots",
+      "solid": true,
+      "placementLayer": "object",
+      "seatCount": 0,
+      "occlusion": "Sort at the footprint bottom; surface decorations render after the glass and wood frame.",
+      "views": {
+        "down": {
+          "file": "table-natural-leaf-glass-down.png",
+          "sha256": "3940cdbcf5eb8ec463ae9f75c32c1ec9b72605309f62fecde28457d5e0e47faa",
+          "pixelSize": [
+            64,
+            40
+          ],
+          "pixelBounds": [
+            10,
+            7,
+            54,
+            26
+          ],
+          "tileFootprint": [
+            2,
+            1
+          ],
+          "floorPivot2x": [
+            32,
+            22
+          ],
+          "drawOffsetLogical": [
+            0,
+            0
+          ],
+          "logicalDrawSize": [
+            32.0,
+            20.0
+          ],
+          "direction": "down",
+          "seats": [],
+          "surfaceAnchorLogical": [
+            16.0,
+            6.28
+          ]
+        },
+        "left": {
+          "file": "table-natural-leaf-glass-left.png",
+          "sha256": "eb84842b17f0056cae1dd32dc42d6c068ca5dd65525f23f38e427c2ab3bec850",
+          "pixelSize": [
+            32,
+            68
+          ],
+          "pixelBounds": [
+            7,
+            18,
+            25,
+            51
+          ],
+          "tileFootprint": [
+            1,
+            2
+          ],
+          "floorPivot2x": [
+            16,
+            40
+          ],
+          "drawOffsetLogical": [
+            0,
+            -1
+          ],
+          "logicalDrawSize": [
+            16.0,
+            34.0
+          ],
+          "direction": "left",
+          "seats": [],
+          "surfaceAnchorLogical": [
+            8.0,
+            14.28
+          ]
+        },
+        "up": {
+          "file": "table-natural-leaf-glass-up.png",
+          "sha256": "7a287da291fc3da7d76c5e13e17398bfa28614c4ea0799661f405010c99186a9",
+          "pixelSize": [
+            64,
+            40
+          ],
+          "pixelBounds": [
+            10,
+            7,
+            54,
+            26
+          ],
+          "tileFootprint": [
+            2,
+            1
+          ],
+          "floorPivot2x": [
+            32,
+            22
+          ],
+          "drawOffsetLogical": [
+            0,
+            0
+          ],
+          "logicalDrawSize": [
+            32.0,
+            20.0
+          ],
+          "direction": "up",
+          "seats": [],
+          "surfaceAnchorLogical": [
+            16.0,
+            6.28
+          ]
+        },
+        "right": {
+          "file": "table-natural-leaf-glass-right.png",
+          "sha256": "1facc1a523b5679fa15c47bb130f37526e0152376ae73fef99daf6d0d4ef451c",
+          "pixelSize": [
+            32,
+            68
+          ],
+          "pixelBounds": [
+            7,
+            18,
+            25,
+            51
+          ],
+          "tileFootprint": [
+            1,
+            2
+          ],
+          "floorPivot2x": [
+            16,
+            40
+          ],
+          "drawOffsetLogical": [
+            0,
+            -1
+          ],
+          "logicalDrawSize": [
+            16.0,
+            34.0
+          ],
+          "direction": "right",
+          "seats": [],
+          "surfaceAnchorLogical": [
+            8.0,
+            14.28
+          ]
+        }
+      },
+      "gamePlacementReview": "Four game directions verified using the current cat_dining_table footprint.",
+      "surfaceReview": {
+        "frontAnchorTested": true,
+        "standardBreadFits": false,
+        "evidence": "evidence/surface-bread-zoom.png",
+        "intendedUse": "Low lounge table; proposed small props up to 8 × 5 logical pixels at center.",
+        "rotatedPropRender": "pending"
+      }
     }
   ],
   "plan": {
