@@ -1,0 +1,13 @@
+{
+  "scope": "independent still-image review at original and logical display sizes",
+  "result": "candidate-retained",
+  "observations": [
+    "좌우 세 칸 직선에서 중간의 갈색 끝판이 사라지고 밝은 상판 결이 이어집니다.",
+    "네 모서리에서 확대해도 투명 틈이나 높이 단차가 보이지 않았습니다.",
+    "기존 무문양 천은 상판 안쪽 259픽셀만 덮으며 모듈 알파 외곽과 노출 끝판을 유지했습니다."
+  ],
+  "reproduction": "좌우 세로 직선과 네 모서리의 6가지 합성 순서를 각각 독립 재현했고 제출 PNG와 픽셀 차이 0.",
+  "remaining": ["실제 게임 이웃 선택","충돌 및 회전","캐릭터 가림","소품 장착"],
+  "approvedOriginalsChanged": false,
+  "motionFrameApprovals": 0
+}

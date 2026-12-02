@@ -1,0 +1,20 @@
+<!doctype html><html lang="ko" dir="ltr">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>오크 모듈 끝판 분리 검수</title>
+<style>:root{color-scheme:dark}body{background:#242621;color:#f1e8da;font:1rem/1.65 system-ui;max-width:930px;margin:auto;padding:2rem 1rem 3rem}h1,h2{line-height:1.2}a{color:#f2ca8c}figure{margin:1rem 0;background:#333b42;border:1px solid #5d5c52;border-radius:.35rem;overflow:hidden}figure img{display:block;width:100%;height:auto}figcaption{padding:.65rem .9rem}table{border-collapse:collapse;min-width:330px}th,td{padding:.5rem .7rem;border-bottom:1px solid #696050;text-align:left}nav{margin-bottom:1rem}</style>
+<nav><a href="../furniture-series/">가구 제작 현황</a> · <a href="../storage-modules-2026-12-03-0403/">기존 연결 후보</a></nav>
+<h1>오크 모듈 끝판 분리 검수</h1>
+<p>기존 1×1칸, 원본 32×48 픽셀과 바닥 피벗 16,30을 유지했습니다. 세로 파츠를 기본 면, 직선 맞댐 띠, 노출 끝판으로 나눈 후보입니다. 단독 배치는 기본 면과 끝판을 합성하면 종전 원화와 동일합니다.</p>
+<figure><a href="modular-order-comparison.png"><img src="modular-order-comparison.png" alt="기존 끝판 겹침과 새로운 직선 연결, 네 방향 모서리를 원화 확대와 논리 배율에서 비교"><figcaption>같은 배치에서 기존 역순 합성과 분리 후보를 비교했습니다. 하단은 네 방향 모서리입니다.</figcaption></a></figure>
+<h2>원화 파일</h2>
+<table><thead><tr><th>레이어</th><th>좌측</th><th>우측</th></tr></thead><tbody>
+<tr><th>기본 면</th><td><a href="oak-base-left.png">PNG</a></td><td><a href="oak-base-right.png">PNG</a></td></tr>
+<tr><th>직선 맞댐 띠</th><td><a href="oak-join-left.png">PNG</a></td><td><a href="oak-join-right.png">PNG</a></td></tr>
+<tr><th>노출 끝판</th><td><a href="oak-terminal-left.png">PNG</a></td><td><a href="oak-terminal-right.png">PNG</a></td></tr>
+</tbody></table>
+<p>직선이 이어지면 기본 면과 맞댐 띠를 사용합니다. 끝이 노출되면 기본 면과 끝판을 사용합니다. 북쪽 연결 모서리와 만날 때는 기본 면만 이어 붙입니다. 가로 방향은 기존 접합 원화를 재사용했습니다.</p>
+<h2>정적 검수</h2>
+<p>세 칸 직선의 내부 끝판이 사라졌습니다. 두 세로 방향과 지정된 네 모서리의 합성 6순서에서 같은 결과를 확인했습니다. <a href="chain-with-cloth.png">기존 무문양 천 얹기 시험</a>은 별도 앵커와 상판 위 그리기만 확인한 이미지입니다.</p>
+<p><a href="connector-qa.json">접합 규격과 픽셀 검사</a> · <a href="file-qa.json">공식 파일 검사</a> · <a href="visual-review.json">독립 시각 검사</a></p>
+<p>실제 게임의 이웃 선택, 이동, 회전과 가림은 검수 대기입니다.</p>
+</html>

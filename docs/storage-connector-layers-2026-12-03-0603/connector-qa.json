@@ -1,0 +1,175 @@
+{
+  "unit": "16 logical px or 32 source px per tile",
+  "tileFootprint": [
+    1,
+    1
+  ],
+  "sourceCanvas": [
+    32,
+    48
+  ],
+  "logicalDraw": [
+    16,
+    24
+  ],
+  "floorPivot2x": [
+    16,
+    30
+  ],
+  "stage": "review-candidate",
+  "variants": {
+    "left": {
+      "layers": {
+        "base": {
+          "file": "oak-base-left.png",
+          "sha256": "cddbf8195740cd9f7e7a6b8c501ce423890442a1f56dfaf2b5ec497f730012b3",
+          "bounds": [
+            7,
+            4,
+            25,
+            32
+          ]
+        },
+        "join": {
+          "file": "oak-join-left.png",
+          "sha256": "c212b602e0202988494114386092d4567e91f346814d2c0acddc6ef0471936e8",
+          "bounds": [
+            7,
+            32,
+            25,
+            36
+          ]
+        },
+        "terminal": {
+          "file": "oak-terminal-left.png",
+          "sha256": "3b5ff2ce0034546f01a38e8e04c97e63377baa4055f76f7241554b1fce751dad",
+          "bounds": [
+            7,
+            32,
+            25,
+            47
+          ]
+        }
+      },
+      "referenceFile": "oak-link-left.png",
+      "referenceSHA256": "9ad5a29245342c888d835a6a47d661cdaeb12f2c9229f91cc745241ed1fba6b4",
+      "rules": {
+        "base": "always",
+        "join": "south neighbor is a straight vertical module",
+        "terminal": "south opening is exposed",
+        "north-corner": "base only if the north plug of a corner follows"
+      }
+    },
+    "right": {
+      "layers": {
+        "base": {
+          "file": "oak-base-right.png",
+          "sha256": "b6aa4f26e4fdb3a9c555e1063bc822cbbfea9dda0de982666024d47c9be17802",
+          "bounds": [
+            7,
+            4,
+            25,
+            32
+          ]
+        },
+        "join": {
+          "file": "oak-join-right.png",
+          "sha256": "6e9b3669a69a352ec6e4118f45d25a4662dc0ccc68f0626ef27f7655104918e4",
+          "bounds": [
+            7,
+            32,
+            25,
+            36
+          ]
+        },
+        "terminal": {
+          "file": "oak-terminal-right.png",
+          "sha256": "914fe1a60767bf835fd40b04d33c2dc5ac59d6ab78a086a7690e2fff1378f9c3",
+          "bounds": [
+            7,
+            32,
+            25,
+            47
+          ]
+        }
+      },
+      "referenceFile": "oak-link-right.png",
+      "referenceSHA256": "3c7072e8a08d7c98a1163c47db53b140317fd922c8a5a6483af9dcdff0537654",
+      "rules": {
+        "base": "always",
+        "join": "south neighbor is a straight vertical module",
+        "terminal": "south opening is exposed",
+        "north-corner": "base only if the north plug of a corner follows"
+      }
+    }
+  },
+  "tests": {
+    "chain-left": {
+      "beforeReversedPixelsChanged": 352,
+      "afterMaxAcrossOrders": 0,
+      "testedOrders": 6,
+      "oneTerminalOnly": true,
+      "proof": "chain-left.png"
+    },
+    "chain-right": {
+      "beforeReversedPixelsChanged": 352,
+      "afterMaxAcrossOrders": 0,
+      "testedOrders": 6,
+      "oneTerminalOnly": true,
+      "proof": "chain-right.png"
+    },
+    "chain-up": {
+      "sourceReused": "oak-link-up.png",
+      "afterMaxAcrossOrders": 0,
+      "contactRowsMatched": 48
+    },
+    "chain-down": {
+      "sourceReused": "oak-link-down.png",
+      "afterMaxAcrossOrders": 0,
+      "contactRowsMatched": 48
+    },
+    "corner-down": {
+      "testedOrders": 6,
+      "afterMaxAcrossOrders": 0,
+      "pixelsChangedVsPriorIntended": 12,
+      "referenceSHA256": "274c1cee1e125d95749cb22a0ff3c1309b72d9ac8733be83abfde2b2675ecfca",
+      "proof": "corner-check-down.png"
+    },
+    "corner-left": {
+      "testedOrders": 6,
+      "afterMaxAcrossOrders": 0,
+      "pixelsChangedVsPriorIntended": 5,
+      "referenceSHA256": "b4a155c396cc195ae4582003586ab235c68ee3b6294fb752cec926c584d14a20",
+      "proof": "corner-check-left.png"
+    },
+    "corner-up": {
+      "testedOrders": 6,
+      "afterMaxAcrossOrders": 0,
+      "pixelsChangedVsPriorIntended": 0,
+      "referenceSHA256": "274e7a5eaac0a1cd7d80477e176613d01675ce23e91650718af3585dd9bcd152",
+      "proof": "corner-check-up.png"
+    },
+    "corner-right": {
+      "testedOrders": 6,
+      "afterMaxAcrossOrders": 0,
+      "pixelsChangedVsPriorIntended": 0,
+      "referenceSHA256": "dabe93505e5727b682bb329ccf90e9d6b55c2f36e69f1c6bc5e6b82c5ac77908",
+      "proof": "corner-check-right.png"
+    }
+  },
+  "installation": "front and rear alignment follow the existing north/south topology; choose a collar only on a straight neighbor",
+  "runtime": "static Y-order and pixel alignment checks; production bindings unmodified",
+  "surfaceExample": {
+    "asset": "blank-runner-left.png",
+    "referenceSHA256": "0b8ba2beeb19c324426c46fc2326d03bddd050e9ef3b0a6e41fce2c06cf88fe7",
+    "pixelAnchorInMountedProof": [
+      54,
+      58
+    ],
+    "sourcePivot2x": [
+      16,
+      16
+    ],
+    "proof": "chain-with-cloth.png"
+  }
+}
