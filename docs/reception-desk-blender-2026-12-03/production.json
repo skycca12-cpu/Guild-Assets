@@ -1,0 +1,1155 @@
+{
+  "model": {
+    "blender": "4.3.2",
+    "engine": "BLENDER_EEVEE_NEXT",
+    "samples": 12,
+    "units": "1 BU = 1 m",
+    "dimensionsM": [
+      2.4,
+      0.85,
+      1.05
+    ],
+    "boundsM": [
+      [
+        -1.2000000476837158,
+        1.2000000476837158
+      ],
+      [
+        -0.42500001192092896,
+        0.42500001192092896
+      ],
+      [
+        0.0,
+        1.0499999523162842
+      ]
+    ],
+    "topThicknessM": 0.09,
+    "topEdgeBevelM": 0.015,
+    "plinthHeightM": 0.12,
+    "originM": [
+      0,
+      0,
+      0
+    ],
+    "meshes": 92,
+    "evaluatedTriangles": 5920,
+    "trianglesPerMesh": {
+      "Top plank 1": 108,
+      "Top plank 2": 44,
+      "Top plank 3": 44,
+      "Top plank 4": 44,
+      "Top plank 5": 108,
+      "Worktop seam substrate": 44,
+      "Oak post L front": 108,
+      "Foot L front": 108,
+      "Post cap L front": 44,
+      "Oak post L rear": 108,
+      "Foot L rear": 108,
+      "Post cap L rear": 44,
+      "Oak post R front": 108,
+      "Foot R front": 108,
+      "Post cap R front": 44,
+      "Oak post R rear": 108,
+      "Foot R rear": 108,
+      "Post cap R rear": 44,
+      "Front upper tenon rail": 108,
+      "Front setback plinth": 108,
+      "Rear upper tenon rail": 108,
+      "Rear setback plinth": 108,
+      "Side plinth return": 44,
+      "Side plinth return.001": 44,
+      "Front lower rail": 108,
+      "Front recessed backing boards": 44,
+      "Panel 1 perimeter": 108,
+      "Panel 1 sunk bead": 108,
+      "Panel 1 raised field": 108,
+      "Panel 1 lower molding lip": 44,
+      "Panel 2 perimeter": 108,
+      "Panel 2 sunk bead": 108,
+      "Panel 2 raised field": 108,
+      "Panel 2 lower molding lip": 44,
+      "Panel 3 perimeter": 108,
+      "Panel 3 sunk bead": 108,
+      "Panel 3 raised field": 108,
+      "Panel 3 lower molding lip": 44,
+      "Narrow front mullion": 108,
+      "Narrow front mullion.001": 108,
+      "Left side rail": 44,
+      "Left side rail.001": 44,
+      "Left side joint backing": 44,
+      "Left endboard 1": 108,
+      "Left endboard 2": 108,
+      "Right side rail": 44,
+      "Right side rail.001": 44,
+      "Right side joint backing": 44,
+      "Right endboard 1": 108,
+      "Right endboard 2": 108,
+      "Continuous rear lower shelf": 44,
+      "Recessed interior backing": 44,
+      "Staff compartment divider": 44,
+      "Staff compartment divider.001": 44,
+      "Rear right open shelf": 44,
+      "Drawer 1 bottom": 44,
+      "Drawer 1 face": 108,
+      "Drawer 2 bottom": 44,
+      "Drawer 2 face": 108,
+      "Drawer 3 bottom": 44,
+      "Drawer 3 face": 108,
+      "Drawer 4 bottom": 44,
+      "Drawer 4 face": 108,
+      "Drawer 5 bottom": 44,
+      "Drawer 5 face": 108,
+      "Knee-bay front edge": 44,
+      "Exposed oak mortise peg L front": 28,
+      "Exposed oak mortise peg L front.001": 28,
+      "Exposed oak mortise peg R front": 28,
+      "Exposed oak mortise peg R front.001": 28,
+      "Octagonal guild badge": 28,
+      "Recess in guild badge": 28,
+      "Small brass boss": 28,
+      "Side iron pin": 20,
+      "Side iron pin.001": 20,
+      "Side iron pin.002": 20,
+      "Side iron pin.003": 20,
+      "Handle 1 mount": 28,
+      "Handle 1 mount.001": 28,
+      "Handle 1 brass pull": 44,
+      "Handle 2 mount": 28,
+      "Handle 2 mount.001": 28,
+      "Handle 2 brass pull": 44,
+      "Handle 3 mount": 28,
+      "Handle 3 mount.001": 28,
+      "Handle 3 brass pull": 44,
+      "Handle 4 mount": 28,
+      "Handle 4 mount.001": 28,
+      "Handle 4 brass pull": 44,
+      "Handle 5 mount": 28,
+      "Handle 5 mount.001": 28,
+      "Handle 5 brass pull": 44
+    },
+    "azimuthsDeg": {
+      "front": 12,
+      "left": -78,
+      "back": 192,
+      "right": 102
+    },
+    "elevationDeg": 45,
+    "orthographicScaleM": 3.06,
+    "cameraDistanceM": 6,
+    "materials": [
+      "Wood_Top",
+      "Wood_Frame",
+      "Wood_Panel",
+      "Wood_Dark",
+      "Brass",
+      "Iron"
+    ],
+    "passes": {
+      "structure-front.png": {
+        "size": [
+          640,
+          640
+        ],
+        "floorOriginNormalizedTopLeft": [
+          0.5,
+          0.7000001668930054
+        ],
+        "seconds": 5.5,
+        "geometry": true,
+        "guides": {
+          "joint-1": [
+            [
+              0.11816422641277313,
+              0.460571825504303
+            ],
+            [
+              0.8469799757003784,
+              0.5701129734516144
+            ]
+          ],
+          "joint-2": [
+            [
+              0.12978284060955048,
+              0.4219205379486084
+            ],
+            [
+              0.8585985898971558,
+              0.5314616560935974
+            ]
+          ],
+          "joint-3": [
+            [
+              0.14140142500400543,
+              0.3832692503929138
+            ],
+            [
+              0.8702172040939331,
+              0.49281036853790283
+            ]
+          ],
+          "joint-4": [
+            [
+              0.1530200093984604,
+              0.34461796283721924
+            ],
+            [
+              0.8818357586860657,
+              0.45415908098220825
+            ]
+          ],
+          "edge-front": [
+            [
+              0.10487784445285797,
+              0.4943501949310303
+            ],
+            [
+              0.8400867581367493,
+              0.6048522293567657
+            ]
+          ],
+          "edge-rear": [
+            [
+              0.15991327166557312,
+              0.31126517057418823
+            ],
+            [
+              0.8951221704483032,
+              0.4217671751976013
+            ]
+          ]
+        }
+      },
+      "structure-back.png": {
+        "size": [
+          640,
+          640
+        ],
+        "floorOriginNormalizedTopLeft": [
+          0.4999999701976776,
+          0.7000000774860382
+        ],
+        "seconds": 4.72,
+        "geometry": true,
+        "guides": {
+          "joint-1": [
+            [
+              0.8818357586860657,
+              0.4541589617729187
+            ],
+            [
+              0.15301993489265442,
+              0.34461790323257446
+            ]
+          ],
+          "joint-2": [
+            [
+              0.8702171444892883,
+              0.4928102493286133
+            ],
+            [
+              0.14140130579471588,
+              0.38326919078826904
+            ]
+          ],
+          "joint-3": [
+            [
+              0.8585985898971558,
+              0.5314615666866302
+            ],
+            [
+              0.12978272140026093,
+              0.4219204783439636
+            ]
+          ],
+          "joint-4": [
+            [
+              0.8469799757003784,
+              0.5701128542423248
+            ],
+            [
+              0.11816414445638657,
+              0.4605717658996582
+            ]
+          ],
+          "edge-front": [
+            [
+              0.8951221704483032,
+              0.42176705598831177
+            ],
+            [
+              0.15991318225860596,
+              0.31126511096954346
+            ]
+          ],
+          "edge-rear": [
+            [
+              0.8400867581367493,
+              0.6048521101474762
+            ],
+            [
+              0.1048777624964714,
+              0.4943501353263855
+            ]
+          ]
+        }
+      },
+      "render-front.png": {
+        "size": [
+          1024,
+          1024
+        ],
+        "floorOriginNormalizedTopLeft": [
+          0.5,
+          0.7000001668930054
+        ],
+        "seconds": 9.18,
+        "geometry": false,
+        "guides": {
+          "joint-1": [
+            [
+              0.11816422641277313,
+              0.460571825504303
+            ],
+            [
+              0.8469799757003784,
+              0.5701129734516144
+            ]
+          ],
+          "joint-2": [
+            [
+              0.12978284060955048,
+              0.4219205379486084
+            ],
+            [
+              0.8585985898971558,
+              0.5314616560935974
+            ]
+          ],
+          "joint-3": [
+            [
+              0.14140142500400543,
+              0.3832692503929138
+            ],
+            [
+              0.8702172040939331,
+              0.49281036853790283
+            ]
+          ],
+          "joint-4": [
+            [
+              0.1530200093984604,
+              0.34461796283721924
+            ],
+            [
+              0.8818357586860657,
+              0.45415908098220825
+            ]
+          ],
+          "edge-front": [
+            [
+              0.10487784445285797,
+              0.4943501949310303
+            ],
+            [
+              0.8400867581367493,
+              0.6048522293567657
+            ]
+          ],
+          "edge-rear": [
+            [
+              0.15991327166557312,
+              0.31126517057418823
+            ],
+            [
+              0.8951221704483032,
+              0.4217671751976013
+            ]
+          ]
+        }
+      },
+      "render-left.png": {
+        "size": [
+          1024,
+          1024
+        ],
+        "floorOriginNormalizedTopLeft": [
+          0.4999995827674866,
+          0.7000001072883606
+        ],
+        "seconds": 6.62,
+        "geometry": false,
+        "guides": {
+          "joint-1": [
+            [
+              0.5045341849327087,
+              0.7273640632629395
+            ],
+            [
+              0.6594485640525818,
+              0.21201342344284058
+            ]
+          ],
+          "joint-2": [
+            [
+              0.4498730003833771,
+              0.7191484868526459
+            ],
+            [
+              0.6047874093055725,
+              0.2037978172302246
+            ]
+          ],
+          "joint-3": [
+            [
+              0.3952118158340454,
+              0.7109329104423523
+            ],
+            [
+              0.5501261949539185,
+              0.19558227062225342
+            ]
+          ],
+          "joint-4": [
+            [
+              0.34055063128471375,
+              0.7027173340320587
+            ],
+            [
+              0.4954650104045868,
+              0.18736672401428223
+            ]
+          ],
+          "edge-front": [
+            [
+              0.551323652267456,
+              0.7374521791934967
+            ],
+            [
+              0.7075969576835632,
+              0.2175809144973755
+            ]
+          ],
+          "edge-rear": [
+            [
+              0.2924022376537323,
+              0.6985363066196442
+            ],
+            [
+              0.4486755430698395,
+              0.17866504192352295
+            ]
+          ]
+        }
+      },
+      "render-back.png": {
+        "size": [
+          1024,
+          1024
+        ],
+        "floorOriginNormalizedTopLeft": [
+          0.4999999701976776,
+          0.7000000774860382
+        ],
+        "seconds": 8.03,
+        "geometry": false,
+        "guides": {
+          "joint-1": [
+            [
+              0.8818357586860657,
+              0.4541589617729187
+            ],
+            [
+              0.15301993489265442,
+              0.34461790323257446
+            ]
+          ],
+          "joint-2": [
+            [
+              0.8702171444892883,
+              0.4928102493286133
+            ],
+            [
+              0.14140130579471588,
+              0.38326919078826904
+            ]
+          ],
+          "joint-3": [
+            [
+              0.8585985898971558,
+              0.5314615666866302
+            ],
+            [
+              0.12978272140026093,
+              0.4219204783439636
+            ]
+          ],
+          "joint-4": [
+            [
+              0.8469799757003784,
+              0.5701128542423248
+            ],
+            [
+              0.11816414445638657,
+              0.4605717658996582
+            ]
+          ],
+          "edge-front": [
+            [
+              0.8951221704483032,
+              0.42176705598831177
+            ],
+            [
+              0.15991318225860596,
+              0.31126511096954346
+            ]
+          ],
+          "edge-rear": [
+            [
+              0.8400867581367493,
+              0.6048521101474762
+            ],
+            [
+              0.1048777624964714,
+              0.4943501353263855
+            ]
+          ]
+        }
+      },
+      "render-right.png": {
+        "size": [
+          1024,
+          1024
+        ],
+        "floorOriginNormalizedTopLeft": [
+          0.5000002980232239,
+          0.7000001072883606
+        ],
+        "seconds": 7.25,
+        "geometry": false,
+        "guides": {
+          "joint-1": [
+            [
+              0.4954657554626465,
+              0.187366783618927
+            ],
+            [
+              0.34055110812187195,
+              0.7027173042297363
+            ]
+          ],
+          "joint-2": [
+            [
+              0.5501269698143005,
+              0.19558238983154297
+            ],
+            [
+              0.3952122926712036,
+              0.7109329104423523
+            ]
+          ],
+          "joint-3": [
+            [
+              0.6047881245613098,
+              0.20379793643951416
+            ],
+            [
+              0.44987350702285767,
+              0.7191484868526459
+            ]
+          ],
+          "joint-4": [
+            [
+              0.6594493389129639,
+              0.21201354265213013
+            ],
+            [
+              0.5045347213745117,
+              0.7273640632629395
+            ]
+          ],
+          "edge-front": [
+            [
+              0.44867628812789917,
+              0.17866510152816772
+            ],
+            [
+              0.2924027442932129,
+              0.6985362768173218
+            ]
+          ],
+          "edge-rear": [
+            [
+              0.7075977325439453,
+              0.21758103370666504
+            ],
+            [
+              0.551324188709259,
+              0.7374522089958191
+            ]
+          ]
+        }
+      }
+    },
+    "contactShadow": "No floor plane in color passes. The game renders contact shadow separately."
+  },
+  "cameraStudies": {
+    "resolution": 384,
+    "samples": 6,
+    "passes": {
+      "angle-30.png": {
+        "size": [
+          384,
+          384
+        ],
+        "floorOriginNormalizedTopLeft": [
+          0.5000001192092896,
+          0.7000005841255188
+        ],
+        "seconds": 34.35,
+        "geometry": false
+      },
+      "angle-45.png": {
+        "size": [
+          384,
+          384
+        ],
+        "floorOriginNormalizedTopLeft": [
+          0.5,
+          0.7000001668930054
+        ],
+        "seconds": 3.14,
+        "geometry": false
+      },
+      "angle-60.png": {
+        "size": [
+          384,
+          384
+        ],
+        "floorOriginNormalizedTopLeft": [
+          0.5,
+          0.6999999284744263
+        ],
+        "seconds": 2.21,
+        "geometry": false
+      }
+    },
+    "selection": "45 degrees. The top plane and front panel remain legible together.",
+    "studiesWereRenderedBeforeThePlankJoinRefinement": true
+  },
+  "pixel": {
+    "cropPxByView": {
+      "front": [
+        69,
+        291,
+        955,
+        872
+      ],
+      "back": [
+        69,
+        291,
+        955,
+        872
+      ],
+      "left": [
+        69,
+        150,
+        955,
+        1014
+      ],
+      "right": [
+        69,
+        150,
+        955,
+        1014
+      ]
+    },
+    "logicalDrawBoxPx": [
+      48,
+      16
+    ],
+    "fixedCanvas": true,
+    "variants": {
+      "front-48.png": {
+        "layoutSize": [
+          48,
+          16
+        ],
+        "rgbaSize": [
+          48,
+          48
+        ],
+        "visibleLayoutBounds": [
+          1,
+          1,
+          47,
+          16
+        ],
+        "colors": 15,
+        "clusterMerges": 10,
+        "finishedContourPixels": 50,
+        "guidedWorktopPixels": 81,
+        "alphaBins": [
+          0,
+          255
+        ]
+      },
+      "front-96.png": {
+        "layoutSize": [
+          96,
+          32
+        ],
+        "rgbaSize": [
+          96,
+          96
+        ],
+        "visibleLayoutBounds": [
+          2,
+          1,
+          94,
+          31
+        ],
+        "colors": 15,
+        "clusterMerges": 19,
+        "finishedContourPixels": 95,
+        "guidedWorktopPixels": 280,
+        "alphaBins": [
+          0,
+          255
+        ]
+      },
+      "front-192.png": {
+        "layoutSize": [
+          192,
+          64
+        ],
+        "rgbaSize": [
+          192,
+          192
+        ],
+        "visibleLayoutBounds": [
+          5,
+          3,
+          187,
+          62
+        ],
+        "colors": 15,
+        "clusterMerges": 35,
+        "finishedContourPixels": 163,
+        "guidedWorktopPixels": 551,
+        "alphaBins": [
+          0,
+          255
+        ]
+      },
+      "left-48.png": {
+        "layoutSize": [
+          48,
+          16
+        ],
+        "rgbaSize": [
+          48,
+          48
+        ],
+        "visibleLayoutBounds": [
+          12,
+          0,
+          36,
+          16
+        ],
+        "colors": 13,
+        "clusterMerges": 25,
+        "finishedContourPixels": 22,
+        "guidedWorktopPixels": 26,
+        "alphaBins": [
+          0,
+          255
+        ]
+      },
+      "left-96.png": {
+        "layoutSize": [
+          96,
+          32
+        ],
+        "rgbaSize": [
+          96,
+          96
+        ],
+        "visibleLayoutBounds": [
+          24,
+          1,
+          72,
+          31
+        ],
+        "colors": 15,
+        "clusterMerges": 11,
+        "finishedContourPixels": 54,
+        "guidedWorktopPixels": 80,
+        "alphaBins": [
+          0,
+          255
+        ]
+      },
+      "left-192.png": {
+        "layoutSize": [
+          192,
+          64
+        ],
+        "rgbaSize": [
+          192,
+          192
+        ],
+        "visibleLayoutBounds": [
+          48,
+          2,
+          144,
+          63
+        ],
+        "colors": 15,
+        "clusterMerges": 108,
+        "finishedContourPixels": 81,
+        "guidedWorktopPixels": 98,
+        "alphaBins": [
+          0,
+          255
+        ]
+      },
+      "back-48.png": {
+        "layoutSize": [
+          48,
+          16
+        ],
+        "rgbaSize": [
+          48,
+          48
+        ],
+        "visibleLayoutBounds": [
+          1,
+          1,
+          47,
+          16
+        ],
+        "colors": 15,
+        "clusterMerges": 2,
+        "finishedContourPixels": 49,
+        "guidedWorktopPixels": 86,
+        "alphaBins": [
+          0,
+          255
+        ]
+      },
+      "back-96.png": {
+        "layoutSize": [
+          96,
+          32
+        ],
+        "rgbaSize": [
+          96,
+          96
+        ],
+        "visibleLayoutBounds": [
+          2,
+          1,
+          94,
+          31
+        ],
+        "colors": 15,
+        "clusterMerges": 10,
+        "finishedContourPixels": 104,
+        "guidedWorktopPixels": 278,
+        "alphaBins": [
+          0,
+          255
+        ]
+      },
+      "back-192.png": {
+        "layoutSize": [
+          192,
+          64
+        ],
+        "rgbaSize": [
+          192,
+          192
+        ],
+        "visibleLayoutBounds": [
+          5,
+          3,
+          187,
+          62
+        ],
+        "colors": 15,
+        "clusterMerges": 29,
+        "finishedContourPixels": 216,
+        "guidedWorktopPixels": 537,
+        "alphaBins": [
+          0,
+          255
+        ]
+      },
+      "right-48.png": {
+        "layoutSize": [
+          48,
+          16
+        ],
+        "rgbaSize": [
+          48,
+          48
+        ],
+        "visibleLayoutBounds": [
+          12,
+          0,
+          36,
+          16
+        ],
+        "colors": 14,
+        "clusterMerges": 32,
+        "finishedContourPixels": 22,
+        "guidedWorktopPixels": 27,
+        "alphaBins": [
+          0,
+          255
+        ]
+      },
+      "right-96.png": {
+        "layoutSize": [
+          96,
+          32
+        ],
+        "rgbaSize": [
+          96,
+          96
+        ],
+        "visibleLayoutBounds": [
+          24,
+          1,
+          72,
+          31
+        ],
+        "colors": 15,
+        "clusterMerges": 19,
+        "finishedContourPixels": 51,
+        "guidedWorktopPixels": 80,
+        "alphaBins": [
+          0,
+          255
+        ]
+      },
+      "right-192.png": {
+        "layoutSize": [
+          192,
+          64
+        ],
+        "rgbaSize": [
+          192,
+          192
+        ],
+        "visibleLayoutBounds": [
+          48,
+          2,
+          144,
+          63
+        ],
+        "colors": 15,
+        "clusterMerges": 89,
+        "finishedContourPixels": 72,
+        "guidedWorktopPixels": 116,
+        "alphaBins": [
+          0,
+          255
+        ]
+      }
+    },
+    "dither": false,
+    "alpha": "binary straight alpha",
+    "paletteRGB": {
+      "oak": [
+        [
+          38,
+          27,
+          25
+        ],
+        [
+          51,
+          35,
+          31
+        ],
+        [
+          65,
+          43,
+          34
+        ],
+        [
+          79,
+          52,
+          38
+        ],
+        [
+          94,
+          62,
+          43
+        ],
+        [
+          108,
+          70,
+          46
+        ],
+        [
+          122,
+          82,
+          51
+        ],
+        [
+          133,
+          93,
+          57
+        ],
+        [
+          148,
+          104,
+          62
+        ],
+        [
+          157,
+          117,
+          75
+        ],
+        [
+          171,
+          128,
+          82
+        ],
+        [
+          180,
+          142,
+          95
+        ],
+        [
+          195,
+          155,
+          109
+        ],
+        [
+          205,
+          169,
+          123
+        ],
+        [
+          221,
+          184,
+          140
+        ],
+        [
+          230,
+          200,
+          159
+        ],
+        [
+          241,
+          215,
+          176
+        ]
+      ],
+      "metal": [
+        [
+          56,
+          48,
+          43
+        ],
+        [
+          76,
+          67,
+          57
+        ],
+        [
+          112,
+          94,
+          60
+        ],
+        [
+          146,
+          118,
+          64
+        ],
+        [
+          179,
+          145,
+          76
+        ],
+        [
+          210,
+          177,
+          111
+        ],
+        [
+          237,
+          209,
+          140
+        ]
+      ]
+    }
+  },
+  "environment": {
+    "blender": "4.3.2",
+    "bpy": "Blender bundled Python",
+    "pillow": "13.0.0",
+    "pixelEditorsAvailable": [
+      "GIMP 3.0.4",
+      "ImageMagick 7.1.1-43"
+    ],
+    "pixelEditorUsed": "Pillow",
+    "gpuContext": "Headless Eevee Next"
+  },
+  "execution": {
+    "smoke": "96×96 RGBA saved, exit 0",
+    "finalRender": "all four originals plus two clay plates, exit 0",
+    "modelReopen": "exit 0; dimensions at build, meshes and material slots checked",
+    "gameCapture": "8 captures, no pageerror. The saved game and renderer files were untouched.",
+    "notes": [
+      {
+        "warning": "EGL_BAD_MATCH",
+        "effect": "Eevee completed in the background and saved the requested PNGs."
+      },
+      {
+        "warning": "Initial Blender extensions cache ENOSPC",
+        "effect": "Moved Blender config, extension, shader and scratch paths into writable space; final render completed."
+      }
+    ],
+    "logs": [
+      "smoke.log",
+      "studies.log",
+      "render-final.log",
+      "reopen.log"
+    ]
+  },
+  "binding": {
+    "assetId": "guild-1-03",
+    "approvedSha256": "38b7f5e3c3898d462089062b9d47bb7d5a1fbbc73d5df84678a843077b4610ad",
+    "tileFootprint": [
+      3,
+      1
+    ],
+    "drawBoxLogicalPx": [
+      48,
+      16
+    ],
+    "approvedArtAnchorPx": [
+      24,
+      46
+    ],
+    "runtimeDrawOffsetLogicalPx": [
+      0,
+      0
+    ],
+    "gameCaptureCommit": "36f14945749a7ef03ea09029e6563e834dfe7231",
+    "collisionOrInteractionChange": false,
+    "gameCaptureFacing": "down",
+    "otherFacings": "raw render and pixel review only",
+    "productionBinding": false,
+    "status": "independent review pending",
+    "recommendation": "front-192.png"
+  },
+  "commands": [
+    "blender -b --factory-startup -t 4 --python-exit-code 2 --python create_reception_counter.py -- --output angle-tests --plates studies --samples 6",
+    "blender -b --factory-startup -t 4 --python-exit-code 2 --python create_reception_counter.py -- --output renders --angle 45 --samples 12",
+    "python pixel_postprocess.py --renders renders --output pixel"
+  ]
+}

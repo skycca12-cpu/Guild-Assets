@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>오크 접수대 · Blender 픽셀 제작 실험</title>
+<style>
+:root{color-scheme:dark;--text:#f4e8d7;--soft:#d2c4b1;--link:#f6c784;--base:#1c1916;--paper:#28231e;--border:#675542}
+*{box-sizing:border-box}
+body{margin:0;background:var(--base);color:var(--text);font:1rem/1.65 system-ui,sans-serif}
+main{max-width:1220px;margin:auto;padding:2rem 1rem 5rem}
+header{max-width:850px;margin:0 0 2rem} h1,h2{line-height:1.18;word-break:keep-all} h1{font-size:clamp(2.15rem,6vw,4rem);margin:.6rem 0 1rem} h2{font-size:clamp(1.45rem,3vw,2.05rem);margin:2.7rem 0 1rem}
+p{max-width:76ch;color:var(--soft)} a{color:var(--link);text-underline-offset:.25em} a:focus-visible{outline:2px solid var(--link);outline-offset:4px}
+img{display:block;width:100%;height:auto} .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,235px),1fr));gap:1rem;margin:.9rem 0}
+figure{margin:0;background:var(--paper);border:1px solid var(--border);border-radius:.4rem;overflow:hidden} figcaption{padding:.5rem .75rem}
+.pixel img{image-rendering:pixelated}
+.card-img{background:#3a322b}
+.two{grid-template-columns:repeat(auto-fit,minmax(min(100%,345px),1fr))}
+.toplink{display:inline-block;margin:.1rem 1rem .1rem 0}
+.tablewrap,.wide{overflow:auto}.wide img{min-width:680px}
+table{border-collapse:collapse;min-width:480px} th,td{padding:.55rem .82rem;border-bottom:1px solid var(--border);text-align:left}
+details{margin-top:1rem} summary{cursor:pointer;color:var(--link)}
+li{margin:.4rem 0} code{color:var(--text);overflow-wrap:anywhere} pre{overflow:auto;background:var(--paper);padding:1rem;border:1px solid var(--border)}
+</style>
+</head>
+<body><main>
+<nav><a href="../furniture-series/">가구 제작 현황</a> · <a href="../reception-desk-review-2026-12-03/">이전 직접 작화 실험</a></nav>
+<header>
+<h1>모험가 길드 오크 접수대</h1>
+<p>Blender 메쉬로 만든 접수대 한 종의 네 방향을 Eevee로 렌더링하고, 게임용 픽셀 PNG로 마감했습니다. 정면의 인게임 후보는 192×192입니다. 독립 검수 대기 상태입니다.</p>
+<a class="toplink" href="reception_counter.blend" download>Blender 모델 다운로드</a>
+<a class="toplink" href="front-192.png" download>정면 192×192 PNG</a>
+<a class="toplink" href="production.json">규격과 재현 방법 JSON</a>
+</header>
+<section>
+<h2>실제 게임 해상도 비교</h2>
+<figure class="wide"><a href="game-comparison.png"><img src="game-comparison.png" alt="같은 실제 게임 접수실에서 승인 원본, 48×48, 96×96, 192×192를 기본 배율과 3배에서 비교" width="1952" height="1100"></a><figcaption>왼쪽부터 승인 원본, 48×48, 96×96, 192×192. 위는 게임 기본 배율, 아래는 카메라 3배입니다.</figcaption></figure>
+<p>같은 3×1칸과 48×16 논리 픽셀 상자에 렌더했습니다. 48×48에서는 정면 패널과 손잡이가 뭉칩니다. 96×96에서는 전면 구조가 읽히며 192×192에서는 장부 접합부와 세 패널 경계가 더 뚜렷합니다. 세 해상도 모두 픽셀 보간을 끈 같은 렌더러를 사용했습니다.</p>
+<div class="tablewrap">
+<table>
+<caption>실제 게임 개별 PNG</caption>
+<thead><tr><th>에셋</th><th>기본 배율</th><th>카메라 3배</th></tr></thead>
+<tbody><tr><th>기존 승인</th><td><a href="reception-current-x1.png">기존 승인 · 1배 PNG</a></td><td><a href="reception-current-x3.png">기존 승인 · 3배 PNG</a></td></tr>
+<tr><th>48×48</th><td><a href="reception-standard-x1.png">48×48 · 1배 PNG</a></td><td><a href="reception-standard-x3.png">48×48 · 3배 PNG</a></td></tr>
+<tr><th>96×96</th><td><a href="reception-double-x1.png">96×96 · 1배 PNG</a></td><td><a href="reception-double-x3.png">96×96 · 3배 PNG</a></td></tr>
+<tr><th>192×192</th><td><a href="reception-quad-x1.png">192×192 · 1배 PNG</a></td><td><a href="reception-quad-x3.png">192×192 · 3배 PNG</a></td></tr></tbody>
+</table>
+</div>
+<p>승인 목재 바닥과 보호 엘레나 v2를 사용했습니다. 개발 빌드의 소피아와 승인 대기 중인 목조 벽도 장면에 표시됩니다. 기존 접수대와 후보의 화면 차이는 접수대 표시 상자 안에만 존재했습니다. 정면은 실제 게임에서 캡처했고, 옆면과 후면은 원본 및 픽셀 스프라이트로 검수했습니다. <a href="capture.json">게임 캡처 증거 JSON</a></p>
+</section>
+<section>
+<h2>네 방향 원본과 모델 구조</h2>
+<div class="grid"><figure><a href="render-front.png"><img class="card-img" src="render-front.png" loading="lazy" alt="오크 접수대 정면 Eevee 원본"></a><figcaption>정면 · 1024×1024 RGBA</figcaption></figure>
+<figure><a href="render-left.png"><img class="card-img" src="render-left.png" loading="lazy" alt="오크 접수대 좌측 Eevee 원본"></a><figcaption>좌측 · 1024×1024 RGBA</figcaption></figure>
+<figure><a href="render-back.png"><img class="card-img" src="render-back.png" loading="lazy" alt="오크 접수대 후면 Eevee 원본"></a><figcaption>후면 · 1024×1024 RGBA</figcaption></figure>
+<figure><a href="render-right.png"><img class="card-img" src="render-right.png" loading="lazy" alt="오크 접수대 우측 Eevee 원본"></a><figcaption>우측 · 1024×1024 RGBA</figcaption></figure></div>
+<div class="grid two">
+<figure><a href="structure-front.png"><img class="card-img" src="structure-front.png" loading="lazy" alt="정면 구조용 클레이 렌더의 상판, 보강목, 기둥 및 받침대"></a><figcaption>재질을 숨긴 정면 구조</figcaption></figure>
+<figure><a href="structure-back.png"><img class="card-img" src="structure-back.png" loading="lazy" alt="후면 구조용 클레이 렌더의 실제 수납칸과 서랍"></a><figcaption>재질을 숨긴 후면 수납 구조</figcaption></figure>
+</div>
+<p>상판 판재 5개와 정면 패널 3개, 기둥·보강목·받침대, 좌우 측판, 후면의 열린 수납칸과 서랍 5개를 독립 메쉬로 모델링했습니다. 목재와 금속을 포함한 6개 머티리얼을 사용했습니다. 황동 손잡이와 단철 고정편은 목재와 다른 러프니스·메탈릭 값으로 설정했습니다. 상판은 폭 방향, 기둥은 수직으로 나뭇결이 이어집니다.</p>
+<details><summary>30도·45도·60도 투영 비교</summary><div class="grid"><figure><a href="angle-30.png"><img class="card-img" src="angle-30.png" alt="오크 접수대 카메라 30도 시험" loading="lazy"></a><figcaption>30도</figcaption></figure>
+<figure><a href="angle-45.png"><img class="card-img" src="angle-45.png" alt="오크 접수대 카메라 45도 시험" loading="lazy"></a><figcaption>45도</figcaption></figure>
+<figure><a href="angle-60.png"><img class="card-img" src="angle-60.png" alt="오크 접수대 카메라 60도 시험" loading="lazy"></a><figcaption>60도</figcaption></figure></div>
+<p>판재 간격 최종 조정 전의 각도 실험입니다. 45도에서는 30도보다 상판 깊이가 잘 보이고, 60도보다 정면 수납 구조가 또렷합니다. 네 방향 최종 렌더의 광원, 카메라 높이·거리·스케일 및 바닥 원점은 동일합니다.</p></details>
+</section>
+<section>
+<h2>픽셀 변환 후보</h2>
+<figure class="wide pixel"><a href="pixel-comparison.png"><img src="pixel-comparison.png" alt="기존 접수대와 세 해상도 후보를 같은 비율로 펼쳐 비교" loading="lazy"></a><figcaption>기존 승인 PNG와 새 작업물의 실제 표시 비율. 아래 작은 이미지로 직원 쪽 수납 구조도 비교할 수 있습니다.</figcaption></figure>
+<p>게임용 파일은 기존과 같은 정사각형 포맷입니다. 미리보기는 48×16 표시 비율로 펼친 이미지입니다. 판재의 실제 투영선을 따라 짧고 길이가 다른 픽셀 덩어리로 접합부와 모서리를 보정했습니다. 투명도는 0과 255로 정리했고, 팔레트 매핑과 외곽선 보정에 디더링은 사용하지 않았습니다.</p>
+<div class="tablewrap"><table>
+<caption>방향별 투명 PNG 다운로드</caption>
+<thead><tr><th>방향</th><th>48×48</th><th>96×96</th><th>192×192</th></tr></thead>
+<tbody><tr><th>정면</th><td><a href="front-48.png">48 PNG</a></td><td><a href="front-96.png">96 PNG</a></td><td><a href="front-192.png">192 PNG</a></td></tr>
+<tr><th>좌측</th><td><a href="left-48.png">48 PNG</a></td><td><a href="left-96.png">96 PNG</a></td><td><a href="left-192.png">192 PNG</a></td></tr>
+<tr><th>후면</th><td><a href="back-48.png">48 PNG</a></td><td><a href="back-96.png">96 PNG</a></td><td><a href="back-192.png">192 PNG</a></td></tr>
+<tr><th>우측</th><td><a href="right-48.png">48 PNG</a></td><td><a href="right-96.png">96 PNG</a></td><td><a href="right-192.png">192 PNG</a></td></tr></tbody></table></div>
+<p><a href="original-approved-48.png">기존 승인 원본 PNG</a></p>
+</section>
+<section>
+<h2>실행 및 재현</h2>
+<p>Blender 4.3.2 번들 bpy와 Eevee Next를 Background Mode에서 실행했습니다. 모델은 폭 2.40m, 깊이 0.85m, 높이 1.05m입니다. 메쉬 92개, 베벨 포함 삼각형 5,920개이며 원점은 바닥 중심입니다. PNG에는 바닥 접촉 그림자를 굽지 않아 게임 조명과 중복되지 않습니다. Pillow 13.0.0으로 픽셀 PNG를 내보냈고, GIMP 3.0.4와 ImageMagick 설치도 확인했습니다.</p>
+<p>헤드리스 초기화에서 EGL 경고가 발생했으나 Eevee가 렌더를 마쳤습니다. 초기 확장 캐시의 저장 공간 오류는 Blender 설정과 캐시 위치를 작업 폴더로 옮겨 해결했습니다. 저장된 .blend를 다시 열어 메쉬와 카메라, 머티리얼을 검증했습니다.</p>
+<pre><code>blender -b --factory-startup -t 4 --python-exit-code 2 --python create_reception_counter.py -- --output renders --angle 45 --samples 12
+python pixel_postprocess.py --renders renders --output pixel</code></pre>
+<ul>
+<li><a href="create_reception_counter.py" download>Blender 제작 스크립트</a> · <a href="pixel_postprocess.py" download>픽셀 후처리 스크립트</a> · <a href="capture_desk.mjs" download>실제 게임 캡처 스크립트</a></li>
+<li><a href="smoke.log">Eevee 초기 실행</a> · <a href="studies.log">각도 실험 로그</a> · <a href="render-final.log">최종 렌더 로그</a> · <a href="reopen.log">모델 재열기 로그</a></li>
+<li><a href="production.json">모델·렌더·픽셀 규격 및 실행 결과</a> · <a href="files-sha256.json">게시 파일 SHA-256</a></li>
+</ul>
+<p>승인 원본과 <code>guild-1-03</code> ID, 충돌 범위, 상호작용 좌표, 배치 오프셋을 유지했습니다. 정식 게임 등록은 독립 검수 이후입니다.</p>
+</section>
+</main></body></html>
