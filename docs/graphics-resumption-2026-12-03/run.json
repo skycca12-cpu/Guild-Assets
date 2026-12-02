@@ -1,0 +1,43 @@
+{
+  "dateKst": "2026-12-03",
+  "run": "manual_graphics_resumption",
+  "sourceCommit": "15b4ce68a23cb661d8e409943170259f224c932e",
+  "ruleset": "motion-v1",
+  "publishedCandidateCounts": {
+    "replacementAnimationFrames": 30,
+    "newPrototypeAnimationFrames": 16,
+    "furniturePngs": 12,
+    "reinspectedExistingFrames": 24,
+    "reusedExistingDirectionalCells": 28,
+    "newIndependentlyApprovedFrames": 0,
+    "newUserApprovedAssets": 0
+  },
+  "independentReview": {
+    "adventurer-05-action-01": "pending",
+    "adventurer-05-action-02": "pending",
+    "adventurer-05-action-04": "pending",
+    "adventurer-05-action-10": "pending",
+    "belpina-reception-05": "pending",
+    "belpina-reception-06": "pending",
+    "belpina-reception-07": "pending",
+    "belpina-run-down": "existing_review_retained",
+    "belpina-run-up": "existing_review_retained",
+    "lilith-sit": "pending",
+    "lilith-stand": "pending"
+  },
+  "next": {
+    "priority": [
+      15,
+      14,
+      13
+    ],
+    "furniture": "material and room review until independent quality gate",
+    "arcade": "verify cabinet orientations and control anchors before artwork binding",
+    "catalog": "use registered left-to-right direction and match the existing species identifiers before deduplication"
+  },
+  "regression": {
+    "script": "npm run qa:suite",
+    "passed": 15,
+    "failed": 0
+  }
+}
