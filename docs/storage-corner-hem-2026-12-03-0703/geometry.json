@@ -1,0 +1,322 @@
+{
+  "basis": "ee3c55696fbe9f0a4f2cf48c1e082435bb441a73",
+  "kind": "static-review-candidate",
+  "corners": {
+    "down": {
+      "canvas2x": [
+        32,
+        48
+      ],
+      "floorPivot2x": [
+        16,
+        30
+      ],
+      "tileFootprint": [
+        1,
+        1
+      ],
+      "openGridEdges": [
+        "north",
+        "east"
+      ],
+      "logicalDrawSize": [
+        16,
+        24
+      ],
+      "sourceSHA256": "274c1cee1e125d95749cb22a0ff3c1309b72d9ac8733be83abfde2b2675ecfca",
+      "candidateSHA256": "2b2e655bc75d7e098eff37edd52d9900f2780e7539be18f60d51bf17c0fe3ffe",
+      "changedInteriorPixels": 25,
+      "matchingOrderPermutations": 6,
+      "preservedRegions": [
+        [
+          25,
+          5,
+          31,
+          27
+        ],
+        [
+          0,
+          0,
+          32,
+          3
+        ],
+        [
+          0,
+          28,
+          32,
+          48
+        ]
+      ],
+      "alphaUnchanged": true,
+      "proof": "join-down.png",
+      "mountProof": {
+        "runner": "down",
+        "runnerAnchor2x": [
+          16,
+          10
+        ],
+        "tray": "left",
+        "trayAnchor2x": [
+          16,
+          17
+        ],
+        "traySourceSHA256": "69188690e2f8387f2471ea4a7a4432507f05b6bc29a5bb64ebb532d19232da83",
+        "trayPixelsOnSupport": 217,
+        "runnerPixelsOnWood": 205,
+        "foldedHemPixelsBelowTopLip": 2,
+        "propOverlaps": 0,
+        "transparentSurfaceOverlaps": 0
+      }
+    },
+    "left": {
+      "canvas2x": [
+        32,
+        48
+      ],
+      "floorPivot2x": [
+        16,
+        30
+      ],
+      "tileFootprint": [
+        1,
+        1
+      ],
+      "openGridEdges": [
+        "north",
+        "west"
+      ],
+      "logicalDrawSize": [
+        16,
+        24
+      ],
+      "sourceSHA256": "b4a155c396cc195ae4582003586ab235c68ee3b6294fb752cec926c584d14a20",
+      "candidateSHA256": "88369d23e271b26eefd6bfe07b74cb8f354099006dee6e6b3fb861f545da0592",
+      "changedInteriorPixels": 32,
+      "matchingOrderPermutations": 6,
+      "preservedRegions": [
+        [
+          0,
+          5,
+          4,
+          27
+        ],
+        [
+          0,
+          0,
+          32,
+          3
+        ],
+        [
+          0,
+          28,
+          32,
+          48
+        ]
+      ],
+      "alphaUnchanged": true,
+      "proof": "join-left.png",
+      "mountProof": {
+        "runner": "up",
+        "runnerAnchor2x": [
+          16,
+          10
+        ],
+        "tray": "left",
+        "trayAnchor2x": [
+          16,
+          17
+        ],
+        "traySourceSHA256": "69188690e2f8387f2471ea4a7a4432507f05b6bc29a5bb64ebb532d19232da83",
+        "trayPixelsOnSupport": 217,
+        "runnerPixelsOnWood": 205,
+        "foldedHemPixelsBelowTopLip": 2,
+        "propOverlaps": 0,
+        "transparentSurfaceOverlaps": 0
+      }
+    },
+    "up": {
+      "canvas2x": [
+        32,
+        48
+      ],
+      "floorPivot2x": [
+        16,
+        30
+      ],
+      "tileFootprint": [
+        1,
+        1
+      ],
+      "openGridEdges": [
+        "south",
+        "west"
+      ],
+      "logicalDrawSize": [
+        16,
+        24
+      ],
+      "sourceSHA256": "274e7a5eaac0a1cd7d80477e176613d01675ce23e91650718af3585dd9bcd152",
+      "candidateSHA256": "94c1b7f4c733665ba3150cabef71b5a21af2ca3c1abc75407f37f1f1874b73e3",
+      "changedInteriorPixels": 47,
+      "matchingOrderPermutations": 6,
+      "preservedRegions": [
+        [
+          0,
+          5,
+          4,
+          27
+        ],
+        [
+          0,
+          34,
+          32,
+          48
+        ]
+      ],
+      "alphaUnchanged": true,
+      "proof": "join-up.png",
+      "mountProof": {
+        "runner": "up",
+        "runnerAnchor2x": [
+          16,
+          10
+        ],
+        "tray": "right",
+        "trayAnchor2x": [
+          16,
+          17
+        ],
+        "traySourceSHA256": "48ec9330bdd57e572ecbd5584a4bea1a886daab82f43ab6a0baede78a0e9adcf",
+        "trayPixelsOnSupport": 217,
+        "runnerPixelsOnWood": 205,
+        "foldedHemPixelsBelowTopLip": 2,
+        "propOverlaps": 0,
+        "transparentSurfaceOverlaps": 0
+      }
+    },
+    "right": {
+      "canvas2x": [
+        32,
+        48
+      ],
+      "floorPivot2x": [
+        16,
+        30
+      ],
+      "tileFootprint": [
+        1,
+        1
+      ],
+      "openGridEdges": [
+        "south",
+        "east"
+      ],
+      "logicalDrawSize": [
+        16,
+        24
+      ],
+      "sourceSHA256": "dabe93505e5727b682bb329ccf90e9d6b55c2f36e69f1c6bc5e6b82c5ac77908",
+      "candidateSHA256": "4e631add618389db17933a33c3efb220f538a7d66f7446da0feddb424c683c4b",
+      "changedInteriorPixels": 47,
+      "matchingOrderPermutations": 6,
+      "preservedRegions": [
+        [
+          28,
+          5,
+          32,
+          27
+        ],
+        [
+          0,
+          34,
+          32,
+          48
+        ]
+      ],
+      "alphaUnchanged": true,
+      "proof": "join-right.png",
+      "mountProof": {
+        "runner": "down",
+        "runnerAnchor2x": [
+          16,
+          10
+        ],
+        "tray": "right",
+        "trayAnchor2x": [
+          16,
+          17
+        ],
+        "traySourceSHA256": "48ec9330bdd57e572ecbd5584a4bea1a886daab82f43ab6a0baede78a0e9adcf",
+        "trayPixelsOnSupport": 217,
+        "runnerPixelsOnWood": 205,
+        "foldedHemPixelsBelowTopLip": 2,
+        "propOverlaps": 0,
+        "transparentSurfaceOverlaps": 0
+      }
+    }
+  },
+  "runners": {
+    "down": {
+      "sourceSHA256": "80591f3e39de65ca02185c1f319b370f700a1276edbf82492ed9e8714477651e",
+      "candidateSHA256": "f0003b1dc18271ed4506aaa4fa56b343d997a355059ce8a0912764be75d3d2e5",
+      "propPivot2x": [
+        16,
+        16
+      ],
+      "cabinetAnchor2x": [
+        31,
+        8
+      ],
+      "alphaUnchanged": true,
+      "changedPixels": 35,
+      "opaquePixels": 205
+    },
+    "left": {
+      "sourceSHA256": "0b8ba2beeb19c324426c46fc2326d03bddd050e9ef3b0a6e41fce2c06cf88fe7",
+      "candidateSHA256": "88db080b6fbd81fdd49b5e3d15692e13358d1a3505c40813ae20b421718e3978",
+      "propPivot2x": [
+        16,
+        16
+      ],
+      "cabinetAnchor2x": [
+        16,
+        27
+      ],
+      "alphaUnchanged": true,
+      "changedPixels": 30,
+      "opaquePixels": 259
+    },
+    "up": {
+      "sourceSHA256": "a0f3fb13057eb851708ddf301dd86bbd6e2990507479c86cefc15a093fc4bc83",
+      "candidateSHA256": "035e3ed4a9ba39335ccc8dc825619e219e7dde4f79a238381b8dac9b471eb416",
+      "propPivot2x": [
+        16,
+        16
+      ],
+      "cabinetAnchor2x": [
+        31,
+        8
+      ],
+      "alphaUnchanged": true,
+      "changedPixels": 29,
+      "opaquePixels": 205
+    },
+    "right": {
+      "sourceSHA256": "da28526996daba6ae4f6f4f573f2fbf1bec95e621f7056093b177f33a6c6d92f",
+      "candidateSHA256": "ac2a18d3d01ef85d13778c866808ca86d61b23b0f70c864522cd1cdf12a2ae07",
+      "propPivot2x": [
+        16,
+        16
+      ],
+      "cabinetAnchor2x": [
+        16,
+        27
+      ],
+      "alphaUnchanged": true,
+      "changedPixels": 28,
+      "opaquePixels": 259
+    }
+  },
+  "motionCompleted": 0,
+  "integration": "pending"
+}

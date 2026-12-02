@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>오크 코너와 무문양 천 검수</title>
+<style>:root{color-scheme:dark}body{max-width:850px;padding:1.5rem;margin:auto;background:#26312c;color:#f2ead8;font:1rem/1.6 system-ui}a{color:#f2c994}h1,h2{line-height:1.2}figure{margin:1rem 0;border:1px solid #637366;background:#3c4944;border-radius:7px;overflow:hidden}figure img{display:block;max-width:100%;height:auto;image-rendering:pixelated}figcaption{padding:.55rem .85rem}table{border-collapse:collapse}td,th{text-align:left;padding:.35rem .8rem;border-bottom:1px solid #647366}</style>
+<nav><a href="../furniture-series/">가구 제작 현황</a> · <a href="../storage-connector-layers-2026-12-03-0603/">연결·끝판 규격</a></nav>
+<h1>오크 코너와 무문양 천</h1>
+<p>독립 검수에서 읽기 어렵다고 지적한 코너 안쪽의 나뭇결과 수직면 경계를 보정했습니다. 코너는 1×1칸, 32×48 원본, 논리 16×24와 바닥 피벗 [16,30]을 사용합니다. 무문양 천은 32×32 원본과 [16,16] 소품 피벗을 유지했습니다.</p>
+<figure><a href="corner-before-after.png"><img src="corner-before-after.png" alt="네 코너 기존 후보와 개선 후보의 동일 논리 크기 및 확대 비교"></a><figcaption>정면과 왼쪽 방향의 밝은 결이 상판 안에서 끝나도록 수정했습니다. 안쪽 수직면에는 어두운 접촉선을 남겼습니다.</figcaption></figure>
+<figure><a href="runner-before-after.png"><img src="runner-before-after.png" alt="네 방향 무문양 천의 기존과 접힌 끝 보정 비교"></a><figcaption>천 끝의 접힘과 눌린 봉제선을 보정했습니다.</figcaption></figure>
+<figure><a href="room-comparison.png"><img src="room-comparison.png" alt="기존 바닥 캡처 위에 코너와 분리된 천과 쟁반을 배치한 전후 정적 합성"></a><figcaption>기존 게임 바닥 캡처 위에 논리 배율로 합성했습니다. 천은 수평 팔, 쟁반은 수직 팔에 서로 독립적으로 배치했습니다.</figcaption></figure>
+<h2>원본 PNG</h2>
+<table><thead><tr><th>방향</th><th>코너</th><th>무문양 천</th><th>연결 조립</th></tr></thead><tbody>
+<tr><td>정면</td><td><a href="oak-corner-miter-down.png">PNG</a></td><td><a href="blank-runner-hem-down.png">PNG</a></td><td><a href="join-down.png">PNG</a></td></tr>
+<tr><td>왼쪽</td><td><a href="oak-corner-miter-left.png">PNG</a></td><td><a href="blank-runner-hem-left.png">PNG</a></td><td><a href="join-left.png">PNG</a></td></tr>
+<tr><td>후면</td><td><a href="oak-corner-miter-up.png">PNG</a></td><td><a href="blank-runner-hem-up.png">PNG</a></td><td><a href="join-up.png">PNG</a></td></tr>
+<tr><td>오른쪽</td><td><a href="oak-corner-miter-right.png">PNG</a></td><td><a href="blank-runner-hem-right.png">PNG</a></td><td><a href="join-right.png">PNG</a></td></tr>
+</tbody></table>
+<h2>검수</h2>
+<p>각 L자당 6가지 정적 합성 순서에서 픽셀 차이가 없었습니다. 파일 검사 8장과 정적 후보의 독립 검수 결과를 기록했습니다. 기본 배율의 면 구분과 천 접힘은 작으며 실제 설치·회전, 캐릭터 가림, 시설 연동은 검수 대기입니다.</p>
+<p><a href="geometry.json">접합·피벗 및 소품 검사</a> · <a href="file-qa.json">공식 파일 검사</a> · <a href="visual-review.json">독립 시각 검수</a></p>
+</html>

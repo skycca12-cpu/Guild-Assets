@@ -1,0 +1,31 @@
+{
+  "status": "independently inspected; retained as static candidates",
+  "scope": "new position-neutral static PNGs at native and enlarged pixel scales",
+  "observations": [
+    "네 코너와 네 천의 원본, 같은 배율 비교판, 목재 바닥 위 정적 합성을 별도 검수자가 확인했습니다. 알파와 절단면이 유지됐습니다.",
+    "첫 정면·좌측 코너의 밝은 사선이 시각적으로 수직면까지 이어졌습니다. 재작화 후 밝은 점은 상판 안에서 끝나고 그 아래는 짧은 어두운 접촉선만 남았습니다. 실물 재검수에서 손잡이와 뒤 판면은 가려지지 않았습니다.",
+    "천은 확대에서 접힘과 봉제선이 보이며 별도 문양이 없습니다. 논리 배율에서는 가는 색 띠로 읽힙니다. 네 기본 서랍장 방향에 지정 소품 피벗으로 합성한 새 외곽 알파는 0픽셀이었습니다."
+  ],
+  "limitations": [
+    "개발 게임에서 설치·회전·이웃 제거 및 캐릭터 가림을 이번 회차에 실행하지 않았습니다.",
+    "기본 논리 배율에서 가독성 개선이 작아 최종 미감 및 기능 승인 기록을 올리지 않았습니다.",
+    "공식 종목 및 동작 신규 완료 0건, #14 벨피나 및 #15 모험가 수정 보류 유지."
+  ],
+  "checkedSHA256": {
+    "blank-runner-hem-down.png": "f0003b1dc18271ed4506aaa4fa56b343d997a355059ce8a0912764be75d3d2e5",
+    "blank-runner-hem-left.png": "88db080b6fbd81fdd49b5e3d15692e13358d1a3505c40813ae20b421718e3978",
+    "blank-runner-hem-right.png": "ac2a18d3d01ef85d13778c866808ca86d61b23b0f70c864522cd1cdf12a2ae07",
+    "blank-runner-hem-up.png": "035e3ed4a9ba39335ccc8dc825619e219e7dde4f79a238381b8dac9b471eb416",
+    "corner-before-after.png": "a1b1e124198808c0c3d7275ae209177d8a3909822caf377582b9c81c04144bc9",
+    "join-down.png": "94c2b926d41335abcbd50dbf81a2127cc115d0df5a81b5b55e28588e26a7c38b",
+    "join-left.png": "fdf379df7f7c1a1072a1824401ca88e589e4e4c44628ca997a90c9fab8dfb6ea",
+    "join-right.png": "d632dc1ad00e265821c550291281b392245919d3928b4903fdc2fd22ceaf29ad",
+    "join-up.png": "9bb1436b9184a7fd0633a53f024466bf6db523ed94dea9773e5b14b865b99e2b",
+    "oak-corner-miter-down.png": "2b2e655bc75d7e098eff37edd52d9900f2780e7539be18f60d51bf17c0fe3ffe",
+    "oak-corner-miter-left.png": "88369d23e271b26eefd6bfe07b74cb8f354099006dee6e6b3fb861f545da0592",
+    "oak-corner-miter-right.png": "4e631add618389db17933a33c3efb220f538a7d66f7446da0feddb424c683c4b",
+    "oak-corner-miter-up.png": "94c1b7f4c733665ba3150cabef71b5a21af2ca3c1abc75407f37f1f1874b73e3",
+    "room-comparison.png": "9dd8aa3552c455944be4fc55910e254a33cbc626c9fb8852d3ff6dd4bb5cdedb",
+    "runner-before-after.png": "a816c848340c909787007b509ae49be96d6605691f89938a25e9ab29fe12d4bd"
+  }
+}
