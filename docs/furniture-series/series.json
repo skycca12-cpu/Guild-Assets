@@ -1183,6 +1183,193 @@
       "directionArtReview": "passed",
       "visualPreview": "live_development_game_fixture",
       "interactionStatus": "decor_only"
+    },
+    {
+      "id": "adventurer-brass-map-compass",
+      "nameKo": "모험가풍 황동 지도 나침반",
+      "themeKo": "모험가풍",
+      "family": "조각상",
+      "plannedSlot": 2,
+      "userApproval": "pending",
+      "selfVisualReview": "passed",
+      "productionBinding": null,
+      "existingCatalogForReview": "cat_potted_plant",
+      "solid": true,
+      "placementLayer": "object",
+      "isDecorOnly": true,
+      "views": {
+        "down": {
+          "file": "adventurer-brass-map-compass-down.png",
+          "sha256": "86c1c3ca3e522042c2b109a53044b20799121f6f29c4f8aa74b0f64916e015db",
+          "pixelSize": [
+            32,
+            46
+          ],
+          "pixelBounds": [
+            6,
+            17,
+            26,
+            32
+          ],
+          "tileFootprint": [
+            1,
+            1
+          ],
+          "floorPivot2x": [
+            16,
+            27
+          ],
+          "drawOffsetLogical": [
+            0,
+            -2.5
+          ],
+          "logicalDrawSize": [
+            16,
+            23
+          ],
+          "direction": "down",
+          "collision": "solid footprint",
+          "approachTiles": [],
+          "interactionAnchor": null,
+          "characterDirection": null,
+          "seatAnchor": null,
+          "sleepAnchor": null,
+          "surface": null,
+          "foregroundOcclusion": "whole solid ornament at footprint sort boundary",
+          "backgroundOcclusion": null,
+          "maxUsers": 0,
+          "requiredAnimations": []
+        },
+        "left": {
+          "file": "adventurer-brass-map-compass-left.png",
+          "sha256": "c982c3a5e4b6809260bd927bfbcf12e530deb69c642c85710972ba29d9b5b1f8",
+          "pixelSize": [
+            32,
+            46
+          ],
+          "pixelBounds": [
+            6,
+            18,
+            25,
+            33
+          ],
+          "tileFootprint": [
+            1,
+            1
+          ],
+          "floorPivot2x": [
+            16,
+            27
+          ],
+          "drawOffsetLogical": [
+            0,
+            -2.5
+          ],
+          "logicalDrawSize": [
+            16,
+            23
+          ],
+          "direction": "left",
+          "collision": "solid footprint",
+          "approachTiles": [],
+          "interactionAnchor": null,
+          "characterDirection": null,
+          "seatAnchor": null,
+          "sleepAnchor": null,
+          "surface": null,
+          "foregroundOcclusion": "whole solid ornament at footprint sort boundary",
+          "backgroundOcclusion": null,
+          "maxUsers": 0,
+          "requiredAnimations": []
+        },
+        "up": {
+          "file": "adventurer-brass-map-compass-up.png",
+          "sha256": "d378d32b6bbb5eb1a4fc8d91cb434da6b8114d897418fcc7d51141395e5d8c14",
+          "pixelSize": [
+            32,
+            46
+          ],
+          "pixelBounds": [
+            6,
+            19,
+            26,
+            32
+          ],
+          "tileFootprint": [
+            1,
+            1
+          ],
+          "floorPivot2x": [
+            16,
+            27
+          ],
+          "drawOffsetLogical": [
+            0,
+            -2.5
+          ],
+          "logicalDrawSize": [
+            16,
+            23
+          ],
+          "direction": "up",
+          "collision": "solid footprint",
+          "approachTiles": [],
+          "interactionAnchor": null,
+          "characterDirection": null,
+          "seatAnchor": null,
+          "sleepAnchor": null,
+          "surface": null,
+          "foregroundOcclusion": "whole solid ornament at footprint sort boundary",
+          "backgroundOcclusion": null,
+          "maxUsers": 0,
+          "requiredAnimations": []
+        },
+        "right": {
+          "file": "adventurer-brass-map-compass-right.png",
+          "sha256": "11d534e9bc1c2465759a528d029a6ba5564fcf2e052500e2a0b0886d0dbb0ee4",
+          "pixelSize": [
+            32,
+            46
+          ],
+          "pixelBounds": [
+            7,
+            18,
+            26,
+            33
+          ],
+          "tileFootprint": [
+            1,
+            1
+          ],
+          "floorPivot2x": [
+            16,
+            27
+          ],
+          "drawOffsetLogical": [
+            0,
+            -2.5
+          ],
+          "logicalDrawSize": [
+            16,
+            23
+          ],
+          "direction": "right",
+          "collision": "solid footprint",
+          "approachTiles": [],
+          "interactionAnchor": null,
+          "characterDirection": null,
+          "seatAnchor": null,
+          "sleepAnchor": null,
+          "surface": null,
+          "foregroundOcclusion": "whole solid ornament at footprint sort boundary",
+          "backgroundOcclusion": null,
+          "maxUsers": 0,
+          "requiredAnimations": []
+        }
+      },
+      "directionArtReview": "passed",
+      "visualPreview": "live_development_game_fixture",
+      "interactionStatus": "decor_only"
     }
   ],
   "plan": {
