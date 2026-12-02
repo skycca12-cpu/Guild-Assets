@@ -1,0 +1,77 @@
+{
+  "browser": "Chromium",
+  "sampleCount": 48,
+  "elapsedMs": 4127,
+  "items": {
+    "adventurer-05-action-01": {
+      "distinctVisualFramesObserved": 4,
+      "screenTransitions": 16,
+      "uniqueFramesInFile": 4
+    },
+    "adventurer-05-action-02": {
+      "distinctVisualFramesObserved": 4,
+      "screenTransitions": 17,
+      "uniqueFramesInFile": 4
+    },
+    "adventurer-05-action-04": {
+      "distinctVisualFramesObserved": 4,
+      "screenTransitions": 19,
+      "uniqueFramesInFile": 4
+    },
+    "adventurer-05-action-10": {
+      "distinctVisualFramesObserved": 4,
+      "screenTransitions": 16,
+      "uniqueFramesInFile": 4
+    },
+    "belpina-reception-05": {
+      "distinctVisualFramesObserved": 4,
+      "screenTransitions": 19,
+      "uniqueFramesInFile": 4
+    },
+    "belpina-reception-06": {
+      "distinctVisualFramesObserved": 4,
+      "screenTransitions": 19,
+      "uniqueFramesInFile": 4
+    },
+    "belpina-reception-07": {
+      "distinctVisualFramesObserved": 4,
+      "screenTransitions": 16,
+      "uniqueFramesInFile": 4
+    },
+    "lilith-sit": {
+      "distinctVisualFramesObserved": 4,
+      "screenTransitions": 21,
+      "uniqueFramesInFile": 4
+    },
+    "lilith-stand": {
+      "distinctVisualFramesObserved": 4,
+      "screenTransitions": 22,
+      "uniqueFramesInFile": 4
+    },
+    "belpina-run-down": {
+      "distinctVisualFramesObserved": 6,
+      "screenTransitions": 46,
+      "uniqueFramesInFile": 6
+    },
+    "belpina-run-left": {
+      "distinctVisualFramesObserved": 6,
+      "screenTransitions": 46,
+      "uniqueFramesInFile": 6
+    },
+    "belpina-run-up": {
+      "distinctVisualFramesObserved": 6,
+      "screenTransitions": 46,
+      "uniqueFramesInFile": 6
+    },
+    "belpina-run-right": {
+      "distinctVisualFramesObserved": 6,
+      "screenTransitions": 46,
+      "uniqueFramesInFile": 6
+    },
+    "lilith-continuity": {
+      "distinctVisualFramesObserved": 11,
+      "screenTransitions": 15,
+      "uniqueFramesInFile": 12
+    }
+  }
+}

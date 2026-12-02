@@ -1,0 +1,131 @@
+{
+  "05": {
+    "frameCount": 4,
+    "durationsMs": [
+      210,
+      200,
+      250,
+      220
+    ],
+    "sheetMatches": true,
+    "gifDiffPx": [
+      29060,
+      28577,
+      29582,
+      28628
+    ],
+    "gifMeanChannelDelta": [
+      0.286,
+      0.293,
+      0.296,
+      0.272
+    ],
+    "gifDeltaOver35Px": [
+      0,
+      9,
+      0,
+      9
+    ],
+    "sha256": {
+      "belpina_reception-checkin_01.png": "bf6ec419ddd4e048224e980b48d56b5613922777d7098ee60c2c76b0510a6b4a",
+      "belpina_reception-checkin_02.png": "c3a84e92f24a32562574014870f00f4a60a863bdf43d11866c7e402c7b048418",
+      "belpina_reception-checkin_03.png": "40f9a8b6b095b530aa388dc462e9c8e2f76a77b38399cfd2a549ed8bc3a50595",
+      "belpina_reception-checkin_04.png": "db63a5959f7a061e660764bafa1a40d654294beb7171f8edcd674e623030fed5",
+      "belpina_reception-checkin_sheet.png": "c7e9296bcc78bae15b9efef230f3ca294f61b7e7c648cd8202bb64dca123ae2c",
+      "belpina_reception-checkin_loop.gif": "03f84f433cc193dbbbb0c775f3123c91b6a0b8048cf801f9f63cce9a4a0eeb53"
+    },
+    "assetId": "belpina-reception-05",
+    "footAnchor": {
+      "x": 48,
+      "y": 92
+    },
+    "runtimeLoop": false,
+    "replacedFrames": 4
+  },
+  "06": {
+    "frameCount": 4,
+    "durationsMs": [
+      200,
+      220,
+      250,
+      200
+    ],
+    "sheetMatches": true,
+    "gifDiffPx": [
+      28545,
+      28858,
+      28047,
+      28292
+    ],
+    "gifMeanChannelDelta": [
+      0.3,
+      0.29,
+      0.277,
+      0.305
+    ],
+    "gifDeltaOver35Px": [
+      0,
+      0,
+      0,
+      18
+    ],
+    "sha256": {
+      "belpina_reception-tidy_01.png": "e0813217e12cfc2817de6edf9ea8da2fec5eff77b1ff21c8770db87833bcf4ae",
+      "belpina_reception-tidy_02.png": "d2b6fa76820a1d1777b40c0b0dcad290b05784cbda189e56860e12f532b4630c",
+      "belpina_reception-tidy_03.png": "1d6ee918d610e23a9ebdbdcb8673816b7d39967f382359cc02431c2925d17ae1",
+      "belpina_reception-tidy_04.png": "7d362e8703edde65447a13d165fc86635776bfa6eddf5d723d6169e0aa8def35",
+      "belpina_reception-tidy_sheet.png": "17bfe5b01a2a6e8b8c5001159cafbf7baecbf8a22b2ccdc66d3f7a94c5e86cdf",
+      "belpina_reception-tidy_loop.gif": "46f745bce07a9ae3a41c0ca886086981000d7e45ab10aba68998eae58dba2a95"
+    },
+    "assetId": "belpina-reception-06",
+    "footAnchor": {
+      "x": 48,
+      "y": 92
+    },
+    "runtimeLoop": true,
+    "replacedFrames": 4
+  },
+  "07": {
+    "frameCount": 4,
+    "durationsMs": [
+      220,
+      210,
+      340,
+      230
+    ],
+    "sheetMatches": true,
+    "gifDiffPx": [
+      27681,
+      27004,
+      26710,
+      27447
+    ],
+    "gifMeanChannelDelta": [
+      0.267,
+      0.263,
+      0.264,
+      0.256
+    ],
+    "gifDeltaOver35Px": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "sha256": {
+      "belpina_reception-explain_01.png": "da2b24d72e77206edeed0ad39cf6946064436e220df3da3b6e5aab1d10342234",
+      "belpina_reception-explain_02.png": "531983b8410765bd0396d3415a79259d5fe8eef1f202b9adb17f68e9b30133b2",
+      "belpina_reception-explain_03.png": "aa5d999d74a9ad2eeaf12255ba444dd3fbe046f3bd9d8b66b9a4431a53743c25",
+      "belpina_reception-explain_04.png": "742b919fe8d04984242a62d26c1d3a7f63f6c1da0df9a1a523b9d463acb4478f",
+      "belpina_reception-explain_sheet.png": "625c7a87b445e58c2afdadc9fb1e108dc59abb16e21e3153bc03190ec1482b9a",
+      "belpina_reception-explain_loop.gif": "4356dc0a26b43a3d797bd1e5d3d410e925bd51203f9b923fd58063354f288d43"
+    },
+    "assetId": "belpina-reception-07",
+    "footAnchor": {
+      "x": 48,
+      "y": 92
+    },
+    "runtimeLoop": false,
+    "replacedFrames": 4
+  }
+}

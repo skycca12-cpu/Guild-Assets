@@ -1,0 +1,102 @@
+{
+  "sit": {
+    "frameCount": 4,
+    "durationsMs": [
+      200,
+      120,
+      130,
+      320
+    ],
+    "sheetMatches": true,
+    "gifDiffPx": [
+      15497,
+      12485,
+      13218,
+      13283
+    ],
+    "gifMeanChannelDelta": [
+      0.118,
+      0.102,
+      0.105,
+      0.106
+    ],
+    "gifDeltaOver35Px": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "sha256": {
+      "lilith_sit_01.png": "6228e8f98cf321a24887baa806160039fdfb09589565d22e43140d24587f1579",
+      "lilith_sit_02.png": "c2851f264d1794af2a752542e678e17014292aed9bbf5731d4916c50718b8bcd",
+      "lilith_sit_03.png": "8136b3ed70b2f8d4e54dc5ca6b20e7d0038361eafcd44621ffb24882b5525631",
+      "lilith_sit_04.png": "68815612f3f07755916e4f0cf6c47fa4a32c3245f206642fe6a17bc9037312d7",
+      "lilith_sit_sheet.png": "4f9d123b91c123ce83a3cde49593ece093a623080424a1b5926b0ffe8469536c",
+      "lilith_sit_loop.gif": "38629013a48c3155458170c1fa36658dd5b11d5a88d9d7bd7daf1e8f7876421e"
+    },
+    "replacedFrames": [
+      1
+    ],
+    "unchangedFrames": [
+      2,
+      3,
+      4
+    ],
+    "runtimeLoop": false,
+    "footAnchor": {
+      "x": 48,
+      "y": 92
+    },
+    "independentReview": "pending"
+  },
+  "stand": {
+    "frameCount": 4,
+    "durationsMs": [
+      150,
+      190,
+      160,
+      260
+    ],
+    "sheetMatches": true,
+    "gifDiffPx": [
+      12152,
+      13201,
+      12850,
+      12998
+    ],
+    "gifMeanChannelDelta": [
+      0.091,
+      0.1,
+      0.091,
+      0.094
+    ],
+    "gifDeltaOver35Px": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "sha256": {
+      "lilith_stand_01.png": "c1f388ed7af09ed827c9c855b40ded4139523b8972725c6a13a0c079376d301b",
+      "lilith_stand_02.png": "b756d87db52a300e33c7539d7cf171a3537715643e7668869346bccb63a97c91",
+      "lilith_stand_03.png": "65929162bf727ca392d9f95bb187d4af2a56347f75e3660c2d0cf95cc177fdc2",
+      "lilith_stand_04.png": "7d6dcd73333e9af4dc98fc1f69f7fa27d75ff5567705842f69b5e7a34c2c3902",
+      "lilith_stand_sheet.png": "3c2f1b2d4cc2a370fa7271ce9ec710e9e2a3272d8960ea94555270e1efd47828",
+      "lilith_stand_loop.gif": "70cb08e85549969cccb864b9399537824db3842e67d7e7743e6d7dc456046c58"
+    },
+    "replacedFrames": [
+      4
+    ],
+    "unchangedFrames": [
+      1,
+      2,
+      3
+    ],
+    "runtimeLoop": false,
+    "footAnchor": {
+      "x": 48,
+      "y": 92
+    },
+    "independentReview": "pending"
+  }
+}
