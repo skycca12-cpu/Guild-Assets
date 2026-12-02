@@ -1,5 +1,214 @@
 {
-  "newModels": [],
+  "newModels": [
+    {
+      "id": "rural-rush-stool",
+      "nameKo": "전원풍 골풀 짜임 스툴",
+      "themeKo": "아늑한 시골풍",
+      "family": "스툴",
+      "plannedSlot": 1,
+      "userApproval": "pending",
+      "selfVisualReview": "passed",
+      "source": "Original dimensional construction with four orthographic views",
+      "productionBinding": null,
+      "existingCatalogForReview": "cat_stool",
+      "ownCatalogBehavior": "inherit existing cat_stool single NPC seat; no new right-click handler",
+      "solid": false,
+      "placementLayer": "object",
+      "seatCount": 1,
+      "occlusion": "Existing stool sorts at tileY * 16 + 7; all views share the existing stool contract.",
+      "views": {
+        "down": {
+          "file": "rural-rush-stool-down.png",
+          "sha256": "20add5f5243c5f413b216cdbf97b327113c63eebe057274ec49731b96cfe36c9",
+          "pixelSize": [
+            32,
+            40
+          ],
+          "pixelBounds": [
+            10,
+            13,
+            22,
+            25
+          ],
+          "tileFootprint": [
+            1,
+            1
+          ],
+          "floorPivot2x": [
+            16,
+            22
+          ],
+          "drawOffsetLogical": [
+            0,
+            0
+          ],
+          "logicalDrawSize": [
+            16.0,
+            20.0
+          ],
+          "direction": "down",
+          "seats": [
+            {
+              "tileOffset": [
+                0,
+                0
+              ],
+              "logicalOffsetFromTileCenter": [
+                0,
+                2
+              ],
+              "adjacentApproachTileOffset": [
+                0,
+                1
+              ]
+            }
+          ]
+        },
+        "left": {
+          "file": "rural-rush-stool-left.png",
+          "sha256": "828495350d0bb808eab392addbcb0d5644769170c620c9c75fb0f7b21f6d7289",
+          "pixelSize": [
+            32,
+            40
+          ],
+          "pixelBounds": [
+            10,
+            13,
+            22,
+            26
+          ],
+          "tileFootprint": [
+            1,
+            1
+          ],
+          "floorPivot2x": [
+            16,
+            22
+          ],
+          "drawOffsetLogical": [
+            0,
+            0
+          ],
+          "logicalDrawSize": [
+            16.0,
+            20.0
+          ],
+          "direction": "left",
+          "seats": [
+            {
+              "tileOffset": [
+                0,
+                0
+              ],
+              "logicalOffsetFromTileCenter": [
+                -2,
+                0
+              ],
+              "adjacentApproachTileOffset": [
+                -1,
+                0
+              ]
+            }
+          ]
+        },
+        "up": {
+          "file": "rural-rush-stool-up.png",
+          "sha256": "a31fc0b8978027bab5023cfa44848a3504a4ebeea669a6d4f7b892baf2513148",
+          "pixelSize": [
+            32,
+            40
+          ],
+          "pixelBounds": [
+            10,
+            13,
+            22,
+            25
+          ],
+          "tileFootprint": [
+            1,
+            1
+          ],
+          "floorPivot2x": [
+            16,
+            22
+          ],
+          "drawOffsetLogical": [
+            0,
+            0
+          ],
+          "logicalDrawSize": [
+            16.0,
+            20.0
+          ],
+          "direction": "up",
+          "seats": [
+            {
+              "tileOffset": [
+                0,
+                0
+              ],
+              "logicalOffsetFromTileCenter": [
+                0,
+                -2
+              ],
+              "adjacentApproachTileOffset": [
+                0,
+                -1
+              ]
+            }
+          ]
+        },
+        "right": {
+          "file": "rural-rush-stool-right.png",
+          "sha256": "2bc3607eb83e6c784742a4c7f33c02022692a7b700be71a6cf753588a2316b54",
+          "pixelSize": [
+            32,
+            40
+          ],
+          "pixelBounds": [
+            10,
+            13,
+            22,
+            26
+          ],
+          "tileFootprint": [
+            1,
+            1
+          ],
+          "floorPivot2x": [
+            16,
+            22
+          ],
+          "drawOffsetLogical": [
+            0,
+            0
+          ],
+          "logicalDrawSize": [
+            16.0,
+            20.0
+          ],
+          "direction": "right",
+          "seats": [
+            {
+              "tileOffset": [
+                0,
+                0
+              ],
+              "logicalOffsetFromTileCenter": [
+                2,
+                0
+              ],
+              "adjacentApproachTileOffset": [
+                1,
+                0
+              ]
+            }
+          ]
+        }
+      },
+      "gamePlacementReview": "actual cat_stool: 1x1, non-solid, four real single-seat offsets verified"
+    }
+  ],
   "plan": {
     "models": 260,
     "families": 59,
