@@ -85,5 +85,14 @@
       "failed": 0,
       "unverified": 0
     }
+  },
+  "slimeLife": {
+    "actions": 5,
+    "directions": 4,
+    "candidateClips": 20,
+    "newCandidateFrames": 100,
+    "verifiedCompletedFrames": 0,
+    "runtimeScreenshots": 120,
+    "approval": "pending"
   }
 }
