@@ -1,0 +1,136 @@
+{
+  "id": "nature-firefly-lantern",
+  "revision": "초롱의 유리·덮개·받침을 각각 그렸다. 따뜻한 심지는 작은 밝은 면으로 제한했다.",
+  "views": {
+    "down": {
+      "file": "nature-firefly-lantern-down.png",
+      "beforeSHA256": "9cdaac27324ab0c236a5f0af3d5ca110c5f79d7a0e55c4e226651e9759c85303",
+      "afterSHA256": "f883e0ebcbe74919207dff2198ea6f2154a70ff8d4da30eecdea7d8b53baf9f2",
+      "pixelBounds": [
+        7,
+        7,
+        25,
+        34
+      ],
+      "sourceCanvas": [
+        32,
+        46
+      ],
+      "tileFootprint": [
+        1,
+        1
+      ],
+      "floorPivot2x": [
+        16,
+        27
+      ],
+      "drawOffsetLogical": [
+        0,
+        -2.5
+      ],
+      "logicalDrawSize": [
+        16,
+        23
+      ]
+    },
+    "left": {
+      "file": "nature-firefly-lantern-left.png",
+      "beforeSHA256": "4e624cef53a0673029c3c67b2b89c18374a1daeecaf6ef46de67b66dca4a8dad",
+      "afterSHA256": "3a48d7bc80c991c333db8eca177008041458ddbf5f2559e7f4869b181c5645d9",
+      "pixelBounds": [
+        9,
+        7,
+        23,
+        34
+      ],
+      "sourceCanvas": [
+        32,
+        46
+      ],
+      "tileFootprint": [
+        1,
+        1
+      ],
+      "floorPivot2x": [
+        16,
+        27
+      ],
+      "drawOffsetLogical": [
+        0,
+        -2.5
+      ],
+      "logicalDrawSize": [
+        16,
+        23
+      ]
+    },
+    "up": {
+      "file": "nature-firefly-lantern-up.png",
+      "beforeSHA256": "25fcc6ffa2bf32df62a2de40d5f947387d79198d9a2511b956b6e8299f6d19ca",
+      "afterSHA256": "0fe9d709ddc045cb3eeaa7be9fd1a53c190834a13c3c61a58c8a7ff08d603af6",
+      "pixelBounds": [
+        7,
+        7,
+        25,
+        34
+      ],
+      "sourceCanvas": [
+        32,
+        46
+      ],
+      "tileFootprint": [
+        1,
+        1
+      ],
+      "floorPivot2x": [
+        16,
+        27
+      ],
+      "drawOffsetLogical": [
+        0,
+        -2.5
+      ],
+      "logicalDrawSize": [
+        16,
+        23
+      ]
+    },
+    "right": {
+      "file": "nature-firefly-lantern-right.png",
+      "beforeSHA256": "44245c53d8818c9661503fc7cbda719318ba9f29c727be79e02221d819ac6df6",
+      "afterSHA256": "fc27239b9d9a82b5186b9993186b9b5c009476f926e51727828b936c7a7f9ffc",
+      "pixelBounds": [
+        9,
+        7,
+        23,
+        34
+      ],
+      "sourceCanvas": [
+        32,
+        46
+      ],
+      "tileFootprint": [
+        1,
+        1
+      ],
+      "floorPivot2x": [
+        16,
+        27
+      ],
+      "drawOffsetLogical": [
+        0,
+        -2.5
+      ],
+      "logicalDrawSize": [
+        16,
+        23
+      ]
+    }
+  },
+  "approvedOriginalsPreserved": true,
+  "pngVerification": "passed",
+  "selfVisualReview": "native_and_3x",
+  "independentVisualReview": "pending",
+  "productionBinding": "unchanged",
+  "gamePlacement": null
+}

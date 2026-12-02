@@ -1,0 +1,136 @@
+{
+  "id": "nature-bronze-crane",
+  "revision": "녹청은 넓은 몸통에 유지. 빛을 받는 날개 꺾임과 머리, 발에 밝은 청동을 제한적으로 적용.",
+  "views": {
+    "down": {
+      "file": "nature-bronze-crane-down.png",
+      "beforeSHA256": "5e76dce0bc56c20d5e0ba42eb9785e2fbe03ea63a1b64c59d4a14fb7d0dba784",
+      "afterSHA256": "6cf8c5ea33cde5c22219e9d66dd829507733c8c0c24e811d83b9d21f610db931",
+      "pixelBounds": [
+        5,
+        9,
+        28,
+        32
+      ],
+      "sourceCanvas": [
+        32,
+        46
+      ],
+      "tileFootprint": [
+        1,
+        1
+      ],
+      "floorPivot2x": [
+        16,
+        27
+      ],
+      "drawOffsetLogical": [
+        0,
+        -2.5
+      ],
+      "logicalDrawSize": [
+        16,
+        23
+      ]
+    },
+    "left": {
+      "file": "nature-bronze-crane-left.png",
+      "beforeSHA256": "4f6062e849b6695509747559f32fa99c1299517752bf55a24c22120b73d9116e",
+      "afterSHA256": "4b431de345ee12c4300183524be3ed310db174e2c2aa26359bfe276a455c091f",
+      "pixelBounds": [
+        5,
+        8,
+        26,
+        33
+      ],
+      "sourceCanvas": [
+        32,
+        46
+      ],
+      "tileFootprint": [
+        1,
+        1
+      ],
+      "floorPivot2x": [
+        16,
+        27
+      ],
+      "drawOffsetLogical": [
+        0,
+        -2.5
+      ],
+      "logicalDrawSize": [
+        16,
+        23
+      ]
+    },
+    "up": {
+      "file": "nature-bronze-crane-up.png",
+      "beforeSHA256": "a5d7e89ddfa182388f94a2988a37222bb4aad22f63d4e3fb48ddb0b8f3e34e68",
+      "afterSHA256": "29696c7469ac46508715aa9bdb8a05c87c5d5ed6d2efbcf0c498af02822e675f",
+      "pixelBounds": [
+        5,
+        7,
+        28,
+        32
+      ],
+      "sourceCanvas": [
+        32,
+        46
+      ],
+      "tileFootprint": [
+        1,
+        1
+      ],
+      "floorPivot2x": [
+        16,
+        27
+      ],
+      "drawOffsetLogical": [
+        0,
+        -2.5
+      ],
+      "logicalDrawSize": [
+        16,
+        23
+      ]
+    },
+    "right": {
+      "file": "nature-bronze-crane-right.png",
+      "beforeSHA256": "91df7216a9b0f7730de6027354a01cb4a011965a843b87eb5d252bbdbc97b7dd",
+      "afterSHA256": "a0ea19114f7da4d56012749a5e8e4c824880c71064de624d34c0c3f2d073da67",
+      "pixelBounds": [
+        7,
+        8,
+        28,
+        33
+      ],
+      "sourceCanvas": [
+        32,
+        46
+      ],
+      "tileFootprint": [
+        1,
+        1
+      ],
+      "floorPivot2x": [
+        16,
+        27
+      ],
+      "drawOffsetLogical": [
+        0,
+        -2.5
+      ],
+      "logicalDrawSize": [
+        16,
+        23
+      ]
+    }
+  },
+  "approvedOriginalsPreserved": true,
+  "pngVerification": "passed",
+  "selfVisualReview": "native_and_3x",
+  "independentVisualReview": "pending",
+  "productionBinding": "unchanged",
+  "gamePlacement": null
+}

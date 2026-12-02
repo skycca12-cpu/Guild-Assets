@@ -1,0 +1,27 @@
+{
+  "sourceBaseline": "d50b1ee9e9377e7628411e55abcc00299baaa768",
+  "assets": [
+    {
+      "id": "adventurer-brass-map-compass",
+      "room": "접수실",
+      "directions": 4,
+      "review": "adventurer-brass-map-compass.json"
+    },
+    {
+      "id": "nature-bronze-crane",
+      "room": "휴게실",
+      "directions": 4,
+      "review": "nature-bronze-crane.json"
+    },
+    {
+      "id": "nature-firefly-lantern",
+      "room": "침실",
+      "directions": 4,
+      "review": "nature-firefly-lantern.json"
+    }
+  ],
+  "newCatalogAssets": 0,
+  "newIndependentlyApprovedFrames": 0,
+  "productionBinding": "unchanged",
+  "visualReviewSource": "독립 검수 원장 022의 가구 항목 및 기존 초롱 확대 의견"
+}
