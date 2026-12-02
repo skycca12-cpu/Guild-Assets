@@ -1,0 +1,411 @@
+{
+  "gameCommit": "36f14945749a7ef03ea09029e6563e834dfe7231",
+  "execution": "Actual GameCanvas, camera and Y-sort in browser dev test only. Terrain and test objects supplied to fixture.",
+  "fixture": {
+    "actors": [
+      {
+        "id": "npc_manager",
+        "key": "manager",
+        "role": "fixed_npc",
+        "name": "관리자",
+        "x": 185,
+        "y": 185
+      },
+      {
+        "id": "npc_rec_a",
+        "key": "receptionist_a",
+        "role": "fixed_npc",
+        "name": "엘레나",
+        "x": 152,
+        "y": 180
+      },
+      {
+        "id": "npc_rec_b",
+        "key": "receptionist_b",
+        "role": "fixed_npc",
+        "name": "소피아",
+        "x": 207,
+        "y": 155
+      },
+      {
+        "id": "mon_5",
+        "key": "slime",
+        "role": "monster",
+        "name": "말랑이",
+        "x": 229,
+        "y": 101
+      },
+      {
+        "id": "mon_6",
+        "key": "goblin",
+        "role": "monster",
+        "name": "그릭",
+        "x": 271,
+        "y": 207
+      }
+    ],
+    "tiles": 442
+  },
+  "shots": [
+    {
+      "file": "forest-game-full.png",
+      "sha256": "0b8fbd106b853ecdd9d68363072284dc5b3f7a0ae7e6c7da5def1ae99c22f222",
+      "mode": "forest",
+      "view": [
+        1,
+        208,
+        136
+      ],
+      "clip": {
+        "x": 55,
+        "y": 61,
+        "width": 1110,
+        "height": 726
+      },
+      "changes": {},
+      "camera": {
+        "zoom": 1,
+        "baseScale": 4,
+        "scale": 4,
+        "dpr": 1.5,
+        "offsetX": 83,
+        "offsetY": 20,
+        "viewportW": 1220,
+        "viewportH": 856,
+        "canvasW": 1830,
+        "canvasH": 1284
+      },
+      "canvas": {
+        "left": 0,
+        "top": 48,
+        "width": 1220,
+        "height": 856
+      },
+      "characters": [
+        {
+          "entityId": "mon_5",
+          "name": "말랑이",
+          "assetId": "local:mon_slime",
+          "renderTier": "dev_fallback_sd",
+          "drawSize": 18,
+          "x": 229,
+          "y": 101,
+          "fallbackUsed": true
+        },
+        {
+          "entityId": "npc_rec_b",
+          "name": "소피아",
+          "assetId": "local:npc_receptionist_b",
+          "renderTier": "dev_fallback_sd",
+          "drawSize": 18,
+          "x": 207,
+          "y": 155,
+          "fallbackUsed": true
+        },
+        {
+          "entityId": "npc_rec_a",
+          "name": "엘레나",
+          "assetId": "local:elena_v2_sheet",
+          "renderTier": "local_protected_master",
+          "drawSize": 18,
+          "x": 152,
+          "y": 180,
+          "fallbackUsed": false
+        },
+        {
+          "entityId": "npc_manager",
+          "name": "관리자",
+          "assetId": "local:npc_manager",
+          "renderTier": "local_protected_master",
+          "drawSize": 18.75,
+          "x": 185,
+          "y": 185,
+          "fallbackUsed": false
+        },
+        {
+          "entityId": "mon_6",
+          "name": "그릭",
+          "assetId": "local:mon_goblin",
+          "renderTier": "dev_fallback_sd",
+          "drawSize": 24,
+          "x": 271,
+          "y": 207,
+          "fallbackUsed": true
+        }
+      ],
+      "fullWorldFits": true
+    },
+    {
+      "file": "forest-game-baseline.png",
+      "sha256": "72e5446a0699e4ff2effdc6ffa4ee090eb7aac87745185702d07bfb9e2eea889",
+      "mode": "baseline",
+      "view": [
+        1,
+        208,
+        136
+      ],
+      "clip": {
+        "x": 55,
+        "y": 61,
+        "width": 1110,
+        "height": 726
+      },
+      "changes": {},
+      "camera": {
+        "zoom": 1,
+        "baseScale": 4,
+        "scale": 4,
+        "dpr": 1.5,
+        "offsetX": 83,
+        "offsetY": 20,
+        "viewportW": 1220,
+        "viewportH": 856,
+        "canvasW": 1830,
+        "canvasH": 1284
+      },
+      "canvas": {
+        "left": 0,
+        "top": 48,
+        "width": 1220,
+        "height": 856
+      },
+      "characters": [
+        {
+          "entityId": "mon_5",
+          "name": "말랑이",
+          "assetId": "local:mon_slime",
+          "renderTier": "dev_fallback_sd",
+          "drawSize": 18,
+          "x": 229,
+          "y": 101,
+          "fallbackUsed": true
+        },
+        {
+          "entityId": "npc_rec_b",
+          "name": "소피아",
+          "assetId": "local:npc_receptionist_b",
+          "renderTier": "dev_fallback_sd",
+          "drawSize": 18,
+          "x": 207,
+          "y": 155,
+          "fallbackUsed": true
+        },
+        {
+          "entityId": "npc_rec_a",
+          "name": "엘레나",
+          "assetId": "local:elena_v2_sheet",
+          "renderTier": "local_protected_master",
+          "drawSize": 18,
+          "x": 152,
+          "y": 180,
+          "fallbackUsed": false
+        },
+        {
+          "entityId": "npc_manager",
+          "name": "관리자",
+          "assetId": "local:npc_manager",
+          "renderTier": "local_protected_master",
+          "drawSize": 18.75,
+          "x": 185,
+          "y": 185,
+          "fallbackUsed": false
+        },
+        {
+          "entityId": "mon_6",
+          "name": "그릭",
+          "assetId": "local:mon_goblin",
+          "renderTier": "dev_fallback_sd",
+          "drawSize": 24,
+          "x": 271,
+          "y": 207,
+          "fallbackUsed": true
+        }
+      ],
+      "fullWorldFits": true
+    },
+    {
+      "file": "forest-game-detail.png",
+      "sha256": "b25458de818829ae454173ee541f46f01fb100a1ba86e31c83a4c0ee1c6d68f2",
+      "mode": "forest",
+      "view": [
+        1.65,
+        233,
+        151
+      ],
+      "clip": {
+        "x": 48,
+        "y": 68,
+        "width": 1100,
+        "height": 700
+      },
+      "changes": {},
+      "camera": {
+        "zoom": 1.65,
+        "baseScale": 4,
+        "scale": 6.5,
+        "dpr": 1.5,
+        "offsetX": -602,
+        "offsetY": -419,
+        "viewportW": 1220,
+        "viewportH": 856,
+        "canvasW": 1830,
+        "canvasH": 1284
+      },
+      "canvas": {
+        "left": 0,
+        "top": 48,
+        "width": 1220,
+        "height": 856
+      },
+      "characters": [
+        {
+          "entityId": "mon_5",
+          "name": "말랑이",
+          "assetId": "local:mon_slime",
+          "renderTier": "dev_fallback_sd",
+          "drawSize": 18,
+          "x": 229,
+          "y": 101,
+          "fallbackUsed": true
+        },
+        {
+          "entityId": "npc_rec_b",
+          "name": "소피아",
+          "assetId": "local:npc_receptionist_b",
+          "renderTier": "dev_fallback_sd",
+          "drawSize": 18,
+          "x": 207,
+          "y": 155,
+          "fallbackUsed": true
+        },
+        {
+          "entityId": "npc_rec_a",
+          "name": "엘레나",
+          "assetId": "local:elena_v2_sheet",
+          "renderTier": "local_protected_master",
+          "drawSize": 18,
+          "x": 152,
+          "y": 180,
+          "fallbackUsed": false
+        },
+        {
+          "entityId": "npc_manager",
+          "name": "관리자",
+          "assetId": "local:npc_manager",
+          "renderTier": "local_protected_master",
+          "drawSize": 18.75,
+          "x": 185,
+          "y": 185,
+          "fallbackUsed": false
+        },
+        {
+          "entityId": "mon_6",
+          "name": "그릭",
+          "assetId": "local:mon_goblin",
+          "renderTier": "dev_fallback_sd",
+          "drawSize": 24,
+          "x": 271,
+          "y": 207,
+          "fallbackUsed": true
+        }
+      ]
+    },
+    {
+      "file": "forest-game-harvest.png",
+      "sha256": "35ef11754b3091390e6948e7083c9deb3230409e3acce2f6b06b03d5d1d1fe01",
+      "mode": "forest",
+      "view": [
+        1,
+        208,
+        136
+      ],
+      "clip": {
+        "x": 55,
+        "y": 61,
+        "width": 1110,
+        "height": 726
+      },
+      "changes": {
+        "forest-qa-04": "oak-stump",
+        "forest-qa-03": "pine-stump",
+        "forest-qa-05": "birch-stump",
+        "forest-qa-47": "berry-picked",
+        "forest-qa-50": "herb-removed"
+      },
+      "camera": {
+        "zoom": 1,
+        "baseScale": 4,
+        "scale": 4,
+        "dpr": 1.5,
+        "offsetX": 83,
+        "offsetY": 20,
+        "viewportW": 1220,
+        "viewportH": 856,
+        "canvasW": 1830,
+        "canvasH": 1284
+      },
+      "canvas": {
+        "left": 0,
+        "top": 48,
+        "width": 1220,
+        "height": 856
+      },
+      "characters": [
+        {
+          "entityId": "mon_5",
+          "name": "말랑이",
+          "assetId": "local:mon_slime",
+          "renderTier": "dev_fallback_sd",
+          "drawSize": 18,
+          "x": 229,
+          "y": 101,
+          "fallbackUsed": true
+        },
+        {
+          "entityId": "npc_rec_b",
+          "name": "소피아",
+          "assetId": "local:npc_receptionist_b",
+          "renderTier": "dev_fallback_sd",
+          "drawSize": 18,
+          "x": 207,
+          "y": 155,
+          "fallbackUsed": true
+        },
+        {
+          "entityId": "npc_rec_a",
+          "name": "엘레나",
+          "assetId": "local:elena_v2_sheet",
+          "renderTier": "local_protected_master",
+          "drawSize": 18,
+          "x": 152,
+          "y": 180,
+          "fallbackUsed": false
+        },
+        {
+          "entityId": "npc_manager",
+          "name": "관리자",
+          "assetId": "local:npc_manager",
+          "renderTier": "local_protected_master",
+          "drawSize": 18.75,
+          "x": 185,
+          "y": 185,
+          "fallbackUsed": false
+        },
+        {
+          "entityId": "mon_6",
+          "name": "그릭",
+          "assetId": "local:mon_goblin",
+          "renderTier": "dev_fallback_sd",
+          "drawSize": 24,
+          "x": 271,
+          "y": 207,
+          "fallbackUsed": true
+        }
+      ],
+      "fullWorldFits": true
+    }
+  ],
+  "warnings": [],
+  "baseline": "same camera and actors; existing game terrain, catalog-approved oak and stump; shared small props",
+  "interaction": "state PNG swaps via QA fixture; gameplay interactions not bound"
+}

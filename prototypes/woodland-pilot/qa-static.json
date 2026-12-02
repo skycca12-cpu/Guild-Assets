@@ -1,0 +1,183 @@
+{
+  "fileChecks": {
+    "berry-picked": {
+      "sha256": "03df6657c8632682898545f1d84be36c0ba0ef95a197c115f255b1ed3ae3a7de",
+      "logical": [
+        27.0,
+        23.0
+      ],
+      "fileCheck": "passed",
+      "errors": []
+    },
+    "berry-ripe": {
+      "sha256": "86a351420ddcd3e4d8284eac947fc91f4bb2cb1b8b5f041b79b8107de57d345f",
+      "logical": [
+        27.0,
+        23.0
+      ],
+      "fileCheck": "passed",
+      "errors": []
+    },
+    "birch-light": {
+      "sha256": "580ddf31e541586f0aae79466392492cefc2e9f82558b7ee43ae412d4f1390b4",
+      "logical": [
+        38.0,
+        53.0
+      ],
+      "fileCheck": "passed",
+      "errors": []
+    },
+    "birch-stump": {
+      "sha256": "bc3d74f57729ba6a69374643987acf8a9c615c73f3ddc32072b4bce5adf9789d",
+      "logical": [
+        22.0,
+        15.0
+      ],
+      "fileCheck": "passed",
+      "errors": []
+    },
+    "grass-tuft-1": {
+      "sha256": "042f3aae7dfdf537c3762cc2ecb317f0f134ac2b16e28d719479fd61ae70a7de",
+      "logical": [
+        19.0,
+        13.0
+      ],
+      "fileCheck": "passed",
+      "errors": []
+    },
+    "grass-tuft-2": {
+      "sha256": "3c49013b554840675645466a7d222da3a262d91478df9fccf80d23fa60137155",
+      "logical": [
+        22.0,
+        15.0
+      ],
+      "fileCheck": "passed",
+      "errors": []
+    },
+    "grass-tuft-3": {
+      "sha256": "1143cd23c1dd7f2388003d01e4e37f954c37e7cf20eeba4e93fa3cdba51a2107",
+      "logical": [
+        23.0,
+        16.0
+      ],
+      "fileCheck": "passed",
+      "errors": []
+    },
+    "herb-ready": {
+      "sha256": "744786efab6b90a0bea05e90f333c75077b365504709cbbe167922f61240d581",
+      "logical": [
+        19.0,
+        17.0
+      ],
+      "fileCheck": "passed",
+      "errors": []
+    },
+    "herb-removed": {
+      "sha256": "bfa235714e3c2779763a860b3f43d3465e27a13799230c3587c315f21be68fcd",
+      "logical": [
+        19.0,
+        17.0
+      ],
+      "fileCheck": "passed",
+      "errors": []
+    },
+    "low-wall-ruin": {
+      "sha256": "66433614ea6e03223e16a8becb50802934f8b6bb573ddaa6a9ec9b13b650ff16",
+      "logical": [
+        53.0,
+        29.0
+      ],
+      "fileCheck": "passed",
+      "errors": []
+    },
+    "oak-crown": {
+      "sha256": "7e2386ec70f414db60122211c255beacf1e0b88f9beb4978d5ef80fb8b9cca3c",
+      "logical": [
+        49.0,
+        58.0
+      ],
+      "fileCheck": "passed",
+      "errors": []
+    },
+    "oak-stump": {
+      "sha256": "e1cda9be8bd28c41a5124e48a4a156576e41ad5fed5e17ce4e426a9991f6c233",
+      "logical": [
+        22.0,
+        15.0
+      ],
+      "fileCheck": "passed",
+      "errors": []
+    },
+    "old-stump": {
+      "sha256": "a72adbf3680074691d481b94e6a476ec4eab09a1b640a6ef11d7b7a5030595dd",
+      "logical": [
+        22.0,
+        15.0
+      ],
+      "fileCheck": "passed",
+      "errors": []
+    },
+    "pine-spire": {
+      "sha256": "211ac393055e6700f52b7410e43f1494121118a52ee4b2e829c5005708097827",
+      "logical": [
+        34.0,
+        65.0
+      ],
+      "fileCheck": "passed",
+      "errors": []
+    },
+    "pine-stump": {
+      "sha256": "f4df393452a740f20d33caabd8c8e67e5b0c8056151c04d464f9077dceb53791",
+      "logical": [
+        22.0,
+        15.0
+      ],
+      "fileCheck": "passed",
+      "errors": []
+    },
+    "rock-1": {
+      "sha256": "338bd2d170b21070970cc05a4f3731a38b9723434092365bafc6f00a395b5794",
+      "logical": [
+        31.0,
+        23.0
+      ],
+      "fileCheck": "passed",
+      "errors": []
+    },
+    "rock-2": {
+      "sha256": "4d2645914dc6e3fbfb80041434ebba803cf948a54f2ca382dccb9f93522af404",
+      "logical": [
+        31.0,
+        23.0
+      ],
+      "fileCheck": "passed",
+      "errors": []
+    },
+    "rock-3": {
+      "sha256": "bf85e68d822e5edc2a75b0a7051c1cd7210fed785f031ac850020c64f58ea10c",
+      "logical": [
+        31.0,
+        23.0
+      ],
+      "fileCheck": "passed",
+      "errors": []
+    },
+    "weathered-stele": {
+      "sha256": "d50981faeea5cb86aaedf3f9532b84a38e36f4ffcd4b844ea231e64292c5758a",
+      "logical": [
+        27.0,
+        34.0
+      ],
+      "fileCheck": "passed",
+      "errors": []
+    }
+  },
+  "atlasExact": true,
+  "tileSamples": 14,
+  "waterTiles": 15,
+  "walkableGroundCells": 427,
+  "allGroundConnected": true,
+  "placementsWithinWorld": 53,
+  "actors": 5,
+  "scope": "Footprints and props: render test only. Connected ground excludes pond; implementation collision is not asserted."
+}

@@ -1,0 +1,18 @@
+{
+  "state": "candidate-retained",
+  "scope": "Independent visual comparison of real development screenshots at the same camera; no approval signature",
+  "improvements": [
+    "이어진 흙길과 동쪽 연못의 남쪽 우회가 기본 배율에서 보입니다.",
+    "서쪽 풀밭을 넓힌 뒤 시험 캐릭터 주변이 갈림길 외에 열린 공간으로 읽힙니다.",
+    "참나무 수관, 침엽수의 층진 끝, 자작나무 흰 줄기가 구분됩니다.",
+    "발 좌표 193,58 / 126,69 / 229,81에 놓은 세 그루터기의 수관·돌 가림을 해소했습니다.",
+    "271,207의 기존 고블린은 황갈색 길 위에서 잔디 위보다 잘 구분됩니다."
+  ],
+  "remaining": [
+    "작은 표시에서는 참나무와 침엽수의 갈색 그루터기가 유사합니다.",
+    "공터 경계는 축소 배율에서 은은합니다.",
+    "실제 이동과 충돌, 벌목·채집 발동 및 재생성 연결은 개발 확인 범위입니다."
+  ],
+  "integration": "actual dev GameCanvas placement, projected foot anchors and Y depth; visual state swap fixture",
+  "originalOrMainReplacement": false
+}
