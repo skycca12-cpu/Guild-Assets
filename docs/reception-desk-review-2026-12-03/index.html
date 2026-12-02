@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>모험가 길드 목재 접수대</title>
+<style>
+:root{color-scheme:dark;--paper:#f1e6d6;--soft:#cfbfa7;--ink:#1e1a17;--card:#29231e;--rail:#544433;--accent:#f1c481}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ink);color:var(--paper);font:1rem/1.65 system-ui,sans-serif}
+main{max-width:1180px;margin:auto;padding:2.3rem 1rem 4rem}
+h1,h2{line-height:1.25;word-break:keep-all}
+h1{font-size:clamp(2rem,5vw,3.5rem);margin:.65rem 0}
+h2{font-size:clamp(1.3rem,3vw,1.85rem);margin-top:2.6rem}
+a{color:var(--accent);text-underline-offset:.2em}
+img{display:block;width:100%;height:auto}
+.pixel img{image-rendering:pixelated;max-width:384px;height:auto;margin:auto}
+.grid{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,235px),1fr))}
+figure{margin:0;background:var(--card);border:1px solid var(--rail);overflow:hidden;border-radius:.35rem}
+figure.pixel a{display:block;padding:1rem;min-height:116px;display:grid;align-items:center;background-color:#342c26;background-image:repeating-conic-gradient(#2c2724 0% 25%,transparent 0% 50%);background-size:18px 18px}
+figcaption{padding:.5rem .8rem;color:var(--paper)}
+p,.detail{max-width:76ch;color:var(--soft)} code{color:var(--paper)} .lead{font-size:1.12rem}
+summary{cursor:pointer;color:var(--accent)}
+.preview{margin-top:.75rem}
+.compare{overflow:auto;white-space:nowrap}
+.compare img{min-width:680px}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+</style>
+</head>
+<body><main>
+<nav><a href="../furniture-series/">가구 제작 현황</a></nav>
+<header>
+<h1>모험가 길드 목재 접수대</h1>
+<p class="lead">정면 제작 후보 · 독립 시각 검수 대기</p>
+<p>추천 후보는 96×96 투명 PNG입니다. 기존 3×1칸의 위치, 충돌, 접점과 48×16 논리 픽셀 표시 상자를 유지합니다. 실제 게임 캔버스에서 기본 배율과 3배 배율로 비교했습니다.</p>
+</header>
+
+<section>
+<h2>수정 전후 · 실제 게임</h2>
+<figure class="compare"><a href="game-comparison.png"><img src="game-comparison.png" alt="같은 접수실에서 기존 원본, 기준 후보, 2배 해상도 후보를 비교한 PNG"></a><figcaption>왼쪽부터 기존, 기준 해상도, 2배 해상도. 위는 기본 배율, 아래는 게임의 3배 확대입니다. 합본을 눌러 원본 크기로 열 수 있습니다.</figcaption></figure>
+<div class="grid preview">
+<figure><a href="reception-current-x1.png"><img src="reception-current-x1.png" alt="기존 접수대, 게임 기본 배율" loading="lazy"></a><figcaption>기존 · 기본 배율</figcaption></figure>
+<figure><a href="reception-standard-x1.png"><img src="reception-standard-x1.png" alt="기준 해상도 접수대, 게임 기본 배율" loading="lazy"></a><figcaption>48×48 후보 · 기본 배율</figcaption></figure>
+<figure><a href="reception-double-x1.png"><img src="reception-double-x1.png" alt="추천 접수대, 게임 기본 배율" loading="lazy"></a><figcaption>96×96 후보 · 기본 배율</figcaption></figure>
+<figure><a href="reception-current-x3.png"><img src="reception-current-x3.png" alt="기존 접수대, 게임 3배 배율" loading="lazy"></a><figcaption>기존 · 3배 배율</figcaption></figure>
+<figure><a href="reception-standard-x3.png"><img src="reception-standard-x3.png" alt="기준 해상도 접수대, 게임 3배 배율" loading="lazy"></a><figcaption>48×48 후보 · 3배 배율</figcaption></figure>
+<figure><a href="reception-double-x3.png"><img src="reception-double-x3.png" alt="추천 접수대, 게임 3배 배율" loading="lazy"></a><figcaption>96×96 후보 · 3배 배율</figcaption></figure>
+</div>
+<p>현재 목조 벽, 승인 목재 바닥, 보호 원본 엘레나 v2를 실제 개발 빌드에서 렌더링했습니다. 장면에 함께 표시되는 소피아는 해당 빌드의 기존 임시 스프라이트입니다. 목조 벽은 렌더 추적상 승인 대기 상태입니다. 비교는 동일한 카메라, 조명, 좌표, 가림 순서로 진행했고 개발 캡처에서만 대상 접수대 텍스처를 교체했습니다.</p>
+</section>
+
+<section>
+<h2>투명 PNG와 제작 단계</h2>
+<div class="grid">
+<figure class="pixel"><a href="original-guild-1-03-48x48.png"><img style="max-width:144px" src="original-guild-1-03-48x48.png" alt="현재 게임이 사용하는 승인 접수대 원본 PNG"></a><figcaption>기존 승인 원본 · 48×48</figcaption></figure>
+<figure class="pixel"><a href="01-form.png"><img src="01-form.png" alt="접수대 상판, 앞판, 측판, 기둥과 받침대 도형 설계"></a><figcaption>형태 · 상판 돌출과 기둥 접지</figcaption></figure>
+<figure class="pixel"><a href="02-values.png"><img src="02-values.png" alt="상판과 측면 및 패널의 명암이 분리된 접수대"></a><figcaption>명암 · 면과 접합부의 깊이</figcaption></figure>
+<figure class="pixel"><a href="03-materials.png"><img src="03-materials.png" alt="목재 결, 접합부와 마모 픽셀을 추가한 접수대"></a><figcaption>재질 · 결, 마모, 판재와 금속</figcaption></figure>
+<figure class="pixel"><a href="04-front-192x80.png"><img src="04-front-192x80.png" alt="192×80 최종 작화 원본"></a><figcaption>최종 작화 원본 · 192×80</figcaption></figure>
+<figure class="pixel"><a href="07-game-96x96.png"><img src="layout-96x32.png" alt="동일 게임 표시 비율로 펼쳐 본 96×96 추천 후보"></a><figcaption>게임용 추천 후보 · 96×96</figcaption></figure>
+<figure class="pixel"><a href="06-game-48x48.png"><img src="layout-48x16.png" alt="동일 게임 표시 비율로 펼쳐 본 48×48 기준 후보"></a><figcaption>기준 해상도 후보 · 48×48</figcaption></figure>
+</div>
+<p>파일 형태는 기존 렌더러와 맞는 정사각형입니다. 미리보기는 실제 표시 비율입니다. 모서리와 앵커가 같은 48×16 및 96×32 작업 그리드를 정사각형에 담아 세로 비율을 보정했습니다. 기준 후보에서는 가는 장부선과 금속 장식이 한 덩어리로 뭉치고 2배에서는 게임 배율에서도 구분됩니다.</p>
+</section>
+
+<section>
+<h2>제작·렌더링 방법</h2>
+<ul>
+<li>Python과 Pillow로 상판, 앞판, 측판, 기둥, 하단 받침을 좌표별로 작화했습니다. 가로로 길게 뻗는 상판과 세로 기둥에 서로 다른 결을 배치했습니다. 호두나무 기본 명암은 <code>#39271F</code>, <code>#63432F</code>, <code>#926744</code>, <code>#B99060</code>, <code>#D6B784</code>를 사용했습니다.</li>
+<li>상판에서 전면, 측면, 홈으로 갈수록 밝기를 낮췄습니다. 패널의 안쪽 그림자, 마찰이 많은 모서리, 황동 장식과 녹색 직물에 짧은 개별 픽셀을 배치했습니다. 상판 넓은 부분의 결 대비는 낮게 두어 접합부와 작업 물품을 읽을 수 있게 했습니다.</li>
+<li>페드로 메데이로스의 큰 색면에서 작은 픽셀 덩어리로 진행하는 방식과 밴딩 사례를 적용했습니다. 모서리에서 길이가 같은 평행 명암선을 피하고 닳는 부분의 하이라이트 길이와 굵기를 달리했습니다. 레이먼드 슐리터의 재질 대비 조절을 참고해 목재 결은 직물·금속보다 낮은 대비로 배치했습니다. <a href="https://saint11.art/pixel_art_articles/article2/">형태와 픽셀 덩어리</a> · <a href="https://saint11.art/pixel_art_articles/article5/">밴딩과 픽셀 마감</a> · <a href="https://www.slynyrd.com/blog/2018/2/15/pixelblog-2-texture">재질 표현</a></li>
+<li>기존 승인 <code>guild-1-03</code> 원본은 <code>drawCrispPixelAlignedSprite</code> 경로에서 보간 없이 48×16에 표시됩니다. 별도 기존 폴백은 96×40 캔버스에 사각형 면과 같은 폭의 패널을 반복해 그립니다. 스튜디오 후보의 Blender 작업과 픽셀 내보내기는 절차적 결, 반복 패널 및 팔레트 변환을 사용했습니다. 이번 후보는 직접 조정 가능한 구조·명암·재질 단계별 PNG를 남겼습니다.</li>
+<li>자동 검증에서 위치, 점유 칸, 표시 상자, 인게임 배율, 보간 상태, 보호 엘레나와 승인 목재 바닥, 캡처 전체에서 접수대 바깥의 픽셀 동일성을 확인했습니다. 같은 장면을 기본 배율 및 카메라 3배에서 Chromium으로 캡처했습니다. 실제 검수 게임 커밋과 파일 해시는 증거 JSON에 있습니다.</li>
+</ul>
+<p><a href="paint_counter.py" download>픽셀 작화 스크립트</a> · <a href="layout.py" download>게임 크기 내보내기 스크립트</a> · <a href="capture.json">캡처와 자동 검사 증거 JSON</a></p>
+<p>독립 검수는 기본 배율의 실루엣, 상판과 측면의 구분, 접지, 캐릭터 비례, 밝은 바닥 위 목재 가독성을 대상으로 합니다. 정면을 검수한 뒤 나머지 방향과 정식 게임 적용을 진행합니다.</p>
+</section>
+</main></body></html>

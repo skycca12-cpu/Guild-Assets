@@ -1,0 +1,888 @@
+{
+  "build": "36f14945749a7ef03ea09029e6563e834dfe7231",
+  "fixture": {
+    "id": "custom_reception_desk_50",
+    "footprint": [
+      3,
+      1
+    ],
+    "placement": [
+      3,
+      4
+    ],
+    "facing": "down",
+    "solid": true,
+    "interactSpots": [
+      {
+        "id": "custom_reception_desk_50_s1",
+        "tileX": 4,
+        "tileY": 5,
+        "facing": "up",
+        "occupiedBy": null
+      }
+    ],
+    "staff": [
+      "npc_rec_a",
+      "npc_rec_b"
+    ],
+    "otherFurniture": 32
+  },
+  "originalPNG": {
+    "file": "original-guild-1-03-48x48.png",
+    "sha256": "38b7f5e3c3898d462089062b9d47bb7d5a1fbbc73d5df84678a843077b4610ad",
+    "assetId": "guild-1-03",
+    "gitBlobSHA1": "44f6520f84eed828e69b6e9961c71e5fbcc4d16a"
+  },
+  "scope": "Development-game canvas fixture. Existing assets and game state; browser-only substitution at one drawImage call.",
+  "runs": [
+    {
+      "file": "reception-current-x1.png",
+      "sha256": "5ed29da93a60636911c6ecf05bd70d0c10c5359157adf21a85400c937c0256c4",
+      "zoom": 1,
+      "which": "current",
+      "clip": {
+        "x": 0,
+        "y": 50,
+        "width": 880,
+        "height": 480
+      },
+      "trace": {
+        "mode": "current",
+        "id": "custom_reception_desk_50",
+        "assetId": "guild-1-03",
+        "footprint": [
+          3,
+          1
+        ],
+        "origin": [
+          48,
+          64
+        ],
+        "source": [
+          48,
+          48
+        ],
+        "display": [
+          48,
+          16
+        ],
+        "sourceSHA256": null,
+        "smoothing": false
+      },
+      "camera": {
+        "zoom": 1,
+        "baseScale": 4.25,
+        "scale": 4.25,
+        "dpr": 1.5,
+        "offsetX": 316,
+        "offsetY": 28,
+        "viewportW": 1600,
+        "viewportH": 912,
+        "canvasW": 2400,
+        "canvasH": 1368
+      },
+      "existingFurn": {
+        "entityId": "custom_reception_desk_50",
+        "kind": "reception_desk",
+        "location": "adventurer_guild",
+        "tileX": 3,
+        "tileY": 4,
+        "widthTiles": 3,
+        "heightTiles": 1,
+        "facing": "down",
+        "renderTier": "external_approved",
+        "assetId": "guild-1-03",
+        "assetVersion": "local-unversioned",
+        "fallbackUsed": false,
+        "fallbackReason": "none",
+        "isDevTemporaryFallback": false
+      },
+      "staff": [
+        {
+          "entityId": "npc_rec_a",
+          "name": "엘레나",
+          "role": "fixed_npc",
+          "subType": "receptionist_a",
+          "location": "adventurer_guild",
+          "x": 63,
+          "y": 55,
+          "state": "idle",
+          "action": "idle_down#f0",
+          "direction": "down",
+          "renderTier": "local_protected_master",
+          "assetId": "local:elena_v2_sheet",
+          "assetVersion": "elena_v2_v6",
+          "fallbackUsed": false,
+          "fallbackReason": "protected_elena_v2",
+          "isDevTemporaryFallback": false,
+          "drawSize": 18
+        },
+        {
+          "entityId": "npc_rec_b",
+          "name": "소피아",
+          "role": "fixed_npc",
+          "subType": "receptionist_b",
+          "location": "adventurer_guild",
+          "x": 84,
+          "y": 91,
+          "state": "idle",
+          "action": "idle",
+          "direction": "up",
+          "renderTier": "dev_fallback_sd",
+          "assetId": "local:npc_receptionist_b",
+          "assetVersion": "sd_v1",
+          "fallbackUsed": true,
+          "fallbackReason": "not_mapped",
+          "isDevTemporaryFallback": true,
+          "drawSize": 18,
+          "suppressedByStrictGate": false
+        }
+      ],
+      "floor": [
+        {
+          "location": "adventurer_guild",
+          "tileKind": "wood_floor",
+          "count": 171,
+          "renderTier": "approved_procedural_floor_master",
+          "generatorId": "sprites.ts:drawTile/hd_wood_floor_v3_{0,1}",
+          "isApprovedFloorMaster": true
+        },
+        {
+          "location": "adventurer_guild",
+          "tileKind": "wood_floor_dark",
+          "count": 120,
+          "renderTier": "approved_procedural_floor_master",
+          "generatorId": "sprites.ts:drawTile/hd_wood_dark_v3_{0,1}",
+          "isApprovedFloorMaster": true
+        }
+      ],
+      "projectedCenter": [
+        414.6666666666667,
+        267.83333333333337
+      ],
+      "pixelsChangedFromBaselineBox": null,
+      "allowedDeskBoxWithRoundingMargin": [
+        344,
+        196,
+        485,
+        246
+      ],
+      "pixelsOutsideDeskBoxUnchanged": true
+    },
+    {
+      "file": "reception-standard-x1.png",
+      "sha256": "4cc25cc6ead0a92a00c3feec7581323bfff1cef93b89515332eb534d4adbd91b",
+      "zoom": 1,
+      "which": "standard",
+      "clip": {
+        "x": 0,
+        "y": 50,
+        "width": 880,
+        "height": 480
+      },
+      "trace": {
+        "mode": "standard",
+        "id": "custom_reception_desk_50",
+        "assetId": "guild-1-03",
+        "footprint": [
+          3,
+          1
+        ],
+        "origin": [
+          48,
+          64
+        ],
+        "source": [
+          48,
+          48
+        ],
+        "display": [
+          48,
+          16
+        ],
+        "sourceSHA256": "275eb6ef8279f9148db63c1e99be7fd0381ba467865a0523e27d806d3e9b1a42",
+        "smoothing": false
+      },
+      "camera": {
+        "zoom": 1,
+        "baseScale": 4.25,
+        "scale": 4.25,
+        "dpr": 1.5,
+        "offsetX": 316,
+        "offsetY": 28,
+        "viewportW": 1600,
+        "viewportH": 912,
+        "canvasW": 2400,
+        "canvasH": 1368
+      },
+      "existingFurn": {
+        "entityId": "custom_reception_desk_50",
+        "kind": "reception_desk",
+        "location": "adventurer_guild",
+        "tileX": 3,
+        "tileY": 4,
+        "widthTiles": 3,
+        "heightTiles": 1,
+        "facing": "down",
+        "renderTier": "external_approved",
+        "assetId": "guild-1-03",
+        "assetVersion": "local-unversioned",
+        "fallbackUsed": false,
+        "fallbackReason": "none",
+        "isDevTemporaryFallback": false
+      },
+      "staff": [
+        {
+          "entityId": "npc_rec_a",
+          "name": "엘레나",
+          "role": "fixed_npc",
+          "subType": "receptionist_a",
+          "location": "adventurer_guild",
+          "x": 63,
+          "y": 55,
+          "state": "idle",
+          "action": "idle_down#f0",
+          "direction": "down",
+          "renderTier": "local_protected_master",
+          "assetId": "local:elena_v2_sheet",
+          "assetVersion": "elena_v2_v6",
+          "fallbackUsed": false,
+          "fallbackReason": "protected_elena_v2",
+          "isDevTemporaryFallback": false,
+          "drawSize": 18
+        },
+        {
+          "entityId": "npc_rec_b",
+          "name": "소피아",
+          "role": "fixed_npc",
+          "subType": "receptionist_b",
+          "location": "adventurer_guild",
+          "x": 84,
+          "y": 91,
+          "state": "idle",
+          "action": "idle",
+          "direction": "up",
+          "renderTier": "dev_fallback_sd",
+          "assetId": "local:npc_receptionist_b",
+          "assetVersion": "sd_v1",
+          "fallbackUsed": true,
+          "fallbackReason": "not_mapped",
+          "isDevTemporaryFallback": true,
+          "drawSize": 18,
+          "suppressedByStrictGate": false
+        }
+      ],
+      "floor": [
+        {
+          "location": "adventurer_guild",
+          "tileKind": "wood_floor",
+          "count": 171,
+          "renderTier": "approved_procedural_floor_master",
+          "generatorId": "sprites.ts:drawTile/hd_wood_floor_v3_{0,1}",
+          "isApprovedFloorMaster": true
+        },
+        {
+          "location": "adventurer_guild",
+          "tileKind": "wood_floor_dark",
+          "count": 120,
+          "renderTier": "approved_procedural_floor_master",
+          "generatorId": "sprites.ts:drawTile/hd_wood_dark_v3_{0,1}",
+          "isApprovedFloorMaster": true
+        }
+      ],
+      "projectedCenter": [
+        414.6666666666667,
+        267.83333333333337
+      ],
+      "pixelsChangedFromBaselineBox": [
+        347,
+        200,
+        482,
+        242
+      ],
+      "allowedDeskBoxWithRoundingMargin": [
+        344,
+        196,
+        485,
+        246
+      ],
+      "pixelsOutsideDeskBoxUnchanged": true
+    },
+    {
+      "file": "reception-double-x1.png",
+      "sha256": "80c8bf22a215b57ba8278cedfaa7bd89e8889c94b56227e78bcdcf225a86882b",
+      "zoom": 1,
+      "which": "double",
+      "clip": {
+        "x": 0,
+        "y": 50,
+        "width": 880,
+        "height": 480
+      },
+      "trace": {
+        "mode": "double",
+        "id": "custom_reception_desk_50",
+        "assetId": "guild-1-03",
+        "footprint": [
+          3,
+          1
+        ],
+        "origin": [
+          48,
+          64
+        ],
+        "source": [
+          96,
+          96
+        ],
+        "display": [
+          48,
+          16
+        ],
+        "sourceSHA256": "4bd80fc53d12e431aa3d34441fddeaa260e2db5c9577d699c3f85a34e1f4c037",
+        "smoothing": false
+      },
+      "camera": {
+        "zoom": 1,
+        "baseScale": 4.25,
+        "scale": 4.25,
+        "dpr": 1.5,
+        "offsetX": 316,
+        "offsetY": 28,
+        "viewportW": 1600,
+        "viewportH": 912,
+        "canvasW": 2400,
+        "canvasH": 1368
+      },
+      "existingFurn": {
+        "entityId": "custom_reception_desk_50",
+        "kind": "reception_desk",
+        "location": "adventurer_guild",
+        "tileX": 3,
+        "tileY": 4,
+        "widthTiles": 3,
+        "heightTiles": 1,
+        "facing": "down",
+        "renderTier": "external_approved",
+        "assetId": "guild-1-03",
+        "assetVersion": "local-unversioned",
+        "fallbackUsed": false,
+        "fallbackReason": "none",
+        "isDevTemporaryFallback": false
+      },
+      "staff": [
+        {
+          "entityId": "npc_rec_a",
+          "name": "엘레나",
+          "role": "fixed_npc",
+          "subType": "receptionist_a",
+          "location": "adventurer_guild",
+          "x": 63,
+          "y": 55,
+          "state": "idle",
+          "action": "idle_down#f0",
+          "direction": "down",
+          "renderTier": "local_protected_master",
+          "assetId": "local:elena_v2_sheet",
+          "assetVersion": "elena_v2_v6",
+          "fallbackUsed": false,
+          "fallbackReason": "protected_elena_v2",
+          "isDevTemporaryFallback": false,
+          "drawSize": 18
+        },
+        {
+          "entityId": "npc_rec_b",
+          "name": "소피아",
+          "role": "fixed_npc",
+          "subType": "receptionist_b",
+          "location": "adventurer_guild",
+          "x": 84,
+          "y": 91,
+          "state": "idle",
+          "action": "idle",
+          "direction": "up",
+          "renderTier": "dev_fallback_sd",
+          "assetId": "local:npc_receptionist_b",
+          "assetVersion": "sd_v1",
+          "fallbackUsed": true,
+          "fallbackReason": "not_mapped",
+          "isDevTemporaryFallback": true,
+          "drawSize": 18,
+          "suppressedByStrictGate": false
+        }
+      ],
+      "floor": [
+        {
+          "location": "adventurer_guild",
+          "tileKind": "wood_floor",
+          "count": 171,
+          "renderTier": "approved_procedural_floor_master",
+          "generatorId": "sprites.ts:drawTile/hd_wood_floor_v3_{0,1}",
+          "isApprovedFloorMaster": true
+        },
+        {
+          "location": "adventurer_guild",
+          "tileKind": "wood_floor_dark",
+          "count": 120,
+          "renderTier": "approved_procedural_floor_master",
+          "generatorId": "sprites.ts:drawTile/hd_wood_dark_v3_{0,1}",
+          "isApprovedFloorMaster": true
+        }
+      ],
+      "projectedCenter": [
+        414.6666666666667,
+        267.83333333333337
+      ],
+      "pixelsChangedFromBaselineBox": [
+        347,
+        201,
+        483,
+        242
+      ],
+      "allowedDeskBoxWithRoundingMargin": [
+        344,
+        196,
+        485,
+        246
+      ],
+      "pixelsOutsideDeskBoxUnchanged": true
+    },
+    {
+      "file": "reception-current-x3.png",
+      "sha256": "b56a7b5f2e46827f83b2eba8d3205f64f23c6e79a4766a1fcc05855d8c194c22",
+      "zoom": 3,
+      "which": "current",
+      "clip": {
+        "x": 170,
+        "y": 57,
+        "width": 980,
+        "height": 570
+      },
+      "trace": {
+        "mode": "current",
+        "id": "custom_reception_desk_50",
+        "assetId": "guild-1-03",
+        "footprint": [
+          3,
+          1
+        ],
+        "origin": [
+          48,
+          64
+        ],
+        "source": [
+          48,
+          48
+        ],
+        "display": [
+          48,
+          16
+        ],
+        "sourceSHA256": null,
+        "smoothing": false
+      },
+      "camera": {
+        "zoom": 3,
+        "baseScale": 4.25,
+        "scale": 12.75,
+        "dpr": 1.5,
+        "offsetX": 72,
+        "offsetY": -465,
+        "viewportW": 1600,
+        "viewportH": 912,
+        "canvasW": 2400,
+        "canvasH": 1368
+      },
+      "existingFurn": {
+        "entityId": "custom_reception_desk_50",
+        "kind": "reception_desk",
+        "location": "adventurer_guild",
+        "tileX": 3,
+        "tileY": 4,
+        "widthTiles": 3,
+        "heightTiles": 1,
+        "facing": "down",
+        "renderTier": "external_approved",
+        "assetId": "guild-1-03",
+        "assetVersion": "local-unversioned",
+        "fallbackUsed": false,
+        "fallbackReason": "none",
+        "isDevTemporaryFallback": false
+      },
+      "staff": [
+        {
+          "entityId": "npc_rec_a",
+          "name": "엘레나",
+          "role": "fixed_npc",
+          "subType": "receptionist_a",
+          "location": "adventurer_guild",
+          "x": 63,
+          "y": 55,
+          "state": "idle",
+          "action": "idle_down#f0",
+          "direction": "down",
+          "renderTier": "local_protected_master",
+          "assetId": "local:elena_v2_sheet",
+          "assetVersion": "elena_v2_v6",
+          "fallbackUsed": false,
+          "fallbackReason": "protected_elena_v2",
+          "isDevTemporaryFallback": false,
+          "drawSize": 18
+        },
+        {
+          "entityId": "npc_rec_b",
+          "name": "소피아",
+          "role": "fixed_npc",
+          "subType": "receptionist_b",
+          "location": "adventurer_guild",
+          "x": 84,
+          "y": 91,
+          "state": "idle",
+          "action": "idle",
+          "direction": "up",
+          "renderTier": "dev_fallback_sd",
+          "assetId": "local:npc_receptionist_b",
+          "assetVersion": "sd_v1",
+          "fallbackUsed": true,
+          "fallbackReason": "not_mapped",
+          "isDevTemporaryFallback": true,
+          "drawSize": 18,
+          "suppressedByStrictGate": false
+        }
+      ],
+      "floor": [
+        {
+          "location": "adventurer_guild",
+          "tileKind": "wood_floor",
+          "count": 171,
+          "renderTier": "approved_procedural_floor_master",
+          "generatorId": "sprites.ts:drawTile/hd_wood_floor_v3_{0,1}",
+          "isApprovedFloorMaster": true
+        },
+        {
+          "location": "adventurer_guild",
+          "tileKind": "wood_floor_dark",
+          "count": 120,
+          "renderTier": "approved_procedural_floor_master",
+          "generatorId": "sprites.ts:drawTile/hd_wood_dark_v3_{0,1}",
+          "isApprovedFloorMaster": true
+        }
+      ],
+      "projectedCenter": [
+        660,
+        341.5
+      ],
+      "pixelsChangedFromBaselineBox": null,
+      "allowedDeskBoxWithRoundingMargin": [
+        284,
+        223,
+        696,
+        363
+      ],
+      "pixelsOutsideDeskBoxUnchanged": true
+    },
+    {
+      "file": "reception-standard-x3.png",
+      "sha256": "03eadbca1119a41ca26c45293bd558ee9a3a00f2e8794c4e2865743db6b94715",
+      "zoom": 3,
+      "which": "standard",
+      "clip": {
+        "x": 170,
+        "y": 57,
+        "width": 980,
+        "height": 570
+      },
+      "trace": {
+        "mode": "standard",
+        "id": "custom_reception_desk_50",
+        "assetId": "guild-1-03",
+        "footprint": [
+          3,
+          1
+        ],
+        "origin": [
+          48,
+          64
+        ],
+        "source": [
+          48,
+          48
+        ],
+        "display": [
+          48,
+          16
+        ],
+        "sourceSHA256": "275eb6ef8279f9148db63c1e99be7fd0381ba467865a0523e27d806d3e9b1a42",
+        "smoothing": false
+      },
+      "camera": {
+        "zoom": 3,
+        "baseScale": 4.25,
+        "scale": 12.75,
+        "dpr": 1.5,
+        "offsetX": 72,
+        "offsetY": -465,
+        "viewportW": 1600,
+        "viewportH": 912,
+        "canvasW": 2400,
+        "canvasH": 1368
+      },
+      "existingFurn": {
+        "entityId": "custom_reception_desk_50",
+        "kind": "reception_desk",
+        "location": "adventurer_guild",
+        "tileX": 3,
+        "tileY": 4,
+        "widthTiles": 3,
+        "heightTiles": 1,
+        "facing": "down",
+        "renderTier": "external_approved",
+        "assetId": "guild-1-03",
+        "assetVersion": "local-unversioned",
+        "fallbackUsed": false,
+        "fallbackReason": "none",
+        "isDevTemporaryFallback": false
+      },
+      "staff": [
+        {
+          "entityId": "npc_rec_a",
+          "name": "엘레나",
+          "role": "fixed_npc",
+          "subType": "receptionist_a",
+          "location": "adventurer_guild",
+          "x": 63,
+          "y": 55,
+          "state": "idle",
+          "action": "idle_down#f0",
+          "direction": "down",
+          "renderTier": "local_protected_master",
+          "assetId": "local:elena_v2_sheet",
+          "assetVersion": "elena_v2_v6",
+          "fallbackUsed": false,
+          "fallbackReason": "protected_elena_v2",
+          "isDevTemporaryFallback": false,
+          "drawSize": 18
+        },
+        {
+          "entityId": "npc_rec_b",
+          "name": "소피아",
+          "role": "fixed_npc",
+          "subType": "receptionist_b",
+          "location": "adventurer_guild",
+          "x": 84,
+          "y": 91,
+          "state": "idle",
+          "action": "idle",
+          "direction": "up",
+          "renderTier": "dev_fallback_sd",
+          "assetId": "local:npc_receptionist_b",
+          "assetVersion": "sd_v1",
+          "fallbackUsed": true,
+          "fallbackReason": "not_mapped",
+          "isDevTemporaryFallback": true,
+          "drawSize": 18,
+          "suppressedByStrictGate": false
+        }
+      ],
+      "floor": [
+        {
+          "location": "adventurer_guild",
+          "tileKind": "wood_floor",
+          "count": 171,
+          "renderTier": "approved_procedural_floor_master",
+          "generatorId": "sprites.ts:drawTile/hd_wood_floor_v3_{0,1}",
+          "isApprovedFloorMaster": true
+        },
+        {
+          "location": "adventurer_guild",
+          "tileKind": "wood_floor_dark",
+          "count": 120,
+          "renderTier": "approved_procedural_floor_master",
+          "generatorId": "sprites.ts:drawTile/hd_wood_dark_v3_{0,1}",
+          "isApprovedFloorMaster": true
+        }
+      ],
+      "projectedCenter": [
+        660,
+        341.5
+      ],
+      "pixelsChangedFromBaselineBox": [
+        286,
+        232,
+        691,
+        357
+      ],
+      "allowedDeskBoxWithRoundingMargin": [
+        284,
+        223,
+        696,
+        363
+      ],
+      "pixelsOutsideDeskBoxUnchanged": true
+    },
+    {
+      "file": "reception-double-x3.png",
+      "sha256": "7e5f759bc902a85c7b2c5da01894c87efdf9617f18fb502a5e6a0027f66adb2f",
+      "zoom": 3,
+      "which": "double",
+      "clip": {
+        "x": 170,
+        "y": 57,
+        "width": 980,
+        "height": 570
+      },
+      "trace": {
+        "mode": "double",
+        "id": "custom_reception_desk_50",
+        "assetId": "guild-1-03",
+        "footprint": [
+          3,
+          1
+        ],
+        "origin": [
+          48,
+          64
+        ],
+        "source": [
+          96,
+          96
+        ],
+        "display": [
+          48,
+          16
+        ],
+        "sourceSHA256": "4bd80fc53d12e431aa3d34441fddeaa260e2db5c9577d699c3f85a34e1f4c037",
+        "smoothing": false
+      },
+      "camera": {
+        "zoom": 3,
+        "baseScale": 4.25,
+        "scale": 12.75,
+        "dpr": 1.5,
+        "offsetX": 72,
+        "offsetY": -465,
+        "viewportW": 1600,
+        "viewportH": 912,
+        "canvasW": 2400,
+        "canvasH": 1368
+      },
+      "existingFurn": {
+        "entityId": "custom_reception_desk_50",
+        "kind": "reception_desk",
+        "location": "adventurer_guild",
+        "tileX": 3,
+        "tileY": 4,
+        "widthTiles": 3,
+        "heightTiles": 1,
+        "facing": "down",
+        "renderTier": "external_approved",
+        "assetId": "guild-1-03",
+        "assetVersion": "local-unversioned",
+        "fallbackUsed": false,
+        "fallbackReason": "none",
+        "isDevTemporaryFallback": false
+      },
+      "staff": [
+        {
+          "entityId": "npc_rec_a",
+          "name": "엘레나",
+          "role": "fixed_npc",
+          "subType": "receptionist_a",
+          "location": "adventurer_guild",
+          "x": 63,
+          "y": 55,
+          "state": "idle",
+          "action": "idle_down#f0",
+          "direction": "down",
+          "renderTier": "local_protected_master",
+          "assetId": "local:elena_v2_sheet",
+          "assetVersion": "elena_v2_v6",
+          "fallbackUsed": false,
+          "fallbackReason": "protected_elena_v2",
+          "isDevTemporaryFallback": false,
+          "drawSize": 18
+        },
+        {
+          "entityId": "npc_rec_b",
+          "name": "소피아",
+          "role": "fixed_npc",
+          "subType": "receptionist_b",
+          "location": "adventurer_guild",
+          "x": 84,
+          "y": 91,
+          "state": "idle",
+          "action": "idle",
+          "direction": "up",
+          "renderTier": "dev_fallback_sd",
+          "assetId": "local:npc_receptionist_b",
+          "assetVersion": "sd_v1",
+          "fallbackUsed": true,
+          "fallbackReason": "not_mapped",
+          "isDevTemporaryFallback": true,
+          "drawSize": 18,
+          "suppressedByStrictGate": false
+        }
+      ],
+      "floor": [
+        {
+          "location": "adventurer_guild",
+          "tileKind": "wood_floor",
+          "count": 171,
+          "renderTier": "approved_procedural_floor_master",
+          "generatorId": "sprites.ts:drawTile/hd_wood_floor_v3_{0,1}",
+          "isApprovedFloorMaster": true
+        },
+        {
+          "location": "adventurer_guild",
+          "tileKind": "wood_floor_dark",
+          "count": 120,
+          "renderTier": "approved_procedural_floor_master",
+          "generatorId": "sprites.ts:drawTile/hd_wood_dark_v3_{0,1}",
+          "isApprovedFloorMaster": true
+        }
+      ],
+      "projectedCenter": [
+        660,
+        341.5
+      ],
+      "pixelsChangedFromBaselineBox": [
+        286,
+        233,
+        694,
+        358
+      ],
+      "allowedDeskBoxWithRoundingMargin": [
+        284,
+        223,
+        696,
+        363
+      ],
+      "pixelsOutsideDeskBoxUnchanged": true
+    }
+  ],
+  "errors": [],
+  "recommendedCandidate": "07-game-96x96.png",
+  "externalIndependentReview": "pending",
+  "productionGameBinding": false,
+  "files": {
+    "01-form.png": "5e2cea0477eb2c837f8faf727d925077f53103ba3a641a45b3eca1b56d34e0e6",
+    "02-values.png": "9d5b55a22362eb30765e8ce2a2f22de4e3d1f78983713cb9f94ccaeb3af2f6c7",
+    "03-materials.png": "018e9644d26278a93c394d5c58a85be433f8cf358fff993bebdd20496a25734b",
+    "04-front-192x80.png": "e58051193107e3519d06bd28c206b35ec1b410bfe7c088f0aa7ef4bef0ee5bc8",
+    "06-game-48x48.png": "275eb6ef8279f9148db63c1e99be7fd0381ba467865a0523e27d806d3e9b1a42",
+    "07-game-96x96.png": "4bd80fc53d12e431aa3d34441fddeaa260e2db5c9577d699c3f85a34e1f4c037",
+    "game-comparison.png": "d547d67ddb60dd18ac4ab9e62067711a0638580bb2bf4df9cd6b565fc345bd2a",
+    "index.html": "6ff14b77815591b5106f913b5812d10f772d19150c61bc092d7c1b318154ad85",
+    "layout-48x16.png": "c61d47648ff18b4dc8b5bc5b277e5ad19469bda52be93a7b73f1d18594ae11bb",
+    "layout-96x32.png": "4524292d53d0af9b7dc1c27c4252af5027588ad871ed502230b601879fbb7da2",
+    "layout.py": "fbff4b021b3d85a322f1b46722492fc68de7084b209f49a7a5a2479663f85c82",
+    "original-guild-1-03-48x48.png": "38b7f5e3c3898d462089062b9d47bb7d5a1fbbc73d5df84678a843077b4610ad",
+    "paint_counter.py": "3978afd0a2ded5d859c320ec352814efee1f684e1376fc4e103b354b102621d7",
+    "reception-current-x1.png": "5ed29da93a60636911c6ecf05bd70d0c10c5359157adf21a85400c937c0256c4",
+    "reception-current-x3.png": "b56a7b5f2e46827f83b2eba8d3205f64f23c6e79a4766a1fcc05855d8c194c22",
+    "reception-double-x1.png": "80c8bf22a215b57ba8278cedfaa7bd89e8889c94b56227e78bcdcf225a86882b",
+    "reception-double-x3.png": "7e5f759bc902a85c7b2c5da01894c87efdf9617f18fb502a5e6a0027f66adb2f",
+    "reception-standard-x1.png": "4cc25cc6ead0a92a00c3feec7581323bfff1cef93b89515332eb534d4adbd91b",
+    "reception-standard-x3.png": "03eadbca1119a41ca26c45293bd558ee9a3a00f2e8794c4e2865743db6b94715"
+  }
+}
