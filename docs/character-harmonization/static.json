@@ -1,0 +1,92 @@
+{
+  "id": "elena-sd-static-harmonization",
+  "status": "candidate",
+  "source": "Existing four directional Elena archive illustrations, repainted and proportion-matched.",
+  "protectedReference": {
+    "path": "public/assets/sd_v2/elena_v2_sheet.png",
+    "sha256": "47fe1ff6ce7e89384556e209fa9181b119e01c15add3160fe7909308e7185a4f"
+  },
+  "directionOrder": [
+    "down",
+    "left",
+    "up",
+    "right"
+  ],
+  "logicalDrawSize": 18,
+  "frameSize": [
+    96,
+    96
+  ],
+  "footInCell": [
+    48,
+    92
+  ],
+  "rendererOrigin": {
+    "xFromCenter": -9,
+    "yFromActor": -17.4
+  },
+  "sampling": "nearest",
+  "views": {
+    "down": {
+      "file": "elena-stand-down.png",
+      "sha256": "a17da740671fb9963aece867a8e70fda0b4dd45495fd432f5dd5a8c78ca504a7",
+      "bbox": [
+        28,
+        7,
+        68,
+        92
+      ],
+      "archiveReferenceSha256": "d9d808c59896f574fd3c7e8bfcf7d89b68ba05ae08c7796fdf2ce26d324fdc46",
+      "imageSize": [
+        96,
+        96
+      ]
+    },
+    "left": {
+      "file": "elena-stand-left.png",
+      "sha256": "d27060f1c9af7ca1a63d21420a877b7690f46b83ebb081ff3e463275df817392",
+      "bbox": [
+        30,
+        7,
+        75,
+        92
+      ],
+      "archiveReferenceSha256": "1948ee39077409fb840d759c2b73227cbf923bd1c987460a54b61ae9d2515666",
+      "imageSize": [
+        96,
+        96
+      ]
+    },
+    "up": {
+      "file": "elena-stand-up.png",
+      "sha256": "4a6d339ff32cdeb2d49f40e9db305f030437262f9ef408f7efff59e62f357c22",
+      "bbox": [
+        27,
+        7,
+        70,
+        92
+      ],
+      "archiveReferenceSha256": "c7f3920bcdeb131e769a3e94159ce6163c5d7d81ed2a7c7ae89fd2303b9fb813",
+      "imageSize": [
+        96,
+        96
+      ]
+    },
+    "right": {
+      "file": "elena-stand-right.png",
+      "sha256": "6460c8168cfe707282b4b6bf4529da09b972fae244e64f5a8f42e373a7a43c45",
+      "bbox": [
+        22,
+        7,
+        65,
+        92
+      ],
+      "archiveReferenceSha256": "ebeb58a5075b88d8ef9f06e9565a74200f136012ed11c0deb5abdddc02cde211",
+      "imageSize": [
+        96,
+        96
+      ]
+    }
+  },
+  "approved": false
+}
