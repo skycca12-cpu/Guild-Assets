@@ -1,0 +1,18 @@
+{
+  "review": "independent visual comparison and order reproduction",
+  "status": "candidate-retained",
+  "filesChecked": 6,
+  "drawers": {
+    "axes": "front/back bounds [10,2,54,27]; sides [8,11,24,54], exactly matching the baseline",
+    "native": "32x20에서 전면 황동 손잡이와 후면 판재가 구분됩니다. 16x34에서 좌우는 17 논리 픽셀이 다르고 방향 단서는 약합니다.",
+    "remainder": "실제 슬롯, 접지와 다른 가구 접합 검증 대기"
+  },
+  "northJoin": {
+    "placement": "해당 방향의 지정된 코너와 함께 2배 좌표 32px 간격",
+    "order": {"down": {"before":217,"after":0},"left":{"before":232,"after":0}},
+    "composition": "원래 의도한 합성 대비 차이 0px. 반대 그리기 순서에서 보이던 끝판 가림이 해소되었습니다.",
+    "remainder": "지정된 이웃 선택, 자동 회전, 엔진 가림 및 깊이 순서 미검증"
+  },
+  "runtimeVerified": false,
+  "canonicalApprovalChanged": false
+}

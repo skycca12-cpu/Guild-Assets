@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>서랍장 배치와 북쪽 연결부 보정</title>
+<style>
+:root{color-scheme:dark}body{margin:auto;max-width:1040px;padding:2rem 1rem 4rem;background:#242521;color:#f1e9d8;font:1rem/1.65 system-ui}a{color:#efc887}h1,h2{line-height:1.25}h2{margin-top:2.2rem}figure{margin:1rem 0;background:#343b44;border:1px solid #645c51;border-radius:.35rem;overflow:hidden}img{display:block;width:100%;height:auto}figcaption{padding:.6rem .85rem}table{border-collapse:collapse;min-width:520px}td,th{padding:.5rem .75rem;border-bottom:1px solid #6a594a;text-align:left}.scroll{overflow:auto}.scroll>figure{min-width:720px}
+</style>
+<nav><a href="../storage-candidates-2026-12-03-0403/">서랍장과 분리 소품</a> · <a href="../storage-modules-2026-12-03-0403/">연결형과 모서리 모듈</a></nav>
+<h1>서랍장 배치와 북쪽 연결부 보정</h1>
+<p>오크 서랍장의 네 방향 외곽을 기존 기준 PNG와 맞췄습니다. 북쪽 연결 모듈 두 후보는 지정된 모서리 조합에서 두 가지 그리기 순서가 같은 화면을 냅니다. 아래 이미지는 실제 게임 표시 규격에 맞춘 정적 합성입니다. 실제 게임 배치와 연속 동작은 검수 대기입니다.</p>
+<section>
+<h2>서랍장 네 방향</h2>
+<div class="scroll"><figure><a href="dresser-alignment.png"><img src="dresser-alignment.png" alt="기준, 지난 후보, 보정 후보의 서랍장 네 방향 확대 및 2:1 논리 픽셀 비교"></a><figcaption>기준 원본, 이전 후보, 외곽 보정 후보 순서입니다. 기존 2×1/1×2칸, 피벗, 오프셋과 불투명 픽셀 외곽을 유지합니다.</figcaption></figure></div>
+<p>정면의 황동 손잡이는 축소 뒤 다시 그렸고, 좌우에서 각각 앞쪽에 짧은 상판 하이라이트와 황동 단서를 배치했습니다.</p>
+</section>
+<section>
+<h2>북쪽 연결부의 그리기 순서</h2>
+<div class="scroll"><figure><a href="north-inset-comparison.png"><img src="north-inset-comparison.png" alt="정면과 좌측 모서리에 기존 직선과 연결 전용 직선을 두 순서로 합성한 확대 및 논리 출력"></a><figcaption>각 모서리에서 기준 순서, 뒤집은 순서, 주문형 연결부 후보를 비교합니다.</figcaption></figure></div>
+<p>북쪽 부재의 끝판과 모서리가 겹치는 불투명 픽셀만 양쪽 팔레트에서 일치시켰습니다. 기존 조합은 순서에 따라 217px과 232px이 달라졌고, 후보는 두 경우 모두 0px이 달라집니다. 의도한 원래 합성과도 동일합니다. 각 부재는 지정된 모서리와 함께 사용합니다.</p>
+</section>
+<section>
+<h2>상판 소품과 다운로드</h2>
+<figure><a href="surface-alignment.png"><img src="surface-alignment.png" alt="축소한 서랍장 상판에 기존 빈 천과 받침을 배치한 확대 및 논리 출력"></a><figcaption>기존 투명 천·황동 받침을 재사용했습니다. 받침 위치를 안쪽으로 옮겨 소품 앵커와 이미지 경계를 검증했습니다.</figcaption></figure>
+<div class="scroll"><table><thead><tr><th>후보</th><th>정면</th><th>좌측</th><th>후면</th><th>우측</th></tr></thead><tbody>
+<tr><th>서랍장</th><td><a href="aligned-dresser-down.png">PNG</a></td><td><a href="aligned-dresser-left.png">PNG</a></td><td><a href="aligned-dresser-up.png">PNG</a></td><td><a href="aligned-dresser-right.png">PNG</a></td></tr>
+<tr><th>북쪽 연결 전용</th><td><a href="north-inset-down.png">PNG</a></td><td><a href="north-inset-left.png">PNG</a></td><td>해당 없음</td><td>해당 없음</td></tr>
+</tbody></table></div>
+<p><a href="comparison.json">방향, 피벗, 소품 위치, 비교 픽셀 기록</a> · <a href="file-qa.json">공식 파일 검사</a> · <a href="review.json">독립 시각 검수 의견</a></p>
+</section>
+</html>

@@ -1,0 +1,334 @@
+{
+  "sourceCommit": "20ce8880c20d7f83777d1102a1a4ffbfe5ea36ba",
+  "candidateOnly": true,
+  "displayTest": "nearest-neighbor at 2:1 logical pixel scale",
+  "runtimeVerified": false,
+  "drawers": {
+    "down": {
+      "file": "aligned-dresser-down.png",
+      "sha256": "869b4c9d6fec0ec3c211c3b2fd8bedb770901ea62e697af08c490857f7fb21a5",
+      "bounds": [
+        10,
+        2,
+        54,
+        27
+      ],
+      "size": [
+        64,
+        40
+      ],
+      "sourceSHA256": "5c71683ffe53423ed7342ddfd498ace6c51c0d63d0f09c933fc249fa8a8914d1",
+      "draftSHA256": "05dbfdac7d365f54d5d7cdefe351d256b97c5d4258ce092adf94c17318943945",
+      "tileFootprint": [
+        2,
+        1
+      ],
+      "logicalDrawSize": [
+        32.0,
+        20.0
+      ],
+      "floorPivot2x": [
+        32,
+        22
+      ],
+      "drawOffsetLogical": [
+        0,
+        0
+      ]
+    },
+    "left": {
+      "file": "aligned-dresser-left.png",
+      "sha256": "4d98f72b6bc965a555535295bdeac0c48eea4124d3a58852ea05c05131d51de0",
+      "bounds": [
+        8,
+        11,
+        24,
+        54
+      ],
+      "size": [
+        32,
+        68
+      ],
+      "sourceSHA256": "619b31946d98abc00c85db657b0634c6039b545cb0d86ec397edb244ed242858",
+      "draftSHA256": "14a4020f15f5ae281ad8e89acea64f77533f9f5c5b8b4b275fa58e8ccca687e4",
+      "tileFootprint": [
+        1,
+        2
+      ],
+      "logicalDrawSize": [
+        16.0,
+        34.0
+      ],
+      "floorPivot2x": [
+        16,
+        40
+      ],
+      "drawOffsetLogical": [
+        0,
+        -1
+      ]
+    },
+    "up": {
+      "file": "aligned-dresser-up.png",
+      "sha256": "77d55e0baba924a3b3c715b70e850d802371db78ecd2591dbf9a07bce7c9311a",
+      "bounds": [
+        10,
+        2,
+        54,
+        27
+      ],
+      "size": [
+        64,
+        40
+      ],
+      "sourceSHA256": "83e3892709f1bc3313e0830559e3fff5bec6948c78b2605cc8f8ed3846f83ec9",
+      "draftSHA256": "4ea5711f9cab3b8288c06e25f254595f2908c3610d71c17b090fdc6fc67cce11",
+      "tileFootprint": [
+        2,
+        1
+      ],
+      "logicalDrawSize": [
+        32.0,
+        20.0
+      ],
+      "floorPivot2x": [
+        32,
+        22
+      ],
+      "drawOffsetLogical": [
+        0,
+        0
+      ]
+    },
+    "right": {
+      "file": "aligned-dresser-right.png",
+      "sha256": "e1584a3e240bd335f1eb309054500f84c5f9bf07653ec48b018f183d81a98530",
+      "bounds": [
+        8,
+        11,
+        24,
+        54
+      ],
+      "size": [
+        32,
+        68
+      ],
+      "sourceSHA256": "bde7a62497ddb331f9efd19c88b220150e9aeb4332cd6ad72db2692a0c26a967",
+      "draftSHA256": "b5f2c1de5b33609f8bfff5457a52cd9e2e0b447f84b061012b836eeea9019377",
+      "tileFootprint": [
+        1,
+        2
+      ],
+      "logicalDrawSize": [
+        16.0,
+        34.0
+      ],
+      "floorPivot2x": [
+        16,
+        40
+      ],
+      "drawOffsetLogical": [
+        0,
+        -1
+      ]
+    }
+  },
+  "northJoin": {
+    "down": {
+      "file": "north-inset-down.png",
+      "sha256": "5a23b064e781731061e8b5eb657480d0f569ecd80753b26751beb07d1e082902",
+      "bounds": [
+        7,
+        4,
+        25,
+        47
+      ],
+      "size": [
+        32,
+        48
+      ],
+      "tileFootprint": [
+        1,
+        1
+      ],
+      "floorPivot2x": [
+        16,
+        30
+      ],
+      "logicalDrawSize": [
+        16,
+        24
+      ],
+      "sourceSHA256": "9ad5a29245342c888d835a6a47d661cdaeb12f2c9229f91cc745241ed1fba6b4",
+      "cornerSHA256": "274c1cee1e125d95749cb22a0ff3c1309b72d9ac8733be83abfde2b2675ecfca",
+      "placementDelta2x": [
+        0,
+        -32
+      ],
+      "requiresNeighbor": "oak-corner-down.png",
+      "terminalPixelsRemapped": 217,
+      "beforeOrderDifference": 217,
+      "afterOrderDifference": 0,
+      "matchesIntendedOriginalComposition": true
+    },
+    "left": {
+      "file": "north-inset-left.png",
+      "sha256": "d12f444d0cca8c92e6ee2893d9b9ecf8bbdf9f93d6e7dfa0e86717d6f83dae0c",
+      "bounds": [
+        7,
+        4,
+        25,
+        47
+      ],
+      "size": [
+        32,
+        48
+      ],
+      "tileFootprint": [
+        1,
+        1
+      ],
+      "floorPivot2x": [
+        16,
+        30
+      ],
+      "logicalDrawSize": [
+        16,
+        24
+      ],
+      "sourceSHA256": "9ad5a29245342c888d835a6a47d661cdaeb12f2c9229f91cc745241ed1fba6b4",
+      "cornerSHA256": "b4a155c396cc195ae4582003586ab235c68ee3b6294fb752cec926c584d14a20",
+      "placementDelta2x": [
+        0,
+        -32
+      ],
+      "requiresNeighbor": "oak-corner-left.png",
+      "terminalPixelsRemapped": 232,
+      "beforeOrderDifference": 232,
+      "afterOrderDifference": 0,
+      "matchesIntendedOriginalComposition": true
+    }
+  },
+  "surfaceAnchorProof": {
+    "down": {
+      "overlays": [
+        {
+          "file": "blank-runner-down.png",
+          "sha256": "80591f3e39de65ca02185c1f319b370f700a1276edbf82492ed9e8714477651e",
+          "sourcePivot2x": [
+            16,
+            16
+          ],
+          "visualAttachmentPoint2x": [
+            31,
+            8
+          ]
+        },
+        {
+          "file": "brass-tray-down.png",
+          "sha256": "6991c074018edfd815e05638a9ea4606ad5d5c9107f2a3c712cb3962770e1aef",
+          "sourcePivot2x": [
+            16,
+            17
+          ],
+          "visualAttachmentPoint2x": [
+            42,
+            10
+          ]
+        }
+      ],
+      "proof": "surface-aligned-down.png",
+      "scope": "canvas bounds and top contact point in static placement study"
+    },
+    "left": {
+      "overlays": [
+        {
+          "file": "blank-runner-left.png",
+          "sha256": "0b8ba2beeb19c324426c46fc2326d03bddd050e9ef3b0a6e41fce2c06cf88fe7",
+          "sourcePivot2x": [
+            16,
+            16
+          ],
+          "visualAttachmentPoint2x": [
+            16,
+            27
+          ]
+        },
+        {
+          "file": "brass-tray-left.png",
+          "sha256": "69188690e2f8387f2471ea4a7a4432507f05b6bc29a5bb64ebb532d19232da83",
+          "sourcePivot2x": [
+            16,
+            17
+          ],
+          "visualAttachmentPoint2x": [
+            16,
+            22
+          ]
+        }
+      ],
+      "proof": "surface-aligned-left.png",
+      "scope": "canvas bounds and top contact point in static placement study"
+    },
+    "up": {
+      "overlays": [
+        {
+          "file": "blank-runner-up.png",
+          "sha256": "a0f3fb13057eb851708ddf301dd86bbd6e2990507479c86cefc15a093fc4bc83",
+          "sourcePivot2x": [
+            16,
+            16
+          ],
+          "visualAttachmentPoint2x": [
+            31,
+            8
+          ]
+        },
+        {
+          "file": "brass-tray-up.png",
+          "sha256": "d412a2e1d0c62165145cb0c227da946b3b82d366b6b5ae4d4f49dba463de3ab4",
+          "sourcePivot2x": [
+            16,
+            17
+          ],
+          "visualAttachmentPoint2x": [
+            42,
+            10
+          ]
+        }
+      ],
+      "proof": "surface-aligned-up.png",
+      "scope": "canvas bounds and top contact point in static placement study"
+    },
+    "right": {
+      "overlays": [
+        {
+          "file": "blank-runner-right.png",
+          "sha256": "da28526996daba6ae4f6f4f573f2fbf1bec95e621f7056093b177f33a6c6d92f",
+          "sourcePivot2x": [
+            16,
+            16
+          ],
+          "visualAttachmentPoint2x": [
+            16,
+            27
+          ]
+        },
+        {
+          "file": "brass-tray-right.png",
+          "sha256": "48ec9330bdd57e572ecbd5584a4bea1a886daab82f43ab6a0baede78a0e9adcf",
+          "sourcePivot2x": [
+            16,
+            17
+          ],
+          "visualAttachmentPoint2x": [
+            16,
+            22
+          ]
+        }
+      ],
+      "proof": "surface-aligned-right.png",
+      "scope": "canvas bounds and top contact point in static placement study"
+    }
+  }
+}
