@@ -1,0 +1,122 @@
+{
+  "format": "guild-interior-candidate-v1",
+  "reference": {
+    "logicalTilePx": 16,
+    "hdTexelsPerTile": 32,
+    "characterVisualHeightLogicalPx": 18,
+    "source": "Dungeon-Guild-Game/src/game/constructionCatalogSpec.ts",
+    "floorSource": "Dungeon-Guild-Game/qa/stage1/studio/wood_floor_v3_tile_32x32.png"
+  },
+  "qa": {
+    "fileDimensions": "passed",
+    "alphaBinary": "passed",
+    "floorComposite": "static mockup only",
+    "runtimePlacement": "pending",
+    "visualApproval": "pending",
+    "functionalApproval": "pending"
+  },
+  "models": [
+    {
+      "id": "guild-ceramic-fern",
+      "nameKo": "청백 도자기 고사리 화분",
+      "kind": "potted_plant",
+      "source": "previous interior concept sheet, not user-approved production art",
+      "placementLayer": "object",
+      "solid": true,
+      "wallMounted": false,
+      "interactSpots": [],
+      "isDecorOnly": true,
+      "supportedRotations": [
+        0
+      ],
+      "rotationPolicy": "single fixed decorative view; runtime may reuse same sprite for all orientations if needed",
+      "views": {
+        "0": {
+          "file": "guild-ceramic-fern-000.png",
+          "sha256": "d92f098f695112d58e6d729ab0f207c94cf71c5f8bd5c682eded65dabb35b728",
+          "canvas2xHdPx": [
+            32,
+            40
+          ],
+          "logicalDrawSize": [
+            16,
+            20
+          ],
+          "tileFootprint": [
+            1,
+            1
+          ],
+          "visibleBounds2xHdPx": [
+            1,
+            5,
+            31,
+            38
+          ],
+          "bottomGroundInset2xPx": 2,
+          "floorAnchor2x": [
+            16,
+            38
+          ],
+          "drawOffsetLogical": [
+            0,
+            -4
+          ]
+        }
+      },
+      "productionBinding": null,
+      "status": "candidate_not_bound",
+      "notes": "1x1 solid footprint; candidate anchor, actual runtime shadow/Y-sort and collision remain untested. No interaction animation."
+    },
+    {
+      "id": "guild-ironhoop-oak-cask",
+      "nameKo": "철제 띠 오크 술통",
+      "kind": "barrel",
+      "source": "new original generated cask source",
+      "placementLayer": "object",
+      "solid": true,
+      "wallMounted": false,
+      "interactSpots": [],
+      "isDecorOnly": true,
+      "supportedRotations": [
+        0
+      ],
+      "rotationPolicy": "single fixed decorative view; runtime may reuse same sprite for all orientations if needed",
+      "views": {
+        "0": {
+          "file": "guild-ironhoop-oak-cask-000.png",
+          "sha256": "1a33bb4213d56335118cc192acfc84605a6925bc990f491503529d9560516536",
+          "canvas2xHdPx": [
+            32,
+            40
+          ],
+          "logicalDrawSize": [
+            16,
+            20
+          ],
+          "tileFootprint": [
+            1,
+            1
+          ],
+          "visibleBounds2xHdPx": [
+            5,
+            6,
+            26,
+            38
+          ],
+          "bottomGroundInset2xPx": 2,
+          "floorAnchor2x": [
+            16,
+            38
+          ],
+          "drawOffsetLogical": [
+            0,
+            -4
+          ]
+        }
+      },
+      "productionBinding": null,
+      "status": "candidate_not_bound",
+      "notes": "1x1 solid footprint; candidate anchor, actual runtime shadow/Y-sort and collision remain untested. No interaction animation."
+    }
+  ]
+}
