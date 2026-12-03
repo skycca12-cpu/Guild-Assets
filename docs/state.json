@@ -77951,7 +77951,7 @@
       "frames": 5,
       "interaction": false,
       "integration": "개발·검토 브랜치에서 실제 게임 SD 그리기와 승인 게이트 확인",
-      "status": "complete",
+      "status": "revision",
       "files": {
         "pngs": [
           "yawn-01.png",
@@ -77970,12 +77970,12 @@
       "quality": {
         "filesGenerated": true,
         "fileCheck": "passed",
-        "visualCheck": "passed",
+        "visualCheck": "failed",
         "motionRuleset": "motion-v1",
         "motionFindings": [],
         "signature": "3a14924f33d4817ba98d3757fcc1f2a6f807fd75b6ced902398cee2d099c9615",
-        "visualNotes": "정지 원화의 따뜻한 피부·자연 곱슬 번·청록 겉옷·황동 허리띠와 두 발 위치를 유지합니다. 18px에서도 입 열기 → 손으로 입 가리기 → 팔 내리기가 판독됩니다. 프레임 모두 얼굴과 소매의 알파는 단일 연결이며, 독립 검수자는 개별 5장·확대·18px 및 실제 GIF 두 주기를 확인했습니다.",
-        "visualCheckedAt": "2026-12-03T08:14:29.925383+00:00"
+        "visualNotes": "사용자 시각 재검수에서 불합격. 기존 전신에 입과 손만 수정한 인상이 강하며 하품의 들숨, 어깨와 흉곽 상승, 숨을 내쉬는 자세 변화가 충분히 읽히지 않습니다. 새로운 전신 준비·정점·완료 자세를 제작할 때까지 게임의 고유 대기에서 보류합니다.",
+        "visualCheckedAt": "2026-12-03T08:31:02.934201+00:00"
       },
       "verifiedFrames": 5,
       "timing": [
@@ -77985,7 +77985,13 @@
         210,
         240
       ],
-      "notes": "96×96 원본, 바닥 (48,92), 게임 18px. 정면 유휴 자세의 짧은 동작."
+      "notes": "96×96 원본, 바닥 (48,92), 게임 18px. 정면 유휴 자세의 짧은 동작.",
+      "review": {
+        "pending": true,
+        "source": "user-feedback",
+        "at": "2026-12-03T08:31:02.934201+00:00",
+        "note": "사용자 시각 재검수에서 불합격. 기존 전신에 입과 손만 수정한 인상이 강하며 하품의 들숨, 어깨와 흉곽 상승, 숨을 내쉬는 자세 변화가 충분히 읽히지 않습니다. 새로운 전신 준비·정점·완료 자세를 제작할 때까지 게임의 고유 대기에서 보류합니다."
+      }
     },
     {
       "id": "marta-idle-hair-tuck",
@@ -78002,7 +78008,7 @@
       "frames": 5,
       "interaction": false,
       "integration": "개발·검토 브랜치에서 실제 게임 SD 그리기와 승인 게이트 확인",
-      "status": "complete",
+      "status": "revision",
       "files": {
         "pngs": [
           "hair-tuck-01.png",
@@ -78021,12 +78027,12 @@
       "quality": {
         "filesGenerated": true,
         "fileCheck": "passed",
-        "visualCheck": "passed",
+        "visualCheck": "failed",
         "motionRuleset": "motion-v1",
         "motionFindings": [],
         "signature": "bc3386744802e26ba289cc4802d3d2a5ee2e97c3679708a90c4fbf058262817d",
-        "visualNotes": "여우 귀·꼬리·생강빛 머리와 녹색 조끼 및 발 지지를 유지합니다. 수정 후 프레임 3에서 손끝이 귀보다 아래 옆 갈래에 닿고 프레임 4~5에서도 정리된 외곽이 남습니다. 소매와 손목 및 옆머리를 재작화했습니다. 독립 검수자는 18px·확대 및 실제 수정 GIF 두 주기를 확인했습니다.",
-        "visualCheckedAt": "2026-12-03T08:14:29.977221+00:00"
+        "visualNotes": "사용자 시각 재검수에서 불합격. 팔이 갑자기 올라오는 인상이 강하며 몸의 무게 이동, 팔꿈치와 손목으로 갈래를 빗어 넘기는 과정 및 복귀가 충분히 읽히지 않습니다. 새 전신 자세가 준비될 때까지 게임의 고유 대기에서 보류합니다.",
+        "visualCheckedAt": "2026-12-03T08:31:02.934201+00:00"
       },
       "verifiedFrames": 5,
       "timing": [
@@ -78036,7 +78042,13 @@
         180,
         230
       ],
-      "notes": "96×96 원본, 바닥 (48,92), 게임 18px. 정면 유휴 자세의 짧은 동작."
+      "notes": "96×96 원본, 바닥 (48,92), 게임 18px. 정면 유휴 자세의 짧은 동작.",
+      "review": {
+        "pending": true,
+        "source": "user-feedback",
+        "at": "2026-12-03T08:31:02.934201+00:00",
+        "note": "사용자 시각 재검수에서 불합격. 팔이 갑자기 올라오는 인상이 강하며 몸의 무게 이동, 팔꿈치와 손목으로 갈래를 빗어 넘기는 과정 및 복귀가 충분히 읽히지 않습니다. 새 전신 자세가 준비될 때까지 게임의 고유 대기에서 보류합니다."
+      }
     }
   ],
   "categories": {
@@ -78077,16 +78089,16 @@
       "revision": 0
     },
     "역할별 전용 애니메이션": {
-      "done": 53,
+      "done": 51,
       "total": 56,
-      "framesDone": 214,
+      "framesDone": 204,
       "framesTotal": 226,
       "unscoped": 0,
       "generated": 56,
       "filePassed": 56,
-      "visualPassed": 56,
-      "failed": 0,
-      "revision": 3
+      "visualPassed": 54,
+      "failed": 2,
+      "revision": 5
     },
     "모험가 10직업": {
       "done": 167,
@@ -78270,16 +78282,16 @@
     }
   },
   "totals": {
-    "done": 1198,
+    "done": 1196,
     "total": 2428,
-    "framesDone": 2800,
+    "framesDone": 2790,
     "framesTotal": 6598,
     "unscoped": 0,
     "generated": 1209,
     "filePassed": 1209,
-    "visualPassed": 1207,
-    "failed": 0,
-    "revision": 9
+    "visualPassed": 1205,
+    "failed": 2,
+    "revision": 11
   },
   "briefing": {
     "active": [
@@ -78287,6 +78299,8 @@
       "exp-lich-calibration-tile"
     ],
     "revisions": [
+      "sophia-idle-yawn",
+      "marta-idle-hair-tuck",
       "belpina-reception-05",
       "belpina-reception-06",
       "belpina-reception-07",
@@ -79519,12 +79533,12 @@
       "secretary-10-portrait-moved"
     ],
     "next": [
+      "sophia-idle-yawn",
+      "marta-idle-hair-tuck",
       "belpina-reception-05",
       "belpina-reception-06",
       "belpina-reception-07",
-      "adventurer-05-action-01",
-      "adventurer-05-action-02",
-      "adventurer-05-action-04"
+      "adventurer-05-action-01"
     ],
     "history": [],
     "coverage": {
@@ -79713,10 +79727,12 @@
           },
           "yawn": {
             "missing": [],
-            "pending": []
+            "pending": [
+              "down"
+            ]
           }
         },
-        "actionsPending": 0
+        "actionsPending": 1
       },
       "bram": {
         "directions": {
@@ -81500,10 +81516,12 @@
           },
           "hair-tuck": {
             "missing": [],
-            "pending": []
+            "pending": [
+              "down"
+            ]
           }
         },
-        "actionsPending": 0
+        "actionsPending": 1
       },
       "lilith": {
         "directions": {
@@ -81674,6 +81692,16 @@
     },
     "statusHistory": [
       {
+        "at": "2026-12-03T08:31:02.934201+00:00",
+        "title": "소피아 · 대기 하품 · 수정 필요",
+        "detail": "사용자 시각 재검수에서 불합격. 기존 전신에 입과 손만 수정한 인상이 강하며 하품의 들숨, 어깨와 흉곽 상승, 숨을 내쉬는 자세 변화가 충분히 읽히지 않습니다. 새로운 전신 준비·정점·완료 자세를 제작할 때까지 게임의 고유 대기에서 보류합니다."
+      },
+      {
+        "at": "2026-12-03T08:31:02.934201+00:00",
+        "title": "마르타 · 대기 머리 정리 · 수정 필요",
+        "detail": "사용자 시각 재검수에서 불합격. 팔이 갑자기 올라오는 인상이 강하며 몸의 무게 이동, 팔꿈치와 손목으로 갈래를 빗어 넘기는 과정 및 복귀가 충분히 읽히지 않습니다. 새 전신 자세가 준비될 때까지 게임의 고유 대기에서 보류합니다."
+      },
+      {
         "at": "2026-12-02T17:17:29.852391+00:00",
         "title": "확장 · 드워프 광석 선별 시료함 · 대기 → 제작 중",
         "detail": "제작 중"
@@ -81812,18 +81840,8 @@
         "at": "2026-12-01T08:44:59.540136+00:00",
         "title": "방어구 정비 · 수정 필요 → 완료",
         "detail": "소매를 드러내는 F2와 반대 손이 손목까지 건너가는 F3를 다시 그렸습니다. 몸 앞에서 나뉜 높이와 복장, 발 지지를 96px·18px와 실제 GIF 두 주기에서 재검수했습니다."
-      },
-      {
-        "at": "2026-12-01T08:44:59.540136+00:00",
-        "title": "보물상자 열기 · 수정 필요 → 완료",
-        "detail": "F2–3 무릎과 골반의 굽힘을 유지하고 F4 위 손목의 실루엣을 다시 그렸습니다. 18px에서 받치는 손과 위로 드는 손이 구분되고 소매·손의 연결이 이어졌습니다. 원본과 실제 GIF 두 주기를 재검수했습니다."
-      },
-      {
-        "at": "2026-12-01T08:41:03.045303+00:00",
-        "title": "의뢰 게시판 열람 · 대기 → 완료",
-        "detail": "정지 원화의 둥근 곱슬머리와 겹쳐진 회청색 망토를 살리도록 외곽과 명암을 수정했습니다. 높이 든 팔을 앞으로 뻗어 글줄을 짚고 거두는 실루엣과 두 발의 지지를 96px·18px와 두 주기의 실제 GIF에서 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
       }
     ]
   },
-  "generatedAt": "2026-12-03T08:18:31.189411+00:00"
+  "generatedAt": "2026-12-03T08:31:02.934201+00:00"
 }
