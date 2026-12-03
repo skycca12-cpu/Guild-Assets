@@ -1,0 +1,73 @@
+{
+  "armLengthsPx": [
+    10.5,
+    10.0
+  ],
+  "visualApproval": "pending",
+  "fileCheck": "passed",
+  "differentFullPoses": 11,
+  "gifDistinctFrames": 11,
+  "actualDurationsMs": [
+    260,
+    100,
+    120,
+    100,
+    390,
+    130,
+    190,
+    110,
+    120,
+    120,
+    340
+  ],
+  "shoeSoleXCoordinates": [
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60
+  ],
+  "footBottomY": 92,
+  "nativeChangedAlphaPx": [
+    5,
+    8,
+    9,
+    4,
+    7,
+    5,
+    8,
+    11,
+    4,
+    8
+  ],
+  "files": {
+    "pose-09.png": "6df60e19a13e3b0c232417d42f9611b21ced2b2f67c6d0ad7ac2654a68eb7592",
+    "pose-07.png": "eb01b7cbd2cae550797fb89658bf2b9284275a97a5884ceb1779838d06a02926",
+    "sheet.png": "ba9ad91051ce089c9b110d35351c7ede5f50ffa5f03f78fb47af2954d092e4b5",
+    "pose-10.png": "d59bf7c34174a0348771e096a8259aa10956a19d70bd81d8f4cdaee62772d582",
+    "pose-01.png": "72d339c5621a8645e1c9ac1624abec1576069d260a4310e5fec01fca285b334a",
+    "pose-02.png": "c088f226866f9f7a2299f6b5d95b1693210d7d757836ae4250ced5e98e4b3f1a",
+    "pose-06.png": "bef1b0d74152176642db78ee88e8ee160800a33539f71f2fd9f24c17b0ca2804",
+    "pose-04.png": "4d34e5afbaafd94dac37680cfbc4a64962678823890c6469f4e75b81217258fd",
+    "pose-08.png": "9c826d0fa293a999e2a6ca541893aaf7928c465b7656a86b19e6db9f0b37bee1",
+    "pose-11.png": "24147e01e5e9d8f5250e7a41d081773af15c8861a2fe313feb784ba29d67f62c",
+    "comparison.png": "27994b8f55e2055c18ec2c7213d860adfcc8750024f3ed083289bd288e4bb43d",
+    "motion.gif": "b2e9e7a242029c452e30142deedf94c75c305028d6dac28b8a265ca47a3ef1b3",
+    "pose-03.png": "83fe1e7b031e6747b0b8bdfe9dbf18d79b7bc5ffcc7003dfe8ebfdc90904b801",
+    "pose-05.png": "d3ea199cd3a165dd56f440c4a92dd140602b8eca064d123b404a675d03ae659e",
+    "poses.json": "c90d7a7129d607f57fab7e21076ec0ad305e76059c18539456b159fa9d3bc528"
+  }
+}

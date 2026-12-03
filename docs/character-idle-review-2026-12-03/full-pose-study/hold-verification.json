@@ -1,0 +1,13 @@
+{
+  "fixture": "isolated browser with production Canvas renderer and approval-state manifest; no game simulation or realm state mutated",
+  "gameCheckout": "832fde75b9940dc10c06cb6b98df18a7f965440f",
+  "activeIdle": {
+    "sophia": "sophia-idle-down",
+    "marta": "marta-idle-down"
+  },
+  "selectedRejectedCues": {
+    "sophia": [],
+    "marta": []
+  },
+  "browserErrors": []
+}
