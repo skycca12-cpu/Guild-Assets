@@ -34737,5 +34737,37 @@
     ],
     "designAssumption": "마법 부여 작업 전 강도를 조회하는 청록색 판석. 청동 모서리, 무문자 방사형 무늬와 점 표식을 사용하며 전개 중 마법 효과는 별도 에셋이다.",
     "integration": "개별 제작 규격을 적용했으며 실제 게임 배치와 연결은 미검증"
+  },
+  {
+    "id": "sophia-idle-yawn",
+    "title": "소피아 · 대기 하품",
+    "category": "역할별 전용 애니메이션",
+    "kind": "animation",
+    "character": "sophia",
+    "direction": "down",
+    "action": "yawn",
+    "size": [
+      96,
+      96
+    ],
+    "frames": 5,
+    "interaction": false,
+    "integration": "개발·검토 브랜치에서 실제 게임 SD 그리기와 승인 게이트 확인"
+  },
+  {
+    "id": "marta-idle-hair-tuck",
+    "title": "마르타 · 대기 머리 정리",
+    "category": "역할별 전용 애니메이션",
+    "kind": "animation",
+    "character": "marta",
+    "direction": "down",
+    "action": "hair-tuck",
+    "size": [
+      96,
+      96
+    ],
+    "frames": 5,
+    "interaction": false,
+    "integration": "개발·검토 브랜치에서 실제 게임 SD 그리기와 승인 게이트 확인"
   }
 ]

@@ -1,0 +1,28 @@
+{
+  "pngs": [
+    "yawn-01.png",
+    "yawn-02.png",
+    "yawn-03.png",
+    "yawn-04.png",
+    "yawn-05.png"
+  ],
+  "sheet": "sheet.png",
+  "durationsMs": [
+    130,
+    150,
+    430,
+    210,
+    240
+  ],
+  "footAnchor": {
+    "x": 48,
+    "y": 92
+  },
+  "direction": "down",
+  "drawSize": 18,
+  "loop": false,
+  "gif": "animation.gif",
+  "gifLayout": "elena-review",
+  "preview": "comparison.png",
+  "notes": "96×96 원본, 바닥 (48,92), 게임 18px. 정면 유휴 자세의 짧은 동작."
+}

@@ -1,0 +1,28 @@
+{
+  "pngs": [
+    "hair-tuck-01.png",
+    "hair-tuck-02.png",
+    "hair-tuck-03.png",
+    "hair-tuck-04.png",
+    "hair-tuck-05.png"
+  ],
+  "sheet": "sheet.png",
+  "durationsMs": [
+    170,
+    150,
+    340,
+    180,
+    230
+  ],
+  "footAnchor": {
+    "x": 48,
+    "y": 92
+  },
+  "direction": "down",
+  "drawSize": 18,
+  "loop": false,
+  "gif": "animation.gif",
+  "gifLayout": "elena-review",
+  "preview": "comparison.png",
+  "notes": "96×96 원본, 바닥 (48,92), 게임 18px. 정면 유휴 자세의 짧은 동작."
+}

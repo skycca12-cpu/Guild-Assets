@@ -77935,6 +77935,108 @@
       },
       "verifiedFrames": 1,
       "notes": "마법 부여 작업 전 강도를 조회하는 청록색 판석. 청동 모서리, 무문자 방사형 무늬와 점 표식을 사용하며 전개 중 마법 효과는 별도 에셋이다."
+    },
+    {
+      "id": "sophia-idle-yawn",
+      "title": "소피아 · 대기 하품",
+      "category": "역할별 전용 애니메이션",
+      "kind": "animation",
+      "character": "sophia",
+      "direction": "down",
+      "action": "yawn",
+      "size": [
+        96,
+        96
+      ],
+      "frames": 5,
+      "interaction": false,
+      "integration": "개발·검토 브랜치에서 실제 게임 SD 그리기와 승인 게이트 확인",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "yawn-01.png",
+          "yawn-02.png",
+          "yawn-03.png",
+          "yawn-04.png",
+          "yawn-05.png"
+        ],
+        "metadata": "asset.json",
+        "sheet": "sheet.png",
+        "gif": "animation.gif",
+        "preview": "comparison.png"
+      },
+      "errors": [],
+      "updated": 1796285669925612076,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "3a14924f33d4817ba98d3757fcc1f2a6f807fd75b6ced902398cee2d099c9615",
+        "visualNotes": "정지 원화의 따뜻한 피부·자연 곱슬 번·청록 겉옷·황동 허리띠와 두 발 위치를 유지합니다. 18px에서도 입 열기 → 손으로 입 가리기 → 팔 내리기가 판독됩니다. 프레임 모두 얼굴과 소매의 알파는 단일 연결이며, 독립 검수자는 개별 5장·확대·18px 및 실제 GIF 두 주기를 확인했습니다.",
+        "visualCheckedAt": "2026-12-03T08:14:29.925383+00:00"
+      },
+      "verifiedFrames": 5,
+      "timing": [
+        130,
+        150,
+        430,
+        210,
+        240
+      ],
+      "notes": "96×96 원본, 바닥 (48,92), 게임 18px. 정면 유휴 자세의 짧은 동작."
+    },
+    {
+      "id": "marta-idle-hair-tuck",
+      "title": "마르타 · 대기 머리 정리",
+      "category": "역할별 전용 애니메이션",
+      "kind": "animation",
+      "character": "marta",
+      "direction": "down",
+      "action": "hair-tuck",
+      "size": [
+        96,
+        96
+      ],
+      "frames": 5,
+      "interaction": false,
+      "integration": "개발·검토 브랜치에서 실제 게임 SD 그리기와 승인 게이트 확인",
+      "status": "complete",
+      "files": {
+        "pngs": [
+          "hair-tuck-01.png",
+          "hair-tuck-02.png",
+          "hair-tuck-03.png",
+          "hair-tuck-04.png",
+          "hair-tuck-05.png"
+        ],
+        "metadata": "asset.json",
+        "sheet": "sheet.png",
+        "gif": "animation.gif",
+        "preview": "comparison.png"
+      },
+      "errors": [],
+      "updated": 1796285669977498893,
+      "quality": {
+        "filesGenerated": true,
+        "fileCheck": "passed",
+        "visualCheck": "passed",
+        "motionRuleset": "motion-v1",
+        "motionFindings": [],
+        "signature": "bc3386744802e26ba289cc4802d3d2a5ee2e97c3679708a90c4fbf058262817d",
+        "visualNotes": "여우 귀·꼬리·생강빛 머리와 녹색 조끼 및 발 지지를 유지합니다. 수정 후 프레임 3에서 손끝이 귀보다 아래 옆 갈래에 닿고 프레임 4~5에서도 정리된 외곽이 남습니다. 소매와 손목 및 옆머리를 재작화했습니다. 독립 검수자는 18px·확대 및 실제 수정 GIF 두 주기를 확인했습니다.",
+        "visualCheckedAt": "2026-12-03T08:14:29.977221+00:00"
+      },
+      "verifiedFrames": 5,
+      "timing": [
+        170,
+        150,
+        340,
+        180,
+        230
+      ],
+      "notes": "96×96 원본, 바닥 (48,92), 게임 18px. 정면 유휴 자세의 짧은 동작."
     }
   ],
   "categories": {
@@ -77975,14 +78077,14 @@
       "revision": 0
     },
     "역할별 전용 애니메이션": {
-      "done": 51,
-      "total": 54,
-      "framesDone": 204,
-      "framesTotal": 216,
+      "done": 53,
+      "total": 56,
+      "framesDone": 214,
+      "framesTotal": 226,
       "unscoped": 0,
-      "generated": 54,
-      "filePassed": 54,
-      "visualPassed": 54,
+      "generated": 56,
+      "filePassed": 56,
+      "visualPassed": 56,
       "failed": 0,
       "revision": 3
     },
@@ -78168,14 +78270,14 @@
     }
   },
   "totals": {
-    "done": 1196,
-    "total": 2426,
-    "framesDone": 2790,
-    "framesTotal": 6588,
+    "done": 1198,
+    "total": 2428,
+    "framesDone": 2800,
+    "framesTotal": 6598,
     "unscoped": 0,
-    "generated": 1207,
-    "filePassed": 1207,
-    "visualPassed": 1205,
+    "generated": 1209,
+    "filePassed": 1209,
+    "visualPassed": 1207,
     "failed": 0,
     "revision": 9
   },
@@ -79424,688 +79526,7 @@
       "adventurer-05-action-02",
       "adventurer-05-action-04"
     ],
-    "history": [
-      {
-        "at": "2026-12-01T08:42:48.671020+00:00",
-        "title": "모험가 5 생활 동작의 18px 재검수",
-        "detail": "이번 실행 신규 37개·104프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 1191/2420개·2762/6562프레임. 장비 손질을 추가했고 독서 F3, 방어구 정비 F2–3, 상자 열기 F4의 수정본을 원본·18px·실제 GIF 두 주기에서 독립 재검수했습니다. 승인된 다른 프레임을 보존했습니다. 비서는 기존 캐릭터에 부여하는 역할로 반영해 별도 후보 초상화 제작 슬롯 60개를 보류했습니다. 실제 게임 배치와 전환은 이후 확인합니다. 신규 adventurer-05-walk-down 6프레임, adventurer-05-walk-left 6프레임, adventurer-05-walk-up 6프레임, adventurer-05-walk-right 6프레임, adventurer-05-action-01 4프레임, adventurer-05-action-02 4프레임, adventurer-05-action-03 4프레임, adventurer-05-action-04 4프레임, adventurer-05-action-06 4프레임, adventurer-05-action-07 4프레임, adventurer-05-action-08 4프레임, adventurer-05-action-09 4프레임, adventurer-05-action-10 4프레임, exp-kitchen-wooden-balloon-whisk 1프레임, exp-kitchen-carved-stirring-spoon 1프레임, exp-kitchen-handheld-flour-sieve 1프레임, exp-kitchen-wooden-hotpot-trivet 1프레임, exp-kitchen-dough-proofing-basket 1프레임, exp-kitchen-bench-dough-scraper 1프레임, exp-kitchen-bread-oven-wooden-peel 1프레임, exp-kitchen-lidded-clay-salt-jar 1프레임, exp-cartography-straightedge 1프레임, exp-cartography-folded-map-packet 1프레임, exp-cartography-instrument-case 1프레임, exp-cartography-blank-route-slate 1프레임, exp-cartography-pocket-compass 1프레임, exp-cartography-plumb-line 1프레임, exp-garden-copper-watering-can 1프레임, exp-garden-glass-cloche 1프레임, exp-garden-wooden-seed-dibber 1프레임, exp-garden-potted-single-seedling 1프레임, exp-garden-willow-harvest-basket 1프레임, exp-garden-three-tine-hand-fork 1프레임, exp-weather-roof-thaw-drop 6프레임, exp-weather-single-snow-drift 6프레임, exp-greenhouse-glass-sun-glint 6프레임, exp-garden-seedbed-soil-puff 6프레임."
-      },
-      {
-        "at": "2026-12-01T08:38:40.774954+00:00",
-        "title": "모험가 5 생활·반응 동작과 계절 효과",
-        "detail": "이번 실행 신규 33개·88프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 1187/2420개·2746/6562프레임. 모험가 5 동작 5종과 계절 효과 4종이 자동·독립 시각 검수를 통과했습니다. 독서 F3, 방어구 정비 F2–3, 상자 열기 F4는 18px 동작 읽힘을 이유로 수정 필요합니다. 몸의 분리·중복 프레임 없이 준비·중간·완료를 원본과 실제 GIF에서 확인했습니다. 별도 비서 후보 제작은 보류 상태입니다. 신규 adventurer-05-walk-down 6프레임, adventurer-05-walk-left 6프레임, adventurer-05-walk-up 6프레임, adventurer-05-walk-right 6프레임, adventurer-05-action-01 4프레임, adventurer-05-action-06 4프레임, adventurer-05-action-07 4프레임, adventurer-05-action-08 4프레임, adventurer-05-action-09 4프레임, exp-kitchen-wooden-balloon-whisk 1프레임, exp-kitchen-carved-stirring-spoon 1프레임, exp-kitchen-handheld-flour-sieve 1프레임, exp-kitchen-wooden-hotpot-trivet 1프레임, exp-kitchen-dough-proofing-basket 1프레임, exp-kitchen-bench-dough-scraper 1프레임, exp-kitchen-bread-oven-wooden-peel 1프레임, exp-kitchen-lidded-clay-salt-jar 1프레임, exp-cartography-straightedge 1프레임, exp-cartography-folded-map-packet 1프레임, exp-cartography-instrument-case 1프레임, exp-cartography-blank-route-slate 1프레임, exp-cartography-pocket-compass 1프레임, exp-cartography-plumb-line 1프레임, exp-garden-copper-watering-can 1프레임, exp-garden-glass-cloche 1프레임, exp-garden-wooden-seed-dibber 1프레임, exp-garden-potted-single-seedling 1프레임, exp-garden-willow-harvest-basket 1프레임, exp-garden-three-tine-hand-fork 1프레임, exp-weather-roof-thaw-drop 6프레임, exp-weather-single-snow-drift 6프레임, exp-greenhouse-glass-sun-glint 6프레임, exp-garden-seedbed-soil-puff 6프레임."
-      },
-      {
-        "at": "2026-12-01T08:31:45.578324+00:00",
-        "title": "모험가 5 네 방향 걷기와 지도·온실 소품",
-        "detail": "이번 실행 신규 24개·44프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 1178/2416개·2702/6538프레임. 정면 F4와 좌우 F4·F5의 발 지지를 수정했습니다. 네 방향은 승인된 다른 모험가와 같은 760ms 주기로 적용하고 원본·18px·실제 GIF 두 주기에서 확인했습니다. 지도 제작과 온실·텃밭 소품 12종을 기존 확장 분류에 추가했습니다. 실제 게임의 보행 속도와 배치는 이후 확인합니다. 신규 adventurer-05-walk-down 6프레임, adventurer-05-walk-left 6프레임, adventurer-05-walk-up 6프레임, adventurer-05-walk-right 6프레임, exp-kitchen-wooden-balloon-whisk 1프레임, exp-kitchen-carved-stirring-spoon 1프레임, exp-kitchen-handheld-flour-sieve 1프레임, exp-kitchen-wooden-hotpot-trivet 1프레임, exp-kitchen-dough-proofing-basket 1프레임, exp-kitchen-bench-dough-scraper 1프레임, exp-kitchen-bread-oven-wooden-peel 1프레임, exp-kitchen-lidded-clay-salt-jar 1프레임, exp-cartography-straightedge 1프레임, exp-cartography-folded-map-packet 1프레임, exp-cartography-instrument-case 1프레임, exp-cartography-blank-route-slate 1프레임, exp-cartography-pocket-compass 1프레임, exp-cartography-plumb-line 1프레임, exp-garden-copper-watering-can 1프레임, exp-garden-glass-cloche 1프레임, exp-garden-wooden-seed-dibber 1프레임, exp-garden-potted-single-seedling 1프레임, exp-garden-willow-harvest-basket 1프레임, exp-garden-three-tine-hand-fork 1프레임."
-      },
-      {
-        "at": "2026-12-01T08:26:18.270686+00:00",
-        "title": "모험가 5 후면 걷기와 조리 소품 검수",
-        "detail": "이번 실행 신규 9개·14프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 1163/2404개·2672/6526프레임. 모험가 5의 후면 걷기 6프레임과 조리·배식 도구 8개를 자동·독립 시각 검수했습니다. 거품기 첫 후보의 철사 사이를 다시 그려 실제 18px에서 확인했습니다. 정면과 좌우 걷기의 빠진 접지 전환을 재작업 중입니다. 별도 후보 제작 보류를 유지하고 실제 게임 상호작용은 이후 검증합니다. 신규 adventurer-05-walk-up 6프레임, exp-kitchen-wooden-balloon-whisk 1프레임, exp-kitchen-carved-stirring-spoon 1프레임, exp-kitchen-handheld-flour-sieve 1프레임, exp-kitchen-wooden-hotpot-trivet 1프레임, exp-kitchen-dough-proofing-basket 1프레임, exp-kitchen-bench-dough-scraper 1프레임, exp-kitchen-bread-oven-wooden-peel 1프레임, exp-kitchen-lidded-clay-salt-jar 1프레임."
-      },
-      {
-        "at": "2026-12-01T08:18:46.510686+00:00",
-        "title": "별도 비서 후보 제작 보류",
-        "detail": "비서를 리리스 등 기존 캐릭터에 부여하는 역할로 반영했습니다. 별도 후보 7~10의 미완성 초상화 60개를 제작 보류하고, 모험가 5의 걷기와 생활 동작을 우선합니다."
-      },
-      {
-        "at": "2026-12-01T08:07:07.982700+00:00",
-        "title": "모험가 5 후면·우측 대기와 다음 제작 지점",
-        "detail": "이번 실행 신규 59개·137프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 1154/2396개·2658/6518프레임. 모험가 5의 후면·우측 대기를 추가해 정지와 대기를 네 방향에서 사용할 수 있게 기록했습니다. 기존 원화와 신규 에셋의 투명·발 위치·18px 가독성·실제 GIF 두 주기를 검수했습니다. 비서 후보 7은 16개 중 처음 네 표정을 연결했으며 05번부터의 12개 표정과 모험가 5 네 방향 걷기가 다음 제작 지점입니다. 캐릭터 배경은 사용자가 재개를 요청할 때 작업합니다. 실제 게임 연결과 배치는 확인 전입니다. 신규 secretary-06-portrait-01 1프레임, secretary-06-portrait-02 1프레임, secretary-06-portrait-03 1프레임, secretary-06-portrait-04 1프레임, secretary-06-portrait-05 1프레임, secretary-06-portrait-06 1프레임, secretary-06-portrait-07 1프레임, secretary-06-portrait-08 1프레임, secretary-06-portrait-09 1프레임, secretary-07-portrait-01 1프레임, secretary-07-portrait-02 1프레임, secretary-07-portrait-03 1프레임, secretary-07-portrait-04 1프레임, adventurer-01-action-02 4프레임, adventurer-01-action-03 4프레임, adventurer-01-action-04 4프레임, adventurer-01-action-06 4프레임, adventurer-01-action-07 4프레임, adventurer-01-action-08 4프레임, adventurer-01-action-09 4프레임, adventurer-02-action-03 4프레임, adventurer-02-action-04 4프레임, adventurer-02-action-06 4프레임, adventurer-02-action-07 4프레임, adventurer-02-action-08 4프레임, adventurer-02-action-09 4프레임, adventurer-03-action-03 4프레임, adventurer-03-action-06 4프레임, adventurer-03-action-07 4프레임, adventurer-03-action-08 4프레임, adventurer-03-action-09 4프레임, adventurer-04-action-06 4프레임, adventurer-04-action-07 4프레임, adventurer-04-action-08 4프레임, adventurer-04-action-09 4프레임, adventurer-05-static-down 1프레임, adventurer-05-idle-down 4프레임, adventurer-05-static-left 1프레임, adventurer-05-idle-left 4프레임, adventurer-05-static-up 1프레임, adventurer-05-idle-up 4프레임, adventurer-05-static-right 1프레임, adventurer-05-idle-right 4프레임, adventurer-05-portrait 1프레임, secretary-06-portrait-dissatisfied 1프레임, secretary-06-portrait-shy 1프레임, secretary-06-portrait-serious 1프레임, secretary-06-portrait-tired 1프레임, secretary-06-portrait-bewildered 1프레임, secretary-06-portrait-confident 1프레임, secretary-06-portrait-moved 1프레임, exp-archive-document-roll-wrap 1프레임, exp-herbal-mortar-and-pestle 1프레임, exp-herbal-cloth-wrap 1프레임, exp-workshop-oil-can 1프레임, exp-workshop-caliper 1프레임, exp-archive-book-cradle 1프레임, exp-archive-wax-seal-stamp 1프레임, exp-herbal-small-scale 1프레임."
-      },
-      {
-        "at": "2026-12-01T08:02:30.050685+00:00",
-        "title": "모험가 5 외형·첫 대기 모션·비서 후보 7 첫 표정",
-        "detail": "이번 실행 신규 57개·129프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 1152/2396개·2650/6518프레임. 모험가 5는 인물 오른쪽 구리 머리핀과 왼쪽 지도 주머니를 지닌 인간 길잡이로 설정했습니다. 4방향 정지, 투명 기본 초상화, 정면·좌측 대기를 검수했습니다. 비서-07은 기존 네 감정 ID에 투명 PNG를 연결했습니다. 실제 게임 연동 미검증. 신규 secretary-06-portrait-01 1프레임, secretary-06-portrait-02 1프레임, secretary-06-portrait-03 1프레임, secretary-06-portrait-04 1프레임, secretary-06-portrait-05 1프레임, secretary-06-portrait-06 1프레임, secretary-06-portrait-07 1프레임, secretary-06-portrait-08 1프레임, secretary-06-portrait-09 1프레임, secretary-07-portrait-01 1프레임, secretary-07-portrait-02 1프레임, secretary-07-portrait-03 1프레임, secretary-07-portrait-04 1프레임, adventurer-01-action-02 4프레임, adventurer-01-action-03 4프레임, adventurer-01-action-04 4프레임, adventurer-01-action-06 4프레임, adventurer-01-action-07 4프레임, adventurer-01-action-08 4프레임, adventurer-01-action-09 4프레임, adventurer-02-action-03 4프레임, adventurer-02-action-04 4프레임, adventurer-02-action-06 4프레임, adventurer-02-action-07 4프레임, adventurer-02-action-08 4프레임, adventurer-02-action-09 4프레임, adventurer-03-action-03 4프레임, adventurer-03-action-06 4프레임, adventurer-03-action-07 4프레임, adventurer-03-action-08 4프레임, adventurer-03-action-09 4프레임, adventurer-04-action-06 4프레임, adventurer-04-action-07 4프레임, adventurer-04-action-08 4프레임, adventurer-04-action-09 4프레임, adventurer-05-static-down 1프레임, adventurer-05-idle-down 4프레임, adventurer-05-static-left 1프레임, adventurer-05-idle-left 4프레임, adventurer-05-static-up 1프레임, adventurer-05-static-right 1프레임, adventurer-05-portrait 1프레임, secretary-06-portrait-dissatisfied 1프레임, secretary-06-portrait-shy 1프레임, secretary-06-portrait-serious 1프레임, secretary-06-portrait-tired 1프레임, secretary-06-portrait-bewildered 1프레임, secretary-06-portrait-confident 1프레임, secretary-06-portrait-moved 1프레임, exp-archive-document-roll-wrap 1프레임, exp-herbal-mortar-and-pestle 1프레임, exp-herbal-cloth-wrap 1프레임, exp-workshop-oil-can 1프레임, exp-workshop-caliper 1프레임, exp-archive-book-cradle 1프레임, exp-archive-wax-seal-stamp 1프레임, exp-herbal-small-scale 1프레임."
-      },
-      {
-        "at": "2026-12-01T07:55:45.164234+00:00",
-        "title": "경비 동작·비서 후보 6 표정과 약초 작업대 저울",
-        "detail": "이번 실행 신규 46개·112프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 1141/2396개·2633/6518프레임. 비서 후보 6의 기본과 15개 표현을 두 소비자 공용 감정 ID에 연결했습니다. 경비 부상 F4를 다시 그려 18px 동작 차이를 확보했고, 약초 저울의 오른쪽 접시 끈을 4픽셀 보강해 18px에서 재검수했습니다. 기존 캐릭터 배경 작업 보류를 적용했습니다. 게임 트리거와 실제 배치는 미검증입니다. 신규 secretary-06-portrait-01 1프레임, secretary-06-portrait-02 1프레임, secretary-06-portrait-03 1프레임, secretary-06-portrait-04 1프레임, secretary-06-portrait-05 1프레임, secretary-06-portrait-06 1프레임, secretary-06-portrait-07 1프레임, secretary-06-portrait-08 1프레임, secretary-06-portrait-09 1프레임, adventurer-01-action-02 4프레임, adventurer-01-action-03 4프레임, adventurer-01-action-04 4프레임, adventurer-01-action-06 4프레임, adventurer-01-action-07 4프레임, adventurer-01-action-08 4프레임, adventurer-01-action-09 4프레임, adventurer-02-action-03 4프레임, adventurer-02-action-04 4프레임, adventurer-02-action-06 4프레임, adventurer-02-action-07 4프레임, adventurer-02-action-08 4프레임, adventurer-02-action-09 4프레임, adventurer-03-action-03 4프레임, adventurer-03-action-06 4프레임, adventurer-03-action-07 4프레임, adventurer-03-action-08 4프레임, adventurer-03-action-09 4프레임, adventurer-04-action-06 4프레임, adventurer-04-action-07 4프레임, adventurer-04-action-08 4프레임, adventurer-04-action-09 4프레임, secretary-06-portrait-dissatisfied 1프레임, secretary-06-portrait-shy 1프레임, secretary-06-portrait-serious 1프레임, secretary-06-portrait-tired 1프레임, secretary-06-portrait-bewildered 1프레임, secretary-06-portrait-confident 1프레임, secretary-06-portrait-moved 1프레임, exp-archive-document-roll-wrap 1프레임, exp-herbal-mortar-and-pestle 1프레임, exp-herbal-cloth-wrap 1프레임, exp-workshop-oil-can 1프레임, exp-workshop-caliper 1프레임, exp-archive-book-cradle 1프레임, exp-archive-wax-seal-stamp 1프레임, exp-herbal-small-scale 1프레임."
-      },
-      {
-        "at": "2026-12-01T07:51:51.868361+00:00",
-        "title": "모험가 네 명의 동작·비서 표정·서고와 공방 소품 2차",
-        "detail": "이번 실행 신규 34개·88프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 1129/2395개·2609/6517프레임. 기존 검수 통과 동작 네 종을 다시 확인했습니다. 기존 캐릭터 배경을 보존하고, 비서-06 신규 투명 초상화는 176×192 카드에서 하단 옷감과 손의 연결을 확인했습니다. 약초 저울 첫 후보는 18px에서 오른쪽 끈이 끊겨 수정·재검수 중입니다. 실제 게임 연결 및 배치는 미검증입니다. 신규 secretary-06-portrait-01 1프레임, secretary-06-portrait-02 1프레임, secretary-06-portrait-03 1프레임, secretary-06-portrait-04 1프레임, secretary-06-portrait-05 1프레임, secretary-06-portrait-09 1프레임, adventurer-01-action-02 4프레임, adventurer-01-action-06 4프레임, adventurer-01-action-07 4프레임, adventurer-02-action-03 4프레임, adventurer-02-action-04 4프레임, adventurer-02-action-06 4프레임, adventurer-02-action-07 4프레임, adventurer-02-action-08 4프레임, adventurer-02-action-09 4프레임, adventurer-03-action-03 4프레임, adventurer-03-action-06 4프레임, adventurer-03-action-07 4프레임, adventurer-03-action-08 4프레임, adventurer-03-action-09 4프레임, adventurer-04-action-06 4프레임, adventurer-04-action-07 4프레임, adventurer-04-action-08 4프레임, adventurer-04-action-09 4프레임, secretary-06-portrait-dissatisfied 1프레임, secretary-06-portrait-tired 1프레임, secretary-06-portrait-bewildered 1프레임, exp-archive-document-roll-wrap 1프레임, exp-herbal-mortar-and-pestle 1프레임, exp-herbal-cloth-wrap 1프레임, exp-workshop-oil-can 1프레임, exp-workshop-caliper 1프레임, exp-archive-book-cradle 1프레임, exp-archive-wax-seal-stamp 1프레임."
-      },
-      {
-        "at": "2026-12-01T07:46:42.757954+00:00",
-        "title": "모험가 동작·비서 초상화·기록 보관 소품 1차",
-        "detail": "이번 실행 신규 4개·10프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 1099/2389개·2531/6511프레임. 기존 동작 네 큐를 확대·18px·GIF로 재검수했습니다. 기존 GitHub 수정 요청의 연결 버전은 동일합니다. 캐릭터 배경 작업은 후순위입니다. 현재 새 동작과 표정은 별도 검수 진행 중입니다. 신규 secretary-06-portrait-01 1프레임, adventurer-01-action-06 4프레임, adventurer-02-action-08 4프레임, exp-archive-document-roll-wrap 1프레임."
-      },
-      {
-        "at": "2026-12-01T07:27:34.659167+00:00",
-        "title": "캐릭터 배경 보류 상태에서 비서 후보 5 표정 완성",
-        "detail": "이번 실행 신규 58개·120프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 1095/2388개·2521/6510프레임. 비서 후보 5의 공통 표정 15종과 윙크를 기존 감정 ID로 등록했습니다. 짧은 곱슬머리와 아이보리색 앞옷, 와인색 소매의 기준 원화를 512px 투명 원본과 밝고 어두운 176×192 단색 시험 카드에서 나란히 검수했습니다. 피곤함과 당황은 다른 손 위치·고개 각도로 그려 구분했습니다. 비서 후보 4·5의 두 역할은 기존 무명 후보 ID에 가정한 역할입니다. 캐릭터별 배경이 비슷하다는 피드백과 신규 배경·재작화 보류를 제작 규정에 남겼습니다. 엘프 공통 생활 동작과 선정한 역할 동작은 18px 및 실제 GIF 두 주기, 수리·가공 소품은 투명 원본과 18px에서 검수했습니다. 실제 게임 배치·표정 전환·동작 트리거는 미검증입니다. 신규 secretary-04-portrait-01 1프레임, secretary-04-portrait-02 1프레임, secretary-04-portrait-03 1프레임, secretary-04-portrait-04 1프레임, secretary-04-portrait-05 1프레임, secretary-04-portrait-06 1프레임, secretary-04-portrait-07 1프레임, secretary-04-portrait-08 1프레임, secretary-04-portrait-09 1프레임, secretary-05-portrait-01 1프레임, secretary-05-portrait-02 1프레임, secretary-05-portrait-03 1프레임, secretary-05-portrait-04 1프레임, secretary-05-portrait-05 1프레임, secretary-05-portrait-06 1프레임, secretary-05-portrait-07 1프레임, secretary-05-portrait-08 1프레임, secretary-05-portrait-09 1프레임, adventurer-01-action-10 4프레임, adventurer-02-action-10 4프레임, adventurer-02-common-402 6프레임, adventurer-02-common-403 6프레임, adventurer-02-common-404 4프레임, adventurer-02-common-405 4프레임, adventurer-02-common-406 4프레임, adventurer-02-common-407 4프레임, adventurer-02-common-408 4프레임, adventurer-02-common-410 6프레임, adventurer-02-common-411 6프레임, adventurer-03-action-01 4프레임, adventurer-03-action-02 4프레임, adventurer-03-action-04 4프레임, adventurer-03-action-10 4프레임, adventurer-04-action-02 4프레임, adventurer-04-action-03 4프레임, adventurer-04-action-04 4프레임, secretary-04-portrait-dissatisfied 1프레임, secretary-04-portrait-shy 1프레임, secretary-04-portrait-serious 1프레임, secretary-04-portrait-tired 1프레임, secretary-04-portrait-bewildered 1프레임, secretary-04-portrait-confident 1프레임, secretary-04-portrait-moved 1프레임, secretary-05-portrait-dissatisfied 1프레임, secretary-05-portrait-shy 1프레임, secretary-05-portrait-serious 1프레임, secretary-05-portrait-tired 1프레임, secretary-05-portrait-bewildered 1프레임, secretary-05-portrait-confident 1프레임, secretary-05-portrait-moved 1프레임, exp-dwarf-charcoal-sack 1프레임, exp-repair-dressed-stone 1프레임, exp-repair-mason-trowel 1프레임, exp-repair-oak-crossbrace 1프레임, exp-lich-copper-inlay-spool 1프레임, exp-dwarf-iron-ingots 1프레임, exp-repair-bronze-hinge 1프레임, exp-workshop-screw-clamp 1프레임."
-      },
-      {
-        "at": "2026-12-01T07:20:54.729731+00:00",
-        "title": "엘프의 남은 공통 생활 동작 및 상자·장비 동작",
-        "detail": "이번 실행 신규 43개·105프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 1080/2388개·2506/6510프레임. 엘프 운반은 머리·왼쪽 복장·부츠를 승인 원화에 가깝게 고친 뒤 재검수했습니다. 경비 상자 열기는 초기 머리·어깨 비율과 마지막 손목 동작을 수정했고, 엘프 상자 열기는 손이 바닥에 닿던 초안을 분리하고 두 발과 무릎만 쓰도록 다시 그렸습니다. 각각 실제 GIF 두 주기를 확인했습니다. 드워프 장비 맞추기와 비서 후보 5 기본 투명 초상화도 기존 ID에 추가했습니다. 게임의 실제 배치와 동작 연동은 미검증입니다. 신규 secretary-04-portrait-01 1프레임, secretary-04-portrait-02 1프레임, secretary-04-portrait-03 1프레임, secretary-04-portrait-04 1프레임, secretary-04-portrait-05 1프레임, secretary-04-portrait-06 1프레임, secretary-04-portrait-07 1프레임, secretary-04-portrait-08 1프레임, secretary-04-portrait-09 1프레임, secretary-05-portrait-01 1프레임, adventurer-01-action-10 4프레임, adventurer-02-action-10 4프레임, adventurer-02-common-402 6프레임, adventurer-02-common-403 6프레임, adventurer-02-common-404 4프레임, adventurer-02-common-405 4프레임, adventurer-02-common-406 4프레임, adventurer-02-common-407 4프레임, adventurer-02-common-408 4프레임, adventurer-02-common-410 6프레임, adventurer-02-common-411 6프레임, adventurer-03-action-01 4프레임, adventurer-03-action-02 4프레임, adventurer-03-action-04 4프레임, adventurer-03-action-10 4프레임, adventurer-04-action-02 4프레임, adventurer-04-action-03 4프레임, adventurer-04-action-04 4프레임, secretary-04-portrait-dissatisfied 1프레임, secretary-04-portrait-shy 1프레임, secretary-04-portrait-serious 1프레임, secretary-04-portrait-tired 1프레임, secretary-04-portrait-bewildered 1프레임, secretary-04-portrait-confident 1프레임, secretary-04-portrait-moved 1프레임, exp-dwarf-charcoal-sack 1프레임, exp-repair-dressed-stone 1프레임, exp-repair-mason-trowel 1프레임, exp-repair-oak-crossbrace 1프레임, exp-lich-copper-inlay-spool 1프레임, exp-dwarf-iron-ingots 1프레임, exp-repair-bronze-hinge 1프레임, exp-workshop-screw-clamp 1프레임."
-      },
-      {
-        "at": "2026-12-01T07:13:39.107420+00:00",
-        "title": "비서 후보 4 표정 및 역할별 동작·제작 소품",
-        "detail": "이번 실행 신규 38개·88프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 1075/2388개·2489/6510프레임. 비서 후보 4의 공통 표정 15종과 윙크가 기존 ID에서 사용 가능하며 투명 원본과 밝고 어두운 176×192 단색 시험 카드로 검수했습니다. 엘프 좌정 독서·대화·쓰러짐·회복, 드워프 서재 읽기, 토끼 수인 서재 읽기·장비 닦기·방어구 맞추기가 18px와 실제 두 주기를 통과했습니다. 수리·제작 소품 8종을 등록했습니다. 캐릭터 배경 제작은 보류했습니다. 신규 secretary-04-portrait-01 1프레임, secretary-04-portrait-02 1프레임, secretary-04-portrait-03 1프레임, secretary-04-portrait-04 1프레임, secretary-04-portrait-05 1프레임, secretary-04-portrait-06 1프레임, secretary-04-portrait-07 1프레임, secretary-04-portrait-08 1프레임, secretary-04-portrait-09 1프레임, adventurer-02-common-402 6프레임, adventurer-02-common-403 6프레임, adventurer-02-common-404 4프레임, adventurer-02-common-405 4프레임, adventurer-02-common-406 4프레임, adventurer-02-common-407 4프레임, adventurer-02-common-410 6프레임, adventurer-02-common-411 6프레임, adventurer-03-action-01 4프레임, adventurer-03-action-02 4프레임, adventurer-03-action-10 4프레임, adventurer-04-action-02 4프레임, adventurer-04-action-03 4프레임, adventurer-04-action-04 4프레임, secretary-04-portrait-dissatisfied 1프레임, secretary-04-portrait-shy 1프레임, secretary-04-portrait-serious 1프레임, secretary-04-portrait-tired 1프레임, secretary-04-portrait-bewildered 1프레임, secretary-04-portrait-confident 1프레임, secretary-04-portrait-moved 1프레임, exp-dwarf-charcoal-sack 1프레임, exp-repair-dressed-stone 1프레임, exp-repair-mason-trowel 1프레임, exp-repair-oak-crossbrace 1프레임, exp-lich-copper-inlay-spool 1프레임, exp-dwarf-iron-ingots 1프레임, exp-repair-bronze-hinge 1프레임, exp-workshop-screw-clamp 1프레임."
-      },
-      {
-        "at": "2026-12-01T07:07:20.632515+00:00",
-        "title": "캐릭터 배경 보류 및 엘프·드워프 동작",
-        "detail": "이번 실행 신규 7개·29프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 1044/2380개·2430/6502프레임. 캐릭터 카드 배경이 서로 비슷하다는 피드백을 작업 규정에 반영했습니다. 배경 보류 중에는 투명 원본과 밝고 어두운 단색 시험 카드로 초상화만 검수합니다. 엘프 식사·음주·수면·기상과 드워프 게시판 읽기·상자 열기는 소품 없는 18px와 실제 GIF 두 주기에서 통과했습니다. 비서 후보 4 기본 1개를 기존 ID로 등록했습니다. 가구와 소품의 게임 배치 및 트리거는 미검증입니다. 신규 secretary-04-portrait-01 1프레임, adventurer-02-common-402 6프레임, adventurer-02-common-403 6프레임, adventurer-02-common-405 4프레임, adventurer-02-common-406 4프레임, adventurer-03-action-01 4프레임, adventurer-03-action-10 4프레임."
-      },
-      {
-        "at": "2026-12-01T06:24:22.430530+00:00",
-        "title": "엘프 길잡이 공통 표정 완성 및 착석 연결",
-        "detail": "이번 실행 신규 78개·140프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 2개·2프레임. 누적 1037/2380개·2401/6502프레임. 엘프 길잡이의 나머지 감정 9개와 앉기·착석 유지·일어서기 3개를 추가했습니다. 드워프·토끼 수인·엘프는 공통 표정 15개가 사용 가능하고 비서 후보 3은 공통 표정 15개와 윙크를 연결했습니다. 토끼 수인의 공통 생활 동작 13개와 탐색 2개, 엘프 착석 연결 3개 모두 원본과 18px, 소품 없는 본체와 실제 GIF 두 주기를 검증했습니다. 사과나무 계절 상태, 겨울 작물, 허브와 모종 트레이 8종도 확인했습니다. 토끼·엘프의 기본 초상화 하단 수정은 신규와 별개로 집계했으며 게임의 실제 배치와 트리거는 미검증입니다. 신규 secretary-03-portrait-01 1프레임, secretary-03-portrait-02 1프레임, secretary-03-portrait-03 1프레임, secretary-03-portrait-04 1프레임, secretary-03-portrait-05 1프레임, secretary-03-portrait-06 1프레임, secretary-03-portrait-07 1프레임, secretary-03-portrait-08 1프레임, secretary-03-portrait-09 1프레임, adventurer-02-common-399 4프레임, adventurer-02-common-400 4프레임, adventurer-02-common-401 4프레임, adventurer-04-action-01 4프레임, adventurer-04-action-10 4프레임, adventurer-04-common-471 4프레임, adventurer-04-common-472 4프레임, adventurer-04-common-473 4프레임, adventurer-04-common-474 6프레임, adventurer-04-common-475 6프레임, adventurer-04-common-476 4프레임, adventurer-04-common-477 4프레임, adventurer-04-common-478 4프레임, adventurer-04-common-479 4프레임, adventurer-04-common-480 4프레임, adventurer-04-common-481 4프레임, adventurer-04-common-482 6프레임, adventurer-04-common-483 6프레임, secretary-03-portrait-dissatisfied 1프레임, secretary-03-portrait-shy 1프레임, secretary-03-portrait-serious 1프레임, secretary-03-portrait-tired 1프레임, secretary-03-portrait-bewildered 1프레임, secretary-03-portrait-confident 1프레임, secretary-03-portrait-moved 1프레임, adventurer-02-portrait-gentle-smile 1프레임, adventurer-02-portrait-broad-laugh 1프레임, adventurer-02-portrait-surprise 1프레임, adventurer-02-portrait-flustered 1프레임, adventurer-02-portrait-angry 1프레임, adventurer-02-portrait-dissatisfied 1프레임, adventurer-02-portrait-sad 1프레임, adventurer-02-portrait-shy 1프레임, adventurer-02-portrait-serious 1프레임, adventurer-02-portrait-thoughtful 1프레임, adventurer-02-portrait-tired 1프레임, adventurer-02-portrait-bewildered 1프레임, adventurer-02-portrait-confident 1프레임, adventurer-02-portrait-moved 1프레임, adventurer-03-portrait-dissatisfied 1프레임, adventurer-03-portrait-shy 1프레임, adventurer-03-portrait-tired 1프레임, adventurer-03-portrait-bewildered 1프레임, adventurer-03-portrait-moved 1프레임, adventurer-04-portrait-gentle-smile 1프레임, adventurer-04-portrait-broad-laugh 1프레임, adventurer-04-portrait-surprise 1프레임, adventurer-04-portrait-flustered 1프레임, adventurer-04-portrait-angry 1프레임, adventurer-04-portrait-dissatisfied 1프레임, adventurer-04-portrait-sad 1프레임, adventurer-04-portrait-shy 1프레임, adventurer-04-portrait-serious 1프레임, adventurer-04-portrait-thoughtful 1프레임, adventurer-04-portrait-tired 1프레임, adventurer-04-portrait-bewildered 1프레임, adventurer-04-portrait-confident 1프레임, adventurer-04-portrait-moved 1프레임, adventurer-04-dialogue-background 1프레임, exp-farm-carrot-winter-field 1프레임, exp-village-orchard-apple-summer-unripe 1프레임, exp-greenhouse-seedling-tray 1프레임, exp-village-orchard-apple-blossom 1프레임, exp-farm-herb-bundle-dried 1프레임, exp-village-orchard-apple-autumn-picked 1프레임, exp-farm-herb-bundle-fresh 1프레임, exp-farm-wheat-winter-field 1프레임, secretary-03-dialogue-background 1프레임, adventurer-02-dialogue-background 1프레임. 교체 adventurer-02-portrait 1프레임, adventurer-04-portrait 1프레임."
-      },
-      {
-        "at": "2026-12-01T06:16:39.925935+00:00",
-        "title": "엘프 길잡이 기본 초상화 하단 및 첫 감정 세트",
-        "detail": "이번 실행 신규 66개·119프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 2개·2프레임. 누적 1025/2380개·2380/6502프레임. 엘프 길잡이의 기존 기본 초상화에 손끝과 옷자락이 들어오는 새 상반신 원화를 적용했습니다. 가벼운 미소·활짝 웃음·놀람·고민·진지함과 길목 쉼터 배경을 등록했습니다. 512px 투명 원본과 작은 176×192 합성에서 손과 귀, 옷의 일관성을 대조했습니다. 신규 secretary-03-portrait-01 1프레임, secretary-03-portrait-02 1프레임, secretary-03-portrait-03 1프레임, secretary-03-portrait-04 1프레임, secretary-03-portrait-05 1프레임, secretary-03-portrait-06 1프레임, secretary-03-portrait-07 1프레임, secretary-03-portrait-08 1프레임, secretary-03-portrait-09 1프레임, adventurer-04-action-01 4프레임, adventurer-04-action-10 4프레임, adventurer-04-common-471 4프레임, adventurer-04-common-472 4프레임, adventurer-04-common-473 4프레임, adventurer-04-common-474 6프레임, adventurer-04-common-475 6프레임, adventurer-04-common-476 4프레임, adventurer-04-common-477 4프레임, adventurer-04-common-478 4프레임, adventurer-04-common-479 4프레임, adventurer-04-common-480 4프레임, adventurer-04-common-481 4프레임, adventurer-04-common-482 6프레임, adventurer-04-common-483 6프레임, secretary-03-portrait-dissatisfied 1프레임, secretary-03-portrait-shy 1프레임, secretary-03-portrait-serious 1프레임, secretary-03-portrait-tired 1프레임, secretary-03-portrait-bewildered 1프레임, secretary-03-portrait-confident 1프레임, secretary-03-portrait-moved 1프레임, adventurer-02-portrait-gentle-smile 1프레임, adventurer-02-portrait-broad-laugh 1프레임, adventurer-02-portrait-surprise 1프레임, adventurer-02-portrait-serious 1프레임, adventurer-02-portrait-thoughtful 1프레임, adventurer-03-portrait-dissatisfied 1프레임, adventurer-03-portrait-shy 1프레임, adventurer-03-portrait-tired 1프레임, adventurer-03-portrait-bewildered 1프레임, adventurer-03-portrait-moved 1프레임, adventurer-04-portrait-gentle-smile 1프레임, adventurer-04-portrait-broad-laugh 1프레임, adventurer-04-portrait-surprise 1프레임, adventurer-04-portrait-flustered 1프레임, adventurer-04-portrait-angry 1프레임, adventurer-04-portrait-dissatisfied 1프레임, adventurer-04-portrait-sad 1프레임, adventurer-04-portrait-shy 1프레임, adventurer-04-portrait-serious 1프레임, adventurer-04-portrait-thoughtful 1프레임, adventurer-04-portrait-tired 1프레임, adventurer-04-portrait-bewildered 1프레임, adventurer-04-portrait-confident 1프레임, adventurer-04-portrait-moved 1프레임, adventurer-04-dialogue-background 1프레임, exp-farm-carrot-winter-field 1프레임, exp-village-orchard-apple-summer-unripe 1프레임, exp-greenhouse-seedling-tray 1프레임, exp-village-orchard-apple-blossom 1프레임, exp-farm-herb-bundle-dried 1프레임, exp-village-orchard-apple-autumn-picked 1프레임, exp-farm-herb-bundle-fresh 1프레임, exp-farm-wheat-winter-field 1프레임, secretary-03-dialogue-background 1프레임, adventurer-02-dialogue-background 1프레임. 교체 adventurer-02-portrait 1프레임, adventurer-04-portrait 1프레임."
-      },
-      {
-        "at": "2026-12-01T06:12:22.182386+00:00",
-        "title": "토끼 수인 공통 표정 15종과 탐색 동작",
-        "detail": "이번 실행 신규 60개·113프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 1개·1프레임. 누적 1019/2379개·2374/6501프레임. 토끼 수인의 14개 추가 감정으로 공통 표정 15종을 연결했습니다. 초상화의 둥근 치맛단이 카드 안에서 닫혀 보이는 문제를 자체·독립 재검수에서 발견해 기본을 포함한 정확한 프레임 하단을 보정했습니다. 탐색의 의뢰 게시판 열람과 낮은 상자 열기는 별도 본동작으로 18px/GIF 두 주기를 검증했습니다. 이미 완료한 정면·왼쪽 걷기 및 드워프 앉기·일어서기도 유사 자세 결함을 재검수했습니다. 게임 런타임의 가구 연결은 미검증입니다. 신규 secretary-03-portrait-01 1프레임, secretary-03-portrait-02 1프레임, secretary-03-portrait-03 1프레임, secretary-03-portrait-04 1프레임, secretary-03-portrait-05 1프레임, secretary-03-portrait-06 1프레임, secretary-03-portrait-07 1프레임, secretary-03-portrait-08 1프레임, secretary-03-portrait-09 1프레임, adventurer-04-action-01 4프레임, adventurer-04-action-10 4프레임, adventurer-04-common-471 4프레임, adventurer-04-common-472 4프레임, adventurer-04-common-473 4프레임, adventurer-04-common-474 6프레임, adventurer-04-common-475 6프레임, adventurer-04-common-476 4프레임, adventurer-04-common-477 4프레임, adventurer-04-common-478 4프레임, adventurer-04-common-479 4프레임, adventurer-04-common-480 4프레임, adventurer-04-common-481 4프레임, adventurer-04-common-482 6프레임, adventurer-04-common-483 6프레임, secretary-03-portrait-dissatisfied 1프레임, secretary-03-portrait-shy 1프레임, secretary-03-portrait-serious 1프레임, secretary-03-portrait-tired 1프레임, secretary-03-portrait-bewildered 1프레임, secretary-03-portrait-confident 1프레임, secretary-03-portrait-moved 1프레임, adventurer-03-portrait-dissatisfied 1프레임, adventurer-03-portrait-shy 1프레임, adventurer-03-portrait-tired 1프레임, adventurer-03-portrait-bewildered 1프레임, adventurer-03-portrait-moved 1프레임, adventurer-04-portrait-gentle-smile 1프레임, adventurer-04-portrait-broad-laugh 1프레임, adventurer-04-portrait-surprise 1프레임, adventurer-04-portrait-flustered 1프레임, adventurer-04-portrait-angry 1프레임, adventurer-04-portrait-dissatisfied 1프레임, adventurer-04-portrait-sad 1프레임, adventurer-04-portrait-shy 1프레임, adventurer-04-portrait-serious 1프레임, adventurer-04-portrait-thoughtful 1프레임, adventurer-04-portrait-tired 1프레임, adventurer-04-portrait-bewildered 1프레임, adventurer-04-portrait-confident 1프레임, adventurer-04-portrait-moved 1프레임, adventurer-04-dialogue-background 1프레임, exp-farm-carrot-winter-field 1프레임, exp-village-orchard-apple-summer-unripe 1프레임, exp-greenhouse-seedling-tray 1프레임, exp-village-orchard-apple-blossom 1프레임, exp-farm-herb-bundle-dried 1프레임, exp-village-orchard-apple-autumn-picked 1프레임, exp-farm-herb-bundle-fresh 1프레임, exp-farm-wheat-winter-field 1프레임, secretary-03-dialogue-background 1프레임. 교체 adventurer-04-portrait 1프레임."
-      },
-      {
-        "at": "2026-12-01T06:07:40.227973+00:00",
-        "title": "비서 후보 3 공통 표정 15종과 윙크",
-        "detail": "이번 실행 신규 44개·91프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 1개·1프레임. 누적 1003/2379개·2352/6501프레임. 비서 후보 3의 나머지 표정 15종을 기존 감정 ID에 붙였습니다. 기본과 공통 감정 15종, 추가 윙크까지 경로 기록실 배경의 176×192 카드와 512px 투명 원본에서 표정과 손짓, 은빛 머리, 의상·허리 가방, 카드 아래 연결을 확인했습니다. 이름 있는 직원과 동일 인물이라는 가정을 두지 않았습니다. 신규 secretary-03-portrait-01 1프레임, secretary-03-portrait-02 1프레임, secretary-03-portrait-03 1프레임, secretary-03-portrait-04 1프레임, secretary-03-portrait-05 1프레임, secretary-03-portrait-06 1프레임, secretary-03-portrait-07 1프레임, secretary-03-portrait-08 1프레임, secretary-03-portrait-09 1프레임, adventurer-04-common-471 4프레임, adventurer-04-common-472 4프레임, adventurer-04-common-473 4프레임, adventurer-04-common-474 6프레임, adventurer-04-common-475 6프레임, adventurer-04-common-476 4프레임, adventurer-04-common-477 4프레임, adventurer-04-common-478 4프레임, adventurer-04-common-479 4프레임, adventurer-04-common-480 4프레임, adventurer-04-common-481 4프레임, adventurer-04-common-482 6프레임, adventurer-04-common-483 6프레임, secretary-03-portrait-dissatisfied 1프레임, secretary-03-portrait-shy 1프레임, secretary-03-portrait-serious 1프레임, secretary-03-portrait-tired 1프레임, secretary-03-portrait-bewildered 1프레임, secretary-03-portrait-confident 1프레임, secretary-03-portrait-moved 1프레임, adventurer-03-portrait-dissatisfied 1프레임, adventurer-03-portrait-shy 1프레임, adventurer-03-portrait-tired 1프레임, adventurer-03-portrait-bewildered 1프레임, adventurer-03-portrait-moved 1프레임, adventurer-04-dialogue-background 1프레임, exp-farm-carrot-winter-field 1프레임, exp-village-orchard-apple-summer-unripe 1프레임, exp-greenhouse-seedling-tray 1프레임, exp-village-orchard-apple-blossom 1프레임, exp-farm-herb-bundle-dried 1프레임, exp-village-orchard-apple-autumn-picked 1프레임, exp-farm-herb-bundle-fresh 1프레임, exp-farm-wheat-winter-field 1프레임, secretary-03-dialogue-background 1프레임. 교체 adventurer-04-portrait 1프레임."
-      },
-      {
-        "at": "2026-12-01T06:03:44.142554+00:00",
-        "title": "토끼 수인 공통 생활 동작 13종 및 계절·재배 에셋",
-        "detail": "이번 실행 신규 29개·76프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 1개·1프레임. 누적 988/2379개·2337/6501프레임. 토끼 수인의 남은 8개 공통 생활 동작을 가구 없이 96px·18px와 실제 미리보기 GIF 두 주기에서 확인했습니다. 식사와 수면은 별도의 가구 합성에서도 지지점을 확인했습니다. 사과나무·겨울 작물·허브·육묘 8개는 기준 스프라이트와 직접 대조했습니다. 비서 후보 3 기본 초상화와 경로 기록실 배경을 기존 인물 ID에 붙였습니다. 실제 게임 배치와 트리거는 미검증입니다. 신규 secretary-03-portrait-01 1프레임, adventurer-04-common-471 4프레임, adventurer-04-common-472 4프레임, adventurer-04-common-473 4프레임, adventurer-04-common-474 6프레임, adventurer-04-common-475 6프레임, adventurer-04-common-476 4프레임, adventurer-04-common-477 4프레임, adventurer-04-common-478 4프레임, adventurer-04-common-479 4프레임, adventurer-04-common-480 4프레임, adventurer-04-common-481 4프레임, adventurer-04-common-482 6프레임, adventurer-04-common-483 6프레임, adventurer-03-portrait-dissatisfied 1프레임, adventurer-03-portrait-shy 1프레임, adventurer-03-portrait-tired 1프레임, adventurer-03-portrait-bewildered 1프레임, adventurer-03-portrait-moved 1프레임, adventurer-04-dialogue-background 1프레임, exp-farm-carrot-winter-field 1프레임, exp-village-orchard-apple-summer-unripe 1프레임, exp-greenhouse-seedling-tray 1프레임, exp-village-orchard-apple-blossom 1프레임, exp-farm-herb-bundle-dried 1프레임, exp-village-orchard-apple-autumn-picked 1프레임, exp-farm-herb-bundle-fresh 1프레임, exp-farm-wheat-winter-field 1프레임, secretary-03-dialogue-background 1프레임. 교체 adventurer-04-portrait 1프레임."
-      },
-      {
-        "at": "2026-12-01T05:58:58.220133+00:00",
-        "title": "드워프 공통 표정 완성 및 토끼 모험가 생활 동작",
-        "detail": "이번 실행 신규 11개·26프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 1개·1프레임. 누적 970/2370개·2287/6492프레임. 드워프의 마지막 감정 5종을 기존 ID에 등록했으며 공통 감정 15종을 모두 사용할 수 있습니다. 토끼 모험가의 기본 초상화 옷자락과 손을 검수해 교체했고 약초 건조 처마 배경을 추가했습니다. 좌향 앉기·착석·일어서기·독서·대화 5종은 원본·18px 및 GIF 두 주기와 가구 없는 실루엣을 확인했습니다. 신규 adventurer-04-common-471 4프레임, adventurer-04-common-472 4프레임, adventurer-04-common-473 4프레임, adventurer-04-common-476 4프레임, adventurer-04-common-479 4프레임, adventurer-03-portrait-dissatisfied 1프레임, adventurer-03-portrait-shy 1프레임, adventurer-03-portrait-tired 1프레임, adventurer-03-portrait-bewildered 1프레임, adventurer-03-portrait-moved 1프레임, adventurer-04-dialogue-background 1프레임. 교체 adventurer-04-portrait 1프레임."
-      },
-      {
-        "at": "2026-12-01T05:28:57.703330+00:00",
-        "title": "초상화 하단 전후 비교 및 모험가 3 표정 4종 추가",
-        "detail": "이번 실행 신규 56개·148프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 30개·30프레임. 누적 959/2369개·2261/6491프레임. 모험가 1·3, 카일, 에단, 비서 후보 1의 기존 초상화 30종을 하단 옷자락과 손·허리 소품을 재작화하여 교체했습니다. 수정을 원본과 176×192 카드에서 대조했습니다. 모험가 3의 화남·슬픔·놀람·당황도 전달소 배경과 함께 실제 표시 크기 검수를 통과했습니다. 비서 후보 2 전체 감정 16종과 기록실 배경, 토끼 수인 4방향 걷기·달리기, 드워프 13개 생활 동작, 확장 환경 8종을 확인했습니다. 실제 게임 배치와 트리거는 미검증입니다. 신규 secretary-02-portrait-01 1프레임, secretary-02-portrait-02 1프레임, secretary-02-portrait-03 1프레임, secretary-02-portrait-04 1프레임, secretary-02-portrait-05 1프레임, secretary-02-portrait-06 1프레임, secretary-02-portrait-07 1프레임, secretary-02-portrait-08 1프레임, secretary-02-portrait-09 1프레임, adventurer-03-common-435 4프레임, adventurer-03-common-436 4프레임, adventurer-03-common-437 4프레임, adventurer-03-common-438 6프레임, adventurer-03-common-439 6프레임, adventurer-03-common-440 4프레임, adventurer-03-common-441 4프레임, adventurer-03-common-442 4프레임, adventurer-03-common-443 4프레임, adventurer-03-common-444 4프레임, adventurer-03-common-445 4프레임, adventurer-03-common-446 6프레임, adventurer-03-common-447 6프레임, adventurer-04-walk-down 6프레임, adventurer-04-walk-left 6프레임, adventurer-04-walk-up 6프레임, adventurer-04-walk-right 6프레임, secretary-02-portrait-dissatisfied 1프레임, secretary-02-portrait-shy 1프레임, secretary-02-portrait-serious 1프레임, secretary-02-portrait-tired 1프레임, secretary-02-portrait-bewildered 1프레임, secretary-02-portrait-confident 1프레임, secretary-02-portrait-moved 1프레임, adventurer-03-portrait-gentle-smile 1프레임, adventurer-03-portrait-broad-laugh 1프레임, adventurer-03-portrait-surprise 1프레임, adventurer-03-portrait-flustered 1프레임, adventurer-03-portrait-angry 1프레임, adventurer-03-portrait-sad 1프레임, adventurer-03-portrait-serious 1프레임, adventurer-03-portrait-thoughtful 1프레임, adventurer-03-portrait-confident 1프레임, exp-village-oak-felled-log 1프레임, exp-village-orchard-summer-pear 1프레임, exp-village-orchard-fallen-pears 1프레임, exp-weather-oak-leaf-fall 6프레임, exp-village-oak-sapling 1프레임, exp-village-orchard-frost-leaf-litter 1프레임, exp-village-oak-winter 1프레임, exp-farm-herb-drying-rack 1프레임, adventurer-04-run-right 6프레임, adventurer-04-run-up 6프레임, adventurer-04-run-left 6프레임, secretary-02-dialogue-background 1프레임, adventurer-04-run-down 6프레임, adventurer-03-dialogue-background 1프레임. 교체 kyle-portrait-01 1프레임, kyle-portrait-02 1프레임, kyle-portrait-05 1프레임, secretary-01-portrait-08 1프레임, adventurer-01-portrait 1프레임, adventurer-03-portrait 1프레임, kyle-portrait-serious 1프레임, kyle-portrait-adjust-glasses 1프레임, kyle-portrait-sweat-after-mistake 1프레임, ethan-portrait-neutral 1프레임, ethan-portrait-serious 1프레임, ethan-portrait-confident 1프레임, ethan-portrait-sigh 1프레임, ethan-portrait-absurdity 1프레임, ethan-portrait-deadpan 1프레임, secretary-01-portrait-confident 1프레임, adventurer-01-portrait-gentle-smile 1프레임, adventurer-01-portrait-broad-laugh 1프레임, adventurer-01-portrait-surprise 1프레임, adventurer-01-portrait-flustered 1프레임, adventurer-01-portrait-angry 1프레임, adventurer-01-portrait-dissatisfied 1프레임, adventurer-01-portrait-sad 1프레임, adventurer-01-portrait-shy 1프레임, adventurer-01-portrait-serious 1프레임, adventurer-01-portrait-thoughtful 1프레임, adventurer-01-portrait-tired 1프레임, adventurer-01-portrait-bewildered 1프레임, adventurer-01-portrait-confident 1프레임, adventurer-01-portrait-moved 1프레임."
-      },
-      {
-        "at": "2026-12-01T05:24:43.327344+00:00",
-        "title": "모험가 3 초상화 하단·생활 동작 및 토끼 수인 정면 달리기",
-        "detail": "이번 실행 신규 52개·144프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 30개·30프레임. 누적 955/2369개·2257/6491프레임. 모험가 3 기본 초상화와 표정 5종, 가방과 손이 카드에 자연스럽게 들어가는 전달소 배경을 검수했습니다. 토끼 수인은 4방향 걷기와 달리기를 모두 검수했습니다. 모험가 3의 수면·기상·쓰러지기·회복을 추가했습니다. 이미 수정된 벨피나의 달리기를 96px·18px에서 확인하고 정면과 후면 GIF 두 주기를 대조했습니다. 14번 이슈와 관련된 정면 5프레임의 머리 상단 폭은 정지 43px와 비교해 현재 40px였습니다. 신규 secretary-02-portrait-01 1프레임, secretary-02-portrait-02 1프레임, secretary-02-portrait-03 1프레임, secretary-02-portrait-04 1프레임, secretary-02-portrait-05 1프레임, secretary-02-portrait-06 1프레임, secretary-02-portrait-07 1프레임, secretary-02-portrait-08 1프레임, secretary-02-portrait-09 1프레임, adventurer-03-common-435 4프레임, adventurer-03-common-436 4프레임, adventurer-03-common-437 4프레임, adventurer-03-common-438 6프레임, adventurer-03-common-439 6프레임, adventurer-03-common-440 4프레임, adventurer-03-common-441 4프레임, adventurer-03-common-442 4프레임, adventurer-03-common-443 4프레임, adventurer-03-common-444 4프레임, adventurer-03-common-445 4프레임, adventurer-03-common-446 6프레임, adventurer-03-common-447 6프레임, adventurer-04-walk-down 6프레임, adventurer-04-walk-left 6프레임, adventurer-04-walk-up 6프레임, adventurer-04-walk-right 6프레임, secretary-02-portrait-dissatisfied 1프레임, secretary-02-portrait-shy 1프레임, secretary-02-portrait-serious 1프레임, secretary-02-portrait-tired 1프레임, secretary-02-portrait-bewildered 1프레임, secretary-02-portrait-confident 1프레임, secretary-02-portrait-moved 1프레임, adventurer-03-portrait-gentle-smile 1프레임, adventurer-03-portrait-broad-laugh 1프레임, adventurer-03-portrait-serious 1프레임, adventurer-03-portrait-thoughtful 1프레임, adventurer-03-portrait-confident 1프레임, exp-village-oak-felled-log 1프레임, exp-village-orchard-summer-pear 1프레임, exp-village-orchard-fallen-pears 1프레임, exp-weather-oak-leaf-fall 6프레임, exp-village-oak-sapling 1프레임, exp-village-orchard-frost-leaf-litter 1프레임, exp-village-oak-winter 1프레임, exp-farm-herb-drying-rack 1프레임, adventurer-04-run-right 6프레임, adventurer-04-run-up 6프레임, adventurer-04-run-left 6프레임, secretary-02-dialogue-background 1프레임, adventurer-04-run-down 6프레임, adventurer-03-dialogue-background 1프레임. 교체 kyle-portrait-01 1프레임, kyle-portrait-02 1프레임, kyle-portrait-05 1프레임, secretary-01-portrait-08 1프레임, adventurer-01-portrait 1프레임, adventurer-03-portrait 1프레임, kyle-portrait-serious 1프레임, kyle-portrait-adjust-glasses 1프레임, kyle-portrait-sweat-after-mistake 1프레임, ethan-portrait-neutral 1프레임, ethan-portrait-serious 1프레임, ethan-portrait-confident 1프레임, ethan-portrait-sigh 1프레임, ethan-portrait-absurdity 1프레임, ethan-portrait-deadpan 1프레임, secretary-01-portrait-confident 1프레임, adventurer-01-portrait-gentle-smile 1프레임, adventurer-01-portrait-broad-laugh 1프레임, adventurer-01-portrait-surprise 1프레임, adventurer-01-portrait-flustered 1프레임, adventurer-01-portrait-angry 1프레임, adventurer-01-portrait-dissatisfied 1프레임, adventurer-01-portrait-sad 1프레임, adventurer-01-portrait-shy 1프레임, adventurer-01-portrait-serious 1프레임, adventurer-01-portrait-thoughtful 1프레임, adventurer-01-portrait-tired 1프레임, adventurer-01-portrait-bewildered 1프레임, adventurer-01-portrait-confident 1프레임, adventurer-01-portrait-moved 1프레임."
-      },
-      {
-        "at": "2026-12-01T05:18:44.636965+00:00",
-        "title": "카일·에단의 하단 반영, 비서 기록실, 토끼 수인 이동",
-        "detail": "이번 실행 신규 41개·112프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 29개·29프레임. 누적 944/2367개·2225/6484프레임. 카일 6종과 에단 6종의 손목·손끝 및 허리 옷자락이 실제 대화 카드에서 온전히 보이도록 수정했습니다. 비서 후보 2의 16개 표정은 새 기록실 배경과 공유합니다. 정면 걷기의 두 번째 프레임을 자세와 색으로 재수정했고 왼쪽 달리기를 추가했습니다. 신규 secretary-02-portrait-01 1프레임, secretary-02-portrait-02 1프레임, secretary-02-portrait-03 1프레임, secretary-02-portrait-04 1프레임, secretary-02-portrait-05 1프레임, secretary-02-portrait-06 1프레임, secretary-02-portrait-07 1프레임, secretary-02-portrait-08 1프레임, secretary-02-portrait-09 1프레임, adventurer-03-common-435 4프레임, adventurer-03-common-436 4프레임, adventurer-03-common-437 4프레임, adventurer-03-common-438 6프레임, adventurer-03-common-439 6프레임, adventurer-03-common-440 4프레임, adventurer-03-common-443 4프레임, adventurer-03-common-444 4프레임, adventurer-03-common-445 4프레임, adventurer-04-walk-down 6프레임, adventurer-04-walk-left 6프레임, adventurer-04-walk-up 6프레임, adventurer-04-walk-right 6프레임, secretary-02-portrait-dissatisfied 1프레임, secretary-02-portrait-shy 1프레임, secretary-02-portrait-serious 1프레임, secretary-02-portrait-tired 1프레임, secretary-02-portrait-bewildered 1프레임, secretary-02-portrait-confident 1프레임, secretary-02-portrait-moved 1프레임, exp-village-oak-felled-log 1프레임, exp-village-orchard-summer-pear 1프레임, exp-village-orchard-fallen-pears 1프레임, exp-weather-oak-leaf-fall 6프레임, exp-village-oak-sapling 1프레임, exp-village-orchard-frost-leaf-litter 1프레임, exp-village-oak-winter 1프레임, exp-farm-herb-drying-rack 1프레임, adventurer-04-run-right 6프레임, adventurer-04-run-up 6프레임, adventurer-04-run-left 6프레임, secretary-02-dialogue-background 1프레임. 교체 kyle-portrait-01 1프레임, kyle-portrait-02 1프레임, kyle-portrait-05 1프레임, secretary-01-portrait-08 1프레임, adventurer-01-portrait 1프레임, kyle-portrait-serious 1프레임, kyle-portrait-adjust-glasses 1프레임, kyle-portrait-sweat-after-mistake 1프레임, ethan-portrait-neutral 1프레임, ethan-portrait-serious 1프레임, ethan-portrait-confident 1프레임, ethan-portrait-sigh 1프레임, ethan-portrait-absurdity 1프레임, ethan-portrait-deadpan 1프레임, secretary-01-portrait-confident 1프레임, adventurer-01-portrait-gentle-smile 1프레임, adventurer-01-portrait-broad-laugh 1프레임, adventurer-01-portrait-surprise 1프레임, adventurer-01-portrait-flustered 1프레임, adventurer-01-portrait-angry 1프레임, adventurer-01-portrait-dissatisfied 1프레임, adventurer-01-portrait-sad 1프레임, adventurer-01-portrait-shy 1프레임, adventurer-01-portrait-serious 1프레임, adventurer-01-portrait-thoughtful 1프레임, adventurer-01-portrait-tired 1프레임, adventurer-01-portrait-bewildered 1프레임, adventurer-01-portrait-confident 1프레임, adventurer-01-portrait-moved 1프레임."
-      },
-      {
-        "at": "2026-12-01T05:15:37.265276+00:00",
-        "title": "비서 후보 2 전 표정, 드워프 식사·음주 및 확장 환경 에셋",
-        "detail": "이번 실행 신규 38개·99프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 24개·24프레임. 누적 941/2365개·2212/6477프레임. 비서 후보 2 기본과 감정 15종을 기존 ID에 연결했습니다. 토끼 수인 뒤와 오른쪽 달리기, 드워프 식사·음주, 재검수한 낙엽 등 확장 환경 8개를 게시합니다. 신규 secretary-02-portrait-01 1프레임, secretary-02-portrait-02 1프레임, secretary-02-portrait-03 1프레임, secretary-02-portrait-04 1프레임, secretary-02-portrait-05 1프레임, secretary-02-portrait-06 1프레임, secretary-02-portrait-07 1프레임, secretary-02-portrait-08 1프레임, secretary-02-portrait-09 1프레임, adventurer-03-common-435 4프레임, adventurer-03-common-436 4프레임, adventurer-03-common-437 4프레임, adventurer-03-common-438 6프레임, adventurer-03-common-439 6프레임, adventurer-03-common-440 4프레임, adventurer-03-common-443 4프레임, adventurer-03-common-444 4프레임, adventurer-03-common-445 4프레임, adventurer-04-walk-left 6프레임, adventurer-04-walk-up 6프레임, adventurer-04-walk-right 6프레임, secretary-02-portrait-dissatisfied 1프레임, secretary-02-portrait-shy 1프레임, secretary-02-portrait-serious 1프레임, secretary-02-portrait-tired 1프레임, secretary-02-portrait-bewildered 1프레임, secretary-02-portrait-confident 1프레임, secretary-02-portrait-moved 1프레임, exp-village-oak-felled-log 1프레임, exp-village-orchard-summer-pear 1프레임, exp-village-orchard-fallen-pears 1프레임, exp-weather-oak-leaf-fall 6프레임, exp-village-oak-sapling 1프레임, exp-village-orchard-frost-leaf-litter 1프레임, exp-village-oak-winter 1프레임, exp-farm-herb-drying-rack 1프레임, adventurer-04-run-right 6프레임, adventurer-04-run-up 6프레임. 교체 kyle-portrait-01 1프레임, kyle-portrait-02 1프레임, kyle-portrait-05 1프레임, secretary-01-portrait-08 1프레임, adventurer-01-portrait 1프레임, kyle-portrait-serious 1프레임, kyle-portrait-adjust-glasses 1프레임, ethan-portrait-neutral 1프레임, ethan-portrait-confident 1프레임, secretary-01-portrait-confident 1프레임, adventurer-01-portrait-gentle-smile 1프레임, adventurer-01-portrait-broad-laugh 1프레임, adventurer-01-portrait-surprise 1프레임, adventurer-01-portrait-flustered 1프레임, adventurer-01-portrait-angry 1프레임, adventurer-01-portrait-dissatisfied 1프레임, adventurer-01-portrait-sad 1프레임, adventurer-01-portrait-shy 1프레임, adventurer-01-portrait-serious 1프레임, adventurer-01-portrait-thoughtful 1프레임, adventurer-01-portrait-tired 1프레임, adventurer-01-portrait-bewildered 1프레임, adventurer-01-portrait-confident 1프레임, adventurer-01-portrait-moved 1프레임."
-      },
-      {
-        "at": "2026-12-01T05:12:20.430641+00:00",
-        "title": "카일·에단·비서 후보 초상화 및 드워프 생활·계절 에셋",
-        "detail": "이번 실행 신규 11개·47프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 24개·24프레임. 누적 914/2355개·2160/6452프레임. 카일 5종·에단 2종·비서 후보 1 초상화 2종 하단을 교체했습니다. 드워프 좌정·일어서기·읽기와 계절·농장 에셋을 추가했고 서리 낙엽은 표시 크기에서 읽히도록 수정 후 재검수했습니다. 신규 secretary-02-portrait-01 1프레임, adventurer-03-common-435 4프레임, adventurer-03-common-436 4프레임, adventurer-03-common-437 4프레임, adventurer-03-common-440 4프레임, adventurer-03-common-443 4프레임, adventurer-03-common-444 4프레임, adventurer-03-common-445 4프레임, adventurer-04-walk-left 6프레임, adventurer-04-walk-up 6프레임, adventurer-04-walk-right 6프레임. 교체 kyle-portrait-01 1프레임, kyle-portrait-02 1프레임, kyle-portrait-05 1프레임, secretary-01-portrait-08 1프레임, adventurer-01-portrait 1프레임, kyle-portrait-serious 1프레임, kyle-portrait-adjust-glasses 1프레임, ethan-portrait-neutral 1프레임, ethan-portrait-confident 1프레임, secretary-01-portrait-confident 1프레임, adventurer-01-portrait-gentle-smile 1프레임, adventurer-01-portrait-broad-laugh 1프레임, adventurer-01-portrait-surprise 1프레임, adventurer-01-portrait-flustered 1프레임, adventurer-01-portrait-angry 1프레임, adventurer-01-portrait-dissatisfied 1프레임, adventurer-01-portrait-sad 1프레임, adventurer-01-portrait-shy 1프레임, adventurer-01-portrait-serious 1프레임, adventurer-01-portrait-thoughtful 1프레임, adventurer-01-portrait-tired 1프레임, adventurer-01-portrait-bewildered 1프레임, adventurer-01-portrait-confident 1프레임, adventurer-01-portrait-moved 1프레임."
-      },
-      {
-        "at": "2026-12-01T05:08:58.494124+00:00",
-        "title": "모험가 1 대화 초상화 15종 하단 수정 및 이동·생활 동작",
-        "detail": "이번 실행 신규 8개·35프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 15개·15프레임. 누적 911/2355개·2148/6452프레임. 모험가 1 전체 표정에서 손끝과 의상 하단을 대화 카드와 원본으로 재검수했습니다. 드워프 생활 동작 4종과 토끼 수인 3방향 걷기를 추가했습니다. 토끼 수인 정면 걷기는 2프레임 팔 동작 수정 후 검수합니다. 신규 secretary-02-portrait-01 1프레임, adventurer-03-common-435 4프레임, adventurer-03-common-443 4프레임, adventurer-03-common-444 4프레임, adventurer-03-common-445 4프레임, adventurer-04-walk-left 6프레임, adventurer-04-walk-up 6프레임, adventurer-04-walk-right 6프레임. 교체 adventurer-01-portrait 1프레임, adventurer-01-portrait-gentle-smile 1프레임, adventurer-01-portrait-broad-laugh 1프레임, adventurer-01-portrait-surprise 1프레임, adventurer-01-portrait-flustered 1프레임, adventurer-01-portrait-angry 1프레임, adventurer-01-portrait-dissatisfied 1프레임, adventurer-01-portrait-sad 1프레임, adventurer-01-portrait-shy 1프레임, adventurer-01-portrait-serious 1프레임, adventurer-01-portrait-thoughtful 1프레임, adventurer-01-portrait-tired 1프레임, adventurer-01-portrait-bewildered 1프레임, adventurer-01-portrait-confident 1프레임, adventurer-01-portrait-moved 1프레임."
-      },
-      {
-        "at": "2026-12-01T05:04:07.017388+00:00",
-        "title": "허리에서 끊겨 보이던 초상화 1차 수정",
-        "detail": "이번 실행 신규 1개·1프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 7개·7프레임. 누적 904/2355개·2114/6452프레임. 사용자 피드백에 따라 옷자락이 배경 중간에서 끊기던 모험가 1의 기본과 감정 6종을 수정했습니다. 허리 아래 의상만 자연스럽게 이어 그리고 손가락과 소매 윤곽을 원본과 176×192에서 다시 확인했습니다. 기존 ID를 유지했습니다. 이후 제작 규정에 추가하고, 비서 후보 2 기본을 신규 등록했습니다. 여기서 종족·직책과 실제 게임 표시 연결은 미검증입니다. 신규 secretary-02-portrait-01 1프레임. 교체 adventurer-01-portrait 1프레임, adventurer-01-portrait-gentle-smile 1프레임, adventurer-01-portrait-broad-laugh 1프레임, adventurer-01-portrait-surprise 1프레임, adventurer-01-portrait-angry 1프레임, adventurer-01-portrait-dissatisfied 1프레임, adventurer-01-portrait-sad 1프레임."
-      },
-      {
-        "at": "2026-12-01T04:42:04.520205+00:00",
-        "title": "드워프 걷기 네 방향 및 예약 실행 실측 집계",
-        "detail": "이번 실행 신규 114개·284프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 903/2355개·2113/6452프레임. 드워프 네 방향 걷기를 검수했습니다. 좌·우 3번의 공중발이 몸 아래로 지나도록 다시 그리고 96px 원본, 18px와 GIF 두 주기를 대조했습니다. 이번 실행에서 호위병·엘프·드워프·토끼 수인의 기본 초상화와 정지·대기를 완성했으며 호위병과 엘프·드워프의 걷기, 호위병 공통 생활 동작 및 엘프의 업무 세 동작을 게시했습니다. 에단, 비서 후보 1, 인간 호위병의 공통 감정 15종과 별도 배경을 기존 대화·비서 경로에 연결했습니다. 오래된 에단·브람 좌향 걷기와 주인공 우향 달리기는 같은 발 반복과 머리 외곽을 재검수해 유지했습니다. 초기 교체 후보와 시각 보류 버전은 집계에서 제외했고 기존 완료 그림 교체는 0입니다. 최종 미게시 검수 후보 0입니다. 실제 게임 종족·직업 ID, 소품·가구 배치와 점등·충돌·UI 호출은 미검증입니다. 신규 secretary-01-portrait-01 1프레임, secretary-01-portrait-02 1프레임, secretary-01-portrait-03 1프레임, secretary-01-portrait-04 1프레임, secretary-01-portrait-05 1프레임, secretary-01-portrait-06 1프레임, secretary-01-portrait-07 1프레임, secretary-01-portrait-08 1프레임, secretary-01-portrait-09 1프레임, adventurer-01-static-down 1프레임, adventurer-01-idle-down 4프레임, adventurer-01-walk-down 6프레임, adventurer-01-static-left 1프레임, adventurer-01-idle-left 4프레임, adventurer-01-walk-left 6프레임, adventurer-01-static-up 1프레임, adventurer-01-idle-up 4프레임, adventurer-01-walk-up 6프레임, adventurer-01-static-right 1프레임, adventurer-01-idle-right 4프레임, adventurer-01-walk-right 6프레임, adventurer-01-portrait 1프레임, adventurer-01-action-01 4프레임, adventurer-01-common-363 4프레임, adventurer-01-common-364 4프레임, adventurer-01-common-365 4프레임, adventurer-01-common-366 6프레임, adventurer-01-common-367 6프레임, adventurer-01-common-368 4프레임, adventurer-01-common-369 4프레임, adventurer-01-common-370 4프레임, adventurer-01-common-371 4프레임, adventurer-01-common-372 4프레임, adventurer-01-common-373 4프레임, adventurer-01-common-374 6프레임, adventurer-01-common-375 6프레임, adventurer-02-static-down 1프레임, adventurer-02-idle-down 4프레임, adventurer-02-walk-down 6프레임, adventurer-02-static-left 1프레임, adventurer-02-idle-left 4프레임, adventurer-02-walk-left 6프레임, adventurer-02-static-up 1프레임, adventurer-02-idle-up 4프레임, adventurer-02-walk-up 6프레임, adventurer-02-static-right 1프레임, adventurer-02-idle-right 4프레임, adventurer-02-walk-right 6프레임, adventurer-02-portrait 1프레임, adventurer-02-action-01 4프레임, adventurer-02-action-02 4프레임, adventurer-02-common-409 4프레임, adventurer-03-static-down 1프레임, adventurer-03-idle-down 4프레임, adventurer-03-walk-down 6프레임, adventurer-03-static-left 1프레임, adventurer-03-idle-left 4프레임, adventurer-03-walk-left 6프레임, adventurer-03-static-up 1프레임, adventurer-03-idle-up 4프레임, adventurer-03-walk-up 6프레임, adventurer-03-static-right 1프레임, adventurer-03-idle-right 4프레임, adventurer-03-walk-right 6프레임, adventurer-03-portrait 1프레임, adventurer-04-static-down 1프레임, adventurer-04-idle-down 4프레임, adventurer-04-static-left 1프레임, adventurer-04-idle-left 4프레임, adventurer-04-static-up 1프레임, adventurer-04-idle-up 4프레임, adventurer-04-static-right 1프레임, adventurer-04-idle-right 4프레임, adventurer-04-portrait 1프레임, ethan-portrait-broad-laugh 1프레임, ethan-portrait-surprise 1프레임, ethan-portrait-flustered 1프레임, ethan-portrait-angry 1프레임, ethan-portrait-dissatisfied 1프레임, ethan-portrait-sad 1프레임, ethan-portrait-shy 1프레임, ethan-portrait-moved 1프레임, secretary-01-portrait-dissatisfied 1프레임, secretary-01-portrait-shy 1프레임, secretary-01-portrait-serious 1프레임, secretary-01-portrait-tired 1프레임, secretary-01-portrait-bewildered 1프레임, secretary-01-portrait-confident 1프레임, secretary-01-portrait-moved 1프레임, adventurer-01-portrait-gentle-smile 1프레임, adventurer-01-portrait-broad-laugh 1프레임, adventurer-01-portrait-surprise 1프레임, adventurer-01-portrait-flustered 1프레임, adventurer-01-portrait-angry 1프레임, adventurer-01-portrait-dissatisfied 1프레임, adventurer-01-portrait-sad 1프레임, adventurer-01-portrait-shy 1프레임, adventurer-01-portrait-serious 1프레임, adventurer-01-portrait-thoughtful 1프레임, adventurer-01-portrait-tired 1프레임, adventurer-01-portrait-bewildered 1프레임, adventurer-01-portrait-confident 1프레임, adventurer-01-portrait-moved 1프레임, ethan-dialogue-background 1프레임, exp-village-orchard-autumn-apple 1프레임, exp-village-oak-stump 1프레임, exp-village-orchard-fallen-apples 1프레임, exp-light-candle-wick-flicker 4프레임, exp-village-garden-edging-straight 1프레임, exp-village-garden-edging-corner 1프레임, exp-village-garden-edging-depth 1프레임, exp-weather-after-rain-puddle 1프레임, adventurer-01-dialogue-background 1프레임, secretary-01-dialogue-background 1프레임."
-      },
-      {
-        "at": "2026-12-01T04:37:55.610595+00:00",
-        "title": "토끼 수인 대기와 호위병 감정 세트·엘프 업무 게시",
-        "detail": "이번 실행 신규 110개·260프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 899/2355개·2089/6452프레임. 토끼 수인 네 방향 대기에서 귀·꼬리·착지와 호흡의 반복을 확인했습니다. 엘프의 게시판 열람·서재 독서·전달은 소품이 없어도 시선과 팔의 높이로 구분됩니다. 호위병 공통 감정 15종 및 초소, 비서 후보 면담실 배경을 512 원본과 176×192 카드에서 검수하고 기존 대화·비서 감정 ID로 연결했습니다. 각 인물의 실제 게임 ID와 렌더링은 미검증입니다. 드워프 걷기를 이어서 검수하고 있습니다. 신규 secretary-01-portrait-01 1프레임, secretary-01-portrait-02 1프레임, secretary-01-portrait-03 1프레임, secretary-01-portrait-04 1프레임, secretary-01-portrait-05 1프레임, secretary-01-portrait-06 1프레임, secretary-01-portrait-07 1프레임, secretary-01-portrait-08 1프레임, secretary-01-portrait-09 1프레임, adventurer-01-static-down 1프레임, adventurer-01-idle-down 4프레임, adventurer-01-walk-down 6프레임, adventurer-01-static-left 1프레임, adventurer-01-idle-left 4프레임, adventurer-01-walk-left 6프레임, adventurer-01-static-up 1프레임, adventurer-01-idle-up 4프레임, adventurer-01-walk-up 6프레임, adventurer-01-static-right 1프레임, adventurer-01-idle-right 4프레임, adventurer-01-walk-right 6프레임, adventurer-01-portrait 1프레임, adventurer-01-action-01 4프레임, adventurer-01-common-363 4프레임, adventurer-01-common-364 4프레임, adventurer-01-common-365 4프레임, adventurer-01-common-366 6프레임, adventurer-01-common-367 6프레임, adventurer-01-common-368 4프레임, adventurer-01-common-369 4프레임, adventurer-01-common-370 4프레임, adventurer-01-common-371 4프레임, adventurer-01-common-372 4프레임, adventurer-01-common-373 4프레임, adventurer-01-common-374 6프레임, adventurer-01-common-375 6프레임, adventurer-02-static-down 1프레임, adventurer-02-idle-down 4프레임, adventurer-02-walk-down 6프레임, adventurer-02-static-left 1프레임, adventurer-02-idle-left 4프레임, adventurer-02-walk-left 6프레임, adventurer-02-static-up 1프레임, adventurer-02-idle-up 4프레임, adventurer-02-walk-up 6프레임, adventurer-02-static-right 1프레임, adventurer-02-idle-right 4프레임, adventurer-02-walk-right 6프레임, adventurer-02-portrait 1프레임, adventurer-02-action-01 4프레임, adventurer-02-action-02 4프레임, adventurer-02-common-409 4프레임, adventurer-03-static-down 1프레임, adventurer-03-idle-down 4프레임, adventurer-03-static-left 1프레임, adventurer-03-idle-left 4프레임, adventurer-03-static-up 1프레임, adventurer-03-idle-up 4프레임, adventurer-03-static-right 1프레임, adventurer-03-idle-right 4프레임, adventurer-03-portrait 1프레임, adventurer-04-static-down 1프레임, adventurer-04-idle-down 4프레임, adventurer-04-static-left 1프레임, adventurer-04-idle-left 4프레임, adventurer-04-static-up 1프레임, adventurer-04-idle-up 4프레임, adventurer-04-static-right 1프레임, adventurer-04-idle-right 4프레임, adventurer-04-portrait 1프레임, ethan-portrait-broad-laugh 1프레임, ethan-portrait-surprise 1프레임, ethan-portrait-flustered 1프레임, ethan-portrait-angry 1프레임, ethan-portrait-dissatisfied 1프레임, ethan-portrait-sad 1프레임, ethan-portrait-shy 1프레임, ethan-portrait-moved 1프레임, secretary-01-portrait-dissatisfied 1프레임, secretary-01-portrait-shy 1프레임, secretary-01-portrait-serious 1프레임, secretary-01-portrait-tired 1프레임, secretary-01-portrait-bewildered 1프레임, secretary-01-portrait-confident 1프레임, secretary-01-portrait-moved 1프레임, adventurer-01-portrait-gentle-smile 1프레임, adventurer-01-portrait-broad-laugh 1프레임, adventurer-01-portrait-surprise 1프레임, adventurer-01-portrait-flustered 1프레임, adventurer-01-portrait-angry 1프레임, adventurer-01-portrait-dissatisfied 1프레임, adventurer-01-portrait-sad 1프레임, adventurer-01-portrait-shy 1프레임, adventurer-01-portrait-serious 1프레임, adventurer-01-portrait-thoughtful 1프레임, adventurer-01-portrait-tired 1프레임, adventurer-01-portrait-bewildered 1프레임, adventurer-01-portrait-confident 1프레임, adventurer-01-portrait-moved 1프레임, ethan-dialogue-background 1프레임, exp-village-orchard-autumn-apple 1프레임, exp-village-oak-stump 1프레임, exp-village-orchard-fallen-apples 1프레임, exp-light-candle-wick-flicker 4프레임, exp-village-garden-edging-straight 1프레임, exp-village-garden-edging-corner 1프레임, exp-village-garden-edging-depth 1프레임, exp-weather-after-rain-puddle 1프레임, adventurer-01-dialogue-background 1프레임, secretary-01-dialogue-background 1프레임."
-      },
-      {
-        "at": "2026-12-01T04:34:22.759365+00:00",
-        "title": "호위병 바닥 동작과 토끼 수인 방향 기준 게시",
-        "detail": "이번 실행 신규 95개·224프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 884/2353개·2053/6450프레임. 바닥에 내려앉기와 다시 서기를 검수했습니다. 중간 일어섬 머리 크기를 재작화해 발과 무릎 지지, 18px 기준과 두 GIF 주기를 다시 확인했습니다. 에단·브람 좌향 걷기와 주인공 우향 달리기에서 같은 발 반복과 머리 윤곽을 재검수했으며 기존 그림 수정은 없었습니다. 호위병 공통 감정의 첫 여덟 종을 등록하고, 기존 모험가 4에 토끼 수인 약초사 방향 기준과 초상화를 적용했습니다. 가구·직업·게임 UI 연동은 미검증입니다. 신규 secretary-01-portrait-01 1프레임, secretary-01-portrait-02 1프레임, secretary-01-portrait-03 1프레임, secretary-01-portrait-04 1프레임, secretary-01-portrait-05 1프레임, secretary-01-portrait-06 1프레임, secretary-01-portrait-07 1프레임, secretary-01-portrait-08 1프레임, secretary-01-portrait-09 1프레임, adventurer-01-static-down 1프레임, adventurer-01-idle-down 4프레임, adventurer-01-walk-down 6프레임, adventurer-01-static-left 1프레임, adventurer-01-idle-left 4프레임, adventurer-01-walk-left 6프레임, adventurer-01-static-up 1프레임, adventurer-01-idle-up 4프레임, adventurer-01-walk-up 6프레임, adventurer-01-static-right 1프레임, adventurer-01-idle-right 4프레임, adventurer-01-walk-right 6프레임, adventurer-01-portrait 1프레임, adventurer-01-action-01 4프레임, adventurer-01-common-363 4프레임, adventurer-01-common-364 4프레임, adventurer-01-common-365 4프레임, adventurer-01-common-366 6프레임, adventurer-01-common-367 6프레임, adventurer-01-common-368 4프레임, adventurer-01-common-369 4프레임, adventurer-01-common-370 4프레임, adventurer-01-common-371 4프레임, adventurer-01-common-372 4프레임, adventurer-01-common-373 4프레임, adventurer-01-common-374 6프레임, adventurer-01-common-375 6프레임, adventurer-02-static-down 1프레임, adventurer-02-idle-down 4프레임, adventurer-02-walk-down 6프레임, adventurer-02-static-left 1프레임, adventurer-02-idle-left 4프레임, adventurer-02-walk-left 6프레임, adventurer-02-static-up 1프레임, adventurer-02-idle-up 4프레임, adventurer-02-walk-up 6프레임, adventurer-02-static-right 1프레임, adventurer-02-idle-right 4프레임, adventurer-02-walk-right 6프레임, adventurer-02-portrait 1프레임, adventurer-03-static-down 1프레임, adventurer-03-idle-down 4프레임, adventurer-03-static-left 1프레임, adventurer-03-idle-left 4프레임, adventurer-03-static-up 1프레임, adventurer-03-idle-up 4프레임, adventurer-03-static-right 1프레임, adventurer-03-idle-right 4프레임, adventurer-03-portrait 1프레임, adventurer-04-static-down 1프레임, adventurer-04-static-left 1프레임, adventurer-04-static-up 1프레임, adventurer-04-static-right 1프레임, adventurer-04-portrait 1프레임, ethan-portrait-broad-laugh 1프레임, ethan-portrait-surprise 1프레임, ethan-portrait-flustered 1프레임, ethan-portrait-angry 1프레임, ethan-portrait-dissatisfied 1프레임, ethan-portrait-sad 1프레임, ethan-portrait-shy 1프레임, ethan-portrait-moved 1프레임, secretary-01-portrait-dissatisfied 1프레임, secretary-01-portrait-shy 1프레임, secretary-01-portrait-serious 1프레임, secretary-01-portrait-tired 1프레임, secretary-01-portrait-bewildered 1프레임, secretary-01-portrait-confident 1프레임, secretary-01-portrait-moved 1프레임, adventurer-01-portrait-gentle-smile 1프레임, adventurer-01-portrait-broad-laugh 1프레임, adventurer-01-portrait-surprise 1프레임, adventurer-01-portrait-flustered 1프레임, adventurer-01-portrait-angry 1프레임, adventurer-01-portrait-dissatisfied 1프레임, adventurer-01-portrait-sad 1프레임, adventurer-01-portrait-shy 1프레임, ethan-dialogue-background 1프레임, exp-village-orchard-autumn-apple 1프레임, exp-village-oak-stump 1프레임, exp-village-orchard-fallen-apples 1프레임, exp-light-candle-wick-flicker 4프레임, exp-village-garden-edging-straight 1프레임, exp-village-garden-edging-corner 1프레임, exp-village-garden-edging-depth 1프레임, exp-weather-after-rain-puddle 1프레임."
-      },
-      {
-        "at": "2026-12-01T04:28:14.668010+00:00",
-        "title": "엘프 걷기와 드워프 대기·호위병 식사와 휴식 게시",
-        "detail": "이번 실행 신규 80개·199프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 869/2353개·2028/6450프레임. 엘프 네 방향 걷기에서 양쪽 지지발을 교대하고 정면 반대 어깨 덮개 색을 수정했습니다. 드워프 네 방향 대기와 기준 초상화를 검수했습니다. 호위병 독서는 낮은 받침 손과 페이지를 넘기는 손을 다시 그려 읽힘을 해결했습니다. 식사·음주·수면·기상을 소품 없이 18px와 GIF로 자체·독립 검수했으며 기존 발 지지·의상 기준을 유지했습니다. 실제 동작 선택·침대·식기의 상호작용은 미검증입니다. 신규 secretary-01-portrait-01 1프레임, secretary-01-portrait-02 1프레임, secretary-01-portrait-03 1프레임, secretary-01-portrait-04 1프레임, secretary-01-portrait-05 1프레임, secretary-01-portrait-06 1프레임, secretary-01-portrait-07 1프레임, secretary-01-portrait-08 1프레임, secretary-01-portrait-09 1프레임, adventurer-01-static-down 1프레임, adventurer-01-idle-down 4프레임, adventurer-01-walk-down 6프레임, adventurer-01-static-left 1프레임, adventurer-01-idle-left 4프레임, adventurer-01-walk-left 6프레임, adventurer-01-static-up 1프레임, adventurer-01-idle-up 4프레임, adventurer-01-walk-up 6프레임, adventurer-01-static-right 1프레임, adventurer-01-idle-right 4프레임, adventurer-01-walk-right 6프레임, adventurer-01-portrait 1프레임, adventurer-01-action-01 4프레임, adventurer-01-common-363 4프레임, adventurer-01-common-364 4프레임, adventurer-01-common-365 4프레임, adventurer-01-common-366 6프레임, adventurer-01-common-367 6프레임, adventurer-01-common-368 4프레임, adventurer-01-common-369 4프레임, adventurer-01-common-370 4프레임, adventurer-01-common-371 4프레임, adventurer-01-common-372 4프레임, adventurer-01-common-373 4프레임, adventurer-02-static-down 1프레임, adventurer-02-idle-down 4프레임, adventurer-02-walk-down 6프레임, adventurer-02-static-left 1프레임, adventurer-02-idle-left 4프레임, adventurer-02-walk-left 6프레임, adventurer-02-static-up 1프레임, adventurer-02-idle-up 4프레임, adventurer-02-walk-up 6프레임, adventurer-02-static-right 1프레임, adventurer-02-idle-right 4프레임, adventurer-02-walk-right 6프레임, adventurer-02-portrait 1프레임, adventurer-03-static-down 1프레임, adventurer-03-idle-down 4프레임, adventurer-03-static-left 1프레임, adventurer-03-idle-left 4프레임, adventurer-03-static-up 1프레임, adventurer-03-idle-up 4프레임, adventurer-03-static-right 1프레임, adventurer-03-idle-right 4프레임, adventurer-03-portrait 1프레임, ethan-portrait-broad-laugh 1프레임, ethan-portrait-surprise 1프레임, ethan-portrait-flustered 1프레임, ethan-portrait-angry 1프레임, ethan-portrait-dissatisfied 1프레임, ethan-portrait-sad 1프레임, ethan-portrait-shy 1프레임, ethan-portrait-moved 1프레임, secretary-01-portrait-dissatisfied 1프레임, secretary-01-portrait-shy 1프레임, secretary-01-portrait-serious 1프레임, secretary-01-portrait-tired 1프레임, secretary-01-portrait-bewildered 1프레임, secretary-01-portrait-confident 1프레임, secretary-01-portrait-moved 1프레임, ethan-dialogue-background 1프레임, exp-village-orchard-autumn-apple 1프레임, exp-village-oak-stump 1프레임, exp-village-orchard-fallen-apples 1프레임, exp-light-candle-wick-flicker 4프레임, exp-village-garden-edging-straight 1프레임, exp-village-garden-edging-corner 1프레임, exp-village-garden-edging-depth 1프레임, exp-weather-after-rain-puddle 1프레임."
-      },
-      {
-        "at": "2026-12-01T04:24:22.168295+00:00",
-        "title": "모험가 걷기·일상과 드워프 정지 기준 게시",
-        "detail": "이번 실행 신규 66개·134프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 855/2353개·1963/6450프레임. 모험가 1의 걷기 네 방향과 앉기·착석 유지·일어서기·전달·운반·대화·게시판 열람을 자체·독립 검수했습니다. 왼쪽 걷기 6번은 멀리 있는 지지 부츠에 하중이 이어지도록 다시 그렸습니다. 독서 초안에서 페이지를 넘기는 손 읽힘이 모호해 재작화 중입니다. 기존 모험가 3 ID의 드워프 방향별 기준과 호위병 기본 초상화를 제작했습니다. 비서 후보 1의 공통 감정 15종 및 별도 윙크를 등록했습니다. 정식 직원과 후보, 실제 이동·가구·게임 ID 연결은 미검증입니다. 신규 secretary-01-portrait-01 1프레임, secretary-01-portrait-02 1프레임, secretary-01-portrait-03 1프레임, secretary-01-portrait-04 1프레임, secretary-01-portrait-05 1프레임, secretary-01-portrait-06 1프레임, secretary-01-portrait-07 1프레임, secretary-01-portrait-08 1프레임, secretary-01-portrait-09 1프레임, adventurer-01-static-down 1프레임, adventurer-01-idle-down 4프레임, adventurer-01-walk-down 6프레임, adventurer-01-static-left 1프레임, adventurer-01-idle-left 4프레임, adventurer-01-walk-left 6프레임, adventurer-01-static-up 1프레임, adventurer-01-idle-up 4프레임, adventurer-01-walk-up 6프레임, adventurer-01-static-right 1프레임, adventurer-01-idle-right 4프레임, adventurer-01-walk-right 6프레임, adventurer-01-portrait 1프레임, adventurer-01-action-01 4프레임, adventurer-01-common-363 4프레임, adventurer-01-common-364 4프레임, adventurer-01-common-365 4프레임, adventurer-01-common-371 4프레임, adventurer-01-common-372 4프레임, adventurer-01-common-373 4프레임, adventurer-02-static-down 1프레임, adventurer-02-idle-down 4프레임, adventurer-02-static-left 1프레임, adventurer-02-idle-left 4프레임, adventurer-02-static-up 1프레임, adventurer-02-idle-up 4프레임, adventurer-02-static-right 1프레임, adventurer-02-idle-right 4프레임, adventurer-02-portrait 1프레임, adventurer-03-static-down 1프레임, adventurer-03-static-left 1프레임, adventurer-03-static-up 1프레임, adventurer-03-static-right 1프레임, ethan-portrait-broad-laugh 1프레임, ethan-portrait-surprise 1프레임, ethan-portrait-flustered 1프레임, ethan-portrait-angry 1프레임, ethan-portrait-dissatisfied 1프레임, ethan-portrait-sad 1프레임, ethan-portrait-shy 1프레임, ethan-portrait-moved 1프레임, secretary-01-portrait-dissatisfied 1프레임, secretary-01-portrait-shy 1프레임, secretary-01-portrait-serious 1프레임, secretary-01-portrait-tired 1프레임, secretary-01-portrait-bewildered 1프레임, secretary-01-portrait-confident 1프레임, secretary-01-portrait-moved 1프레임, ethan-dialogue-background 1프레임, exp-village-orchard-autumn-apple 1프레임, exp-village-oak-stump 1프레임, exp-village-orchard-fallen-apples 1프레임, exp-light-candle-wick-flicker 4프레임, exp-village-garden-edging-straight 1프레임, exp-village-garden-edging-corner 1프레임, exp-village-garden-edging-depth 1프레임, exp-weather-after-rain-puddle 1프레임."
-      },
-      {
-        "at": "2026-12-01T04:19:39.756302+00:00",
-        "title": "모험가 대기·에단 표정·환경 확장 게시",
-        "detail": "이번 실행 신규 49개·76프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 838/2353개·1905/6450프레임. 인간 호위병과 엘프 길잡이 각 네 방향의 대기에서 발 지지, 어깨·머리와 의상의 호흡, 실제 GIF 두 주기를 검수했습니다. 에단 15종 감정의 잔여 표정과 엘프의 기본 초상화를 게시했습니다. 과수·그루터기·돌 경계·바닥 물웅덩이와 네 프레임 촛불을 중복 없이 확장 등록했습니다. 고정 심지 및 미리보기 돌 연결을 확인했으며 게임 매핑·타일 충돌·점등을 실제 엔진에서 확인해야 합니다. 모험가 1 걷기는 반대쪽 발의 지지를 재검수하고 있습니다. 신규 secretary-01-portrait-01 1프레임, secretary-01-portrait-02 1프레임, secretary-01-portrait-03 1프레임, secretary-01-portrait-05 1프레임, secretary-01-portrait-06 1프레임, secretary-01-portrait-07 1프레임, secretary-01-portrait-08 1프레임, secretary-01-portrait-09 1프레임, adventurer-01-static-down 1프레임, adventurer-01-idle-down 4프레임, adventurer-01-static-left 1프레임, adventurer-01-idle-left 4프레임, adventurer-01-static-up 1프레임, adventurer-01-idle-up 4프레임, adventurer-01-static-right 1프레임, adventurer-01-idle-right 4프레임, adventurer-02-static-down 1프레임, adventurer-02-idle-down 4프레임, adventurer-02-static-left 1프레임, adventurer-02-idle-left 4프레임, adventurer-02-static-up 1프레임, adventurer-02-idle-up 4프레임, adventurer-02-static-right 1프레임, adventurer-02-idle-right 4프레임, adventurer-02-portrait 1프레임, ethan-portrait-broad-laugh 1프레임, ethan-portrait-surprise 1프레임, ethan-portrait-flustered 1프레임, ethan-portrait-angry 1프레임, ethan-portrait-dissatisfied 1프레임, ethan-portrait-sad 1프레임, ethan-portrait-shy 1프레임, ethan-portrait-moved 1프레임, secretary-01-portrait-dissatisfied 1프레임, secretary-01-portrait-shy 1프레임, secretary-01-portrait-serious 1프레임, secretary-01-portrait-tired 1프레임, secretary-01-portrait-bewildered 1프레임, secretary-01-portrait-confident 1프레임, secretary-01-portrait-moved 1프레임, ethan-dialogue-background 1프레임, exp-village-orchard-autumn-apple 1프레임, exp-village-oak-stump 1프레임, exp-village-orchard-fallen-apples 1프레임, exp-light-candle-wick-flicker 4프레임, exp-village-garden-edging-straight 1프레임, exp-village-garden-edging-corner 1프레임, exp-village-garden-edging-depth 1프레임, exp-weather-after-rain-puddle 1프레임."
-      },
-      {
-        "at": "2026-12-01T04:15:33.010776+00:00",
-        "title": "모험가 방향 기준과 비서·에단 초상화 1차 게시",
-        "detail": "이번 실행 신규 15개·15프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 804/2345개·1844/6439프레임. 모험가 1과 2의 기존 번호를 유지하고 인간 호위병과 엘프 길잡이로 외형을 설계해 네 방향씩 96px·18px에서 확인했습니다. 두 방향 기준은 독립 검수를 마쳤습니다. 모험가 1의 초기 후보에서 좁은 머리를 발견해 새 디자인으로 수정했습니다. 비서 후보 1 기본·미소·슬픔·불만, 에단 당황·감동과 물품 준비실 배경을 검수했습니다. 기존 직원 ID 및 게임 종족·직업 매핑은 미검증입니다. 신규 secretary-01-portrait-01 1프레임, secretary-01-portrait-02 1프레임, secretary-01-portrait-08 1프레임, adventurer-01-static-down 1프레임, adventurer-01-static-left 1프레임, adventurer-01-static-up 1프레임, adventurer-01-static-right 1프레임, adventurer-02-static-down 1프레임, adventurer-02-static-left 1프레임, adventurer-02-static-up 1프레임, adventurer-02-static-right 1프레임, ethan-portrait-flustered 1프레임, ethan-portrait-moved 1프레임, secretary-01-portrait-dissatisfied 1프레임, ethan-dialogue-background 1프레임."
-      },
-      {
-        "at": "2026-12-01T03:47:10.027889+00:00",
-        "title": "브람·카일 공통 감정 검수 완료 및 전체 집계",
-        "detail": "이번 실행 신규 75개·173프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 789/2344개·1829/6438프레임. 브람의 남은 공통 감정 여섯 종과 카일의 불만·어이없음을 실제 512px와 176×192px에서 별도로 검수했습니다. 주인공·벨피나·브람·카일 공통 15종을 각각 기존 캐릭터 및 감정 ID와 대화·비서 공용 경로에 연결했습니다. 이슈 #14는 최신 댓글을 받아 기존 달리기 2개·12프레임을 재검수하고 해당 버전에 연결했습니다. 기존 그림 교체 0프레임입니다. 물주기·요리사 다지기·접시 운반과 주인공 화남의 초기 후보는 게시하지 않고 최종 수정분만 집계했습니다. 소품 손 장착·배치와 실제 게임 UI·호출은 미검증입니다. 다음 작업은 기존 모험가 1의 정지 기준을 이어받은 4방향 대기입니다. 신규 bram-portrait-06 1프레임, bram-portrait-07 1프레임, bram-portrait-09 1프레임, belpina-portrait-06 1프레임, belpina-portrait-07 1프레임, belpina-portrait-08 1프레임, kyle-portrait-03 1프레임, kyle-portrait-07 1프레임, kyle-portrait-08 1프레임, kyle-portrait-09 1프레임, player-portrait-02 1프레임, player-portrait-04 1프레임, player-portrait-06 1프레임, player-portrait-07 1프레임, player-portrait-08 1프레임, player-portrait-09 1프레임, cook-cooking-01 4프레임, cook-cooking-02 4프레임, cook-cooking-03 4프레임, cook-cooking-04 4프레임, cook-cooking-05 4프레임, cook-cooking-06 4프레임, player-cooking-01 4프레임, player-cooking-02 4프레임, player-cooking-03 4프레임, player-cooking-04 4프레임, player-cooking-05 4프레임, player-cooking-06 4프레임, player-work-01 4프레임, player-work-02 4프레임, player-work-03 4프레임, player-work-04 4프레임, player-work-05 4프레임, player-work-06 4프레임, player-work-07 4프레임, player-work-08 4프레임, player-work-09 4프레임, player-work-10 4프레임, player-work-11 4프레임, player-work-12 4프레임, player-work-13 4프레임, belpina-portrait-shy 1프레임, belpina-portrait-tired 1프레임, belpina-portrait-bewildered 1프레임, bram-portrait-dissatisfied 1프레임, bram-portrait-shy 1프레임, bram-portrait-serious 1프레임, bram-portrait-tired 1프레임, bram-portrait-bewildered 1프레임, bram-portrait-confident 1프레임, kyle-portrait-dissatisfied 1프레임, kyle-portrait-bewildered 1프레임, player-portrait-dissatisfied 1프레임, player-portrait-shy 1프레임, player-portrait-serious 1프레임, player-portrait-tired 1프레임, player-portrait-bewildered 1프레임, player-portrait-confident 1프레임, player-portrait-moved 1프레임, player-run-down 6프레임, player-run-left 6프레임, player-run-up 6프레임, player-run-right 6프레임, exp-kitchen-wooden-serving-tray 1프레임, exp-kitchen-dough-rolling-pin 1프레임, exp-kitchen-broth-steam-loop 4프레임, exp-kitchen-hearth-tongs 1프레임, exp-kitchen-earthen-bowl 1프레임, bram-dialogue-background 1프레임, kyle-dialogue-background 1프레임, player-dialogue-background 1프레임, cook-static-down 1프레임, cook-static-left 1프레임, cook-static-up 1프레임, cook-static-right 1프레임."
-      },
-      {
-        "at": "2026-12-01T03:43:14.590259+00:00",
-        "title": "요리사 조리·배식 여섯 동작 게시",
-        "detail": "이번 실행 신규 67개·165프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 781/2344개·1821/6438프레임. 요리사의 독립된 앞치마·머리싸개와 신체 비율을 적용해 다지기·팬·국자·접시 운반·전달·낮은 배식을 제작했습니다. 다지기는 들어올리기와 회수를 구분하도록 다시 그렸습니다. 접시 운반은 짧은 한 걸음으로 설계하고 원본·18px·GIF를 재검수했습니다. 게임에서의 손 장착, 이동 및 호출은 미검증입니다. 신규 bram-portrait-06 1프레임, bram-portrait-07 1프레임, bram-portrait-09 1프레임, belpina-portrait-06 1프레임, belpina-portrait-07 1프레임, belpina-portrait-08 1프레임, kyle-portrait-03 1프레임, kyle-portrait-07 1프레임, kyle-portrait-08 1프레임, kyle-portrait-09 1프레임, player-portrait-02 1프레임, player-portrait-04 1프레임, player-portrait-06 1프레임, player-portrait-07 1프레임, player-portrait-08 1프레임, player-portrait-09 1프레임, cook-cooking-01 4프레임, cook-cooking-02 4프레임, cook-cooking-03 4프레임, cook-cooking-04 4프레임, cook-cooking-05 4프레임, cook-cooking-06 4프레임, player-cooking-01 4프레임, player-cooking-02 4프레임, player-cooking-03 4프레임, player-cooking-04 4프레임, player-cooking-05 4프레임, player-cooking-06 4프레임, player-work-01 4프레임, player-work-02 4프레임, player-work-03 4프레임, player-work-04 4프레임, player-work-05 4프레임, player-work-06 4프레임, player-work-07 4프레임, player-work-08 4프레임, player-work-09 4프레임, player-work-10 4프레임, player-work-11 4프레임, player-work-12 4프레임, player-work-13 4프레임, belpina-portrait-shy 1프레임, belpina-portrait-tired 1프레임, belpina-portrait-bewildered 1프레임, player-portrait-dissatisfied 1프레임, player-portrait-shy 1프레임, player-portrait-serious 1프레임, player-portrait-tired 1프레임, player-portrait-bewildered 1프레임, player-portrait-confident 1프레임, player-portrait-moved 1프레임, player-run-down 6프레임, player-run-left 6프레임, player-run-up 6프레임, player-run-right 6프레임, exp-kitchen-wooden-serving-tray 1프레임, exp-kitchen-dough-rolling-pin 1프레임, exp-kitchen-broth-steam-loop 4프레임, exp-kitchen-hearth-tongs 1프레임, exp-kitchen-earthen-bowl 1프레임, bram-dialogue-background 1프레임, kyle-dialogue-background 1프레임, player-dialogue-background 1프레임, cook-static-down 1프레임, cook-static-left 1프레임, cook-static-up 1프레임, cook-static-right 1프레임."
-      },
-      {
-        "at": "2026-12-01T03:37:18.769824+00:00",
-        "title": "주인공 공통 감정·야간 집무실과 요리사 정지 에셋 게시",
-        "detail": "이번 실행 신규 61개·141프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 775/2344개·1797/6438프레임. 주인공 공통 감정 15종과 윙크 표시를 기존 ID로 연결하고 투명 PNG와 야간 집무실 배경을 176×192에서 확인했습니다. 기존 cook 역할에 별명과 중복 인물을 추가하지 않고 인간 조리 담당의 외형을 설계해 네 방향 정지 스프라이트를 검수했습니다. 인게임 역할 매핑과 실제 UI는 미검증입니다. 확정한 외형으로 조리 동작을 준비합니다. 신규 bram-portrait-06 1프레임, bram-portrait-07 1프레임, bram-portrait-09 1프레임, belpina-portrait-06 1프레임, belpina-portrait-07 1프레임, belpina-portrait-08 1프레임, kyle-portrait-03 1프레임, kyle-portrait-07 1프레임, kyle-portrait-08 1프레임, kyle-portrait-09 1프레임, player-portrait-02 1프레임, player-portrait-04 1프레임, player-portrait-06 1프레임, player-portrait-07 1프레임, player-portrait-08 1프레임, player-portrait-09 1프레임, player-cooking-01 4프레임, player-cooking-02 4프레임, player-cooking-03 4프레임, player-cooking-04 4프레임, player-cooking-05 4프레임, player-cooking-06 4프레임, player-work-01 4프레임, player-work-02 4프레임, player-work-03 4프레임, player-work-04 4프레임, player-work-05 4프레임, player-work-06 4프레임, player-work-07 4프레임, player-work-08 4프레임, player-work-09 4프레임, player-work-10 4프레임, player-work-11 4프레임, player-work-12 4프레임, player-work-13 4프레임, belpina-portrait-shy 1프레임, belpina-portrait-tired 1프레임, belpina-portrait-bewildered 1프레임, player-portrait-dissatisfied 1프레임, player-portrait-shy 1프레임, player-portrait-serious 1프레임, player-portrait-tired 1프레임, player-portrait-bewildered 1프레임, player-portrait-confident 1프레임, player-portrait-moved 1프레임, player-run-down 6프레임, player-run-left 6프레임, player-run-up 6프레임, player-run-right 6프레임, exp-kitchen-wooden-serving-tray 1프레임, exp-kitchen-dough-rolling-pin 1프레임, exp-kitchen-broth-steam-loop 4프레임, exp-kitchen-hearth-tongs 1프레임, exp-kitchen-earthen-bowl 1프레임, bram-dialogue-background 1프레임, kyle-dialogue-background 1프레임, player-dialogue-background 1프레임, cook-static-down 1프레임, cook-static-left 1프레임, cook-static-up 1프레임, cook-static-right 1프레임."
-      },
-      {
-        "at": "2026-12-01T03:32:58.123472+00:00",
-        "title": "벨피나 달리기 이슈 재검수와 주인공 몸짓 초상화",
-        "detail": "이번 실행 신규 49개·129프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 763/2339개·1785/6433프레임. 이슈 #14 최신 댓글로 재검수 큐에 들어온 기존 2개·12프레임을 정지 원화·기존 PNG·확대·18px·GIF 두 주기에서 대조해 현재 이슈 버전에 연결했습니다. 기존 2개 그림은 유지했습니다. 주인공 감정 초상화 6종을 추가했습니다. 화남 초안의 과한 어깨를 재작화했으며 초기 파일은 미게시입니다. 얼굴 없는 설계를 유지하기 위해 윙크를 후드에 손가락을 대는 장난스런 인사로 표현했습니다. 신규 bram-portrait-06 1프레임, bram-portrait-07 1프레임, bram-portrait-09 1프레임, belpina-portrait-06 1프레임, belpina-portrait-07 1프레임, belpina-portrait-08 1프레임, kyle-portrait-03 1프레임, kyle-portrait-07 1프레임, kyle-portrait-08 1프레임, kyle-portrait-09 1프레임, player-portrait-02 1프레임, player-portrait-04 1프레임, player-portrait-06 1프레임, player-portrait-07 1프레임, player-portrait-08 1프레임, player-portrait-09 1프레임, player-cooking-01 4프레임, player-cooking-02 4프레임, player-cooking-03 4프레임, player-cooking-04 4프레임, player-cooking-05 4프레임, player-cooking-06 4프레임, player-work-01 4프레임, player-work-02 4프레임, player-work-03 4프레임, player-work-04 4프레임, player-work-05 4프레임, player-work-06 4프레임, player-work-07 4프레임, player-work-08 4프레임, player-work-09 4프레임, player-work-10 4프레임, player-work-11 4프레임, player-work-12 4프레임, player-work-13 4프레임, belpina-portrait-shy 1프레임, belpina-portrait-tired 1프레임, belpina-portrait-bewildered 1프레임, player-run-down 6프레임, player-run-left 6프레임, player-run-up 6프레임, player-run-right 6프레임, exp-kitchen-wooden-serving-tray 1프레임, exp-kitchen-dough-rolling-pin 1프레임, exp-kitchen-broth-steam-loop 4프레임, exp-kitchen-hearth-tongs 1프레임, exp-kitchen-earthen-bowl 1프레임, bram-dialogue-background 1프레임, kyle-dialogue-background 1프레임."
-      },
-      {
-        "at": "2026-12-01T03:28:56.660177+00:00",
-        "title": "브람과 카일의 감정 초상화 및 대화 배경 게시",
-        "detail": "이번 실행 신규 43개·123프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 755/2339개·1767/6433프레임. 브람 분노·웃음·윙크와 카일 놀람·웃음·슬픔·윙크를 512px와 176×192px에서 검수했습니다. 작업대와 기록실 배경을 신규 캐릭터 레이어로 등록했습니다. 벨피나 대화 카드 미리보기는 정사각 원본 비율을 유지하도록 고쳤으며 원본 에셋에는 변화가 없습니다. 주인공 후드 초상화의 별도 검수를 이어갑니다. 신규 bram-portrait-06 1프레임, bram-portrait-07 1프레임, bram-portrait-09 1프레임, belpina-portrait-06 1프레임, belpina-portrait-07 1프레임, belpina-portrait-08 1프레임, kyle-portrait-03 1프레임, kyle-portrait-07 1프레임, kyle-portrait-08 1프레임, kyle-portrait-09 1프레임, player-cooking-01 4프레임, player-cooking-02 4프레임, player-cooking-03 4프레임, player-cooking-04 4프레임, player-cooking-05 4프레임, player-cooking-06 4프레임, player-work-01 4프레임, player-work-02 4프레임, player-work-03 4프레임, player-work-04 4프레임, player-work-05 4프레임, player-work-06 4프레임, player-work-07 4프레임, player-work-08 4프레임, player-work-09 4프레임, player-work-10 4프레임, player-work-11 4프레임, player-work-12 4프레임, player-work-13 4프레임, belpina-portrait-shy 1프레임, belpina-portrait-tired 1프레임, belpina-portrait-bewildered 1프레임, player-run-down 6프레임, player-run-left 6프레임, player-run-up 6프레임, player-run-right 6프레임, exp-kitchen-wooden-serving-tray 1프레임, exp-kitchen-dough-rolling-pin 1프레임, exp-kitchen-broth-steam-loop 4프레임, exp-kitchen-hearth-tongs 1프레임, exp-kitchen-earthen-bowl 1프레임, bram-dialogue-background 1프레임, kyle-dialogue-background 1프레임."
-      },
-      {
-        "at": "2026-12-01T03:25:50.431352+00:00",
-        "title": "주인공 조리·농사·낚시 및 업무 동작 게시",
-        "detail": "이번 실행 신규 34개·114프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 748/2337개·1770/6431프레임. 주인공 조리 여섯 동작과 생활·업무 열세 동작을 제작했습니다. 물주기 초기 동작의 앞으로 뻗은 주먹을 독립 검수에서 발견해 팔꿈치와 두 손의 자세를 전신 재작화한 뒤 다시 검수했습니다. 초기 후보 4장은 게시 기록에서 제외했습니다. 별도 PNG에서 팬·국자·접시와 의자 정렬을 확인했습니다. 실제 게임 장착·배치, 트리거는 미검증입니다. 브람·카일의 남은 표정과 대화 배경을 준비합니다. 신규 belpina-portrait-06 1프레임, belpina-portrait-07 1프레임, belpina-portrait-08 1프레임, player-cooking-01 4프레임, player-cooking-02 4프레임, player-cooking-03 4프레임, player-cooking-04 4프레임, player-cooking-05 4프레임, player-cooking-06 4프레임, player-work-01 4프레임, player-work-02 4프레임, player-work-03 4프레임, player-work-04 4프레임, player-work-05 4프레임, player-work-06 4프레임, player-work-07 4프레임, player-work-08 4프레임, player-work-09 4프레임, player-work-10 4프레임, player-work-11 4프레임, player-work-12 4프레임, player-work-13 4프레임, belpina-portrait-shy 1프레임, belpina-portrait-tired 1프레임, belpina-portrait-bewildered 1프레임, player-run-down 6프레임, player-run-left 6프레임, player-run-up 6프레임, player-run-right 6프레임, exp-kitchen-wooden-serving-tray 1프레임, exp-kitchen-dough-rolling-pin 1프레임, exp-kitchen-broth-steam-loop 4프레임, exp-kitchen-hearth-tongs 1프레임, exp-kitchen-earthen-bowl 1프레임."
-      },
-      {
-        "at": "2026-12-01T03:20:38.581338+00:00",
-        "title": "벨피나 감정 6종과 주인공 달리기·주방 소품 게시",
-        "detail": "이번 실행 신규 15개·38프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 729/2337개·1694/6431프레임. 외부 이슈의 마지막 기록과 비교했으며 신규 수정 요청은 없었습니다. 벨피나 대화·비서 공용 표정, 주인공 달리기 네 방향, 조리용 손 소품 네 종과 국물 김을 1차 게시합니다. 주인공 조리와 농사·낚시의 자세 검수가 진행 중입니다. 신규 belpina-portrait-06 1프레임, belpina-portrait-07 1프레임, belpina-portrait-08 1프레임, belpina-portrait-shy 1프레임, belpina-portrait-tired 1프레임, belpina-portrait-bewildered 1프레임, player-run-down 6프레임, player-run-left 6프레임, player-run-up 6프레임, player-run-right 6프레임, exp-kitchen-wooden-serving-tray 1프레임, exp-kitchen-dough-rolling-pin 1프레임, exp-kitchen-broth-steam-loop 4프레임, exp-kitchen-hearth-tongs 1프레임, exp-kitchen-earthen-bowl 1프레임."
-      },
-      {
-        "at": "2026-12-01T02:37:12.536352+00:00",
-        "title": "이슈 #14 벨피나 달리기 수정과 주인공 생활 동작",
-        "detail": "이번 실행 신규 40개·152프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 5개·24프레임. 누적 714/2332개·1656/6423프레임. 벨피나 정면·후면 달리기 각 6장을 이슈 #14 범위에서 다시 그려 뿔 간격과 머리 부피를 맞췄습니다. 이 12장은 이번 실행 중간에 먼저 게시한 두 동작의 교체로 신규에 추가 집계하지 않습니다. 좌·우향은 기존 프레임과 서명을 유지했습니다. 주인공 식사·음주·청소를 검수했습니다. 실행 시작 이전부터 완료된 브람 5개·24장의 이슈 #2 교체를 신규에서 제외합니다. 초기 재검수 후보는 수정한 최종 PNG·GIF와 별도로 집계했고 최종 미게시 후보 0개입니다. 가구 진입·충돌, 접수 소품, 그림 크롭과 잔 그립은 게임에서 검증해야 합니다. 다음은 벨피나 남은 표정과 주인공 조리 동작입니다. 신규 belpina-sit 4프레임, belpina-seated 4프레임, belpina-stand 4프레임, belpina-eat 6프레임, belpina-drink 6프레임, belpina-read 4프레임, belpina-sleep 4프레임, belpina-wake 4프레임, belpina-carry 4프레임, belpina-deliver 4프레임, player-sit 4프레임, player-seated 4프레임, player-stand 4프레임, player-eat 6프레임, player-drink 6프레임, player-read 4프레임, player-sleep 4프레임, player-wake 4프레임, player-carry 4프레임, player-deliver 4프레임, player-clean 4프레임, belpina-reception-01 4프레임, belpina-reception-02 4프레임, belpina-reception-03 4프레임, belpina-reception-04 4프레임, belpina-reception-05 4프레임, belpina-reception-06 4프레임, belpina-reception-07 4프레임, belpina-portrait-dissatisfied 1프레임, belpina-portrait-confident 1프레임, belpina-portrait-moved 1프레임, belpina-run-down 6프레임, belpina-run-left 6프레임, belpina-run-up 6프레임, belpina-run-right 6프레임, exp-livestock-shelter-wide-down 1프레임, exp-livestock-shelter-wide-left 1프레임, exp-livestock-shelter-wide-up 1프레임, exp-livestock-shelter-wide-right 1프레임, belpina-dialogue-background 1프레임. 교체 bram-sit 4프레임, bram-seated 4프레임, bram-stand 4프레임, bram-eat 6프레임, bram-drink 6프레임."
-      },
-      {
-        "at": "2026-12-01T02:26:52.800128+00:00",
-        "title": "주인공 생활 동작과 벨피나 대화 배경",
-        "detail": "이번 실행 신규 37개·136프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 5개·24프레임. 누적 711/2332개·1640/6423프레임. 주인공 착석 3개·수면/기상·독서·운반·전달을 확정된 얼굴 없는 후드와 같은 부츠·망토로 제작했습니다. 검수 증빙에서 눈 설명을 후드와 흉곽의 실제 움직임으로 고쳤습니다. 벨피나 배경은 지하 휴게실 시안으로, 검수한 표정 4개와 대화·비서 공용 레이어 순서를 확인했습니다. 주인공 식사·음주·청소를 이어서 제작합니다. 신규 belpina-sit 4프레임, belpina-seated 4프레임, belpina-stand 4프레임, belpina-eat 6프레임, belpina-drink 6프레임, belpina-read 4프레임, belpina-sleep 4프레임, belpina-wake 4프레임, belpina-carry 4프레임, belpina-deliver 4프레임, player-sit 4프레임, player-seated 4프레임, player-stand 4프레임, player-read 4프레임, player-sleep 4프레임, player-wake 4프레임, player-carry 4프레임, player-deliver 4프레임, belpina-reception-01 4프레임, belpina-reception-02 4프레임, belpina-reception-03 4프레임, belpina-reception-04 4프레임, belpina-reception-05 4프레임, belpina-reception-06 4프레임, belpina-reception-07 4프레임, belpina-portrait-dissatisfied 1프레임, belpina-portrait-confident 1프레임, belpina-portrait-moved 1프레임, belpina-run-down 6프레임, belpina-run-left 6프레임, belpina-run-up 6프레임, belpina-run-right 6프레임, exp-livestock-shelter-wide-down 1프레임, exp-livestock-shelter-wide-left 1프레임, exp-livestock-shelter-wide-up 1프레임, exp-livestock-shelter-wide-right 1프레임, belpina-dialogue-background 1프레임. 교체 bram-sit 4프레임, bram-seated 4프레임, bram-stand 4프레임, bram-eat 6프레임, bram-drink 6프레임."
-      },
-      {
-        "at": "2026-12-01T02:22:51.718599+00:00",
-        "title": "벨피나 접수·음주·표정과 넓은 축사 시안",
-        "detail": "이번 실행 신규 28개·103프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 5개·24프레임. 누적 702/2331개·1607/6422프레임. 벨피나 접수 7개를 순서·높이·손의 펼침으로 구분했습니다. 음주는 4번 몸을 뒤로 젖히는 포즈를 다시 그렸으며 손 그립을 중심으로 기울인 잔을 합성해 검수했습니다. 불만·자신감·감동을 기존 초상화 ID로 연결했습니다. 기존 축사는 보존하고 #5의 시각 문제에 대응하는 네 방향 확대 시안을 게시했습니다. 실제 가축의 진입·가림·수용량과 접수 소품은 게임에서 검증해야 합니다. 신규 belpina-sit 4프레임, belpina-seated 4프레임, belpina-stand 4프레임, belpina-eat 6프레임, belpina-drink 6프레임, belpina-read 4프레임, belpina-sleep 4프레임, belpina-wake 4프레임, belpina-carry 4프레임, belpina-deliver 4프레임, belpina-reception-01 4프레임, belpina-reception-02 4프레임, belpina-reception-03 4프레임, belpina-reception-04 4프레임, belpina-reception-05 4프레임, belpina-reception-06 4프레임, belpina-reception-07 4프레임, belpina-portrait-dissatisfied 1프레임, belpina-portrait-confident 1프레임, belpina-portrait-moved 1프레임, belpina-run-down 6프레임, belpina-run-left 6프레임, belpina-run-up 6프레임, belpina-run-right 6프레임, exp-livestock-shelter-wide-down 1프레임, exp-livestock-shelter-wide-left 1프레임, exp-livestock-shelter-wide-up 1프레임, exp-livestock-shelter-wide-right 1프레임. 교체 bram-sit 4프레임, bram-seated 4프레임, bram-stand 4프레임, bram-eat 6프레임, bram-drink 6프레임."
-      },
-      {
-        "at": "2026-12-01T02:15:02.424020+00:00",
-        "title": "브람 이슈 #2 수정과 벨피나 생활·달리기 검수",
-        "detail": "이번 실행 신규 13개·62프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 5개·24프레임. 누적 687/2327개·1566/6418프레임. 브람 착석·일어서기 경계뿐 아니라 착석 유지·식사·음주의 머리와 어깨·팔을 함께 재작화했습니다. 출발 시점과 비교해 기존 5개 교체분 24프레임을 신규에서 제외했습니다. 이슈 #2의 나머지 12개는 기존 원본·서명이 일치하는 것을 확인했습니다. 벨피나의 좌향 생활 행동 9개와 4방향 달리기를 검수했습니다. 벨피나 음주 4번의 고개·그립, 접수 업무와 축사 후보를 재검수합니다. 신규 belpina-sit 4프레임, belpina-seated 4프레임, belpina-stand 4프레임, belpina-eat 6프레임, belpina-read 4프레임, belpina-sleep 4프레임, belpina-wake 4프레임, belpina-carry 4프레임, belpina-deliver 4프레임, belpina-run-down 6프레임, belpina-run-left 6프레임, belpina-run-up 6프레임, belpina-run-right 6프레임. 교체 bram-sit 4프레임, bram-seated 4프레임, bram-stand 4프레임, bram-eat 6프레임, bram-drink 6프레임."
-      },
-      {
-        "at": "2026-12-01T01:36:29.205404+00:00",
-        "title": "브람 4방향 달리기와 예약 실행 완료 기록",
-        "detail": "이번 실행 신규 36개·164프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 674/2327개·1504/6418프레임. 브람의 정면 3~5장을 다시 그려 팔과 다리가 서로 반대편에서 하중을 받도록 수정했고, 네 방향에서 넓은 어깨와 두꺼운 팔·조끼·스카프를 실제 PNG와 두 주기 GIF로 확인했습니다. 카일 후향 2/5장과 우향 4~6장 초기 후보, 에단 식사 손 픽셀 초기 후보, 브람 정면 초기 후보는 최종 교체 후 통과했습니다. 신규 합계에는 게시한 최종 파일만 포함했습니다. 기존 완료 에셋 교체 없음, 최종 미게시 후보 0개. #4의 칸막이 좌·후·우와 #5의 지면 빗방울 튐을 해당 이슈 버전에 연결했습니다. 배치, 충돌, 소품 장착과 날씨 트리거는 실제 게임 검증이 남았습니다. 다음 묶음은 벨피나의 착석과 생활 동작입니다. 신규 bram-sit 4프레임, bram-seated 4프레임, bram-stand 4프레임, bram-eat 6프레임, bram-drink 6프레임, bram-sleep 4프레임, bram-wake 4프레임, bram-deliver 4프레임, kyle-sleep 4프레임, kyle-wake 4프레임, kyle-clean 4프레임, ethan-sit 4프레임, ethan-seated 4프레임, ethan-stand 4프레임, ethan-eat 6프레임, ethan-drink 6프레임, ethan-sleep 4프레임, ethan-wake 4프레임, bram-run-down 6프레임, bram-run-left 6프레임, bram-run-up 6프레임, bram-run-right 6프레임, kyle-run-down 6프레임, kyle-run-left 6프레임, kyle-run-up 6프레임, kyle-run-right 6프레임, ethan-run-down 6프레임, ethan-run-left 6프레임, ethan-run-up 6프레임, ethan-run-right 6프레임, exp-guild-partition-left 1프레임, exp-guild-partition-up 1프레임, exp-guild-partition-right 1프레임, exp-village-lantern-post 1프레임, exp-weather-rain-splash 4프레임, exp-ancient-knight-mana-wisp 4프레임."
-      },
-      {
-        "at": "2026-12-01T01:33:39.990962+00:00",
-        "title": "브람과 에단의 착석 유지·생활 동작",
-        "detail": "이번 실행 신규 32개·140프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 670/2327개·1480/6418프레임. 브람 기상·착석·전달·식사·음주와 에단 착석·식사·음주를 게시했습니다. 브람의 두꺼운 위팔과 어깨, 에단의 크림 소매과 녹색 앞치마를 원화와 매 프레임 대조했습니다. 착석 위치와 침대·빵·잔의 합성은 96px·18px 미리보기에서 확인했습니다. 후보 상태의 브람 달리기 중 정면 3~5번의 반대편 팔과 착지 신발, 다른 세 방향은 검수 중입니다. 신규 bram-sit 4프레임, bram-seated 4프레임, bram-stand 4프레임, bram-eat 6프레임, bram-drink 6프레임, bram-sleep 4프레임, bram-wake 4프레임, bram-deliver 4프레임, kyle-sleep 4프레임, kyle-wake 4프레임, kyle-clean 4프레임, ethan-sit 4프레임, ethan-seated 4프레임, ethan-stand 4프레임, ethan-eat 6프레임, ethan-drink 6프레임, ethan-sleep 4프레임, ethan-wake 4프레임, kyle-run-down 6프레임, kyle-run-left 6프레임, kyle-run-up 6프레임, kyle-run-right 6프레임, ethan-run-down 6프레임, ethan-run-left 6프레임, ethan-run-up 6프레임, ethan-run-right 6프레임, exp-guild-partition-left 1프레임, exp-guild-partition-up 1프레임, exp-guild-partition-right 1프레임, exp-village-lantern-post 1프레임, exp-weather-rain-splash 4프레임, exp-ancient-knight-mana-wisp 4프레임."
-      },
-      {
-        "at": "2026-12-01T01:28:45.977051+00:00",
-        "title": "카일·에단 4방향 달리기",
-        "detail": "이번 실행 신규 24개·100프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 662/2327개·1440/6418프레임. 카일 후향 팔 스윙 2/5번과 우향 반대 발 4~6번 수정본이 통과했습니다. 에단 4방향은 각 6프레임으로 접지·하중·비행과 어깨 망토 일관성을 독립 검수했습니다. 브람 기상·착석 유지·전달·식사·음주와 에단 착석 유지·식사·음주는 검수 중입니다. 신규 bram-sit 4프레임, bram-stand 4프레임, bram-sleep 4프레임, kyle-sleep 4프레임, kyle-wake 4프레임, kyle-clean 4프레임, ethan-sit 4프레임, ethan-stand 4프레임, ethan-sleep 4프레임, ethan-wake 4프레임, kyle-run-down 6프레임, kyle-run-left 6프레임, kyle-run-up 6프레임, kyle-run-right 6프레임, ethan-run-down 6프레임, ethan-run-left 6프레임, ethan-run-up 6프레임, ethan-run-right 6프레임, exp-guild-partition-left 1프레임, exp-guild-partition-up 1프레임, exp-guild-partition-right 1프레임, exp-village-lantern-post 1프레임, exp-weather-rain-splash 4프레임, exp-ancient-knight-mana-wisp 4프레임."
-      },
-      {
-        "at": "2026-12-01T01:20:49.205763+00:00",
-        "title": "카일·에단·브람 생활 동작, 정면·좌향 달리기와 확장 원화",
-        "detail": "이번 실행 신규 18개·64프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 656/2327개·1404/6418프레임. 카일 수면·기상·청소와 정면·좌향 달리기, 에단 수면·기상과 착석/일어서기, 브람 수면과 착석/일어서기를 자동·독립 시각 검수했습니다. #4의 칸막이 좌·후·우 원화를 기존 정면과 비교했고 #5 빗방울 튐과 등불 기둥·고대기사 마력체도 게시합니다. 카일 우향 달리기 1–3번은 확인했으며 반대 발 하중과 상체 교차가 약한 4–6번을 재작업하고 있습니다. 카일 후향 2/5의 팔 스윙을 재작업하고 있습니다. 가구 및 날씨 실제 연동은 미검증입니다. 신규 bram-sit 4프레임, bram-stand 4프레임, bram-sleep 4프레임, kyle-sleep 4프레임, kyle-wake 4프레임, kyle-clean 4프레임, ethan-sit 4프레임, ethan-stand 4프레임, ethan-sleep 4프레임, ethan-wake 4프레임, kyle-run-down 6프레임, kyle-run-left 6프레임, exp-guild-partition-left 1프레임, exp-guild-partition-up 1프레임, exp-guild-partition-right 1프레임, exp-village-lantern-post 1프레임, exp-weather-rain-splash 4프레임, exp-ancient-knight-mana-wisp 4프레임."
-      },
-      {
-        "at": "2026-12-01T00:33:57.907178+00:00",
-        "title": "리리스 좌향 착석·일어서기 이슈 #13 재검수",
-        "detail": "이번 실행 신규 31개·136프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 2개·2프레임. 누적 638/2321개·1340/6406프레임. 리리스 착석 1번과 일어서기 4번을 다시 그렸습니다. 좌향 정지, 착석 유지와 대기 연결을 96px와 18px에서 보고 실제 저장 GIF 두 주기를 확인했습니다. 새 프레임도 날개 없는 은발 악마 외형을 유지해 이슈 #8의 기존 디자인 검수에 연결했습니다. 이슈 #13의 다른 승인 에셋 10개는 기존 파일과 검수 서명이 일치해 최신 이슈 버전에 연결했습니다. 미게시 후보 0개. 접수 소품·가구 결합은 미리보기에서 확인했으며 실제 게임 연동은 미검증입니다. 신규 sophia-sleep 4프레임, sophia-wake 4프레임, kyle-sit 4프레임, kyle-seated 4프레임, kyle-stand 4프레임, kyle-eat 6프레임, kyle-drink 6프레임, sophia-reception-02 4프레임, sophia-reception-04 4프레임, sophia-reception-05 4프레임, sophia-reception-06 4프레임, sophia-reception-07 4프레임, marta-portrait-tired 1프레임, marta-portrait-bewildered 1프레임, marta-sit 4프레임, marta-seated 4프레임, marta-stand 4프레임, marta-eat 6프레임, marta-drink 6프레임, marta-sleep 4프레임, marta-wake 4프레임, sophia-run-down 6프레임, sophia-run-left 6프레임, sophia-run-up 6프레임, sophia-run-right 6프레임, marta-run-down 6프레임, marta-run-left 6프레임, marta-run-up 6프레임, marta-run-right 6프레임, exp-guild-chair-down 1프레임, marta-dialogue-background 1프레임. 교체 lilith-sit 1프레임, lilith-stand 1프레임."
-      },
-      {
-        "at": "2026-12-01T00:24:19.405224+00:00",
-        "title": "카일 착석 전환과 식사·음주",
-        "detail": "이번 실행 신규 31개·136프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 628/2321개·1330/6406프레임. 앉기→착석 유지→일어서기 순서와 앞·뒤로 달라지는 식사·음주 목 움직임을 18px에서도 검수했습니다. 좌향 의자와 빵·잔을 별도 합성에서 확인했습니다. 다음은 카일 수면·기상·청소 및 달리기입니다. 신규 sophia-sleep 4프레임, sophia-wake 4프레임, kyle-sit 4프레임, kyle-seated 4프레임, kyle-stand 4프레임, kyle-eat 6프레임, kyle-drink 6프레임, sophia-reception-02 4프레임, sophia-reception-04 4프레임, sophia-reception-05 4프레임, sophia-reception-06 4프레임, sophia-reception-07 4프레임, marta-portrait-tired 1프레임, marta-portrait-bewildered 1프레임, marta-sit 4프레임, marta-seated 4프레임, marta-stand 4프레임, marta-eat 6프레임, marta-drink 6프레임, marta-sleep 4프레임, marta-wake 4프레임, sophia-run-down 6프레임, sophia-run-left 6프레임, sophia-run-up 6프레임, sophia-run-right 6프레임, marta-run-down 6프레임, marta-run-left 6프레임, marta-run-up 6프레임, marta-run-right 6프레임, exp-guild-chair-down 1프레임, marta-dialogue-background 1프레임."
-      },
-      {
-        "at": "2026-12-01T00:21:38.937188+00:00",
-        "title": "마르타 양쪽 달리기 재작화",
-        "detail": "이번 실행 신규 26개·112프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 623/2321개·1306/6406프레임. 가까운 다리와 먼 다리의 명암 및 반대쪽 팔 겹침을 새로 그렸습니다. 18px에서 접지의 양쪽 교대와 3·6번 양발 비행을 두 반복 확인했습니다. 다음은 카일의 좌향 착석과 식사·음주입니다. 신규 sophia-sleep 4프레임, sophia-wake 4프레임, sophia-reception-02 4프레임, sophia-reception-04 4프레임, sophia-reception-05 4프레임, sophia-reception-06 4프레임, sophia-reception-07 4프레임, marta-portrait-tired 1프레임, marta-portrait-bewildered 1프레임, marta-sit 4프레임, marta-seated 4프레임, marta-stand 4프레임, marta-eat 6프레임, marta-drink 6프레임, marta-sleep 4프레임, marta-wake 4프레임, sophia-run-down 6프레임, sophia-run-left 6프레임, sophia-run-up 6프레임, sophia-run-right 6프레임, marta-run-down 6프레임, marta-run-left 6프레임, marta-run-up 6프레임, marta-run-right 6프레임, exp-guild-chair-down 1프레임, marta-dialogue-background 1프레임."
-      },
-      {
-        "at": "2026-12-01T00:19:25.867413+00:00",
-        "title": "소피아 4방향 달리기와 마르타 정·후면 달리기",
-        "detail": "이번 실행 신규 24개·100프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 621/2321개·1294/6406프레임. 소피아의 옆면·후면과 마르타 정·후면에서 처음과 네 번째 접지의 지지발을 다시 그렸습니다. 마르타의 두 옆면에서 가까운 다리와 먼 다리의 명암을 구분하는 수정본을 검수합니다. 신규 sophia-sleep 4프레임, sophia-wake 4프레임, sophia-reception-02 4프레임, sophia-reception-04 4프레임, sophia-reception-05 4프레임, sophia-reception-06 4프레임, sophia-reception-07 4프레임, marta-portrait-tired 1프레임, marta-portrait-bewildered 1프레임, marta-sit 4프레임, marta-seated 4프레임, marta-stand 4프레임, marta-eat 6프레임, marta-drink 6프레임, marta-sleep 4프레임, marta-wake 4프레임, sophia-run-down 6프레임, sophia-run-left 6프레임, sophia-run-up 6프레임, sophia-run-right 6프레임, marta-run-down 6프레임, marta-run-up 6프레임, exp-guild-chair-down 1프레임, marta-dialogue-background 1프레임."
-      },
-      {
-        "at": "2026-12-01T00:17:56.399330+00:00",
-        "title": "마르타 착석·식사·음주·수면·기상 7종",
-        "detail": "이번 실행 신규 19개·70프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 616/2321개·1264/6406프레임. 앉기부터 기립까지 좌면과 발의 정렬을 검수했고, 식사와 음주는 손과 목 자세를 구분했습니다. 수면·기상은 매트리스에서 바닥으로 체중을 옮깁니다. 좌향 의자와 침대, 빵과 잔을 넣은 확대·18px 합성을 확인했습니다. 신규 sophia-sleep 4프레임, sophia-wake 4프레임, sophia-reception-02 4프레임, sophia-reception-04 4프레임, sophia-reception-05 4프레임, sophia-reception-06 4프레임, sophia-reception-07 4프레임, marta-portrait-tired 1프레임, marta-portrait-bewildered 1프레임, marta-sit 4프레임, marta-seated 4프레임, marta-stand 4프레임, marta-eat 6프레임, marta-drink 6프레임, marta-sleep 4프레임, marta-wake 4프레임, sophia-run-down 6프레임, exp-guild-chair-down 1프레임, marta-dialogue-background 1프레임."
-      },
-      {
-        "at": "2026-12-01T00:16:09.916152+00:00",
-        "title": "소피아 접수·수면·기상과 정면 달리기, 정면 의자, 마르타 대화 카드",
-        "detail": "이번 실행 신규 12개·38프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 609/2321개·1232/6406프레임. 소피아 기상 마지막 발 위치와 보상 전달의 발 기준을 수정하고 재검수했습니다. 정면 목재 의자를 이슈 #4에 연결했고 마르타 표정 두 종과 숲길 창가 배경을 검수했습니다. 마르타 생활 동작과 남은 달리기 방향을 검수 중입니다. 신규 sophia-sleep 4프레임, sophia-wake 4프레임, sophia-reception-02 4프레임, sophia-reception-04 4프레임, sophia-reception-05 4프레임, sophia-reception-06 4프레임, sophia-reception-07 4프레임, marta-portrait-tired 1프레임, marta-portrait-bewildered 1프레임, sophia-run-down 6프레임, exp-guild-chair-down 1프레임, marta-dialogue-background 1프레임."
-      },
-      {
-        "at": "2026-11-30T23:45:18.831138+00:00",
-        "title": "소피아 착석·독서·식사·음주 묶음",
-        "detail": "이번 실행 신규 28개·95프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 607/2319개·1204/6404프레임. 앉기 마지막의 좌면 접촉, 착석 호흡, 기립 전 체중 이동을 이어 검수했습니다. 리리스와 소피아 양쪽 모두 개별 동작의 18px·확대·GIF를 확인했고 소품·가구 위치는 합성에서 검수했습니다. 이어서 소피아 수면·기상과 접수 동작을 진행할 수 있게 남겼습니다. 실제 엔진의 가림·조작·가구 연결은 미검증입니다. 신규 sophia-portrait-09 1프레임, sophia-sit 4프레임, sophia-seated 4프레임, sophia-stand 4프레임, sophia-eat 6프레임, sophia-drink 6프레임, sophia-read 4프레임, sophia-carry 4프레임, sophia-deliver 4프레임, sophia-portrait-dissatisfied 1프레임, sophia-portrait-shy 1프레임, sophia-portrait-serious 1프레임, sophia-portrait-tired 1프레임, sophia-portrait-bewildered 1프레임, sophia-portrait-confident 1프레임, sophia-portrait-moved 1프레임, lilith-eat 6프레임, lilith-drink 6프레임, lilith-read 4프레임, lilith-sleep 4프레임, lilith-wake 4프레임, lilith-run-down 6프레임, lilith-run-left 6프레임, lilith-run-up 6프레임, lilith-run-right 6프레임, exp-open-ledger 1프레임, exp-guild-bed-left 1프레임, sophia-dialogue-background 1프레임."
-      },
-      {
-        "at": "2026-11-30T23:43:45.539659+00:00",
-        "title": "소피아 들기와 건네기",
-        "detail": "이번 실행 신규 22개·67프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 601/2319개·1176/6404프레임. 소피아가 무게를 받으며 들어 올리는 포즈와 두 손을 내밀어 건네는 포즈를 독립 검수했습니다. 소품이 없는 확대·18px와 두 반복 GIF를 확인했습니다. 신규 sophia-portrait-09 1프레임, sophia-carry 4프레임, sophia-deliver 4프레임, sophia-portrait-dissatisfied 1프레임, sophia-portrait-shy 1프레임, sophia-portrait-serious 1프레임, sophia-portrait-tired 1프레임, sophia-portrait-bewildered 1프레임, sophia-portrait-confident 1프레임, sophia-portrait-moved 1프레임, lilith-eat 6프레임, lilith-drink 6프레임, lilith-read 4프레임, lilith-sleep 4프레임, lilith-wake 4프레임, lilith-run-down 6프레임, lilith-run-left 6프레임, lilith-run-up 6프레임, lilith-run-right 6프레임, exp-open-ledger 1프레임, exp-guild-bed-left 1프레임, sophia-dialogue-background 1프레임."
-      },
-      {
-        "at": "2026-11-30T23:40:09.800285+00:00",
-        "title": "리리스 달리기 4방향과 소피아 표정 전체",
-        "detail": "이번 실행 신규 20개·59프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 599/2319개·1168/6404프레임. 리리스의 정면·좌향 달리기에서 양쪽 지지발 교대를 다시 그렸습니다. 소피아 자신감과 512px 배경을 추가해 공통 15종과 윙크를 대화 카드에서 모두 확인했습니다. 신규 sophia-portrait-09 1프레임, sophia-portrait-dissatisfied 1프레임, sophia-portrait-shy 1프레임, sophia-portrait-serious 1프레임, sophia-portrait-tired 1프레임, sophia-portrait-bewildered 1프레임, sophia-portrait-confident 1프레임, sophia-portrait-moved 1프레임, lilith-eat 6프레임, lilith-drink 6프레임, lilith-read 4프레임, lilith-sleep 4프레임, lilith-wake 4프레임, lilith-run-down 6프레임, lilith-run-left 6프레임, lilith-run-up 6프레임, lilith-run-right 6프레임, exp-open-ledger 1프레임, exp-guild-bed-left 1프레임, sophia-dialogue-background 1프레임."
-      },
-      {
-        "at": "2026-11-30T23:37:55.698591+00:00",
-        "title": "소피아 표정 7종과 리리스 달리기 두 방향",
-        "detail": "이번 실행 신규 16개·45프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 595/2319개·1154/6404프레임. 소피아 윙크·불만·부끄러움·진지함·피곤함·어이없음·감동을 검수했습니다. 리리스 후면·오른쪽 달리기는 지지발과 두 비행 단계가 구분됩니다. 신규 sophia-portrait-09 1프레임, sophia-portrait-dissatisfied 1프레임, sophia-portrait-shy 1프레임, sophia-portrait-serious 1프레임, sophia-portrait-tired 1프레임, sophia-portrait-bewildered 1프레임, sophia-portrait-moved 1프레임, lilith-eat 6프레임, lilith-drink 6프레임, lilith-read 4프레임, lilith-sleep 4프레임, lilith-wake 4프레임, lilith-run-up 6프레임, lilith-run-right 6프레임, exp-open-ledger 1프레임, exp-guild-bed-left 1프레임."
-      },
-      {
-        "at": "2026-11-30T23:35:13.159251+00:00",
-        "title": "리리스 일상 동작 다섯 가지와 합성 소품",
-        "detail": "이번 실행 신규 7개·26프레임, 수정 필요에서 복구 0개·0프레임, 기존 완료 교체 0개·0프레임. 누적 586/2319개·1135/6404프레임. 독서·식사·음주·수면·기상 24프레임과 펼친 장부·좌향 침대를 검수했습니다. 식사·음주는 착석 높이에 맞추고 수면과 기상의 매트리스 지지점 및 바닥 접지를 맞췄습니다. 다음은 소피아 감정 카드와 리리스 달리기입니다. 신규 lilith-eat 6프레임, lilith-drink 6프레임, lilith-read 4프레임, lilith-sleep 4프레임, lilith-wake 4프레임, exp-open-ledger 1프레임, exp-guild-bed-left 1프레임."
-      },
-      {
-        "at": "2026-11-30T23:23:08.096310+00:00",
-        "title": "리리스 착석 3단계와 운반·건네기 마무리",
-        "detail": "이번 실행 신규 13개·39프레임, 수정 필요에서 복구 13개·39프레임, 기존 완료 교체 0개·0프레임. 누적 579/2316개·1109/6401프레임. 앉기 마지막, 착석 유지, 일어서기 첫 자세의 좌면 접촉점 (66,74)과 y92 부츠 위치를 한 좌표계에서 확인했습니다. 독서·식사·음주와 수면·기상은 다음 작업입니다. 실제 의자 충돌·가림과 구조 이벤트 연동은 미검증입니다. 신규 lilith-portrait-flustered 1프레임, lilith-portrait-sad 1프레임, lilith-portrait-shy 1프레임, lilith-portrait-serious 1프레임, lilith-portrait-bewildered 1프레임, lilith-sit 4프레임, lilith-seated 4프레임, lilith-stand 4프레임, lilith-carry 4프레임, lilith-deliver 4프레임, lilith-clean 4프레임, exp-lilith-rescue-ward 6프레임, exp-lilith-rescue-hover 4프레임. 재검수 복구 lilith-portrait-surprise 1프레임, lilith-portrait-dissatisfied 1프레임, lilith-portrait-tired 1프레임, lilith-portrait-confident 1프레임, lilith-portrait-moved 1프레임, lilith-portrait-mischievous 1프레임, lilith-portrait-demon-poise 1프레임, lilith-walk-down 6프레임, lilith-walk-left 6프레임, lilith-walk-up 6프레임, lilith-walk-right 6프레임, lilith-talk 4프레임, exp-lilith-idle-chin-rest 4프레임."
-      },
-      {
-        "at": "2026-11-30T23:19:10.865473+00:00",
-        "title": "리리스 구조 부유와 저자세 청소",
-        "detail": "이번 실행 신규 8개·19프레임, 수정 필요에서 복구 13개·39프레임, 기존 완료 교체 0개·0프레임. 누적 574/2316개·1089/6401프레임. 구조 부유는 한 번 재생하며 마지막 발끝은 바닥 접근 단계입니다. 저자세 청소는 소품 없이 무릎과 팔로 쓸어내는 자세가 읽힙니다. 다음 묶음은 착석 자세 및 건네기·들기입니다. 신규 lilith-portrait-flustered 1프레임, lilith-portrait-sad 1프레임, lilith-portrait-shy 1프레임, lilith-portrait-serious 1프레임, lilith-portrait-bewildered 1프레임, lilith-clean 4프레임, exp-lilith-rescue-ward 6프레임, exp-lilith-rescue-hover 4프레임. 재검수 복구 lilith-portrait-surprise 1프레임, lilith-portrait-dissatisfied 1프레임, lilith-portrait-tired 1프레임, lilith-portrait-confident 1프레임, lilith-portrait-moved 1프레임, lilith-portrait-mischievous 1프레임, lilith-portrait-demon-poise 1프레임, lilith-walk-down 6프레임, lilith-walk-left 6프레임, lilith-walk-up 6프레임, lilith-walk-right 6프레임, lilith-talk 4프레임, exp-lilith-idle-chin-rest 4프레임."
-      },
-      {
-        "at": "2026-11-30T23:17:34.013228+00:00",
-        "title": "리리스 걷기 4방향·초상화 17종·보호 결계",
-        "detail": "이번 실행 신규 6개·11프레임, 수정 필요에서 복구 13개·39프레임, 기존 완료 교체 0개·0프레임. 누적 572/2316개·1081/6401프레임. 후면 꼬리의 불연속과 우향 이중 밴드를 수정했습니다. 네 걷기의 18px와 반복 GIF를 확인했습니다. 리리스 공통 15종과 특수 2종의 카드 PNG를 모두 준비했고, 보호막은 캐릭터 뒤에 놓이는 효과입니다. 부유와 청소는 이어서 검수 중입니다. 신규 lilith-portrait-flustered 1프레임, lilith-portrait-sad 1프레임, lilith-portrait-shy 1프레임, lilith-portrait-serious 1프레임, lilith-portrait-bewildered 1프레임, exp-lilith-rescue-ward 6프레임. 재검수 복구 lilith-portrait-surprise 1프레임, lilith-portrait-dissatisfied 1프레임, lilith-portrait-tired 1프레임, lilith-portrait-confident 1프레임, lilith-portrait-moved 1프레임, lilith-portrait-mischievous 1프레임, lilith-portrait-demon-poise 1프레임, lilith-walk-down 6프레임, lilith-walk-left 6프레임, lilith-walk-up 6프레임, lilith-walk-right 6프레임, lilith-talk 4프레임, exp-lilith-idle-chin-rest 4프레임."
-      },
-      {
-        "at": "2026-11-30T23:11:57.732173+00:00",
-        "title": "리리스 정면 걷기와 감정 초상화 일곱 점",
-        "detail": "이번 실행 신규 5개·5프레임, 수정 필요에서 복구 7개·18프레임, 기존 완료 교체 0개·0프레임. 누적 565/2314개·1054/6391프레임. 정면 보행의 두 발 교대를 18px와 반복 GIF에서 확인했습니다. 놀람에서 책과 광원을 빼고 공용 대화 카드로 사용하게 했습니다. 감정 카드의 자세, 시선과 허리 위치를 비교했습니다. 신규 lilith-portrait-flustered 1프레임, lilith-portrait-sad 1프레임, lilith-portrait-shy 1프레임, lilith-portrait-serious 1프레임, lilith-portrait-bewildered 1프레임. 재검수 복구 lilith-portrait-surprise 1프레임, lilith-portrait-dissatisfied 1프레임, lilith-portrait-tired 1프레임, lilith-portrait-moved 1프레임, lilith-walk-down 6프레임, lilith-talk 4프레임, exp-lilith-idle-chin-rest 4프레임."
-      },
-      {
-        "at": "2026-11-30T23:09:23.192463+00:00",
-        "title": "리리스 대화 손짓과 턱 괴기 복구 및 표정 추가",
-        "detail": "이번 실행 신규 2개·2프레임, 수정 필요에서 복구 2개·8프레임, 기존 완료 교체 0개·0프레임. 누적 557/2314개·1041/6391프레임. 대화 손짓과 턱 괴기 기존 날개형을 확정 외형으로 교체했습니다. 당황과 슬픔은 새로 제작했습니다. 다음 작업은 리리스 걷기 발의 교대와 표정 카드 검수입니다. 신규 lilith-portrait-flustered 1프레임, lilith-portrait-sad 1프레임. 재검수 복구 lilith-talk 4프레임, exp-lilith-idle-chin-rest 4프레임."
-      },
-      {
-        "at": "2026-11-30T23:00:35.859459+00:00",
-        "title": "리리스 허벅지 밴드·표정 적용 및 대화 카드 검수",
-        "detail": "수동 실행 신규 6개·12프레임(애니메이션 8, 정지 4). 누적 553/2314개·1031/6391프레임. 기존 검수 완료 교체 18개·30프레임. 리리스의 정지 4방향과 기본 대기 4방향, 손짓 대기를 점검했습니다. 밴드가 가려지는 좌측은 원본을 유지했고 나머지는 PNG와 GIF를 재검수했습니다. 표정 4종을 새 의상과 동일한 외형으로 맞췄습니다. 걷기 초안은 양발 교대가 자연스럽게 이어지는지 정면 4~6번과 후면 1~2·6번부터 확인이 필요합니다. 교체 ID elena-static-down, elena-static-left, elena-static-up, elena-static-right, elena-portrait-01, lilith-portrait-neutral, lilith-portrait-gentle-smile, lilith-portrait-broad-laugh, lilith-portrait-angry, lilith-portrait-thoughtful, lilith-static-down, lilith-idle-down, lilith-static-left, lilith-idle-left, lilith-static-up, lilith-idle-up, lilith-static-right, lilith-idle-right. 신규 ID 및 검수 프레임 animation exp-lilith-idle-beckon 4, exp-lilith-rescue-smoke 4 / sprite exp-lilith-feather-duster 1, exp-guild-dust-overlay 1 / portrait-background elena-dialogue-background 1, lilith-dialogue-background 1."
-      },
-      {
-        "at": "2026-11-30T22:57:29.280428+00:00",
-        "title": "엘레나 머리 대조와 대화 카드 배경 2종",
-        "detail": "수동 실행 신규 6개·12프레임(애니메이션 8, 정지 4). 누적 550/2314개·1028/6391프레임. 기존 검수 완료 교체 15개·27프레임. 엘레나의 기본 및 기존 15점에서 둥근 올림머리, 긴 웨이브 및 주황 리본 실루엣을 확인했습니다. 대화 카드에서 엘레나·리리스의 표정 2종씩 실제 합성을 검사했습니다. 다음은 리리스 오른쪽 허벅지 밴드와 대기 프레임에 같은 위치 적용입니다. 교체 ID elena-static-down, elena-static-left, elena-static-up, elena-static-right, elena-portrait-01, lilith-portrait-neutral, lilith-portrait-broad-laugh, lilith-static-down, lilith-idle-down, lilith-static-left, lilith-idle-left, lilith-static-up, lilith-idle-up, lilith-static-right, lilith-idle-right. 신규 ID 및 검수 프레임 animation exp-lilith-idle-beckon 4, exp-lilith-rescue-smoke 4 / sprite exp-lilith-feather-duster 1, exp-guild-dust-overlay 1 / portrait-background elena-dialogue-background 1, lilith-dialogue-background 1."
-      },
-      {
-        "at": "2026-11-30T22:50:16.424419+00:00",
-        "title": "엘레나·리리스 기본 초상화 검수 게시",
-        "detail": "수동 실행 신규 4개·10프레임(애니메이션 8, 정지 2). 누적 547/2312개·1025/6389프레임. 기존 검수 완료 교체 14개·26프레임. 이슈 #13의 기본 초상화를 기존 캐릭터와 같은 512px 원본과 표시 크기에서 대조했다. 엘레나의 둥근 꿀빛 올림머리, 양옆 웨이브와 주황 리본 위치를 유지했으며 새 표정 제작에 쓸 기준으로 저장했다. 리리스 기본 초상화도 기존 ID와 경로에 교체했다. 교체 ID elena-static-down, elena-static-left, elena-static-up, elena-static-right, elena-portrait-01, lilith-portrait-neutral, lilith-static-down, lilith-idle-down, lilith-static-left, lilith-idle-left, lilith-static-up, lilith-idle-up, lilith-static-right, lilith-idle-right. 신규 ID 및 검수 프레임 animation exp-lilith-idle-beckon 4, exp-lilith-rescue-smoke 4 / sprite exp-lilith-feather-duster 1, exp-guild-dust-overlay 1."
-      },
-      {
-        "at": "2026-11-30T22:47:35.730080+00:00",
-        "title": "리리스 기본 4방향 대기와 구조 연기 게시",
-        "detail": "수동 실행 신규 4개·10프레임(애니메이션 8, 정지 2). 누적 545/2312개·1023/6389프레임. 기존 검수 완료 교체 12개·24프레임. 정면·후면·우향 대기를 교체해 기존 좌향과 함께 기본 4방향 대기를 갖췄다. 이슈 #9의 구조 등장 보라 연기는 4개 고유 프레임을 검수했다. 실제 구조 발동과 시점은 연동 미검증이다. 교체 ID elena-static-down, elena-static-left, elena-static-up, elena-static-right, lilith-static-down, lilith-idle-down, lilith-static-left, lilith-idle-left, lilith-static-up, lilith-idle-up, lilith-static-right, lilith-idle-right. 신규 ID 및 검수 프레임 animation exp-lilith-idle-beckon 4, exp-lilith-rescue-smoke 4 / sprite exp-lilith-feather-duster 1, exp-guild-dust-overlay 1."
-      },
-      {
-        "at": "2026-11-30T22:45:02.234619+00:00",
-        "title": "리리스 고유 대기 손짓과 좌향 대기 게시",
-        "detail": "수동 실행 신규 3개·6프레임(애니메이션 4, 정지 2). 누적 541/2311개·1007/6385프레임. 기존 검수 완료 교체 9개·12프레임. 신규 손짓 4프레임은 고개와 손을 올리고 내리는 동작 및 양발이 같은 위치에 놓이는지 확대·18px·GIF 반복에서 확인했다. 리리스의 좌향 호흡 대기와 길드의 어두운 바닥에 쓰는 먼지 오버레이도 게시했다. 교체 ID elena-static-down, elena-static-left, elena-static-up, elena-static-right, lilith-static-down, lilith-static-left, lilith-idle-left, lilith-static-up, lilith-static-right. 신규 ID 및 검수 프레임 animation exp-lilith-idle-beckon 4 / sprite exp-lilith-feather-duster 1, exp-guild-dust-overlay 1."
-      },
-      {
-        "at": "2026-11-30T22:43:02.868333+00:00",
-        "title": "엘레나·리리스 4방향 SD와 먼지털이 게시",
-        "detail": "수동 실행 신규 1개·1프레임(애니메이션 0, 정지 1). 누적 538/2311개·998/6385프레임. 기존 검수 완료 교체 8개·8프레임. 이슈 #13에 따라 소피아·마르타·에단의 승인 PNG와 두 캐릭터의 변경 전후 모습을 같은 96px·18px 표시에서 비교했다. 정지 8점을 교체하고 이슈 #12 먼지털이를 게시했다. 리리스의 예전 날개 디자인과 두 캐릭터의 기본 초상화는 원본을 보존하고 수정 필요로 표시했다. 교체 ID elena-static-down, elena-static-left, elena-static-up, elena-static-right, lilith-static-down, lilith-static-left, lilith-static-up, lilith-static-right. 신규 ID 및 검수 프레임 sprite exp-lilith-feather-duster 1."
-      },
-      {
-        "at": "2026-11-30T19:52:08.498394+00:00",
-        "title": "수동 재개 작업 검수와 게시 마감",
-        "detail": "수동 실행 신규 33개·102프레임(애니메이션 90, 정지 12). 누적 560/2308개·1058/6379프레임. 기존 검수 완료 교체 0개·0프레임. 후드 관리자 걷기 4방향을 모두 완료했고 벨피나 정리와 마르타 전달 동작을 게시했다. 실제 게임의 동작 트리거와 대화 UI는 미검증이다. 에단 정리 3번은 같은 팔을 가로로 쓰도록 다시 그려 검수를 통과했다. 신규 ID 및 검수 프레임 portrait sophia-portrait-04 1, sophia-portrait-05 1, sophia-portrait-06 1, sophia-portrait-07 1, sophia-portrait-08 1, kyle-portrait-moved 1, marta-portrait-sad 1, marta-portrait-shy 1, lilith-portrait-tired 1, lilith-portrait-moved 1, ethan-portrait-thoughtful 1, ethan-portrait-confident 1 / animation sophia-clean 4, bram-read 4, bram-carry 4, bram-clean 4, belpina-clean 4, kyle-read 4, kyle-carry 4, kyle-deliver 4, player-walk-left 6, player-walk-up 6, player-walk-right 6, sophia-reception-01 4, sophia-reception-03 4, marta-read 4, marta-carry 4, marta-deliver 4, marta-clean 4, ethan-read 4, ethan-carry 4, ethan-deliver 4, ethan-clean 4."
-      },
-      {
-        "at": "2026-11-30T19:48:52.101848+00:00",
-        "title": "후드 관리자 4방향 걷기 검수 마감",
-        "detail": "수동 실행 신규 30개·90프레임(애니메이션 78, 정지 12). 누적 557/2308개·1046/6379프레임. 기존 검수 완료 교체 0개·0프레임. 후면 걷기의 발 교대·망토 움직임과 두 프레임의 후드 색을 바로잡아 4방향 걷기를 갖췄다. 카일 운반의 하중과 한발 단계도 확인했다. 신규 ID 및 검수 프레임 portrait sophia-portrait-04 1, sophia-portrait-05 1, sophia-portrait-06 1, sophia-portrait-07 1, sophia-portrait-08 1, kyle-portrait-moved 1, marta-portrait-sad 1, marta-portrait-shy 1, lilith-portrait-tired 1, lilith-portrait-moved 1, ethan-portrait-thoughtful 1, ethan-portrait-confident 1 / animation sophia-clean 4, bram-read 4, bram-carry 4, bram-clean 4, kyle-read 4, kyle-carry 4, kyle-deliver 4, player-walk-left 6, player-walk-up 6, player-walk-right 6, sophia-reception-01 4, sophia-reception-03 4, marta-read 4, marta-carry 4, marta-clean 4, ethan-read 4, ethan-carry 4, ethan-deliver 4."
-      },
-      {
-        "at": "2026-11-30T19:46:49.412642+00:00",
-        "title": "후드 관리자 좌우 걷기와 접수·정리 추가",
-        "detail": "수동 실행 신규 28개·80프레임(애니메이션 68, 정지 12). 누적 555/2308개·1036/6379프레임. 기존 검수 완료 교체 0개·0프레임. 후드 관리자 좌우 걷기의 양발 하중, 팔 교대와 색을 확인했다. 에단 전달, 브람·소피아 정리, 소피아 의뢰서 전달과 초상화 두 점을 함께 게시했다. 후면 걷기는 발 교대와 후드 윤곽을 수정했고, 고개 부분의 프레임별 색 변화를 마지막으로 재검수 중이다. 신규 ID 및 검수 프레임 portrait sophia-portrait-04 1, sophia-portrait-05 1, sophia-portrait-06 1, sophia-portrait-07 1, sophia-portrait-08 1, kyle-portrait-moved 1, marta-portrait-sad 1, marta-portrait-shy 1, lilith-portrait-tired 1, lilith-portrait-moved 1, ethan-portrait-thoughtful 1, ethan-portrait-confident 1 / animation sophia-clean 4, bram-read 4, bram-carry 4, bram-clean 4, kyle-read 4, kyle-deliver 4, player-walk-left 6, player-walk-right 6, sophia-reception-01 4, sophia-reception-03 4, marta-read 4, marta-carry 4, marta-clean 4, ethan-read 4, ethan-carry 4, ethan-deliver 4."
-      },
-      {
-        "at": "2026-11-30T19:43:40.557788+00:00",
-        "title": "운반·전달·정리와 초상화 묶음 게시",
-        "detail": "수동 실행 신규 20개·50프레임(애니메이션 40, 정지 10). 누적 547/2308개·1006/6379프레임. 기존 검수 완료 교체 0개·0프레임. 마르타 운반 3·4번의 한발 지지와 정지를 다시 그렸다. 에단 운반, 카일 전달, 마르타 정리와 리리스·소피아의 신규 감정 초상화를 게시했다. 신규 ID 및 검수 프레임 portrait sophia-portrait-04 1, sophia-portrait-05 1, sophia-portrait-06 1, sophia-portrait-07 1, sophia-portrait-08 1, kyle-portrait-moved 1, marta-portrait-sad 1, lilith-portrait-tired 1, ethan-portrait-thoughtful 1, ethan-portrait-confident 1 / animation bram-read 4, bram-carry 4, kyle-read 4, kyle-deliver 4, sophia-reception-01 4, marta-read 4, marta-carry 4, marta-clean 4, ethan-read 4, ethan-carry 4."
-      },
-      {
-        "at": "2026-11-30T19:42:17.898532+00:00",
-        "title": "카일·브람 독서와 대화 초상화 추가",
-        "detail": "수동 실행 신규 12개·30프레임(애니메이션 24, 정지 6). 누적 539/2308개·986/6379프레임. 기존 검수 완료 교체 0개·0프레임. 카일·브람이 시선을 낮추고 한 손으로 장을 넘기는 독서 포즈와 에단·카일의 신규 초상화 3점을 확인했다. 후드 관리자 걷기의 수정 프레임과 마르타 두 번째 운반 후보를 재검수한다. 신규 ID 및 검수 프레임 portrait sophia-portrait-04 1, sophia-portrait-07 1, kyle-portrait-moved 1, marta-portrait-sad 1, ethan-portrait-thoughtful 1, ethan-portrait-confident 1 / animation bram-read 4, bram-carry 4, kyle-read 4, sophia-reception-01 4, marta-read 4, ethan-read 4."
-      },
-      {
-        "at": "2026-11-30T19:40:00.559207+00:00",
-        "title": "장부·독서·감정 초상화 검수 게시",
-        "detail": "수동 실행 신규 7개·19프레임(애니메이션 16, 정지 3). 누적 534/2308개·975/6379프레임. 기존 검수 완료 교체 0개·0프레임. 소피아 장부 작성에서 받침 팔과 손목 획이 보이도록 다시 그렸다. 에단·마르타 독서와 소피아 당황·웃음, 마르타 슬픔을 게시했다. 신규 ID 및 검수 프레임 portrait sophia-portrait-04 1, sophia-portrait-07 1, marta-portrait-sad 1 / animation bram-carry 4, sophia-reception-01 4, marta-read 4, ethan-read 4."
-      },
-      {
-        "at": "2026-11-30T19:38:08.522623+00:00",
-        "title": "브람 운반 동작 검수 및 게시",
-        "detail": "수동 실행 신규 1개·4프레임(애니메이션 4, 정지 0). 누적 528/2308개·960/6379프레임. 기존 검수 완료 교체 0개·0프레임. 브람의 4프레임에서 무릎 굽힘과 발 지지 교대를 확인했다. 후드 관리자의 좌향·후면·우향 걷기와 소피아 장부는 첫 후보의 발 지지 또는 손목 자세를 재작화 중이다. 신규 ID 및 검수 프레임 animation bram-carry 4."
-      },
-      {
-        "at": "2026-11-30T19:25:07.894016+00:00",
-        "title": "이번 실행 검수·배포 마감",
-        "detail": "예약 실행 신규 42개·160프레임(애니메이션 148, 정지 12). 누적 527/2308개·956/6379프레임. 기존 검수 완료 교체 2개·2프레임. 신규 대기 8동작·32프레임, 걷기 14동작·84프레임, 대화 8동작·32프레임, 초상화 8점·8프레임, 확장 소품 4점·4프레임을 검수했다. 엘레나 고민·슬픔의 기존 경로와 ID를 유지하여 교체하고 #6·#7 적용 기록에 연결했다. 관리자 좌향·후면·우향 걷기는 수정 필요로 기록했다. 실제 게임 UI 표시·가구 배치와 확장 전체 수량은 미검증 또는 미확정이다. 교체 ID elena-portrait-05, elena-portrait-08."
-      },
-      {
-        "at": "2026-11-30T19:22:48.601806+00:00",
-        "title": "후드 관리자 정면·소피아 우향 걷기 게시",
-        "detail": "예약 실행 신규 38개·140프레임(애니메이션 128, 정지 12). 누적 523/2308개·936/6379프레임. 기존 검수 완료 교체 2개·2프레임. 관리자 정면 6번에서 발 교대를 수정하고 망토의 채도를 다시 맞췄다. 소피아 우향 새 6개 포즈에서 팔과 양발 지지 교대를 확인했다. 소피아 후면의 5번과 리리스 정면의 1번은 재검수한다. 교체 ID elena-portrait-05, elena-portrait-08."
-      },
-      {
-        "at": "2026-11-30T19:20:50.325350+00:00",
-        "title": "소피아 정면·좌향 걷기 재작화 게시",
-        "detail": "예약 실행 신규 36개·128프레임(애니메이션 116, 정지 12). 누적 521/2308개·924/6379프레임. 기존 검수 완료 교체 2개·2프레임. 정면 3번에서 왼쪽 발 지지와 반대 팔을 유지했고 좌향 3번은 먼 발이 축발 앞으로 이동하도록 수정했다. 리리스·관리자 보행 일부는 지지와 팔 자세를 회복했으나 프레임 팔레트가 튀어 교정 중이다. 교체 ID elena-portrait-05, elena-portrait-08."
-      },
-      {
-        "at": "2026-11-30T19:19:10.567749+00:00",
-        "title": "캐릭터별 대화 손짓 5개 게시",
-        "detail": "예약 실행 신규 34개·116프레임(애니메이션 104, 정지 12). 누적 519/2308개·912/6379프레임. 기존 검수 완료 교체 2개·2프레임. 브람·카일·소피아·후드 관리자·리리스의 대화 준비·손바닥 펼침·복귀를 각각 제작했다. 움직임을 읽는 데 도구나 말풍선이 필요 없고 각자의 옷·체형으로 구분된다. 앞서 완료한 에단을 포함한 대화 행동은 24프레임이다. 교체 ID elena-portrait-05, elena-portrait-08."
-      },
-      {
-        "at": "2026-11-30T19:16:54.472757+00:00",
-        "title": "리리스 좌향·에단 대화와 확장 소품 4개",
-        "detail": "예약 실행 신규 29개·96프레임(애니메이션 84, 정지 12). 누적 514/2308개·892/6379프레임. 기존 검수 완료 교체 2개·2프레임. 리리스 좌향 6번을 다시 그려 근거리 무릎이 축발 앞으로 통과하는 것을 확인했다. 에단 대화 손짓과 확장용 담금질 물통·아령 선반·모래시계·빈 갑옷 걸이를 게시했다. 4점만 개별 규격으로 추가했으며 확장 전체 수량과 실제 게임 배치는 미확정이다. 교체 ID elena-portrait-05, elena-portrait-08."
-      },
-      {
-        "at": "2026-11-30T19:13:11.921253+00:00",
-        "title": "카일 양방향·마르타 좌향·리리스 우향 걷기 게시",
-        "detail": "예약 실행 신규 23개·82프레임(애니메이션 74, 정지 8). 누적 508/2304개·878/6375프레임. 기존 검수 완료 교체 2개·2프레임. 카일 좌향 5번의 안경 옆 분리 픽셀을 한 개만 정리한 뒤 PNG·GIF를 재출력했다. 카일 좌우와 마르타 좌향·리리스 우향의 접지, 하중, 반대발 통과 순서를 재검수했다. 교체 ID elena-portrait-05, elena-portrait-08."
-      },
-      {
-        "at": "2026-11-30T19:11:24.104209+00:00",
-        "title": "소피아·관리자 4방향 대기와 액션 검수 게시",
-        "detail": "예약 실행 신규 19개·58프레임(애니메이션 50, 정지 8). 누적 504/2304개·854/6375프레임. 기존 검수 완료 교체 2개·2프레임. 소피아와 후드 관리자의 신규 대기 8개, 감정 초상화 6점과 브람 우향·마르타 정면/후면 걷기 3개를 게시했다. 시각 검수는 확대, 18px, 반복 재생을 확인했다. 리리스 정면 F1 비율과 카일 좌향 F5의 분리 픽셀은 재검수한다. 교체 ID elena-portrait-05, elena-portrait-08."
-      },
-      {
-        "at": "2026-11-30T19:08:21.929779+00:00",
-        "title": "초상화 외부 검수 후속 4점 게시",
-        "detail": "예약 실행 신규 2개·2프레임(애니메이션 0, 정지 2). 누적 487/2304개·798/6375프레임. 기존 검수 완료 교체 2개·2프레임. 열린 #6·#7의 일괄 검수에서 남아 있던 엘레나 고민·슬픔을 기존 ID와 경로로 교체했다. 벨피나 고민과 카일 화남을 새로 제작했다. 캐릭터별 상반신 포즈와 자연 허리선, 512px 투명성을 확인했다. 교체 ID elena-portrait-05, elena-portrait-08."
-      },
-      {
-        "at": "2026-11-30T15:30:44.754260+00:00",
-        "title": "후드 관리자·소피아 기본 4방향, 걷기 2개와 초상화 게시",
-        "detail": "예약 실행 신규 34개·69프레임(애니메이션 42, 정지 27). 누적 485/2304개·796/6375프레임. 기존 검수 완료 교체 17개·17프레임. 보라빛 금장과 얼굴을 가린 후드 관리자, 기존 복장과 중복되지 않는 청록 여밈의 소피아를 4방향으로 제작했다. 브람 왼쪽과 리리스 후면 걷기, 초상화 3점에서 자동과 독립 시각 검수가 통과했다. 교체 ID elena-portrait-01, elena-portrait-02, elena-portrait-03, elena-portrait-04, elena-portrait-06, elena-portrait-07, elena-portrait-09, bram-portrait-03, belpina-portrait-03, elena-portrait-dissatisfied, elena-portrait-shy, elena-portrait-serious, elena-portrait-tired, elena-portrait-bewildered, elena-portrait-confident, elena-portrait-moved, lilith-portrait-angry."
-      },
-      {
-        "at": "2026-11-30T15:29:27.618468+00:00",
-        "title": "캐릭터별 상반신 표정 6점 게시",
-        "detail": "예약 실행 신규 22개·47프레임(애니메이션 30, 정지 17). 누적 473/2304개·774/6375프레임. 기존 검수 완료 교체 16개·16프레임. 엘레나 윙크와 브람 놀람은 기존 경로를 유지해 다시 그렸다. 카일 부끄러움, 브람 슬픔, 마르타 고민, 벨피나 윙크를 등록했다. 교체 ID elena-portrait-01, elena-portrait-02, elena-portrait-03, elena-portrait-04, elena-portrait-06, elena-portrait-07, elena-portrait-09, bram-portrait-03, belpina-portrait-03, elena-portrait-dissatisfied, elena-portrait-shy, elena-portrait-tired, elena-portrait-bewildered, elena-portrait-confident, elena-portrait-moved, lilith-portrait-angry."
-      },
-      {
-        "at": "2026-11-30T15:27:13.559883+00:00",
-        "title": "정면 걷기와 대화 초상화 검수 게시",
-        "detail": "예약 실행 신규 18개·43프레임(애니메이션 30, 정지 13). 누적 469/2304개·770/6375프레임. 기존 검수 완료 교체 14개·14프레임. 벨피나 정면 걷기의 3·6번에서 지지발을 바로잡아 벨피나 4방향 걷기를 갖췄다. 새 초상화 3점과 기존 벨피나 놀람 교체를 같은 묶음에 게시했다. 교체 ID elena-portrait-01, elena-portrait-02, elena-portrait-03, elena-portrait-04, elena-portrait-06, elena-portrait-07, belpina-portrait-03, elena-portrait-dissatisfied, elena-portrait-shy, elena-portrait-tired, elena-portrait-bewildered, elena-portrait-confident, elena-portrait-moved, lilith-portrait-angry."
-      },
-      {
-        "at": "2026-11-30T15:25:17.198394+00:00",
-        "title": "허리 구도 초상화 6점 검수 및 게시",
-        "detail": "예약 실행 신규 14개·34프레임(애니메이션 24, 정지 10). 누적 465/2304개·761/6375프레임. 기존 검수 완료 교체 13개·13프레임. 기존 초상화 3점의 원래 경로를 보존해 교체했고 대화 초상화 3점을 신규 등록했다. 일부 걷기는 접지와 축발 문제를 다시 그리고 있어 합산에서 제외했다. 교체 ID elena-portrait-01, elena-portrait-02, elena-portrait-03, elena-portrait-04, elena-portrait-06, elena-portrait-07, elena-portrait-dissatisfied, elena-portrait-shy, elena-portrait-tired, elena-portrait-bewildered, elena-portrait-confident, elena-portrait-moved, lilith-portrait-angry."
-      },
-      {
-        "at": "2026-11-30T15:21:58.306525+00:00",
-        "title": "벨피나 세 방향·마르타 우측 걷기 게시",
-        "detail": "예약 실행 신규 11개·31프레임(애니메이션 24, 정지 7). 누적 462/2304개·758/6375프레임. 기존 검수 완료 교체 10개·10프레임. 벨피나 좌측 및 후면과 마르타 우측의 18px, GIF 및 접지·팔 교대를 통과시켰습니다. 일부 브람과 리리스 측면에서 후반 하중을 같은 발이 반복하는 자리를 찾아 재작화 중입니다. 새 허리 구도 검수를 통과한 초상화는 순차 게시합니다. 교체 ID elena-portrait-01, elena-portrait-03, elena-portrait-04, elena-portrait-06, elena-portrait-07, elena-portrait-dissatisfied, elena-portrait-shy, elena-portrait-bewildered, elena-portrait-confident, elena-portrait-moved."
-      },
-      {
-        "at": "2026-11-30T15:19:44.740984+00:00",
-        "title": "엘레나 표정 7종 재작화 및 직원 표정 추가 게시",
-        "detail": "예약 실행 신규 8개·13프레임(애니메이션 6, 정지 7). 누적 459/2304개·740/6375프레임. 기존 검수 완료 교체 10개·10프레임. 엘레나 7점의 감정을 시선뿐 아니라 손·어깨와 몸통으로 재작화했습니다. 에단 피곤함·마르타 당황·리리스 웃음을 신규 검수했습니다. 카메라와 원래 공개 파일 경로를 유지했습니다. 다음 묶음에 걷기 교대 수정, 나머지 초상화 재작화 및 신규 태도가 있습니다. 교체 ID elena-portrait-01, elena-portrait-03, elena-portrait-04, elena-portrait-06, elena-portrait-07, elena-portrait-dissatisfied, elena-portrait-shy, elena-portrait-bewildered, elena-portrait-confident, elena-portrait-moved."
-      },
-      {
-        "at": "2026-11-30T15:16:09.066111+00:00",
-        "title": "엘레나 허리 구도·훈계·부끄러움 재작화 게시",
-        "detail": "예약 실행 신규 5개·10프레임(애니메이션 6, 정지 4). 누적 456/2304개·737/6375프레임. 기존 검수 완료 교체 3개·3프레임. 기존 공개 PNG 경로와 감정 ID를 보존하여 엘레나 기본·훈계·부끄러움을 교체했습니다. 브람의 당황과 리리스 불만은 다른 손·상체 자세로 신규 검수했습니다. 나머지 엘레나 초상화, 브람·벨피나 놀람과 리리스 분노를 재작화 중입니다. 실제 게임 UI는 미검증입니다. 교체 ID elena-portrait-01, elena-portrait-06, elena-portrait-shy."
-      },
-      {
-        "at": "2026-11-30T15:13:46.611664+00:00",
-        "title": "허리 구도 기준 반영과 첫 초상화·걷기 게시",
-        "detail": "예약 실행 신규 3개·8프레임(애니메이션 6, 정지 2). 누적 454/2304개·735/6375프레임. 기존 검수 완료 교체 0개·0프레임. Issue #6·#7 기준을 작업 규정 및 에셋 연동 데이터에 반영했습니다. 게시된 초상화 56점 중 37점은 새 기준에 부합하고 19점은 재작화 대상으로 구분했습니다. 마르타 훈계·불만 및 벨피나 우측 걷기를 검수했습니다. 엘레나·브람 등의 초상화와 걷기는 순차 제작 중입니다."
-      },
-      {
-        "at": "2026-11-30T14:14:04.327258+00:00",
-        "title": "브람 근육 동작 및 카일 후면 걷기 검수 완료",
-        "detail": "예약 실행 신규 14개·38프레임(애니메이션 30, 정지 8). 누적 451/2304개·727/6375프레임. 기존 검수 완료 교체 1개·4프레임. Issue #3 브람 정면 근육 동작의 준비·중간·최종 자세에서 상완·전완 길이와 몸통 비율을 수정하고 4프레임을 교체했습니다. 카일 후면 걷기 5번의 지지발과 팔 교대도 재작화하여 신규 6프레임을 검수했습니다. 재시작 전 게시된 신규 44개·119프레임과 이번 복구 실행을 분리해 집계합니다. Issue #4·#5는 그래픽 결과 및 좌표를 연결했습니다. 게임 착석·충돌·날씨·축사 크기·오크 연계는 실제 게임에서 미검증입니다. 확장 전체 수량은 미확정입니다. 교체 ID exp-bram-flex-pose."
-      },
-      {
-        "at": "2026-11-30T14:08:36.379308+00:00",
-        "title": "의자 4방향 원화와 참나무 약한 바람 게시",
-        "detail": "예약 실행 신규 13개·32프레임(애니메이션 24, 정지 8). 누적 449/2304개·717/6375프레임. 기존 검수 완료 교체 0개. Issue #4 정면을 재사용한 의자 3방향 별도 원화와 배치·접근·좌판 좌표 시안을 제공했습니다. Issue #5는 참나무의 하부를 고정한 약한 바람 GIF를 게시하고 축사 64px 원본·60×51px 불투명 영역·2×1 임시 배치 규격을 분리해 기록했습니다. 게임의 충돌·착석·날씨·건축 및 축사 크기 원인은 미검증입니다. 카일 정면 걷기, 리리스 턱 괴기, 벨피나 진지함을 검수했습니다. 브람 팔과 카일 후면 걷기 각 수정본은 재검수 중입니다."
-      },
-      {
-        "at": "2026-11-30T14:02:51.148053+00:00",
-        "title": "재시작 뒤 검수 완료 자료 복구 및 게시",
-        "detail": "예약 실행 신규 6개·14프레임(애니메이션 10, 정지 4). 누적 442/2300개·699/6368프레임. 기존 검수 완료 교체 0개. 재시작 전에 제작·독립 검수한 브람 정면 걷기와 벨피나 손짓, 추가 직원 초상화 4종을 원본 파일로 복구했습니다. 신규 Issue #3의 브람 근육 자랑은 수정 필요로 등록했습니다. Issue #4 의자 및 배치, #5 나무·축사 관련 그래픽과 실제 게임 검수의 범위를 대조하는 중입니다."
-      },
-      {
-        "at": "2026-11-30T09:25:47.112825+00:00",
-        "title": "폐허·복구 벽과 특별 이벤트 일러스트 게시",
-        "detail": "예약 실행 신규 44개·119프레임(애니메이션 98, 정지 21). 누적 437/2300개·689/6368프레임. 기존 검수 완료 교체 0개. 같은 폭으로 복구/폐허 벽 모듈을 검수하고 드워프·리치 공동 제작 무문자 일러스트를 게시했습니다. 두 역할의 게임 캐릭터 ID는 미확정으로 기록합니다. 확장 수량 미확정 표시 및 조기 완료 방지를 확인했습니다. 브람 후면 걷기와 추가 표정을 검수했습니다. 카일 걷기 지지발, 리리스·벨피나 고유 동작 체형은 수정 큐에 기록합니다."
-      },
-      {
-        "at": "2026-11-30T09:19:50.560536+00:00",
-        "title": "직원 대기 4방향과 마르타 고유 대기 게시",
-        "detail": "예약 실행 신규 38개·108프레임(애니메이션 92, 정지 16). 누적 431/2300개·678/6368프레임. 기존 검수 완료 교체 0개. 카일·브람·리리스·벨피나의 기본 대기 4방향과 에단 기본 걷기 4방향을 모두 게시했습니다. 이번 묶음에서 좌측 안경테 연결, 마르타의 분리 표시를 재작화했고 마을 이정표 및 복구 던전 벽을 검수했습니다. 폐허 벽과 두 고유 대기, 이벤트 일러스트 및 남은 표정 후보를 독립 검수 중입니다."
-      },
-      {
-        "at": "2026-11-30T09:18:22.466251+00:00",
-        "title": "확장 시설·소품과 브람·카일 고유 대기 중간 게시",
-        "detail": "예약 실행 신규 26개·72프레임(애니메이션 60, 정지 12). 누적 419/2300개·642/6368프레임. 기존 검수 완료 교체 0개. 온실, 축사 난방기, 마법 부여 작업대, 마을 참나무, 체스판과 추억 아이콘을 실제 게임 규격 크기로 검수했습니다. 브람은 고유 근육 자랑, 카일은 안경 고쳐 쓰기를 제작했습니다. 확장 작업군 9개 아래에서 개별 등록 16개의 진행을 추적하고 전체 수량은 미확정으로 유지합니다. 던전 벽 및 나머지 직원 동작을 제작·재검수 중입니다."
-      },
-      {
-        "at": "2026-11-30T09:15:48.518932+00:00",
-        "title": "에단 4방향 걷기와 하품, 브람 4방향 대기",
-        "detail": "예약 실행 신규 17개·57프레임(애니메이션 52, 정지 5). 누적 410/2297개·627/6359프레임. 기존 검수 완료 교체 0개. 에단 우측 걷기 및 하품, 브람의 후면·좌측, 카일 후면, 리리스의 정면·후면 대기와 인물 표정을 검수했습니다. 카일 좌측 안경테 연결과 마르타 귀 기울이기 주변의 분리된 표시를 수정 중입니다. 시설 및 소품은 별도 검수 중입니다."
-      },
-      {
-        "at": "2026-11-30T09:12:35.208577+00:00",
-        "title": "에단 좌측 걷기와 브람·카일 대기 중간 게시",
-        "detail": "예약 실행 신규 7개·24프레임(애니메이션 22, 정지 2). 누적 400/2297개·594/6359프레임. 기존 검수 완료 교체 0개. 기존 Issue #1과 #2의 버전과 검수 서명이 일치합니다. 확장 명세를 9개 작업군 및 개별 규격 13개로 등록했으며 확장 전체 수량은 미확정으로 기록했습니다. 첫 신규 묶음은 에단 좌측 걷기, 브람·카일 대기 4개, 마르타·카일 공통 표정입니다. 나머지 방향, 온실·가축 난방·체스판 등 확장 소품과 고유 대기를 이어서 검수 중입니다."
-      },
-      {
-        "at": "2026-11-30T08:35:56.329375+00:00",
-        "title": "에단 정면·후면 걷기 12프레임 오류 수정 및 게시",
-        "detail": "누적 393/2284개 · 570/6334프레임. 이번 재개 신규 56개·110프레임, 기존 검수 완료 교체 0개. 자율 제작 전환 이후 신규 78개·132프레임. 후면의 앞치마 앞주머니를 제거하고 4–6번에 어깨·팔을 교대했습니다. 정면은 발의 교대와 2·4·6번 반대 팔을 다시 그렸습니다. 두 방향 모두 18px 및 720ms GIF 두 주기를 검수했습니다. 이번 재개에서 신규 애니메이션 68프레임 및 신규 정지 42프레임. 에단 좌우 걷기, 카일·브람 대기와 남은 공통 표정이 다음 대상입니다. 실제 게임 속도, 애셋 배치 및 대화 UI 연동은 미검증입니다."
-      },
-      {
-        "at": "2026-11-30T08:31:27.393683+00:00",
-        "title": "마르타·에단 4방향 대기와 마지막 에단 특수 표정",
-        "detail": "누적 391/2284개 · 558/6334프레임. 이번 재개 신규 54개·98프레임, 기존 검수 완료 교체 0개. 자율 제작 전환 이후 신규 76개·120프레임. 마르타·에단 2명의 추가 대기 6방향·24프레임에서 고정 발·18px·실제 반복 GIF를 확인했습니다. 에단 황당함·무표정을 추가해 사용자 지정 직원 특수 포즈를 모두 게시했습니다. 에단 정면 걷기 두 번째 후보는 발 교대를 개선했지만 2·4·6번과 팔 위상까지 맞춰 재작업 중입니다. 앞뒤 걷기의 미검수 프레임은 집계에서 제외합니다."
-      },
-      {
-        "at": "2026-11-30T08:28:13.967319+00:00",
-        "title": "엘레나 달리기 4방향과 마르타·에단 대기 검수",
-        "detail": "누적 383/2284개 · 532/6334프레임. 이번 재개 신규 46개·72프레임, 기존 검수 완료 교체 0개. 자율 제작 전환 이후 신규 68개·94프레임. 엘레나 좌측 6번과 우측 2·6번의 팔·무릎 원근을 고쳐 달리기 4방향 24프레임을 완료했습니다. 마르타·에단 정면 대기 8프레임은 고정 발 지지·작은 호흡·눈깜박임을 확인했습니다. 카일의 식은땀, 브람의 웃음, 벨피나의 여유, 리리스의 포즈를 추가했습니다. 에단 걷기 초안 2방향은 자세·의상 문제로 수정 필요로 기록합니다. 실제 게임 호흡·이동 시간은 미검증입니다."
-      },
-      {
-        "at": "2026-11-30T08:23:43.454616+00:00",
-        "title": "작물 세 종류·추가 직원 표정 및 엘레나 정면 달리기",
-        "detail": "누적 375/2284개 · 508/6334프레임. 이번 재개 신규 38개·48프레임, 기존 검수 완료 교체 0개. 자율 제작 전환 이후 신규 60개·70프레임. 이번 묶음에서 밀·당근·순무 각 3단계와 직원 초상화 6개, 엘레나 정면 달리기 6프레임을 추가했습니다. 좌측 6번과 우측 2·6번은 팔·무릎 교대가 부족하여 재작업 중입니다. 안전한 실제 배치, 작물 생장 시간 및 이동 속도는 게임에서 미검증입니다."
-      },
-      {
-        "at": "2026-11-30T08:17:19.508189+00:00",
-        "title": "리리스 재설계 및 엘레나 후면 달리기 게시",
-        "detail": "신규 7개·12프레임. 리리스 기본·장난스러운 초상화 및 4방향 정지 6개를 새 천 조끼·허리띠 외형으로 제작했고 브람과 함께 GitHub #2의 현행 버전에 연결했습니다. 엘레나 후면 달리기 6프레임에서 좌우 부츠 교대·공중 프레임·420ms 순환을 확인했습니다. 다음은 정면 5번 체중 부하 포즈와 양 측면 후반 4~6번 교대 자세입니다. 실제 게임 이동은 미검증입니다."
-      },
-      {
-        "at": "2026-11-30T08:12:51.328834+00:00",
-        "title": "브람 비율 수정·카일 및 직원 특수 포즈 중간 게시",
-        "detail": "이번 재개에서 신규 정지 에셋 15개·15프레임을 자동·자체·독립 검수했습니다. 브람·카일 기본 초상화와 4방향 정지, 두 사람 및 마르타·에단·벨피나의 개별 포즈를 게시합니다. GitHub #2의 브람은 초안에서 큰 머리와 상완·전완·손 비율을 다시 그렸고, 기존 게시분 교체 0개입니다. 리리스 의상 재설계 및 엘레나 달리기 4방향 제작 중입니다. 누적 352/2284개, 475/6334프레임."
-      },
-      {
-        "at": "2026-11-30T07:10:02.690690+00:00",
-        "title": "마르타·벨피나 및 엘레나 표정 게시",
-        "detail": "이번 작업에서 신규 22개·22프레임을 검수했습니다. 에단·마르타·벨피나의 기준 초상화와 4방향 정지, 엘레나의 남은 공통 표정 7개가 완료되었습니다. 리리스·브람·카일과 특수 포즈는 제작·검수 중입니다."
-      },
-      {
-        "at": "2026-11-30T07:06:40.198470+00:00",
-        "title": "자율 제작 규정·대화 목록 및 첫 에셋 묶음 게시",
-        "detail": "직원 종족·개별 복장과 자율 제작 규정을 적용했습니다. 신규 검수 10개·10프레임. 에단 기본 초상화·4방향 정지 및 엘레나 공통 표정 5개를 자동·자체·독립 시각 검수하고 게시합니다. 기존 ID와 파일을 보존하고 감정별 조회 목록에 연결했습니다. 마르타·리리스·벨피나·브람·카일의 기준 외형과 나머지 엘레나 표정을 작업 중입니다."
-      },
-      {
-        "at": "2026-11-30T06:52:38.739291+00:00",
-        "title": "엘레나 초상화 신규 9점 검수 및 게시",
-        "detail": "사용자 요청으로 신규 제작 원인을 점검하고 재개했습니다. 검수 완료 4방향 외형을 기준으로 엘레나 512px 투명 초상화 9개·정지 9프레임을 제작했습니다 (elena-portrait-01 기본, elena-portrait-02 기쁨, elena-portrait-03 놀람, elena-portrait-04 당황, elena-portrait-05 고민, elena-portrait-06 분노, elena-portrait-07 웃음, elena-portrait-08 슬픔, elena-portrait-09 윙크). 투명도, 해상도, 원본·축소에서 표정과 동일 외형을 검수했습니다. 기존 프레임 교체 0개. 추가 개별 승인 절차 없이 확정 참조로 재개하며 자료가 실제로 부족한 항목만 개별 보류하도록 규칙에 기록했습니다. 미완료는 에셋 1,303개 및 달리기·작물 규격 확인 7건입니다. 실제 게임 대화창 연동은 미검증입니다."
-      },
-      {
-        "at": "2026-11-30T06:46:39.728729+00:00",
-        "title": "엘레나 초상화 제작 재개 및 기본 표정 게시",
-        "detail": "기존 외형으로 만들 수 있는 엘레나 초상화 9개를 일괄 보류에서 해제했습니다. 기본 elena-portrait-01 PNG를 신규 1개·1프레임으로 검수했습니다. 별도 개별 승인 절차 없이 같은 디자인으로 표정 8개를 제작 중입니다. 부족 자료 목록을 게시했습니다."
-      },
-      {
-        "at": "2026-11-30T06:09:47.499970+00:00",
-        "title": "조리·배식 가림 레이어와 접수 소품 좌표 검수",
-        "detail": "신규 목록 에셋 0개·0프레임이며 기존 이미지 교체 0프레임입니다. 조리·배식 시설 8개(guild-1-04, guild-1-07, guild-2-04, guild-2-07, guild-3-04, guild-3-07, kitchen-01, kitchen-09)에 동일 좌표의 앞뒤 레이어 PNG 16장을 추가했습니다. 엘레나 접수 동작 4개(elena-reception-01, elena-reception-02, elena-reception-04, elena-reception-06)에 프레임별 장부·깃펜·주머니 및 정리 손바닥 위치를 추가했습니다. 원본 PNG/GIF와 동일 검증, 그림 합성, 확대·18px, GIF 반복, 연결 좌표와 파일 규격을 확인했습니다. 실제 게임 손·시설 연동과 충돌은 미검증입니다. 승인 원화·게임 데이터·등장인물과 동작 적용 범위가 필요한 미완료 항목은 대기 중입니다. Issue #1의 버전은 최근 해결 기록과 일치합니다."
-      },
-      {
-        "at": "2026-11-30T06:08:38.564640+00:00",
-        "title": "배식·조리 시설 가림 레이어 중간 게시",
-        "detail": "배식 바·주방 조리대 8개에 가림 PNG 16장을 추가했습니다. 원본 합성 및 인물 뒤·앞 순서를 대조했습니다. 신규 집계 0개·0프레임. 다음은 엘레나의 프레임별 소품 위치 검수입니다."
-      },
-      {
-        "at": "2026-11-30T05:04:04.674209+00:00",
-        "title": "접수대와 침대 가림 레이어 제작·검수",
-        "detail": "신규 목록 에셋 0개·0프레임, 기존 스프라이트 교체 0프레임. 승인 시설 7개에 원본과 동일한 좌표의 가림 PNG 17장을 추가했습니다. 접수대 guild-1-03, guild-2-03, guild-3-03, monster-guild-01은 뒤쪽→인물→앞쪽, 숙소 침대 guild-1-17, guild-2-17, guild-3-17은 뒤쪽→인물→이불→앞쪽 순서입니다. 빈 픽셀·중복·규격 불일치 검사, 원본과의 픽셀 합성 대조, 시각적 합성 예시, 현황판 이미지 로딩을 검증했습니다. 실제 게임 위치·충돌은 미검증입니다. 승인 캐릭터·초상화 원화, 직업·종족별 동작 적용 및 기타 게임 데이터가 필요한 신규 항목은 대기 중입니다. Issue #1은 같은 버전의 검수 기록과 일치합니다."
-      },
-      {
-        "at": "2026-11-30T04:06:37.675853+00:00",
-        "title": "소 먹기 팔레트 수정 및 반복 재검수",
-        "detail": "신규 에셋 0개·0프레임. 기존 교체 1개·4프레임 (animal-1491-4 소 먹기). 같은 성체의 걷기·수면·착유보다 밝고 주황색이 강했던 소 먹기의 색을 조정했습니다. 반점·굽 위치, 네 자세, PNG/GIF 실루엣과 재생 시간은 유지했고, 확대·18px·GIF 반복을 대조했습니다. 돼지 먹기·수면과 소의 다른 동작도 확인했습니다. Issue #1의 기존 4개 서명은 현재 버전과 일치하고 새 피드백이 없습니다. 바로 제작할 수 있는 새 항목은 없습니다. 다음은 승인 원화·초상화, 게임 데이터, 직업·종족별 적용 범위, 비서 목록 또는 작물 규격이 확보된 항목입니다. 실제 게임 연동은 미검증입니다."
-      },
-      {
-        "at": "2026-11-30T03:07:02.487141+00:00",
-        "title": "성체 닭 날개 수정 및 Issue #1 연결",
-        "detail": "Issue #1. 성체 닭의 정지·걷기·모이 쪼기·수면에 걸쳐 밝은 타원형 날개를 적갈색 겹깃으로 수정했습니다. PNG 확대와 18px, 전후 GIF 반복 전환을 검사해 발·부리·자세와 재생 시간의 보존을 확인했습니다. 병아리, 소·돼지와 두 종의 걷기도 비교했습니다. 소의 흰색·갈색 반점과 성장 단계 고유 색상은 유지했습니다. 이번 신규 0개·0프레임, 기존 교체 4개·13프레임 (animal-1501-3 1프레임, animal-1502-4 4프레임, animal-1503-5 4프레임, animal-1504-6 4프레임). 원래 방식과 같은 캐릭터·원화 규격 확인 대기열이 남아 있습니다. 게임에서의 실제 배치와 이동은 미검증입니다."
-      },
-      {
-        "at": "2026-11-29T23:16:08.535494+00:00",
-        "title": "예약 실행 제작·검수 게시 · 신규 78개 / 108프레임",
-        "detail": "제작 가능 목록의 시설·음식·생산 도구·이펙트·가축 성장을 완료했습니다. 가축 행동 10개에서 확대·18px·소품 없는 자세·GIF 재생을 확인했습니다. 닭 걷기의 흰 테두리와 소 먹기의 회색 배경을 다시 그려 해결했고 착유의 3번 프레임에 18px에서도 읽히는 우유 줄기를 다듬었습니다. 기존 엘레나 앉기와 청소의 골반 하강·발 지지도 재확인했습니다. 다음 제작은 등장인물 원화·게임 데이터와 직업·종족별 동작 적용 여부, 비서 명단, 초상화 원화 또는 작물 규격이 확보된 항목부터 재개합니다. 착유 도구·충돌·맵 위치는 실제 게임에서 미검증입니다. 누적 306/1618개, 429/5272프레임. 검수 실패 없음, 서명 대기 없음, 규격 미확정 7개. 다음 작업 elena-portrait-01, crop-species-review."
-      },
-      {
-        "at": "2026-11-29T23:10:31.200044+00:00",
-        "title": "길드 및 가축 기준 스프라이트 중간 게시 · 신규 68개 / 68프레임",
-        "detail": "길드 3단계 시설 28점과 음식별 상태를 완료했습니다. 가축 성장 정지 스프라이트 7점, 생산 도구와 이펙트를 추가했습니다. 투명 물결의 끊긴 파랑 선은 의도한 실루엣입니다. 게임 배치 및 충돌은 미검증입니다. 누적 296/1618개, 389/5272프레임. 검수 실패 없음, 서명 대기 없음, 규격 미확정 7개. 다음 작업 animal-1490-3, animal-1491-4, animal-1492-5, animal-1496-3, animal-1502-4, animal-1503-5."
-      },
-      {
-        "at": "2026-11-29T23:08:21.344534+00:00",
-        "title": "길드 3단계와 음식 첫 묶음 검수 · 신규 36개 / 36프레임",
-        "detail": "길드 건물·가구 16점과 음식 상태 20점을 게시합니다. 각 음식의 갈색 도기·밝은 접시, 비스듬한 손에 든 상태, 한입 자국과 빈 그릇을 비교했습니다. 배치와 손 부착은 게임에서 미검증입니다. 누적 264/1618개, 357/5272프레임. 검수 실패 없음, 서명 대기 없음, 규격 미확정 7개. 다음 작업 guild-3-15, guild-3-19, guild-3-23, egg-held, soup-held, animal-1489-2."
-      },
-      {
-        "at": "2026-11-29T22:23:30.213183+00:00",
-        "title": "이번 예약 실행 게시 · 신규 136개 / 157프레임",
-        "detail": "엘레나 접수 7개 동작은 확대·18px·실제 GIF 재생을 확인했습니다. 앉기·기존 청소의 골반과 발 지지, 식사·음주의 손과 고개도 재확인했습니다. 접수 청소는 건네는 듯한 포즈를 쓸어 닦는 자세로 다시 그렸습니다. 모험가 길드 1·2단계, 몬스터 길드, 농장, 던전, 제작 도구와 주방 상태를 추가했습니다. 에일 저장·온수 목욕·휴게공간은 재작화했고 떨어진 픽셀을 제거했습니다. 중복 게시된 기존 던전 소품 4점의 원래 파일과 승인 기록을 복원했습니다. 캐릭터 초상화 원화 및 종별 작물 기준은 미확정이며 의자·소품 결합과 배치·충돌은 실제 게임에서 미검증입니다. 기존 교체 elena-carry 4. 228/1618개, 321/5272프레임. 다음은 guild-3-01, guild-3-03, guild-3-11, guild-3-15, fried-rice-held, bread-held입니다."
-      },
-      {
-        "at": "2026-11-29T22:19:43.877568+00:00",
-        "title": "세 번째 제작 묶음 검수 · 신규 99개 / 120프레임",
-        "detail": "농장 생육 단계 8점과 축사·닭장·울타리·출입문, 던전 포털 3점을 검수했습니다. 중간 게시에 중복된 던전 소품 4점은 시작 시점의 파일과 검수 기록으로 복원했습니다. 작물의 종별 생육 목록과 실제 맵 배치는 미확정입니다. 기존 교체 elena-carry 4. 191/1618개, 284/5272프레임. 다음은 guild-2-01, guild-2-03, guild-2-11, guild-2-15, guild-2-19, guild-2-23입니다."
-      },
-      {
-        "at": "2026-11-29T22:17:28.288319+00:00",
-        "title": "두 번째 제작 묶음 검수 · 신규 84개 / 105프레임",
-        "detail": "앉기와 기존 청소의 골반 하강·발 지지를 GIF로 다시 확인했습니다. 접수 청소의 쓸기와 운반의 발 교대를 재작화했습니다. 초안이 에일 저장고, 온수 목욕, 휴게공간으로 판독되지 않아 해당 세 에셋을 교체하고 돼지고기와 휴게공간에서 떨어진 픽셀을 제거했습니다. 게임 배치·충돌은 미검증입니다. 기존 교체 elena-carry 4, dungeon-07 1, dungeon-10 1, dungeon-11 1, dungeon-12 1. 176/1618개, 269/5272프레임. 다음은 farm-01, farm-05, farm-11, dungeon-02, tools-24입니다."
-      },
-      {
-        "at": "2026-11-29T22:10:01.006595+00:00",
-        "title": "운반 재작화 검수 통과 · 접수대와 농장 에셋 중간 게시",
-        "detail": "운반에서 앞에 닿는 부츠의 원근·하중을 반주기마다 바꾸고 접수 의뢰서 전달을 새로 제작했습니다. 길드 시설과 농장 도구 16종을 원본 해상도·확대에서 검사했습니다. 배치·충돌은 실제 게임에서 미검증입니다."
-      },
-      {
-        "at": "2026-11-29T21:30:03.457286+00:00",
-        "title": "예약 실행 검수 완료 · 신규 68개 / 96프레임",
-        "detail": "기존 애니메이션 11개 52프레임은 재작화로 따로 집계했습니다. 운반 후보는 재시도 후에도 근거리 다리 하중 교대가 보이지 않아 수정 필요를 유지합니다. 게임 속도와 의자·소품 결합은 미검증입니다."
-      },
-      {
-        "at": "2026-11-29T21:27:10.535045+00:00",
-        "title": "독서·수면·기상·전달·대화 모션 검수 및 도구 세트 제작",
-        "detail": "기상과 수면의 공유 키를 확인했습니다. 첫 운반 후보는 앞발 교대가 없어 불합격 처리하고 재작화 중입니다. 농사·문구·주방·광물의 24px 아이콘을 준비했습니다."
-      },
-      {
-        "at": "2026-11-29T21:21:23.328825+00:00",
-        "title": "엘레나 대기 4방향 재검수·식사와 음주 제작",
-        "detail": "대기 전신 자세를 새로 그려 발 지지와 가슴·옷의 작은 움직임을 확인했습니다. 좌측 착석 한입·한 모금은 각각 6프레임으로 제작했고 손 부착 기준점을 기록했습니다. 실제 의자·도구 결합은 미검증입니다."
-      },
-      {
-        "at": "2026-11-29T21:18:36.426453+00:00",
-        "title": "측면 걷기 재작화·상태 아이콘 24종 완료",
-        "detail": "좌·우 걷기에서 가까운 팔과 부츠가 교대하지 않던 후보를 교체했습니다. 두 방향의 6개 화면을 GIF에서도 확인했습니다. 상태 아이콘 13~24번을 검사했고 낚시 찌의 파문을 연결해 파일 검사를 통과시켰습니다."
-      },
-      {
-        "at": "2026-11-29T21:16:37.963829+00:00",
-        "title": "엘레나 정면·후면 걷기 재작화 및 상태 아이콘 추가",
-        "detail": "정면·후면 각 6프레임에서 지지발·부츠 원근과 반대 팔 교대를 검수했습니다. 초기 좌·우 후보는 두 보폭의 카메라 쪽 관절 전환이 약해 유지·재시도 중입니다. 상태 아이콘 8종은 16px에서 기호 구분을 확인했습니다."
-      },
-      {
-        "at": "2026-11-29T21:12:36.524612+00:00",
-        "title": "착석 3종 재작화 및 상태 아이콘 4종 제작",
-        "detail": "골반 후방 하강과 발 지지, 기립 전 상체 전방 이동을 새 포즈로 그렸습니다. 확대·18px·GIF 4상태 및 연결 프레임 일치를 확인했습니다. 상태 아이콘은 배고픔·목마름·피곤함·수면입니다. 게임 의자 배치 확인은 남았습니다."
-      },
-      {
-        "at": "2026-11-29T21:08:01.672708+00:00",
-        "title": "음료 4종 담긴 상태 제작",
-        "detail": "우유 머그, 거품 맥주 통잔, 레드·화이트와인 잔의 실루엣과 내용물 대비를 24px와 확대본에서 검사했습니다."
-      },
-      {
-        "at": "2026-11-29T20:18:14.455059+00:00",
-        "title": "기존 캐릭터 애니메이션 전수 재검수",
-        "detail": "완료로 표시됐던 대기 4방향·걷기 4방향·착석 3종(총 11개, 52프레임)의 완료를 취소했습니다. 포즈·관절·지지점과 소품 없는 실루엣 기준을 적용해 재작업 사유를 각 항목에 남겼습니다. 정지 스프라이트와 음식은 유지합니다."
-      },
-      {
-        "at": "2026-11-29T20:03:53.484346+00:00",
-        "title": "엘레나 측면 착석 동작 3개 제작 및 검수",
-        "detail": "앉기·착석 유지·일어서기 각 4프레임. 골반·무릎·손 움직임을 구성했고 동작 경계 프레임이 일치합니다. 의자 배치는 게임 연동 때 확인해야 합니다."
-      },
-      {
-        "at": "2026-11-29T19:22:13.505118+00:00",
-        "title": "엘레나 4방향 걷기 24프레임 제작 및 검수",
-        "detail": "정면·후면은 좌우 발의 교대 착지를, 측면은 앞뒤 발 교차를 구성했습니다. 18px 비교와 프레임 및 GIF 정합성 검사를 거쳤습니다. 실제 게임 이동 속도 연동은 미검증입니다."
-      },
-      {
-        "at": "2026-11-29T19:17:29.678193+00:00",
-        "title": "기존 에셋 16개 재검수",
-        "detail": "정지·대기 스프라이트와 음식의 확대판을 확인하고 시트, PNG, GIF 및 JSON 대조를 통과한 항목을 기록했습니다."
-      },
-      {
-        "at": "2026-11-29T19:17:29.678193+00:00",
-        "title": "완료 판정 기준 수정",
-        "detail": "기존 완료 플래그를 대신해 파일 검사와 해당 파일의 시각 검수 기록을 모두 요구합니다. 파일을 바꾸면 시각 검수를 다시 기다립니다."
-      }
-    ],
+    "history": [],
     "coverage": {
       "elena": {
         "directions": {
@@ -80287,6 +79708,10 @@
             "pending": []
           },
           "run": {
+            "missing": [],
+            "pending": []
+          },
+          "yawn": {
             "missing": [],
             "pending": []
           }
@@ -82072,6 +81497,10 @@
           "listen": {
             "missing": [],
             "pending": []
+          },
+          "hair-tuck": {
+            "missing": [],
+            "pending": []
           }
         },
         "actionsPending": 0
@@ -82236,6 +81665,13 @@
       "totalAssets": null,
       "registeredAssets": 126
     },
+    "schedulerRun": {
+      "at": "2026-12-02T22:14:02.269664+00:00",
+      "status": "produced",
+      "detail": "코너 안쪽 나뭇결 및 무문양 천 접힘을 네 방향씩 보정했습니다. 정적 후보 PNG 8장 공식 파일 검사 및 독립 이미지 확인. 피드백을 반영해 정면·왼쪽 상판의 밝은 선을 줄였습니다. 네 L자 × 6 합성 순서와 천·쟁반 별도 지지면 통과. 기본 배율 가독성 및 게임 설치·가림 검수 대기. 최종 신규 완료 0종·0프레임. 열린 모션 수정 보류 상태는 유지했습니다.",
+      "verifiedAssets": 1196,
+      "verifiedFrames": 2790
+    },
     "statusHistory": [
       {
         "at": "2026-12-02T17:17:29.852391+00:00",
@@ -82387,14 +81823,7 @@
         "title": "의뢰 게시판 열람 · 대기 → 완료",
         "detail": "정지 원화의 둥근 곱슬머리와 겹쳐진 회청색 망토를 살리도록 외곽과 명암을 수정했습니다. 높이 든 팔을 앞으로 뻗어 글줄을 짚고 거두는 실루엣과 두 발의 지지를 96px·18px와 두 주기의 실제 GIF에서 확인했습니다. 원본·표시 크기의 자체 및 독립 시각 검수를 통과했습니다."
       }
-    ],
-    "schedulerRun": {
-      "at": "2026-12-02T22:14:02.269664+00:00",
-      "status": "produced",
-      "detail": "코너 안쪽 나뭇결 및 무문양 천 접힘을 네 방향씩 보정했습니다. 정적 후보 PNG 8장 공식 파일 검사 및 독립 이미지 확인. 피드백을 반영해 정면·왼쪽 상판의 밝은 선을 줄였습니다. 네 L자 × 6 합성 순서와 천·쟁반 별도 지지면 통과. 기본 배율 가독성 및 게임 설치·가림 검수 대기. 최종 신규 완료 0종·0프레임. 열린 모션 수정 보류 상태는 유지했습니다.",
-      "verifiedAssets": 1196,
-      "verifiedFrames": 2790
-    }
+    ]
   },
-  "generatedAt": "2026-12-02T22:14:02.986222+00:00"
+  "generatedAt": "2026-12-03T08:18:31.189411+00:00"
 }
