@@ -1,0 +1,50 @@
+{
+  "spring": {
+    "source_sha256": "fa16dcf626c9ab9bb1255e80bd04648ed9a5832c975d9c7797cd81ec62cd040a",
+    "output_sha256": "c6442ebcd4e743de377477c7a8e400f4633a84fe98beeb8eee80fdf70c18cf40",
+    "changed_pixels": 6713,
+    "road_pixels_changed": 308,
+    "dimensions": [
+      1440,
+      1008
+    ],
+    "core_path_unchanged": true,
+    "farm_and_pond_exclusion_unchanged": true
+  },
+  "summer": {
+    "source_sha256": "535fd953940e45d2f20ef2c89fae1d97dd1c78065fb7c32f02565503b0677155",
+    "output_sha256": "fe410fc63d396626be562e836fe4f07c149f58c5410de01117686e2ab9579017",
+    "changed_pixels": 6713,
+    "road_pixels_changed": 308,
+    "dimensions": [
+      1440,
+      1008
+    ],
+    "core_path_unchanged": true,
+    "farm_and_pond_exclusion_unchanged": true
+  },
+  "autumn": {
+    "source_sha256": "08f1ef21fadb496a5ea0dfcb12b04c0700a1c6380ee0c547b97b8f34efc38433",
+    "output_sha256": "2fd3821535b534a46b8b428c8ad5f11fd6ee414d93cbdeec2fbc6a469dfddf72",
+    "changed_pixels": 6713,
+    "road_pixels_changed": 308,
+    "dimensions": [
+      1440,
+      1008
+    ],
+    "core_path_unchanged": true,
+    "farm_and_pond_exclusion_unchanged": true
+  },
+  "winter": {
+    "source_sha256": "ec7bff53144faa1bea0597a36d0a3ce2fdb11876421a856679e84360a2e20eab",
+    "output_sha256": "43243a34487d778ff4fa0efed49691f944b02103bd62f7bb1f86c6318c985c26",
+    "changed_pixels": 6745,
+    "road_pixels_changed": 308,
+    "dimensions": [
+      1440,
+      1008
+    ],
+    "core_path_unchanged": true,
+    "farm_and_pond_exclusion_unchanged": true
+  }
+}
