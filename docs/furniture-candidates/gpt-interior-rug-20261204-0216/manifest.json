@@ -1,0 +1,79 @@
+{
+  "id": "guild_rug_oak_compass_01",
+  "nameKo": "참나무 문양 나침반 직조 러그",
+  "type": "static_floor_decoration",
+  "gameBase": "e5b7c876a08c5a58428c4726bf65336f2a715c2f",
+  "artSource": "original native-texel woven compass/leaf motif, 4-fold exact rotation symmetry; lossless indexed PNG (130 distinct original RGBA colors, no quantization)",
+  "file": "guild_rug_oak_compass_01-down.png",
+  "sha256": "3df0ffe4865e3c170fed058eaf9394af9caa0853966eff081d0b3260a72f2209",
+  "canvasHd": [
+    64,
+    64
+  ],
+  "logicalDrawSize": [
+    32,
+    32
+  ],
+  "tileFootprint": [
+    2,
+    2
+  ],
+  "anchorPolicy": "top-left at tile origin; flat floor contact, no height or cast shadow",
+  "floorAnchorHd": [
+    32,
+    32
+  ],
+  "drawOffsetLogical": [
+    0,
+    0
+  ],
+  "solid": false,
+  "layer": "floor_decor",
+  "rotations": [
+    0,
+    90,
+    180,
+    270
+  ],
+  "directionPolicy": "same exact pixel image for all four rotations; planar rotational symmetry",
+  "interactSpots": [],
+  "alpha": {
+    "transparent": 172,
+    "opaque": 3924,
+    "partial": 0
+  },
+  "reference": {
+    "floor": "Dungeon-Guild-Game/qa/stage1/studio/wood_floor_v3_tile_32x32.png",
+    "floorBlob": "6cb0afa3be35bcd31952d0cc28c04c1b982c18c1",
+    "bedEvidence": "https://github.com/skycca12-cpu/Dungeon-Guild-Game/blob/qa/phase2-bed-standard/qa/stage2/bed-standard/evidence/room-overview.png",
+    "wardrobe": "guild_wardrobe_04 not found in examined main and recent interior candidate branch; not compared"
+  },
+  "qa": {
+    "original": "created",
+    "png": "created",
+    "symmetry": "exact pixel equality for 90 degrees",
+    "floorMock": "three side-by-side on repeated actual golden floor tile, 1x/2x/4x static mock; not gameplay",
+    "visual": "pending",
+    "functional": "pending",
+    "runtime": "not bound",
+    "userApproval": "pending",
+    "final260Increment": 0
+  },
+  "handoff": {
+    "catalogId": "cat_guild_rug_oak_compass_01",
+    "suggestedCost": 45,
+    "kind": "new proposed rug kind, not present in remote FurnitureKind",
+    "locations": [
+      "adventurer_guild",
+      "monster_guild"
+    ],
+    "required": [
+      "Add explicit rug kind or safe model-id registry and persist identity independently of kind",
+      "Add unique catalog entry; place 2x2 floor_decor, non-solid and no interaction",
+      "Render before objects and characters on floor-decor pass; never use object Y-sort",
+      "Validate overlap with floor_decor only; allow walking and object placement over rug as appropriate",
+      "Test purchase, install, rotation, move, refund/retrieve, save/load, collision, layering and rendering in latest Studio build"
+    ],
+    "approvalGate": "do not mark external asset complete or activate without real runtime and user approval"
+  }
+}
