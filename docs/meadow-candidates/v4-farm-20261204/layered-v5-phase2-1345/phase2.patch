@@ -1,0 +1,50 @@
+--- a/tools/render_preview.py
++++ b/tools/render_preview.py
+@@ -7,0 +8 @@
++from ground_detail import apply as ground_detail
+@@ -14,3 +15,3 @@
+- im=Image.new('L',(W,H));d=ImageDraw.Draw(im);d.line(pts(a),fill=255,width=round(w),joint='curve');rr=w/2
+- for p in (a[0],a[-1]):d.ellipse((p['x']-rr,p['y']-rr,p['x']+rr,p['y']+rr),fill=255)
+- return np.asarray(im)>0
++ # Rasterize the center line, then use Euclidean distance to avoid diagonal segment seams.
++ im=Image.new('L',(W,H));d=ImageDraw.Draw(im);d.line(pts(a),fill=255,width=1)
++ return distance_transform_edt(np.asarray(im)==0)<=w/2
+@@ -46 +47 @@
+-dIn=distance_transform_edt(pathMask);dOut=distance_transform_edt(~pathMask);signed=dIn-dOut; fine=rng.random((H,W));ragged=(fine-.5)*4+(noise-.5)*2
++dIn=distance_transform_edt(pathMask);dOut=distance_transform_edt(~pathMask);signed=dIn-dOut; fine=np.asarray(Image.fromarray(rng.integers(0,255,(H//5,W//5),dtype=np.uint8)).resize((W,H),Image.Resampling.BILINEAR))/255;ragged=(fine-.5)*5+(noise-.5)*3+(rng.random((H,W))-.5)*1.5
+@@ -50 +51,9 @@
+-wt=tex('farm_v3/material_water_spring.png');deep=np.clip(inside/40,0,1);wt*=np.stack([.80-.17*deep,1.15-.19*deep,1.20-.10*deep],-1);shore=(inside>0)&(inside<2.0);wt[shore]*=np.array([1.13,1.28,1.27]);ground[water]=wt[water]
++# Continuous depth shading and irregular shallow shelf, using original water texels.
++wt=tex('farm_v3/material_water_spring.png');shelf=12+22*noise;deep=np.clip(inside/(shelf+16),0,1);deep=deep*deep*(3-2*deep);
++wt*=np.stack([.98-.37*deep,1.24-.34*deep,1.16-.11*deep],-1)
++# At the bank, blend the underlying earthy palette into the water, then transition to teal.
++wet=np.clip((4+3*noise-inside)/6,0,.72);wt=wt*(1-wet[...,None])+dirt*np.array([.59,.81,.77])*wet[...,None]
++# Thin interrupted reflection rather than a uniform bright perimeter line.
++shore=(inside>2)&(inside<4)&(fine>.57);wt[shore]*=np.array([1.03,1.13,1.12]);ground[water]=wt[water]
++# Uneven land-side damp strip. Existing route and shore geometry are unchanged.
++wetland=bank&~pathMask;strength=np.clip((6-outside)/6,0,1);ground[wetland]=grass[wetland]*(1-strength[wetland,None])+(dirt[wetland]*.80)*strength[wetland,None]
+@@ -55 +64,6 @@
+-forest=(edge<80+(noise-.5)*20)&~openCorridor;ground[forest]*=np.array([.53,.63,.62]);
++forest=(edge<80+(noise-.5)*20)&~openCorridor;
++# Feather the existing forest floor shadow, using terrain masks and excluding traversable routes.
++shadow=distance_transform_edt(~forest); darkness=.48*np.exp(-shadow/16);darkness[pathMask]=0;darkness[water]=0;ground*=1-darkness[...,None]*np.array([1.0,.72,.64])
++# Textured, irregular ground cover. Keep the interior of paths, water, cliff and field clear.
++allowed=~(pathMask|water|face|bank);farm_rect=layers['structures']['farm'];allowed[farm_rect['y']:farm_rect['y']+farm_rect['h']+1,farm_rect['x']:farm_rect['x']+farm_rect['w']+1]=False
++micro,count=ground_detail(ground,allowed,pathMask,forest,raised,face,water,m['seed'],out/'grass-assets');
+@@ -57 +71 @@
+-canvas=rgb(ground);ramp=layers['elevation']['ramps'][0]; rp=pts(ramp['path']);
++canvas=rgb(ground);canvas.alpha_composite(micro);ramp=layers['elevation']['ramps'][0]; rp=pts(ramp['path']);
+@@ -133,0 +148 @@
++(out/'ground-detail-validation.json').write_text(json.dumps({'width':W,'height':H,'seed':m['seed'],'overlayClusters':count,'grassAlphaPixels':int((np.array(micro)[:,:,3]>0).sum()),'onPath':int(((np.array(micro)[:,:,3]>0)&pathMask).sum()),'inWater':int(((np.array(micro)[:,:,3]>0)&water).sum()),'onCliff':int(((np.array(micro)[:,:,3]>0)&face).sum()),'source':'native masks and V3 grass palette; independent cosmetic render candidate'},indent=2))
+--- a/src/game/meadowLayered/foliagePreview.ts
++++ b/src/game/meadowLayered/foliagePreview.ts
+@@ -12 +12,8 @@
+- const forest=m.layers.waterPath.routes.find(r=>r.id==='forest')!;for(let i=8;i<forest.points.length;i+=6){const p=forest.points[i];if(p.y>320)continue;for(const sign of [-1,1]){const q=P(p.x+sign*(65+rand()*22),p.y+jitter(16));if(pathMargin(m,q)<19)continue;add('canopy_oak_preview',q,.90+rand()*.40,'tree',false,'foreground','forest_tunnel','canopy');}}
++ const forest=m.layers.waterPath.routes.find(r=>r.id==='forest')!;
++ const tunnelSeed=state;for(let i=8;i<forest.points.length;i+=6){const p=forest.points[i];if(p.y>320)continue;for(const sign of [-1,1]){const q=P(p.x+sign*(65+rand()*22),p.y+jitter(16));if(pathMargin(m,q)<19)continue;rand();}}const afterTunnelSeed=state;state=tunnelSeed;
++ // Offset the two crowns independently, vary canopy mass and gaps rather than mirroring a straight avenue.
++ for(const sign of [-1,1]){for(let i=sign<0?13:9;i<forest.points.length;i+=5+Math.floor(rand()*5)){const p=forest.points[i];if(p.y>300)continue;const q=P(p.x+sign*(46+rand()*35),p.y+jitter(32));if(pathMargin(m,q)<19)continue;
++  add(rand()<.72?'canopy_oak_preview':'canopy_birch_preview',q,.82+rand()*.65,'tree',false,'foreground','forest_tunnel','canopy');
++  const back=P(q.x+sign*(22+rand()*14),q.y-10-rand()*14);if(pathMargin(m,back)>26)add('canopy_oak_preview',back,1.05+rand()*.55,'tree',false,'understory','forest_tunnel_back','canopy');
++ }}
++ state=afterTunnelSeed;
