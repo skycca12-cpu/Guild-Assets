@@ -1,0 +1,402 @@
+{
+  "status": "isolated_candidate",
+  "forestRoute": [
+    [
+      720,
+      480
+    ],
+    [
+      742,
+      404
+    ],
+    [
+      730,
+      321
+    ],
+    [
+      708,
+      245
+    ],
+    [
+      704,
+      164
+    ],
+    [
+      712,
+      80
+    ],
+    [
+      712,
+      0
+    ]
+  ],
+  "farmRoute": [
+    [
+      720,
+      480
+    ],
+    [
+      652,
+      424
+    ],
+    [
+      610,
+      366
+    ],
+    [
+      585,
+      316
+    ],
+    [
+      584,
+      275
+    ],
+    [
+      564,
+      254
+    ],
+    [
+      510,
+      250
+    ],
+    [
+      442,
+      250
+    ],
+    [
+      335,
+      250
+    ]
+  ],
+  "fieldRoutes": [
+    [
+      [
+        585,
+        316
+      ],
+      [
+        553,
+        332
+      ],
+      [
+        525,
+        332
+      ],
+      [
+        376,
+        332
+      ],
+      [
+        376,
+        350
+      ]
+    ],
+    [
+      [
+        525,
+        332
+      ],
+      [
+        525,
+        350
+      ]
+    ],
+    [
+      [
+        467,
+        332
+      ],
+      [
+        467,
+        474
+      ],
+      [
+        376,
+        474
+      ],
+      [
+        376,
+        498
+      ]
+    ],
+    [
+      [
+        335,
+        250
+      ],
+      [
+        335,
+        227
+      ]
+    ],
+    [
+      [
+        505,
+        250
+      ],
+      [
+        505,
+        231
+      ]
+    ]
+  ],
+  "plots": [
+    [
+      292,
+      350,
+      444,
+      438,
+      376,
+      48
+    ],
+    [
+      490,
+      350,
+      560,
+      480,
+      525,
+      42
+    ],
+    [
+      292,
+      498,
+      444,
+      566,
+      376,
+      48
+    ]
+  ],
+  "leftCliffs": [
+    [
+      [
+        224,
+        225
+      ],
+      [
+        241,
+        245
+      ],
+      [
+        264,
+        259
+      ],
+      [
+        300,
+        271
+      ],
+      [
+        334,
+        280
+      ],
+      [
+        374,
+        286
+      ],
+      [
+        414,
+        281
+      ],
+      [
+        451,
+        274
+      ],
+      [
+        493,
+        282
+      ],
+      [
+        535,
+        269
+      ]
+    ],
+    [
+      [
+        631,
+        252
+      ],
+      [
+        647,
+        242
+      ],
+      [
+        659,
+        224
+      ]
+    ]
+  ],
+  "fieldRetainingFaces": [
+    [
+      [
+        292,
+        443
+      ],
+      [
+        333,
+        446
+      ],
+      [
+        376,
+        445
+      ],
+      [
+        420,
+        442
+      ],
+      [
+        443,
+        441
+      ]
+    ],
+    [
+      [
+        490,
+        483
+      ],
+      [
+        525,
+        484
+      ],
+      [
+        560,
+        482
+      ]
+    ],
+    [
+      [
+        290,
+        572
+      ],
+      [
+        331,
+        576
+      ],
+      [
+        372,
+        574
+      ],
+      [
+        420,
+        570
+      ],
+      [
+        444,
+        567
+      ]
+    ]
+  ],
+  "historicalGate": [
+    80,
+    704
+  ],
+  "newLockedSign": [
+    712,
+    76
+  ],
+  "proposedPortal": [
+    712,
+    64
+  ],
+  "proposedReturn": [
+    712,
+    104
+  ],
+  "codexArrival": [
+    184,
+    552
+  ],
+  "animalAnchorsPending": true,
+  "pondBefore": {
+    "x": 860,
+    "y": 660,
+    "w": 352,
+    "h": 224
+  },
+  "pondCandidate": {
+    "x": 868,
+    "y": 580,
+    "w": 408,
+    "h": 304
+  },
+  "fishingBank": [
+    844,
+    780
+  ],
+  "bobber": [
+    904,
+    774
+  ],
+  "portalEnabled": false,
+  "portalIdProposal": "meadow.north.lowpass.candidate",
+  "animalAnchors": [
+    {
+      "x": 304,
+      "y": 248,
+      "landReachable": true,
+      "blocked": false,
+      "water": false
+    },
+    {
+      "x": 533,
+      "y": 237,
+      "landReachable": true,
+      "blocked": false,
+      "water": false
+    },
+    {
+      "x": 612,
+      "y": 296,
+      "landReachable": true,
+      "blocked": false,
+      "water": false
+    },
+    {
+      "x": 652,
+      "y": 398,
+      "landReachable": true,
+      "blocked": false,
+      "water": false
+    },
+    {
+      "x": 745,
+      "y": 520,
+      "landReachable": true,
+      "blocked": false,
+      "water": false
+    },
+    {
+      "x": 806,
+      "y": 650,
+      "landReachable": true,
+      "blocked": false,
+      "water": false
+    },
+    {
+      "x": 844,
+      "y": 780,
+      "landReachable": true,
+      "blocked": false,
+      "water": false
+    },
+    {
+      "x": 848,
+      "y": 763,
+      "landReachable": true,
+      "blocked": false,
+      "water": false
+    },
+    {
+      "x": 858,
+      "y": 774,
+      "landReachable": false,
+      "blocked": true,
+      "water": false
+    },
+    {
+      "x": 904,
+      "y": 774,
+      "landReachable": false,
+      "blocked": true,
+      "water": true
+    }
+  ]
+}
