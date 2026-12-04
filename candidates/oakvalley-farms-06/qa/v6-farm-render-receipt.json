@@ -1,0 +1,307 @@
+{
+  "candidateId": "WORLD-OAKVALLEY-FARMS-06",
+  "bundleSha256": "0ca3228009b364f6691057cf0fbfb4d4037ba91af6e56f35009bc3e28f7decac",
+  "sourceScripts": {
+    "runtime.js": "a84a61a0806271ea790dce480834bac3804e52cc279529063a16f1761084c6db",
+    "quest-bridge.js": "cbd01c16b1481c54b7c6a833ac7ef084f560fffc890decefa9227929637c43e1",
+    "source-quest-engine.js": "c8f4830729e245ea15bd9fe3a2061e88c423690edbd9dca89dc7a02b622fddcd",
+    "index.template.html": "234fc21502504b551db79336800e362726a6753cc0501506cae0a204a3f9ac14"
+  },
+  "plots": [
+    {
+      "id": "west",
+      "bounds": {
+        "x": 272,
+        "y": 592,
+        "w": 64,
+        "h": 64
+      },
+      "viewPoint": {
+        "x": 304,
+        "y": 656
+      },
+      "crop": {
+        "x": 240,
+        "y": 560,
+        "w": 144,
+        "h": 128
+      }
+    },
+    {
+      "id": "south",
+      "bounds": {
+        "x": 520,
+        "y": 768,
+        "w": 64,
+        "h": 64
+      },
+      "viewPoint": {
+        "x": 552,
+        "y": 832
+      },
+      "crop": {
+        "x": 488,
+        "y": 736,
+        "w": 144,
+        "h": 128
+      }
+    },
+    {
+      "id": "north",
+      "bounds": {
+        "x": 928,
+        "y": 192,
+        "w": 80,
+        "h": 64
+      },
+      "viewPoint": {
+        "x": 1008,
+        "y": 256
+      },
+      "crop": {
+        "x": 896,
+        "y": 160,
+        "w": 160,
+        "h": 128
+      }
+    },
+    {
+      "id": "bridge",
+      "bounds": {
+        "x": 1136,
+        "y": 304,
+        "w": 160,
+        "h": 48
+      },
+      "viewPoint": {
+        "x": 1216,
+        "y": 328
+      },
+      "crop": {
+        "x": 1104,
+        "y": 272,
+        "w": 224,
+        "h": 112
+      }
+    }
+  ],
+  "captures": [
+    {
+      "file": "v6-farms-full-map.png",
+      "sha256": "9c00fae8555361c52a19db1fc215c4541dd2def8cd1f2336ee479a9a24100804",
+      "kind": "actual-runtime-full-map-export",
+      "playerDrawn": false,
+      "width": 1440,
+      "height": 1008
+    },
+    {
+      "file": "v6-farm-west-detail-2x.png",
+      "sha256": "7c3ce1896bae46318e85bae2e95d6e22120da87dfd5e08d72b182629e4a71b3c",
+      "kind": "integer-enlarged-crop-of-actual-runtime-export",
+      "sourceSha256": "9c00fae8555361c52a19db1fc215c4541dd2def8cd1f2336ee479a9a24100804",
+      "crop": {
+        "x": 240,
+        "y": 560,
+        "w": 144,
+        "h": 128
+      },
+      "integerScale": 2,
+      "logicalTilePx": 16
+    },
+    {
+      "file": "v6-farm-west-detail-4x.png",
+      "sha256": "9a1e376e5e5dfbf14624f4510e96cf70957dc55b8ac9c3f05753cea0cd32336d",
+      "kind": "integer-enlarged-crop-of-actual-runtime-export",
+      "sourceSha256": "9c00fae8555361c52a19db1fc215c4541dd2def8cd1f2336ee479a9a24100804",
+      "crop": {
+        "x": 240,
+        "y": 560,
+        "w": 144,
+        "h": 128
+      },
+      "integerScale": 4,
+      "logicalTilePx": 16
+    },
+    {
+      "file": "v6-farm-west-camera.png",
+      "sha256": "5f49cad8a2c6d1b36351d1f32dcaaf45712f8d7fd92b48becd09051bb9ae93c5",
+      "kind": "actual-runtime-camera-inspection",
+      "requestedViewPoint": {
+        "x": 304,
+        "y": 656
+      },
+      "player": {
+        "x": 304,
+        "y": 656,
+        "z": 0,
+        "facing": "S",
+        "moving": false
+      },
+      "camera": {
+        "x": 0,
+        "y": 394.98,
+        "zoom": 2,
+        "w": 720,
+        "h": 421
+      }
+    },
+    {
+      "file": "v6-farm-south-detail-2x.png",
+      "sha256": "7dc8708c739469bc34be69204deccbeb60bb38b7f9d70f9ffebab27f63793a9c",
+      "kind": "integer-enlarged-crop-of-actual-runtime-export",
+      "sourceSha256": "9c00fae8555361c52a19db1fc215c4541dd2def8cd1f2336ee479a9a24100804",
+      "crop": {
+        "x": 488,
+        "y": 736,
+        "w": 144,
+        "h": 128
+      },
+      "integerScale": 2,
+      "logicalTilePx": 16
+    },
+    {
+      "file": "v6-farm-south-detail-4x.png",
+      "sha256": "bb40fe1dc4616df7969a18a19c706abe575915a7d7e0a0fa63f894c84364851b",
+      "kind": "integer-enlarged-crop-of-actual-runtime-export",
+      "sourceSha256": "9c00fae8555361c52a19db1fc215c4541dd2def8cd1f2336ee479a9a24100804",
+      "crop": {
+        "x": 488,
+        "y": 736,
+        "w": 144,
+        "h": 128
+      },
+      "integerScale": 4,
+      "logicalTilePx": 16
+    },
+    {
+      "file": "v6-farm-south-camera.png",
+      "sha256": "0624e1aee4df1833c3d3e8e22707c642d4c447ef4680b09c54c01df5d38f750d",
+      "kind": "actual-runtime-camera-inspection",
+      "requestedViewPoint": {
+        "x": 552,
+        "y": 832
+      },
+      "player": {
+        "x": 552,
+        "y": 832,
+        "z": 0,
+        "facing": "S",
+        "moving": false
+      },
+      "camera": {
+        "x": 192,
+        "y": 570.98,
+        "zoom": 2,
+        "w": 720,
+        "h": 421
+      }
+    },
+    {
+      "file": "v6-farm-north-detail-2x.png",
+      "sha256": "3aead4ed9540ff0692d89b7a4227a4df687e56d0db95ea79e44bb1513dbecd66",
+      "kind": "integer-enlarged-crop-of-actual-runtime-export",
+      "sourceSha256": "9c00fae8555361c52a19db1fc215c4541dd2def8cd1f2336ee479a9a24100804",
+      "crop": {
+        "x": 896,
+        "y": 160,
+        "w": 160,
+        "h": 128
+      },
+      "integerScale": 2,
+      "logicalTilePx": 16
+    },
+    {
+      "file": "v6-farm-north-detail-4x.png",
+      "sha256": "3af62d6a8a0556a46dc5218fa052c2f93e28ed745dca87bc0be9654ea76c603d",
+      "kind": "integer-enlarged-crop-of-actual-runtime-export",
+      "sourceSha256": "9c00fae8555361c52a19db1fc215c4541dd2def8cd1f2336ee479a9a24100804",
+      "crop": {
+        "x": 896,
+        "y": 160,
+        "w": 160,
+        "h": 128
+      },
+      "integerScale": 4,
+      "logicalTilePx": 16
+    },
+    {
+      "file": "v6-farm-north-camera.png",
+      "sha256": "5d2dad9fa9f83d791f23d183075ed3c81a70618d070cdce4e5db171e31f9d9ae",
+      "kind": "actual-runtime-camera-inspection",
+      "requestedViewPoint": {
+        "x": 1008,
+        "y": 256
+      },
+      "player": {
+        "x": 1008,
+        "y": 256,
+        "z": 0,
+        "facing": "S",
+        "moving": false
+      },
+      "camera": {
+        "x": 648,
+        "y": 0,
+        "zoom": 2,
+        "w": 720,
+        "h": 421
+      }
+    },
+    {
+      "file": "v6-farm-bridge-detail-2x.png",
+      "sha256": "be0049b8bca2391a27b6e4caef4f201b42fd51f1688e8d819fe5db357e1f6261",
+      "kind": "integer-enlarged-crop-of-actual-runtime-export",
+      "sourceSha256": "9c00fae8555361c52a19db1fc215c4541dd2def8cd1f2336ee479a9a24100804",
+      "crop": {
+        "x": 1104,
+        "y": 272,
+        "w": 224,
+        "h": 112
+      },
+      "integerScale": 2,
+      "logicalTilePx": 16
+    },
+    {
+      "file": "v6-farm-bridge-detail-4x.png",
+      "sha256": "32ea23830589965b32c79c094e0db727605d9454758427e00b5c4dc154338a24",
+      "kind": "integer-enlarged-crop-of-actual-runtime-export",
+      "sourceSha256": "9c00fae8555361c52a19db1fc215c4541dd2def8cd1f2336ee479a9a24100804",
+      "crop": {
+        "x": 1104,
+        "y": 272,
+        "w": 224,
+        "h": 112
+      },
+      "integerScale": 4,
+      "logicalTilePx": 16
+    },
+    {
+      "file": "v6-farm-bridge-camera.png",
+      "sha256": "be2f00c85fd4dd147188a48f70ddac6b8968034f2b314711a4f626706d5d97ac",
+      "kind": "actual-runtime-camera-inspection",
+      "requestedViewPoint": {
+        "x": 1216,
+        "y": 328
+      },
+      "player": {
+        "x": 1216,
+        "y": 328,
+        "z": 0,
+        "facing": "S",
+        "moving": false
+      },
+      "camera": {
+        "x": 720,
+        "y": 66.98000000000002,
+        "zoom": 2,
+        "w": 720,
+        "h": 421
+      }
+    }
+  ],
+  "browserVerified": false,
+  "graphicsMocked": false,
+  "navigationTestedByThisScript": false,
+  "inspectionCamerasUseWarp": true,
+  "originalsModified": false
+}

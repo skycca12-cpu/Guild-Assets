@@ -1,0 +1,759 @@
+{
+  "assets": [
+    {
+      "id": "ov6_road_edges_0",
+      "version": 1,
+      "category": "terrain",
+      "source": {
+        "pack": "A04",
+        "file": "ov6_road_edges_0.png",
+        "url": "oakv6/terrain/ov6_road_edges_0.png",
+        "hash": "3c9c2c55faab80f27437e1a1f722ce322d8d1e5e9bde177536dd9b3f00cb8427"
+      },
+      "logicalSize": {
+        "w": 240,
+        "h": 176
+      },
+      "originalSize": {
+        "w": 480,
+        "h": 352
+      },
+      "pivot": {
+        "x": 0,
+        "y": 0
+      },
+      "pixelScale": {
+        "sourceNativeTilePx": 16,
+        "logicalTilePx": 16,
+        "exportedTilePx": 32,
+        "resampling": "nearest_integer_2x_only"
+      },
+      "supportedDirections": [
+        "S"
+      ],
+      "allowFlipX": false,
+      "directionalSprites": {
+        "S": {
+          "url": "oakv6/terrain/ov6_road_edges_0.png"
+        }
+      },
+      "collisionByDirection": {
+        "S": []
+      },
+      "height": 0,
+      "renderPass": "ground",
+      "layerGroup": "ground",
+      "ySort": false,
+      "foreground": false,
+      "elevationPolicy": {
+        "blocksMovement": false
+      },
+      "connectionRules": {
+        "tileLogicalPx": 16,
+        "tilePngPx": 32,
+        "mask": "1 NW + 2 NE + 4 SE + 8 SW outside path",
+        "validMasks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          6,
+          7,
+          8,
+          9,
+          11,
+          12,
+          13,
+          14
+        ],
+        "slotColumns": 15,
+        "slotCount": 164,
+        "worldContinuous": true,
+        "contourSpanPx": [
+          32,
+          64
+        ],
+        "inwardRangePx": [
+          0,
+          6
+        ],
+        "rule": "old alpha intersect source-derived broad inward contour; no outward path expansion",
+        "height": 0
+      },
+      "sourceParts": [
+        {
+          "pack": "A04",
+          "archiveSha256": "d704da1ace748ae5d6dd26a2e821e88ab0b3192b456e708f2140645f1660d36b",
+          "file": "Environment/Tilesets/Floors_Tiles.png",
+          "fileSha256": "9c30bb02ff1f776ed6a036270af63d9ad2e369c37c68440f28b1a87ad0d44891",
+          "rect": {
+            "x": 176,
+            "y": 160,
+            "w": 16,
+            "h": 16
+          },
+          "role": "unchanged soil RGB",
+          "rgbRecolored": false
+        },
+        {
+          "pack": "A04",
+          "archiveSha256": "d704da1ace748ae5d6dd26a2e821e88ab0b3192b456e708f2140645f1660d36b",
+          "file": "Environment/Tilesets/Floors_Tiles.png",
+          "fileSha256": "9c30bb02ff1f776ed6a036270af63d9ad2e369c37c68440f28b1a87ad0d44891",
+          "rect": {
+            "x": 224,
+            "y": 32,
+            "w": 16,
+            "h": 16
+          },
+          "role": "native alpha profile",
+          "rgbRecolored": false
+        },
+        {
+          "pack": "A04",
+          "archiveSha256": "d704da1ace748ae5d6dd26a2e821e88ab0b3192b456e708f2140645f1660d36b",
+          "file": "Environment/Tilesets/Floors_Tiles.png",
+          "fileSha256": "9c30bb02ff1f776ed6a036270af63d9ad2e369c37c68440f28b1a87ad0d44891",
+          "rect": {
+            "x": 160,
+            "y": 32,
+            "w": 16,
+            "h": 16
+          },
+          "role": "native alpha profile",
+          "rgbRecolored": false
+        },
+        {
+          "pack": "A04",
+          "archiveSha256": "d704da1ace748ae5d6dd26a2e821e88ab0b3192b456e708f2140645f1660d36b",
+          "file": "Environment/Tilesets/Floors_Tiles.png",
+          "fileSha256": "9c30bb02ff1f776ed6a036270af63d9ad2e369c37c68440f28b1a87ad0d44891",
+          "rect": {
+            "x": 192,
+            "y": 64,
+            "w": 16,
+            "h": 16
+          },
+          "role": "native alpha profile",
+          "rgbRecolored": false
+        },
+        {
+          "pack": "A04",
+          "archiveSha256": "d704da1ace748ae5d6dd26a2e821e88ab0b3192b456e708f2140645f1660d36b",
+          "file": "Environment/Tilesets/Floors_Tiles.png",
+          "fileSha256": "9c30bb02ff1f776ed6a036270af63d9ad2e369c37c68440f28b1a87ad0d44891",
+          "rect": {
+            "x": 192,
+            "y": 0,
+            "w": 16,
+            "h": 16
+          },
+          "role": "native alpha profile",
+          "rgbRecolored": false
+        }
+      ],
+      "newOriginalArtCount": 0,
+      "rgbRecolored": false,
+      "status": "candidate_technical_alpha_adapter",
+      "approvalStatus": "pending",
+      "distribution": "private_only",
+      "licenseStatus": "local_allowed"
+    },
+    {
+      "id": "ov6_road_edges_1",
+      "version": 1,
+      "category": "terrain",
+      "source": {
+        "pack": "A04",
+        "file": "ov6_road_edges_1.png",
+        "url": "oakv6/terrain/ov6_road_edges_1.png",
+        "hash": "71a593f0e49334ae7147b3af2470d051d4da4642a57e7843d20269bbdf01d1a6"
+      },
+      "logicalSize": {
+        "w": 240,
+        "h": 192
+      },
+      "originalSize": {
+        "w": 480,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0,
+        "y": 0
+      },
+      "pixelScale": {
+        "sourceNativeTilePx": 16,
+        "logicalTilePx": 16,
+        "exportedTilePx": 32,
+        "resampling": "nearest_integer_2x_only"
+      },
+      "supportedDirections": [
+        "S"
+      ],
+      "allowFlipX": false,
+      "directionalSprites": {
+        "S": {
+          "url": "oakv6/terrain/ov6_road_edges_1.png"
+        }
+      },
+      "collisionByDirection": {
+        "S": []
+      },
+      "height": 0,
+      "renderPass": "ground",
+      "layerGroup": "ground",
+      "ySort": false,
+      "foreground": false,
+      "elevationPolicy": {
+        "blocksMovement": false
+      },
+      "connectionRules": {
+        "tileLogicalPx": 16,
+        "tilePngPx": 32,
+        "mask": "1 NW + 2 NE + 4 SE + 8 SW outside path",
+        "validMasks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          6,
+          7,
+          8,
+          9,
+          11,
+          12,
+          13,
+          14
+        ],
+        "slotColumns": 15,
+        "slotCount": 173,
+        "worldContinuous": true,
+        "contourSpanPx": [
+          32,
+          64
+        ],
+        "inwardRangePx": [
+          0,
+          6
+        ],
+        "rule": "old alpha intersect source-derived broad inward contour; no outward path expansion",
+        "height": 0
+      },
+      "sourceParts": [
+        {
+          "pack": "A04",
+          "archiveSha256": "d704da1ace748ae5d6dd26a2e821e88ab0b3192b456e708f2140645f1660d36b",
+          "file": "Environment/Tilesets/Floors_Tiles.png",
+          "fileSha256": "9c30bb02ff1f776ed6a036270af63d9ad2e369c37c68440f28b1a87ad0d44891",
+          "rect": {
+            "x": 192,
+            "y": 160,
+            "w": 16,
+            "h": 16
+          },
+          "role": "unchanged soil RGB",
+          "rgbRecolored": false
+        },
+        {
+          "pack": "A04",
+          "archiveSha256": "d704da1ace748ae5d6dd26a2e821e88ab0b3192b456e708f2140645f1660d36b",
+          "file": "Environment/Tilesets/Floors_Tiles.png",
+          "fileSha256": "9c30bb02ff1f776ed6a036270af63d9ad2e369c37c68440f28b1a87ad0d44891",
+          "rect": {
+            "x": 224,
+            "y": 32,
+            "w": 16,
+            "h": 16
+          },
+          "role": "native alpha profile",
+          "rgbRecolored": false
+        },
+        {
+          "pack": "A04",
+          "archiveSha256": "d704da1ace748ae5d6dd26a2e821e88ab0b3192b456e708f2140645f1660d36b",
+          "file": "Environment/Tilesets/Floors_Tiles.png",
+          "fileSha256": "9c30bb02ff1f776ed6a036270af63d9ad2e369c37c68440f28b1a87ad0d44891",
+          "rect": {
+            "x": 160,
+            "y": 32,
+            "w": 16,
+            "h": 16
+          },
+          "role": "native alpha profile",
+          "rgbRecolored": false
+        },
+        {
+          "pack": "A04",
+          "archiveSha256": "d704da1ace748ae5d6dd26a2e821e88ab0b3192b456e708f2140645f1660d36b",
+          "file": "Environment/Tilesets/Floors_Tiles.png",
+          "fileSha256": "9c30bb02ff1f776ed6a036270af63d9ad2e369c37c68440f28b1a87ad0d44891",
+          "rect": {
+            "x": 192,
+            "y": 64,
+            "w": 16,
+            "h": 16
+          },
+          "role": "native alpha profile",
+          "rgbRecolored": false
+        },
+        {
+          "pack": "A04",
+          "archiveSha256": "d704da1ace748ae5d6dd26a2e821e88ab0b3192b456e708f2140645f1660d36b",
+          "file": "Environment/Tilesets/Floors_Tiles.png",
+          "fileSha256": "9c30bb02ff1f776ed6a036270af63d9ad2e369c37c68440f28b1a87ad0d44891",
+          "rect": {
+            "x": 192,
+            "y": 0,
+            "w": 16,
+            "h": 16
+          },
+          "role": "native alpha profile",
+          "rgbRecolored": false
+        }
+      ],
+      "newOriginalArtCount": 0,
+      "rgbRecolored": false,
+      "status": "candidate_technical_alpha_adapter",
+      "approvalStatus": "pending",
+      "distribution": "private_only",
+      "licenseStatus": "local_allowed"
+    },
+    {
+      "id": "ov6_road_edges_2",
+      "version": 1,
+      "category": "terrain",
+      "source": {
+        "pack": "A04",
+        "file": "ov6_road_edges_2.png",
+        "url": "oakv6/terrain/ov6_road_edges_2.png",
+        "hash": "e5734537ec7eec0094848f5e257ed478b0ccaff6ddcb2d53e9b1dda8563c855d"
+      },
+      "logicalSize": {
+        "w": 240,
+        "h": 192
+      },
+      "originalSize": {
+        "w": 480,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0,
+        "y": 0
+      },
+      "pixelScale": {
+        "sourceNativeTilePx": 16,
+        "logicalTilePx": 16,
+        "exportedTilePx": 32,
+        "resampling": "nearest_integer_2x_only"
+      },
+      "supportedDirections": [
+        "S"
+      ],
+      "allowFlipX": false,
+      "directionalSprites": {
+        "S": {
+          "url": "oakv6/terrain/ov6_road_edges_2.png"
+        }
+      },
+      "collisionByDirection": {
+        "S": []
+      },
+      "height": 0,
+      "renderPass": "ground",
+      "layerGroup": "ground",
+      "ySort": false,
+      "foreground": false,
+      "elevationPolicy": {
+        "blocksMovement": false
+      },
+      "connectionRules": {
+        "tileLogicalPx": 16,
+        "tilePngPx": 32,
+        "mask": "1 NW + 2 NE + 4 SE + 8 SW outside path",
+        "validMasks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          6,
+          7,
+          8,
+          9,
+          11,
+          12,
+          13,
+          14
+        ],
+        "slotColumns": 15,
+        "slotCount": 172,
+        "worldContinuous": true,
+        "contourSpanPx": [
+          32,
+          64
+        ],
+        "inwardRangePx": [
+          0,
+          6
+        ],
+        "rule": "old alpha intersect source-derived broad inward contour; no outward path expansion",
+        "height": 0
+      },
+      "sourceParts": [
+        {
+          "pack": "A04",
+          "archiveSha256": "d704da1ace748ae5d6dd26a2e821e88ab0b3192b456e708f2140645f1660d36b",
+          "file": "Environment/Tilesets/Floors_Tiles.png",
+          "fileSha256": "9c30bb02ff1f776ed6a036270af63d9ad2e369c37c68440f28b1a87ad0d44891",
+          "rect": {
+            "x": 208,
+            "y": 160,
+            "w": 16,
+            "h": 16
+          },
+          "role": "unchanged soil RGB",
+          "rgbRecolored": false
+        },
+        {
+          "pack": "A04",
+          "archiveSha256": "d704da1ace748ae5d6dd26a2e821e88ab0b3192b456e708f2140645f1660d36b",
+          "file": "Environment/Tilesets/Floors_Tiles.png",
+          "fileSha256": "9c30bb02ff1f776ed6a036270af63d9ad2e369c37c68440f28b1a87ad0d44891",
+          "rect": {
+            "x": 224,
+            "y": 32,
+            "w": 16,
+            "h": 16
+          },
+          "role": "native alpha profile",
+          "rgbRecolored": false
+        },
+        {
+          "pack": "A04",
+          "archiveSha256": "d704da1ace748ae5d6dd26a2e821e88ab0b3192b456e708f2140645f1660d36b",
+          "file": "Environment/Tilesets/Floors_Tiles.png",
+          "fileSha256": "9c30bb02ff1f776ed6a036270af63d9ad2e369c37c68440f28b1a87ad0d44891",
+          "rect": {
+            "x": 160,
+            "y": 32,
+            "w": 16,
+            "h": 16
+          },
+          "role": "native alpha profile",
+          "rgbRecolored": false
+        },
+        {
+          "pack": "A04",
+          "archiveSha256": "d704da1ace748ae5d6dd26a2e821e88ab0b3192b456e708f2140645f1660d36b",
+          "file": "Environment/Tilesets/Floors_Tiles.png",
+          "fileSha256": "9c30bb02ff1f776ed6a036270af63d9ad2e369c37c68440f28b1a87ad0d44891",
+          "rect": {
+            "x": 192,
+            "y": 64,
+            "w": 16,
+            "h": 16
+          },
+          "role": "native alpha profile",
+          "rgbRecolored": false
+        },
+        {
+          "pack": "A04",
+          "archiveSha256": "d704da1ace748ae5d6dd26a2e821e88ab0b3192b456e708f2140645f1660d36b",
+          "file": "Environment/Tilesets/Floors_Tiles.png",
+          "fileSha256": "9c30bb02ff1f776ed6a036270af63d9ad2e369c37c68440f28b1a87ad0d44891",
+          "rect": {
+            "x": 192,
+            "y": 0,
+            "w": 16,
+            "h": 16
+          },
+          "role": "native alpha profile",
+          "rgbRecolored": false
+        }
+      ],
+      "newOriginalArtCount": 0,
+      "rgbRecolored": false,
+      "status": "candidate_technical_alpha_adapter",
+      "approvalStatus": "pending",
+      "distribution": "private_only",
+      "licenseStatus": "local_allowed"
+    },
+    {
+      "id": "ov6_farm_edges",
+      "version": 1,
+      "category": "terrain",
+      "source": {
+        "pack": "A04",
+        "file": "ov6_farm_edges.png",
+        "url": "oakv6/terrain/ov6_farm_edges.png",
+        "hash": "40ebd6038dba749b6fbd08316c5e163aa6fde2eef59d88a93bfe15b7a57957b5"
+      },
+      "logicalSize": {
+        "w": 208,
+        "h": 64
+      },
+      "originalSize": {
+        "w": 416,
+        "h": 128
+      },
+      "pivot": {
+        "x": 0,
+        "y": 0
+      },
+      "pixelScale": {
+        "sourceNativeTilePx": 16,
+        "logicalTilePx": 16,
+        "exportedTilePx": 32,
+        "resampling": "nearest_integer_2x_only"
+      },
+      "supportedDirections": [
+        "S"
+      ],
+      "allowFlipX": false,
+      "directionalSprites": {
+        "S": {
+          "url": "oakv6/terrain/ov6_farm_edges.png"
+        }
+      },
+      "collisionByDirection": {
+        "S": []
+      },
+      "height": 0,
+      "renderPass": "ground",
+      "layerGroup": "ground",
+      "ySort": false,
+      "foreground": false,
+      "elevationPolicy": {
+        "blocksMovement": false
+      },
+      "connectionRules": {
+        "tileLogicalPx": 16,
+        "tilePngPx": 32,
+        "slotColumns": 13,
+        "slotRows": 4,
+        "slots": 52,
+        "rule": "broad inward side contours intersect unequal native corner alpha; crop-root 3x3 protection; unchanged agricultural footprint",
+        "height": 0
+      },
+      "sourceParts": [
+        {
+          "pack": "A04",
+          "archiveSha256": "d704da1ace748ae5d6dd26a2e821e88ab0b3192b456e708f2140645f1660d36b",
+          "file": "Environment/Tilesets/Floors_Tiles.png",
+          "fileSha256": "9c30bb02ff1f776ed6a036270af63d9ad2e369c37c68440f28b1a87ad0d44891",
+          "rect": {
+            "x": 176,
+            "y": 176,
+            "w": 16,
+            "h": 16
+          },
+          "role": "unchanged farm RGB",
+          "rgbRecolored": false
+        },
+        {
+          "pack": "A04",
+          "archiveSha256": "d704da1ace748ae5d6dd26a2e821e88ab0b3192b456e708f2140645f1660d36b",
+          "file": "Environment/Tilesets/Floors_Tiles.png",
+          "fileSha256": "9c30bb02ff1f776ed6a036270af63d9ad2e369c37c68440f28b1a87ad0d44891",
+          "rect": {
+            "x": 224,
+            "y": 32,
+            "w": 16,
+            "h": 16
+          },
+          "role": "native alpha profile",
+          "rgbRecolored": false
+        },
+        {
+          "pack": "A04",
+          "archiveSha256": "d704da1ace748ae5d6dd26a2e821e88ab0b3192b456e708f2140645f1660d36b",
+          "file": "Environment/Tilesets/Floors_Tiles.png",
+          "fileSha256": "9c30bb02ff1f776ed6a036270af63d9ad2e369c37c68440f28b1a87ad0d44891",
+          "rect": {
+            "x": 160,
+            "y": 32,
+            "w": 16,
+            "h": 16
+          },
+          "role": "native alpha profile",
+          "rgbRecolored": false
+        },
+        {
+          "pack": "A04",
+          "archiveSha256": "d704da1ace748ae5d6dd26a2e821e88ab0b3192b456e708f2140645f1660d36b",
+          "file": "Environment/Tilesets/Floors_Tiles.png",
+          "fileSha256": "9c30bb02ff1f776ed6a036270af63d9ad2e369c37c68440f28b1a87ad0d44891",
+          "rect": {
+            "x": 192,
+            "y": 64,
+            "w": 16,
+            "h": 16
+          },
+          "role": "native alpha profile",
+          "rgbRecolored": false
+        },
+        {
+          "pack": "A04",
+          "archiveSha256": "d704da1ace748ae5d6dd26a2e821e88ab0b3192b456e708f2140645f1660d36b",
+          "file": "Environment/Tilesets/Floors_Tiles.png",
+          "fileSha256": "9c30bb02ff1f776ed6a036270af63d9ad2e369c37c68440f28b1a87ad0d44891",
+          "rect": {
+            "x": 192,
+            "y": 0,
+            "w": 16,
+            "h": 16
+          },
+          "role": "native alpha profile",
+          "rgbRecolored": false
+        },
+        {
+          "pack": "A04",
+          "archiveSha256": "d704da1ace748ae5d6dd26a2e821e88ab0b3192b456e708f2140645f1660d36b",
+          "file": "Environment/Tilesets/Floors_Tiles.png",
+          "fileSha256": "9c30bb02ff1f776ed6a036270af63d9ad2e369c37c68440f28b1a87ad0d44891",
+          "rect": {
+            "x": 208,
+            "y": 48,
+            "w": 16,
+            "h": 16
+          },
+          "role": "native corner alpha only",
+          "rgbRecolored": false
+        },
+        {
+          "pack": "A04",
+          "archiveSha256": "d704da1ace748ae5d6dd26a2e821e88ab0b3192b456e708f2140645f1660d36b",
+          "file": "Environment/Tilesets/Floors_Tiles.png",
+          "fileSha256": "9c30bb02ff1f776ed6a036270af63d9ad2e369c37c68440f28b1a87ad0d44891",
+          "rect": {
+            "x": 176,
+            "y": 48,
+            "w": 16,
+            "h": 16
+          },
+          "role": "native corner alpha only",
+          "rgbRecolored": false
+        },
+        {
+          "pack": "A04",
+          "archiveSha256": "d704da1ace748ae5d6dd26a2e821e88ab0b3192b456e708f2140645f1660d36b",
+          "file": "Environment/Tilesets/Floors_Tiles.png",
+          "fileSha256": "9c30bb02ff1f776ed6a036270af63d9ad2e369c37c68440f28b1a87ad0d44891",
+          "rect": {
+            "x": 208,
+            "y": 16,
+            "w": 16,
+            "h": 16
+          },
+          "role": "native corner alpha only",
+          "rgbRecolored": false
+        }
+      ],
+      "newOriginalArtCount": 0,
+      "rgbRecolored": false,
+      "status": "candidate_technical_alpha_adapter",
+      "approvalStatus": "pending",
+      "distribution": "private_only",
+      "licenseStatus": "local_allowed"
+    },
+    {
+      "id": "ov6_bridge_native_ends",
+      "version": 1,
+      "category": "terrain",
+      "source": {
+        "pack": "A04",
+        "file": "ov6_bridge_native_ends.png",
+        "url": "oakv6/terrain/ov6_bridge_native_ends.png",
+        "hash": "ca0bda60c1c1decb9a002dcd0fc5fe1c2230c262e8116fcad7bc59f615051734"
+      },
+      "logicalSize": {
+        "w": 32,
+        "h": 16
+      },
+      "originalSize": {
+        "w": 64,
+        "h": 32
+      },
+      "pivot": {
+        "x": 0,
+        "y": 0
+      },
+      "pixelScale": {
+        "sourceNativeTilePx": 16,
+        "logicalTilePx": 16,
+        "exportedTilePx": 32,
+        "resampling": "nearest_integer_2x_only"
+      },
+      "supportedDirections": [
+        "S"
+      ],
+      "allowFlipX": false,
+      "directionalSprites": {
+        "S": {
+          "url": "oakv6/terrain/ov6_bridge_native_ends.png"
+        }
+      },
+      "collisionByDirection": {
+        "S": []
+      },
+      "height": 0,
+      "renderPass": "ground",
+      "layerGroup": "ground",
+      "ySort": false,
+      "foreground": false,
+      "elevationPolicy": {
+        "blocksMovement": false
+      },
+      "connectionRules": {
+        "tileLogicalPx": 16,
+        "tilePngPx": 32,
+        "slots": [
+          "left landing",
+          "right landing"
+        ],
+        "rule": "source RGBA only; structural core and rails unchanged",
+        "height": 0
+      },
+      "sourceParts": [
+        {
+          "pack": "A04",
+          "archiveSha256": "d704da1ace748ae5d6dd26a2e821e88ab0b3192b456e708f2140645f1660d36b",
+          "file": "Environment/Tilesets/Floors_Tiles.png",
+          "fileSha256": "9c30bb02ff1f776ed6a036270af63d9ad2e369c37c68440f28b1a87ad0d44891",
+          "rect": {
+            "x": 144,
+            "y": 32,
+            "w": 16,
+            "h": 16
+          },
+          "role": "RGB and original alpha",
+          "rgbRecolored": false
+        },
+        {
+          "pack": "A04",
+          "archiveSha256": "d704da1ace748ae5d6dd26a2e821e88ab0b3192b456e708f2140645f1660d36b",
+          "file": "Environment/Tilesets/Floors_Tiles.png",
+          "fileSha256": "9c30bb02ff1f776ed6a036270af63d9ad2e369c37c68440f28b1a87ad0d44891",
+          "rect": {
+            "x": 80,
+            "y": 32,
+            "w": 16,
+            "h": 16
+          },
+          "role": "RGB and original alpha",
+          "rgbRecolored": false
+        }
+      ],
+      "newOriginalArtCount": 0,
+      "rgbRecolored": false,
+      "status": "candidate_technical_alpha_adapter",
+      "approvalStatus": "pending",
+      "distribution": "private_only",
+      "licenseStatus": "local_allowed"
+    }
+  ],
+  "newOriginalArtCount": 0,
+  "status": "candidate_technical_adapters"
+}

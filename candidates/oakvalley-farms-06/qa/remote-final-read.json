@@ -1,0 +1,30 @@
+{
+  "candidateId": "WORLD-OAKVALLEY-FARMS-06",
+  "recordedAtUtc": "2026-12-04T16:14:11Z",
+  "userDate": "2026-12-05",
+  "readOnly": true,
+  "issueCommentCounts": {
+    "Guild-Assets#22": 26,
+    "Dungeon-Guild-Game#7": 4,
+    "Dungeon-Guild-Game#8": 8
+  },
+  "heads": {
+    "assetsMain": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37",
+    "candidateBeforePublication": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37",
+    "gameMain": "e5b7c876a08c5a58428c4726bf65336f2a715c2f",
+    "editor": "1cded477eb1cfb42643fbc20d96ae17f609a1348",
+    "land": "4227c41b5d0ac51f1f4c996ad5db0381d26b52b3"
+  },
+  "latestAssetsComment": "https://github.com/skycca12-cpu/Guild-Assets/issues/22#issuecomment-7416290229",
+  "newIndependentLandFeedback": {
+    "url": "https://github.com/skycca12-cpu/Dungeon-Guild-Game/issues/8#issuecomment-7416504278",
+    "observedCommentBodyRead": true,
+    "summary": "Separate C-LAND renderer farm rectangles and adjacency gaps flagged. Comment explicitly avoids FARMS-06 scope. It requests source-first boundary/furrow and neighbor-state correction, with no new production integration claim.",
+    "underlyingLandRendererCodeReexecutedInThisRecheck": false,
+    "notFixedByThisCandidate": true
+  },
+  "newEditorOrLandCommitObserved": false,
+  "newUserApprovalObserved": false,
+  "candidateLease": "https://github.com/skycca12-cpu/Guild-Assets/issues/22#issuecomment-7416290229",
+  "publicAssetsPosted": false
+}

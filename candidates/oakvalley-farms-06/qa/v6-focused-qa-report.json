@@ -1,0 +1,4576 @@
+{
+  "passed": true,
+  "candidateId": "WORLD-OAKVALLEY-FARMS-06",
+  "scope": "Terrain boundaries, three gardens, bridge material joins, relocated public furniture and two prop palette candidates",
+  "inputHashes": {
+    "bundle": "0ca3228009b364f6691057cf0fbfb4d4037ba91af6e56f35009bc3e28f7decac",
+    "baseV5Bundle": "0d9f60ec600ed036698962f9fe99c93333d9aeb441a763a1b8782f8bb14d6561",
+    "doorContract": "e0b8fadc143c39d269212c8ac3d96b851636c583cbdf0ed8c6bd797cdc6eb6a9",
+    "layoutManifest": "d2f0b06c350a2e731017cdd4ca6c008135a0d4065d7e86f27babc4f4de37e2ea",
+    "terrainManifest": "829cda36bf134e63b9948c2a58cb7e361b9bd1122bc95b51891bd20fd7650102",
+    "test": "9f4a119a0087d3fb5762c489959e52570063fe83de2ac9422f666bf666bb7a09",
+    "host": "92764320f399713abe952ccf207acbbb88cd5d061d446cb35950af5d2849f818",
+    "layoutTest": "8672360ab77189d6898393a5be9a96f16ab200ed21c89a1d301432bb0e61575b",
+    "captureScript": "5b2e86170ae9402f993a140af0b8ec0fce148493afc2c5348ac0aee26372ed13",
+    "runtime.js": "a84a61a0806271ea790dce480834bac3804e52cc279529063a16f1761084c6db",
+    "quest-bridge.js": "cbd01c16b1481c54b7c6a833ac7ef084f560fffc890decefa9227929637c43e1",
+    "source-quest-engine.js": "c8f4830729e245ea15bd9fe3a2061e88c423690edbd9dca89dc7a02b622fddcd",
+    "index.template.html": "234fc21502504b551db79336800e362726a6753cc0501506cae0a204a3f9ac14"
+  },
+  "preservedOtherRegions": [
+    "guild_estate",
+    "sunlit_meadow",
+    "meadow_farm_lake",
+    "outer_forest",
+    "deep_forest",
+    "broken_lilith_altar",
+    "mountain_foothills",
+    "mountain_pass",
+    "dwarf_ruin_village",
+    "mine_entrance",
+    "ancient_battlefield",
+    "dying_forest",
+    "lich_tower",
+    "guild_hall",
+    "lich_tower_interior",
+    "oakvalley_inn_interior",
+    "oakvalley_shop_interior",
+    "oakvalley_workshop_interior",
+    "oakvalley_home_west_interior",
+    "oakvalley_home_south_interior"
+  ],
+  "preservedExistingImageKeys": 423,
+  "preservedOriginalAssets": 54,
+  "preservedObjectCount": 464,
+  "declaredObjectDeltaCount": 15,
+  "removedOutdoorTables": [
+    "oakv2_oak_market_stall_a02_0137",
+    "oakv2_oak_round_table_a04_0114",
+    "oakv2_oak_table_set_a02_0113"
+  ],
+  "existingCropDecorations": 39,
+  "cropObjectsAndImagesChanged": 0,
+  "changedWaypointIds": [
+    "rumor_board",
+    "water_seat",
+    "shop_goods"
+  ],
+  "groundCellsChanged": [
+    4158,
+    4159,
+    4160,
+    4247,
+    4248,
+    4249,
+    4250,
+    4337,
+    4338,
+    4339,
+    4428
+  ],
+  "collisionComparison": {
+    "samples": 22680,
+    "gridStepPx": 8,
+    "changed": 263,
+    "becameBlocked": 93,
+    "becamePassable": 147,
+    "blockerIdentityOnly": 23,
+    "outsideDeclaredChanges": 0,
+    "details": [
+      {
+        "x": 812,
+        "y": 324,
+        "before": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        },
+        "after": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_estate_a01_crate_0058"
+        }
+      },
+      {
+        "x": 820,
+        "y": 324,
+        "before": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        },
+        "after": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_estate_a01_crate_0058"
+        }
+      },
+      {
+        "x": 828,
+        "y": 324,
+        "before": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        },
+        "after": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_estate_a01_crate_0058"
+        }
+      },
+      {
+        "x": 836,
+        "y": 324,
+        "before": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        },
+        "after": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_estate_a01_crate_0058"
+        }
+      },
+      {
+        "x": 812,
+        "y": 332,
+        "before": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        },
+        "after": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_estate_a01_crate_0058"
+        }
+      },
+      {
+        "x": 820,
+        "y": 332,
+        "before": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        },
+        "after": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_estate_a01_crate_0058"
+        }
+      },
+      {
+        "x": 828,
+        "y": 332,
+        "before": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        },
+        "after": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_estate_a01_crate_0058"
+        }
+      },
+      {
+        "x": 836,
+        "y": 332,
+        "before": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        },
+        "after": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_estate_a01_crate_0058"
+        }
+      },
+      {
+        "x": 812,
+        "y": 340,
+        "before": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        },
+        "after": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_estate_a01_crate_0058"
+        }
+      },
+      {
+        "x": 820,
+        "y": 340,
+        "before": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        },
+        "after": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_estate_a01_crate_0058"
+        }
+      },
+      {
+        "x": 828,
+        "y": 340,
+        "before": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        },
+        "after": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_estate_a01_crate_0058"
+        }
+      },
+      {
+        "x": 836,
+        "y": 340,
+        "before": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        },
+        "after": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_estate_a01_crate_0058"
+        }
+      },
+      {
+        "x": 844,
+        "y": 340,
+        "before": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        },
+        "after": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_estate_a01_crate_0059"
+        }
+      },
+      {
+        "x": 852,
+        "y": 340,
+        "before": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        },
+        "after": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_estate_a01_crate_0059"
+        }
+      },
+      {
+        "x": 860,
+        "y": 340,
+        "before": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        },
+        "after": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_estate_a01_crate_0059"
+        }
+      },
+      {
+        "x": 836,
+        "y": 348,
+        "before": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        },
+        "after": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_estate_a01_crate_0059"
+        }
+      },
+      {
+        "x": 844,
+        "y": 348,
+        "before": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        },
+        "after": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_estate_a01_crate_0059"
+        }
+      },
+      {
+        "x": 852,
+        "y": 348,
+        "before": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        },
+        "after": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_estate_a01_crate_0059"
+        }
+      },
+      {
+        "x": 860,
+        "y": 348,
+        "before": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        },
+        "after": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_meadow_cart_a02_0057"
+        }
+      },
+      {
+        "x": 868,
+        "y": 348,
+        "before": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        },
+        "after": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_meadow_cart_a02_0057"
+        }
+      },
+      {
+        "x": 876,
+        "y": 348,
+        "before": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        },
+        "after": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_meadow_cart_a02_0057"
+        }
+      },
+      {
+        "x": 884,
+        "y": 348,
+        "before": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        },
+        "after": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_meadow_cart_a02_0057"
+        }
+      },
+      {
+        "x": 892,
+        "y": 348,
+        "before": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        },
+        "after": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_meadow_cart_a02_0057"
+        }
+      },
+      {
+        "x": 900,
+        "y": 348,
+        "before": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        },
+        "after": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_meadow_cart_a02_0057"
+        }
+      },
+      {
+        "x": 908,
+        "y": 348,
+        "before": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        },
+        "after": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_estate_barrel_a02_0060"
+        }
+      },
+      {
+        "x": 916,
+        "y": 348,
+        "before": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        },
+        "after": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_estate_barrel_a02_0060"
+        }
+      },
+      {
+        "x": 924,
+        "y": 348,
+        "before": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        },
+        "after": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_estate_barrel_a02_0060"
+        }
+      },
+      {
+        "x": 796,
+        "y": 356,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_market_stall_a02_0137"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 804,
+        "y": 356,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_market_stall_a02_0137"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 812,
+        "y": 356,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_market_stall_a02_0137"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 820,
+        "y": 356,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_market_stall_a02_0137"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 828,
+        "y": 356,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_market_stall_a02_0137"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 836,
+        "y": 356,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_market_stall_a02_0137"
+        },
+        "after": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_estate_a01_crate_0059"
+        }
+      },
+      {
+        "x": 844,
+        "y": 356,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_estate_a01_crate_0058"
+        },
+        "after": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_estate_a01_crate_0059"
+        }
+      },
+      {
+        "x": 852,
+        "y": 356,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_estate_a01_crate_0058"
+        },
+        "after": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_estate_a01_crate_0059"
+        }
+      },
+      {
+        "x": 860,
+        "y": 356,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_estate_a01_crate_0058"
+        },
+        "after": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_meadow_cart_a02_0057"
+        }
+      },
+      {
+        "x": 868,
+        "y": 356,
+        "before": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        },
+        "after": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_meadow_cart_a02_0057"
+        }
+      },
+      {
+        "x": 876,
+        "y": 356,
+        "before": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        },
+        "after": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_meadow_cart_a02_0057"
+        }
+      },
+      {
+        "x": 884,
+        "y": 356,
+        "before": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        },
+        "after": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_meadow_cart_a02_0057"
+        }
+      },
+      {
+        "x": 892,
+        "y": 356,
+        "before": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        },
+        "after": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_meadow_cart_a02_0057"
+        }
+      },
+      {
+        "x": 900,
+        "y": 356,
+        "before": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        },
+        "after": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_meadow_cart_a02_0057"
+        }
+      },
+      {
+        "x": 908,
+        "y": 356,
+        "before": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        },
+        "after": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_estate_barrel_a02_0060"
+        }
+      },
+      {
+        "x": 916,
+        "y": 356,
+        "before": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        },
+        "after": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_estate_barrel_a02_0060"
+        }
+      },
+      {
+        "x": 924,
+        "y": 356,
+        "before": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        },
+        "after": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_estate_barrel_a02_0060"
+        }
+      },
+      {
+        "x": 796,
+        "y": 364,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_market_stall_a02_0137"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 804,
+        "y": 364,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_market_stall_a02_0137"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 812,
+        "y": 364,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_market_stall_a02_0137"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 820,
+        "y": 364,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_market_stall_a02_0137"
+        },
+        "after": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_tied_sack_a02_0132"
+        }
+      },
+      {
+        "x": 828,
+        "y": 364,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_market_stall_a02_0137"
+        },
+        "after": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_tied_sack_a02_0132"
+        }
+      },
+      {
+        "x": 836,
+        "y": 364,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_market_stall_a02_0137"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 844,
+        "y": 364,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_estate_a01_crate_0058"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 852,
+        "y": 364,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_estate_a01_crate_0058"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 860,
+        "y": 364,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_estate_a01_crate_0058"
+        },
+        "after": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_meadow_cart_a02_0057"
+        }
+      },
+      {
+        "x": 868,
+        "y": 364,
+        "before": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        },
+        "after": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_meadow_cart_a02_0057"
+        }
+      },
+      {
+        "x": 876,
+        "y": 364,
+        "before": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        },
+        "after": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_meadow_cart_a02_0057"
+        }
+      },
+      {
+        "x": 884,
+        "y": 364,
+        "before": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        },
+        "after": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_meadow_cart_a02_0057"
+        }
+      },
+      {
+        "x": 892,
+        "y": 364,
+        "before": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        },
+        "after": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_meadow_cart_a02_0057"
+        }
+      },
+      {
+        "x": 900,
+        "y": 364,
+        "before": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        },
+        "after": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_meadow_cart_a02_0057"
+        }
+      },
+      {
+        "x": 412,
+        "y": 372,
+        "before": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        },
+        "after": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_wood_bench_a02_0116"
+        }
+      },
+      {
+        "x": 420,
+        "y": 372,
+        "before": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        },
+        "after": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_wood_bench_a02_0116"
+        }
+      },
+      {
+        "x": 428,
+        "y": 372,
+        "before": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        },
+        "after": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_wood_bench_a02_0116"
+        }
+      },
+      {
+        "x": 436,
+        "y": 372,
+        "before": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        },
+        "after": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_wood_bench_a02_0116"
+        }
+      },
+      {
+        "x": 444,
+        "y": 372,
+        "before": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        },
+        "after": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_wood_bench_a02_0116"
+        }
+      },
+      {
+        "x": 452,
+        "y": 372,
+        "before": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        },
+        "after": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_wood_bench_a02_0116"
+        }
+      },
+      {
+        "x": 580,
+        "y": 372,
+        "before": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        },
+        "after": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_wood_bench_a02_0115"
+        }
+      },
+      {
+        "x": 588,
+        "y": 372,
+        "before": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        },
+        "after": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_wood_bench_a02_0115"
+        }
+      },
+      {
+        "x": 596,
+        "y": 372,
+        "before": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        },
+        "after": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_wood_bench_a02_0115"
+        }
+      },
+      {
+        "x": 604,
+        "y": 372,
+        "before": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        },
+        "after": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_wood_bench_a02_0115"
+        }
+      },
+      {
+        "x": 612,
+        "y": 372,
+        "before": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        },
+        "after": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_wood_bench_a02_0115"
+        }
+      },
+      {
+        "x": 620,
+        "y": 372,
+        "before": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        },
+        "after": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_wood_bench_a02_0115"
+        }
+      },
+      {
+        "x": 796,
+        "y": 372,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_market_stall_a02_0137"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 804,
+        "y": 372,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_market_stall_a02_0137"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 812,
+        "y": 372,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_market_stall_a02_0137"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 820,
+        "y": 372,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_estate_a01_crate_0059"
+        },
+        "after": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_tied_sack_a02_0132"
+        }
+      },
+      {
+        "x": 828,
+        "y": 372,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_estate_a01_crate_0059"
+        },
+        "after": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_tied_sack_a02_0132"
+        }
+      },
+      {
+        "x": 836,
+        "y": 372,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_estate_a01_crate_0059"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 844,
+        "y": 372,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_estate_a01_crate_0058"
+        },
+        "after": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_open_grain_sack_a02_0133"
+        }
+      },
+      {
+        "x": 852,
+        "y": 372,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_estate_a01_crate_0058"
+        },
+        "after": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_open_grain_sack_a02_0133"
+        }
+      },
+      {
+        "x": 860,
+        "y": 372,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_estate_a01_crate_0058"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 412,
+        "y": 380,
+        "before": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        },
+        "after": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_wood_bench_a02_0116"
+        }
+      },
+      {
+        "x": 420,
+        "y": 380,
+        "before": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        },
+        "after": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_wood_bench_a02_0116"
+        }
+      },
+      {
+        "x": 428,
+        "y": 380,
+        "before": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        },
+        "after": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_wood_bench_a02_0116"
+        }
+      },
+      {
+        "x": 436,
+        "y": 380,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_round_table_a04_0114"
+        },
+        "after": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_wood_bench_a02_0116"
+        }
+      },
+      {
+        "x": 444,
+        "y": 380,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_round_table_a04_0114"
+        },
+        "after": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_wood_bench_a02_0116"
+        }
+      },
+      {
+        "x": 452,
+        "y": 380,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_round_table_a04_0114"
+        },
+        "after": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_wood_bench_a02_0116"
+        }
+      },
+      {
+        "x": 460,
+        "y": 380,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_round_table_a04_0114"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 532,
+        "y": 380,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_table_set_a02_0113"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 540,
+        "y": 380,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_table_set_a02_0113"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 548,
+        "y": 380,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_table_set_a02_0113"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 556,
+        "y": 380,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_table_set_a02_0113"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 564,
+        "y": 380,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_table_set_a02_0113"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 572,
+        "y": 380,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_table_set_a02_0113"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 580,
+        "y": 380,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_table_set_a02_0113"
+        },
+        "after": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_wood_bench_a02_0115"
+        }
+      },
+      {
+        "x": 588,
+        "y": 380,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_table_set_a02_0113"
+        },
+        "after": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_wood_bench_a02_0115"
+        }
+      },
+      {
+        "x": 596,
+        "y": 380,
+        "before": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        },
+        "after": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_wood_bench_a02_0115"
+        }
+      },
+      {
+        "x": 604,
+        "y": 380,
+        "before": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        },
+        "after": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_wood_bench_a02_0115"
+        }
+      },
+      {
+        "x": 612,
+        "y": 380,
+        "before": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        },
+        "after": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_wood_bench_a02_0115"
+        }
+      },
+      {
+        "x": 620,
+        "y": 380,
+        "before": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        },
+        "after": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_wood_bench_a02_0115"
+        }
+      },
+      {
+        "x": 796,
+        "y": 380,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_market_stall_a02_0137"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 804,
+        "y": 380,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_market_stall_a02_0137"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 812,
+        "y": 380,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_market_stall_a02_0137"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 820,
+        "y": 380,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_estate_a01_crate_0059"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 828,
+        "y": 380,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_estate_a01_crate_0059"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 836,
+        "y": 380,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_estate_a01_crate_0059"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 844,
+        "y": 380,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_estate_a01_crate_0059"
+        },
+        "after": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_open_grain_sack_a02_0133"
+        }
+      },
+      {
+        "x": 852,
+        "y": 380,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_meadow_cart_a02_0057"
+        },
+        "after": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_open_grain_sack_a02_0133"
+        }
+      },
+      {
+        "x": 860,
+        "y": 380,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_meadow_cart_a02_0057"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 868,
+        "y": 380,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_meadow_cart_a02_0057"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 876,
+        "y": 380,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_meadow_cart_a02_0057"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 884,
+        "y": 380,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_meadow_cart_a02_0057"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 892,
+        "y": 380,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_meadow_cart_a02_0057"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 900,
+        "y": 380,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_estate_barrel_a02_0060"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 412,
+        "y": 388,
+        "before": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        },
+        "after": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_wood_bench_a02_0116"
+        }
+      },
+      {
+        "x": 420,
+        "y": 388,
+        "before": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        },
+        "after": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_wood_bench_a02_0116"
+        }
+      },
+      {
+        "x": 428,
+        "y": 388,
+        "before": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        },
+        "after": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_wood_bench_a02_0116"
+        }
+      },
+      {
+        "x": 436,
+        "y": 388,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_round_table_a04_0114"
+        },
+        "after": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_wood_bench_a02_0116"
+        }
+      },
+      {
+        "x": 444,
+        "y": 388,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_round_table_a04_0114"
+        },
+        "after": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_wood_bench_a02_0116"
+        }
+      },
+      {
+        "x": 452,
+        "y": 388,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_round_table_a04_0114"
+        },
+        "after": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_wood_bench_a02_0116"
+        }
+      },
+      {
+        "x": 460,
+        "y": 388,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_round_table_a04_0114"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 532,
+        "y": 388,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_table_set_a02_0113"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 540,
+        "y": 388,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_table_set_a02_0113"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 548,
+        "y": 388,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_table_set_a02_0113"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 556,
+        "y": 388,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_table_set_a02_0113"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 564,
+        "y": 388,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_table_set_a02_0113"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 572,
+        "y": 388,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_table_set_a02_0113"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 580,
+        "y": 388,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_table_set_a02_0113"
+        },
+        "after": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_wood_bench_a02_0115"
+        }
+      },
+      {
+        "x": 588,
+        "y": 388,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_table_set_a02_0113"
+        },
+        "after": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_wood_bench_a02_0115"
+        }
+      },
+      {
+        "x": 596,
+        "y": 388,
+        "before": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        },
+        "after": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_wood_bench_a02_0115"
+        }
+      },
+      {
+        "x": 604,
+        "y": 388,
+        "before": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        },
+        "after": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_wood_bench_a02_0115"
+        }
+      },
+      {
+        "x": 612,
+        "y": 388,
+        "before": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        },
+        "after": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_wood_bench_a02_0115"
+        }
+      },
+      {
+        "x": 620,
+        "y": 388,
+        "before": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        },
+        "after": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_wood_bench_a02_0115"
+        }
+      },
+      {
+        "x": 820,
+        "y": 388,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_estate_a01_crate_0059"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 828,
+        "y": 388,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_estate_a01_crate_0059"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 836,
+        "y": 388,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_estate_a01_crate_0059"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 844,
+        "y": 388,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_estate_a01_crate_0059"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 852,
+        "y": 388,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_meadow_cart_a02_0057"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 860,
+        "y": 388,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_meadow_cart_a02_0057"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 868,
+        "y": 388,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_meadow_cart_a02_0057"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 876,
+        "y": 388,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_meadow_cart_a02_0057"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 884,
+        "y": 388,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_meadow_cart_a02_0057"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 892,
+        "y": 388,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_meadow_cart_a02_0057"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 900,
+        "y": 388,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_estate_barrel_a02_0060"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 436,
+        "y": 396,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_round_table_a04_0114"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 444,
+        "y": 396,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_round_table_a04_0114"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 452,
+        "y": 396,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_round_table_a04_0114"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 460,
+        "y": 396,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_round_table_a04_0114"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 532,
+        "y": 396,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_table_set_a02_0113"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 540,
+        "y": 396,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_table_set_a02_0113"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 548,
+        "y": 396,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_table_set_a02_0113"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 556,
+        "y": 396,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_table_set_a02_0113"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 564,
+        "y": 396,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_table_set_a02_0113"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 572,
+        "y": 396,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_table_set_a02_0113"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 580,
+        "y": 396,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_table_set_a02_0113"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 588,
+        "y": 396,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_table_set_a02_0113"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 796,
+        "y": 396,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_tied_sack_a02_0132"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 804,
+        "y": 396,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_tied_sack_a02_0132"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 820,
+        "y": 396,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_open_grain_sack_a02_0133"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 828,
+        "y": 396,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_open_grain_sack_a02_0133"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 852,
+        "y": 396,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_meadow_cart_a02_0057"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 860,
+        "y": 396,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_meadow_cart_a02_0057"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 868,
+        "y": 396,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_meadow_cart_a02_0057"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 876,
+        "y": 396,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_meadow_cart_a02_0057"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 884,
+        "y": 396,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_meadow_cart_a02_0057"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 892,
+        "y": 396,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_meadow_cart_a02_0057"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 900,
+        "y": 396,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_estate_barrel_a02_0060"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 436,
+        "y": 404,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_round_table_a04_0114"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 444,
+        "y": 404,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_round_table_a04_0114"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 452,
+        "y": 404,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_round_table_a04_0114"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 460,
+        "y": 404,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_round_table_a04_0114"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 532,
+        "y": 404,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_table_set_a02_0113"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 540,
+        "y": 404,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_table_set_a02_0113"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 548,
+        "y": 404,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_table_set_a02_0113"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 556,
+        "y": 404,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_table_set_a02_0113"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 564,
+        "y": 404,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_table_set_a02_0113"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 572,
+        "y": 404,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_table_set_a02_0113"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 580,
+        "y": 404,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_table_set_a02_0113"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 588,
+        "y": 404,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_table_set_a02_0113"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 796,
+        "y": 404,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_tied_sack_a02_0132"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 804,
+        "y": 404,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_tied_sack_a02_0132"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 820,
+        "y": 404,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_open_grain_sack_a02_0133"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 828,
+        "y": 404,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_open_grain_sack_a02_0133"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 428,
+        "y": 412,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_wood_bench_a02_0116"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 436,
+        "y": 412,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_wood_bench_a02_0116"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 444,
+        "y": 412,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_wood_bench_a02_0116"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 452,
+        "y": 412,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_wood_bench_a02_0116"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 460,
+        "y": 412,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_wood_bench_a02_0116"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 468,
+        "y": 412,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_wood_bench_a02_0116"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 540,
+        "y": 412,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_wood_bench_a02_0115"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 548,
+        "y": 412,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_wood_bench_a02_0115"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 556,
+        "y": 412,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_wood_bench_a02_0115"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 564,
+        "y": 412,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_wood_bench_a02_0115"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 572,
+        "y": 412,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_wood_bench_a02_0115"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 580,
+        "y": 412,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_wood_bench_a02_0115"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 428,
+        "y": 420,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_wood_bench_a02_0116"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 436,
+        "y": 420,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_wood_bench_a02_0116"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 444,
+        "y": 420,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_wood_bench_a02_0116"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 452,
+        "y": 420,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_wood_bench_a02_0116"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 460,
+        "y": 420,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_wood_bench_a02_0116"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 468,
+        "y": 420,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_wood_bench_a02_0116"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 540,
+        "y": 420,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_wood_bench_a02_0115"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 548,
+        "y": 420,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_wood_bench_a02_0115"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 556,
+        "y": 420,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_wood_bench_a02_0115"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 564,
+        "y": 420,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_wood_bench_a02_0115"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 572,
+        "y": 420,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_wood_bench_a02_0115"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 580,
+        "y": 420,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_wood_bench_a02_0115"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 428,
+        "y": 428,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_wood_bench_a02_0116"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 436,
+        "y": 428,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_wood_bench_a02_0116"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 444,
+        "y": 428,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_wood_bench_a02_0116"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 452,
+        "y": 428,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_wood_bench_a02_0116"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 460,
+        "y": 428,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_wood_bench_a02_0116"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 468,
+        "y": 428,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_wood_bench_a02_0116"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 540,
+        "y": 428,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_wood_bench_a02_0115"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 548,
+        "y": 428,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_wood_bench_a02_0115"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 556,
+        "y": 428,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_wood_bench_a02_0115"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 564,
+        "y": 428,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_wood_bench_a02_0115"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 572,
+        "y": 428,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_wood_bench_a02_0115"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 580,
+        "y": 428,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_oak_wood_bench_a02_0115"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 620,
+        "y": 452,
+        "before": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        },
+        "after": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "village_notice"
+        }
+      },
+      {
+        "x": 628,
+        "y": 452,
+        "before": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        },
+        "after": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "village_notice"
+        }
+      },
+      {
+        "x": 636,
+        "y": 452,
+        "before": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        },
+        "after": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "village_notice"
+        }
+      },
+      {
+        "x": 644,
+        "y": 452,
+        "before": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        },
+        "after": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "village_notice"
+        }
+      },
+      {
+        "x": 652,
+        "y": 452,
+        "before": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        },
+        "after": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "village_notice"
+        }
+      },
+      {
+        "x": 660,
+        "y": 452,
+        "before": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        },
+        "after": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "village_notice"
+        }
+      },
+      {
+        "x": 620,
+        "y": 460,
+        "before": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        },
+        "after": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "village_notice"
+        }
+      },
+      {
+        "x": 628,
+        "y": 460,
+        "before": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        },
+        "after": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "village_notice"
+        }
+      },
+      {
+        "x": 636,
+        "y": 460,
+        "before": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        },
+        "after": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "village_notice"
+        }
+      },
+      {
+        "x": 668,
+        "y": 460,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "village_notice"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 676,
+        "y": 460,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "village_notice"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 644,
+        "y": 468,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "village_notice"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 652,
+        "y": 468,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "village_notice"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 660,
+        "y": 468,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "village_notice"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 668,
+        "y": 468,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "village_notice"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 676,
+        "y": 468,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "village_notice"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 292,
+        "y": 756,
+        "before": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        },
+        "after": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_water_bench"
+        }
+      },
+      {
+        "x": 300,
+        "y": 756,
+        "before": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        },
+        "after": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_water_bench"
+        }
+      },
+      {
+        "x": 308,
+        "y": 756,
+        "before": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        },
+        "after": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_water_bench"
+        }
+      },
+      {
+        "x": 316,
+        "y": 756,
+        "before": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        },
+        "after": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_water_bench"
+        }
+      },
+      {
+        "x": 324,
+        "y": 756,
+        "before": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        },
+        "after": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_water_bench"
+        }
+      },
+      {
+        "x": 332,
+        "y": 756,
+        "before": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        },
+        "after": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_water_bench"
+        }
+      },
+      {
+        "x": 292,
+        "y": 764,
+        "before": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        },
+        "after": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_water_bench"
+        }
+      },
+      {
+        "x": 300,
+        "y": 764,
+        "before": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        },
+        "after": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_water_bench"
+        }
+      },
+      {
+        "x": 308,
+        "y": 764,
+        "before": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        },
+        "after": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_water_bench"
+        }
+      },
+      {
+        "x": 316,
+        "y": 764,
+        "before": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        },
+        "after": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_water_bench"
+        }
+      },
+      {
+        "x": 324,
+        "y": 764,
+        "before": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        },
+        "after": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_water_bench"
+        }
+      },
+      {
+        "x": 332,
+        "y": 764,
+        "before": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        },
+        "after": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_water_bench"
+        }
+      },
+      {
+        "x": 292,
+        "y": 772,
+        "before": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        },
+        "after": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_water_bench"
+        }
+      },
+      {
+        "x": 300,
+        "y": 772,
+        "before": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        },
+        "after": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_water_bench"
+        }
+      },
+      {
+        "x": 308,
+        "y": 772,
+        "before": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        },
+        "after": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_water_bench"
+        }
+      },
+      {
+        "x": 316,
+        "y": 772,
+        "before": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        },
+        "after": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_water_bench"
+        }
+      },
+      {
+        "x": 324,
+        "y": 772,
+        "before": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        },
+        "after": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_water_bench"
+        }
+      },
+      {
+        "x": 332,
+        "y": 772,
+        "before": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        },
+        "after": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_water_bench"
+        }
+      },
+      {
+        "x": 324,
+        "y": 796,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_water_bench"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 332,
+        "y": 796,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_water_bench"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 340,
+        "y": 796,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_water_bench"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 348,
+        "y": 796,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_water_bench"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 356,
+        "y": 796,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_water_bench"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 364,
+        "y": 796,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_water_bench"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 324,
+        "y": 804,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_water_bench"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 332,
+        "y": 804,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_water_bench"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 340,
+        "y": 804,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_water_bench"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 348,
+        "y": 804,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_water_bench"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 356,
+        "y": 804,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_water_bench"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      },
+      {
+        "x": 364,
+        "y": 804,
+        "before": {
+          "blocked": true,
+          "reason": "object",
+          "z": null,
+          "instanceId": "oakv2_water_bench"
+        },
+        "after": {
+          "blocked": false,
+          "reason": null,
+          "z": 0,
+          "instanceId": null
+        }
+      }
+    ]
+  },
+  "plotNavigation": [
+    {
+      "plot": "west",
+      "targets": [
+        {
+          "id": "west-point-0",
+          "x": 304,
+          "y": 584
+        },
+        {
+          "id": "west-point-1",
+          "x": 264,
+          "y": 624
+        },
+        {
+          "id": "west-point-2",
+          "x": 304,
+          "y": 656
+        },
+        {
+          "id": "west-point-3",
+          "x": 304,
+          "y": 624
+        }
+      ],
+      "reached": 4,
+      "existingCropCount": 12,
+      "cropInteractionCount": 0
+    },
+    {
+      "plot": "south",
+      "targets": [
+        {
+          "id": "south-point-0",
+          "x": 552,
+          "y": 764
+        },
+        {
+          "id": "south-point-1",
+          "x": 592,
+          "y": 800
+        },
+        {
+          "id": "south-point-2",
+          "x": 552,
+          "y": 832
+        },
+        {
+          "id": "south-point-3",
+          "x": 552,
+          "y": 800
+        }
+      ],
+      "reached": 4,
+      "existingCropCount": 12,
+      "cropInteractionCount": 0
+    },
+    {
+      "plot": "north",
+      "targets": [
+        {
+          "id": "north-point-0",
+          "x": 920,
+          "y": 224
+        },
+        {
+          "id": "north-point-1",
+          "x": 1016,
+          "y": 224
+        },
+        {
+          "id": "north-point-2",
+          "x": 968,
+          "y": 264
+        },
+        {
+          "id": "north-point-3",
+          "x": 968,
+          "y": 224
+        }
+      ],
+      "reached": 4,
+      "existingCropCount": 15,
+      "cropInteractionCount": 0
+    }
+  ],
+  "bridge": [
+    {
+      "from": {
+        "id": "bridge_west",
+        "x": 1120,
+        "y": 328
+      },
+      "to": {
+        "id": "bridge_east",
+        "x": 1312,
+        "y": 328
+      },
+      "actual": {
+        "x": 1311.999999999979,
+        "y": 327.9999999999997,
+        "z": 0,
+        "facing": "E",
+        "moving": true
+      }
+    },
+    {
+      "from": {
+        "id": "bridge_east",
+        "x": 1312,
+        "y": 328
+      },
+      "to": {
+        "id": "bridge_west",
+        "x": 1120,
+        "y": 328
+      },
+      "actual": {
+        "x": 1119.999999999994,
+        "y": 327.9999999999997,
+        "z": 0,
+        "facing": "W",
+        "moving": true
+      }
+    }
+  ],
+  "bridgeCellsPreserved": 30,
+  "renderedChangeScope": {
+    "baselineRenderSha256": "273a24be7083ad01a1bad70a0388cae9072e7cfa261e6f978dfbde194d0dec82",
+    "changedPixels": 36055,
+    "outsideChangedPixels": 0,
+    "allowedVisualRectCount": 691
+  },
+  "publicFurnitureClearance": {
+    "opaqueTests": 30,
+    "collisionTests": 30,
+    "failed": 0,
+    "alphaThreshold": 128
+  },
+  "directCorridorWalks": [
+    {
+      "id": "inn_street",
+      "passed": true,
+      "substeps": 134,
+      "distanceWalked": 523.5092098799738
+    },
+    {
+      "id": "inn_door",
+      "passed": true,
+      "substeps": 5,
+      "distanceWalked": 20
+    },
+    {
+      "id": "shop_door",
+      "passed": true,
+      "substeps": 8,
+      "distanceWalked": 30
+    },
+    {
+      "id": "well_connector",
+      "passed": true,
+      "substeps": 68,
+      "distanceWalked": 261.8178539151473
+    },
+    {
+      "id": "pond_walk",
+      "passed": true,
+      "substeps": 33,
+      "distanceWalked": 126.60076586205511
+    },
+    {
+      "id": "pond_bench_approach",
+      "passed": true,
+      "substeps": 11,
+      "distanceWalked": 41.88854381999832
+    }
+  ],
+  "movedNotice": {
+    "passed": true,
+    "storyFlag": "villagerCluesHeard",
+    "actualInteraction": {
+      "ok": true,
+      "kind": "action",
+      "instanceId": "village_notice"
+    },
+    "restoredStoryFlag": true
+  },
+  "captures": [
+    {
+      "file": "v6-farm-west-walk-camera.png",
+      "sha256": "5f49cad8a2c6d1b36351d1f32dcaaf45712f8d7fd92b48becd09051bb9ae93c5",
+      "kind": "actual-keyboard-navigation-camera",
+      "player": {
+        "x": 303.9999999999997,
+        "y": 656.0000000000002,
+        "z": 0,
+        "facing": "S",
+        "moving": false
+      },
+      "camera": {
+        "x": 0,
+        "y": 394.98000000000025,
+        "zoom": 2,
+        "w": 720,
+        "h": 421
+      }
+    },
+    {
+      "file": "v6-farm-south-walk-camera.png",
+      "sha256": "0624e1aee4df1833c3d3e8e22707c642d4c447ef4680b09c54c01df5d38f750d",
+      "kind": "actual-keyboard-navigation-camera",
+      "player": {
+        "x": 551.9999999999993,
+        "y": 832.0000000000002,
+        "z": 0,
+        "facing": "S",
+        "moving": false
+      },
+      "camera": {
+        "x": 191.99999999999932,
+        "y": 570.9800000000002,
+        "zoom": 2,
+        "w": 720,
+        "h": 421
+      }
+    },
+    {
+      "file": "v6-farm-north-walk-camera.png",
+      "sha256": "5d2dad9fa9f83d791f23d183075ed3c81a70618d070cdce4e5db171e31f9d9ae",
+      "kind": "actual-keyboard-navigation-camera",
+      "player": {
+        "x": 1008.0000000000007,
+        "y": 256.00000000000017,
+        "z": 0,
+        "facing": "S",
+        "moving": false
+      },
+      "camera": {
+        "x": 648.0000000000007,
+        "y": 0,
+        "zoom": 2,
+        "w": 720,
+        "h": 421
+      }
+    },
+    {
+      "file": "v6-bridge-walk-camera.png",
+      "sha256": "93528ba92b50684da4683c4cd0ef399e808db6216d81a5003199beaedc38dbed",
+      "kind": "actual-keyboard-navigation-camera",
+      "player": {
+        "x": 1215.9999999999932,
+        "y": 327.9999999999997,
+        "z": 0,
+        "facing": "E",
+        "moving": false
+      },
+      "camera": {
+        "x": 720,
+        "y": 66.97999999999973,
+        "zoom": 2,
+        "w": 720,
+        "h": 421
+      }
+    },
+    {
+      "file": "v6-farms-full-map.png",
+      "sha256": "9c00fae8555361c52a19db1fc215c4541dd2def8cd1f2336ee479a9a24100804",
+      "kind": "actual-runtime-full-map-export",
+      "playerDrawn": false,
+      "width": 1440,
+      "height": 1008
+    }
+  ],
+  "detailRenderReceiptSha256": "e62371adcf7144dd84578c600dd12830c2fc5808fd54047b02de0ae7fe3852ed",
+  "layoutReviewSha256": "2a56b99cb925aca91205362a2ebc5e9f306355345fb3955b308aef3790a28768",
+  "previousSaveKeysPreserved": 5,
+  "saveKey": "dungeon-guild:oakvalley-v6:20261205:source-quests-v1",
+  "existingCharactersQuestsAndEconomyUnchanged": true,
+  "previousDoorAndBridgeContractsUnchanged": true,
+  "newFarmingGameplayImplemented": false,
+  "sittingGameplayImplemented": false,
+  "graphicsMocked": false,
+  "browserVerified": false,
+  "officialEditorCompatibility": false,
+  "userVisualApproval": "pending",
+  "productionIntegration": false
+}

@@ -1,0 +1,25 @@
+{
+  "candidateId": "WORLD-OAKVALLEY-FARMS-06",
+  "bundleSha256": "0ca3228009b364f6691057cf0fbfb4d4037ba91af6e56f35009bc3e28f7decac",
+  "visualReview": "ready_for_user_review_limited_scope",
+  "userVisualApproval": "pending",
+  "functionality": "focused_candidate_canvas_checks_passed",
+  "actualBrowserVerified": false,
+  "officialEditorCompatibility": "provisional_terrain_extension",
+  "productionIntegration": false,
+  "newOriginalArtCount": 0,
+  "adaptedExistingPropCount": 2,
+  "candidatePropRgbChanged": true,
+  "removedOutdoorTableCount": 3,
+  "existingCropDecorationsPreserved": 39,
+  "unchangedOtherScenes": 20,
+  "actualSittingAnimationAdded": false,
+  "newAgricultureGameplay": false,
+  "evidence": {
+    "v6-focused-qa-report.json": "9b00b18bcef3be982c50950673307a98c96dd78e476e6d2ba99d79021f8c885c",
+    "v6-layout-review.json": "2a56b99cb925aca91205362a2ebc5e9f306355345fb3955b308aef3790a28768",
+    "independent-visual-review.json": "61df22cb311fcd63e1ebca80156a41105e16677fcc871f172fa0d3682c9365c9",
+    "original-preservation-report.json": "a81d772c5cd834d458e940e804f9f6569d3d1659a57e82ed6d908df177504b52",
+    "reproduction-report.json": "0545b0be07371672edb1bbf5d414e177fc4d6e45dde26779d7eb5fddf5be3a66"
+  }
+}

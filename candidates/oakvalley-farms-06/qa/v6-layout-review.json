@@ -1,0 +1,1087 @@
+{
+  "candidateId": "WORLD-OAKVALLEY-FARMS-06",
+  "bundleSha256": "0ca3228009b364f6691057cf0fbfb4d4037ba91af6e56f35009bc3e28f7decac",
+  "layoutManifestSha256": "d2f0b06c350a2e731017cdd4ca6c008135a0d4065d7e86f27babc4f4de37e2ea",
+  "scope": "Public-furniture opaque footprint and direct corridor navigation; no full-world collision scan",
+  "alphaThreshold": 128,
+  "shadowAndTransparentBoundingBoxExcluded": true,
+  "footprintRules": "Original source is drawn at actual logical size; each opaque pixel center is tested against the authored corridor half-width",
+  "corridors": [
+    {
+      "id": "inn_street",
+      "points": [
+        [
+          424,
+          408
+        ],
+        [
+          496,
+          394
+        ],
+        [
+          590,
+          394
+        ],
+        [
+          672,
+          408
+        ],
+        [
+          754,
+          406
+        ],
+        [
+          828,
+          410
+        ],
+        [
+          944,
+          424
+        ]
+      ],
+      "halfWidth": 9
+    },
+    {
+      "id": "inn_door",
+      "points": [
+        [
+          544,
+          376
+        ],
+        [
+          544,
+          396
+        ]
+      ],
+      "halfWidth": 6
+    },
+    {
+      "id": "shop_door",
+      "points": [
+        [
+          768,
+          376
+        ],
+        [
+          768,
+          406
+        ]
+      ],
+      "halfWidth": 6
+    },
+    {
+      "id": "well_connector",
+      "points": [
+        [
+          692,
+          416
+        ],
+        [
+          692,
+          472
+        ],
+        [
+          680,
+          496
+        ],
+        [
+          676,
+          536
+        ],
+        [
+          700,
+          552
+        ],
+        [
+          776,
+          552
+        ],
+        [
+          800,
+          576
+        ]
+      ],
+      "halfWidth": 7
+    },
+    {
+      "id": "pond_walk",
+      "points": [
+        [
+          384,
+          728
+        ],
+        [
+          384,
+          752
+        ],
+        [
+          328,
+          800
+        ],
+        [
+          304,
+          816
+        ]
+      ],
+      "halfWidth": 9
+    },
+    {
+      "id": "pond_bench_approach",
+      "points": [
+        [
+          352,
+          780
+        ],
+        [
+          336,
+          788
+        ],
+        [
+          312,
+          788
+        ]
+      ],
+      "halfWidth": 5
+    }
+  ],
+  "publicFurnitureIds": [
+    "oakv2_water_bench",
+    "oakv2_square_bench",
+    "oakv2_oak_wood_bench_a02_0115",
+    "oakv2_oak_wood_bench_a02_0116",
+    "village_notice"
+  ],
+  "opaqueChecks": [
+    {
+      "instanceId": "oakv2_water_bench",
+      "assetId": "ov4_wood_bench_a04",
+      "corridorId": "inn_street",
+      "opaquePixels": 842,
+      "intersectingOpaquePixels": 0,
+      "examples": [],
+      "passed": true
+    },
+    {
+      "instanceId": "oakv2_water_bench",
+      "assetId": "ov4_wood_bench_a04",
+      "corridorId": "inn_door",
+      "opaquePixels": 842,
+      "intersectingOpaquePixels": 0,
+      "examples": [],
+      "passed": true
+    },
+    {
+      "instanceId": "oakv2_water_bench",
+      "assetId": "ov4_wood_bench_a04",
+      "corridorId": "shop_door",
+      "opaquePixels": 842,
+      "intersectingOpaquePixels": 0,
+      "examples": [],
+      "passed": true
+    },
+    {
+      "instanceId": "oakv2_water_bench",
+      "assetId": "ov4_wood_bench_a04",
+      "corridorId": "well_connector",
+      "opaquePixels": 842,
+      "intersectingOpaquePixels": 0,
+      "examples": [],
+      "passed": true
+    },
+    {
+      "instanceId": "oakv2_water_bench",
+      "assetId": "ov4_wood_bench_a04",
+      "corridorId": "pond_walk",
+      "opaquePixels": 842,
+      "intersectingOpaquePixels": 0,
+      "examples": [],
+      "passed": true
+    },
+    {
+      "instanceId": "oakv2_water_bench",
+      "assetId": "ov4_wood_bench_a04",
+      "corridorId": "pond_bench_approach",
+      "opaquePixels": 842,
+      "intersectingOpaquePixels": 0,
+      "examples": [],
+      "passed": true
+    },
+    {
+      "instanceId": "oakv2_square_bench",
+      "assetId": "ov4_wood_bench_a04",
+      "corridorId": "inn_street",
+      "opaquePixels": 842,
+      "intersectingOpaquePixels": 0,
+      "examples": [],
+      "passed": true
+    },
+    {
+      "instanceId": "oakv2_square_bench",
+      "assetId": "ov4_wood_bench_a04",
+      "corridorId": "inn_door",
+      "opaquePixels": 842,
+      "intersectingOpaquePixels": 0,
+      "examples": [],
+      "passed": true
+    },
+    {
+      "instanceId": "oakv2_square_bench",
+      "assetId": "ov4_wood_bench_a04",
+      "corridorId": "shop_door",
+      "opaquePixels": 842,
+      "intersectingOpaquePixels": 0,
+      "examples": [],
+      "passed": true
+    },
+    {
+      "instanceId": "oakv2_square_bench",
+      "assetId": "ov4_wood_bench_a04",
+      "corridorId": "well_connector",
+      "opaquePixels": 842,
+      "intersectingOpaquePixels": 0,
+      "examples": [],
+      "passed": true
+    },
+    {
+      "instanceId": "oakv2_square_bench",
+      "assetId": "ov4_wood_bench_a04",
+      "corridorId": "pond_walk",
+      "opaquePixels": 842,
+      "intersectingOpaquePixels": 0,
+      "examples": [],
+      "passed": true
+    },
+    {
+      "instanceId": "oakv2_square_bench",
+      "assetId": "ov4_wood_bench_a04",
+      "corridorId": "pond_bench_approach",
+      "opaquePixels": 842,
+      "intersectingOpaquePixels": 0,
+      "examples": [],
+      "passed": true
+    },
+    {
+      "instanceId": "oakv2_oak_wood_bench_a02_0115",
+      "assetId": "ov4_wood_bench_a04",
+      "corridorId": "inn_street",
+      "opaquePixels": 842,
+      "intersectingOpaquePixels": 0,
+      "examples": [],
+      "passed": true
+    },
+    {
+      "instanceId": "oakv2_oak_wood_bench_a02_0115",
+      "assetId": "ov4_wood_bench_a04",
+      "corridorId": "inn_door",
+      "opaquePixels": 842,
+      "intersectingOpaquePixels": 0,
+      "examples": [],
+      "passed": true
+    },
+    {
+      "instanceId": "oakv2_oak_wood_bench_a02_0115",
+      "assetId": "ov4_wood_bench_a04",
+      "corridorId": "shop_door",
+      "opaquePixels": 842,
+      "intersectingOpaquePixels": 0,
+      "examples": [],
+      "passed": true
+    },
+    {
+      "instanceId": "oakv2_oak_wood_bench_a02_0115",
+      "assetId": "ov4_wood_bench_a04",
+      "corridorId": "well_connector",
+      "opaquePixels": 842,
+      "intersectingOpaquePixels": 0,
+      "examples": [],
+      "passed": true
+    },
+    {
+      "instanceId": "oakv2_oak_wood_bench_a02_0115",
+      "assetId": "ov4_wood_bench_a04",
+      "corridorId": "pond_walk",
+      "opaquePixels": 842,
+      "intersectingOpaquePixels": 0,
+      "examples": [],
+      "passed": true
+    },
+    {
+      "instanceId": "oakv2_oak_wood_bench_a02_0115",
+      "assetId": "ov4_wood_bench_a04",
+      "corridorId": "pond_bench_approach",
+      "opaquePixels": 842,
+      "intersectingOpaquePixels": 0,
+      "examples": [],
+      "passed": true
+    },
+    {
+      "instanceId": "oakv2_oak_wood_bench_a02_0116",
+      "assetId": "ov4_wood_bench_a04",
+      "corridorId": "inn_street",
+      "opaquePixels": 842,
+      "intersectingOpaquePixels": 0,
+      "examples": [],
+      "passed": true
+    },
+    {
+      "instanceId": "oakv2_oak_wood_bench_a02_0116",
+      "assetId": "ov4_wood_bench_a04",
+      "corridorId": "inn_door",
+      "opaquePixels": 842,
+      "intersectingOpaquePixels": 0,
+      "examples": [],
+      "passed": true
+    },
+    {
+      "instanceId": "oakv2_oak_wood_bench_a02_0116",
+      "assetId": "ov4_wood_bench_a04",
+      "corridorId": "shop_door",
+      "opaquePixels": 842,
+      "intersectingOpaquePixels": 0,
+      "examples": [],
+      "passed": true
+    },
+    {
+      "instanceId": "oakv2_oak_wood_bench_a02_0116",
+      "assetId": "ov4_wood_bench_a04",
+      "corridorId": "well_connector",
+      "opaquePixels": 842,
+      "intersectingOpaquePixels": 0,
+      "examples": [],
+      "passed": true
+    },
+    {
+      "instanceId": "oakv2_oak_wood_bench_a02_0116",
+      "assetId": "ov4_wood_bench_a04",
+      "corridorId": "pond_walk",
+      "opaquePixels": 842,
+      "intersectingOpaquePixels": 0,
+      "examples": [],
+      "passed": true
+    },
+    {
+      "instanceId": "oakv2_oak_wood_bench_a02_0116",
+      "assetId": "ov4_wood_bench_a04",
+      "corridorId": "pond_bench_approach",
+      "opaquePixels": 842,
+      "intersectingOpaquePixels": 0,
+      "examples": [],
+      "passed": true
+    },
+    {
+      "instanceId": "village_notice",
+      "assetId": "ov6_notice_wood_a02",
+      "corridorId": "inn_street",
+      "opaquePixels": 699,
+      "intersectingOpaquePixels": 0,
+      "examples": [],
+      "passed": true
+    },
+    {
+      "instanceId": "village_notice",
+      "assetId": "ov6_notice_wood_a02",
+      "corridorId": "inn_door",
+      "opaquePixels": 699,
+      "intersectingOpaquePixels": 0,
+      "examples": [],
+      "passed": true
+    },
+    {
+      "instanceId": "village_notice",
+      "assetId": "ov6_notice_wood_a02",
+      "corridorId": "shop_door",
+      "opaquePixels": 699,
+      "intersectingOpaquePixels": 0,
+      "examples": [],
+      "passed": true
+    },
+    {
+      "instanceId": "village_notice",
+      "assetId": "ov6_notice_wood_a02",
+      "corridorId": "well_connector",
+      "opaquePixels": 699,
+      "intersectingOpaquePixels": 0,
+      "examples": [],
+      "passed": true
+    },
+    {
+      "instanceId": "village_notice",
+      "assetId": "ov6_notice_wood_a02",
+      "corridorId": "pond_walk",
+      "opaquePixels": 699,
+      "intersectingOpaquePixels": 0,
+      "examples": [],
+      "passed": true
+    },
+    {
+      "instanceId": "village_notice",
+      "assetId": "ov6_notice_wood_a02",
+      "corridorId": "pond_bench_approach",
+      "opaquePixels": 699,
+      "intersectingOpaquePixels": 0,
+      "examples": [],
+      "passed": true
+    }
+  ],
+  "collisionChecks": [
+    {
+      "instanceId": "oakv2_water_bench",
+      "corridorId": "inn_street",
+      "halfWidth": 9,
+      "distances": [
+        {
+          "box": {
+            "x": 289,
+            "y": 757,
+            "w": 46,
+            "h": 11
+          },
+          "distancePx": 360.16940458623077
+        }
+      ],
+      "passed": true
+    },
+    {
+      "instanceId": "oakv2_water_bench",
+      "corridorId": "inn_door",
+      "halfWidth": 6,
+      "distances": [
+        {
+          "box": {
+            "x": 289,
+            "y": 757,
+            "w": 46,
+            "h": 11
+          },
+          "distancePx": 417.13546960190286
+        }
+      ],
+      "passed": true
+    },
+    {
+      "instanceId": "oakv2_water_bench",
+      "corridorId": "shop_door",
+      "halfWidth": 6,
+      "distances": [
+        {
+          "box": {
+            "x": 289,
+            "y": 757,
+            "w": 46,
+            "h": 11
+          },
+          "distancePx": 557.3957301594622
+        }
+      ],
+      "passed": true
+    },
+    {
+      "instanceId": "oakv2_water_bench",
+      "corridorId": "well_connector",
+      "halfWidth": 7,
+      "distances": [
+        {
+          "box": {
+            "x": 289,
+            "y": 757,
+            "w": 46,
+            "h": 11
+          },
+          "distancePx": 406.35206410205427
+        }
+      ],
+      "passed": true
+    },
+    {
+      "instanceId": "oakv2_water_bench",
+      "corridorId": "pond_walk",
+      "halfWidth": 9,
+      "distances": [
+        {
+          "box": {
+            "x": 289,
+            "y": 757,
+            "w": 46,
+            "h": 11
+          },
+          "distancePx": 19.74067166149771
+        }
+      ],
+      "passed": true
+    },
+    {
+      "instanceId": "oakv2_water_bench",
+      "corridorId": "pond_bench_approach",
+      "halfWidth": 5,
+      "distances": [
+        {
+          "box": {
+            "x": 289,
+            "y": 757,
+            "w": 46,
+            "h": 11
+          },
+          "distancePx": 18.335757415498275
+        }
+      ],
+      "passed": true
+    },
+    {
+      "instanceId": "oakv2_square_bench",
+      "corridorId": "inn_street",
+      "halfWidth": 9,
+      "distances": [
+        {
+          "box": {
+            "x": 641,
+            "y": 593,
+            "w": 46,
+            "h": 11
+          },
+          "distancePx": 185
+        }
+      ],
+      "passed": true
+    },
+    {
+      "instanceId": "oakv2_square_bench",
+      "corridorId": "inn_door",
+      "halfWidth": 6,
+      "distances": [
+        {
+          "box": {
+            "x": 641,
+            "y": 593,
+            "w": 46,
+            "h": 11
+          },
+          "distancePx": 219.58597405116748
+        }
+      ],
+      "passed": true
+    },
+    {
+      "instanceId": "oakv2_square_bench",
+      "corridorId": "shop_door",
+      "halfWidth": 6,
+      "distances": [
+        {
+          "box": {
+            "x": 641,
+            "y": 593,
+            "w": 46,
+            "h": 11
+          },
+          "distancePx": 203.78910667648555
+        }
+      ],
+      "passed": true
+    },
+    {
+      "instanceId": "oakv2_square_bench",
+      "corridorId": "well_connector",
+      "halfWidth": 7,
+      "distances": [
+        {
+          "box": {
+            "x": 641,
+            "y": 593,
+            "w": 46,
+            "h": 11
+          },
+          "distancePx": 43.01162633521314
+        }
+      ],
+      "passed": true
+    },
+    {
+      "instanceId": "oakv2_square_bench",
+      "corridorId": "pond_walk",
+      "halfWidth": 9,
+      "distances": [
+        {
+          "box": {
+            "x": 641,
+            "y": 593,
+            "w": 46,
+            "h": 11
+          },
+          "distancePx": 285.3506614676055
+        }
+      ],
+      "passed": true
+    },
+    {
+      "instanceId": "oakv2_square_bench",
+      "corridorId": "pond_bench_approach",
+      "halfWidth": 5,
+      "distances": [
+        {
+          "box": {
+            "x": 641,
+            "y": 593,
+            "w": 46,
+            "h": 11
+          },
+          "distancePx": 338.3740533788015
+        }
+      ],
+      "passed": true
+    },
+    {
+      "instanceId": "oakv2_oak_wood_bench_a02_0115",
+      "corridorId": "inn_street",
+      "halfWidth": 9,
+      "distances": [
+        {
+          "box": {
+            "x": 577,
+            "y": 373,
+            "w": 46,
+            "h": 11
+          },
+          "distancePx": 10
+        }
+      ],
+      "passed": true
+    },
+    {
+      "instanceId": "oakv2_oak_wood_bench_a02_0115",
+      "corridorId": "inn_door",
+      "halfWidth": 6,
+      "distances": [
+        {
+          "box": {
+            "x": 577,
+            "y": 373,
+            "w": 46,
+            "h": 11
+          },
+          "distancePx": 33
+        }
+      ],
+      "passed": true
+    },
+    {
+      "instanceId": "oakv2_oak_wood_bench_a02_0115",
+      "corridorId": "shop_door",
+      "halfWidth": 6,
+      "distances": [
+        {
+          "box": {
+            "x": 577,
+            "y": 373,
+            "w": 46,
+            "h": 11
+          },
+          "distancePx": 145
+        }
+      ],
+      "passed": true
+    },
+    {
+      "instanceId": "oakv2_oak_wood_bench_a02_0115",
+      "corridorId": "well_connector",
+      "halfWidth": 7,
+      "distances": [
+        {
+          "box": {
+            "x": 577,
+            "y": 373,
+            "w": 46,
+            "h": 11
+          },
+          "distancePx": 76.05918747922567
+        }
+      ],
+      "passed": true
+    },
+    {
+      "instanceId": "oakv2_oak_wood_bench_a02_0115",
+      "corridorId": "pond_walk",
+      "halfWidth": 9,
+      "distances": [
+        {
+          "box": {
+            "x": 577,
+            "y": 373,
+            "w": 46,
+            "h": 11
+          },
+          "distancePx": 394.44264475332784
+        }
+      ],
+      "passed": true
+    },
+    {
+      "instanceId": "oakv2_oak_wood_bench_a02_0115",
+      "corridorId": "pond_bench_approach",
+      "halfWidth": 5,
+      "distances": [
+        {
+          "box": {
+            "x": 577,
+            "y": 373,
+            "w": 46,
+            "h": 11
+          },
+          "distancePx": 455.4569134396798
+        }
+      ],
+      "passed": true
+    },
+    {
+      "instanceId": "oakv2_oak_wood_bench_a02_0116",
+      "corridorId": "inn_street",
+      "halfWidth": 9,
+      "distances": [
+        {
+          "box": {
+            "x": 409,
+            "y": 373,
+            "w": 46,
+            "h": 11
+          },
+          "distancePx": 17.641809919877005
+        }
+      ],
+      "passed": true
+    },
+    {
+      "instanceId": "oakv2_oak_wood_bench_a02_0116",
+      "corridorId": "inn_door",
+      "halfWidth": 6,
+      "distances": [
+        {
+          "box": {
+            "x": 409,
+            "y": 373,
+            "w": 46,
+            "h": 11
+          },
+          "distancePx": 89
+        }
+      ],
+      "passed": true
+    },
+    {
+      "instanceId": "oakv2_oak_wood_bench_a02_0116",
+      "corridorId": "shop_door",
+      "halfWidth": 6,
+      "distances": [
+        {
+          "box": {
+            "x": 409,
+            "y": 373,
+            "w": 46,
+            "h": 11
+          },
+          "distancePx": 313
+        }
+      ],
+      "passed": true
+    },
+    {
+      "instanceId": "oakv2_oak_wood_bench_a02_0116",
+      "corridorId": "well_connector",
+      "halfWidth": 7,
+      "distances": [
+        {
+          "box": {
+            "x": 409,
+            "y": 373,
+            "w": 46,
+            "h": 11
+          },
+          "distancePx": 239.15058017909973
+        }
+      ],
+      "passed": true
+    },
+    {
+      "instanceId": "oakv2_oak_wood_bench_a02_0116",
+      "corridorId": "pond_walk",
+      "halfWidth": 9,
+      "distances": [
+        {
+          "box": {
+            "x": 409,
+            "y": 373,
+            "w": 46,
+            "h": 11
+          },
+          "distancePx": 344.90723390500233
+        }
+      ],
+      "passed": true
+    },
+    {
+      "instanceId": "oakv2_oak_wood_bench_a02_0116",
+      "corridorId": "pond_bench_approach",
+      "halfWidth": 5,
+      "distances": [
+        {
+          "box": {
+            "x": 409,
+            "y": 373,
+            "w": 46,
+            "h": 11
+          },
+          "distancePx": 400.0812417497226
+        }
+      ],
+      "passed": true
+    },
+    {
+      "instanceId": "village_notice",
+      "corridorId": "inn_street",
+      "halfWidth": 9,
+      "distances": [
+        {
+          "box": {
+            "x": 623,
+            "y": 451,
+            "w": 34,
+            "h": 5
+          },
+          "distancePx": 44.91111324032782
+        }
+      ],
+      "passed": true
+    },
+    {
+      "instanceId": "village_notice",
+      "corridorId": "inn_door",
+      "halfWidth": 6,
+      "distances": [
+        {
+          "box": {
+            "x": 623,
+            "y": 451,
+            "w": 34,
+            "h": 5
+          },
+          "distancePx": 96.26006440887103
+        }
+      ],
+      "passed": true
+    },
+    {
+      "instanceId": "village_notice",
+      "corridorId": "shop_door",
+      "halfWidth": 6,
+      "distances": [
+        {
+          "box": {
+            "x": 623,
+            "y": 451,
+            "w": 34,
+            "h": 5
+          },
+          "distancePx": 119.77478866606278
+        }
+      ],
+      "passed": true
+    },
+    {
+      "instanceId": "village_notice",
+      "corridorId": "well_connector",
+      "halfWidth": 7,
+      "distances": [
+        {
+          "box": {
+            "x": 623,
+            "y": 451,
+            "w": 34,
+            "h": 5
+          },
+          "distancePx": 35
+        }
+      ],
+      "passed": true
+    },
+    {
+      "instanceId": "village_notice",
+      "corridorId": "pond_walk",
+      "halfWidth": 9,
+      "distances": [
+        {
+          "box": {
+            "x": 623,
+            "y": 451,
+            "w": 34,
+            "h": 5
+          },
+          "distancePx": 362.0842443410097
+        }
+      ],
+      "passed": true
+    },
+    {
+      "instanceId": "village_notice",
+      "corridorId": "pond_bench_approach",
+      "halfWidth": 5,
+      "distances": [
+        {
+          "box": {
+            "x": 623,
+            "y": 451,
+            "w": 34,
+            "h": 5
+          },
+          "distancePx": 422.39436549272295
+        }
+      ],
+      "passed": true
+    }
+  ],
+  "walks": [
+    {
+      "id": "inn_street",
+      "halfWidth": 9,
+      "start": {
+        "x": 424,
+        "y": 408
+      },
+      "passed": true,
+      "subdivisionMaximumPx": 4,
+      "substeps": 134,
+      "distanceWalked": 523.5092098799738,
+      "finalPosition": {
+        "x": 944,
+        "y": 424,
+        "z": 0,
+        "facing": "E",
+        "moving": true
+      },
+      "capture": {
+        "file": "v6-corridor-inn_street.png",
+        "sha256": "89ed062a1b9741e988aa8dac49e755f7f72f7d0108a4dda1d819acf9e1b63cbd"
+      }
+    },
+    {
+      "id": "inn_door",
+      "halfWidth": 6,
+      "start": {
+        "x": 544,
+        "y": 376
+      },
+      "passed": true,
+      "subdivisionMaximumPx": 4,
+      "substeps": 5,
+      "distanceWalked": 20,
+      "finalPosition": {
+        "x": 543.9999999999993,
+        "y": 396.00000000000006,
+        "z": 0,
+        "facing": "S",
+        "moving": true
+      },
+      "capture": {
+        "file": "v6-corridor-inn_door.png",
+        "sha256": "7d89342c1e3b9b2df92f23ad661bc9c3e42da394858142ace462f72bd652156f"
+      }
+    },
+    {
+      "id": "shop_door",
+      "halfWidth": 6,
+      "start": {
+        "x": 768,
+        "y": 376
+      },
+      "passed": true,
+      "subdivisionMaximumPx": 4,
+      "substeps": 8,
+      "distanceWalked": 30,
+      "finalPosition": {
+        "x": 768.0000000000007,
+        "y": 406,
+        "z": 0,
+        "facing": "S",
+        "moving": true
+      },
+      "capture": {
+        "file": "v6-corridor-shop_door.png",
+        "sha256": "09c84d51a45dd74f93c2b749d3eaf67e48d85f54293255601a22ae4387024459"
+      }
+    },
+    {
+      "id": "well_connector",
+      "halfWidth": 7,
+      "start": {
+        "x": 692,
+        "y": 416
+      },
+      "passed": true,
+      "subdivisionMaximumPx": 4,
+      "substeps": 68,
+      "distanceWalked": 261.8178539151473,
+      "finalPosition": {
+        "x": 800,
+        "y": 576.0000000000001,
+        "z": 0,
+        "facing": "S",
+        "moving": true
+      },
+      "capture": {
+        "file": "v6-corridor-well_connector.png",
+        "sha256": "dfda4982fde9e2f7b57387e714b3f616eac4fc34f118f4c06b74c2704aadb9d6"
+      }
+    },
+    {
+      "id": "pond_walk",
+      "halfWidth": 9,
+      "start": {
+        "x": 384,
+        "y": 728
+      },
+      "passed": true,
+      "subdivisionMaximumPx": 4,
+      "substeps": 33,
+      "distanceWalked": 126.60076586205511,
+      "finalPosition": {
+        "x": 304,
+        "y": 816.0000000000001,
+        "z": 0,
+        "facing": "W",
+        "moving": true
+      },
+      "capture": {
+        "file": "v6-corridor-pond_walk.png",
+        "sha256": "70d2d2e251b9167aa5064ef30b412b1be0d583001ca7b224bf51e380facb08e4"
+      }
+    },
+    {
+      "id": "pond_bench_approach",
+      "halfWidth": 5,
+      "start": {
+        "x": 352,
+        "y": 780
+      },
+      "passed": true,
+      "subdivisionMaximumPx": 4,
+      "substeps": 11,
+      "distanceWalked": 41.88854381999832,
+      "finalPosition": {
+        "x": 311.99999999999994,
+        "y": 788,
+        "z": 0,
+        "facing": "W",
+        "moving": true
+      },
+      "capture": {
+        "file": "v6-corridor-pond_bench_approach.png",
+        "sha256": "47c07348b20d0f1b3b09938ab375f1ef7767311bb595fd9b60ff6247357c3267"
+      }
+    }
+  ],
+  "passed": true,
+  "failedOpaque": [],
+  "failedCollision": [],
+  "failedWalks": [],
+  "fullMapSha256": "9c00fae8555361c52a19db1fc215c4541dd2def8cd1f2336ee479a9a24100804",
+  "graphicsMocked": false,
+  "browserVerified": false,
+  "userVisualApproval": "pending",
+  "fullWorldCollisionScanPerformed": false
+}

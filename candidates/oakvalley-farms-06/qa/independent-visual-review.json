@@ -1,0 +1,51 @@
+{
+  "candidateId": "WORLD-OAKVALLEY-FARMS-06",
+  "bundleSha256": "0ca3228009b364f6691057cf0fbfb4d4037ba91af6e56f35009bc3e28f7decac",
+  "userApproval": "pending",
+  "visualStatus": "targeted_layout_material_boundary_and_two_prop_palette_improvements_ready_for_user_review",
+  "scope": "Actual Oakvalley private candidate: seating and routes, removal of three outdoor tables, existing farm/road/bridge material boundaries, two existing timber props",
+  "rootActuallyViewedFinalFullMap": true,
+  "fullMapSha256": "9c00fae8555361c52a19db1fc215c4541dd2def8cd1f2336ee479a9a24100804",
+  "reviewReports": [
+    {
+      "file": "terrain-visual-review.json",
+      "sha256": "77ef816e23c37d432ef5ac9f9e73bfbafa629036d7a8151a5f6a8b31960f862c"
+    },
+    {
+      "file": "furniture-palette-scene-review.json",
+      "sha256": "fa8ca09f2a3c530769d8dad489655cfe974eb82f5182b55483cce299037f7bd7"
+    }
+  ],
+  "verifiedImprovements": [
+    "Pond bench moved off diagonal path into connected side recess",
+    "Outdoor tables removed, inn benches clear of entrances, delivery props grouped beside shop",
+    "Native farm corner alpha and broad boundary contours replace square corners and row-aligned scallops",
+    "Bridge landings use native stone edges and land-only soil underlay",
+    "Well and notice timber palette adapted toward neighboring A04 buildings"
+  ],
+  "remainingVisualLimitations": [
+    "Some long street edges remain close to horizontal and retain a fine serrated rim",
+    "Regular crop spacing and original cultivated-soil colors are retained",
+    "Broad empty lawns, flat terrain and strong canopy saturation remain",
+    "Notice timber remains slightly brighter than benches and well roof has stronger shade separation"
+  ],
+  "rootReviewConclusion": "Visible targeted correction, especially the reported bench/path obstruction. Candidate is reviewable; no whole-map commercial art approval is claimed.",
+  "functionalEvidence": {
+    "file": "v6-focused-qa-report.json",
+    "sha256": "9b00b18bcef3be982c50950673307a98c96dd78e476e6d2ba99d79021f8c885c",
+    "passed": true,
+    "scope": "Actual JavaScript, PNG and Canvas host; direct-key movement and collision checks"
+  },
+  "actualBrowserVerified": false,
+  "officialEditorVerified": false,
+  "officialGameIntegration": false,
+  "productionArtSignoff": false,
+  "newOriginalArtCount": 0,
+  "adaptedExistingPropCount": 2,
+  "selectedPropRgbChanged": true,
+  "cropObjectsPreserved": 39,
+  "sittingGameplayAdded": false,
+  "newAgricultureGameplayAdded": false,
+  "referencePixelsCopied": false,
+  "imagesRemainPrivate": true
+}

@@ -1,0 +1,148 @@
+{
+  "candidateId": "WORLD-OAKVALLEY-FARMS-06",
+  "passed": true,
+  "scope": "Private-input deterministic build reproduction. Does not execute browser or official-editor play tests.",
+  "baseV5BundleSha256": "0d9f60ec600ed036698962f9fe99c93333d9aeb441a763a1b8782f8bb14d6561",
+  "privateInputKind": "v5_private_zip_member",
+  "sourceArchiveHashes": {
+    "A04": "d704da1ace748ae5d6dd26a2e821e88ab0b3192b456e708f2140645f1660d36b",
+    "A02": "844756ba8c456caa4d3fe3e4431768771021b053ad21424720d723323c570b59"
+  },
+  "privateInputsUnchanged": true,
+  "copiedInputsUnchanged": true,
+  "selectedOriginalFilesExtracted": [
+    "building_work/A04/Pixel Crawler - Free Pack/Environment/Tilesets/Floors_Tiles.png",
+    "building_work/A04/Pixel Crawler - Free Pack/Terms.txt",
+    "building_work/A02/Textures/TX Village Props.png"
+  ],
+  "builderHashes": {
+    "build_oakvalley_edges_v6.py": "71553624a5d6198749c96f27f5210be7265df8a84db0c25005b55472e64f5a76",
+    "build_v6_terrain_edges.py": "5d182df7b7e85f6cea7f867ceb9a9cb4a1573c95bfe20e44ec0765c45a72d0f0",
+    "build_v6_props_palette.py": "1a1d0db6d7cb09bdca8b9d448660ed5d2cb978738e4881f327a0e779754de97a"
+  },
+  "expectedOutputCount": 19,
+  "matchedOutputs": 19,
+  "comparedPngCount": 8,
+  "files": [
+    {
+      "path": "oakvalley_v6/bundle.json",
+      "expectedSha256": "0ca3228009b364f6691057cf0fbfb4d4037ba91af6e56f35009bc3e28f7decac",
+      "actualSha256": "0ca3228009b364f6691057cf0fbfb4d4037ba91af6e56f35009bc3e28f7decac",
+      "matched": true
+    },
+    {
+      "path": "oakvalley_v6/door-contract.json",
+      "expectedSha256": "e0b8fadc143c39d269212c8ac3d96b851636c583cbdf0ed8c6bd797cdc6eb6a9",
+      "actualSha256": "e0b8fadc143c39d269212c8ac3d96b851636c583cbdf0ed8c6bd797cdc6eb6a9",
+      "matched": true
+    },
+    {
+      "path": "oakvalley_v6/index.template.html",
+      "expectedSha256": "234fc21502504b551db79336800e362726a6753cc0501506cae0a204a3f9ac14",
+      "actualSha256": "234fc21502504b551db79336800e362726a6753cc0501506cae0a204a3f9ac14",
+      "matched": true
+    },
+    {
+      "path": "oakvalley_v6/layout-change-manifest.json",
+      "expectedSha256": "d2f0b06c350a2e731017cdd4ca6c008135a0d4065d7e86f27babc4f4de37e2ea",
+      "actualSha256": "d2f0b06c350a2e731017cdd4ca6c008135a0d4065d7e86f27babc4f4de37e2ea",
+      "matched": true
+    },
+    {
+      "path": "oakvalley_v6/props-adaptation-registry.json",
+      "expectedSha256": "bb425fc696888ec86ef817b61fa12795b3f9fa1f323a8b3e987e11aa6f447e4c",
+      "actualSha256": "bb425fc696888ec86ef817b61fa12795b3f9fa1f323a8b3e987e11aa6f447e4c",
+      "matched": true
+    },
+    {
+      "path": "oakvalley_v6/props-private/ov6_notice_wood_a02.png",
+      "expectedSha256": "599d9bf2a1ea6704b88b32dca2c2df9abb6a7d2c490bf842cba7251603ae408c",
+      "actualSha256": "599d9bf2a1ea6704b88b32dca2c2df9abb6a7d2c490bf842cba7251603ae408c",
+      "matched": true
+    },
+    {
+      "path": "oakvalley_v6/props-private/ov6_well_wood_a02.png",
+      "expectedSha256": "b50bc8cee10ee1a19da916f54c70728a2c8a0fccd16bd973a886213bd15302d1",
+      "actualSha256": "b50bc8cee10ee1a19da916f54c70728a2c8a0fccd16bd973a886213bd15302d1",
+      "matched": true
+    },
+    {
+      "path": "oakvalley_v6/quest-bridge.js",
+      "expectedSha256": "cbd01c16b1481c54b7c6a833ac7ef084f560fffc890decefa9227929637c43e1",
+      "actualSha256": "cbd01c16b1481c54b7c6a833ac7ef084f560fffc890decefa9227929637c43e1",
+      "matched": true
+    },
+    {
+      "path": "oakvalley_v6/runtime.js",
+      "expectedSha256": "a84a61a0806271ea790dce480834bac3804e52cc279529063a16f1761084c6db",
+      "actualSha256": "a84a61a0806271ea790dce480834bac3804e52cc279529063a16f1761084c6db",
+      "matched": true
+    },
+    {
+      "path": "oakvalley_v6/source-quest-engine.js",
+      "expectedSha256": "c8f4830729e245ea15bd9fe3a2061e88c423690edbd9dca89dc7a02b622fddcd",
+      "actualSha256": "c8f4830729e245ea15bd9fe3a2061e88c423690edbd9dca89dc7a02b622fddcd",
+      "matched": true
+    },
+    {
+      "path": "oakvalley_v6/terrain-edge-asset-registry.json",
+      "expectedSha256": "764ff1541a837dadf5fe87daf2bfec2de9a04bd61b2974a64ffe74a31fd631ec",
+      "actualSha256": "764ff1541a837dadf5fe87daf2bfec2de9a04bd61b2974a64ffe74a31fd631ec",
+      "matched": true
+    },
+    {
+      "path": "oakvalley_v6/terrain-edge-change-manifest.json",
+      "expectedSha256": "829cda36bf134e63b9948c2a58cb7e361b9bd1122bc95b51891bd20fd7650102",
+      "actualSha256": "829cda36bf134e63b9948c2a58cb7e361b9bd1122bc95b51891bd20fd7650102",
+      "matched": true
+    },
+    {
+      "path": "oakvalley_v6/terrain-edge-source-report.json",
+      "expectedSha256": "ce84a2cceb012377dc1185641ecf5a334d035eeb83ddff4b6c7a8c90f214e1f3",
+      "actualSha256": "ce84a2cceb012377dc1185641ecf5a334d035eeb83ddff4b6c7a8c90f214e1f3",
+      "matched": true
+    },
+    {
+      "path": "oakvalley_v6/terrain-private/ov6_bridge_native_ends.png",
+      "expectedSha256": "ca0bda60c1c1decb9a002dcd0fc5fe1c2230c262e8116fcad7bc59f615051734",
+      "actualSha256": "ca0bda60c1c1decb9a002dcd0fc5fe1c2230c262e8116fcad7bc59f615051734",
+      "matched": true
+    },
+    {
+      "path": "oakvalley_v6/terrain-private/ov6_farm_edges.png",
+      "expectedSha256": "40ebd6038dba749b6fbd08316c5e163aa6fde2eef59d88a93bfe15b7a57957b5",
+      "actualSha256": "40ebd6038dba749b6fbd08316c5e163aa6fde2eef59d88a93bfe15b7a57957b5",
+      "matched": true
+    },
+    {
+      "path": "oakvalley_v6/terrain-private/ov6_pond_seating_recess.png",
+      "expectedSha256": "afc84cbd5df6020212fe79e8111445302201b49d32ff22b3535d3c91dc204020",
+      "actualSha256": "afc84cbd5df6020212fe79e8111445302201b49d32ff22b3535d3c91dc204020",
+      "matched": true
+    },
+    {
+      "path": "oakvalley_v6/terrain-private/ov6_road_edges_0.png",
+      "expectedSha256": "3c9c2c55faab80f27437e1a1f722ce322d8d1e5e9bde177536dd9b3f00cb8427",
+      "actualSha256": "3c9c2c55faab80f27437e1a1f722ce322d8d1e5e9bde177536dd9b3f00cb8427",
+      "matched": true
+    },
+    {
+      "path": "oakvalley_v6/terrain-private/ov6_road_edges_1.png",
+      "expectedSha256": "71a593f0e49334ae7147b3af2470d051d4da4642a57e7843d20269bbdf01d1a6",
+      "actualSha256": "71a593f0e49334ae7147b3af2470d051d4da4642a57e7843d20269bbdf01d1a6",
+      "matched": true
+    },
+    {
+      "path": "oakvalley_v6/terrain-private/ov6_road_edges_2.png",
+      "expectedSha256": "e5734537ec7eec0094848f5e257ed478b0ccaff6ddcb2d53e9b1dda8563c855d",
+      "actualSha256": "e5734537ec7eec0094848f5e257ed478b0ccaff6ddcb2d53e9b1dda8563c855d",
+      "matched": true
+    }
+  ],
+  "browserVerified": false,
+  "officialEditorVerified": false,
+  "productionIntegration": false,
+  "userApproval": "pending",
+  "newOriginalArtCount": 0,
+  "adaptedExistingPropCount": 2
+}

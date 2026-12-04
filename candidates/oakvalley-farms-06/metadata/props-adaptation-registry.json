@@ -1,0 +1,516 @@
+{
+  "scope": "WORLD-OAKVALLEY-FARMS-06",
+  "assets": [
+    {
+      "id": "ov6_well_wood_a02",
+      "version": 1,
+      "name": "공동 우물 · 목재 색조 조정 후보",
+      "category": "farm",
+      "tags": [
+        "햇살 초원",
+        "원본 재사용",
+        "후보",
+        "기존 소품 목재 색조 조정",
+        "사용자 미승인 후보"
+      ],
+      "source": {
+        "pack": "A02",
+        "file": "ov6_well_wood_a02.png",
+        "url": "oakv6/props/ov6_well_wood_a02.png",
+        "hash": "b50bc8cee10ee1a19da916f54c70728a2c8a0fccd16bd973a886213bd15302d1"
+      },
+      "licenseStatus": "local_allowed",
+      "approvalStatus": "pending_user_review",
+      "logicalSize": {
+        "w": 40.0,
+        "h": 48.0
+      },
+      "originalSize": {
+        "w": 80,
+        "h": 96
+      },
+      "pivot": {
+        "x": 20.0,
+        "y": 46.0
+      },
+      "supportedDirections": [
+        "S"
+      ],
+      "allowFlipX": false,
+      "directionalSprites": {
+        "S": {
+          "url": "oakv6/props/ov6_well_wood_a02.png"
+        }
+      },
+      "collisionByDirection": {
+        "S": [
+          {
+            "offsetX": -14.0,
+            "offsetY": -11.0,
+            "w": 28.0,
+            "h": 11.0
+          }
+        ]
+      },
+      "elevationPolicy": {
+        "blocksMovement": true,
+        "minElevation": 0,
+        "maxElevation": 1
+      },
+      "renderPass": "ySort",
+      "layerGroup": "foliage_props",
+      "functionType": "decor",
+      "implementationStatus": "candidate_existing_prop_palette_adaptation",
+      "file": "ov6_well_wood_a02.png",
+      "height": 46.0,
+      "state": "adapted_candidate",
+      "distribution": "private_only",
+      "palette_changed": true,
+      "rgbRecolored": true,
+      "exactOriginalRGB": false,
+      "adaptedExistingPropCount": 1,
+      "newOriginalArtCount": 0,
+      "pixelScale": {
+        "sourceNativeTilePx": 32,
+        "logicalTilePx": 16,
+        "exportedTilePx": 32,
+        "resampling": "nearest logical half-size, then nearest integer 2x export"
+      },
+      "sourceParts": [
+        {
+          "pack": "A02",
+          "file": "Textures/TX Village Props.png",
+          "archiveSha256": "844756ba8c456caa4d3fe3e4431768771021b053ad21424720d723323c570b59",
+          "fileSha256": "e6e0ffebc06db80292da91387ea369507426043fbaaf027b32cbc53d3f7064ec",
+          "rect": {
+            "x": 40,
+            "y": 160,
+            "w": 80,
+            "h": 96
+          },
+          "cropRgbaSha256": "e7308eb501c2754025379475dbe81d188e201674493d7316b5569e7093a8e08c",
+          "originalRuntimePngSha256": "e06890e1f15b0efa458072f5e2b363ed502fd6f642d8a468b9accaffa21218d3",
+          "originalCropMatchesSourceSheet": true,
+          "woodMaskSha256": "ebd2ca370ea6397e010f05ca783fbd0e93a3a3142fed6567e9e7a1136017a29d",
+          "originalRgbPreserved": false,
+          "operation": "nearest logical reduction; masked existing A04 wood-palette adaptation; nearest integer 2x export"
+        }
+      ],
+      "adaptationProvenance": {
+        "originalAssetId": "meadow_roofed_well_a02",
+        "originalAssetMetadata": {
+          "id": "meadow_roofed_well_a02",
+          "version": 1,
+          "name": "농가 돌 우물",
+          "category": "farm",
+          "tags": [
+            "햇살 초원",
+            "원본 재사용",
+            "후보"
+          ],
+          "source": {
+            "pack": "A02",
+            "file": "sprites/meadow_roofed_well_a02.png",
+            "url": "sprites/estate_roofed_well_a02.png",
+            "hash": "e06890e1f15b0efa458072f5e2b363ed502fd6f642d8a468b9accaffa21218d3"
+          },
+          "licenseStatus": "local_allowed",
+          "approvalStatus": "unverified",
+          "logicalSize": {
+            "w": 40.0,
+            "h": 48.0
+          },
+          "originalSize": {
+            "w": 80,
+            "h": 96
+          },
+          "pivot": {
+            "x": 20.0,
+            "y": 46.0
+          },
+          "supportedDirections": [
+            "S"
+          ],
+          "allowFlipX": false,
+          "directionalSprites": {
+            "S": {
+              "url": "sprites/estate_roofed_well_a02.png"
+            }
+          },
+          "collisionByDirection": {
+            "S": [
+              {
+                "offsetX": -14.0,
+                "offsetY": -11.0,
+                "w": 28.0,
+                "h": 11.0
+              }
+            ]
+          },
+          "elevationPolicy": {
+            "blocksMovement": true,
+            "minElevation": 0,
+            "maxElevation": 1
+          },
+          "renderPass": "ySort",
+          "layerGroup": "foliage_props",
+          "functionType": "decor",
+          "implementationStatus": "pending"
+        },
+        "logicalAlphaPreserved": true,
+        "logicalSilhouettePreserved": true,
+        "stonePixelsRetained": true,
+        "woodPalette": [
+          [
+            43,
+            25,
+            12
+          ],
+          [
+            52,
+            31,
+            18
+          ],
+          [
+            74,
+            44,
+            22
+          ],
+          [
+            90,
+            54,
+            30
+          ],
+          [
+            114,
+            67,
+            32
+          ],
+          [
+            125,
+            76,
+            40
+          ],
+          [
+            160,
+            97,
+            49
+          ],
+          [
+            169,
+            108,
+            63
+          ]
+        ],
+        "mapping": "shared source-timber luma min/max -> A04 palette luma min/max, then nearest palette luma; monotonic rank; no dithering/filter/outline/shape invention",
+        "woodInputLumaRange": [
+          46.0154,
+          148.38
+        ],
+        "originalSourceFilesOverwritten": false
+      },
+      "reviewStatus": {
+        "sourceShape": "verified original sheet crop and runtime logical alpha match",
+        "palette": "A04 actual source palette; RGB deliberately changed",
+        "visual": "wood-only chosen after local 4x comparison; stone remap rejected",
+        "runtime": "pending_v6_scene_checks",
+        "user": "pending"
+      }
+    },
+    {
+      "id": "ov6_notice_wood_a02",
+      "version": 1,
+      "name": "마을 게시판 · 목재 색조 조정 후보",
+      "category": "props",
+      "tags": [
+        "햇살 초원",
+        "원본 재사용",
+        "후보",
+        "기존 소품 목재 색조 조정",
+        "사용자 미승인 후보"
+      ],
+      "source": {
+        "pack": "A02",
+        "file": "ov6_notice_wood_a02.png",
+        "url": "oakv6/props/ov6_notice_wood_a02.png",
+        "hash": "599d9bf2a1ea6704b88b32dca2c2df9abb6a7d2c490bf842cba7251603ae408c"
+      },
+      "licenseStatus": "local_allowed",
+      "approvalStatus": "pending_user_review",
+      "logicalSize": {
+        "w": 38.0,
+        "h": 32.0
+      },
+      "originalSize": {
+        "w": 76,
+        "h": 64
+      },
+      "pivot": {
+        "x": 19,
+        "y": 30
+      },
+      "supportedDirections": [
+        "S"
+      ],
+      "allowFlipX": false,
+      "directionalSprites": {
+        "S": {
+          "url": "oakv6/props/ov6_notice_wood_a02.png"
+        }
+      },
+      "collisionByDirection": {
+        "S": [
+          {
+            "offsetX": -17,
+            "offsetY": -5,
+            "w": 34,
+            "h": 5
+          }
+        ]
+      },
+      "elevationPolicy": {
+        "blocksMovement": true,
+        "minElevation": 0,
+        "maxElevation": 1
+      },
+      "renderPass": "ySort",
+      "layerGroup": "foliage_props",
+      "functionType": "decor",
+      "implementationStatus": "candidate_existing_prop_palette_adaptation",
+      "anchorsByDirection": {
+        "S": {
+          "interact": {
+            "x": 0,
+            "y": 8
+          }
+        }
+      },
+      "file": "ov6_notice_wood_a02.png",
+      "height": 30,
+      "state": "adapted_candidate",
+      "distribution": "private_only",
+      "palette_changed": true,
+      "rgbRecolored": true,
+      "exactOriginalRGB": false,
+      "adaptedExistingPropCount": 1,
+      "newOriginalArtCount": 0,
+      "pixelScale": {
+        "sourceNativeTilePx": 32,
+        "logicalTilePx": 16,
+        "exportedTilePx": 32,
+        "resampling": "nearest logical half-size, then nearest integer 2x export"
+      },
+      "sourceParts": [
+        {
+          "pack": "A02",
+          "file": "Textures/TX Village Props.png",
+          "archiveSha256": "844756ba8c456caa4d3fe3e4431768771021b053ad21424720d723323c570b59",
+          "fileSha256": "e6e0ffebc06db80292da91387ea369507426043fbaaf027b32cbc53d3f7064ec",
+          "rect": {
+            "x": 184,
+            "y": 160,
+            "w": 76,
+            "h": 64
+          },
+          "cropRgbaSha256": "d68c7c630843016539eae51996fdd160a9a4b51e96ee14b62e84b848c4b9bdac",
+          "originalRuntimePngSha256": "618ce7cb4e7bccd0c5ba5a631bbf0b2fd1c7dd3376e6a9b93248111854622984",
+          "originalCropMatchesSourceSheet": true,
+          "woodMaskSha256": "3aed0ab8d8b877ed588443bf7e0974c5088ef00c3d5a36798fbf1521df901454",
+          "originalRgbPreserved": false,
+          "operation": "nearest logical reduction; masked existing A04 wood-palette adaptation; nearest integer 2x export"
+        }
+      ],
+      "adaptationProvenance": {
+        "originalAssetId": "meadow_notice_a02",
+        "originalAssetMetadata": {
+          "id": "meadow_notice_a02",
+          "version": 1,
+          "name": "농가 게시판",
+          "category": "props",
+          "tags": [
+            "햇살 초원",
+            "원본 재사용",
+            "후보"
+          ],
+          "source": {
+            "pack": "A02",
+            "file": "sprites/meadow_notice_a02.png",
+            "url": "sprites/estate_notice_board_a02.png",
+            "hash": "618ce7cb4e7bccd0c5ba5a631bbf0b2fd1c7dd3376e6a9b93248111854622984"
+          },
+          "licenseStatus": "local_allowed",
+          "approvalStatus": "unverified",
+          "logicalSize": {
+            "w": 38.0,
+            "h": 32.0
+          },
+          "originalSize": {
+            "w": 76,
+            "h": 64
+          },
+          "pivot": {
+            "x": 19,
+            "y": 30
+          },
+          "supportedDirections": [
+            "S"
+          ],
+          "allowFlipX": false,
+          "directionalSprites": {
+            "S": {
+              "url": "sprites/estate_notice_board_a02.png"
+            }
+          },
+          "collisionByDirection": {
+            "S": [
+              {
+                "offsetX": -17,
+                "offsetY": -5,
+                "w": 34,
+                "h": 5
+              }
+            ]
+          },
+          "elevationPolicy": {
+            "blocksMovement": true,
+            "minElevation": 0,
+            "maxElevation": 1
+          },
+          "renderPass": "ySort",
+          "layerGroup": "foliage_props",
+          "functionType": "decor",
+          "implementationStatus": "pending",
+          "anchorsByDirection": {
+            "S": {
+              "interact": {
+                "x": 0,
+                "y": 8
+              }
+            }
+          }
+        },
+        "logicalAlphaPreserved": true,
+        "logicalSilhouettePreserved": true,
+        "stonePixelsRetained": true,
+        "woodPalette": [
+          [
+            43,
+            25,
+            12
+          ],
+          [
+            52,
+            31,
+            18
+          ],
+          [
+            74,
+            44,
+            22
+          ],
+          [
+            90,
+            54,
+            30
+          ],
+          [
+            114,
+            67,
+            32
+          ],
+          [
+            125,
+            76,
+            40
+          ],
+          [
+            160,
+            97,
+            49
+          ],
+          [
+            169,
+            108,
+            63
+          ]
+        ],
+        "mapping": "shared source-timber luma min/max -> A04 palette luma min/max, then nearest palette luma; monotonic rank; no dithering/filter/outline/shape invention",
+        "woodInputLumaRange": [
+          46.0154,
+          148.38
+        ],
+        "originalSourceFilesOverwritten": false
+      },
+      "reviewStatus": {
+        "sourceShape": "verified original sheet crop and runtime logical alpha match",
+        "palette": "A04 actual source palette; RGB deliberately changed",
+        "visual": "wood-only chosen after local 4x comparison; stone remap rejected",
+        "runtime": "pending_v6_scene_checks",
+        "user": "pending"
+      }
+    }
+  ],
+  "instanceMappings": {
+    "village_well": "ov6_well_wood_a02",
+    "village_notice": "ov6_notice_wood_a02"
+  },
+  "adaptedExistingPropCount": 2,
+  "newOriginalArtCount": 0,
+  "palette_changed": true,
+  "rgbRecolored": true,
+  "exactOriginalRGB": false,
+  "originalSourceFilesOverwritten": false,
+  "userApproval": "pending",
+  "distribution": "private_only",
+  "woodPalette": [
+    [
+      43,
+      25,
+      12
+    ],
+    [
+      52,
+      31,
+      18
+    ],
+    [
+      74,
+      44,
+      22
+    ],
+    [
+      90,
+      54,
+      30
+    ],
+    [
+      114,
+      67,
+      32
+    ],
+    [
+      125,
+      76,
+      40
+    ],
+    [
+      160,
+      97,
+      49
+    ],
+    [
+      169,
+      108,
+      63
+    ]
+  ],
+  "woodInputLumaRange": [
+    46.0154,
+    148.38
+  ],
+  "mapping": "shared source-timber luma min/max -> A04 palette luma min/max, then nearest palette luma; monotonic rank; no dithering/filter/outline/shape invention",
+  "selectedTreatment": "A: timber only, original stone preserved",
+  "rejectedTreatment": "B: five-color stone adaptation excluded because of stepped stone detail",
+  "sittingAnimationImplemented": false,
+  "formalEditorImport": "unverified"
+}

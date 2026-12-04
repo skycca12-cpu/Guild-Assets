@@ -1,0 +1,100 @@
+{
+  "task": "WORLD-OAKVALLEY-FARMS-06",
+  "checkedOnUserDate": "2026-12-05",
+  "stage": "preflight",
+  "heads": {
+    "assetsMain": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37",
+    "gameMain": "e5b7c876a08c5a58428c4726bf65336f2a715c2f",
+    "editor": "1cded477eb1cfb42643fbc20d96ae17f609a1348",
+    "land": "4227c41b5d0ac51f1f4c996ad5db0381d26b52b3",
+    "v4": "06800d352fec1edba5a3e5863e0d4110d7f2d017",
+    "v5": "6b981d2c7fee007e595ae9585e7dc100aeea6a82",
+    "reservedCharacterAssets": "bd1373b713dc61cba0cefccc6285b558337e73f1",
+    "reservedCharacterGame": "ac00738edef220f711ceb9af89f2872592a67c57"
+  },
+  "issueCountsBeforeLease": {
+    "7": 4,
+    "8": 7,
+    "22": 25
+  },
+  "sharedScheduledLease": {
+    "value": {
+      "owner": null,
+      "expires": 0
+    },
+    "changed": false,
+    "rule": "lease.py explicitly applies to scheduled asset production; current direct map revision scoped by issue comment"
+  },
+  "duplicateScopeLeaseObserved": false,
+  "newUserApprovalEvidence": false,
+  "openAssetPRs": [
+    {
+      "number": 21,
+      "title": "[후보/미통합] 햇살초원 V3 농경지 이동 및 북쪽 입구 정렬",
+      "head": "fda19e42e3d0c1d9be850a05234d1edc8e49f344",
+      "ref": "gpt/meadow-v4-farm-20261204",
+      "draft": true
+    },
+    {
+      "number": 20,
+      "title": "[후보/미통합] 햇살 초원 길·잔디 경계 보강",
+      "head": "929848f3a2b072e4bb97b715ab56096d676f1ff0",
+      "ref": "gpt/meadow-verges-20261204",
+      "draft": true
+    },
+    {
+      "number": 19,
+      "title": "가구 후보 3종 연동 차단점 및 진행 현황 근거 (검수 대기)",
+      "head": "a3c836c9875ca88d0de809792599c7889d795663",
+      "ref": "gpt/furniture-handoff-20261204-0307",
+      "draft": true
+    }
+  ],
+  "openGamePRs": [],
+  "graphicsStandard": {
+    "path": "asset-pipeline/GRAPHICS-STANDARD.md",
+    "blob": "902b616f590806b8982d07ba8fb623e8b756466c"
+  },
+  "recordedQA": {
+    "editorTrueChecks": 17,
+    "landRecordedChecks": 11,
+    "reexecutedByThisRemoteTask": false,
+    "editorPushActions": 0,
+    "landPushActions": 0
+  },
+  "editorContract": {
+    "modelBlob": "aec41f043d9b8e33a6af6f54a110a1d157ba1aca",
+    "runtimeBlob": "d8da43f2ee78688784ae8f736335f1ae49880ecd",
+    "materials": [
+      "grass",
+      "dirt",
+      "water"
+    ],
+    "featureCrop": true,
+    "arbitraryTerrainDrawsImportVerified": false,
+    "doorTarget": "adventurer_guild only"
+  },
+  "candidateUserApproval": "pending",
+  "candidateDirectionAuthorized": true,
+  "mainIntegration": "not_authorized",
+  "lease": {
+    "id": 7416290229,
+    "url": "https://github.com/skycca12-cpu/Guild-Assets/issues/22#issuecomment-7416290229",
+    "createdAt": "2026-12-04T15:43:06Z",
+    "bodyVerified": true,
+    "status": "in_progress_no_result_claim",
+    "sharedScheduledLeaseChanged": false
+  },
+  "branch": {
+    "task": "WORLD-OAKVALLEY-FARMS-06",
+    "branch": "gpt/oakvalley-farms-06-20261205",
+    "prefix": "candidates/oakvalley-farms-06",
+    "sha": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37",
+    "baseTree": "bda88b9f870cf17faee3315ed22dcbd1afba2302",
+    "created": true,
+    "verified": true,
+    "mainChanged": false
+  },
+  "mainChanged": false,
+  "privateImagesPublished": false
+}

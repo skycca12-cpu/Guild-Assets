@@ -1,0 +1,102 @@
+{
+  "candidateId": "WORLD-OAKVALLEY-FARMS-06",
+  "expectedBundleSha256": "0ca3228009b364f6691057cf0fbfb4d4037ba91af6e56f35009bc3e28f7decac",
+  "status": "final_frozen_candidate_inputs_verified",
+  "files": [
+    {
+      "path": "oakvalley_v6/bundle.json",
+      "sha256": "0ca3228009b364f6691057cf0fbfb4d4037ba91af6e56f35009bc3e28f7decac",
+      "bytes": 42886536
+    },
+    {
+      "path": "oakvalley_v6/door-contract.json",
+      "sha256": "e0b8fadc143c39d269212c8ac3d96b851636c583cbdf0ed8c6bd797cdc6eb6a9",
+      "bytes": 7410
+    },
+    {
+      "path": "oakvalley_v6/index.template.html",
+      "sha256": "234fc21502504b551db79336800e362726a6753cc0501506cae0a204a3f9ac14",
+      "bytes": 13947
+    },
+    {
+      "path": "oakvalley_v6/layout-change-manifest.json",
+      "sha256": "d2f0b06c350a2e731017cdd4ca6c008135a0d4065d7e86f27babc4f4de37e2ea",
+      "bytes": 80809
+    },
+    {
+      "path": "oakvalley_v6/props-adaptation-registry.json",
+      "sha256": "bb425fc696888ec86ef817b61fa12795b3f9fa1f323a8b3e987e11aa6f447e4c",
+      "bytes": 13748
+    },
+    {
+      "path": "oakvalley_v6/props-private/ov6_notice_wood_a02.png",
+      "sha256": "599d9bf2a1ea6704b88b32dca2c2df9abb6a7d2c490bf842cba7251603ae408c",
+      "bytes": 927
+    },
+    {
+      "path": "oakvalley_v6/props-private/ov6_well_wood_a02.png",
+      "sha256": "b50bc8cee10ee1a19da916f54c70728a2c8a0fccd16bd973a886213bd15302d1",
+      "bytes": 3348
+    },
+    {
+      "path": "oakvalley_v6/quest-bridge.js",
+      "sha256": "cbd01c16b1481c54b7c6a833ac7ef084f560fffc890decefa9227929637c43e1",
+      "bytes": 8460
+    },
+    {
+      "path": "oakvalley_v6/runtime.js",
+      "sha256": "a84a61a0806271ea790dce480834bac3804e52cc279529063a16f1761084c6db",
+      "bytes": 75596
+    },
+    {
+      "path": "oakvalley_v6/source-quest-engine.js",
+      "sha256": "c8f4830729e245ea15bd9fe3a2061e88c423690edbd9dca89dc7a02b622fddcd",
+      "bytes": 13339
+    },
+    {
+      "path": "oakvalley_v6/terrain-edge-asset-registry.json",
+      "sha256": "764ff1541a837dadf5fe87daf2bfec2de9a04bd61b2974a64ffe74a31fd631ec",
+      "bytes": 21803
+    },
+    {
+      "path": "oakvalley_v6/terrain-edge-change-manifest.json",
+      "sha256": "829cda36bf134e63b9948c2a58cb7e361b9bd1122bc95b51891bd20fd7650102",
+      "bytes": 475001
+    },
+    {
+      "path": "oakvalley_v6/terrain-edge-source-report.json",
+      "sha256": "ce84a2cceb012377dc1185641ecf5a334d035eeb83ddff4b6c7a8c90f214e1f3",
+      "bytes": 26522
+    },
+    {
+      "path": "oakvalley_v6/terrain-private/ov6_bridge_native_ends.png",
+      "sha256": "ca0bda60c1c1decb9a002dcd0fc5fe1c2230c262e8116fcad7bc59f615051734",
+      "bytes": 384
+    },
+    {
+      "path": "oakvalley_v6/terrain-private/ov6_farm_edges.png",
+      "sha256": "40ebd6038dba749b6fbd08316c5e163aa6fde2eef59d88a93bfe15b7a57957b5",
+      "bytes": 2640
+    },
+    {
+      "path": "oakvalley_v6/terrain-private/ov6_pond_seating_recess.png",
+      "sha256": "afc84cbd5df6020212fe79e8111445302201b49d32ff22b3535d3c91dc204020",
+      "bytes": 2168
+    },
+    {
+      "path": "oakvalley_v6/terrain-private/ov6_road_edges_0.png",
+      "sha256": "3c9c2c55faab80f27437e1a1f722ce322d8d1e5e9bde177536dd9b3f00cb8427",
+      "bytes": 9163
+    },
+    {
+      "path": "oakvalley_v6/terrain-private/ov6_road_edges_1.png",
+      "sha256": "71a593f0e49334ae7147b3af2470d051d4da4642a57e7843d20269bbdf01d1a6",
+      "bytes": 10388
+    },
+    {
+      "path": "oakvalley_v6/terrain-private/ov6_road_edges_2.png",
+      "sha256": "e5734537ec7eec0094848f5e257ed478b0ccaff6ddcb2d53e9b1dda8563c855d",
+      "bytes": 9534
+    }
+  ]
+}

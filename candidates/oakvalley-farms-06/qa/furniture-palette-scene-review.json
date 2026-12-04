@@ -1,0 +1,116 @@
+{
+  "candidateId": "WORLD-OAKVALLEY-FARMS-06",
+  "reviewScope": "independent actual-scene inspection of selected timber palette, street benches, notice placement and pond circulation",
+  "bundleSha256": "0ca3228009b364f6691057cf0fbfb4d4037ba91af6e56f35009bc3e28f7decac",
+  "reviewer": "v6_remote_source_and_layout_review",
+  "visualStatus": "ready_for_user_review_in_limited_layout_and_two_prop_palette_scope",
+  "userApproval": "pending",
+  "productionIntegration": false,
+  "newOriginalArtCount": 0,
+  "adaptedExistingPropCount": 2,
+  "sourceRgbChangedForTwoProps": true,
+  "browserVerified": false,
+  "officialEditorVerified": false,
+  "reviewedImages": [
+    {
+      "file": "v6-farms-full-map.png",
+      "sha256": "9c00fae8555361c52a19db1fc215c4541dd2def8cd1f2336ee479a9a24100804",
+      "openedAndVisuallyInspected": true,
+      "inspectionBasis": "opened final full map"
+    },
+    {
+      "file": "v6-frontage-detail.png",
+      "sha256": "be34bccef99d99ef880985ed4eab7ce34b35a72d563ceb8e13e4d48f7f4ecef4",
+      "openedAndVisuallyInspected": true,
+      "inspectionBasis": "previously opened bytes identical to final crop; no new visual content"
+    },
+    {
+      "file": "v6-pond-detail.png",
+      "sha256": "731370893e497b14a81d6b8927f8135f77531d2d0c312875ca954252588f1577",
+      "openedAndVisuallyInspected": true,
+      "inspectionBasis": "previously opened bytes identical to final crop; no new visual content"
+    }
+  ],
+  "derivedDetailVerification": [
+    {
+      "file": "v6-frontage-detail.png",
+      "source": "v6-farms-full-map.png",
+      "rect": [
+        400,
+        312,
+        944,
+        632
+      ],
+      "integerScale": 2,
+      "rgbaExactNearestCrop": true,
+      "byteIdenticalToPreviouslyViewed": true,
+      "sourceSha256": "9c00fae8555361c52a19db1fc215c4541dd2def8cd1f2336ee479a9a24100804",
+      "priorViewedSha256": "be34bccef99d99ef880985ed4eab7ce34b35a72d563ceb8e13e4d48f7f4ecef4"
+    },
+    {
+      "file": "v6-pond-detail.png",
+      "source": "v6-farms-full-map.png",
+      "rect": [
+        248,
+        704,
+        440,
+        872
+      ],
+      "integerScale": 3,
+      "rgbaExactNearestCrop": true,
+      "byteIdenticalToPreviouslyViewed": true,
+      "sourceSha256": "9c00fae8555361c52a19db1fc215c4541dd2def8cd1f2336ee479a9a24100804",
+      "priorViewedSha256": "731370893e497b14a81d6b8927f8135f77531d2d0c312875ca954252588f1577"
+    }
+  ],
+  "observations": [
+    {
+      "area": "well_notice_palette",
+      "finding": "In the actual plaza scene the notice and well timber now read with the neighboring warm A04 building/bench family, rather than the earlier pale desaturated A02 color. Original well stone remains legible. The rejected gray stone remap is not applied.",
+      "status": "local improvement visible; user judgment pending"
+    },
+    {
+      "area": "inn_frontage",
+      "finding": "Three unneeded outdoor tables are absent. Two benches flank rather than occupy the doorway route; shop crates/sacks/cart/barrel read as a side delivery group. Main street center is visibly open.",
+      "status": "selected arrangement is reviewable"
+    },
+    {
+      "area": "notice_position",
+      "finding": "Notice is west of the north-south connector and clear of the adjacent visible tree crown. Its original story interaction is retained in the candidate data.",
+      "status": "visual separation observed; functional report corroborates interaction"
+    },
+    {
+      "area": "pond_bench",
+      "finding": "The bench occupies a side recess north of the pond. Its occupied shape is no longer placed across the original diagonal trail; a visible short approach joins the recess to that trail.",
+      "status": "previous intrusion corrected in this captured candidate"
+    }
+  ],
+  "tradeoffsAndRemainingIssues": [
+    "Notice is still a slightly brighter/golden timber tone than the bench; this is not a claim that every prop has identical material or palette.",
+    "The quantized well roof has stronger shade boundaries than the A02 original; no altered outline or source-silhouette redraw was made.",
+    "The town retains broad open lawns, flat terrain and strongly saturated canopies. This limited revision is not a complete commercial-art approval.",
+    "Sitting animation, NPC daily schedules, farming growth/harvest and official-editor import were not newly implemented."
+  ],
+  "functionalEvidenceReviewed": {
+    "report": "v6-focused-qa-report.json",
+    "sha256": "9b00b18bcef3be982c50950673307a98c96dd78e476e6d2ba99d79021f8c885c",
+    "passed": true,
+    "directCorridors": 6,
+    "opaqueClearanceTests": 30,
+    "collisionClearanceTests": 30,
+    "clearanceFailures": 0,
+    "collisionSamples": 22680,
+    "intendedCollisionChanges": 263,
+    "outsideDeclaredCollisionChanges": 0,
+    "outsideDeclaredPixelChanges": 0,
+    "executedByThisReviewer": false,
+    "executionScope": "actual candidate JavaScript and PNG in Canvas host, not actual browser or official game"
+  },
+  "publication": "text review only; images stay private",
+  "checkedAtUtc": "2026-12-04T16:14:11Z",
+  "reboundFrom": {
+    "bundleSha256": "8451eea6776fed4c799442304fa007632b06ee54b1a48d965f3e76975705c4a5",
+    "reportSha256": "b1ebad8f843e0ad8293bd6cb34189ec86cd611ccc9e3e8841b47f3d3b4e9e07a",
+    "reason": "Only accepted farm alpha corners changed; frontage/pond evidence is byte-identical and exact nearest crops of final runtime full map. Final full map reopened for this review."
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "candidateId": "WORLD-OAKVALLEY-FARMS-06",
+  "bundleSha256": "0ca3228009b364f6691057cf0fbfb4d4037ba91af6e56f35009bc3e28f7decac",
+  "visualReview": "ready_for_user_review_limited_scope",
+  "userVisualApproval": "pending",
+  "functionality": "focused_candidate_canvas_checks_passed",
+  "actualBrowserVerified": false,
+  "officialEditorCompatibility": "provisional_terrain_extension",
+  "productionIntegration": false,
+  "newOriginalArtCount": 0,
+  "adaptedExistingPropCount": 2,
+  "candidatePropRgbChanged": true,
+  "removedOutdoorTableCount": 3,
+  "existingCropDecorationsPreserved": 39,
+  "unchangedOtherScenes": 20,
+  "actualSittingAnimationAdded": false,
+  "newAgricultureGameplay": false,
+  "evidence": {
+    "v6-focused-qa-report.json": "9b00b18bcef3be982c50950673307a98c96dd78e476e6d2ba99d79021f8c885c",
+    "v6-layout-review.json": "2a56b99cb925aca91205362a2ebc5e9f306355345fb3955b308aef3790a28768",
+    "independent-visual-review.json": "61df22cb311fcd63e1ebca80156a41105e16677fcc871f172fa0d3682c9365c9",
+    "original-preservation-report.json": "a81d772c5cd834d458e940e804f9f6569d3d1659a57e82ed6d908df177504b52",
+    "reproduction-report.json": "0545b0be07371672edb1bbf5d414e177fc4d6e45dde26779d7eb5fddf5be3a66"
+  },
+  "selfContainedHtml": true,
+  "verifiedRuntimeScriptsMatchEmbeddedScripts": true,
+  "fullMapCaptureSha256": "9c00fae8555361c52a19db1fc215c4541dd2def8cd1f2336ee479a9a24100804",
+  "comparisons": [
+    {
+      "file": "Oakvalley-V6-Bench-Before-After.png",
+      "beforeSourceSha256": "273a24be7083ad01a1bad70a0388cae9072e7cfa261e6f978dfbde194d0dec82",
+      "afterSourceSha256": "9c00fae8555361c52a19db1fc215c4541dd2def8cd1f2336ee479a9a24100804",
+      "cropRect": [
+        248,
+        704,
+        440,
+        872
+      ],
+      "integerScale": 2,
+      "pixelsRepainted": false
+    },
+    {
+      "file": "Oakvalley-V6-Square-Before-After.png",
+      "beforeSourceSha256": "273a24be7083ad01a1bad70a0388cae9072e7cfa261e6f978dfbde194d0dec82",
+      "afterSourceSha256": "9c00fae8555361c52a19db1fc215c4541dd2def8cd1f2336ee479a9a24100804",
+      "cropRect": [
+        400,
+        312,
+        944,
+        632
+      ],
+      "integerScale": 1,
+      "pixelsRepainted": false
+    },
+    {
+      "file": "Oakvalley-V6-Farm-Before-After.png",
+      "beforeSourceSha256": "273a24be7083ad01a1bad70a0388cae9072e7cfa261e6f978dfbde194d0dec82",
+      "afterSourceSha256": "9c00fae8555361c52a19db1fc215c4541dd2def8cd1f2336ee479a9a24100804",
+      "cropRect": [
+        240,
+        560,
+        384,
+        688
+      ],
+      "integerScale": 3,
+      "pixelsRepainted": false
+    },
+    {
+      "file": "Oakvalley-V6-Bridge-Before-After.png",
+      "beforeSourceSha256": "273a24be7083ad01a1bad70a0388cae9072e7cfa261e6f978dfbde194d0dec82",
+      "afterSourceSha256": "9c00fae8555361c52a19db1fc215c4541dd2def8cd1f2336ee479a9a24100804",
+      "cropRect": [
+        1104,
+        272,
+        1328,
+        384
+      ],
+      "integerScale": 2,
+      "pixelsRepainted": false
+    }
+  ],
+  "publicPixelUpload": false,
+  "downloadOnUserDevice": "not_yet_confirmed",
+  "files": {
+    "Oakvalley-Natural-Edges.html": {
+      "bytes": 19852867,
+      "sha256": "4619ca0158d58580485293bdcbca5a9532478233b994bbed870791b08a2fe08a"
+    },
+    "Oakvalley-V6-Bench-Before-After.png": {
+      "bytes": 32137,
+      "sha256": "158d4e0fa0c6bb6b380957f8ddaea7f1665333b20a1d2023ea961ff6130780e8"
+    },
+    "Oakvalley-V6-Bridge-Before-After.png": {
+      "bytes": 24858,
+      "sha256": "d97009a8e65ab7075d144bbc4fbacba6f85f416765a023ba2783167a4ab45873"
+    },
+    "Oakvalley-V6-Farm-Before-After.png": {
+      "bytes": 28571,
+      "sha256": "c808d0c8c2e926b3497c4060d6b491641992014c7c63f5bb64fac5bedb693015"
+    },
+    "Oakvalley-V6-Map.png": {
+      "bytes": 546245,
+      "sha256": "9c00fae8555361c52a19db1fc215c4541dd2def8cd1f2336ee479a9a24100804"
+    },
+    "Oakvalley-V6-Square-Before-After.png": {
+      "bytes": 100749,
+      "sha256": "de9477d8af41fb8e641bdf786c3dfa47de7ebc0c7d440e81af2d1cced5d0378a"
+    },
+    "README_KO.md": {
+      "bytes": 5000,
+      "sha256": "e14b0e836c02394ce953322b3c99a553a2d57ff4d30249091ac6b11f3b96e8e9"
+    }
+  }
+}

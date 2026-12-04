@@ -1,0 +1,193 @@
+{
+  "candidateId": "WORLD-OAKVALLEY-FARMS-06",
+  "reviewer": "independent materials/visual agent",
+  "reviewScope": "Actual final candidate render: three farm soil/grass boundaries and crop grounding, road/grass junctions, bridge stone/earth joins. Furniture, browser operation and overall art approval are outside this report.",
+  "bundleSha256": "0ca3228009b364f6691057cf0fbfb4d4037ba91af6e56f35009bc3e28f7decac",
+  "baseV5BundleSha256": "0d9f60ec600ed036698962f9fe99c93333d9aeb441a763a1b8782f8bb14d6561",
+  "terrainHelperSha256": "5d182df7b7e85f6cea7f867ceb9a9cb4a1573c95bfe20e44ec0765c45a72d0f0",
+  "renderReceiptSha256": "e62371adcf7144dd84578c600dd12830c2fc5808fd54047b02de0ae7fe3852ed",
+  "terrainManifestSha256": "829cda36bf134e63b9948c2a58cb7e361b9bd1122bc95b51891bd20fd7650102",
+  "inputReferences": [
+    {
+      "file": "upload/image(20261204-153928).webp",
+      "sha256": "63dc5bdce71d11493ec22316faf122788aa31af39abb9b34f812bae0282191de",
+      "role": "User farm material example; previously viewed directly; only 67 by 74 pixels, so insufficient for exact source-tile matching."
+    },
+    {
+      "file": "building_work/A04/Pixel Crawler - Free Pack/Environment/Tilesets/Floors_Tiles.png",
+      "sha256": "9c30bb02ff1f776ed6a036270af63d9ad2e369c37c68440f28b1a87ad0d44891",
+      "role": "Original soil RGB, native source alpha profiles, native bridge edge tiles."
+    },
+    {
+      "file": "building_work/A04/Pixel Crawler - Free Pack/Environment/Props/Static/Farm.png",
+      "sha256": "02540c850be500e1294779a9ec35a7f283fb27ea195c1c0ca0b266a8f4be3749",
+      "role": "Original farm crop sprites; no crop edits in this candidate."
+    }
+  ],
+  "actuallyViewedCaptures": [
+    {
+      "file": "oakvalley_v6/qa/v6-farms-full-map.png",
+      "sha256": "9c00fae8555361c52a19db1fc215c4541dd2def8cd1f2336ee479a9a24100804",
+      "size": [
+        1440,
+        1008
+      ],
+      "viewedDirectly": true,
+      "kind": "actual-runtime-full-map-export",
+      "integerScale": 1
+    },
+    {
+      "file": "oakvalley_v6/qa/v6-farm-west-detail-4x.png",
+      "sha256": "9a1e376e5e5dfbf14624f4510e96cf70957dc55b8ac9c3f05753cea0cd32336d",
+      "size": [
+        576,
+        512
+      ],
+      "viewedDirectly": true,
+      "kind": "integer-enlarged-crop-of-actual-runtime-export",
+      "integerScale": 4,
+      "sourceCrop": {
+        "x": 240,
+        "y": 560,
+        "w": 144,
+        "h": 128
+      }
+    },
+    {
+      "file": "oakvalley_v6/qa/v6-farm-south-detail-4x.png",
+      "sha256": "bb40fe1dc4616df7969a18a19c706abe575915a7d7e0a0fa63f894c84364851b",
+      "size": [
+        576,
+        512
+      ],
+      "viewedDirectly": true,
+      "kind": "integer-enlarged-crop-of-actual-runtime-export",
+      "integerScale": 4,
+      "sourceCrop": {
+        "x": 488,
+        "y": 736,
+        "w": 144,
+        "h": 128
+      }
+    },
+    {
+      "file": "oakvalley_v6/qa/v6-farm-north-detail-4x.png",
+      "sha256": "3af62d6a8a0556a46dc5218fa052c2f93e28ed745dca87bc0be9654ea76c603d",
+      "size": [
+        640,
+        512
+      ],
+      "viewedDirectly": true,
+      "kind": "integer-enlarged-crop-of-actual-runtime-export",
+      "integerScale": 4,
+      "sourceCrop": {
+        "x": 896,
+        "y": 160,
+        "w": 160,
+        "h": 128
+      }
+    },
+    {
+      "file": "oakvalley_v6/qa/v6-farm-bridge-detail-4x.png",
+      "sha256": "32ea23830589965b32c79c094e0db727605d9454758427e00b5c4dc154338a24",
+      "size": [
+        896,
+        448
+      ],
+      "viewedDirectly": true,
+      "kind": "integer-enlarged-crop-of-actual-runtime-export",
+      "integerScale": 4,
+      "sourceCrop": {
+        "x": 1104,
+        "y": 272,
+        "w": 224,
+        "h": 112
+      }
+    },
+    {
+      "file": "oakvalley_v6/qa/v6-corridor-inn_street.png",
+      "sha256": "89ed062a1b9741e988aa8dac49e755f7f72f7d0108a4dda1d819acf9e1b63cbd",
+      "size": [
+        1440,
+        842
+      ],
+      "viewedDirectly": true,
+      "kind": "actual-runtime-corridor-camera",
+      "evidence": "v6-layout-review.json",
+      "scale": "runtime camera zoom"
+    }
+  ],
+  "visualStatus": "targeted_boundary_improvement_ready_for_user_review",
+  "userVisualApproval": "pending",
+  "browserVerified": false,
+  "graphicsMocked": false,
+  "renderingEnvironment": "Actual candidate runtime.js and embedded image assets rendered using Node Canvas host; not browser/Chrome verification.",
+  "movementTestedByThisReviewer": false,
+  "newCodeEditsAfterFinalCapture": false,
+  "productionReadyClaim": false,
+  "findings": [
+    {
+      "id": "farm-boundary",
+      "status": "targeted_improvement_confirmed",
+      "evidence": [
+        "v6-farm-west-detail-4x.png",
+        "v6-farm-south-detail-4x.png",
+        "v6-farm-north-detail-4x.png",
+        "v6-farms-full-map.png"
+      ],
+      "observation": "The final three plots use unequal native-alpha corner cutbacks combined with full-side broad contours. The hard square corners seen in the preceding 8451 candidate are removed, and the early draft row-aligned scallop pattern is absent. They now read more plausibly as tended soil beds with irregular outer edges. Rows and the overall cultivated-bed footprint remain organised; this is not a redesign of the three gardens."
+    },
+    {
+      "id": "crop-grounding",
+      "status": "no_new_visible_defect",
+      "evidence": [
+        "v6-farm-west-detail-4x.png",
+        "v6-farm-south-detail-4x.png",
+        "v6-farm-north-detail-4x.png"
+      ],
+      "observation": "Visible crop bottom/root areas remain on soil. Leaf tips can overhang the outer edge, especially cabbage, as natural foliage can. No root is visibly hanging over grass after the corner cutback. Existing 39 decorative crop instances and their original sprites were retained; growth, harvest and farming functionality are not certified by this review."
+    },
+    {
+      "id": "road-grass-border",
+      "status": "improved_with_remaining_form_limit",
+      "evidence": [
+        "v6-corridor-inn_street.png",
+        "v6-farms-full-map.png"
+      ],
+      "observation": "Broad world-continuous contours break some long boundary runs and soften junctions without expanding the path footprint. The frontage still has stretches that read nearly horizontal with a fine serrated rim. This is a remaining artistic form limitation, so this report does not claim every road edge has reached final quality."
+    },
+    {
+      "id": "bridge-ends",
+      "status": "limited_visual_improvement_confirmed",
+      "evidence": [
+        "v6-farm-bridge-detail-4x.png",
+        "v6-corridor-inn_street.png"
+      ],
+      "observation": "Native irregular stone edge pixels connect the two landings to earth. The constructed deck and rails appropriately remain regular. Repeated end shapes are visible three times per bank at 4x, but read plausibly as laid stones; no additional bridge edit is requested in this revision. No water-overpainting or floating end tile is visible."
+    }
+  ],
+  "remainingLimits": [
+    "Long frontage boundary segments remain fairly straight, despite broader contours and improved junctions; no all-roads-final-quality claim.",
+    "The original farm soil RGB and 39 crop sprites were retained. The darker cultivated-soil contrast and denser crop mass of the tiny user reference are not reproduced by an alpha-boundary revision.",
+    "The farm rows remain evenly spaced and the overall garden footprints remain compact planned beds. More varied cultivation detail would be a separate art/content revision.",
+    "The village still includes large low-detail lawn areas and strongly saturated forest canopy; this limited material-edge review is not whole-map commercial-quality sign-off.",
+    "No browser validation, complete editor approval or user acceptance follows from these images."
+  ],
+  "relatedFunctionalEvidence": {
+    "file": "oakvalley_v6/qa/v6-focused-qa-report.json",
+    "sha256": "9b00b18bcef3be982c50950673307a98c96dd78e476e6d2ba99d79021f8c885c",
+    "reportedPassed": true,
+    "status": "Separate runtime-agent report on this exact final bundle; not a result of this visual inspection."
+  },
+  "recommendation": "The targeted farm-corner correction and native bridge joins can be shown to the user as actual candidate improvements. Keep the remaining road-form and density limitations explicit. User visual approval and official integration remain pending; automated QA does not replace them.",
+  "supersedesReview": "v6_farm_materials_research/pre_corner_visual_review_8451eea6.json",
+  "actualFinalCaptureViewed": true,
+  "technicalVerification": {
+    "cornerOnlyScratchDiff": "v6_farm_materials_research/final-corner-test/corner-only-diff.json",
+    "additionalNativePixelsMadeTransparent": 240,
+    "opaqueSoilRgbUnchanged": true,
+    "cornerCorrectionChangedRoadBridgeObjects": false,
+    "originalArtAdded": 0,
+    "cropRootProtection": "3 by 3 logical pixels around all 39 existing root anchors"
+  }
+}
