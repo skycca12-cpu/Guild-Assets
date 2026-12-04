@@ -1,0 +1,66 @@
+--- a/src/game/worldEditorContract.ts
++++ b/src/game/worldEditorContract.ts
+@@ -266,6 +266,11 @@
+   notes?: string;
+   /** Optional base ground image URL (e.g. Sunlit Meadow seasonal ground layer) */
+   baseGroundImageUrl?: string | null;
++  /** Private estate candidate: base image is composed from source atlas cells.
++   * Semantic ground/path/elevation arrays remain for collision and handoff.
++   * Tile painting requires re-baking this manifest; object editing is independent.
++   */
++  sourceAtlasRendering?: boolean;
+ }
+ 
+ export interface WorldRegionCatalogEntry {
+@@ -327,6 +332,18 @@
+   };
+ });
+ 
++// Candidate-only estate catalog entry: already present in exteriorRegionRegistry.
++// This does not promote the estate to live or modify existing region IDs.
++if (!ALL_14_WORLD_REGIONS.some((r) => r.id === 'guild_estate')) {
++  ALL_14_WORLD_REGIONS.push({
++    id: 'guild_estate', nameKo: '길드 부지', nameEn: 'Guild Estate',
++    branch: 'core', mapX: 0, mapY: 0,
++    summaryKo: '낡은 길드 건물과 정리할 자유 부지 — 별도 후보 검수',
++    gameUnlockStatus: 'planned', environment: 'guild', defaultBgm: 'bgm_guild_day',
++    connectedRegionIds: ['adventurer_guild', 'oakvalley_village'],
++  });
++}
++
+ export const VALID_14_REGION_IDS = new Set<string>(ALL_14_WORLD_REGIONS.map((r) => r.id));
+ 
+ // ==================== LICENSE POLICY & LOCAL PACK ALLOWLIST ====================
+--- a/src/game/worldEditorRuntime.ts
++++ b/src/game/worldEditorRuntime.ts
+@@ -624,6 +624,17 @@
+   const w = doc.width;
+   const h = doc.height;
+ 
++  // Isolated estate candidate: render the exact source-atlas terrain composite.
++  // Other regions keep the existing renderer unchanged.
++  if (doc.regionId === 'guild_estate' && doc.sourceAtlasRendering && doc.baseGroundImageUrl) {
++    const sourceTerrain = getCachedEditorImage(doc.baseGroundImageUrl);
++    ctx.imageSmoothingEnabled = false;
++    if (layerVisibility.ground && sourceTerrain) {
++      ctx.drawImage(sourceTerrain, 0, 0, WORLD_EDITOR_PIXEL_W, WORLD_EDITOR_PIXEL_H);
++    }
++    return canvas;
++  }
++
+   // 1. Ground layer
+   if (layerVisibility.ground) {
+     const baseImg = doc.baseGroundImageUrl ? getCachedEditorImage(doc.baseGroundImageUrl) : null;
+@@ -993,8 +1004,11 @@
+     foliage_props: true,
+   };
+ 
++  // Include candidate PNG readiness so the first async load cannot cache an empty terrain.
++  const candidateTerrainReady = doc.regionId === 'guild_estate' && doc.sourceAtlasRendering && doc.baseGroundImageUrl
++    ? Boolean(getCachedEditorImage(doc.baseGroundImageUrl)) : false;
+   // Terrain offscreen cache key
+-  const cacheKey = `${doc.regionId}:${doc.revision}:${doc.updatedAt}:${doc.baseGroundImageUrl ?? ''}:${
++  const cacheKey = `${doc.regionId}:${doc.revision}:${doc.updatedAt}:${doc.baseGroundImageUrl ?? ''}:${candidateTerrainReady}:${
+     layerVis.ground ? 1 : 0
+   }${layerVis.elevation ? 1 : 0}${layerVis.water_path ? 1 : 0}`;
+ 
