@@ -1,0 +1,25 @@
+{
+  "candidate": "oakvalley-visual-v2",
+  "status": "candidate-awaiting-visual-review",
+  "runtimeSource": "world_candidate/runtime.js",
+  "baselineRuntimeSha256": "7a0f0b7d55dae5c3b46963c4b985754e612fc8c97a383f0710b07b1bd5e22887",
+  "changes": [
+    "Separate local save key",
+    "Oakvalley-specific introduction and initial labels"
+  ],
+  "renderer": "Original direct nearest-neighbor 2x; logical-scene A/B was rejected and is not included",
+  "questEngineChanged": false,
+  "productionGameChanged": false,
+  "baselineFiles": {
+    "runtime.js": "7a0f0b7d55dae5c3b46963c4b985754e612fc8c97a383f0710b07b1bd5e22887",
+    "quest-bridge.js": "cbd01c16b1481c54b7c6a833ac7ef084f560fffc890decefa9227929637c43e1",
+    "source-quest-engine.js": "c8f4830729e245ea15bd9fe3a2061e88c423690edbd9dca89dc7a02b622fddcd",
+    "index.template.html": "da25bb992c8e55e77bc444f0920a20bf3d97baa79260ce6d6d27de0a92bce83a"
+  },
+  "candidateFiles": {
+    "runtime.js": "bb9c04cf2f99bd11d196a00c9b56b636bc8f9e84d7f3288c5d129a6ecc9b7001",
+    "quest-bridge.js": "cbd01c16b1481c54b7c6a833ac7ef084f560fffc890decefa9227929637c43e1",
+    "source-quest-engine.js": "c8f4830729e245ea15bd9fe3a2061e88c423690edbd9dca89dc7a02b622fddcd",
+    "index.template.html": "60049b78a8bc58c677e8c3b18242582754ee2a0792b7ee0b17cd96223308f743"
+  }
+}

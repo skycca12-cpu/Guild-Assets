@@ -1,0 +1,140 @@
+{
+  "schemaVersion": 1,
+  "candidateId": "WORLD-OAKVALLEY-VISUAL-02",
+  "status": "frozen",
+  "baseBundle": {
+    "private": true,
+    "sourceCandidate": "WORLD-STORY-14-01",
+    "sha256": "382c472297e5be0f90e51d52d5841edebed6c5d6d6ea1bcf66e4022aeedd5d29"
+  },
+  "archives": {
+    "A01": {
+      "private": true,
+      "sha256": "1307ddf193b5d6b1f0ff93c78dce2d793b4fa471d805eaa2164d072ce449afde"
+    },
+    "A02": {
+      "private": true,
+      "sha256": "844756ba8c456caa4d3fe3e4431768771021b053ad21424720d723323c570b59"
+    },
+    "A03": {
+      "private": true,
+      "sha256": "d9c829c02df3096bdc876e9865d5e95f79593c25b642de47aa869dcf844c5a5f"
+    },
+    "A04": {
+      "private": true,
+      "sha256": "d704da1ace748ae5d6dd26a2e821e88ab0b3192b456e708f2140645f1660d36b"
+    }
+  },
+  "sourceMembers": [
+    {
+      "pack": "A01",
+      "member": "Texture/TX Tileset Grass.png",
+      "workspacePath": "sources/A01/Texture/TX Tileset Grass.png",
+      "sha256": "3afee45fa3ab4f2908114d5caa84fad20df568e276782550d3e9548e4e40a555"
+    },
+    {
+      "pack": "A01",
+      "member": "Texture/TX Tileset Stone Ground.png",
+      "workspacePath": "sources/A01/Texture/TX Tileset Stone Ground.png",
+      "sha256": "fc5b3817bc03b760bba398d5f356b19cb5d901252d9ce18f97880666b17e7315"
+    },
+    {
+      "pack": "A01",
+      "member": "Texture/TX Tileset Wall.png",
+      "workspacePath": "sources/A01/Texture/TX Tileset Wall.png",
+      "sha256": "9c32a07a940e23352dd43a92f724480fedf0cd43edd530219d6e29801e9cc2bb"
+    },
+    {
+      "pack": "A03",
+      "member": "TopDownEnvironments/Tileset.png",
+      "workspacePath": "sources/A03/TopDownEnvironments/Tileset.png",
+      "sha256": "380e9a4c4ac58193b9f275d52f7050b6cd18e390927de3a9c2db49ff86e9bb52"
+    },
+    {
+      "pack": "A04",
+      "member": "Pixel Crawler - Free Pack/Environment/Tilesets/Floors_Tiles.png",
+      "workspacePath": "building_work/A04/Pixel Crawler - Free Pack/Environment/Tilesets/Floors_Tiles.png",
+      "sha256": "9c30bb02ff1f776ed6a036270af63d9ad2e369c37c68440f28b1a87ad0d44891"
+    }
+  ],
+  "selectedSourceProps": 18,
+  "buildCode": [
+    "rebuild_oakvalley_v2.py",
+    "oakvalley_v2_assets/build_assets.py",
+    "oakvalley_v2_assets/build_garden_addon.py",
+    "oakvalley_v2_assets/validate_assets.py",
+    "oakvalley_v2/runtime.js",
+    "oakvalley_v2/quest-bridge.js",
+    "oakvalley_v2/source-quest-engine.js",
+    "oakvalley_v2/index.template.html"
+  ],
+  "codeSha256": {
+    "oakvalley_v2/build_quest_engine.cjs": "a27826f790e16ade86376d6a615399f5dcb1e5155a9e1c3c20674c257f2e41cb",
+    "oakvalley_v2/index.template.html": "60049b78a8bc58c677e8c3b18242582754ee2a0792b7ee0b17cd96223308f743",
+    "oakvalley_v2/qa/verify_oakvalley.cjs": "94db069f1c519ea4237cd26aa05472af4274ec827711899c1c8e1e34586aeb8e",
+    "oakvalley_v2/quest-bridge.js": "cbd01c16b1481c54b7c6a833ac7ef084f560fffc890decefa9227929637c43e1",
+    "oakvalley_v2/runtime.js": "bb9c04cf2f99bd11d196a00c9b56b636bc8f9e84d7f3288c5d129a6ecc9b7001",
+    "oakvalley_v2/source-quest-engine.js": "c8f4830729e245ea15bd9fe3a2061e88c423690edbd9dca89dc7a02b622fddcd",
+    "oakvalley_v2_assets/build_assets.py": "ab39ad221d9ef3af0a695e8342e3c2ee4456ef176ac67dc700b3adda09b7688e",
+    "oakvalley_v2_assets/build_garden_addon.py": "472e3db8bbeb280d0285945d724c4556bfccee8460ff3dcdec7d47f693c4604b",
+    "oakvalley_v2_assets/validate_assets.py": "eccd1f295c2ce30b4103d1a6245a8c9fe4bb444505059a847dfca4de05bbea67",
+    "package_oakvalley_v2.py": "4a0ab9422e3341e2185fc856a3c6ccc4e373e2c32fea31dfe4933af5b5c4e492",
+    "rebuild_oakvalley_v2.py": "d46b67af740a18581f1424d9f2251831d0798e0ea876e89c83fe5967d4e7578e",
+    "reproduce_oakvalley_v2.py": "2de5c44894127b09b63170a26cb0afea8ce6ceaaec4231a9bb923224cf17043c",
+    "world_candidate/runtime.js": "7a0f0b7d55dae5c3b46963c4b985754e612fc8c97a383f0710b07b1bd5e22887",
+    "world_candidate/test_runtime_node.cjs": "92764320f399713abe952ccf207acbbb88cd5d061d446cb35950af5d2849f818"
+  },
+  "expectedOutputsSha256": {
+    "oakvalley_v2/bundle.json": "82177126a7b640519626b19852d68fdddb4d1b73716d9f1d4d9e63e232d73379",
+    "oakvalley_v2/map.json": "7777dd1da6df225fcb72396fbc3a76ea4c1a7ae070c85a9408dc0860e7a5effb",
+    "oakvalley_v2/asset-registry.json": "190893decab73ca6db533479fb5c200142f66296aa2bf0c1aab0622ebff8ba2a",
+    "oakvalley_v2/source-provenance.json": "dd0b87de6b617cb954ac6dd215e5ba993c690bb491b09e7cfa9b8f84a0841399",
+    "oakvalley_v2/composition-report.json": "9f855d13d9ad609887bb3c19244bb5bde2f5f8e0105688f30d941e06c1f4a7e9",
+    "oakvalley_v2/oakvalley-overview.png": "15e0bcb2f947b3f16c1c55a150a179de4dd6fa1cf6ae94791a93ef7ddaa0d99d",
+    "oakvalley_v2_assets/asset-registry.json": "91a60bb73774fa6c11a20921925dbadb0090cc1881bdd60d27f3b8218ad962b2",
+    "oakvalley_v2_assets/source-receipt.json": "8e6a81c075cf753a83adc61f8edfaae3b7129648bf7ea7d06abe673c255a8024",
+    "oakvalley_v2_assets/source-pixel-validation.json": "72cea0d4f8f7c02501c65533a52c5babdcf77e82c5124ebdbe6fbdb0e4518b7e",
+    "oakvalley_v2_assets/sprites/oak_table_set_a02.png": "0722fea97de5ec7b132556ed173cc83c01ecdae0a507f61d184b17312ad1596b",
+    "oakvalley_v2_assets/sprites/oak_wood_bench_a02.png": "305702d06d1afb2bfb8277448340f6d315c313710c231bba130653932b91f4e4",
+    "oakvalley_v2_assets/sprites/oak_tied_sack_a02.png": "05786439d3d74b364a779c0764797c08145ef6877936ae17e9c24c651122816d",
+    "oakvalley_v2_assets/sprites/oak_open_grain_sack_a02.png": "125aa7b51bfc6990ba18fdb913aacce38fe7c02e0e5f15ea7e669e361382a9a1",
+    "oakvalley_v2_assets/sprites/oak_ceramic_water_jar_a02.png": "87e46cadf8ab829c5dd7c3cda9b079cd1f982109541e6f3d179788f0309c6be7",
+    "oakvalley_v2_assets/sprites/oak_chopping_stump_a02.png": "f86a513976becc2fd4590caf902f86343e2762127dc3a2bd6556f4fd56dd844c",
+    "oakvalley_v2_assets/sprites/oak_small_anvil_a02.png": "da858966f14148cf8d3d059ea9daaaea463681163ae843069a7463c7318e5eab",
+    "oakvalley_v2_assets/sprites/oak_fence_rail_a02.png": "1b3f759c116f0764552e44fedde6d64047d35e5a2671db5e200118bf37c81fbc",
+    "oakvalley_v2_assets/sprites/oak_round_table_a04.png": "80adaa8a55b8f017f9bd6b223b40d1954257ed60d7a3dccc4fdc1af820194cec",
+    "oakvalley_v2_assets/sprites/oak_flower_floor_pot_a04.png": "559009cc9e88f10d90917f639a8ea7c2cbe84e604ee0d187ba4524f676af78b3",
+    "oakvalley_v2_assets/sprites/oak_leaf_floor_pot_a04.png": "5bea579f81fdc2afc4f108138cace2c538e19aba802704b9cfb0d3f3fda88b8f",
+    "oakvalley_v2_assets/sprites/oak_manual_workbench_a04.png": "a28d5e6726917f397200278f3c7e2474e85477018cafa1d6cad095e48c489217",
+    "oakvalley_v2_assets/sprites/oak_sawing_station_a04.png": "f2edcefac8369ebbd305ee868ff179bbccf46636d223371b8cfd6b8e78e119e8",
+    "oakvalley_v2_assets/sprites/oak_window_planter_a04.png": "bfb86faa59a40e9b374dad626146c0b2612fd89916b3135268b0fa95ee27f992",
+    "oakvalley_v2_assets/sprites/oak_clothesline_a02.png": "0dd915428ded002242f1f89e48d75b6bd0a243879dbfbef981ec49e7e0619e66",
+    "oakvalley_v2_assets/sprites/oak_market_stall_a02.png": "8aa2ca952dd17ac3e024cbe8740f22e1d504148e043fdb15f4dfcd43ace0590a",
+    "oakvalley_v2_assets/sprites/oak_garden_pumpkin_a02.png": "14cc1cbe33e1951ac8dd2ad1b088df552ac7cba3ec79e0a0453ffa925b90911c",
+    "oakvalley_v2_assets/sprites/oak_garden_sunflower_a02.png": "367c2b9e4595077de2530e4928765c5a3b288b6361de27712b3646393d2e7725",
+    "oakvalley_v2/Oakvalley-Visual-02.html": "30b02171125bd8f0aed3edba9b3a918cc35774fc4474ac3a649e2848172f7d78"
+  },
+  "environment": {
+    "python": "3.12.16",
+    "Pillow": "13.0.0"
+  },
+  "scope": {
+    "changedRegions": [
+      "oakvalley_village"
+    ],
+    "other15Regions": "unchanged prior unapproved candidates",
+    "previousWorldVisualReview": "rejected_by_user",
+    "newVisualApproval": false,
+    "productionGameVerified": false,
+    "browserVerified": false,
+    "originalProjectPreservationEvidence": "oakvalley_v2/qa/preservation-report.json"
+  },
+  "publication": "No original ZIP/PNG, crop PNG, image-bearing bundle/HTML, or private file links are included.",
+  "runtimeSha256": {
+    "runtime.js": "bb9c04cf2f99bd11d196a00c9b56b636bc8f9e84d7f3288c5d129a6ecc9b7001",
+    "quest-bridge.js": "cbd01c16b1481c54b7c6a833ac7ef084f560fffc890decefa9227929637c43e1",
+    "source-quest-engine.js": "c8f4830729e245ea15bd9fe3a2061e88c423690edbd9dca89dc7a02b622fddcd",
+    "index.template.html": "60049b78a8bc58c677e8c3b18242582754ee2a0792b7ee0b17cd96223308f743"
+  },
+  "frozenBundleSha256": "82177126a7b640519626b19852d68fdddb4d1b73716d9f1d4d9e63e232d73379"
+}

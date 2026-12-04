@@ -1,0 +1,120 @@
+{
+  "version": 1,
+  "purpose": "Oakvalley V2 private prop candidates",
+  "sources": {
+    "village": {
+      "pack": "A02",
+      "file": "Textures/TX Village Props.png",
+      "archiveSha256": "844756ba8c456caa4d3fe3e4431768771021b053ad21424720d723323c570b59",
+      "fileSha256": "e6e0ffebc06db80292da91387ea369507426043fbaaf027b32cbc53d3f7064ec",
+      "sourceUrl": "https://cainos.itch.io/pixel-art-platformer-village-props",
+      "nativeTilePx": 32,
+      "logicalTilePx": 16
+    },
+    "interior": {
+      "pack": "A04",
+      "file": "Pixel Crawler - Free Pack/Environment/Structures/Buildings/Interior/Interior_Props_01.png",
+      "archiveSha256": "d704da1ace748ae5d6dd26a2e821e88ab0b3192b456e708f2140645f1660d36b",
+      "fileSha256": "3d5166208bb7a32c034e2e2c4236afe417d612968965666e2218d8a37872db23",
+      "sourceUrl": "https://anokolisa.itch.io/free-pixel-art-asset-pack-topdown-tileset-rpg-16x16-sprites",
+      "nativeTilePx": 16,
+      "logicalTilePx": 16
+    },
+    "building": {
+      "pack": "A04",
+      "file": "Pixel Crawler - Free Pack/Environment/Structures/Buildings/Props.png",
+      "archiveSha256": "d704da1ace748ae5d6dd26a2e821e88ab0b3192b456e708f2140645f1660d36b",
+      "fileSha256": "d8dacb0e07d83f74ae4ccbcc70f7a61aad57042ffa17fde55df8d3a2f5dc0e2a",
+      "sourceUrl": "https://anokolisa.itch.io/free-pixel-art-asset-pack-topdown-tileset-rpg-16x16-sprites",
+      "nativeTilePx": 16,
+      "logicalTilePx": 16
+    },
+    "workbench": {
+      "pack": "A04",
+      "file": "Pixel Crawler - Free Pack/Environment/Structures/Stations/Workbench/Workbench.png",
+      "archiveSha256": "d704da1ace748ae5d6dd26a2e821e88ab0b3192b456e708f2140645f1660d36b",
+      "fileSha256": "06f07c65de001d914192f0b7816d9bc2f76f5e914986fdb1efccae5f3e4a3f1b",
+      "sourceUrl": "https://anokolisa.itch.io/free-pixel-art-asset-pack-topdown-tileset-rpg-16x16-sprites",
+      "nativeTilePx": 16,
+      "logicalTilePx": 16
+    },
+    "sawmill": {
+      "pack": "A04",
+      "file": "Pixel Crawler - Free Pack/Environment/Structures/Stations/Sawmill/Level_1.png",
+      "archiveSha256": "d704da1ace748ae5d6dd26a2e821e88ab0b3192b456e708f2140645f1660d36b",
+      "fileSha256": "1cb3c3b18dd4c57cb2e4b3ef48d2683dfee96b26eca33b2ba6786c659b76cbe4",
+      "sourceUrl": "https://anokolisa.itch.io/free-pixel-art-asset-pack-topdown-tileset-rpg-16x16-sprites",
+      "nativeTilePx": 16,
+      "logicalTilePx": 16
+    }
+  },
+  "packs": {
+    "A01": {
+      "sha": "1307ddf193b5d6b1f0ff93c78dce2d793b4fa471d805eaa2164d072ce449afde",
+      "url": "https://cainos.itch.io/pixel-art-top-down-basic",
+      "native": 32
+    },
+    "A02": {
+      "sha": "844756ba8c456caa4d3fe3e4431768771021b053ad21424720d723323c570b59",
+      "url": "https://cainos.itch.io/pixel-art-platformer-village-props",
+      "native": 32
+    },
+    "A04": {
+      "sha": "d704da1ace748ae5d6dd26a2e821e88ab0b3192b456e708f2140645f1660d36b",
+      "url": "https://anokolisa.itch.io/free-pixel-art-asset-pack-topdown-tileset-rpg-16x16-sprites",
+      "native": 16
+    }
+  },
+  "generatedArt": false,
+  "recoloredPixels": 0,
+  "originalScalePreserved": true,
+  "approvalStatus": "unverified",
+  "assets": [
+    "oak_table_set_a02",
+    "oak_wood_bench_a02",
+    "oak_tied_sack_a02",
+    "oak_open_grain_sack_a02",
+    "oak_ceramic_water_jar_a02",
+    "oak_chopping_stump_a02",
+    "oak_small_anvil_a02",
+    "oak_fence_rail_a02",
+    "oak_round_table_a04",
+    "oak_flower_floor_pot_a04",
+    "oak_leaf_floor_pot_a04",
+    "oak_manual_workbench_a04",
+    "oak_sawing_station_a04",
+    "oak_window_planter_a04",
+    "oak_clothesline_a02",
+    "oak_market_stall_a02",
+    "oak_garden_pumpkin_a02",
+    "oak_garden_sunflower_a02"
+  ],
+  "revision": 2,
+  "frozenBaseAssetCount": 17,
+  "gardenAddonCount": 1,
+  "gardenAddon": {
+    "pack": "A02",
+    "file": "Textures/TX Village Props.png",
+    "archiveSha256": "844756ba8c456caa4d3fe3e4431768771021b053ad21424720d723323c570b59",
+    "fileSha256": "e6e0ffebc06db80292da91387ea369507426043fbaaf027b32cbc53d3f7064ec",
+    "sourceUrl": "https://cainos.itch.io/pixel-art-platformer-village-props",
+    "nativeTilePx": 32,
+    "logicalTilePx": 16,
+    "rect": {
+      "x": 864,
+      "y": 256,
+      "w": 32,
+      "h": 64
+    },
+    "destination": [
+      0,
+      0
+    ],
+    "cropPixelSha256": "b6274b5d67b2bf60c41f4fadbc504b0b894cf7ccdb8bbaf2584bba8a174e6167",
+    "compositionScale": 1,
+    "compositionMode": "overwrite_nontransparent_original_rgba",
+    "label": "one_complete_original_sunflower",
+    "pixelEdits": "none"
+  },
+  "gardenLimitation": "No medium flowering shrub/clump found; one original sunflower only."
+}

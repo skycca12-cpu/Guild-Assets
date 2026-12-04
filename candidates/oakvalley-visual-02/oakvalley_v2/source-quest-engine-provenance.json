@@ -1,0 +1,21 @@
+{
+  "source": "project/src/game/questEventEngine.ts",
+  "sourceSha256": "b974464bab11911f6725c83a686c9aaabf0e9b267240a189475d01d594ba4391",
+  "transformation": "Node stripTypeScriptTypes; type-only import removed; exports exposed in an IIFE; function bodies unchanged",
+  "exportedFunctions": [
+    "registerQuestSpec",
+    "getQuestSpec",
+    "getAllRegisteredQuests",
+    "registerComedyEventSpec",
+    "getComedyEventSpec",
+    "getAllRegisteredComedyEvents",
+    "createInitialQuestEventState",
+    "hydrateQuestEventState",
+    "isQuestAvailable",
+    "acceptQuest",
+    "dispatchGameplayQuestAction",
+    "claimQuestReward",
+    "tryTriggerComedyEvent",
+    "auditQuestRegistryIntegrity"
+  ]
+}

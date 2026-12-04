@@ -1,0 +1,84 @@
+{
+  "status": "keep_existing_original_shadow; no split/adoption",
+  "newShadowAssets": 0,
+  "sources": {
+    "Texture/TX Plant.png": {
+      "sha256": "77b5289f0e85f8e0f059c672ab620208db861e82ecedec615551562032e3752c",
+      "alphaSummary": {
+        "0": 235674,
+        "255": 26396,
+        "1": 46,
+        "2": 12,
+        "3": 4,
+        "254": 4,
+        "13": 3,
+        "243": 1
+      }
+    },
+    "Texture/TX Shadow Plant.png": {
+      "sha256": "048c9d3b8641d4e190959acd8fefd6998126dfc6409e2def10420d084fa6ebeb",
+      "alphaSummary": {
+        "0": 251113,
+        "255": 11024,
+        "201": 2,
+        "245": 1,
+        "250": 1,
+        "240": 1,
+        "230": 1,
+        "139": 1
+      }
+    },
+    "Texture/Extra/TX Plant with Shadow.png": {
+      "sha256": "f9fbf5bb5d8518b6f7a7d47339bfc34a23e5b0e2b935ea0317bd76dbcbb96c27",
+      "alphaSummary": {
+        "0": 229497,
+        "255": 26396,
+        "77": 6172,
+        "1": 46,
+        "2": 12,
+        "3": 4,
+        "254": 4,
+        "13": 3
+      }
+    }
+  },
+  "trees": [
+    {
+      "id": "meadow_tree_a01_1",
+      "actualBundleImageKey": "sprites/estate_a01_tree_1.png",
+      "sha256": "b1844a0985969363f53cfde2d471f22c477111f73f8bace10506f9c03c0f442b",
+      "nativeSize": [
+        128,
+        160
+      ],
+      "alpha77Pixels": 1915,
+      "originalShadowAlreadyIncluded": true,
+      "replacementRequired": false
+    },
+    {
+      "id": "meadow_tree_a01_2",
+      "actualBundleImageKey": "sprites/estate_a01_tree_2.png",
+      "sha256": "37f7143c9927d9a7acfdd8a0f4de4c3dd40701d4f77a330ca817ed7e8cfa25b0",
+      "nativeSize": [
+        128,
+        160
+      ],
+      "alpha77Pixels": 2057,
+      "originalShadowAlreadyIncluded": true,
+      "replacementRequired": false
+    },
+    {
+      "id": "meadow_tree_a01_3",
+      "actualBundleImageKey": "sprites/estate_a01_tree_3.png",
+      "sha256": "ef9ccf0e8a926215b02242792b4301b10a6e4d199e72c78e472f8ffb92a192da",
+      "nativeSize": [
+        96,
+        144
+      ],
+      "alpha77Pixels": 1551,
+      "originalShadowAlreadyIncluded": true,
+      "replacementRequired": false
+    }
+  ],
+  "conclusion": "The existing native Extra source already includes the original approx. 30% opacity shadow. Do not add TX Shadow Plant directly because its primary alpha is 255 and this would duplicate/darken existing shadows. Source tree shadow absence does not explain the full sticker effect."
+}

@@ -1,0 +1,106 @@
+{
+  "task": "WORLD-OAKVALLEY-VISUAL-02",
+  "checkedOnUserDate": "2026-12-04",
+  "issues": [
+    8,
+    7,
+    22
+  ],
+  "assetHeads": [
+    {
+      "branch": "codex-asset-lease",
+      "sha": "4abd0f284303bb40ab65be9234b54e94926196bf"
+    },
+    {
+      "branch": "gpt/guild-estate-story-01-20261204",
+      "sha": "0fc570d86401ca93318951d43a038e29e6730b55"
+    },
+    {
+      "branch": "gpt/sunlit-meadow-story-01-20261204",
+      "sha": "6400d9d00d6ff5f4f6c0cb0636c3876446a335b1"
+    },
+    {
+      "branch": "gpt/world-story-14-01-20261204",
+      "sha": "902031f1b98ffcab89549c34c5c90692bb7cbec9"
+    },
+    {
+      "branch": "main",
+      "sha": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+    }
+  ],
+  "gameHeads": [
+    {
+      "branch": "codex/c-editor-01-mvp",
+      "sha": "1cded477eb1cfb42643fbc20d96ae17f609a1348"
+    },
+    {
+      "branch": "codex/c-land-01-guild-grounds",
+      "sha": "4227c41b5d0ac51f1f4c996ad5db0381d26b52b3"
+    },
+    {
+      "branch": "codex/c-map-01-outer-forest",
+      "sha": "251ba4adf92f7a7ba740c7538dc9fcf8db29bd79"
+    },
+    {
+      "branch": "main",
+      "sha": "e5b7c876a08c5a58428c4726bf65336f2a715c2f"
+    }
+  ],
+  "assetOpenPrs": [
+    {
+      "number": 21,
+      "state": "open",
+      "head": "fda19e42e3d0c1d9be850a05234d1edc8e49f344"
+    },
+    {
+      "number": 20,
+      "state": "open",
+      "head": "929848f3a2b072e4bb97b715ab56096d676f1ff0"
+    },
+    {
+      "number": 19,
+      "state": "open",
+      "head": "a3c836c9875ca88d0de809792599c7889d795663"
+    }
+  ],
+  "gamePrs": [
+    {
+      "number": 5,
+      "state": "closed",
+      "head": "67cd122a8c5a5074b06ce5747af2a2f528318628"
+    },
+    {
+      "number": 3,
+      "state": "closed",
+      "head": "e0eca08c2db541af2b2cbddd9e4e5c584c8d9652"
+    }
+  ],
+  "sharedLease": {
+    "owner": null,
+    "expires": 0
+  },
+  "sharedLeaseBlob": "0d40a08e4be3e453583902c156b3c0313c31a661",
+  "ownLeaseComment": "https://github.com/skycca12-cpu/Guild-Assets/issues/22#issuecomment-7410510110",
+  "duplicateLeaseObserved": false,
+  "recordedTests": [
+    {
+      "issue": 7,
+      "blob": "d7dd6c571f8d51844446a6deba69dda0abfc2507",
+      "results": 17,
+      "reexecuted": false
+    },
+    {
+      "issue": 8,
+      "blob": "34d7f52f60afc3e228472b48661d39a7ae7589c7",
+      "checks": 11,
+      "reexecuted": false
+    }
+  ],
+  "newOutsideScopeFeedback": {
+    "url": "https://github.com/skycca12-cpu/Dungeon-Guild-Game/issues/8#issuecomment-7411219989",
+    "summary": "Source-based P1 livestock target collision after building a fence during movement. Not fixed by this village visual candidate; browser reproduction not claimed."
+  },
+  "previousWorldVisualStatus": "rejected_by_user",
+  "newCandidateUserApproval": false,
+  "productionIntegration": false
+}

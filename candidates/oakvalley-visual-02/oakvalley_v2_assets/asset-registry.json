@@ -1,0 +1,2311 @@
+{
+  "schemaVersion": 1,
+  "mapId": "oakvalley_village",
+  "status": "candidate",
+  "assets": [
+    {
+      "id": "oak_table_set_a02",
+      "version": 1,
+      "name": "빵과 잔이 놓인 여관 식탁",
+      "category": "props",
+      "compositionRole": "table",
+      "tags": [
+        "오크밸리 v2",
+        "실제 원본 재사용",
+        "미승인 후보"
+      ],
+      "file": "sprites/oak_table_set_a02.png",
+      "source": {
+        "pack": "A02",
+        "file": "sprites/oak_table_set_a02.png",
+        "url": "sprites/oak_table_set_a02.png",
+        "hash": "0722fea97de5ec7b132556ed173cc83c01ecdae0a507f61d184b17312ad1596b",
+        "creatorUrl": "https://cainos.itch.io/pixel-art-platformer-village-props"
+      },
+      "sourceParts": [
+        {
+          "pack": "A02",
+          "file": "Textures/TX Village Props.png",
+          "archiveSha256": "844756ba8c456caa4d3fe3e4431768771021b053ad21424720d723323c570b59",
+          "fileSha256": "e6e0ffebc06db80292da91387ea369507426043fbaaf027b32cbc53d3f7064ec",
+          "sourceUrl": "https://cainos.itch.io/pixel-art-platformer-village-props",
+          "nativeTilePx": 32,
+          "logicalTilePx": 16,
+          "rect": {
+            "x": 312,
+            "y": 168,
+            "w": 80,
+            "h": 60
+          },
+          "destination": [
+            0,
+            0
+          ],
+          "cropPixelSha256": "88da9371990bf3df8f99fecb3ad9896bdc9341d9c58ed7771c483435939da112",
+          "compositionScale": 1,
+          "compositionMode": "overwrite_nontransparent_original_rgba",
+          "label": "complete_original_sprite",
+          "pixelEdits": "none"
+        }
+      ],
+      "sourceRect": {
+        "x": 312,
+        "y": 168,
+        "w": 80,
+        "h": 60
+      },
+      "logicalSize": {
+        "w": 40.0,
+        "h": 30.0
+      },
+      "originalSize": {
+        "w": 80,
+        "h": 60
+      },
+      "pixelScale": {
+        "nativeTilePx": 32,
+        "logicalTilePx": 16
+      },
+      "pivot": {
+        "x": 20.0,
+        "y": 28.0
+      },
+      "supportedDirections": [
+        "S"
+      ],
+      "allowFlipX": false,
+      "directionalSprites": {
+        "S": {
+          "url": "sprites/oak_table_set_a02.png"
+        }
+      },
+      "collisionByDirection": {
+        "S": [
+          {
+            "offsetX": -17.0,
+            "offsetY": -8.0,
+            "w": 34.0,
+            "h": 8.0
+          }
+        ]
+      },
+      "elevationPolicy": {
+        "blocksMovement": true,
+        "minElevation": 0,
+        "maxElevation": 1
+      },
+      "renderPass": "ySort",
+      "layerGroup": "foliage_props",
+      "height": 30.0,
+      "functionType": "decor",
+      "implementationStatus": "candidate_visual_prop_only",
+      "state": "static_original_candidate",
+      "status": "candidate",
+      "approvalStatus": "unverified",
+      "licenseStatus": "local_allowed",
+      "distribution": "private_only",
+      "licenseEvidence": "project/asset-catalog/ASSET-LICENSES.md; A04 supplied Terms.txt; no new independent legal review",
+      "connectionRules": {
+        "placement": "여관 남쪽 테라스. 원본 식탁 위에 실제 시트의 빵·잔·병이 놓인 상태. 측면 회전 불가.",
+        "rotation": "fixed original view only; no synthetic directions"
+      },
+      "placementUse": "여관 남쪽 테라스. 원본 식탁 위에 실제 시트의 빵·잔·병이 놓인 상태. 측면 회전 불가.",
+      "requiresBuildingAttachment": false,
+      "sha256": "0722fea97de5ec7b132556ed173cc83c01ecdae0a507f61d184b17312ad1596b",
+      "reviewStatus": {
+        "sourcePixels": "exact original rectangles; composition only when sourceParts has multiple entries",
+        "visual": "source crop and same-scale contact sheet reviewed; map composition pending",
+        "runtime": "unverified",
+        "user": "unapproved"
+      }
+    },
+    {
+      "id": "oak_wood_bench_a02",
+      "version": 1,
+      "name": "등받이 나무 벤치",
+      "category": "props",
+      "compositionRole": "bench",
+      "tags": [
+        "오크밸리 v2",
+        "실제 원본 재사용",
+        "미승인 후보"
+      ],
+      "file": "sprites/oak_wood_bench_a02.png",
+      "source": {
+        "pack": "A02",
+        "file": "sprites/oak_wood_bench_a02.png",
+        "url": "sprites/oak_wood_bench_a02.png",
+        "hash": "305702d06d1afb2bfb8277448340f6d315c313710c231bba130653932b91f4e4",
+        "creatorUrl": "https://cainos.itch.io/pixel-art-platformer-village-props"
+      },
+      "sourceParts": [
+        {
+          "pack": "A02",
+          "file": "Textures/TX Village Props.png",
+          "archiveSha256": "844756ba8c456caa4d3fe3e4431768771021b053ad21424720d723323c570b59",
+          "fileSha256": "e6e0ffebc06db80292da91387ea369507426043fbaaf027b32cbc53d3f7064ec",
+          "sourceUrl": "https://cainos.itch.io/pixel-art-platformer-village-props",
+          "nativeTilePx": 32,
+          "logicalTilePx": 16,
+          "rect": {
+            "x": 448,
+            "y": 88,
+            "w": 96,
+            "h": 44
+          },
+          "destination": [
+            0,
+            0
+          ],
+          "cropPixelSha256": "c7cf121656f46673805be10ff8c3bab07919d7606a85addc3cead74b2706c1c2",
+          "compositionScale": 1,
+          "compositionMode": "overwrite_nontransparent_original_rgba",
+          "label": "complete_original_sprite",
+          "pixelEdits": "none"
+        }
+      ],
+      "sourceRect": {
+        "x": 448,
+        "y": 88,
+        "w": 96,
+        "h": 44
+      },
+      "logicalSize": {
+        "w": 48.0,
+        "h": 22.0
+      },
+      "originalSize": {
+        "w": 96,
+        "h": 44
+      },
+      "pixelScale": {
+        "nativeTilePx": 32,
+        "logicalTilePx": 16
+      },
+      "pivot": {
+        "x": 24.0,
+        "y": 20.0
+      },
+      "supportedDirections": [
+        "S"
+      ],
+      "allowFlipX": false,
+      "directionalSprites": {
+        "S": {
+          "url": "sprites/oak_wood_bench_a02.png"
+        }
+      },
+      "collisionByDirection": {
+        "S": [
+          {
+            "offsetX": -20.0,
+            "offsetY": -6.0,
+            "w": 40.0,
+            "h": 6.0
+          }
+        ]
+      },
+      "elevationPolicy": {
+        "blocksMovement": true,
+        "minElevation": 0,
+        "maxElevation": 1
+      },
+      "renderPass": "ySort",
+      "layerGroup": "foliage_props",
+      "height": 22.0,
+      "functionType": "decor",
+      "implementationStatus": "candidate_visual_prop_only",
+      "state": "static_original_candidate",
+      "status": "candidate",
+      "approvalStatus": "unverified",
+      "licenseStatus": "local_allowed",
+      "distribution": "private_only",
+      "licenseEvidence": "project/asset-catalog/ASSET-LICENSES.md; A04 supplied Terms.txt; no new independent legal review",
+      "connectionRules": {
+        "placement": "공동 광장 또는 여관 외벽 앞 남향 좌석. 가로 상판과 앉는 면이 원본에 보임.",
+        "rotation": "fixed original view only; no synthetic directions"
+      },
+      "placementUse": "공동 광장 또는 여관 외벽 앞 남향 좌석. 가로 상판과 앉는 면이 원본에 보임.",
+      "requiresBuildingAttachment": false,
+      "sha256": "305702d06d1afb2bfb8277448340f6d315c313710c231bba130653932b91f4e4",
+      "reviewStatus": {
+        "sourcePixels": "exact original rectangles; composition only when sourceParts has multiple entries",
+        "visual": "source crop and same-scale contact sheet reviewed; map composition pending",
+        "runtime": "unverified",
+        "user": "unapproved"
+      }
+    },
+    {
+      "id": "oak_tied_sack_a02",
+      "version": 1,
+      "name": "묶어 둔 저장 자루",
+      "category": "props",
+      "compositionRole": "sack",
+      "tags": [
+        "오크밸리 v2",
+        "실제 원본 재사용",
+        "미승인 후보"
+      ],
+      "file": "sprites/oak_tied_sack_a02.png",
+      "source": {
+        "pack": "A02",
+        "file": "sprites/oak_tied_sack_a02.png",
+        "url": "sprites/oak_tied_sack_a02.png",
+        "hash": "05786439d3d74b364a779c0764797c08145ef6877936ae17e9c24c651122816d",
+        "creatorUrl": "https://cainos.itch.io/pixel-art-platformer-village-props"
+      },
+      "sourceParts": [
+        {
+          "pack": "A02",
+          "file": "Textures/TX Village Props.png",
+          "archiveSha256": "844756ba8c456caa4d3fe3e4431768771021b053ad21424720d723323c570b59",
+          "fileSha256": "e6e0ffebc06db80292da91387ea369507426043fbaaf027b32cbc53d3f7064ec",
+          "sourceUrl": "https://cainos.itch.io/pixel-art-platformer-village-props",
+          "nativeTilePx": 32,
+          "logicalTilePx": 16,
+          "rect": {
+            "x": 448,
+            "y": 216,
+            "w": 32,
+            "h": 48
+          },
+          "destination": [
+            0,
+            0
+          ],
+          "cropPixelSha256": "5874e2ecc3147fcf6f96c8a2d17b604fa0c007544f98beec02c1c6cfbad7e090",
+          "compositionScale": 1,
+          "compositionMode": "overwrite_nontransparent_original_rgba",
+          "label": "complete_original_sprite",
+          "pixelEdits": "none"
+        }
+      ],
+      "sourceRect": {
+        "x": 448,
+        "y": 216,
+        "w": 32,
+        "h": 48
+      },
+      "logicalSize": {
+        "w": 16.0,
+        "h": 24.0
+      },
+      "originalSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pixelScale": {
+        "nativeTilePx": 32,
+        "logicalTilePx": 16
+      },
+      "pivot": {
+        "x": 8.0,
+        "y": 20.0
+      },
+      "supportedDirections": [
+        "S"
+      ],
+      "allowFlipX": false,
+      "directionalSprites": {
+        "S": {
+          "url": "sprites/oak_tied_sack_a02.png"
+        }
+      },
+      "collisionByDirection": {
+        "S": [
+          {
+            "offsetX": -5.5,
+            "offsetY": -5.0,
+            "w": 11.0,
+            "h": 5.0
+          }
+        ]
+      },
+      "elevationPolicy": {
+        "blocksMovement": true,
+        "minElevation": 0,
+        "maxElevation": 1
+      },
+      "renderPass": "ySort",
+      "layerGroup": "foliage_props",
+      "height": 24.0,
+      "functionType": "decor",
+      "implementationStatus": "candidate_visual_prop_only",
+      "state": "static_original_candidate",
+      "status": "candidate",
+      "approvalStatus": "unverified",
+      "licenseStatus": "local_allowed",
+      "distribution": "private_only",
+      "licenseEvidence": "project/asset-catalog/ASSET-LICENSES.md; A04 supplied Terms.txt; no new independent legal review",
+      "connectionRules": {
+        "placement": "가게·창고 벽 옆 저장 소품.",
+        "rotation": "fixed original view only; no synthetic directions"
+      },
+      "placementUse": "가게·창고 벽 옆 저장 소품.",
+      "requiresBuildingAttachment": false,
+      "sha256": "05786439d3d74b364a779c0764797c08145ef6877936ae17e9c24c651122816d",
+      "reviewStatus": {
+        "sourcePixels": "exact original rectangles; composition only when sourceParts has multiple entries",
+        "visual": "source crop and same-scale contact sheet reviewed; map composition pending",
+        "runtime": "unverified",
+        "user": "unapproved"
+      }
+    },
+    {
+      "id": "oak_open_grain_sack_a02",
+      "version": 1,
+      "name": "입구가 열린 곡물 자루",
+      "category": "props",
+      "compositionRole": "sack",
+      "tags": [
+        "오크밸리 v2",
+        "실제 원본 재사용",
+        "미승인 후보"
+      ],
+      "file": "sprites/oak_open_grain_sack_a02.png",
+      "source": {
+        "pack": "A02",
+        "file": "sprites/oak_open_grain_sack_a02.png",
+        "url": "sprites/oak_open_grain_sack_a02.png",
+        "hash": "125aa7b51bfc6990ba18fdb913aacce38fe7c02e0e5f15ea7e669e361382a9a1",
+        "creatorUrl": "https://cainos.itch.io/pixel-art-platformer-village-props"
+      },
+      "sourceParts": [
+        {
+          "pack": "A02",
+          "file": "Textures/TX Village Props.png",
+          "archiveSha256": "844756ba8c456caa4d3fe3e4431768771021b053ad21424720d723323c570b59",
+          "fileSha256": "e6e0ffebc06db80292da91387ea369507426043fbaaf027b32cbc53d3f7064ec",
+          "sourceUrl": "https://cainos.itch.io/pixel-art-platformer-village-props",
+          "nativeTilePx": 32,
+          "logicalTilePx": 16,
+          "rect": {
+            "x": 512,
+            "y": 216,
+            "w": 32,
+            "h": 48
+          },
+          "destination": [
+            0,
+            0
+          ],
+          "cropPixelSha256": "fa5c084b27634aeac209b5bca2f12f5d1e3fe1e7df4ca4664e9d2cf0319f9e4a",
+          "compositionScale": 1,
+          "compositionMode": "overwrite_nontransparent_original_rgba",
+          "label": "complete_original_sprite",
+          "pixelEdits": "none"
+        }
+      ],
+      "sourceRect": {
+        "x": 512,
+        "y": 216,
+        "w": 32,
+        "h": 48
+      },
+      "logicalSize": {
+        "w": 16.0,
+        "h": 24.0
+      },
+      "originalSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pixelScale": {
+        "nativeTilePx": 32,
+        "logicalTilePx": 16
+      },
+      "pivot": {
+        "x": 8.0,
+        "y": 20.0
+      },
+      "supportedDirections": [
+        "S"
+      ],
+      "allowFlipX": false,
+      "directionalSprites": {
+        "S": {
+          "url": "sprites/oak_open_grain_sack_a02.png"
+        }
+      },
+      "collisionByDirection": {
+        "S": [
+          {
+            "offsetX": -6.5,
+            "offsetY": -5.0,
+            "w": 13.0,
+            "h": 5.0
+          }
+        ]
+      },
+      "elevationPolicy": {
+        "blocksMovement": true,
+        "minElevation": 0,
+        "maxElevation": 1
+      },
+      "renderPass": "ySort",
+      "layerGroup": "foliage_props",
+      "height": 24.0,
+      "functionType": "decor",
+      "implementationStatus": "candidate_visual_prop_only",
+      "state": "static_original_candidate",
+      "status": "candidate",
+      "approvalStatus": "unverified",
+      "licenseStatus": "local_allowed",
+      "distribution": "private_only",
+      "licenseEvidence": "project/asset-catalog/ASSET-LICENSES.md; A04 supplied Terms.txt; no new independent legal review",
+      "connectionRules": {
+        "placement": "시장 곡물 진열. 묶인 자루의 색 변형이 아니라 다른 원본 형태.",
+        "rotation": "fixed original view only; no synthetic directions"
+      },
+      "placementUse": "시장 곡물 진열. 묶인 자루의 색 변형이 아니라 다른 원본 형태.",
+      "requiresBuildingAttachment": false,
+      "sha256": "125aa7b51bfc6990ba18fdb913aacce38fe7c02e0e5f15ea7e669e361382a9a1",
+      "reviewStatus": {
+        "sourcePixels": "exact original rectangles; composition only when sourceParts has multiple entries",
+        "visual": "source crop and same-scale contact sheet reviewed; map composition pending",
+        "runtime": "unverified",
+        "user": "unapproved"
+      }
+    },
+    {
+      "id": "oak_ceramic_water_jar_a02",
+      "version": 1,
+      "name": "둥근 도자기 물단지",
+      "category": "props",
+      "compositionRole": "amphora",
+      "tags": [
+        "오크밸리 v2",
+        "실제 원본 재사용",
+        "미승인 후보"
+      ],
+      "file": "sprites/oak_ceramic_water_jar_a02.png",
+      "source": {
+        "pack": "A02",
+        "file": "sprites/oak_ceramic_water_jar_a02.png",
+        "url": "sprites/oak_ceramic_water_jar_a02.png",
+        "hash": "87e46cadf8ab829c5dd7c3cda9b079cd1f982109541e6f3d179788f0309c6be7",
+        "creatorUrl": "https://cainos.itch.io/pixel-art-platformer-village-props"
+      },
+      "sourceParts": [
+        {
+          "pack": "A02",
+          "file": "Textures/TX Village Props.png",
+          "archiveSha256": "844756ba8c456caa4d3fe3e4431768771021b053ad21424720d723323c570b59",
+          "fileSha256": "e6e0ffebc06db80292da91387ea369507426043fbaaf027b32cbc53d3f7064ec",
+          "sourceUrl": "https://cainos.itch.io/pixel-art-platformer-village-props",
+          "nativeTilePx": 32,
+          "logicalTilePx": 16,
+          "rect": {
+            "x": 320,
+            "y": 24,
+            "w": 32,
+            "h": 48
+          },
+          "destination": [
+            0,
+            0
+          ],
+          "cropPixelSha256": "47e1182a18470d384f71c35f103b48a9afcadb69ab23a727e1ef05433a19c8de",
+          "compositionScale": 1,
+          "compositionMode": "overwrite_nontransparent_original_rgba",
+          "label": "complete_original_sprite",
+          "pixelEdits": "none"
+        }
+      ],
+      "sourceRect": {
+        "x": 320,
+        "y": 24,
+        "w": 32,
+        "h": 48
+      },
+      "logicalSize": {
+        "w": 16.0,
+        "h": 24.0
+      },
+      "originalSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pixelScale": {
+        "nativeTilePx": 32,
+        "logicalTilePx": 16
+      },
+      "pivot": {
+        "x": 8.5,
+        "y": 20.0
+      },
+      "supportedDirections": [
+        "S"
+      ],
+      "allowFlipX": false,
+      "directionalSprites": {
+        "S": {
+          "url": "sprites/oak_ceramic_water_jar_a02.png"
+        }
+      },
+      "collisionByDirection": {
+        "S": [
+          {
+            "offsetX": -4.0,
+            "offsetY": -4.0,
+            "w": 8.0,
+            "h": 4.0
+          }
+        ]
+      },
+      "elevationPolicy": {
+        "blocksMovement": true,
+        "minElevation": 0,
+        "maxElevation": 1
+      },
+      "renderPass": "ySort",
+      "layerGroup": "foliage_props",
+      "height": 24.0,
+      "functionType": "decor",
+      "implementationStatus": "candidate_visual_prop_only",
+      "state": "static_original_candidate",
+      "status": "candidate",
+      "approvalStatus": "unverified",
+      "licenseStatus": "local_allowed",
+      "distribution": "private_only",
+      "licenseEvidence": "project/asset-catalog/ASSET-LICENSES.md; A04 supplied Terms.txt; no new independent legal review",
+      "connectionRules": {
+        "placement": "우물·부엌·정원 벽 가까운 저장 용기.",
+        "rotation": "fixed original view only; no synthetic directions"
+      },
+      "placementUse": "우물·부엌·정원 벽 가까운 저장 용기.",
+      "requiresBuildingAttachment": false,
+      "sha256": "87e46cadf8ab829c5dd7c3cda9b079cd1f982109541e6f3d179788f0309c6be7",
+      "reviewStatus": {
+        "sourcePixels": "exact original rectangles; composition only when sourceParts has multiple entries",
+        "visual": "source crop and same-scale contact sheet reviewed; map composition pending",
+        "runtime": "unverified",
+        "user": "unapproved"
+      }
+    },
+    {
+      "id": "oak_chopping_stump_a02",
+      "version": 1,
+      "name": "톱질 작업용 나무 그루터기",
+      "category": "props",
+      "compositionRole": "stump",
+      "tags": [
+        "오크밸리 v2",
+        "실제 원본 재사용",
+        "미승인 후보"
+      ],
+      "file": "sprites/oak_chopping_stump_a02.png",
+      "source": {
+        "pack": "A02",
+        "file": "sprites/oak_chopping_stump_a02.png",
+        "url": "sprites/oak_chopping_stump_a02.png",
+        "hash": "f86a513976becc2fd4590caf902f86343e2762127dc3a2bd6556f4fd56dd844c",
+        "creatorUrl": "https://cainos.itch.io/pixel-art-platformer-village-props"
+      },
+      "sourceParts": [
+        {
+          "pack": "A02",
+          "file": "Textures/TX Village Props.png",
+          "archiveSha256": "844756ba8c456caa4d3fe3e4431768771021b053ad21424720d723323c570b59",
+          "fileSha256": "e6e0ffebc06db80292da91387ea369507426043fbaaf027b32cbc53d3f7064ec",
+          "sourceUrl": "https://cainos.itch.io/pixel-art-platformer-village-props",
+          "nativeTilePx": 32,
+          "logicalTilePx": 16,
+          "rect": {
+            "x": 800,
+            "y": 160,
+            "w": 32,
+            "h": 32
+          },
+          "destination": [
+            0,
+            0
+          ],
+          "cropPixelSha256": "117e907fb32039074ba7d3f353fedd555d9a66483019a311ff2c809baf5488c7",
+          "compositionScale": 1,
+          "compositionMode": "overwrite_nontransparent_original_rgba",
+          "label": "complete_original_sprite",
+          "pixelEdits": "none"
+        }
+      ],
+      "sourceRect": {
+        "x": 800,
+        "y": 160,
+        "w": 32,
+        "h": 32
+      },
+      "logicalSize": {
+        "w": 16.0,
+        "h": 16.0
+      },
+      "originalSize": {
+        "w": 32,
+        "h": 32
+      },
+      "pixelScale": {
+        "nativeTilePx": 32,
+        "logicalTilePx": 16
+      },
+      "pivot": {
+        "x": 8.0,
+        "y": 16.0
+      },
+      "supportedDirections": [
+        "S"
+      ],
+      "allowFlipX": false,
+      "directionalSprites": {
+        "S": {
+          "url": "sprites/oak_chopping_stump_a02.png"
+        }
+      },
+      "collisionByDirection": {
+        "S": [
+          {
+            "offsetX": -7.0,
+            "offsetY": -5.5,
+            "w": 14.0,
+            "h": 5.5
+          }
+        ]
+      },
+      "elevationPolicy": {
+        "blocksMovement": true,
+        "minElevation": 0,
+        "maxElevation": 1
+      },
+      "renderPass": "ySort",
+      "layerGroup": "foliage_props",
+      "height": 16.0,
+      "functionType": "decor",
+      "implementationStatus": "candidate_visual_prop_only",
+      "state": "static_original_candidate",
+      "status": "candidate",
+      "approvalStatus": "unverified",
+      "licenseStatus": "local_allowed",
+      "distribution": "private_only",
+      "licenseEvidence": "project/asset-catalog/ASSET-LICENSES.md; A04 supplied Terms.txt; no new independent legal review",
+      "connectionRules": {
+        "placement": "작업장 옆 낮은 그루터기. 도끼나 기능은 별도 존재하지 않음.",
+        "rotation": "fixed original view only; no synthetic directions"
+      },
+      "placementUse": "작업장 옆 낮은 그루터기. 도끼나 기능은 별도 존재하지 않음.",
+      "requiresBuildingAttachment": false,
+      "sha256": "f86a513976becc2fd4590caf902f86343e2762127dc3a2bd6556f4fd56dd844c",
+      "reviewStatus": {
+        "sourcePixels": "exact original rectangles; composition only when sourceParts has multiple entries",
+        "visual": "source crop and same-scale contact sheet reviewed; map composition pending",
+        "runtime": "unverified",
+        "user": "unapproved"
+      }
+    },
+    {
+      "id": "oak_small_anvil_a02",
+      "version": 1,
+      "name": "작업장 모루",
+      "category": "props",
+      "compositionRole": "anvil",
+      "tags": [
+        "오크밸리 v2",
+        "실제 원본 재사용",
+        "미승인 후보"
+      ],
+      "file": "sprites/oak_small_anvil_a02.png",
+      "source": {
+        "pack": "A02",
+        "file": "sprites/oak_small_anvil_a02.png",
+        "url": "sprites/oak_small_anvil_a02.png",
+        "hash": "da858966f14148cf8d3d059ea9daaaea463681163ae843069a7463c7318e5eab",
+        "creatorUrl": "https://cainos.itch.io/pixel-art-platformer-village-props"
+      },
+      "sourceParts": [
+        {
+          "pack": "A02",
+          "file": "Textures/TX Village Props.png",
+          "archiveSha256": "844756ba8c456caa4d3fe3e4431768771021b053ad21424720d723323c570b59",
+          "fileSha256": "e6e0ffebc06db80292da91387ea369507426043fbaaf027b32cbc53d3f7064ec",
+          "sourceUrl": "https://cainos.itch.io/pixel-art-platformer-village-props",
+          "nativeTilePx": 32,
+          "logicalTilePx": 16,
+          "rect": {
+            "x": 856,
+            "y": 160,
+            "w": 48,
+            "h": 40
+          },
+          "destination": [
+            0,
+            0
+          ],
+          "cropPixelSha256": "9d8a0a1c4ac3336985024ccb9a0cee612bda69bf75a836bfa80070929bb1c335",
+          "compositionScale": 1,
+          "compositionMode": "overwrite_nontransparent_original_rgba",
+          "label": "complete_original_sprite",
+          "pixelEdits": "none"
+        }
+      ],
+      "sourceRect": {
+        "x": 856,
+        "y": 160,
+        "w": 48,
+        "h": 40
+      },
+      "logicalSize": {
+        "w": 24.0,
+        "h": 20.0
+      },
+      "originalSize": {
+        "w": 48,
+        "h": 40
+      },
+      "pixelScale": {
+        "nativeTilePx": 32,
+        "logicalTilePx": 16
+      },
+      "pivot": {
+        "x": 12.0,
+        "y": 16.0
+      },
+      "supportedDirections": [
+        "S"
+      ],
+      "allowFlipX": false,
+      "directionalSprites": {
+        "S": {
+          "url": "sprites/oak_small_anvil_a02.png"
+        }
+      },
+      "collisionByDirection": {
+        "S": [
+          {
+            "offsetX": -7.0,
+            "offsetY": -3.5,
+            "w": 14.0,
+            "h": 3.5
+          }
+        ]
+      },
+      "elevationPolicy": {
+        "blocksMovement": true,
+        "minElevation": 0,
+        "maxElevation": 1
+      },
+      "renderPass": "ySort",
+      "layerGroup": "foliage_props",
+      "height": 20.0,
+      "functionType": "decor",
+      "implementationStatus": "candidate_visual_prop_only",
+      "state": "static_original_candidate",
+      "status": "candidate",
+      "approvalStatus": "unverified",
+      "licenseStatus": "local_allowed",
+      "distribution": "private_only",
+      "licenseEvidence": "project/asset-catalog/ASSET-LICENSES.md; A04 supplied Terms.txt; no new independent legal review",
+      "connectionRules": {
+        "placement": "작업장 마당. 작은 원본 모루의 탑면이 읽힘.",
+        "rotation": "fixed original view only; no synthetic directions"
+      },
+      "placementUse": "작업장 마당. 작은 원본 모루의 탑면이 읽힘.",
+      "requiresBuildingAttachment": false,
+      "sha256": "da858966f14148cf8d3d059ea9daaaea463681163ae843069a7463c7318e5eab",
+      "reviewStatus": {
+        "sourcePixels": "exact original rectangles; composition only when sourceParts has multiple entries",
+        "visual": "source crop and same-scale contact sheet reviewed; map composition pending",
+        "runtime": "unverified",
+        "user": "unapproved"
+      }
+    },
+    {
+      "id": "oak_fence_rail_a02",
+      "version": 1,
+      "name": "넓은 간격 두 줄 목재 울타리",
+      "category": "props",
+      "compositionRole": "fence",
+      "tags": [
+        "오크밸리 v2",
+        "실제 원본 재사용",
+        "미승인 후보"
+      ],
+      "file": "sprites/oak_fence_rail_a02.png",
+      "source": {
+        "pack": "A02",
+        "file": "sprites/oak_fence_rail_a02.png",
+        "url": "sprites/oak_fence_rail_a02.png",
+        "hash": "1b3f759c116f0764552e44fedde6d64047d35e5a2671db5e200118bf37c81fbc",
+        "creatorUrl": "https://cainos.itch.io/pixel-art-platformer-village-props"
+      },
+      "sourceParts": [
+        {
+          "pack": "A02",
+          "file": "Textures/TX Village Props.png",
+          "archiveSha256": "844756ba8c456caa4d3fe3e4431768771021b053ad21424720d723323c570b59",
+          "fileSha256": "e6e0ffebc06db80292da91387ea369507426043fbaaf027b32cbc53d3f7064ec",
+          "sourceUrl": "https://cainos.itch.io/pixel-art-platformer-village-props",
+          "nativeTilePx": 32,
+          "logicalTilePx": 16,
+          "rect": {
+            "x": 252,
+            "y": 88,
+            "w": 72,
+            "h": 48
+          },
+          "destination": [
+            0,
+            0
+          ],
+          "cropPixelSha256": "1556f8d62abad50d8daa015cf66acdce2128436f283b2066bae7431497c731dc",
+          "compositionScale": 1,
+          "compositionMode": "overwrite_nontransparent_original_rgba",
+          "label": "complete_original_sprite",
+          "pixelEdits": "none"
+        }
+      ],
+      "sourceRect": {
+        "x": 252,
+        "y": 88,
+        "w": 72,
+        "h": 48
+      },
+      "logicalSize": {
+        "w": 36.0,
+        "h": 24.0
+      },
+      "originalSize": {
+        "w": 72,
+        "h": 48
+      },
+      "pixelScale": {
+        "nativeTilePx": 32,
+        "logicalTilePx": 16
+      },
+      "pivot": {
+        "x": 18.0,
+        "y": 20.0
+      },
+      "supportedDirections": [
+        "S"
+      ],
+      "allowFlipX": false,
+      "directionalSprites": {
+        "S": {
+          "url": "sprites/oak_fence_rail_a02.png"
+        }
+      },
+      "collisionByDirection": {
+        "S": [
+          {
+            "offsetX": -16.5,
+            "offsetY": -3.0,
+            "w": 33.0,
+            "h": 3.0
+          }
+        ]
+      },
+      "elevationPolicy": {
+        "blocksMovement": true,
+        "minElevation": 0,
+        "maxElevation": 1
+      },
+      "renderPass": "ySort",
+      "layerGroup": "foliage_props",
+      "height": 24.0,
+      "functionType": "decor",
+      "implementationStatus": "candidate_visual_prop_only",
+      "state": "static_original_candidate",
+      "status": "candidate",
+      "approvalStatus": "unverified",
+      "licenseStatus": "local_allowed",
+      "distribution": "private_only",
+      "licenseEvidence": "project/asset-catalog/ASSET-LICENSES.md; A04 supplied Terms.txt; no new independent legal review",
+      "connectionRules": {
+        "orientation": "east-west only; original frontal low rail",
+        "repeatStride": {
+          "x": 28,
+          "y": 0
+        },
+        "join": "align source post centers; inspect overlaps in actual map",
+        "gate": "leave at least 32 logical px clear; no fabricated gate animation"
+      },
+      "placementUse": "남향 마당 경계. 출입구는 배치를 비워 표현.",
+      "requiresBuildingAttachment": false,
+      "sha256": "1b3f759c116f0764552e44fedde6d64047d35e5a2671db5e200118bf37c81fbc",
+      "reviewStatus": {
+        "sourcePixels": "exact original rectangles; composition only when sourceParts has multiple entries",
+        "visual": "source crop and same-scale contact sheet reviewed; map composition pending",
+        "runtime": "unverified",
+        "user": "unapproved"
+      }
+    },
+    {
+      "id": "oak_round_table_a04",
+      "version": 1,
+      "name": "원형 목재 탁자",
+      "category": "props",
+      "compositionRole": "table",
+      "tags": [
+        "오크밸리 v2",
+        "실제 원본 재사용",
+        "미승인 후보"
+      ],
+      "file": "sprites/oak_round_table_a04.png",
+      "source": {
+        "pack": "A04",
+        "file": "sprites/oak_round_table_a04.png",
+        "url": "sprites/oak_round_table_a04.png",
+        "hash": "80adaa8a55b8f017f9bd6b223b40d1954257ed60d7a3dccc4fdc1af820194cec",
+        "creatorUrl": "https://anokolisa.itch.io/free-pixel-art-asset-pack-topdown-tileset-rpg-16x16-sprites"
+      },
+      "sourceParts": [
+        {
+          "pack": "A04",
+          "file": "Pixel Crawler - Free Pack/Environment/Structures/Buildings/Interior/Interior_Props_01.png",
+          "archiveSha256": "d704da1ace748ae5d6dd26a2e821e88ab0b3192b456e708f2140645f1660d36b",
+          "fileSha256": "3d5166208bb7a32c034e2e2c4236afe417d612968965666e2218d8a37872db23",
+          "sourceUrl": "https://anokolisa.itch.io/free-pixel-art-asset-pack-topdown-tileset-rpg-16x16-sprites",
+          "nativeTilePx": 16,
+          "logicalTilePx": 16,
+          "rect": {
+            "x": 80,
+            "y": 0,
+            "w": 32,
+            "h": 48
+          },
+          "destination": [
+            0,
+            0
+          ],
+          "cropPixelSha256": "5e860eca1fde820c53fb1b72c2a7d1391c6d743faa61d278e5ffeb2bb44d8c3d",
+          "compositionScale": 1,
+          "compositionMode": "overwrite_nontransparent_original_rgba",
+          "label": "complete_original_sprite",
+          "pixelEdits": "none"
+        }
+      ],
+      "sourceRect": {
+        "x": 80,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "logicalSize": {
+        "w": 32.0,
+        "h": 48.0
+      },
+      "originalSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pixelScale": {
+        "nativeTilePx": 16,
+        "logicalTilePx": 16
+      },
+      "pivot": {
+        "x": 16.0,
+        "y": 42.0
+      },
+      "supportedDirections": [
+        "S"
+      ],
+      "allowFlipX": false,
+      "directionalSprites": {
+        "S": {
+          "url": "sprites/oak_round_table_a04.png"
+        }
+      },
+      "collisionByDirection": {
+        "S": [
+          {
+            "offsetX": -14.0,
+            "offsetY": -18.0,
+            "w": 28.0,
+            "h": 18.0
+          }
+        ]
+      },
+      "elevationPolicy": {
+        "blocksMovement": true,
+        "minElevation": 0,
+        "maxElevation": 1
+      },
+      "renderPass": "ySort",
+      "layerGroup": "foliage_props",
+      "height": 48.0,
+      "functionType": "decor",
+      "implementationStatus": "candidate_visual_prop_only",
+      "state": "static_original_candidate",
+      "status": "candidate",
+      "approvalStatus": "unverified",
+      "licenseStatus": "local_allowed",
+      "distribution": "private_only",
+      "licenseEvidence": "project/asset-catalog/ASSET-LICENSES.md; A04 supplied Terms.txt; no new independent legal review",
+      "connectionRules": {
+        "placement": "여관 야외 식사 자리. 원본 타원 상판이 보이는 원형 탁자.",
+        "rotation": "fixed original view only; no synthetic directions"
+      },
+      "placementUse": "여관 야외 식사 자리. 원본 타원 상판이 보이는 원형 탁자.",
+      "requiresBuildingAttachment": false,
+      "sha256": "80adaa8a55b8f017f9bd6b223b40d1954257ed60d7a3dccc4fdc1af820194cec",
+      "reviewStatus": {
+        "sourcePixels": "exact original rectangles; composition only when sourceParts has multiple entries",
+        "visual": "source crop and same-scale contact sheet reviewed; map composition pending",
+        "runtime": "unverified",
+        "user": "unapproved"
+      }
+    },
+    {
+      "id": "oak_flower_floor_pot_a04",
+      "version": 1,
+      "name": "바닥용 꽃 화분",
+      "category": "props",
+      "compositionRole": "pot",
+      "tags": [
+        "오크밸리 v2",
+        "실제 원본 재사용",
+        "미승인 후보"
+      ],
+      "file": "sprites/oak_flower_floor_pot_a04.png",
+      "source": {
+        "pack": "A04",
+        "file": "sprites/oak_flower_floor_pot_a04.png",
+        "url": "sprites/oak_flower_floor_pot_a04.png",
+        "hash": "559009cc9e88f10d90917f639a8ea7c2cbe84e604ee0d187ba4524f676af78b3",
+        "creatorUrl": "https://anokolisa.itch.io/free-pixel-art-asset-pack-topdown-tileset-rpg-16x16-sprites"
+      },
+      "sourceParts": [
+        {
+          "pack": "A04",
+          "file": "Pixel Crawler - Free Pack/Environment/Structures/Buildings/Interior/Interior_Props_01.png",
+          "archiveSha256": "d704da1ace748ae5d6dd26a2e821e88ab0b3192b456e708f2140645f1660d36b",
+          "fileSha256": "3d5166208bb7a32c034e2e2c4236afe417d612968965666e2218d8a37872db23",
+          "sourceUrl": "https://anokolisa.itch.io/free-pixel-art-asset-pack-topdown-tileset-rpg-16x16-sprites",
+          "nativeTilePx": 16,
+          "logicalTilePx": 16,
+          "rect": {
+            "x": 16,
+            "y": 352,
+            "w": 16,
+            "h": 32
+          },
+          "destination": [
+            0,
+            0
+          ],
+          "cropPixelSha256": "514749cc47c1b612c025a284c225d890e1e6f0c2a0e4f930749576852e5e4576",
+          "compositionScale": 1,
+          "compositionMode": "overwrite_nontransparent_original_rgba",
+          "label": "complete_original_sprite",
+          "pixelEdits": "none"
+        }
+      ],
+      "sourceRect": {
+        "x": 16,
+        "y": 352,
+        "w": 16,
+        "h": 32
+      },
+      "logicalSize": {
+        "w": 16.0,
+        "h": 32.0
+      },
+      "originalSize": {
+        "w": 16,
+        "h": 32
+      },
+      "pixelScale": {
+        "nativeTilePx": 16,
+        "logicalTilePx": 16
+      },
+      "pivot": {
+        "x": 8.0,
+        "y": 32.0
+      },
+      "supportedDirections": [
+        "S"
+      ],
+      "allowFlipX": false,
+      "directionalSprites": {
+        "S": {
+          "url": "sprites/oak_flower_floor_pot_a04.png"
+        }
+      },
+      "collisionByDirection": {
+        "S": [
+          {
+            "offsetX": -5.0,
+            "offsetY": -7.0,
+            "w": 10.0,
+            "h": 7.0
+          }
+        ]
+      },
+      "elevationPolicy": {
+        "blocksMovement": true,
+        "minElevation": 0,
+        "maxElevation": 1
+      },
+      "renderPass": "ySort",
+      "layerGroup": "foliage_props",
+      "height": 32.0,
+      "functionType": "decor",
+      "implementationStatus": "candidate_visual_prop_only",
+      "state": "static_original_candidate",
+      "status": "candidate",
+      "approvalStatus": "unverified",
+      "licenseStatus": "local_allowed",
+      "distribution": "private_only",
+      "licenseEvidence": "project/asset-catalog/ASSET-LICENSES.md; A04 supplied Terms.txt; no new independent legal review",
+      "connectionRules": {
+        "placement": "바닥에 놓는 독립 화분. 창가 부착형 화분과 구분.",
+        "rotation": "fixed original view only; no synthetic directions"
+      },
+      "placementUse": "바닥에 놓는 독립 화분. 창가 부착형 화분과 구분.",
+      "requiresBuildingAttachment": false,
+      "sha256": "559009cc9e88f10d90917f639a8ea7c2cbe84e604ee0d187ba4524f676af78b3",
+      "reviewStatus": {
+        "sourcePixels": "exact original rectangles; composition only when sourceParts has multiple entries",
+        "visual": "source crop and same-scale contact sheet reviewed; map composition pending",
+        "runtime": "unverified",
+        "user": "unapproved"
+      }
+    },
+    {
+      "id": "oak_leaf_floor_pot_a04",
+      "version": 1,
+      "name": "바닥용 잎 화분",
+      "category": "props",
+      "compositionRole": "pot",
+      "tags": [
+        "오크밸리 v2",
+        "실제 원본 재사용",
+        "미승인 후보"
+      ],
+      "file": "sprites/oak_leaf_floor_pot_a04.png",
+      "source": {
+        "pack": "A04",
+        "file": "sprites/oak_leaf_floor_pot_a04.png",
+        "url": "sprites/oak_leaf_floor_pot_a04.png",
+        "hash": "5bea579f81fdc2afc4f108138cace2c538e19aba802704b9cfb0d3f3fda88b8f",
+        "creatorUrl": "https://anokolisa.itch.io/free-pixel-art-asset-pack-topdown-tileset-rpg-16x16-sprites"
+      },
+      "sourceParts": [
+        {
+          "pack": "A04",
+          "file": "Pixel Crawler - Free Pack/Environment/Structures/Buildings/Interior/Interior_Props_01.png",
+          "archiveSha256": "d704da1ace748ae5d6dd26a2e821e88ab0b3192b456e708f2140645f1660d36b",
+          "fileSha256": "3d5166208bb7a32c034e2e2c4236afe417d612968965666e2218d8a37872db23",
+          "sourceUrl": "https://anokolisa.itch.io/free-pixel-art-asset-pack-topdown-tileset-rpg-16x16-sprites",
+          "nativeTilePx": 16,
+          "logicalTilePx": 16,
+          "rect": {
+            "x": 32,
+            "y": 352,
+            "w": 16,
+            "h": 32
+          },
+          "destination": [
+            0,
+            0
+          ],
+          "cropPixelSha256": "1a10c23c6eae8562742c2d46b033ea1076de4f0d193031f95b67cfbefd345b3e",
+          "compositionScale": 1,
+          "compositionMode": "overwrite_nontransparent_original_rgba",
+          "label": "complete_original_sprite",
+          "pixelEdits": "none"
+        }
+      ],
+      "sourceRect": {
+        "x": 32,
+        "y": 352,
+        "w": 16,
+        "h": 32
+      },
+      "logicalSize": {
+        "w": 16.0,
+        "h": 32.0
+      },
+      "originalSize": {
+        "w": 16,
+        "h": 32
+      },
+      "pixelScale": {
+        "nativeTilePx": 16,
+        "logicalTilePx": 16
+      },
+      "pivot": {
+        "x": 8.0,
+        "y": 32.0
+      },
+      "supportedDirections": [
+        "S"
+      ],
+      "allowFlipX": false,
+      "directionalSprites": {
+        "S": {
+          "url": "sprites/oak_leaf_floor_pot_a04.png"
+        }
+      },
+      "collisionByDirection": {
+        "S": [
+          {
+            "offsetX": -5.0,
+            "offsetY": -7.0,
+            "w": 10.0,
+            "h": 7.0
+          }
+        ]
+      },
+      "elevationPolicy": {
+        "blocksMovement": true,
+        "minElevation": 0,
+        "maxElevation": 1
+      },
+      "renderPass": "ySort",
+      "layerGroup": "foliage_props",
+      "height": 32.0,
+      "functionType": "decor",
+      "implementationStatus": "candidate_visual_prop_only",
+      "state": "static_original_candidate",
+      "status": "candidate",
+      "approvalStatus": "unverified",
+      "licenseStatus": "local_allowed",
+      "distribution": "private_only",
+      "licenseEvidence": "project/asset-catalog/ASSET-LICENSES.md; A04 supplied Terms.txt; no new independent legal review",
+      "connectionRules": {
+        "placement": "문 옆 바닥에 놓는 독립 잎 화분. 꽃 화분의 단순 색 변형 아님.",
+        "rotation": "fixed original view only; no synthetic directions"
+      },
+      "placementUse": "문 옆 바닥에 놓는 독립 잎 화분. 꽃 화분의 단순 색 변형 아님.",
+      "requiresBuildingAttachment": false,
+      "sha256": "5bea579f81fdc2afc4f108138cace2c538e19aba802704b9cfb0d3f3fda88b8f",
+      "reviewStatus": {
+        "sourcePixels": "exact original rectangles; composition only when sourceParts has multiple entries",
+        "visual": "source crop and same-scale contact sheet reviewed; map composition pending",
+        "runtime": "unverified",
+        "user": "unapproved"
+      }
+    },
+    {
+      "id": "oak_manual_workbench_a04",
+      "version": 1,
+      "name": "수공구 목재 작업대",
+      "category": "props",
+      "compositionRole": "tools",
+      "tags": [
+        "오크밸리 v2",
+        "실제 원본 재사용",
+        "미승인 후보"
+      ],
+      "file": "sprites/oak_manual_workbench_a04.png",
+      "source": {
+        "pack": "A04",
+        "file": "sprites/oak_manual_workbench_a04.png",
+        "url": "sprites/oak_manual_workbench_a04.png",
+        "hash": "a28d5e6726917f397200278f3c7e2474e85477018cafa1d6cad095e48c489217",
+        "creatorUrl": "https://anokolisa.itch.io/free-pixel-art-asset-pack-topdown-tileset-rpg-16x16-sprites"
+      },
+      "sourceParts": [
+        {
+          "pack": "A04",
+          "file": "Pixel Crawler - Free Pack/Environment/Structures/Stations/Workbench/Workbench.png",
+          "archiveSha256": "d704da1ace748ae5d6dd26a2e821e88ab0b3192b456e708f2140645f1660d36b",
+          "fileSha256": "06f07c65de001d914192f0b7816d9bc2f76f5e914986fdb1efccae5f3e4a3f1b",
+          "sourceUrl": "https://anokolisa.itch.io/free-pixel-art-asset-pack-topdown-tileset-rpg-16x16-sprites",
+          "nativeTilePx": 16,
+          "logicalTilePx": 16,
+          "rect": {
+            "x": 48,
+            "y": 64,
+            "w": 48,
+            "h": 48
+          },
+          "destination": [
+            0,
+            0
+          ],
+          "cropPixelSha256": "ac9962b9098d206545f01b226509394c75d34eb3edb9a2aa5cc44ee29906868b",
+          "compositionScale": 1,
+          "compositionMode": "overwrite_nontransparent_original_rgba",
+          "label": "complete_original_sprite",
+          "pixelEdits": "none"
+        }
+      ],
+      "sourceRect": {
+        "x": 48,
+        "y": 64,
+        "w": 48,
+        "h": 48
+      },
+      "logicalSize": {
+        "w": 48.0,
+        "h": 48.0
+      },
+      "originalSize": {
+        "w": 48,
+        "h": 48
+      },
+      "pixelScale": {
+        "nativeTilePx": 16,
+        "logicalTilePx": 16
+      },
+      "pivot": {
+        "x": 24.0,
+        "y": 47.0
+      },
+      "supportedDirections": [
+        "S"
+      ],
+      "allowFlipX": false,
+      "directionalSprites": {
+        "S": {
+          "url": "sprites/oak_manual_workbench_a04.png"
+        }
+      },
+      "collisionByDirection": {
+        "S": [
+          {
+            "offsetX": -21.0,
+            "offsetY": -17.0,
+            "w": 42.0,
+            "h": 17.0
+          }
+        ]
+      },
+      "elevationPolicy": {
+        "blocksMovement": true,
+        "minElevation": 0,
+        "maxElevation": 1
+      },
+      "renderPass": "ySort",
+      "layerGroup": "foliage_props",
+      "height": 48.0,
+      "functionType": "decor",
+      "implementationStatus": "candidate_visual_prop_only",
+      "state": "static_original_candidate",
+      "status": "candidate",
+      "approvalStatus": "unverified",
+      "licenseStatus": "local_allowed",
+      "distribution": "private_only",
+      "licenseEvidence": "project/asset-catalog/ASSET-LICENSES.md; A04 supplied Terms.txt; no new independent legal review",
+      "connectionRules": {
+        "placement": "작업장 마당. 실제 원본 수공구 작업대. 현대식 상위 티어는 쓰지 않음.",
+        "rotation": "fixed original view only; no synthetic directions"
+      },
+      "placementUse": "작업장 마당. 실제 원본 수공구 작업대. 현대식 상위 티어는 쓰지 않음.",
+      "requiresBuildingAttachment": false,
+      "sha256": "a28d5e6726917f397200278f3c7e2474e85477018cafa1d6cad095e48c489217",
+      "reviewStatus": {
+        "sourcePixels": "exact original rectangles; composition only when sourceParts has multiple entries",
+        "visual": "source crop and same-scale contact sheet reviewed; map composition pending",
+        "runtime": "unverified",
+        "user": "unapproved"
+      }
+    },
+    {
+      "id": "oak_sawing_station_a04",
+      "version": 1,
+      "name": "손톱 작업 그루터기",
+      "category": "props",
+      "compositionRole": "tools",
+      "tags": [
+        "오크밸리 v2",
+        "실제 원본 재사용",
+        "미승인 후보"
+      ],
+      "file": "sprites/oak_sawing_station_a04.png",
+      "source": {
+        "pack": "A04",
+        "file": "sprites/oak_sawing_station_a04.png",
+        "url": "sprites/oak_sawing_station_a04.png",
+        "hash": "f2edcefac8369ebbd305ee868ff179bbccf46636d223371b8cfd6b8e78e119e8",
+        "creatorUrl": "https://anokolisa.itch.io/free-pixel-art-asset-pack-topdown-tileset-rpg-16x16-sprites"
+      },
+      "sourceParts": [
+        {
+          "pack": "A04",
+          "file": "Pixel Crawler - Free Pack/Environment/Structures/Stations/Sawmill/Level_1.png",
+          "archiveSha256": "d704da1ace748ae5d6dd26a2e821e88ab0b3192b456e708f2140645f1660d36b",
+          "fileSha256": "1cb3c3b18dd4c57cb2e4b3ef48d2683dfee96b26eca33b2ba6786c659b76cbe4",
+          "sourceUrl": "https://anokolisa.itch.io/free-pixel-art-asset-pack-topdown-tileset-rpg-16x16-sprites",
+          "nativeTilePx": 16,
+          "logicalTilePx": 16,
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 32,
+            "h": 32
+          },
+          "destination": [
+            0,
+            0
+          ],
+          "cropPixelSha256": "e16b4256e9f257b81a39a13404ae0a82fd4d87bbc4d2fd2246085b9cfdf40f95",
+          "compositionScale": 1,
+          "compositionMode": "overwrite_nontransparent_original_rgba",
+          "label": "complete_original_sprite",
+          "pixelEdits": "none"
+        }
+      ],
+      "sourceRect": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "logicalSize": {
+        "w": 32.0,
+        "h": 32.0
+      },
+      "originalSize": {
+        "w": 32,
+        "h": 32
+      },
+      "pixelScale": {
+        "nativeTilePx": 16,
+        "logicalTilePx": 16
+      },
+      "pivot": {
+        "x": 16.0,
+        "y": 31.0
+      },
+      "supportedDirections": [
+        "S"
+      ],
+      "allowFlipX": false,
+      "directionalSprites": {
+        "S": {
+          "url": "sprites/oak_sawing_station_a04.png"
+        }
+      },
+      "collisionByDirection": {
+        "S": [
+          {
+            "offsetX": -13.0,
+            "offsetY": -12.0,
+            "w": 26.0,
+            "h": 12.0
+          }
+        ]
+      },
+      "elevationPolicy": {
+        "blocksMovement": true,
+        "minElevation": 0,
+        "maxElevation": 1
+      },
+      "renderPass": "ySort",
+      "layerGroup": "foliage_props",
+      "height": 32.0,
+      "functionType": "decor",
+      "implementationStatus": "candidate_visual_prop_only",
+      "state": "static_original_candidate",
+      "status": "candidate",
+      "approvalStatus": "unverified",
+      "licenseStatus": "local_allowed",
+      "distribution": "private_only",
+      "licenseEvidence": "project/asset-catalog/ASSET-LICENSES.md; A04 supplied Terms.txt; no new independent legal review",
+      "connectionRules": {
+        "placement": "목공 마당. 원본 손톱·그루터기·목재 조합, 정지 소품만 제공.",
+        "rotation": "fixed original view only; no synthetic directions"
+      },
+      "placementUse": "목공 마당. 원본 손톱·그루터기·목재 조합, 정지 소품만 제공.",
+      "requiresBuildingAttachment": false,
+      "sha256": "f2edcefac8369ebbd305ee868ff179bbccf46636d223371b8cfd6b8e78e119e8",
+      "reviewStatus": {
+        "sourcePixels": "exact original rectangles; composition only when sourceParts has multiple entries",
+        "visual": "source crop and same-scale contact sheet reviewed; map composition pending",
+        "runtime": "unverified",
+        "user": "unapproved"
+      }
+    },
+    {
+      "id": "oak_window_planter_a04",
+      "version": 1,
+      "name": "창가에 부착하는 목재 화분",
+      "category": "props",
+      "compositionRole": "window_attachment",
+      "tags": [
+        "오크밸리 v2",
+        "실제 원본 재사용",
+        "미승인 후보"
+      ],
+      "file": "sprites/oak_window_planter_a04.png",
+      "source": {
+        "pack": "A04",
+        "file": "sprites/oak_window_planter_a04.png",
+        "url": "sprites/oak_window_planter_a04.png",
+        "hash": "bfb86faa59a40e9b374dad626146c0b2612fd89916b3135268b0fa95ee27f992",
+        "creatorUrl": "https://anokolisa.itch.io/free-pixel-art-asset-pack-topdown-tileset-rpg-16x16-sprites"
+      },
+      "sourceParts": [
+        {
+          "pack": "A04",
+          "file": "Pixel Crawler - Free Pack/Environment/Structures/Buildings/Props.png",
+          "archiveSha256": "d704da1ace748ae5d6dd26a2e821e88ab0b3192b456e708f2140645f1660d36b",
+          "fileSha256": "d8dacb0e07d83f74ae4ccbcc70f7a61aad57042ffa17fde55df8d3a2f5dc0e2a",
+          "sourceUrl": "https://anokolisa.itch.io/free-pixel-art-asset-pack-topdown-tileset-rpg-16x16-sprites",
+          "nativeTilePx": 16,
+          "logicalTilePx": 16,
+          "rect": {
+            "x": 48,
+            "y": 152,
+            "w": 32,
+            "h": 16
+          },
+          "destination": [
+            0,
+            0
+          ],
+          "cropPixelSha256": "af8963df21d1bbbc41b5f938863fd7bf04ed4fb155e9308ce449cafef3281215",
+          "compositionScale": 1,
+          "compositionMode": "overwrite_nontransparent_original_rgba",
+          "label": "original_window_foliage",
+          "pixelEdits": "none"
+        },
+        {
+          "pack": "A04",
+          "file": "Pixel Crawler - Free Pack/Environment/Structures/Buildings/Props.png",
+          "archiveSha256": "d704da1ace748ae5d6dd26a2e821e88ab0b3192b456e708f2140645f1660d36b",
+          "fileSha256": "d8dacb0e07d83f74ae4ccbcc70f7a61aad57042ffa17fde55df8d3a2f5dc0e2a",
+          "sourceUrl": "https://anokolisa.itch.io/free-pixel-art-asset-pack-topdown-tileset-rpg-16x16-sprites",
+          "nativeTilePx": 16,
+          "logicalTilePx": 16,
+          "rect": {
+            "x": 16,
+            "y": 156,
+            "w": 32,
+            "h": 14
+          },
+          "destination": [
+            0,
+            10
+          ],
+          "cropPixelSha256": "6a00dc9b499811f4d9429ee2c3279b5a2e338fac43fbd20c921ac39a6e1ca855",
+          "compositionScale": 1,
+          "compositionMode": "overwrite_nontransparent_original_rgba",
+          "label": "original_window_box",
+          "pixelEdits": "none"
+        }
+      ],
+      "sourceRect": null,
+      "logicalSize": {
+        "w": 32.0,
+        "h": 24.0
+      },
+      "originalSize": {
+        "w": 32,
+        "h": 24
+      },
+      "pixelScale": {
+        "nativeTilePx": 16,
+        "logicalTilePx": 16
+      },
+      "pivot": {
+        "x": 16.0,
+        "y": 24.0
+      },
+      "supportedDirections": [
+        "S"
+      ],
+      "allowFlipX": false,
+      "directionalSprites": {
+        "S": {
+          "url": "sprites/oak_window_planter_a04.png"
+        }
+      },
+      "collisionByDirection": {
+        "S": []
+      },
+      "elevationPolicy": {
+        "blocksMovement": false,
+        "minElevation": 0,
+        "maxElevation": 1
+      },
+      "renderPass": "ySort",
+      "layerGroup": "foliage_props",
+      "height": 20,
+      "functionType": "decor",
+      "implementationStatus": "candidate_visual_prop_only",
+      "state": "static_original_candidate",
+      "status": "candidate",
+      "approvalStatus": "unverified",
+      "licenseStatus": "local_allowed",
+      "distribution": "private_only",
+      "licenseEvidence": "project/asset-catalog/ASSET-LICENSES.md; A04 supplied Terms.txt; no new independent legal review",
+      "connectionRules": {
+        "placement": "기존 창문 아래 벽에만 부착. 바닥 화분과 다름.",
+        "rotation": "fixed original view only; no synthetic directions"
+      },
+      "placementUse": "기존 창문 아래 벽에만 부착. 바닥 화분과 다름.",
+      "requiresBuildingAttachment": true,
+      "sha256": "bfb86faa59a40e9b374dad626146c0b2612fd89916b3135268b0fa95ee27f992",
+      "reviewStatus": {
+        "sourcePixels": "exact original rectangles; composition only when sourceParts has multiple entries",
+        "visual": "source crop and same-scale contact sheet reviewed; map composition pending",
+        "runtime": "unverified",
+        "user": "unapproved"
+      }
+    },
+    {
+      "id": "oak_clothesline_a02",
+      "version": 1,
+      "name": "두 기둥 사이 생활 빨랫줄",
+      "category": "props",
+      "compositionRole": "laundry",
+      "tags": [
+        "오크밸리 v2",
+        "실제 원본 재사용",
+        "미승인 후보"
+      ],
+      "file": "sprites/oak_clothesline_a02.png",
+      "source": {
+        "pack": "A02",
+        "file": "sprites/oak_clothesline_a02.png",
+        "url": "sprites/oak_clothesline_a02.png",
+        "hash": "0dd915428ded002242f1f89e48d75b6bd0a243879dbfbef981ec49e7e0619e66",
+        "creatorUrl": "https://cainos.itch.io/pixel-art-platformer-village-props"
+      },
+      "sourceParts": [
+        {
+          "pack": "A02",
+          "file": "Textures/TX Village Props.png",
+          "archiveSha256": "844756ba8c456caa4d3fe3e4431768771021b053ad21424720d723323c570b59",
+          "fileSha256": "e6e0ffebc06db80292da91387ea369507426043fbaaf027b32cbc53d3f7064ec",
+          "sourceUrl": "https://cainos.itch.io/pixel-art-platformer-village-props",
+          "nativeTilePx": 32,
+          "logicalTilePx": 16,
+          "rect": {
+            "x": 548,
+            "y": 336,
+            "w": 12,
+            "h": 80
+          },
+          "destination": [
+            0,
+            0
+          ],
+          "cropPixelSha256": "c76e0462b3332c8bf149a3cc230fc0d439e793502bf316b4b3c68e52280db09d",
+          "compositionScale": 1,
+          "compositionMode": "overwrite_nontransparent_original_rgba",
+          "label": "left_original_post",
+          "pixelEdits": "none"
+        },
+        {
+          "pack": "A02",
+          "file": "Textures/TX Village Props.png",
+          "archiveSha256": "844756ba8c456caa4d3fe3e4431768771021b053ad21424720d723323c570b59",
+          "fileSha256": "e6e0ffebc06db80292da91387ea369507426043fbaaf027b32cbc53d3f7064ec",
+          "sourceUrl": "https://cainos.itch.io/pixel-art-platformer-village-props",
+          "nativeTilePx": 32,
+          "logicalTilePx": 16,
+          "rect": {
+            "x": 560,
+            "y": 336,
+            "w": 16,
+            "h": 80
+          },
+          "destination": [
+            112,
+            0
+          ],
+          "cropPixelSha256": "18b1635e9d0c192a111ba23220e2645212fa47e3b08b796edf1d10db49d3dc2b",
+          "compositionScale": 1,
+          "compositionMode": "overwrite_nontransparent_original_rgba",
+          "label": "right_original_post",
+          "pixelEdits": "none"
+        },
+        {
+          "pack": "A02",
+          "file": "Textures/TX Village Props.png",
+          "archiveSha256": "844756ba8c456caa4d3fe3e4431768771021b053ad21424720d723323c570b59",
+          "fileSha256": "e6e0ffebc06db80292da91387ea369507426043fbaaf027b32cbc53d3f7064ec",
+          "sourceUrl": "https://cainos.itch.io/pixel-art-platformer-village-props",
+          "nativeTilePx": 32,
+          "logicalTilePx": 16,
+          "rect": {
+            "x": 576,
+            "y": 360,
+            "w": 96,
+            "h": 20
+          },
+          "destination": [
+            12,
+            18
+          ],
+          "cropPixelSha256": "72069b4024899bcfa988de45ea2dedbf5f1c6fcb3401ada65e935ab4a2bfcb50",
+          "compositionScale": 1,
+          "compositionMode": "overwrite_nontransparent_original_rgba",
+          "label": "original_sagging_rope",
+          "pixelEdits": "none"
+        },
+        {
+          "pack": "A02",
+          "file": "Textures/TX Village Props.png",
+          "archiveSha256": "844756ba8c456caa4d3fe3e4431768771021b053ad21424720d723323c570b59",
+          "fileSha256": "e6e0ffebc06db80292da91387ea369507426043fbaaf027b32cbc53d3f7064ec",
+          "sourceUrl": "https://cainos.itch.io/pixel-art-platformer-village-props",
+          "nativeTilePx": 32,
+          "logicalTilePx": 16,
+          "rect": {
+            "x": 676,
+            "y": 384,
+            "w": 24,
+            "h": 32
+          },
+          "destination": [
+            30,
+            23
+          ],
+          "cropPixelSha256": "29bae8e46036c19f40b22401970ef601fcac16d82e8b20d9bd1c2307d7ca6960",
+          "compositionScale": 1,
+          "compositionMode": "overwrite_nontransparent_original_rgba",
+          "label": "original_green_tunic",
+          "pixelEdits": "none"
+        },
+        {
+          "pack": "A02",
+          "file": "Textures/TX Village Props.png",
+          "archiveSha256": "844756ba8c456caa4d3fe3e4431768771021b053ad21424720d723323c570b59",
+          "fileSha256": "e6e0ffebc06db80292da91387ea369507426043fbaaf027b32cbc53d3f7064ec",
+          "sourceUrl": "https://cainos.itch.io/pixel-art-platformer-village-props",
+          "nativeTilePx": 32,
+          "logicalTilePx": 16,
+          "rect": {
+            "x": 736,
+            "y": 392,
+            "w": 36,
+            "h": 48
+          },
+          "destination": [
+            68,
+            25
+          ],
+          "cropPixelSha256": "b3787bcbe9efac9272fb0449f3dce01207805c2cd681487efe4f8d32e3c32efe",
+          "compositionScale": 1,
+          "compositionMode": "overwrite_nontransparent_original_rgba",
+          "label": "original_bedsheet",
+          "pixelEdits": "none"
+        }
+      ],
+      "sourceRect": null,
+      "logicalSize": {
+        "w": 64.0,
+        "h": 40.0
+      },
+      "originalSize": {
+        "w": 128,
+        "h": 80
+      },
+      "pixelScale": {
+        "nativeTilePx": 32,
+        "logicalTilePx": 16
+      },
+      "pivot": {
+        "x": 32.0,
+        "y": 40.0
+      },
+      "supportedDirections": [
+        "S"
+      ],
+      "allowFlipX": false,
+      "directionalSprites": {
+        "S": {
+          "url": "sprites/oak_clothesline_a02.png"
+        }
+      },
+      "collisionByDirection": {
+        "S": [
+          {
+            "offsetX": -31.0,
+            "offsetY": -4.0,
+            "w": 3.5,
+            "h": 4.0
+          },
+          {
+            "offsetX": 25.5,
+            "offsetY": -4.0,
+            "w": 3.5,
+            "h": 4.0
+          }
+        ]
+      },
+      "elevationPolicy": {
+        "blocksMovement": true,
+        "minElevation": 0,
+        "maxElevation": 1
+      },
+      "renderPass": "ySort",
+      "layerGroup": "foliage_props",
+      "height": 40.0,
+      "functionType": "decor",
+      "implementationStatus": "candidate_visual_prop_only",
+      "state": "static_original_candidate",
+      "status": "candidate",
+      "approvalStatus": "unverified",
+      "licenseStatus": "local_allowed",
+      "distribution": "private_only",
+      "licenseEvidence": "project/asset-catalog/ASSET-LICENSES.md; A04 supplied Terms.txt; no new independent legal review",
+      "connectionRules": {
+        "placement": "two fixed poles and sagging cloth; avoid main traversal corridors",
+        "footCollision": "posts only",
+        "direction": "fixed original frontal view"
+      },
+      "placementUse": "집 뒤 생활 마당. 원본 빨랫줄과 빨래의 조합; 몸통 통과 여부는 지도 배치 검수 필요.",
+      "requiresBuildingAttachment": false,
+      "sha256": "0dd915428ded002242f1f89e48d75b6bd0a243879dbfbef981ec49e7e0619e66",
+      "reviewStatus": {
+        "sourcePixels": "exact original rectangles; composition only when sourceParts has multiple entries",
+        "visual": "source crop and same-scale contact sheet reviewed; map composition pending",
+        "runtime": "unverified",
+        "user": "unapproved"
+      }
+    },
+    {
+      "id": "oak_market_stall_a02",
+      "version": 1,
+      "name": "가게 앞 천막과 농산물 진열대",
+      "category": "props",
+      "compositionRole": "market",
+      "tags": [
+        "오크밸리 v2",
+        "실제 원본 재사용",
+        "미승인 후보"
+      ],
+      "file": "sprites/oak_market_stall_a02.png",
+      "source": {
+        "pack": "A02",
+        "file": "sprites/oak_market_stall_a02.png",
+        "url": "sprites/oak_market_stall_a02.png",
+        "hash": "8aa2ca952dd17ac3e024cbe8740f22e1d504148e043fdb15f4dfcd43ace0590a",
+        "creatorUrl": "https://cainos.itch.io/pixel-art-platformer-village-props"
+      },
+      "sourceParts": [
+        {
+          "pack": "A02",
+          "file": "Textures/TX Village Props.png",
+          "archiveSha256": "844756ba8c456caa4d3fe3e4431768771021b053ad21424720d723323c570b59",
+          "fileSha256": "e6e0ffebc06db80292da91387ea369507426043fbaaf027b32cbc53d3f7064ec",
+          "sourceUrl": "https://cainos.itch.io/pixel-art-platformer-village-props",
+          "nativeTilePx": 32,
+          "logicalTilePx": 16,
+          "rect": {
+            "x": 496,
+            "y": 328,
+            "w": 16,
+            "h": 88
+          },
+          "destination": [
+            0,
+            12
+          ],
+          "cropPixelSha256": "110ef93d355232010899655892631f923a789653e6a3f6c918e7d5a425d20271",
+          "compositionScale": 1,
+          "compositionMode": "overwrite_nontransparent_original_rgba",
+          "label": "left_original_post_module",
+          "pixelEdits": "none"
+        },
+        {
+          "pack": "A02",
+          "file": "Textures/TX Village Props.png",
+          "archiveSha256": "844756ba8c456caa4d3fe3e4431768771021b053ad21424720d723323c570b59",
+          "fileSha256": "e6e0ffebc06db80292da91387ea369507426043fbaaf027b32cbc53d3f7064ec",
+          "sourceUrl": "https://cainos.itch.io/pixel-art-platformer-village-props",
+          "nativeTilePx": 32,
+          "logicalTilePx": 16,
+          "rect": {
+            "x": 496,
+            "y": 328,
+            "w": 16,
+            "h": 88
+          },
+          "destination": [
+            96,
+            12
+          ],
+          "cropPixelSha256": "110ef93d355232010899655892631f923a789653e6a3f6c918e7d5a425d20271",
+          "compositionScale": 1,
+          "compositionMode": "overwrite_nontransparent_original_rgba",
+          "label": "right_original_post_module",
+          "pixelEdits": "none"
+        },
+        {
+          "pack": "A02",
+          "file": "Textures/TX Village Props.png",
+          "archiveSha256": "844756ba8c456caa4d3fe3e4431768771021b053ad21424720d723323c570b59",
+          "fileSha256": "e6e0ffebc06db80292da91387ea369507426043fbaaf027b32cbc53d3f7064ec",
+          "sourceUrl": "https://cainos.itch.io/pixel-art-platformer-village-props",
+          "nativeTilePx": 32,
+          "logicalTilePx": 16,
+          "rect": {
+            "x": 384,
+            "y": 320,
+            "w": 96,
+            "h": 32
+          },
+          "destination": [
+            4,
+            0
+          ],
+          "cropPixelSha256": "7def4cb64f5278de981d6559a28bab65fc9c813a3124ad541e078b776d853d39",
+          "compositionScale": 1,
+          "compositionMode": "overwrite_nontransparent_original_rgba",
+          "label": "original_front_cloth_canopy",
+          "pixelEdits": "none"
+        },
+        {
+          "pack": "A02",
+          "file": "Textures/TX Village Props.png",
+          "archiveSha256": "844756ba8c456caa4d3fe3e4431768771021b053ad21424720d723323c570b59",
+          "fileSha256": "e6e0ffebc06db80292da91387ea369507426043fbaaf027b32cbc53d3f7064ec",
+          "sourceUrl": "https://cainos.itch.io/pixel-art-platformer-village-props",
+          "nativeTilePx": 32,
+          "logicalTilePx": 16,
+          "rect": {
+            "x": 384,
+            "y": 384,
+            "w": 96,
+            "h": 32
+          },
+          "destination": [
+            8,
+            68
+          ],
+          "cropPixelSha256": "2627392cc37eaaab481637fdbe5fb14ac9665da6df39412ba1c59490b2cc31c0",
+          "compositionScale": 1,
+          "compositionMode": "overwrite_nontransparent_original_rgba",
+          "label": "original_counter",
+          "pixelEdits": "none"
+        },
+        {
+          "pack": "A02",
+          "file": "Textures/TX Village Props.png",
+          "archiveSha256": "844756ba8c456caa4d3fe3e4431768771021b053ad21424720d723323c570b59",
+          "fileSha256": "e6e0ffebc06db80292da91387ea369507426043fbaaf027b32cbc53d3f7064ec",
+          "sourceUrl": "https://cainos.itch.io/pixel-art-platformer-village-props",
+          "nativeTilePx": 32,
+          "logicalTilePx": 16,
+          "rect": {
+            "x": 392,
+            "y": 356,
+            "w": 56,
+            "h": 24
+          },
+          "destination": [
+            16,
+            51
+          ],
+          "cropPixelSha256": "bbe4743934b66bf30176071e67b72786866dcc7b1e4665d791f714a7d41602ff",
+          "compositionScale": 1,
+          "compositionMode": "overwrite_nontransparent_original_rgba",
+          "label": "original_produce_piles",
+          "pixelEdits": "none"
+        }
+      ],
+      "sourceRect": null,
+      "logicalSize": {
+        "w": 56.0,
+        "h": 52.0
+      },
+      "originalSize": {
+        "w": 112,
+        "h": 104
+      },
+      "pixelScale": {
+        "nativeTilePx": 32,
+        "logicalTilePx": 16
+      },
+      "pivot": {
+        "x": 28.0,
+        "y": 50.0
+      },
+      "supportedDirections": [
+        "S"
+      ],
+      "allowFlipX": false,
+      "directionalSprites": {
+        "S": {
+          "url": "sprites/oak_market_stall_a02.png"
+        }
+      },
+      "collisionByDirection": {
+        "S": [
+          {
+            "offsetX": -27.5,
+            "offsetY": -5.0,
+            "w": 3.5,
+            "h": 5.0
+          },
+          {
+            "offsetX": 20.0,
+            "offsetY": -5.0,
+            "w": 3.5,
+            "h": 5.0
+          },
+          {
+            "offsetX": -20.5,
+            "offsetY": -7.0,
+            "w": 42.0,
+            "h": 7.0
+          }
+        ]
+      },
+      "elevationPolicy": {
+        "blocksMovement": true,
+        "minElevation": 0,
+        "maxElevation": 1
+      },
+      "renderPass": "ySort",
+      "layerGroup": "foliage_props",
+      "height": 52.0,
+      "functionType": "decor",
+      "implementationStatus": "candidate_visual_prop_only",
+      "state": "static_original_candidate",
+      "status": "candidate",
+      "approvalStatus": "unverified",
+      "licenseStatus": "local_allowed",
+      "distribution": "private_only",
+      "licenseEvidence": "project/asset-catalog/ASSET-LICENSES.md; A04 supplied Terms.txt; no new independent legal review",
+      "connectionRules": {
+        "placement": "shop-front foreground only; keep store entrance clear",
+        "direction": "fixed south-facing front; do not rotate",
+        "solidFootprint": "counter and support feet only"
+      },
+      "placementUse": "상점 남쪽 앞 낮은 소규모 진열대. 천막은 원본 정면 천으로 지붕 깊이 없는 가게 앞 소품; 큰 독립 건물로 사용하지 않음.",
+      "requiresBuildingAttachment": false,
+      "sha256": "8aa2ca952dd17ac3e024cbe8740f22e1d504148e043fdb15f4dfcd43ace0590a",
+      "reviewStatus": {
+        "sourcePixels": "exact original rectangles; composition only when sourceParts has multiple entries",
+        "visual": "source crop and same-scale contact sheet reviewed; map composition pending",
+        "runtime": "unverified",
+        "user": "unapproved"
+      }
+    },
+    {
+      "id": "oak_garden_pumpkin_a02",
+      "version": 1,
+      "name": "마당의 큰 호박",
+      "category": "props",
+      "compositionRole": "pumpkin",
+      "tags": [
+        "오크밸리 v2",
+        "실제 원본 재사용",
+        "미승인 후보"
+      ],
+      "file": "sprites/oak_garden_pumpkin_a02.png",
+      "source": {
+        "pack": "A02",
+        "file": "sprites/oak_garden_pumpkin_a02.png",
+        "url": "sprites/oak_garden_pumpkin_a02.png",
+        "hash": "14cc1cbe33e1951ac8dd2ad1b088df552ac7cba3ec79e0a0453ffa925b90911c",
+        "creatorUrl": "https://cainos.itch.io/pixel-art-platformer-village-props"
+      },
+      "sourceParts": [
+        {
+          "pack": "A02",
+          "file": "Textures/TX Village Props.png",
+          "archiveSha256": "844756ba8c456caa4d3fe3e4431768771021b053ad21424720d723323c570b59",
+          "fileSha256": "e6e0ffebc06db80292da91387ea369507426043fbaaf027b32cbc53d3f7064ec",
+          "sourceUrl": "https://cainos.itch.io/pixel-art-platformer-village-props",
+          "nativeTilePx": 32,
+          "logicalTilePx": 16,
+          "rect": {
+            "x": 572,
+            "y": 88,
+            "w": 40,
+            "h": 44
+          },
+          "destination": [
+            0,
+            0
+          ],
+          "cropPixelSha256": "e06e0afe58df100e1fbe51542abd12972dfbb1d71a3ed66c929908691038de5c",
+          "compositionScale": 1,
+          "compositionMode": "overwrite_nontransparent_original_rgba",
+          "label": "complete_original_sprite",
+          "pixelEdits": "none"
+        }
+      ],
+      "sourceRect": {
+        "x": 572,
+        "y": 88,
+        "w": 40,
+        "h": 44
+      },
+      "logicalSize": {
+        "w": 20.0,
+        "h": 22.0
+      },
+      "originalSize": {
+        "w": 40,
+        "h": 44
+      },
+      "pixelScale": {
+        "nativeTilePx": 32,
+        "logicalTilePx": 16
+      },
+      "pivot": {
+        "x": 10.0,
+        "y": 20.0
+      },
+      "supportedDirections": [
+        "S"
+      ],
+      "allowFlipX": false,
+      "directionalSprites": {
+        "S": {
+          "url": "sprites/oak_garden_pumpkin_a02.png"
+        }
+      },
+      "collisionByDirection": {
+        "S": [
+          {
+            "offsetX": -7.0,
+            "offsetY": -5.0,
+            "w": 14.0,
+            "h": 5.0
+          }
+        ]
+      },
+      "elevationPolicy": {
+        "blocksMovement": true,
+        "minElevation": 0,
+        "maxElevation": 1
+      },
+      "renderPass": "ySort",
+      "layerGroup": "foliage_props",
+      "height": 22.0,
+      "functionType": "decor",
+      "implementationStatus": "candidate_visual_prop_only",
+      "state": "static_original_candidate",
+      "status": "candidate",
+      "approvalStatus": "unverified",
+      "licenseStatus": "local_allowed",
+      "distribution": "private_only",
+      "licenseEvidence": "project/asset-catalog/ASSET-LICENSES.md; A04 supplied Terms.txt; no new independent legal review",
+      "connectionRules": {
+        "placement": "가게 곁 수확 바구니 주변 또는 작은 채소 정원. 한 원본 상태만 사용.",
+        "rotation": "fixed original view only; no synthetic directions"
+      },
+      "placementUse": "가게 곁 수확 바구니 주변 또는 작은 채소 정원. 한 원본 상태만 사용.",
+      "requiresBuildingAttachment": false,
+      "sha256": "14cc1cbe33e1951ac8dd2ad1b088df552ac7cba3ec79e0a0453ffa925b90911c",
+      "reviewStatus": {
+        "sourcePixels": "exact original rectangles; composition only when sourceParts has multiple entries",
+        "visual": "source crop and same-scale contact sheet reviewed; map composition pending",
+        "runtime": "unverified",
+        "user": "unapproved"
+      }
+    },
+    {
+      "id": "oak_garden_sunflower_a02",
+      "version": 1,
+      "name": "정원의 황갈색 해바라기",
+      "category": "nature",
+      "compositionRole": "garden_flower",
+      "file": "sprites/oak_garden_sunflower_a02.png",
+      "tags": [
+        "오크밸리 v2",
+        "실제 원본 재사용",
+        "추가 정원 후보"
+      ],
+      "source": {
+        "pack": "A02",
+        "file": "sprites/oak_garden_sunflower_a02.png",
+        "url": "sprites/oak_garden_sunflower_a02.png",
+        "hash": "367c2b9e4595077de2530e4928765c5a3b288b6361de27712b3646393d2e7725",
+        "creatorUrl": "https://cainos.itch.io/pixel-art-platformer-village-props"
+      },
+      "sourceParts": [
+        {
+          "pack": "A02",
+          "file": "Textures/TX Village Props.png",
+          "archiveSha256": "844756ba8c456caa4d3fe3e4431768771021b053ad21424720d723323c570b59",
+          "fileSha256": "e6e0ffebc06db80292da91387ea369507426043fbaaf027b32cbc53d3f7064ec",
+          "sourceUrl": "https://cainos.itch.io/pixel-art-platformer-village-props",
+          "nativeTilePx": 32,
+          "logicalTilePx": 16,
+          "rect": {
+            "x": 864,
+            "y": 256,
+            "w": 32,
+            "h": 64
+          },
+          "destination": [
+            0,
+            0
+          ],
+          "cropPixelSha256": "b6274b5d67b2bf60c41f4fadbc504b0b894cf7ccdb8bbaf2584bba8a174e6167",
+          "compositionScale": 1,
+          "compositionMode": "overwrite_nontransparent_original_rgba",
+          "label": "one_complete_original_sunflower",
+          "pixelEdits": "none"
+        }
+      ],
+      "sourceRect": {
+        "x": 864,
+        "y": 256,
+        "w": 32,
+        "h": 64
+      },
+      "originalSize": {
+        "w": 32,
+        "h": 64
+      },
+      "logicalSize": {
+        "w": 16,
+        "h": 32
+      },
+      "pixelScale": {
+        "nativeTilePx": 32,
+        "logicalTilePx": 16
+      },
+      "pivot": {
+        "x": 8,
+        "y": 32
+      },
+      "supportedDirections": [
+        "S"
+      ],
+      "allowFlipX": false,
+      "directionalSprites": {
+        "S": {
+          "url": "sprites/oak_garden_sunflower_a02.png"
+        }
+      },
+      "collisionByDirection": {
+        "S": []
+      },
+      "elevationPolicy": {
+        "blocksMovement": false,
+        "minElevation": 0,
+        "maxElevation": 1
+      },
+      "renderPass": "ySort",
+      "layerGroup": "foliage_props",
+      "height": 29,
+      "functionType": "decor",
+      "implementationStatus": "candidate_visual_prop_only",
+      "state": "static_original_candidate",
+      "status": "candidate",
+      "approvalStatus": "unverified",
+      "licenseStatus": "local_allowed",
+      "distribution": "private_only",
+      "licenseEvidence": "project/asset-catalog/ASSET-LICENSES.md; original user-supplied A02 archive; no new license review",
+      "connectionRules": {
+        "placement": "small cultivated garden or fence edge; unchanged single source sunflower",
+        "rotation": "one fixed native view only",
+        "quantity": "one original form; other source sunflower poses/colors not added to inflate count"
+      },
+      "placementUse": "중간 높이의 단일 해바라기. 꽃 관목/꽃무더기를 확보했다고 주장하지 않음.",
+      "reviewStatus": {
+        "sourcePixels": "exact original crop; complete stem verified against following source rows",
+        "visual": "individual source crop reviewed at native and 2x logical camera",
+        "runtime": "unverified",
+        "user": "unapproved"
+      },
+      "sha256": "367c2b9e4595077de2530e4928765c5a3b288b6361de27712b3646393d2e7725"
+    }
+  ],
+  "revision": 2,
+  "frozenBaseAssetCount": 17,
+  "gardenAddonCount": 1,
+  "gardenLimitation": "No medium flowering shrub/clump found; one original sunflower only."
+}

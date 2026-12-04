@@ -1,0 +1,227 @@
+{
+  "candidateId": "WORLD-OAKVALLEY-VISUAL-02",
+  "inputBundleSha256": "382c472297e5be0f90e51d52d5841edebed6c5d6d6ea1bcf66e4022aeedd5d29",
+  "changedRegions": [
+    "oakvalley_village"
+  ],
+  "otherRegionsUnchanged": 15,
+  "originalInputsUnchanged": true,
+  "selectedProps": 18,
+  "sourcePixelChecksPassed": true,
+  "sourceMembers": [
+    {
+      "pack": "A01",
+      "member": "Texture/TX Tileset Grass.png",
+      "sha256": "3afee45fa3ab4f2908114d5caa84fad20df568e276782550d3e9548e4e40a555"
+    },
+    {
+      "pack": "A01",
+      "member": "Texture/TX Tileset Stone Ground.png",
+      "sha256": "fc5b3817bc03b760bba398d5f356b19cb5d901252d9ce18f97880666b17e7315"
+    },
+    {
+      "pack": "A01",
+      "member": "Texture/TX Tileset Wall.png",
+      "sha256": "9c32a07a940e23352dd43a92f724480fedf0cd43edd530219d6e29801e9cc2bb"
+    },
+    {
+      "pack": "A03",
+      "member": "TopDownEnvironments/Tileset.png",
+      "sha256": "380e9a4c4ac58193b9f275d52f7050b6cd18e390927de3a9c2db49ff86e9bb52"
+    },
+    {
+      "pack": "A04",
+      "member": "Pixel Crawler - Free Pack/Environment/Tilesets/Floors_Tiles.png",
+      "sha256": "9c30bb02ff1f776ed6a036270af63d9ad2e369c37c68440f28b1a87ad0d44891"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "oakvalley_v2/bundle.json",
+      "expectedSha256": "82177126a7b640519626b19852d68fdddb4d1b73716d9f1d4d9e63e232d73379",
+      "actualSha256": "82177126a7b640519626b19852d68fdddb4d1b73716d9f1d4d9e63e232d73379",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v2/map.json",
+      "expectedSha256": "7777dd1da6df225fcb72396fbc3a76ea4c1a7ae070c85a9408dc0860e7a5effb",
+      "actualSha256": "7777dd1da6df225fcb72396fbc3a76ea4c1a7ae070c85a9408dc0860e7a5effb",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v2/asset-registry.json",
+      "expectedSha256": "190893decab73ca6db533479fb5c200142f66296aa2bf0c1aab0622ebff8ba2a",
+      "actualSha256": "190893decab73ca6db533479fb5c200142f66296aa2bf0c1aab0622ebff8ba2a",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v2/source-provenance.json",
+      "expectedSha256": "dd0b87de6b617cb954ac6dd215e5ba993c690bb491b09e7cfa9b8f84a0841399",
+      "actualSha256": "dd0b87de6b617cb954ac6dd215e5ba993c690bb491b09e7cfa9b8f84a0841399",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v2/composition-report.json",
+      "expectedSha256": "9f855d13d9ad609887bb3c19244bb5bde2f5f8e0105688f30d941e06c1f4a7e9",
+      "actualSha256": "9f855d13d9ad609887bb3c19244bb5bde2f5f8e0105688f30d941e06c1f4a7e9",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v2/oakvalley-overview.png",
+      "expectedSha256": "15e0bcb2f947b3f16c1c55a150a179de4dd6fa1cf6ae94791a93ef7ddaa0d99d",
+      "actualSha256": "15e0bcb2f947b3f16c1c55a150a179de4dd6fa1cf6ae94791a93ef7ddaa0d99d",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v2_assets/asset-registry.json",
+      "expectedSha256": "91a60bb73774fa6c11a20921925dbadb0090cc1881bdd60d27f3b8218ad962b2",
+      "actualSha256": "91a60bb73774fa6c11a20921925dbadb0090cc1881bdd60d27f3b8218ad962b2",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v2_assets/source-receipt.json",
+      "expectedSha256": "8e6a81c075cf753a83adc61f8edfaae3b7129648bf7ea7d06abe673c255a8024",
+      "actualSha256": "8e6a81c075cf753a83adc61f8edfaae3b7129648bf7ea7d06abe673c255a8024",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v2_assets/source-pixel-validation.json",
+      "expectedSha256": "72cea0d4f8f7c02501c65533a52c5babdcf77e82c5124ebdbe6fbdb0e4518b7e",
+      "actualSha256": "72cea0d4f8f7c02501c65533a52c5babdcf77e82c5124ebdbe6fbdb0e4518b7e",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v2_assets/sprites/oak_table_set_a02.png",
+      "expectedSha256": "0722fea97de5ec7b132556ed173cc83c01ecdae0a507f61d184b17312ad1596b",
+      "actualSha256": "0722fea97de5ec7b132556ed173cc83c01ecdae0a507f61d184b17312ad1596b",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v2_assets/sprites/oak_wood_bench_a02.png",
+      "expectedSha256": "305702d06d1afb2bfb8277448340f6d315c313710c231bba130653932b91f4e4",
+      "actualSha256": "305702d06d1afb2bfb8277448340f6d315c313710c231bba130653932b91f4e4",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v2_assets/sprites/oak_tied_sack_a02.png",
+      "expectedSha256": "05786439d3d74b364a779c0764797c08145ef6877936ae17e9c24c651122816d",
+      "actualSha256": "05786439d3d74b364a779c0764797c08145ef6877936ae17e9c24c651122816d",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v2_assets/sprites/oak_open_grain_sack_a02.png",
+      "expectedSha256": "125aa7b51bfc6990ba18fdb913aacce38fe7c02e0e5f15ea7e669e361382a9a1",
+      "actualSha256": "125aa7b51bfc6990ba18fdb913aacce38fe7c02e0e5f15ea7e669e361382a9a1",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v2_assets/sprites/oak_ceramic_water_jar_a02.png",
+      "expectedSha256": "87e46cadf8ab829c5dd7c3cda9b079cd1f982109541e6f3d179788f0309c6be7",
+      "actualSha256": "87e46cadf8ab829c5dd7c3cda9b079cd1f982109541e6f3d179788f0309c6be7",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v2_assets/sprites/oak_chopping_stump_a02.png",
+      "expectedSha256": "f86a513976becc2fd4590caf902f86343e2762127dc3a2bd6556f4fd56dd844c",
+      "actualSha256": "f86a513976becc2fd4590caf902f86343e2762127dc3a2bd6556f4fd56dd844c",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v2_assets/sprites/oak_small_anvil_a02.png",
+      "expectedSha256": "da858966f14148cf8d3d059ea9daaaea463681163ae843069a7463c7318e5eab",
+      "actualSha256": "da858966f14148cf8d3d059ea9daaaea463681163ae843069a7463c7318e5eab",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v2_assets/sprites/oak_fence_rail_a02.png",
+      "expectedSha256": "1b3f759c116f0764552e44fedde6d64047d35e5a2671db5e200118bf37c81fbc",
+      "actualSha256": "1b3f759c116f0764552e44fedde6d64047d35e5a2671db5e200118bf37c81fbc",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v2_assets/sprites/oak_round_table_a04.png",
+      "expectedSha256": "80adaa8a55b8f017f9bd6b223b40d1954257ed60d7a3dccc4fdc1af820194cec",
+      "actualSha256": "80adaa8a55b8f017f9bd6b223b40d1954257ed60d7a3dccc4fdc1af820194cec",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v2_assets/sprites/oak_flower_floor_pot_a04.png",
+      "expectedSha256": "559009cc9e88f10d90917f639a8ea7c2cbe84e604ee0d187ba4524f676af78b3",
+      "actualSha256": "559009cc9e88f10d90917f639a8ea7c2cbe84e604ee0d187ba4524f676af78b3",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v2_assets/sprites/oak_leaf_floor_pot_a04.png",
+      "expectedSha256": "5bea579f81fdc2afc4f108138cace2c538e19aba802704b9cfb0d3f3fda88b8f",
+      "actualSha256": "5bea579f81fdc2afc4f108138cace2c538e19aba802704b9cfb0d3f3fda88b8f",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v2_assets/sprites/oak_manual_workbench_a04.png",
+      "expectedSha256": "a28d5e6726917f397200278f3c7e2474e85477018cafa1d6cad095e48c489217",
+      "actualSha256": "a28d5e6726917f397200278f3c7e2474e85477018cafa1d6cad095e48c489217",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v2_assets/sprites/oak_sawing_station_a04.png",
+      "expectedSha256": "f2edcefac8369ebbd305ee868ff179bbccf46636d223371b8cfd6b8e78e119e8",
+      "actualSha256": "f2edcefac8369ebbd305ee868ff179bbccf46636d223371b8cfd6b8e78e119e8",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v2_assets/sprites/oak_window_planter_a04.png",
+      "expectedSha256": "bfb86faa59a40e9b374dad626146c0b2612fd89916b3135268b0fa95ee27f992",
+      "actualSha256": "bfb86faa59a40e9b374dad626146c0b2612fd89916b3135268b0fa95ee27f992",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v2_assets/sprites/oak_clothesline_a02.png",
+      "expectedSha256": "0dd915428ded002242f1f89e48d75b6bd0a243879dbfbef981ec49e7e0619e66",
+      "actualSha256": "0dd915428ded002242f1f89e48d75b6bd0a243879dbfbef981ec49e7e0619e66",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v2_assets/sprites/oak_market_stall_a02.png",
+      "expectedSha256": "8aa2ca952dd17ac3e024cbe8740f22e1d504148e043fdb15f4dfcd43ace0590a",
+      "actualSha256": "8aa2ca952dd17ac3e024cbe8740f22e1d504148e043fdb15f4dfcd43ace0590a",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v2_assets/sprites/oak_garden_pumpkin_a02.png",
+      "expectedSha256": "14cc1cbe33e1951ac8dd2ad1b088df552ac7cba3ec79e0a0453ffa925b90911c",
+      "actualSha256": "14cc1cbe33e1951ac8dd2ad1b088df552ac7cba3ec79e0a0453ffa925b90911c",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v2_assets/sprites/oak_garden_sunflower_a02.png",
+      "expectedSha256": "367c2b9e4595077de2530e4928765c5a3b288b6361de27712b3646393d2e7725",
+      "actualSha256": "367c2b9e4595077de2530e4928765c5a3b288b6361de27712b3646393d2e7725",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v2/Oakvalley-Visual-02.html",
+      "expectedSha256": "30b02171125bd8f0aed3edba9b3a918cc35774fc4474ac3a649e2848172f7d78",
+      "actualSha256": "30b02171125bd8f0aed3edba9b3a918cc35774fc4474ac3a649e2848172f7d78",
+      "identical": true
+    }
+  ],
+  "privateHtmlAssembled": true,
+  "python": "3.12.16",
+  "pillow": "13.0.0",
+  "browserVerified": false,
+  "productionGameVerified": false,
+  "userApproval": false,
+  "scope": "Local byte reproduction and source-pixel checks only; no new visual or gameplay approval.",
+  "freshWorkspace": true,
+  "inputRequirements": "Unchanged private base WORLD bundle plus A01–A04 original ZIPs only; all runtime/template/builder code supplied as text.",
+  "matchedOutputCount": 28,
+  "fullLocalReportSha256": "0da15f87b7eba85d7a5fe1431c6b06bd5a89161ad188b3ab8494f52f67176a55",
+  "buildSequence": [
+    "oakvalley_v2_assets/build_assets.py",
+    "oakvalley_v2_assets/validate_assets.py",
+    "oakvalley_v2_assets/build_garden_addon.py",
+    "oakvalley_v2_assets/validate_assets.py",
+    "rebuild_oakvalley_v2.py"
+  ],
+  "originalSourceArtPubliclyUploaded": false
+}

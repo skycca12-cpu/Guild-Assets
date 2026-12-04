@@ -1,0 +1,262 @@
+{
+  "task": "WORLD-OAKVALLEY-VISUAL-02",
+  "leaseUrl": "https://github.com/skycca12-cpu/Guild-Assets/issues/22#issuecomment-7410510110",
+  "previousWorldVisualAccepted": false,
+  "sourceGameModified": false,
+  "newCandidateProduced": false,
+  "userApproved": false,
+  "productionIntegrated": false,
+  "sourceHashes": [
+    {
+      "file": "project/data/region-plan.json",
+      "sha256": "388616e0fa240e351b80aa14a1276c7f9056079f7e43b0d262c6006a69097536"
+    },
+    {
+      "file": "project/data/world-topology-v3.json",
+      "sha256": "947f4d4d130d3156f03264900822ec8b750bdb10748bd4d4544629293326a14b"
+    },
+    {
+      "file": "project/src/game/exteriorRegionRegistry.ts",
+      "sha256": "7465c578f71b07012ef010d8702cbb67f9eff1b176ebe19d1bc3a4dbbdf4744a"
+    },
+    {
+      "file": "project/src/game/exteriorWorldEngine.ts",
+      "sha256": "45040e384136e1a2a07dcbcd06059e0a674b2eddd1d5f3480a591fec479e925e"
+    },
+    {
+      "file": "project/src/game/worldVillageSystem.ts",
+      "sha256": "804d4b129d59dbea675b0e822e9bc1e644a8f4365fd6a9c1041bb6e61bd99712"
+    },
+    {
+      "file": "project/src/game/g17g19QuestsSystem.ts",
+      "sha256": "101c02cbeee19f0a34021df255a2c6fd1a8854bca723e136e95b7cf908d3a2b9"
+    },
+    {
+      "file": "project/src/game/recruitmentAndResourceSystem.ts",
+      "sha256": "fce14109cc652e65008f1944187ae210278daef6393d1a36f8433ccfc75cb241"
+    },
+    {
+      "file": "project/src/game/simulation.ts",
+      "sha256": "c607cc5683e1b054dc1ea35ab05c07cab239a270ca241f4d778f47d185f74d39"
+    },
+    {
+      "file": "project/src/game/economyBalanceConfig.ts",
+      "sha256": "7a5f56242cdf348c20ef87a2149447d2535077f01f58eb9c55c72de522296226"
+    },
+    {
+      "file": "project/src/game/worldEditorContract.ts",
+      "sha256": "51fa3b702b66856863b0f2e63bc40bb6a9ebc070777f61356794502d46c4aebf"
+    }
+  ],
+  "latestPlan": {
+    "id": "oakvalley_village",
+    "name": "오크밸리 마을(가칭)",
+    "group": "core",
+    "concept": "중세 판타지 생활 거점. 주민 주택, 상점, 마당, 골목과 작은 광장이 이어지는 마을.",
+    "assets": "주택 여러 형태, 잡화점/대장간/식료품점/목공소 후보, 돌길, 담장, 시장 가판대, 간판, 수레, 우편함, 창문 불빛, 굴뚝 연기, 실내 타일",
+    "rules": "길드 개척 공간과 분리. 상점 수·시설 세부는 확정 전 임의 고정 금지.",
+    "status": "planning_scope_not_production_approval"
+  },
+  "originalShopDefinitionsNotFinalNewShopCount": [
+    {
+      "plotId": "plot_bakery",
+      "name": "마을 화덕 빵집",
+      "resident": "마르타"
+    },
+    {
+      "plotId": "plot_general_store",
+      "name": "마을 잡화 상점",
+      "resident": "개릭"
+    },
+    {
+      "plotId": "plot_apothecary",
+      "name": "엘프 약초원",
+      "resident": "리라"
+    },
+    {
+      "plotId": "plot_inn",
+      "name": "오크밸리 여관",
+      "resident": "브람"
+    },
+    {
+      "plotId": "plot_blacksmith_stall",
+      "name": "드워프 광산 보급 노점",
+      "resident": "토빈"
+    }
+  ],
+  "originalAutonomousResidents": [
+    {
+      "id": "vil_tomas",
+      "name": "토마스",
+      "role": "farmer",
+      "cottageId": "cottage_farmer"
+    },
+    {
+      "id": "vil_leo",
+      "name": "레오",
+      "role": "rancher",
+      "cottageId": "cottage_rancher"
+    },
+    {
+      "id": "vil_maren",
+      "name": "마렌",
+      "role": "elder",
+      "cottageId": "cottage_elder"
+    },
+    {
+      "id": "vil_clara",
+      "name": "클라라",
+      "role": "carrier",
+      "cottageId": "cottage_rancher"
+    },
+    {
+      "id": "vil_hans",
+      "name": "한스",
+      "role": "woodcutter",
+      "cottageId": "cottage_farmer"
+    },
+    {
+      "id": "vil_nina",
+      "name": "니나",
+      "role": "visitor",
+      "cottageId": "cottage_elder"
+    }
+  ],
+  "existingCandidatePortals": [
+    {
+      "id": "village_to_estate",
+      "label": "길드 부지",
+      "x": 320,
+      "y": 64,
+      "radiusPx": 27,
+      "targetRegionId": "guild_estate",
+      "targetPortalId": "estate_to_village",
+      "targetSpawnX": 1304,
+      "targetSpawnY": 520,
+      "direction": "N"
+    },
+    {
+      "id": "village_to_meadow",
+      "label": "햇살 초원",
+      "x": 80,
+      "y": 704,
+      "radiusPx": 27,
+      "targetRegionId": "sunlit_meadow",
+      "targetPortalId": "meadow_to_village",
+      "targetSpawnX": 1264,
+      "targetSpawnY": 376,
+      "direction": "W"
+    },
+    {
+      "id": "village_to_foothills",
+      "label": "산기슭",
+      "x": 1360,
+      "y": 288,
+      "radiusPx": 27,
+      "targetRegionId": "mountain_foothills",
+      "targetPortalId": "foothills_to_village",
+      "targetSpawnX": 144,
+      "targetSpawnY": 704,
+      "direction": "E"
+    },
+    {
+      "id": "village_to_battlefield",
+      "label": "옛 전쟁터",
+      "x": 1120,
+      "y": 944,
+      "radiusPx": 27,
+      "targetRegionId": "ancient_battlefield",
+      "targetPortalId": "battlefield_to_village",
+      "targetSpawnX": 320,
+      "targetSpawnY": 136,
+      "direction": "S"
+    }
+  ],
+  "existingCandidateInteractions": {
+    "village_inn": {
+      "kind": "door",
+      "text": "광장 옆 여관. 간판과 화분은 실제 원본 소품입니다. 실내 영업은 이번 후보 범위 밖입니다."
+    },
+    "village_shop": {
+      "kind": "door",
+      "text": "현재는 원본 소품으로 구성한 가게 외관입니다. 최종 상점 종류와 상품 수는 확정하지 않았어요."
+    },
+    "village_workshop": {
+      "kind": "door",
+      "text": "길 아래 작은 작업장. 새 거래나 제작 보상은 추가하지 않았어요."
+    },
+    "village_home_west": {
+      "kind": "door",
+      "text": "마을 주민의 작은 집. 낮은 울타리 안에 생활 소품이 남아 있어요."
+    },
+    "village_home_south": {
+      "kind": "door",
+      "text": "남쪽 길가의 집. 옛 전쟁터로 향하는 길이 창가 아래로 이어집니다."
+    },
+    "village_well": {
+      "kind": "inspect",
+      "text": "여관과 가게 사이, 주민들이 모이는 공동 우물입니다."
+    },
+    "village_notice": {
+      "kind": "action",
+      "storyFlag": "villagerCluesHeard",
+      "text": "예전엔 서쪽 외곽 숲으로 사냥꾼과 약초꾼이 다녔지만, 굵은 가시 덩굴이 길을 덮었대요. 오래된 유적도 남아 있지요. 도끼나 철검 같은 날붙이로 덩굴을 쳐낼 수 있을 거예요."
+    },
+    "village_elena": {
+      "kind": "npc",
+      "npcId": "receptionist_a",
+      "questIds": [
+        "q_g03_rescue_lost_child",
+        "q_g03_recruit_lich"
+      ],
+      "text": "초원 연못 주변을 살펴봐 주세요. 그리고 숲길에 관한 이야기는 광장 게시판에서 들을 수 있어요.",
+      "onTalk": {
+        "storyFlag": "villagerCluesHeard"
+      }
+    },
+    "village_tool_seller": {
+      "kind": "npc",
+      "npcId": "settler_plot_blacksmith_stall",
+      "questIds": [],
+      "text": "막힌 덩굴을 치우려면 도끼가 필요합니다. 도끼 가격 15G는 기존 기획의 잠정값을 사용했어요.",
+      "shopItems": [
+        {
+          "itemId": "tool_axe",
+          "quantity": 1,
+          "priceGold": 15,
+          "label": "도끼",
+          "source": "project/src/game/economyBalanceConfig.ts:111",
+          "balanceStatus": "provisional"
+        }
+      ]
+    },
+    "village_maren": {
+      "kind": "npc",
+      "npcId": "vil_maren",
+      "questIds": [],
+      "text": "예전엔 외곽 숲으로 약초꾼이 자주 드나들었지. 이제 굵은 덩굴이 길을 덮었어. 작업장 도끼로 쳐낼 수 있을 걸세.",
+      "onTalk": {
+        "storyFlag": "villagerCluesHeard"
+      }
+    },
+    "oakvalley_village__meadow_sign_a02_0068": {
+      "kind": "sign",
+      "text": "북서쪽 길 → 길드 부지"
+    },
+    "oakvalley_village__meadow_sign_a02_0069": {
+      "kind": "sign",
+      "text": "서쪽 들길 → 햇살 초원"
+    },
+    "oakvalley_village__meadow_sign_a02_0070": {
+      "kind": "sign",
+      "text": "북동쪽 길 → 산기슭"
+    },
+    "oakvalley_village__meadow_sign_a02_0071": {
+      "kind": "sign",
+      "text": "남동쪽 길 → 옛 전쟁터"
+    }
+  },
+  "coordinateWarning": "Legacy actual village manifest is 1440x920/native32; latest world-editor candidate is 1440x1008/logical16. Original old integrated hub coordinates are not confirmed 14-region map placement.",
+  "newQuestsOrRewardsAllowed": false,
+  "externalOriginalGraphicsPublished": false
+}

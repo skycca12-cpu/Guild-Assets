@@ -1,0 +1,173 @@
+{
+  "baseBundleSha256": "382c472297e5be0f90e51d52d5841edebed6c5d6d6ea1bcf66e4022aeedd5d29",
+  "newSourceInputs": [
+    {
+      "id": "oakv2/terrain/cainos-grass.png",
+      "pack": "A01",
+      "file": "Texture/TX Tileset Grass.png",
+      "sha256": "3afee45fa3ab4f2908114d5caa84fad20df568e276782550d3e9548e4e40a555",
+      "transform": "none; exact original source sheet; 32 native px per 16 logical px"
+    },
+    {
+      "id": "oakv2/terrain/cainos-stone.png",
+      "pack": "A01",
+      "file": "Texture/TX Tileset Stone Ground.png",
+      "sha256": "fc5b3817bc03b760bba398d5f356b19cb5d901252d9ce18f97880666b17e7315",
+      "transform": "none; exact original source sheet; 32 native px per 16 logical px"
+    },
+    {
+      "id": "oakv2/terrain/original-warm-path-mask.png",
+      "rgbSource": {
+        "pack": "A04",
+        "file": "Pixel Crawler - Free Pack/Environment/Tilesets/Floors_Tiles.png",
+        "rect": [
+          176,
+          160,
+          16,
+          16
+        ]
+      },
+      "alphaSource": {
+        "pack": "A03",
+        "file": "TopDownEnvironments/Tileset.png",
+        "wangOrigins": {
+          "0": [
+            0,
+            0
+          ],
+          "1": [
+            256,
+            32
+          ],
+          "2": [
+            288,
+            32
+          ],
+          "3": [
+            64,
+            64
+          ],
+          "4": [
+            288,
+            64
+          ],
+          "6": [
+            32,
+            32
+          ],
+          "7": [
+            320,
+            32
+          ],
+          "8": [
+            256,
+            64
+          ],
+          "9": [
+            96,
+            32
+          ],
+          "11": [
+            224,
+            32
+          ],
+          "12": [
+            64,
+            0
+          ],
+          "13": [
+            224,
+            64
+          ],
+          "14": [
+            320,
+            64
+          ]
+        }
+      },
+      "transform": "nearest-neighbor expansion and original grass-mask alpha; no RGB recolour",
+      "role": "technical connected terrain, not new art count"
+    },
+    {
+      "id": "oakv2/terrain/original-worn-stones.png",
+      "pack": "A01",
+      "file": "Texture/TX Tileset Grass.png",
+      "transform": "alpha-only grass removal; retained stone RGB unchanged",
+      "role": "technical paving overlay"
+    },
+    {
+      "id": "oakv2/terrain/original-shore-rgb.png",
+      "pack": "A03",
+      "file": "TopDownEnvironments/Tileset.png",
+      "sourceRect": {
+        "x": 0,
+        "y": 288,
+        "w": 352,
+        "h": 128
+      },
+      "transform": "alpha-only removal of original bright-green grass; all retained RGB unchanged",
+      "status": "candidate"
+    },
+    {
+      "id": "oakv2_stone_bridge",
+      "sources": [
+        {
+          "pack": "A04",
+          "file": "Pixel Crawler - Free Pack/Environment/Tilesets/Floors_Tiles.png",
+          "rects": [
+            [
+              96,
+              160,
+              16,
+              16
+            ],
+            [
+              112,
+              160,
+              16,
+              16
+            ],
+            [
+              128,
+              160,
+              16,
+              16
+            ]
+          ]
+        },
+        {
+          "pack": "A01",
+          "file": "Texture/TX Tileset Wall.png",
+          "rect": [
+            32,
+            192,
+            32,
+            32
+          ]
+        }
+      ],
+      "transform": "original cobble deck 16->16 and horizontal stone cap 32->16; no RGB changes",
+      "collision": "stone_bridge path plus two physical rail zones"
+    },
+    {
+      "id": "oakv2_kitchen_gardens",
+      "pack": "A04",
+      "file": "Pixel Crawler - Free Pack/Environment/Tilesets/Floors_Tiles.png",
+      "rect": [
+        176,
+        176,
+        16,
+        16
+      ],
+      "cropAssetIds": [
+        "meadow_beet_a04",
+        "meadow_cabbage_a04",
+        "meadow_carrot_a04"
+      ],
+      "transform": "exact native dark soil and existing cropped farm plants; no RGB changes",
+      "status": "visual set dressing; harvesting not implemented"
+    }
+  ],
+  "externalGamePixelsUsed": false,
+  "sourcePngModified": false
+}

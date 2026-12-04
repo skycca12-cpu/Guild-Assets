@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "test": "Original full-water tile survives grass-alpha separation with all original RGBA pixels intact",
+  "sourceRect": [
+    64,
+    320,
+    32,
+    32
+  ],
+  "sourcePixels": 1024,
+  "exactRgbaMatch": true,
+  "shorePngSha256": "d549cc19b46f4d7094bf62eb71ea2dfe5f16748d8d9c684601c6fc3524b40d52",
+  "previousDefect": "Green-only threshold incorrectly removed turquoise highlights; corrected selection retains all water pixels.",
+  "scope": "Visual technical mask test; not commercial art approval"
+}
