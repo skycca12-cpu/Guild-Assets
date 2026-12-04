@@ -1,0 +1,9 @@
+{
+  "status": "blocked",
+  "wrapper": "/usr/bin/chromium",
+  "missing_executable": "/usr/lib/chromium/chromium",
+  "exit_code": 127,
+  "fallback_attempt": "python -m playwright install chromium",
+  "fallback_result": "HTTP 403 Site Unavailable at official cdn.playwright.dev; stopped repeated attempts",
+  "browser_pass_claimed": false
+}

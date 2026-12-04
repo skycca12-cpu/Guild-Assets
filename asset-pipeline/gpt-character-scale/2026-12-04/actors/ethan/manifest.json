@@ -1,0 +1,656 @@
+{
+  "id": "ethan",
+  "nameKo": "에단",
+  "profileId": "humanoid-elena-v2-scale-trial-1",
+  "status": "수정필요",
+  "userApproved": false,
+  "newArt": false,
+  "atlas": "actors/ethan/atlas.png",
+  "staticSheet": "actors/ethan/static.png",
+  "clips": {
+    "static_down": {
+      "sheet": "static",
+      "row": 0,
+      "columns": [
+        0
+      ],
+      "frameCount": 1,
+      "frameDurationsMs": [
+        1000
+      ],
+      "loop": true,
+      "visualApproved": false
+    },
+    "idle_down": {
+      "sheet": "atlas",
+      "row": 0,
+      "columns": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "frameCount": 4,
+      "frameDurationsMs": [
+        222.22222222222223,
+        222.22222222222223,
+        222.22222222222223,
+        222.22222222222223
+      ],
+      "sourceFrameDurationsMs": [
+        350,
+        240,
+        130,
+        300
+      ],
+      "sourceCycleMs": 1020,
+      "cycleMs": 888.8888888888889,
+      "loop": true,
+      "visualApproved": false,
+      "uniquePixelFrames": 4,
+      "bounds": [
+        [
+          26,
+          8,
+          70,
+          92
+        ],
+        [
+          26,
+          8,
+          70,
+          92
+        ],
+        [
+          26,
+          8,
+          70,
+          92
+        ],
+        [
+          27,
+          8,
+          70,
+          92
+        ]
+      ],
+      "sourcePath": "docs/assets/ethan-idle-down/ethan_idle_down_sheet.png",
+      "knownSourceDefect": false
+    },
+    "walk_down": {
+      "sheet": "atlas",
+      "row": 4,
+      "columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "frameCount": 6,
+      "frameDurationsMs": [
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684
+      ],
+      "sourceFrameDurationsMs": [
+        130,
+        120,
+        110,
+        130,
+        120,
+        110
+      ],
+      "sourceCycleMs": 720,
+      "cycleMs": 631.578947368421,
+      "loop": true,
+      "visualApproved": false,
+      "uniquePixelFrames": 6,
+      "bounds": [
+        [
+          29,
+          7,
+          67,
+          92
+        ],
+        [
+          28,
+          8,
+          67,
+          92
+        ],
+        [
+          29,
+          8,
+          67,
+          92
+        ],
+        [
+          28,
+          7,
+          67,
+          92
+        ],
+        [
+          29,
+          8,
+          67,
+          92
+        ],
+        [
+          29,
+          8,
+          67,
+          92
+        ]
+      ],
+      "sourcePath": "docs/assets/ethan-walk-down/ethan_walk_down_sheet.png",
+      "knownSourceDefect": true
+    },
+    "static_left": {
+      "sheet": "static",
+      "row": 0,
+      "columns": [
+        1
+      ],
+      "frameCount": 1,
+      "frameDurationsMs": [
+        1000
+      ],
+      "loop": true,
+      "visualApproved": false
+    },
+    "idle_left": {
+      "sheet": "atlas",
+      "row": 1,
+      "columns": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "frameCount": 4,
+      "frameDurationsMs": [
+        250.0,
+        250.0,
+        250.0,
+        250.0
+      ],
+      "sourceFrameDurationsMs": [
+        350,
+        240,
+        130,
+        300
+      ],
+      "sourceCycleMs": 1020,
+      "cycleMs": 1000.0,
+      "loop": true,
+      "visualApproved": false,
+      "uniquePixelFrames": 4,
+      "bounds": [
+        [
+          28,
+          8,
+          73,
+          92
+        ],
+        [
+          28,
+          8,
+          74,
+          92
+        ],
+        [
+          28,
+          8,
+          75,
+          92
+        ],
+        [
+          28,
+          8,
+          74,
+          92
+        ]
+      ],
+      "sourcePath": "docs/assets/ethan-idle-left/ethan_idle_left_sheet.png",
+      "knownSourceDefect": false
+    },
+    "walk_left": {
+      "sheet": "atlas",
+      "row": 5,
+      "columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "frameCount": 6,
+      "frameDurationsMs": [
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684
+      ],
+      "sourceFrameDurationsMs": [
+        130,
+        120,
+        110,
+        130,
+        120,
+        110
+      ],
+      "sourceCycleMs": 720,
+      "cycleMs": 631.578947368421,
+      "loop": true,
+      "visualApproved": false,
+      "uniquePixelFrames": 6,
+      "bounds": [
+        [
+          25,
+          9,
+          72,
+          92
+        ],
+        [
+          26,
+          8,
+          70,
+          92
+        ],
+        [
+          26,
+          8,
+          70,
+          92
+        ],
+        [
+          26,
+          8,
+          71,
+          92
+        ],
+        [
+          26,
+          8,
+          70,
+          92
+        ],
+        [
+          26,
+          8,
+          70,
+          92
+        ]
+      ],
+      "sourcePath": "docs/assets/ethan-walk-left/ethan_walk_left_sheet.png",
+      "knownSourceDefect": false
+    },
+    "static_up": {
+      "sheet": "static",
+      "row": 0,
+      "columns": [
+        2
+      ],
+      "frameCount": 1,
+      "frameDurationsMs": [
+        1000
+      ],
+      "loop": true,
+      "visualApproved": false
+    },
+    "idle_up": {
+      "sheet": "atlas",
+      "row": 2,
+      "columns": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "frameCount": 4,
+      "frameDurationsMs": [
+        250.0,
+        250.0,
+        250.0,
+        250.0
+      ],
+      "sourceFrameDurationsMs": [
+        350,
+        240,
+        130,
+        300
+      ],
+      "sourceCycleMs": 1020,
+      "cycleMs": 1000.0,
+      "loop": true,
+      "visualApproved": false,
+      "uniquePixelFrames": 4,
+      "bounds": [
+        [
+          28,
+          8,
+          69,
+          92
+        ],
+        [
+          28,
+          8,
+          70,
+          92
+        ],
+        [
+          27,
+          7,
+          70,
+          92
+        ],
+        [
+          28,
+          8,
+          69,
+          92
+        ]
+      ],
+      "sourcePath": "docs/assets/ethan-idle-up/ethan_idle_up_sheet.png",
+      "knownSourceDefect": false
+    },
+    "walk_up": {
+      "sheet": "atlas",
+      "row": 6,
+      "columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "frameCount": 6,
+      "frameDurationsMs": [
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684
+      ],
+      "sourceFrameDurationsMs": [
+        130,
+        120,
+        110,
+        130,
+        120,
+        110
+      ],
+      "sourceCycleMs": 720,
+      "cycleMs": 631.578947368421,
+      "loop": true,
+      "visualApproved": false,
+      "uniquePixelFrames": 6,
+      "bounds": [
+        [
+          30,
+          8,
+          66,
+          92
+        ],
+        [
+          30,
+          8,
+          66,
+          92
+        ],
+        [
+          30,
+          8,
+          66,
+          92
+        ],
+        [
+          30,
+          8,
+          66,
+          92
+        ],
+        [
+          30,
+          8,
+          66,
+          92
+        ],
+        [
+          30,
+          8,
+          66,
+          92
+        ]
+      ],
+      "sourcePath": "docs/assets/ethan-walk-up/ethan_walk_up_sheet.png",
+      "knownSourceDefect": true
+    },
+    "static_right": {
+      "sheet": "static",
+      "row": 0,
+      "columns": [
+        3
+      ],
+      "frameCount": 1,
+      "frameDurationsMs": [
+        1000
+      ],
+      "loop": true,
+      "visualApproved": false
+    },
+    "idle_right": {
+      "sheet": "atlas",
+      "row": 3,
+      "columns": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "frameCount": 4,
+      "frameDurationsMs": [
+        250.0,
+        250.0,
+        250.0,
+        250.0
+      ],
+      "sourceFrameDurationsMs": [
+        350,
+        240,
+        130,
+        300
+      ],
+      "sourceCycleMs": 1020,
+      "cycleMs": 1000.0,
+      "loop": true,
+      "visualApproved": false,
+      "uniquePixelFrames": 4,
+      "bounds": [
+        [
+          24,
+          8,
+          66,
+          92
+        ],
+        [
+          23,
+          8,
+          65,
+          92
+        ],
+        [
+          22,
+          8,
+          65,
+          92
+        ],
+        [
+          23,
+          8,
+          65,
+          92
+        ]
+      ],
+      "sourcePath": "docs/assets/ethan-idle-right/ethan_idle_right_sheet.png",
+      "knownSourceDefect": false
+    },
+    "walk_right": {
+      "sheet": "atlas",
+      "row": 7,
+      "columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "frameCount": 6,
+      "frameDurationsMs": [
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684
+      ],
+      "sourceFrameDurationsMs": [
+        130,
+        120,
+        110,
+        130,
+        120,
+        110
+      ],
+      "sourceCycleMs": 720,
+      "cycleMs": 631.578947368421,
+      "loop": true,
+      "visualApproved": false,
+      "uniquePixelFrames": 6,
+      "bounds": [
+        [
+          28,
+          8,
+          69,
+          92
+        ],
+        [
+          28,
+          8,
+          69,
+          92
+        ],
+        [
+          27,
+          8,
+          69,
+          92
+        ],
+        [
+          28,
+          8,
+          69,
+          92
+        ],
+        [
+          28,
+          8,
+          69,
+          92
+        ],
+        [
+          28,
+          8,
+          69,
+          92
+        ]
+      ],
+      "sourcePath": "docs/assets/ethan-walk-right/ethan_walk_right_sheet.png",
+      "knownSourceDefect": false
+    }
+  },
+  "sources": [
+    {
+      "path": "docs/assets/ethan-static-down/ethan-static-down.png",
+      "sha256": "32ec2d8328d3ad7bea2f7cb1b79d8e423ec5610e3b8ab041d6a7d63a779e221f",
+      "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+    },
+    {
+      "path": "docs/assets/ethan-idle-down/ethan_idle_down_sheet.png",
+      "sha256": "9b326fba50658efb93e61ae8e7e8883c30345cec26a3a87ffc2787ae8deaf9d1",
+      "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+    },
+    {
+      "path": "docs/assets/ethan-walk-down/ethan_walk_down_sheet.png",
+      "sha256": "64d421d806c5701e65802932af0b087caf864c050825d6850e734e28ea5e5c66",
+      "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+    },
+    {
+      "path": "docs/assets/ethan-static-left/ethan-static-left.png",
+      "sha256": "ba4f4e591b7dd2e997f9fbb2288be4d0fc3ff3650616f30001ab942c4e334745",
+      "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+    },
+    {
+      "path": "docs/assets/ethan-idle-left/ethan_idle_left_sheet.png",
+      "sha256": "06ca71739bd32263033b93532591befbf8523ee79fdf0073fa6d051b246ecb2b",
+      "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+    },
+    {
+      "path": "docs/assets/ethan-walk-left/ethan_walk_left_sheet.png",
+      "sha256": "3426acc8664e3ae437736c719d16304ba7c2cfd76086a53efaa9b402511d129d",
+      "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+    },
+    {
+      "path": "docs/assets/ethan-static-up/ethan-static-up.png",
+      "sha256": "b82676be04c5a8f278eb73a9dace080a9be3339691546b5c8f21a968caa33567",
+      "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+    },
+    {
+      "path": "docs/assets/ethan-idle-up/ethan_idle_up_sheet.png",
+      "sha256": "ac60cbe1845a1d5d70f8de6bc9c291b7461a05c7f815eee796f81a361bdca52a",
+      "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+    },
+    {
+      "path": "docs/assets/ethan-walk-up/ethan_walk_up_sheet.png",
+      "sha256": "ab4230c7a36c3ff78c2f146dd3b515cb382225c1a43f383a4461f29356b8ccef",
+      "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+    },
+    {
+      "path": "docs/assets/ethan-static-right/ethan-static-right.png",
+      "sha256": "93cb9cb89db7e551d1a001751a32f3babe265c45ee39da36ba862723a60bcf97",
+      "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+    },
+    {
+      "path": "docs/assets/ethan-idle-right/ethan_idle_right_sheet.png",
+      "sha256": "071375cde3b94f0b0bed1d3116e01b109731823130f459678dff8944c851d672",
+      "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+    },
+    {
+      "path": "docs/assets/ethan-walk-right/ethan_walk_right_sheet.png",
+      "sha256": "b8e30eebdcaebf11bdca55a219b731d504472a08dde272ae0a45afdbfbfcf583",
+      "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+    }
+  ],
+  "blockedDirections": {
+    "walk": [
+      "down",
+      "up"
+    ]
+  },
+  "limitations": [
+    "Repacked existing frames, not newly drawn frames. Browser movement still unverified.",
+    "Known source silhouette drift in some walking directions; excluded by default in game trial."
+  ]
+}

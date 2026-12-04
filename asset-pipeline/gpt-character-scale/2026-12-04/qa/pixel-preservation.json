@@ -1,0 +1,5052 @@
+{
+  "sourcePreserved": true,
+  "pixelChecks": [
+    {
+      "actor": "elena",
+      "action": "idle",
+      "direction": "down",
+      "frame": 0,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "648010b0ed59a8ee59a3eac88ccd98834054b8c75e920b14f3b40635e4894235",
+      "bounds": [
+        21,
+        5,
+        75,
+        93
+      ]
+    },
+    {
+      "actor": "elena",
+      "action": "idle",
+      "direction": "down",
+      "frame": 1,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "a230d93497cd400f7ee950647b88eac729ab74a0af7e6b2c8892b558e5c1f1e7",
+      "bounds": [
+        22,
+        4,
+        75,
+        93
+      ]
+    },
+    {
+      "actor": "elena",
+      "action": "idle",
+      "direction": "down",
+      "frame": 2,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "a67be02be5e9d1e1bd2799408e191390fc30386035db1cd98181d90a26fde274",
+      "bounds": [
+        22,
+        5,
+        75,
+        93
+      ]
+    },
+    {
+      "actor": "elena",
+      "action": "idle",
+      "direction": "down",
+      "frame": 3,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "6bf3ac9b75420efe5bab77e864b18e47fa31bb3f4e3c8d7af67e0009f0efaea6",
+      "bounds": [
+        21,
+        5,
+        76,
+        93
+      ]
+    },
+    {
+      "actor": "elena",
+      "action": "walk",
+      "direction": "down",
+      "frame": 0,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "cc9b8d306ccffc2dfe383b3fb222f503af5fe92ba67f1f559fe75b65f01e36aa",
+      "bounds": [
+        22,
+        6,
+        76,
+        93
+      ]
+    },
+    {
+      "actor": "elena",
+      "action": "walk",
+      "direction": "down",
+      "frame": 1,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "93bd5dbb468ca9ec411003a147831a553fdc644176d60fd893716cf75d4d7ad1",
+      "bounds": [
+        21,
+        4,
+        75,
+        93
+      ]
+    },
+    {
+      "actor": "elena",
+      "action": "walk",
+      "direction": "down",
+      "frame": 2,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "479b31babaa1bd888ed86a627c450c96ab9d129750a447de2829d75ba311f0b3",
+      "bounds": [
+        21,
+        4,
+        75,
+        93
+      ]
+    },
+    {
+      "actor": "elena",
+      "action": "walk",
+      "direction": "down",
+      "frame": 3,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "c25add34b9e1ed3083570523f0ecbdd05ff81ef75a8dcc70692fac7f45abae7a",
+      "bounds": [
+        20,
+        6,
+        74,
+        93
+      ]
+    },
+    {
+      "actor": "elena",
+      "action": "walk",
+      "direction": "down",
+      "frame": 4,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "a79e8b1036b7c5d89db23dd5d6b9f59674fefff889ab1c62fdfeb234014ada01",
+      "bounds": [
+        21,
+        4,
+        75,
+        93
+      ]
+    },
+    {
+      "actor": "elena",
+      "action": "walk",
+      "direction": "down",
+      "frame": 5,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "5f9ac8c8f72fcb61fece4ca248d75a762ad110951d8b24699045e71e034e589a",
+      "bounds": [
+        21,
+        5,
+        75,
+        93
+      ]
+    },
+    {
+      "actor": "elena",
+      "action": "idle",
+      "direction": "left",
+      "frame": 0,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "f2276b6f6ea54b7c46beaae1de46d9e81872cf48197d7004aa17318db3b74b13",
+      "bounds": [
+        24,
+        7,
+        75,
+        93
+      ]
+    },
+    {
+      "actor": "elena",
+      "action": "idle",
+      "direction": "left",
+      "frame": 1,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "673cce45887db34c36e35cd259a0f0d543223280f002290779ae3ab6286b67f3",
+      "bounds": [
+        24,
+        6,
+        75,
+        93
+      ]
+    },
+    {
+      "actor": "elena",
+      "action": "idle",
+      "direction": "left",
+      "frame": 2,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "673cce45887db34c36e35cd259a0f0d543223280f002290779ae3ab6286b67f3",
+      "bounds": [
+        24,
+        6,
+        75,
+        93
+      ]
+    },
+    {
+      "actor": "elena",
+      "action": "idle",
+      "direction": "left",
+      "frame": 3,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "f2276b6f6ea54b7c46beaae1de46d9e81872cf48197d7004aa17318db3b74b13",
+      "bounds": [
+        24,
+        7,
+        75,
+        93
+      ]
+    },
+    {
+      "actor": "elena",
+      "action": "walk",
+      "direction": "left",
+      "frame": 0,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "f0d73f0b70164c4776f360c2c87c0c6b479f5c4f9016ad0a55ecb9873dfa8cf1",
+      "bounds": [
+        21,
+        5,
+        75,
+        93
+      ]
+    },
+    {
+      "actor": "elena",
+      "action": "walk",
+      "direction": "left",
+      "frame": 1,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "0fb773a91129685f2b200ab201b387ecb1df5de840a5a9048cba139c55921af1",
+      "bounds": [
+        23,
+        5,
+        74,
+        93
+      ]
+    },
+    {
+      "actor": "elena",
+      "action": "walk",
+      "direction": "left",
+      "frame": 2,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "22c0614be5dfd7c370bfcead51067896eea0a0569cb955052b190efdf7d52de7",
+      "bounds": [
+        22,
+        5,
+        74,
+        93
+      ]
+    },
+    {
+      "actor": "elena",
+      "action": "walk",
+      "direction": "left",
+      "frame": 3,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "6ab974af386e9445e37ffea369ff10ea4e52dc7ee88e8a4e66219e0b95f7b9b8",
+      "bounds": [
+        22,
+        5,
+        74,
+        93
+      ]
+    },
+    {
+      "actor": "elena",
+      "action": "walk",
+      "direction": "left",
+      "frame": 4,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "bbc34db9f7f105b9f0c1b8bf9547eb590745f31d2aab04b1476da513a88e4c8a",
+      "bounds": [
+        22,
+        5,
+        74,
+        93
+      ]
+    },
+    {
+      "actor": "elena",
+      "action": "walk",
+      "direction": "left",
+      "frame": 5,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "beaf5f91a0b288d05734cf5a0a3bbb31404db9dfbaa570bcfcb66566fcc3360f",
+      "bounds": [
+        22,
+        4,
+        73,
+        93
+      ]
+    },
+    {
+      "actor": "elena",
+      "action": "idle",
+      "direction": "up",
+      "frame": 0,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "21e99835548419cff7e88341c74af2cca90f8070bf2e0150ce024e0431b9932b",
+      "bounds": [
+        27,
+        7,
+        70,
+        93
+      ]
+    },
+    {
+      "actor": "elena",
+      "action": "idle",
+      "direction": "up",
+      "frame": 1,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "350782b031b8b55a7fc5480c38ec2f8a12115153d24e328ca27f32965201838e",
+      "bounds": [
+        27,
+        6,
+        70,
+        93
+      ]
+    },
+    {
+      "actor": "elena",
+      "action": "idle",
+      "direction": "up",
+      "frame": 2,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "350782b031b8b55a7fc5480c38ec2f8a12115153d24e328ca27f32965201838e",
+      "bounds": [
+        27,
+        6,
+        70,
+        93
+      ]
+    },
+    {
+      "actor": "elena",
+      "action": "idle",
+      "direction": "up",
+      "frame": 3,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "21e99835548419cff7e88341c74af2cca90f8070bf2e0150ce024e0431b9932b",
+      "bounds": [
+        27,
+        7,
+        70,
+        93
+      ]
+    },
+    {
+      "actor": "elena",
+      "action": "walk",
+      "direction": "up",
+      "frame": 0,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "3568bcad5a4ec9c5c4e8d7a4c180f93251a8b40c80ab31e35ccb2104354b3206",
+      "bounds": [
+        28,
+        8,
+        71,
+        93
+      ]
+    },
+    {
+      "actor": "elena",
+      "action": "walk",
+      "direction": "up",
+      "frame": 1,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "cd8e7c468a884a1d1a7298135365aea1a0cb7626e9cedc627ed207503a3e9971",
+      "bounds": [
+        27,
+        6,
+        70,
+        93
+      ]
+    },
+    {
+      "actor": "elena",
+      "action": "walk",
+      "direction": "up",
+      "frame": 2,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "261299145199a14539d4949faff34e1ea7fee06cd138a75a1fa332e3c78dae2d",
+      "bounds": [
+        27,
+        6,
+        70,
+        92
+      ]
+    },
+    {
+      "actor": "elena",
+      "action": "walk",
+      "direction": "up",
+      "frame": 3,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "04772f395aa97d2f9c502e43d360515c676eb801d8aa1ff11cffd92578bcbaf2",
+      "bounds": [
+        26,
+        8,
+        69,
+        92
+      ]
+    },
+    {
+      "actor": "elena",
+      "action": "walk",
+      "direction": "up",
+      "frame": 4,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "de4f5cec859ab4b6f516480806c8956bffcd9a1fb87c68c120dc11b4f66c8aef",
+      "bounds": [
+        27,
+        6,
+        70,
+        92
+      ]
+    },
+    {
+      "actor": "elena",
+      "action": "walk",
+      "direction": "up",
+      "frame": 5,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "2d84173c37377d0a647040dc9f612711ed798900414bafe5bd7e4aad91ae75ad",
+      "bounds": [
+        27,
+        7,
+        70,
+        93
+      ]
+    },
+    {
+      "actor": "elena",
+      "action": "idle",
+      "direction": "right",
+      "frame": 0,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "55fc4bef7db33ac8a6e0e87196dc36afaa1ea32e29eda07c9e8cb0fef0bf96e0",
+      "bounds": [
+        23,
+        8,
+        73,
+        93
+      ]
+    },
+    {
+      "actor": "elena",
+      "action": "idle",
+      "direction": "right",
+      "frame": 1,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "88c80de8283c03fe12ee4fbb1f6ce7f668a46774398aa812c61e470649fa8943",
+      "bounds": [
+        23,
+        7,
+        73,
+        93
+      ]
+    },
+    {
+      "actor": "elena",
+      "action": "idle",
+      "direction": "right",
+      "frame": 2,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "88c80de8283c03fe12ee4fbb1f6ce7f668a46774398aa812c61e470649fa8943",
+      "bounds": [
+        23,
+        7,
+        73,
+        93
+      ]
+    },
+    {
+      "actor": "elena",
+      "action": "idle",
+      "direction": "right",
+      "frame": 3,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "55fc4bef7db33ac8a6e0e87196dc36afaa1ea32e29eda07c9e8cb0fef0bf96e0",
+      "bounds": [
+        23,
+        8,
+        73,
+        93
+      ]
+    },
+    {
+      "actor": "elena",
+      "action": "walk",
+      "direction": "right",
+      "frame": 0,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "0ea80273d5d421963cddc94d52ff2ce55da85e7126d541a8c8c8aad67c981752",
+      "bounds": [
+        21,
+        5,
+        75,
+        93
+      ]
+    },
+    {
+      "actor": "elena",
+      "action": "walk",
+      "direction": "right",
+      "frame": 1,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "0b8f0f927e5e9f5d36455177ec6d38d1992da5c6cf7b0c3b3c0ccc249aa12185",
+      "bounds": [
+        22,
+        5,
+        73,
+        93
+      ]
+    },
+    {
+      "actor": "elena",
+      "action": "walk",
+      "direction": "right",
+      "frame": 2,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "1982024565c6e973eee632808be3da39532ce22718580b96fa509cbb2e14a733",
+      "bounds": [
+        22,
+        5,
+        74,
+        93
+      ]
+    },
+    {
+      "actor": "elena",
+      "action": "walk",
+      "direction": "right",
+      "frame": 3,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "7d6b5a5d5702d2aa55486621e854cd31f738a118c586210205cbea727bc0e66c",
+      "bounds": [
+        22,
+        5,
+        74,
+        93
+      ]
+    },
+    {
+      "actor": "elena",
+      "action": "walk",
+      "direction": "right",
+      "frame": 4,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "6c9cab7219a58f02c4809d87a083191df13586dc869783d1ec118e3eec659fe5",
+      "bounds": [
+        22,
+        5,
+        74,
+        93
+      ]
+    },
+    {
+      "actor": "elena",
+      "action": "walk",
+      "direction": "right",
+      "frame": 5,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "b5f4378408b6846c285d30fd907a2a62137500ec9f9d3c022816b650aa3caf33",
+      "bounds": [
+        23,
+        4,
+        74,
+        93
+      ]
+    },
+    {
+      "actor": "sophia",
+      "action": "idle",
+      "direction": "down",
+      "frame": 0,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "5c204976020b3a85bdd2970241e64e1748de9710da0ef1049d41425a0186efb0",
+      "bounds": [
+        33,
+        8,
+        64,
+        92
+      ]
+    },
+    {
+      "actor": "sophia",
+      "action": "idle",
+      "direction": "down",
+      "frame": 1,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "c6ed97a01bdb3f9752fb87a2c1ec79dc9c777c229a4ff648e05ecba82d2c209d",
+      "bounds": [
+        32,
+        8,
+        64,
+        92
+      ]
+    },
+    {
+      "actor": "sophia",
+      "action": "idle",
+      "direction": "down",
+      "frame": 2,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "05f9d4526a7f1c0a397bbc1f66e4abe281c78316c2abd9355d9aa839d65163ad",
+      "bounds": [
+        32,
+        8,
+        64,
+        92
+      ]
+    },
+    {
+      "actor": "sophia",
+      "action": "idle",
+      "direction": "down",
+      "frame": 3,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "fb92f639030ce2867c539b7ca267efd0078a182fda07423eb7c131799ee16d57",
+      "bounds": [
+        33,
+        8,
+        64,
+        92
+      ]
+    },
+    {
+      "actor": "sophia",
+      "action": "walk",
+      "direction": "down",
+      "frame": 0,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "89814cffcca3a73cde692052fb12d438b8eff333fd466a55c96895a099154b8f",
+      "bounds": [
+        32,
+        8,
+        64,
+        92
+      ]
+    },
+    {
+      "actor": "sophia",
+      "action": "walk",
+      "direction": "down",
+      "frame": 1,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "ab8841e0555c63d5b58bb3d16e4539fae4f19041f30af04072e115d2cdf8d8d1",
+      "bounds": [
+        32,
+        9,
+        65,
+        92
+      ]
+    },
+    {
+      "actor": "sophia",
+      "action": "walk",
+      "direction": "down",
+      "frame": 2,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "5aa9da755688b41750d5cd52189e64cfe3b886c52e63690a926460e6354a370d",
+      "bounds": [
+        30,
+        8,
+        66,
+        92
+      ]
+    },
+    {
+      "actor": "sophia",
+      "action": "walk",
+      "direction": "down",
+      "frame": 3,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "fde768a797bde5a03cdbb5318c3728bd81ca81b88eedcd9fbd20fe7b4b983497",
+      "bounds": [
+        33,
+        8,
+        63,
+        92
+      ]
+    },
+    {
+      "actor": "sophia",
+      "action": "walk",
+      "direction": "down",
+      "frame": 4,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "4b6a4a75004e4afac2c88c3a1a08b88811cbfe037797fca737ce1a25871da868",
+      "bounds": [
+        32,
+        8,
+        65,
+        92
+      ]
+    },
+    {
+      "actor": "sophia",
+      "action": "walk",
+      "direction": "down",
+      "frame": 5,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "c2de6245d2535711ae458e63ea4e84220e7c8df6c3b7e1fa8a146376e513097e",
+      "bounds": [
+        33,
+        8,
+        64,
+        92
+      ]
+    },
+    {
+      "actor": "sophia",
+      "action": "idle",
+      "direction": "left",
+      "frame": 0,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "4bc9eda53b00aaebb262a1fa2304cc0bb8c36362bfac875d19fcc3dd6bcf436e",
+      "bounds": [
+        35,
+        8,
+        69,
+        92
+      ]
+    },
+    {
+      "actor": "sophia",
+      "action": "idle",
+      "direction": "left",
+      "frame": 1,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "dc727d1fc864d498d8b6331e073b933c6347692d07db4470a9a73bc19ffa635b",
+      "bounds": [
+        35,
+        8,
+        69,
+        92
+      ]
+    },
+    {
+      "actor": "sophia",
+      "action": "idle",
+      "direction": "left",
+      "frame": 2,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "f887f2fd2133accc985f278390e99bbd800e9d95984ba27aae41b462eeb6568f",
+      "bounds": [
+        35,
+        8,
+        69,
+        92
+      ]
+    },
+    {
+      "actor": "sophia",
+      "action": "idle",
+      "direction": "left",
+      "frame": 3,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "a6ed786a1249073c2a750e2ba75d1c87436a9429797882c2dc677f9303038b82",
+      "bounds": [
+        35,
+        8,
+        69,
+        92
+      ]
+    },
+    {
+      "actor": "sophia",
+      "action": "walk",
+      "direction": "left",
+      "frame": 0,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "3f668888855e9abf0d0b11a7ca11ec5ff939754d340205daba1b30e4fcff07b9",
+      "bounds": [
+        29,
+        8,
+        68,
+        92
+      ]
+    },
+    {
+      "actor": "sophia",
+      "action": "walk",
+      "direction": "left",
+      "frame": 1,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "a3d8e2ba22acc7020c4133342fc4fbc674f8b8e1f08668704d289876e4626141",
+      "bounds": [
+        31,
+        9,
+        66,
+        92
+      ]
+    },
+    {
+      "actor": "sophia",
+      "action": "walk",
+      "direction": "left",
+      "frame": 2,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "0c2a415807dd887c35c093d7fc4be586d7d1ddf40321f23ce68522f5a56b5e3f",
+      "bounds": [
+        25,
+        7,
+        72,
+        92
+      ]
+    },
+    {
+      "actor": "sophia",
+      "action": "walk",
+      "direction": "left",
+      "frame": 3,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "39183a8c90a4970be8ebccb735cd11ebbcfefbce4fe0d183a40a38223551712c",
+      "bounds": [
+        28,
+        8,
+        69,
+        92
+      ]
+    },
+    {
+      "actor": "sophia",
+      "action": "walk",
+      "direction": "left",
+      "frame": 4,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "ea3dd8dea91cb8207dc6fe389f521284a2a23d6d8b009c5ac53b0e0f859565d9",
+      "bounds": [
+        31,
+        9,
+        66,
+        92
+      ]
+    },
+    {
+      "actor": "sophia",
+      "action": "walk",
+      "direction": "left",
+      "frame": 5,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "715cb5bfae5eb512d5f2a299bc34ba5570270f813c35710d03db091c203cbc45",
+      "bounds": [
+        31,
+        7,
+        65,
+        92
+      ]
+    },
+    {
+      "actor": "sophia",
+      "action": "idle",
+      "direction": "up",
+      "frame": 0,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "bfdd5bd9d30dea616dc6f47731c4ef7b7956b0d54d1953189ab04bdb4988ab72",
+      "bounds": [
+        32,
+        8,
+        64,
+        92
+      ]
+    },
+    {
+      "actor": "sophia",
+      "action": "idle",
+      "direction": "up",
+      "frame": 1,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "c05c52d7f7dbd85b5b1562ae38ac18b6cf393ce741f8a37d892a55a57f836519",
+      "bounds": [
+        33,
+        8,
+        64,
+        92
+      ]
+    },
+    {
+      "actor": "sophia",
+      "action": "idle",
+      "direction": "up",
+      "frame": 2,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "7f440d978491cb4421e63463874cad280efdedbc3ce328f9a69c5419c4b99c87",
+      "bounds": [
+        33,
+        8,
+        63,
+        92
+      ]
+    },
+    {
+      "actor": "sophia",
+      "action": "idle",
+      "direction": "up",
+      "frame": 3,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "2d4dc9db030b7ce390423aa782e573058ee769bec5680f15af1868c0bd0775c4",
+      "bounds": [
+        33,
+        9,
+        64,
+        92
+      ]
+    },
+    {
+      "actor": "sophia",
+      "action": "walk",
+      "direction": "up",
+      "frame": 0,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "c216bc829f32be62cf3bd07ea0d2fcc6a7a2806abaf3d2334d57c835a39767ef",
+      "bounds": [
+        32,
+        8,
+        65,
+        92
+      ]
+    },
+    {
+      "actor": "sophia",
+      "action": "walk",
+      "direction": "up",
+      "frame": 1,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "fbfabe00ec9d9a76adcd4fcb2332bb6429f1808cb7609ad500986a3b43e3f375",
+      "bounds": [
+        32,
+        8,
+        64,
+        92
+      ]
+    },
+    {
+      "actor": "sophia",
+      "action": "walk",
+      "direction": "up",
+      "frame": 2,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "e3b418767e43260a2a73812ad2943a9414c380f0ff9b2df659b00415f5de112c",
+      "bounds": [
+        32,
+        8,
+        64,
+        92
+      ]
+    },
+    {
+      "actor": "sophia",
+      "action": "walk",
+      "direction": "up",
+      "frame": 3,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "92b3ba1b98ba6c8c13747a78738377030b807bca9402b4f3754a1bded7b09e13",
+      "bounds": [
+        32,
+        8,
+        65,
+        92
+      ]
+    },
+    {
+      "actor": "sophia",
+      "action": "walk",
+      "direction": "up",
+      "frame": 4,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "37e9ac38328693d7ff2288e4cb0bd417132ff1cefd3aeb4c0b8ae6745b680080",
+      "bounds": [
+        32,
+        9,
+        64,
+        92
+      ]
+    },
+    {
+      "actor": "sophia",
+      "action": "walk",
+      "direction": "up",
+      "frame": 5,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "5a4319c9d0b3e1735e900626fda3a3b65c33962500cc446871fba0da7c0ad601",
+      "bounds": [
+        32,
+        8,
+        64,
+        92
+      ]
+    },
+    {
+      "actor": "sophia",
+      "action": "idle",
+      "direction": "right",
+      "frame": 0,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "5401993729209c7de3cbe837ea3b6bbc028f89745e053bf8c486bf5d72b2f37d",
+      "bounds": [
+        30,
+        8,
+        60,
+        92
+      ]
+    },
+    {
+      "actor": "sophia",
+      "action": "idle",
+      "direction": "right",
+      "frame": 1,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "f36f23b175b7eb4b23a63a11b9ecea2bebdce724b793751cc3263fe5bca96fb6",
+      "bounds": [
+        30,
+        8,
+        60,
+        92
+      ]
+    },
+    {
+      "actor": "sophia",
+      "action": "idle",
+      "direction": "right",
+      "frame": 2,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "59459ce3d7f91e94a43f31c98536542c9756a175573a6f40b635e0f058632493",
+      "bounds": [
+        31,
+        8,
+        60,
+        92
+      ]
+    },
+    {
+      "actor": "sophia",
+      "action": "idle",
+      "direction": "right",
+      "frame": 3,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "7b1f301f0b206c3efc2a2b70b11899ff9d929d3289d231a58f7d73ec49259a0a",
+      "bounds": [
+        31,
+        9,
+        60,
+        92
+      ]
+    },
+    {
+      "actor": "sophia",
+      "action": "walk",
+      "direction": "right",
+      "frame": 0,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "67a4cea0da1ab16a7d94b7fdd7e59219ac1ee1a285b2ce64ac4d916319061996",
+      "bounds": [
+        28,
+        9,
+        69,
+        92
+      ]
+    },
+    {
+      "actor": "sophia",
+      "action": "walk",
+      "direction": "right",
+      "frame": 1,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "21fba11958637b278aa486520d8b67178f24ec6e123943eda6d0d0c80ab8fa45",
+      "bounds": [
+        31,
+        8,
+        65,
+        92
+      ]
+    },
+    {
+      "actor": "sophia",
+      "action": "walk",
+      "direction": "right",
+      "frame": 2,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "f94634c94b56129d224c6bcbe0c9c33efdf5ffe4fd73755452580058daab0052",
+      "bounds": [
+        30,
+        8,
+        66,
+        92
+      ]
+    },
+    {
+      "actor": "sophia",
+      "action": "walk",
+      "direction": "right",
+      "frame": 3,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "18c97f28098b8d199f4f1fa8e7c91ec79d5802c55145744a4ee5c2540e9ce608",
+      "bounds": [
+        29,
+        8,
+        68,
+        92
+      ]
+    },
+    {
+      "actor": "sophia",
+      "action": "walk",
+      "direction": "right",
+      "frame": 4,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "0d0e79b214e819a0364ddb0f62c94b2f21bcdf35021c67e3f1ebbc2d67351ebb",
+      "bounds": [
+        31,
+        8,
+        66,
+        92
+      ]
+    },
+    {
+      "actor": "sophia",
+      "action": "walk",
+      "direction": "right",
+      "frame": 5,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "eb3c227d1fdcf2bc21a8c2aee6d19ca5f94ebe1a7b4c3e1d44eb4ff27c1022ce",
+      "bounds": [
+        29,
+        8,
+        68,
+        92
+      ]
+    },
+    {
+      "actor": "lilith",
+      "action": "idle",
+      "direction": "down",
+      "frame": 0,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "d94e177890d5d3c80691ae3348d72cfd762f94f197dd4568e630f877bc0c5261",
+      "bounds": [
+        23,
+        8,
+        72,
+        92
+      ]
+    },
+    {
+      "actor": "lilith",
+      "action": "idle",
+      "direction": "down",
+      "frame": 1,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "2541622a2d6217c657b4c2c0276bf42911b604b0cdd5fb7d5f50b7f20676c81a",
+      "bounds": [
+        23,
+        8,
+        72,
+        92
+      ]
+    },
+    {
+      "actor": "lilith",
+      "action": "idle",
+      "direction": "down",
+      "frame": 2,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "1ca03ceadaedaa4dd8e80503eabb476b8e0d4d3844c57d9f818b845d67283b0b",
+      "bounds": [
+        22,
+        8,
+        73,
+        92
+      ]
+    },
+    {
+      "actor": "lilith",
+      "action": "idle",
+      "direction": "down",
+      "frame": 3,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "26e3cbf56345cdaaf364e034fc5eb10cdd406a36af9416576fe4713bdd4e029c",
+      "bounds": [
+        23,
+        8,
+        71,
+        92
+      ]
+    },
+    {
+      "actor": "lilith",
+      "action": "walk",
+      "direction": "down",
+      "frame": 0,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "07b7e91e13558d21c3372102348fd3aac64f83b8d7ab7d2bafdcb10a43bb13af",
+      "bounds": [
+        27,
+        8,
+        70,
+        92
+      ]
+    },
+    {
+      "actor": "lilith",
+      "action": "walk",
+      "direction": "down",
+      "frame": 1,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "294911b1ba33e9ed34be31e34b274e18956bd996db4296161b6e789317033127",
+      "bounds": [
+        27,
+        8,
+        69,
+        92
+      ]
+    },
+    {
+      "actor": "lilith",
+      "action": "walk",
+      "direction": "down",
+      "frame": 2,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "fab19b83de80539bf63af626a86b8016f6bc32a63df95520bc12f1bf6ecc449d",
+      "bounds": [
+        26,
+        9,
+        68,
+        92
+      ]
+    },
+    {
+      "actor": "lilith",
+      "action": "walk",
+      "direction": "down",
+      "frame": 3,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "ace68a1458c1ff255ad409aa2f7d9f80593dcf1bea3f1cfc8045ac8555e02671",
+      "bounds": [
+        27,
+        8,
+        70,
+        92
+      ]
+    },
+    {
+      "actor": "lilith",
+      "action": "walk",
+      "direction": "down",
+      "frame": 4,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "1c78f252b515cb7e724f5fb0976c245c98fb24d55f8ea0fb586bccc7bee8e55a",
+      "bounds": [
+        27,
+        8,
+        69,
+        92
+      ]
+    },
+    {
+      "actor": "lilith",
+      "action": "walk",
+      "direction": "down",
+      "frame": 5,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "668026d5096064d9f7ced56575dbbfefe98a2346d0156314c2eb8ed5f0b52a9f",
+      "bounds": [
+        27,
+        8,
+        70,
+        92
+      ]
+    },
+    {
+      "actor": "lilith",
+      "action": "idle",
+      "direction": "left",
+      "frame": 0,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "1d44fa35575a35b2d2c74f83b334e312b9f8bb0949ea74e1642c091e42e92a13",
+      "bounds": [
+        34,
+        8,
+        75,
+        92
+      ]
+    },
+    {
+      "actor": "lilith",
+      "action": "idle",
+      "direction": "left",
+      "frame": 1,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "745e3d2bd5413bde6438453bc3ba7c365b74e959cc690cbbdfc93525e44eea26",
+      "bounds": [
+        34,
+        8,
+        75,
+        92
+      ]
+    },
+    {
+      "actor": "lilith",
+      "action": "idle",
+      "direction": "left",
+      "frame": 2,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "d2709c046e0ec5d4d371fe35a2db7f4c599323d487f96fc6840f1638330b7f54",
+      "bounds": [
+        34,
+        7,
+        75,
+        92
+      ]
+    },
+    {
+      "actor": "lilith",
+      "action": "idle",
+      "direction": "left",
+      "frame": 3,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "c98e2d2bf13aa72c2d2d6d7e1578ffa49f14966f097dcd9c405b328d37a25bd0",
+      "bounds": [
+        34,
+        8,
+        75,
+        92
+      ]
+    },
+    {
+      "actor": "lilith",
+      "action": "walk",
+      "direction": "left",
+      "frame": 0,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "d6f996c84b38e58e058ca1c7a970d4b25d56658c71bc9a6832e69c0f1c24928e",
+      "bounds": [
+        25,
+        8,
+        71,
+        92
+      ]
+    },
+    {
+      "actor": "lilith",
+      "action": "walk",
+      "direction": "left",
+      "frame": 1,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "652477c248a2be35e26f7980ff06b2465f83d1f984af0991e7f30d67f97c577d",
+      "bounds": [
+        28,
+        8,
+        69,
+        92
+      ]
+    },
+    {
+      "actor": "lilith",
+      "action": "walk",
+      "direction": "left",
+      "frame": 2,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "741fd358ec972538fe061e2e1e8379674c47baba1f061e1995a417d09aa322a1",
+      "bounds": [
+        28,
+        8,
+        69,
+        92
+      ]
+    },
+    {
+      "actor": "lilith",
+      "action": "walk",
+      "direction": "left",
+      "frame": 3,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "af05e9e08668cd4135bfac440d27f594c71445b87f596faf0a9c9994009ec8e8",
+      "bounds": [
+        25,
+        9,
+        71,
+        92
+      ]
+    },
+    {
+      "actor": "lilith",
+      "action": "walk",
+      "direction": "left",
+      "frame": 4,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "6b34bf99e779b9031b16686e27b7101a0ceb5052ae2c46e664b92d682ef9e032",
+      "bounds": [
+        28,
+        8,
+        69,
+        92
+      ]
+    },
+    {
+      "actor": "lilith",
+      "action": "walk",
+      "direction": "left",
+      "frame": 5,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "4009546de32cb6d8b6104febdbd243f499278908cbd566d3a3983b5df445ba98",
+      "bounds": [
+        28,
+        8,
+        69,
+        92
+      ]
+    },
+    {
+      "actor": "lilith",
+      "action": "idle",
+      "direction": "up",
+      "frame": 0,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "9979f0851643c728c28920915e25856ae9b770ba6eb096d6cec511714e03acb2",
+      "bounds": [
+        25,
+        8,
+        72,
+        92
+      ]
+    },
+    {
+      "actor": "lilith",
+      "action": "idle",
+      "direction": "up",
+      "frame": 1,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "8e4fd88182d4df740d4b158c4e2a6b1c39475e3a2ef8c2a58f6aa58d2f8e88ff",
+      "bounds": [
+        24,
+        8,
+        71,
+        92
+      ]
+    },
+    {
+      "actor": "lilith",
+      "action": "idle",
+      "direction": "up",
+      "frame": 2,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "58acb28820c83155830f5b7e62e39ee5c39ed41a12cc55c2af82b90aa8d5ee38",
+      "bounds": [
+        22,
+        7,
+        74,
+        92
+      ]
+    },
+    {
+      "actor": "lilith",
+      "action": "idle",
+      "direction": "up",
+      "frame": 3,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "31c4c96b4979cc4393f4670a5eadee8ce108d5471c93060b58c0faf653e2ac8c",
+      "bounds": [
+        25,
+        9,
+        71,
+        92
+      ]
+    },
+    {
+      "actor": "lilith",
+      "action": "walk",
+      "direction": "up",
+      "frame": 0,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "042c1a527cd3b5029b33653a80a85c4c8320ee77195e73c71267c3751b694577",
+      "bounds": [
+        30,
+        8,
+        66,
+        92
+      ]
+    },
+    {
+      "actor": "lilith",
+      "action": "walk",
+      "direction": "up",
+      "frame": 1,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "53ad44dad7a940c9434f7df33aeb39c1f9117ec5f24258e5acbe16a719424f0f",
+      "bounds": [
+        30,
+        7,
+        66,
+        92
+      ]
+    },
+    {
+      "actor": "lilith",
+      "action": "walk",
+      "direction": "up",
+      "frame": 2,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "e8a23fb4610b46a88038023c2c8835550e8aed1ff63a23535de9323e994fe1a9",
+      "bounds": [
+        30,
+        9,
+        66,
+        92
+      ]
+    },
+    {
+      "actor": "lilith",
+      "action": "walk",
+      "direction": "up",
+      "frame": 3,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "07c6f9f39f7e260b49a74617f959ea0c18f17217c8ad5c3aeb188bda1244d3de",
+      "bounds": [
+        30,
+        8,
+        66,
+        92
+      ]
+    },
+    {
+      "actor": "lilith",
+      "action": "walk",
+      "direction": "up",
+      "frame": 4,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "985e942cd3040414a2c98841d0bb4ece990166b32d5d46f9f7ee1542f5ef995b",
+      "bounds": [
+        30,
+        8,
+        67,
+        92
+      ]
+    },
+    {
+      "actor": "lilith",
+      "action": "walk",
+      "direction": "up",
+      "frame": 5,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "1ed22bf2ee8b0cf4ab8f17ffc7dd6f2e06ae69b4b4c446133656f706dc722165",
+      "bounds": [
+        30,
+        8,
+        67,
+        92
+      ]
+    },
+    {
+      "actor": "lilith",
+      "action": "idle",
+      "direction": "right",
+      "frame": 0,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "81845f058cbe47e5b119a73806e8b969d689676e2a9704dadc3586bad5b5a6c4",
+      "bounds": [
+        21,
+        8,
+        63,
+        92
+      ]
+    },
+    {
+      "actor": "lilith",
+      "action": "idle",
+      "direction": "right",
+      "frame": 1,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "bd1a27258b4536080829d51a2851bd9d994eb95cdf24cea68e67622673b09b7a",
+      "bounds": [
+        21,
+        8,
+        63,
+        92
+      ]
+    },
+    {
+      "actor": "lilith",
+      "action": "idle",
+      "direction": "right",
+      "frame": 2,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "940ec63d9eed1f6f6be1feac7545b6db9503ee6eb49cd22aecec7f5ea2d66c5c",
+      "bounds": [
+        21,
+        8,
+        63,
+        92
+      ]
+    },
+    {
+      "actor": "lilith",
+      "action": "idle",
+      "direction": "right",
+      "frame": 3,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "6207817bf03ab7467c9d862e6576c8e5ecbfd4d0015b68d75c0b0f225542a9f8",
+      "bounds": [
+        22,
+        9,
+        63,
+        92
+      ]
+    },
+    {
+      "actor": "lilith",
+      "action": "walk",
+      "direction": "right",
+      "frame": 0,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "c18111114832ddcf6de40b870be22fd83f9add4819c4764344cf0d942102c9a3",
+      "bounds": [
+        27,
+        8,
+        70,
+        92
+      ]
+    },
+    {
+      "actor": "lilith",
+      "action": "walk",
+      "direction": "right",
+      "frame": 1,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "9d9d1653d8d85f0c5a90902c0cf0f2054f8f1534801d6a4a0cd1ac2e7b0ba164",
+      "bounds": [
+        28,
+        8,
+        68,
+        92
+      ]
+    },
+    {
+      "actor": "lilith",
+      "action": "walk",
+      "direction": "right",
+      "frame": 2,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "9cf64b820dedee54cc62073b9ccaa68424aee6e88cb616382f3a23f64b434af3",
+      "bounds": [
+        28,
+        8,
+        68,
+        92
+      ]
+    },
+    {
+      "actor": "lilith",
+      "action": "walk",
+      "direction": "right",
+      "frame": 3,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "594227936c2a023434b602f4a7d7cca2124330e9600ad100ed04aa2c4bc20de3",
+      "bounds": [
+        26,
+        8,
+        71,
+        92
+      ]
+    },
+    {
+      "actor": "lilith",
+      "action": "walk",
+      "direction": "right",
+      "frame": 4,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "bc4f25e4802430430300d6cb14874d1461bd0da28e4e6bddb9fedf070af381b8",
+      "bounds": [
+        28,
+        8,
+        69,
+        92
+      ]
+    },
+    {
+      "actor": "lilith",
+      "action": "walk",
+      "direction": "right",
+      "frame": 5,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "8af06e10bbed114aaf7fa7d47f68f33b9639d1965a5a0092d65f249382230211",
+      "bounds": [
+        28,
+        8,
+        68,
+        92
+      ]
+    },
+    {
+      "actor": "belpina",
+      "action": "idle",
+      "direction": "down",
+      "frame": 0,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "9adfc301cdeb6e0ce0952a04a19e9d40b7d9c97d50568b67410d9e4f4a5dbcb6",
+      "bounds": [
+        21,
+        8,
+        75,
+        92
+      ]
+    },
+    {
+      "actor": "belpina",
+      "action": "idle",
+      "direction": "down",
+      "frame": 1,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "d69ed86b4506d2b27844e1e16a9f07cc3c33f4e7c1a3d16b1c54d454775c0530",
+      "bounds": [
+        19,
+        8,
+        76,
+        92
+      ]
+    },
+    {
+      "actor": "belpina",
+      "action": "idle",
+      "direction": "down",
+      "frame": 2,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "5ad4d0a3c3427c26b602132f0f97f548308142b93937ac6c34f947a87a75e927",
+      "bounds": [
+        19,
+        8,
+        78,
+        92
+      ]
+    },
+    {
+      "actor": "belpina",
+      "action": "idle",
+      "direction": "down",
+      "frame": 3,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "a7c41848e361765cf8be196c9e8cf511cd7845ba6fb74d7400d576b02fa2e1ee",
+      "bounds": [
+        22,
+        8,
+        75,
+        92
+      ]
+    },
+    {
+      "actor": "belpina",
+      "action": "walk",
+      "direction": "down",
+      "frame": 0,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "25a9f15df7411611738bd4bea0622b6ae46164f0a2ecb12e7e4fd4d9b5235443",
+      "bounds": [
+        21,
+        8,
+        75,
+        92
+      ]
+    },
+    {
+      "actor": "belpina",
+      "action": "walk",
+      "direction": "down",
+      "frame": 1,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "13d1246120e004870a07201975a72f9125851d94f69132a7b8fb72471fcd241c",
+      "bounds": [
+        21,
+        8,
+        75,
+        92
+      ]
+    },
+    {
+      "actor": "belpina",
+      "action": "walk",
+      "direction": "down",
+      "frame": 2,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "f5946c735fb2462f2544f81c1e2de025b9b58ca26707235b84876b7c246dc00c",
+      "bounds": [
+        21,
+        8,
+        76,
+        92
+      ]
+    },
+    {
+      "actor": "belpina",
+      "action": "walk",
+      "direction": "down",
+      "frame": 3,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "88907fec5e401555f86d9e7805e83799f1aa81f878925a42dfa37452e6be0d64",
+      "bounds": [
+        21,
+        8,
+        75,
+        92
+      ]
+    },
+    {
+      "actor": "belpina",
+      "action": "walk",
+      "direction": "down",
+      "frame": 4,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "6ce8a9639208b90980e496eb5386bca19eeda40b3ac8cf54e2f05a6e4f92f87c",
+      "bounds": [
+        21,
+        8,
+        75,
+        92
+      ]
+    },
+    {
+      "actor": "belpina",
+      "action": "walk",
+      "direction": "down",
+      "frame": 5,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "4d0df5171f5035648dff3110a5651618a4124a6ffbcfff6b00ec9ee0fcc9446b",
+      "bounds": [
+        20,
+        8,
+        76,
+        92
+      ]
+    },
+    {
+      "actor": "belpina",
+      "action": "idle",
+      "direction": "left",
+      "frame": 0,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "4f0b45203dc5bfc1b7516b900500ddd0fc968f786702423882843fcb1f864b24",
+      "bounds": [
+        31,
+        8,
+        76,
+        92
+      ]
+    },
+    {
+      "actor": "belpina",
+      "action": "idle",
+      "direction": "left",
+      "frame": 1,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "55170cabda25488618c8c59df3a7fa47dbbdfa7be1c044e89615fcd4ed2901f8",
+      "bounds": [
+        31,
+        8,
+        75,
+        92
+      ]
+    },
+    {
+      "actor": "belpina",
+      "action": "idle",
+      "direction": "left",
+      "frame": 2,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "9da51f05150218f1c338e3b607052300db77035ea8fb582d4e90b21156020f1d",
+      "bounds": [
+        31,
+        8,
+        75,
+        92
+      ]
+    },
+    {
+      "actor": "belpina",
+      "action": "idle",
+      "direction": "left",
+      "frame": 3,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "06294f414a56afc34913e3eb75f4689b9f641d3022257068a8aba802b9dfaef6",
+      "bounds": [
+        31,
+        8,
+        76,
+        92
+      ]
+    },
+    {
+      "actor": "belpina",
+      "action": "walk",
+      "direction": "left",
+      "frame": 0,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "ba3ce75f4650346a93a4377fa2101f894ff135ed4e02b491b9e4b7df98889f6c",
+      "bounds": [
+        21,
+        8,
+        75,
+        92
+      ]
+    },
+    {
+      "actor": "belpina",
+      "action": "walk",
+      "direction": "left",
+      "frame": 1,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "8bb2ae152f690637fea5685dd50f9f3bcd5a15f54dd088f76c141a7e280e20ae",
+      "bounds": [
+        26,
+        8,
+        71,
+        92
+      ]
+    },
+    {
+      "actor": "belpina",
+      "action": "walk",
+      "direction": "left",
+      "frame": 2,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "1e6dfd704151fba0463ce757a91cb90e94f7f119ea7883f3a7a0da4eeb32ca05",
+      "bounds": [
+        25,
+        8,
+        71,
+        92
+      ]
+    },
+    {
+      "actor": "belpina",
+      "action": "walk",
+      "direction": "left",
+      "frame": 3,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "91327ddd8d42a85e18d83a4099bb75b3f2138124a0cb5961ab97b22a399d9122",
+      "bounds": [
+        22,
+        8,
+        74,
+        92
+      ]
+    },
+    {
+      "actor": "belpina",
+      "action": "walk",
+      "direction": "left",
+      "frame": 4,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "6ce715a58a8e32572944e16fb9ef6e64d299465fbd4bdb0fbf379d8cdd2ae15f",
+      "bounds": [
+        26,
+        8,
+        71,
+        92
+      ]
+    },
+    {
+      "actor": "belpina",
+      "action": "walk",
+      "direction": "left",
+      "frame": 5,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "c459e3d252a1eeb0997d1076637be5473c2aad9cad5f80a88a7bbb7a4432fc86",
+      "bounds": [
+        25,
+        8,
+        71,
+        92
+      ]
+    },
+    {
+      "actor": "belpina",
+      "action": "idle",
+      "direction": "up",
+      "frame": 0,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "e9d465933e6b66eed14a4ae3ebc20b15ba51fbe2506b94395d50fceafddcc448",
+      "bounds": [
+        25,
+        8,
+        72,
+        92
+      ]
+    },
+    {
+      "actor": "belpina",
+      "action": "idle",
+      "direction": "up",
+      "frame": 1,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "d790fd58eb34a559442dc8926190c3c2ee7ac0fc3cab6f9f8c5f3c6ff31a2040",
+      "bounds": [
+        25,
+        8,
+        72,
+        92
+      ]
+    },
+    {
+      "actor": "belpina",
+      "action": "idle",
+      "direction": "up",
+      "frame": 2,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "02c34896ac4a9bf0fcc3e399545f6f650788c41fe62bce2bbc153430228d0fa9",
+      "bounds": [
+        23,
+        8,
+        73,
+        92
+      ]
+    },
+    {
+      "actor": "belpina",
+      "action": "idle",
+      "direction": "up",
+      "frame": 3,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "3eb4a9821620b44b0aafac4f2c021797513e23b63dc87d24215d9982ecaf548c",
+      "bounds": [
+        25,
+        8,
+        71,
+        92
+      ]
+    },
+    {
+      "actor": "belpina",
+      "action": "walk",
+      "direction": "up",
+      "frame": 0,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "b9e989741aead9cc9d095374d46b7c238a7d3aec03eb257a115d599dd0e4b529",
+      "bounds": [
+        23,
+        8,
+        73,
+        92
+      ]
+    },
+    {
+      "actor": "belpina",
+      "action": "walk",
+      "direction": "up",
+      "frame": 1,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "2ab19030f170521af600ca8b59613ba4c1a54e4072f38d259a412471681261e4",
+      "bounds": [
+        23,
+        8,
+        73,
+        92
+      ]
+    },
+    {
+      "actor": "belpina",
+      "action": "walk",
+      "direction": "up",
+      "frame": 2,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "5e0242cdc1e0c8c760a93ece2c1496c68548e81da84d06a6d2851afd39118172",
+      "bounds": [
+        24,
+        8,
+        73,
+        92
+      ]
+    },
+    {
+      "actor": "belpina",
+      "action": "walk",
+      "direction": "up",
+      "frame": 3,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "f36629f37f3fadfcb240df1189bb4acd5ea9bd11f2b9994d8b4fdefdde1b304f",
+      "bounds": [
+        23,
+        8,
+        73,
+        92
+      ]
+    },
+    {
+      "actor": "belpina",
+      "action": "walk",
+      "direction": "up",
+      "frame": 4,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "210e560474e2806e41a17988df915f315b38c1da21180ebfc91a3226cbc21da3",
+      "bounds": [
+        23,
+        8,
+        73,
+        92
+      ]
+    },
+    {
+      "actor": "belpina",
+      "action": "walk",
+      "direction": "up",
+      "frame": 5,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "1d54834667af5bbc3fbab320820e1ceca3898cdef94e546d90b31c4e030a71b7",
+      "bounds": [
+        24,
+        8,
+        73,
+        92
+      ]
+    },
+    {
+      "actor": "belpina",
+      "action": "idle",
+      "direction": "right",
+      "frame": 0,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "d40151bb3d7024163e262279f72aca0456d3ffb89d17a8ee41bca24358b0b5ff",
+      "bounds": [
+        19,
+        8,
+        63,
+        92
+      ]
+    },
+    {
+      "actor": "belpina",
+      "action": "idle",
+      "direction": "right",
+      "frame": 1,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "eba3ef41d728ffef092da4b307f4de286f393e126acb57b79b66422787cdcd20",
+      "bounds": [
+        19,
+        8,
+        63,
+        92
+      ]
+    },
+    {
+      "actor": "belpina",
+      "action": "idle",
+      "direction": "right",
+      "frame": 2,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "985853e7ac09b371216df29bbb998de0174e0df517088d36031b9acab2b341b7",
+      "bounds": [
+        18,
+        8,
+        63,
+        92
+      ]
+    },
+    {
+      "actor": "belpina",
+      "action": "idle",
+      "direction": "right",
+      "frame": 3,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "2c1b448e419ec63981afebca1c66d3b808489a238a9ef05b61816ae805ed0116",
+      "bounds": [
+        19,
+        8,
+        63,
+        92
+      ]
+    },
+    {
+      "actor": "belpina",
+      "action": "walk",
+      "direction": "right",
+      "frame": 0,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "b9a5f48c148c6464cc7f76eb9372707d452e69cf491073148ea44933695bb918",
+      "bounds": [
+        23,
+        8,
+        74,
+        92
+      ]
+    },
+    {
+      "actor": "belpina",
+      "action": "walk",
+      "direction": "right",
+      "frame": 1,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "880d6dbf5fd8e29d117f42ded395a452359f61e78d5777505d5285562bf32182",
+      "bounds": [
+        26,
+        8,
+        70,
+        92
+      ]
+    },
+    {
+      "actor": "belpina",
+      "action": "walk",
+      "direction": "right",
+      "frame": 2,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "ff17fcf364d0095a84887c097bf173eaa2012382c452f08f0b62d4d90cfb455a",
+      "bounds": [
+        27,
+        8,
+        70,
+        92
+      ]
+    },
+    {
+      "actor": "belpina",
+      "action": "walk",
+      "direction": "right",
+      "frame": 3,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "000398672770415c4e6d5ceeedb1c68dc93bfd1d262dd6181ddc00a19cf217a5",
+      "bounds": [
+        23,
+        8,
+        74,
+        92
+      ]
+    },
+    {
+      "actor": "belpina",
+      "action": "walk",
+      "direction": "right",
+      "frame": 4,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "8a49f20a4d787468f03c24d80ccb3b27880a951dc949e056ff01a3800b64bab2",
+      "bounds": [
+        26,
+        8,
+        70,
+        92
+      ]
+    },
+    {
+      "actor": "belpina",
+      "action": "walk",
+      "direction": "right",
+      "frame": 5,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "c1f230594c141dff9a9a1e0649a606eafcbca902011868386f4bc0a2b17c6d77",
+      "bounds": [
+        27,
+        8,
+        70,
+        92
+      ]
+    },
+    {
+      "actor": "marta",
+      "action": "idle",
+      "direction": "down",
+      "frame": 0,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "db83f3ee39998c6ff7559df6198e1dfe6bdb8035d82142088b8b6e03a74e78f7",
+      "bounds": [
+        27,
+        8,
+        74,
+        92
+      ]
+    },
+    {
+      "actor": "marta",
+      "action": "idle",
+      "direction": "down",
+      "frame": 1,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "d226ac7537ee4d7a9bdb96e64464101345b23a29321848f14afa2a3cfc0574e6",
+      "bounds": [
+        27,
+        8,
+        73,
+        92
+      ]
+    },
+    {
+      "actor": "marta",
+      "action": "idle",
+      "direction": "down",
+      "frame": 2,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "4f8f78c4077931c4f5956ab915e69b62eecaae7232eace2d183c150c752c25be",
+      "bounds": [
+        27,
+        8,
+        73,
+        92
+      ]
+    },
+    {
+      "actor": "marta",
+      "action": "idle",
+      "direction": "down",
+      "frame": 3,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "1f1e037999e34b4178fedd1e285c57f78bc66af1b66a774e705fbafa1fd8e73d",
+      "bounds": [
+        27,
+        8,
+        74,
+        92
+      ]
+    },
+    {
+      "actor": "marta",
+      "action": "walk",
+      "direction": "down",
+      "frame": 0,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "67642ec0307416d9a9f20b5ba529c075722310cbd543d160ba842d4efdcc29a5",
+      "bounds": [
+        25,
+        8,
+        71,
+        92
+      ]
+    },
+    {
+      "actor": "marta",
+      "action": "walk",
+      "direction": "down",
+      "frame": 1,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "17fbb1355e0d1a5163333ab05d14b3807b84cdf8cd0896dc63564c50f0fa7b39",
+      "bounds": [
+        25,
+        8,
+        72,
+        92
+      ]
+    },
+    {
+      "actor": "marta",
+      "action": "walk",
+      "direction": "down",
+      "frame": 2,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "a71c0348fbf3ceaf269a06e92490f36b47a79e1fbed1f9502567aa3e03a421d6",
+      "bounds": [
+        25,
+        8,
+        72,
+        92
+      ]
+    },
+    {
+      "actor": "marta",
+      "action": "walk",
+      "direction": "down",
+      "frame": 3,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "099c40b934f21701185aca1697c5050f18eb027caa6674bc00f786e7ace696eb",
+      "bounds": [
+        26,
+        8,
+        71,
+        92
+      ]
+    },
+    {
+      "actor": "marta",
+      "action": "walk",
+      "direction": "down",
+      "frame": 4,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "dbffe28ea2fe292b01980c4a1b9448807b2aad0973ca949bdfdf0a2205ab6f7b",
+      "bounds": [
+        25,
+        8,
+        71,
+        92
+      ]
+    },
+    {
+      "actor": "marta",
+      "action": "walk",
+      "direction": "down",
+      "frame": 5,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "e9d45deb60b26b5d308a5bbdf786f42449e050b8180c293ef91e73fd7cde6149",
+      "bounds": [
+        26,
+        7,
+        70,
+        92
+      ]
+    },
+    {
+      "actor": "marta",
+      "action": "idle",
+      "direction": "left",
+      "frame": 0,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "bad3bd94b3f0f2abd1cc8e9eea0775d0283d62db2800f70adea826a70911edb8",
+      "bounds": [
+        32,
+        8,
+        73,
+        92
+      ]
+    },
+    {
+      "actor": "marta",
+      "action": "idle",
+      "direction": "left",
+      "frame": 1,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "05c2ed75b8db6f6bc8e4f3d4c4494f14c7ed745e771f608563b6682a879990de",
+      "bounds": [
+        32,
+        8,
+        73,
+        92
+      ]
+    },
+    {
+      "actor": "marta",
+      "action": "idle",
+      "direction": "left",
+      "frame": 2,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "d9ce4278aad624dcd41927ff099f942cf6ea2b6a8e512a67eeff80be23c8b952",
+      "bounds": [
+        33,
+        8,
+        74,
+        92
+      ]
+    },
+    {
+      "actor": "marta",
+      "action": "idle",
+      "direction": "left",
+      "frame": 3,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "c8a462bc0b181218a03077f8ee8bf96d2828eab58a1aab911cf069431ff4d3b7",
+      "bounds": [
+        32,
+        8,
+        73,
+        92
+      ]
+    },
+    {
+      "actor": "marta",
+      "action": "walk",
+      "direction": "left",
+      "frame": 0,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "8e504160f84b74f2482d758a3a538799107adcef5f5a05a866d019e1cfc9a563",
+      "bounds": [
+        25,
+        8,
+        72,
+        92
+      ]
+    },
+    {
+      "actor": "marta",
+      "action": "walk",
+      "direction": "left",
+      "frame": 1,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "32c2b102c01e6f3b6bcf5e2fa135a153ce3d9c1e31d74ea5f54f4d67ceddbe4f",
+      "bounds": [
+        28,
+        8,
+        69,
+        92
+      ]
+    },
+    {
+      "actor": "marta",
+      "action": "walk",
+      "direction": "left",
+      "frame": 2,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "d449b0d5422460dbe606a3e25b89accc6822c391d0abd90e11afec30ad4d4194",
+      "bounds": [
+        29,
+        8,
+        68,
+        92
+      ]
+    },
+    {
+      "actor": "marta",
+      "action": "walk",
+      "direction": "left",
+      "frame": 3,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "7303d53d3422058a25ec8ab09071f165ea7e50789140c31f771e932484c974bd",
+      "bounds": [
+        24,
+        8,
+        72,
+        92
+      ]
+    },
+    {
+      "actor": "marta",
+      "action": "walk",
+      "direction": "left",
+      "frame": 4,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "e4f34ba9a1c2c017978900517602d2cd7c989214e29e4e02706d431ab390fe45",
+      "bounds": [
+        24,
+        8,
+        73,
+        92
+      ]
+    },
+    {
+      "actor": "marta",
+      "action": "walk",
+      "direction": "left",
+      "frame": 5,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "1aa941f536bd181227e17030fc1ad605d388f3488331661f370256258972094d",
+      "bounds": [
+        25,
+        8,
+        70,
+        92
+      ]
+    },
+    {
+      "actor": "marta",
+      "action": "idle",
+      "direction": "up",
+      "frame": 0,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "74cee724b105502c163b59b0b9c212efe907518c08d23681796d91b9ef60f7b5",
+      "bounds": [
+        28,
+        8,
+        68,
+        92
+      ]
+    },
+    {
+      "actor": "marta",
+      "action": "idle",
+      "direction": "up",
+      "frame": 1,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "bafa3b9f887233f0d58ee81ffba6aace432535d0b7b494aa560880c55792d869",
+      "bounds": [
+        28,
+        8,
+        68,
+        92
+      ]
+    },
+    {
+      "actor": "marta",
+      "action": "idle",
+      "direction": "up",
+      "frame": 2,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "c6eecaef9bc8abcdcb1a632ae6d009f0367bbab76a3b9472c60a4b422dd9f81c",
+      "bounds": [
+        28,
+        7,
+        69,
+        92
+      ]
+    },
+    {
+      "actor": "marta",
+      "action": "idle",
+      "direction": "up",
+      "frame": 3,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "bd980440180f74012c473cabb5e4f32371234ef6bac7e945bcd7491e6b2f83dc",
+      "bounds": [
+        28,
+        8,
+        68,
+        92
+      ]
+    },
+    {
+      "actor": "marta",
+      "action": "walk",
+      "direction": "up",
+      "frame": 0,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "162da8d5fe53a6bda43c7634ed00da1b75fb6e7ce3bf5220ee9a0b132cd19ab6",
+      "bounds": [
+        33,
+        8,
+        64,
+        92
+      ]
+    },
+    {
+      "actor": "marta",
+      "action": "walk",
+      "direction": "up",
+      "frame": 1,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "f8c7725fd9b543dd77b2f9466928d928f7aec6a4e838f1e24f3554a130e63336",
+      "bounds": [
+        32,
+        8,
+        64,
+        92
+      ]
+    },
+    {
+      "actor": "marta",
+      "action": "walk",
+      "direction": "up",
+      "frame": 2,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "d7a772672851a42c2c58ee98131fad98b9c8c563c7acd22b6fc59727e675e6ac",
+      "bounds": [
+        33,
+        8,
+        64,
+        92
+      ]
+    },
+    {
+      "actor": "marta",
+      "action": "walk",
+      "direction": "up",
+      "frame": 3,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "c041e73243ff1688be75e3a1f11bfd3c9549dc1c3d7d035683f5829084ba5d06",
+      "bounds": [
+        33,
+        8,
+        63,
+        92
+      ]
+    },
+    {
+      "actor": "marta",
+      "action": "walk",
+      "direction": "up",
+      "frame": 4,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "b37f8053403bca7fcaaef3eab4968baf6234381ad11ed54deb2957e3c2b6c31b",
+      "bounds": [
+        33,
+        8,
+        64,
+        92
+      ]
+    },
+    {
+      "actor": "marta",
+      "action": "walk",
+      "direction": "up",
+      "frame": 5,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "a325ea2ef03fdf2ea1220d54768545711ab773612ad09980fa609c2bd1aa34e6",
+      "bounds": [
+        32,
+        8,
+        64,
+        92
+      ]
+    },
+    {
+      "actor": "marta",
+      "action": "idle",
+      "direction": "right",
+      "frame": 0,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "23c5d7d43bb645b745b4f285d684d3998a030a721457d33afe36cdc82a5358fd",
+      "bounds": [
+        21,
+        8,
+        64,
+        92
+      ]
+    },
+    {
+      "actor": "marta",
+      "action": "idle",
+      "direction": "right",
+      "frame": 1,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "e7040cd0a76ddd772cb8d857b45369888547efc0548582ce743af0a3f1d2c106",
+      "bounds": [
+        21,
+        8,
+        64,
+        92
+      ]
+    },
+    {
+      "actor": "marta",
+      "action": "idle",
+      "direction": "right",
+      "frame": 2,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "7fbe2c0be5f6cd8b465a63c5494a3f568527b49b31a3c0e44b0502d4b8720899",
+      "bounds": [
+        22,
+        8,
+        64,
+        92
+      ]
+    },
+    {
+      "actor": "marta",
+      "action": "idle",
+      "direction": "right",
+      "frame": 3,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "94915c97648f356b386d7d17e96876356bc4b8f1396045e27bf9194ac8e88f2d",
+      "bounds": [
+        21,
+        8,
+        64,
+        92
+      ]
+    },
+    {
+      "actor": "marta",
+      "action": "walk",
+      "direction": "right",
+      "frame": 0,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "be2ee30426ac0d886adadf7639d3397d7c99982fee31ae15498f63a63abdc659",
+      "bounds": [
+        25,
+        8,
+        71,
+        92
+      ]
+    },
+    {
+      "actor": "marta",
+      "action": "walk",
+      "direction": "right",
+      "frame": 1,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "1d879be1b6865ca401e6099df4604c6d5c4eca5fef8a04b0998c8080e1028251",
+      "bounds": [
+        27,
+        8,
+        70,
+        92
+      ]
+    },
+    {
+      "actor": "marta",
+      "action": "walk",
+      "direction": "right",
+      "frame": 2,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "a6d7d6a3fc46939c0538b1fdd75cf4bd3456c40064a465cf3b7bb4eadd10ad6e",
+      "bounds": [
+        27,
+        8,
+        69,
+        92
+      ]
+    },
+    {
+      "actor": "marta",
+      "action": "walk",
+      "direction": "right",
+      "frame": 3,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "2db6d92d0cc9cab219a09618c3ecf2f041c108469e1ab5473f2350dd63c1c803",
+      "bounds": [
+        24,
+        8,
+        73,
+        92
+      ]
+    },
+    {
+      "actor": "marta",
+      "action": "walk",
+      "direction": "right",
+      "frame": 4,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "a316f36371e3f93bb26446d5ab77c9df98f4f07866ed242c6a2f09fe73d91c51",
+      "bounds": [
+        26,
+        8,
+        70,
+        92
+      ]
+    },
+    {
+      "actor": "marta",
+      "action": "walk",
+      "direction": "right",
+      "frame": 5,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "49da95bbf4e5b2b263fc2a4d64b74b280ce8730660b7c32f32fdca0550044b7c",
+      "bounds": [
+        26,
+        8,
+        70,
+        92
+      ]
+    },
+    {
+      "actor": "bram",
+      "action": "idle",
+      "direction": "down",
+      "frame": 0,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "dae1c32badbd777abda351082ee8ee38955f4aace0bbfc1272348107be5015f2",
+      "bounds": [
+        23,
+        8,
+        72,
+        92
+      ]
+    },
+    {
+      "actor": "bram",
+      "action": "idle",
+      "direction": "down",
+      "frame": 1,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "b09cb5edf5938e18c0909fc4f686d869273239a8c606728544846f6783e18fdc",
+      "bounds": [
+        23,
+        8,
+        73,
+        92
+      ]
+    },
+    {
+      "actor": "bram",
+      "action": "idle",
+      "direction": "down",
+      "frame": 2,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "9634ce560a3cff00adc2b67eb525daa9a882c2bfa14bfcdaa73d5c1110372e9e",
+      "bounds": [
+        23,
+        8,
+        73,
+        92
+      ]
+    },
+    {
+      "actor": "bram",
+      "action": "idle",
+      "direction": "down",
+      "frame": 3,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "f73349170da5163bf7c26250353418ebb112052d1d91094f95e2d37c742229db",
+      "bounds": [
+        23,
+        8,
+        73,
+        92
+      ]
+    },
+    {
+      "actor": "bram",
+      "action": "walk",
+      "direction": "down",
+      "frame": 0,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "adc5f75fa356b28b07f2ffa0e7ec830e87f037cfe5574a0d8280d88cb97b35b5",
+      "bounds": [
+        23,
+        7,
+        74,
+        92
+      ]
+    },
+    {
+      "actor": "bram",
+      "action": "walk",
+      "direction": "down",
+      "frame": 1,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "9be1a94e78abeba7d265abf67e5502124a43959a83fdb88f3dd172c18a3e60ba",
+      "bounds": [
+        25,
+        8,
+        72,
+        92
+      ]
+    },
+    {
+      "actor": "bram",
+      "action": "walk",
+      "direction": "down",
+      "frame": 2,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "215f29fca43444d8b7b1cf5d9586c23c3cb330a756c3f434d5c5b1710a2b09b9",
+      "bounds": [
+        23,
+        8,
+        74,
+        92
+      ]
+    },
+    {
+      "actor": "bram",
+      "action": "walk",
+      "direction": "down",
+      "frame": 3,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "9aebfe7060348146f6eaf9e711d3c5e71fc4d6824d6a8cb3adda0038ad09f182",
+      "bounds": [
+        23,
+        8,
+        73,
+        92
+      ]
+    },
+    {
+      "actor": "bram",
+      "action": "walk",
+      "direction": "down",
+      "frame": 4,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "55d0fbb4ca75c1c57ba90bc8c60c9d068eaa02a04f6c1d75e4916859216bb06b",
+      "bounds": [
+        23,
+        8,
+        73,
+        92
+      ]
+    },
+    {
+      "actor": "bram",
+      "action": "walk",
+      "direction": "down",
+      "frame": 5,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "69f156edcdd8105480e9ddc4c5c498167e0616c6a4165184c643d59f5a5caf58",
+      "bounds": [
+        23,
+        8,
+        73,
+        92
+      ]
+    },
+    {
+      "actor": "bram",
+      "action": "idle",
+      "direction": "left",
+      "frame": 0,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "a1bf9bc05b7df87571ca58611b08a3d75d0a1dc0a58157e6b336b1e24dbdce19",
+      "bounds": [
+        31,
+        9,
+        70,
+        92
+      ]
+    },
+    {
+      "actor": "bram",
+      "action": "idle",
+      "direction": "left",
+      "frame": 1,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "13462c9ce42d5b22efbf1fc9ffa83fe85046df044f95fe1bca9afc676093bd80",
+      "bounds": [
+        31,
+        8,
+        71,
+        92
+      ]
+    },
+    {
+      "actor": "bram",
+      "action": "idle",
+      "direction": "left",
+      "frame": 2,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "743d4079d0007c5a04bda596d839059296c9e752933f4cc7b28f7848cc53e8ed",
+      "bounds": [
+        31,
+        7,
+        69,
+        92
+      ]
+    },
+    {
+      "actor": "bram",
+      "action": "idle",
+      "direction": "left",
+      "frame": 3,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "9652f883cda97083baaff2f9c9ce73b00ec831b68ffcf0518e851c83e7cbd329",
+      "bounds": [
+        31,
+        8,
+        69,
+        92
+      ]
+    },
+    {
+      "actor": "bram",
+      "action": "walk",
+      "direction": "left",
+      "frame": 0,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "7f97d9611f5692f8fd7c844974b699659cf87fad53ba71070dbcf9a8f0b0d0c3",
+      "bounds": [
+        24,
+        8,
+        73,
+        92
+      ]
+    },
+    {
+      "actor": "bram",
+      "action": "walk",
+      "direction": "left",
+      "frame": 1,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "47c95169bf36aa59724b2ea30755aef2adf169903c648813868122a210f60c9e",
+      "bounds": [
+        30,
+        8,
+        67,
+        92
+      ]
+    },
+    {
+      "actor": "bram",
+      "action": "walk",
+      "direction": "left",
+      "frame": 2,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "a66a6798a4494a296f95fbaa35ca860837f45b1a4b55dccf12648746ccb721c3",
+      "bounds": [
+        31,
+        8,
+        65,
+        92
+      ]
+    },
+    {
+      "actor": "bram",
+      "action": "walk",
+      "direction": "left",
+      "frame": 3,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "d044357d01653f1005299b9675557d35318e840ef9a67c8ebcd565849dc68fd4",
+      "bounds": [
+        22,
+        8,
+        75,
+        92
+      ]
+    },
+    {
+      "actor": "bram",
+      "action": "walk",
+      "direction": "left",
+      "frame": 4,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "3bcb849aa7a9faf20a1a168b65d51a0397c359b4de8bbbe8aeab53028d8bdeb0",
+      "bounds": [
+        29,
+        8,
+        68,
+        92
+      ]
+    },
+    {
+      "actor": "bram",
+      "action": "walk",
+      "direction": "left",
+      "frame": 5,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "902c7e7ad85546b7d0bef82ca2832257505d53538386a79825e2fb70779ef069",
+      "bounds": [
+        27,
+        8,
+        70,
+        92
+      ]
+    },
+    {
+      "actor": "bram",
+      "action": "idle",
+      "direction": "up",
+      "frame": 0,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "45fe0c31ef096e84e02357bc796402d9689df0c0e10417da5c71b19bf38f83e8",
+      "bounds": [
+        24,
+        8,
+        72,
+        92
+      ]
+    },
+    {
+      "actor": "bram",
+      "action": "idle",
+      "direction": "up",
+      "frame": 1,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "f79c9dabee092c11f0f479ccf4c6e806cbe644fd42447556808c909c9a678710",
+      "bounds": [
+        24,
+        8,
+        72,
+        92
+      ]
+    },
+    {
+      "actor": "bram",
+      "action": "idle",
+      "direction": "up",
+      "frame": 2,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "2a718e40607cb73cc4a8659ec5585a2386cfdad44dceafd9609213af33b40a59",
+      "bounds": [
+        24,
+        7,
+        73,
+        92
+      ]
+    },
+    {
+      "actor": "bram",
+      "action": "idle",
+      "direction": "up",
+      "frame": 3,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "c5bdff41806f326c56ffdc8794845bfdcd25fc50dae13391a5ca43d0180c4ec3",
+      "bounds": [
+        24,
+        8,
+        72,
+        92
+      ]
+    },
+    {
+      "actor": "bram",
+      "action": "walk",
+      "direction": "up",
+      "frame": 0,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "f4ee2ed2825a59e548672a488346709d61eb3e5aeaa400fbf8bc9b646a724ec5",
+      "bounds": [
+        24,
+        8,
+        73,
+        92
+      ]
+    },
+    {
+      "actor": "bram",
+      "action": "walk",
+      "direction": "up",
+      "frame": 1,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "753d15fe9dfd8767501b6e85ba9676869035a7b2557a7844ef30d74c3e308627",
+      "bounds": [
+        24,
+        8,
+        72,
+        92
+      ]
+    },
+    {
+      "actor": "bram",
+      "action": "walk",
+      "direction": "up",
+      "frame": 2,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "60d0f602a0ce7eb408c9861bf49bc12a6c99f33f547783f9201199971d050a03",
+      "bounds": [
+        24,
+        8,
+        72,
+        92
+      ]
+    },
+    {
+      "actor": "bram",
+      "action": "walk",
+      "direction": "up",
+      "frame": 3,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "c8002f3ce9b747caf7b1762ca45894d8432945c7ef6fb58e1047995b6b10f604",
+      "bounds": [
+        22,
+        8,
+        74,
+        92
+      ]
+    },
+    {
+      "actor": "bram",
+      "action": "walk",
+      "direction": "up",
+      "frame": 4,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "b6bb96eb8e4bf3185283b344c973b99f37bd945a42b83638f6af19f31ce92536",
+      "bounds": [
+        23,
+        8,
+        74,
+        92
+      ]
+    },
+    {
+      "actor": "bram",
+      "action": "walk",
+      "direction": "up",
+      "frame": 5,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "06fdb29bf88126d55a05f896b321beb8a15c7ccd6a7ceafa62d4cadc47fb6643",
+      "bounds": [
+        24,
+        8,
+        72,
+        92
+      ]
+    },
+    {
+      "actor": "bram",
+      "action": "idle",
+      "direction": "right",
+      "frame": 0,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "d59d0b3c3843527e0033dd485a5d0ba22892241939b0d0f8cb2e9c9bcc00e05a",
+      "bounds": [
+        29,
+        8,
+        63,
+        92
+      ]
+    },
+    {
+      "actor": "bram",
+      "action": "idle",
+      "direction": "right",
+      "frame": 1,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "6b71b11fc88a3c2380a5ea3e92a1d3cda8cff554dfa4175fcb08d79cab0e20aa",
+      "bounds": [
+        29,
+        8,
+        63,
+        92
+      ]
+    },
+    {
+      "actor": "bram",
+      "action": "idle",
+      "direction": "right",
+      "frame": 2,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "81f91ff6031ec74ac22e0e16b1c2e5be04defc719436ca1b3ef25a57f376c879",
+      "bounds": [
+        29,
+        8,
+        63,
+        92
+      ]
+    },
+    {
+      "actor": "bram",
+      "action": "idle",
+      "direction": "right",
+      "frame": 3,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "d3016eb1f96b9d4e644095915f3c96a1b6758bca348d6dae29aa189f7fa8bc0c",
+      "bounds": [
+        29,
+        8,
+        63,
+        92
+      ]
+    },
+    {
+      "actor": "bram",
+      "action": "walk",
+      "direction": "right",
+      "frame": 0,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "b0805fbb7e7233000c65f1703723710897adac302ea7eda9d46069e4e3fd7278",
+      "bounds": [
+        24,
+        8,
+        72,
+        92
+      ]
+    },
+    {
+      "actor": "bram",
+      "action": "walk",
+      "direction": "right",
+      "frame": 1,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "46a67eeae5cf1cf0abda32d0163555965de06a411cce84f61a015a874b1fade2",
+      "bounds": [
+        30,
+        8,
+        67,
+        92
+      ]
+    },
+    {
+      "actor": "bram",
+      "action": "walk",
+      "direction": "right",
+      "frame": 2,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "d3337fecf91f597d38ea7bb45433580eeb6b3b5e4754e4a681160c23ff76c58b",
+      "bounds": [
+        31,
+        8,
+        66,
+        92
+      ]
+    },
+    {
+      "actor": "bram",
+      "action": "walk",
+      "direction": "right",
+      "frame": 3,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "39b7e1e4882c9fc8b6d0ff749005319a3a1ced2d2684cd40851cbb814074f94a",
+      "bounds": [
+        23,
+        8,
+        74,
+        92
+      ]
+    },
+    {
+      "actor": "bram",
+      "action": "walk",
+      "direction": "right",
+      "frame": 4,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "c1eccc54c002b7f56aac5217088f62a68c435a98719b640f64e3e25a8515948b",
+      "bounds": [
+        28,
+        8,
+        69,
+        92
+      ]
+    },
+    {
+      "actor": "bram",
+      "action": "walk",
+      "direction": "right",
+      "frame": 5,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "0f3343a3593ba00d4adf471a64b1754062345e564f23cad7895007d92bba8548",
+      "bounds": [
+        31,
+        8,
+        66,
+        92
+      ]
+    },
+    {
+      "actor": "kyle",
+      "action": "idle",
+      "direction": "down",
+      "frame": 0,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "4b84ef7df40330bcf812ac3da87d6b5b008c45c7426913b9339594262b709cb2",
+      "bounds": [
+        30,
+        8,
+        66,
+        92
+      ]
+    },
+    {
+      "actor": "kyle",
+      "action": "idle",
+      "direction": "down",
+      "frame": 1,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "ae5cb65ba90d94830f9e06bbaf64b7f1b288dc571770ca76010ab8724e708696",
+      "bounds": [
+        29,
+        8,
+        67,
+        92
+      ]
+    },
+    {
+      "actor": "kyle",
+      "action": "idle",
+      "direction": "down",
+      "frame": 2,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "5920e0063b292ce77fab6e6c3ded2dd1cecbacb9690c7a2d1b05424fca3e9678",
+      "bounds": [
+        30,
+        7,
+        66,
+        92
+      ]
+    },
+    {
+      "actor": "kyle",
+      "action": "idle",
+      "direction": "down",
+      "frame": 3,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "6d6eac85a515402fe44838aa08fcade1cc4c6a3df4cd40f35c9223b22fed00f9",
+      "bounds": [
+        30,
+        10,
+        65,
+        92
+      ]
+    },
+    {
+      "actor": "kyle",
+      "action": "walk",
+      "direction": "down",
+      "frame": 0,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "5b28ce2eb78aab20e1dc0339c85521edddd848d81cbc6354f7d8a0a6b1475606",
+      "bounds": [
+        31,
+        8,
+        67,
+        92
+      ]
+    },
+    {
+      "actor": "kyle",
+      "action": "walk",
+      "direction": "down",
+      "frame": 1,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "cbe1c3b9abc6eb98bee60eca829e9e539344d9ada21381d03935d2452fd82cf1",
+      "bounds": [
+        30,
+        8,
+        66,
+        92
+      ]
+    },
+    {
+      "actor": "kyle",
+      "action": "walk",
+      "direction": "down",
+      "frame": 2,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "d1c3ac99e2fc7d8b859e9bdc79e8edf6fbba882889b2849c69bd24da53ba9476",
+      "bounds": [
+        30,
+        8,
+        66,
+        92
+      ]
+    },
+    {
+      "actor": "kyle",
+      "action": "walk",
+      "direction": "down",
+      "frame": 3,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "faf5bcf64a6ae88ade1d2be2f9c8587996b5c3a8960cd2488952bd18b008517e",
+      "bounds": [
+        30,
+        8,
+        66,
+        92
+      ]
+    },
+    {
+      "actor": "kyle",
+      "action": "walk",
+      "direction": "down",
+      "frame": 4,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "e1410e29c01cfa07235391076fe6d25ffd5c8596964f15b6e887d98d29a5b9cf",
+      "bounds": [
+        30,
+        8,
+        66,
+        92
+      ]
+    },
+    {
+      "actor": "kyle",
+      "action": "walk",
+      "direction": "down",
+      "frame": 5,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "8d873cafd4a6538362f0eee37eefc7fc7e2b79eb027b7023ef69233d3be5a64c",
+      "bounds": [
+        30,
+        8,
+        66,
+        92
+      ]
+    },
+    {
+      "actor": "kyle",
+      "action": "idle",
+      "direction": "left",
+      "frame": 0,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "5ba70055569b8b1faabdfad69a64f7637e9354ac93a60a70556ca8c22bf554e9",
+      "bounds": [
+        34,
+        8,
+        69,
+        92
+      ]
+    },
+    {
+      "actor": "kyle",
+      "action": "idle",
+      "direction": "left",
+      "frame": 1,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "5f453be0f55b428013e8394206aff834543535596a94c615a56c31884385b6e4",
+      "bounds": [
+        34,
+        8,
+        69,
+        92
+      ]
+    },
+    {
+      "actor": "kyle",
+      "action": "idle",
+      "direction": "left",
+      "frame": 2,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "860d4527b945e103cbfb54b6389061962e7b16cd128bad61fd963580905e6922",
+      "bounds": [
+        34,
+        8,
+        69,
+        92
+      ]
+    },
+    {
+      "actor": "kyle",
+      "action": "idle",
+      "direction": "left",
+      "frame": 3,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "3ceb8ba1e553a02837623d7339b4d50915e198d61adfee61e7f37c7aca772ad5",
+      "bounds": [
+        34,
+        8,
+        69,
+        92
+      ]
+    },
+    {
+      "actor": "kyle",
+      "action": "walk",
+      "direction": "left",
+      "frame": 0,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "084a88294221ea7eb136686443a97e4879c5bc1fce6e0795735aa988e61edcb5",
+      "bounds": [
+        26,
+        8,
+        70,
+        92
+      ]
+    },
+    {
+      "actor": "kyle",
+      "action": "walk",
+      "direction": "left",
+      "frame": 1,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "526614be50f529d47f739027d8e140e4b6286e788739d53319a1f01801ac48b4",
+      "bounds": [
+        30,
+        8,
+        66,
+        92
+      ]
+    },
+    {
+      "actor": "kyle",
+      "action": "walk",
+      "direction": "left",
+      "frame": 2,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "6247cf2ceda293360d0a28810187ab01bda9906cb117b1be5c7a50fe5b820468",
+      "bounds": [
+        30,
+        8,
+        66,
+        92
+      ]
+    },
+    {
+      "actor": "kyle",
+      "action": "walk",
+      "direction": "left",
+      "frame": 3,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "95f05986cd5c09087bfcfd722429d929bb9f67943e7d071a36f60a115a43e481",
+      "bounds": [
+        23,
+        8,
+        74,
+        92
+      ]
+    },
+    {
+      "actor": "kyle",
+      "action": "walk",
+      "direction": "left",
+      "frame": 4,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "54af42b22714918e420404835575d7606951bffe7958c9d210b3962e46dbe80d",
+      "bounds": [
+        28,
+        8,
+        68,
+        92
+      ]
+    },
+    {
+      "actor": "kyle",
+      "action": "walk",
+      "direction": "left",
+      "frame": 5,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "c39b7068e6ecf1d11b30112843f8bbe18b9c18ae3f8161ce70d217c5fb513daf",
+      "bounds": [
+        25,
+        8,
+        71,
+        92
+      ]
+    },
+    {
+      "actor": "kyle",
+      "action": "idle",
+      "direction": "up",
+      "frame": 0,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "0986701cdb43f4ad1a21b0c597b9c25bf3129a6c8d937290ff64309d4cb34a7d",
+      "bounds": [
+        30,
+        8,
+        66,
+        92
+      ]
+    },
+    {
+      "actor": "kyle",
+      "action": "idle",
+      "direction": "up",
+      "frame": 1,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "0fd68500dae2c9bcff5f1b949ec29ebfe0e8c33983fdfa32aeda7bc04ca8b9c5",
+      "bounds": [
+        29,
+        8,
+        67,
+        92
+      ]
+    },
+    {
+      "actor": "kyle",
+      "action": "idle",
+      "direction": "up",
+      "frame": 2,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "120acfbb78e104969350284810f542db4d914b570cf80599d18ad08ceeefc045",
+      "bounds": [
+        30,
+        8,
+        67,
+        92
+      ]
+    },
+    {
+      "actor": "kyle",
+      "action": "idle",
+      "direction": "up",
+      "frame": 3,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "332f849872e35f096afa59fb1a6e7294b56c3ae0807a5676cd6aafffc93af3a2",
+      "bounds": [
+        30,
+        8,
+        67,
+        92
+      ]
+    },
+    {
+      "actor": "kyle",
+      "action": "walk",
+      "direction": "up",
+      "frame": 0,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "1ffa27f75456dabad1750dd9816d50a08d6080121cf3e5ee42bba3181b127777",
+      "bounds": [
+        30,
+        8,
+        66,
+        92
+      ]
+    },
+    {
+      "actor": "kyle",
+      "action": "walk",
+      "direction": "up",
+      "frame": 1,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "780a660f175974f1966ad77a6729684ba80716000eb3235d6a0839e91ce655b2",
+      "bounds": [
+        31,
+        8,
+        65,
+        92
+      ]
+    },
+    {
+      "actor": "kyle",
+      "action": "walk",
+      "direction": "up",
+      "frame": 2,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "17e000e56c3a4535d744879bf5b482891c694c6856dda633f13b1174b1d42373",
+      "bounds": [
+        30,
+        8,
+        66,
+        92
+      ]
+    },
+    {
+      "actor": "kyle",
+      "action": "walk",
+      "direction": "up",
+      "frame": 3,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "747c851a7046cc001c61adef25fb780a666c61ac67c6e9ec02c72aa715da9d4e",
+      "bounds": [
+        30,
+        8,
+        66,
+        92
+      ]
+    },
+    {
+      "actor": "kyle",
+      "action": "walk",
+      "direction": "up",
+      "frame": 4,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "bc10c339e5b2dffb76e46e6832d79a51fce0b97e11fdf8de0f3b54a708d74459",
+      "bounds": [
+        31,
+        10,
+        66,
+        92
+      ]
+    },
+    {
+      "actor": "kyle",
+      "action": "walk",
+      "direction": "up",
+      "frame": 5,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "94ebb36bc51700b0e4c61872684a6a45bc855c6769ec6b283d5790128a049285",
+      "bounds": [
+        30,
+        8,
+        66,
+        92
+      ]
+    },
+    {
+      "actor": "kyle",
+      "action": "idle",
+      "direction": "right",
+      "frame": 0,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "0c908e779157619e5ba7758cadfc05193ccbf09f1562ec5ce2827ea86f4ce735",
+      "bounds": [
+        26,
+        8,
+        64,
+        92
+      ]
+    },
+    {
+      "actor": "kyle",
+      "action": "idle",
+      "direction": "right",
+      "frame": 1,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "caf5632cddd019a419eb39535a8a8bbdd83ca2399befb1942db264ae314c6d01",
+      "bounds": [
+        26,
+        8,
+        64,
+        92
+      ]
+    },
+    {
+      "actor": "kyle",
+      "action": "idle",
+      "direction": "right",
+      "frame": 2,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "6c05fb737c392d5111dd33c769814ffcd4078b251009f9db0c71586c10c92595",
+      "bounds": [
+        26,
+        8,
+        65,
+        92
+      ]
+    },
+    {
+      "actor": "kyle",
+      "action": "idle",
+      "direction": "right",
+      "frame": 3,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "4c13cee4842099f149587362cabd9a191a573c02321a054f154f90fa0b94914b",
+      "bounds": [
+        26,
+        8,
+        64,
+        92
+      ]
+    },
+    {
+      "actor": "kyle",
+      "action": "walk",
+      "direction": "right",
+      "frame": 0,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "3a8a4c80febbf8824d10f0858da9f8bd004acfdef245ae57ad5577dc71f4b2b9",
+      "bounds": [
+        30,
+        9,
+        68,
+        92
+      ]
+    },
+    {
+      "actor": "kyle",
+      "action": "walk",
+      "direction": "right",
+      "frame": 1,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "0606f07c4451607b6afcf8e68b722fc71e8359dad993e7b51954b26cd88eda46",
+      "bounds": [
+        31,
+        8,
+        66,
+        92
+      ]
+    },
+    {
+      "actor": "kyle",
+      "action": "walk",
+      "direction": "right",
+      "frame": 2,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "fb19652ba1fefab15686c589c0ba78aff54c304eb1e0672ec8dd40a13cd1b047",
+      "bounds": [
+        31,
+        8,
+        66,
+        92
+      ]
+    },
+    {
+      "actor": "kyle",
+      "action": "walk",
+      "direction": "right",
+      "frame": 3,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "fc1060f99ad73a9bbe436b8688934d509c6430f9bae424249bc15dc247a47fc6",
+      "bounds": [
+        27,
+        9,
+        69,
+        92
+      ]
+    },
+    {
+      "actor": "kyle",
+      "action": "walk",
+      "direction": "right",
+      "frame": 4,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "073a79fc30c848d974e05424300cb7cc61970aae25af31a4077a5b565bbd30b8",
+      "bounds": [
+        27,
+        8,
+        69,
+        92
+      ]
+    },
+    {
+      "actor": "kyle",
+      "action": "walk",
+      "direction": "right",
+      "frame": 5,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "c5ab7669af34393a5a81d3f8211374fc86bebd6e8bee0fa5b464cddb6dd3266a",
+      "bounds": [
+        28,
+        8,
+        68,
+        92
+      ]
+    },
+    {
+      "actor": "ethan",
+      "action": "idle",
+      "direction": "down",
+      "frame": 0,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "0f2c0c08ede7a712c83288d12b932901fdce20e8db5bb987005964f77d50965c",
+      "bounds": [
+        26,
+        8,
+        70,
+        92
+      ]
+    },
+    {
+      "actor": "ethan",
+      "action": "idle",
+      "direction": "down",
+      "frame": 1,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "35e64e08669ba6f010e724ccc266d66f569df5d3d1ed72e1b2c4677a66e3e9b2",
+      "bounds": [
+        26,
+        8,
+        70,
+        92
+      ]
+    },
+    {
+      "actor": "ethan",
+      "action": "idle",
+      "direction": "down",
+      "frame": 2,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "98d01e443f16db6a9455b5a6b451f8b3e8e9d8a1cfb9f517e800ae8cf7ac26e4",
+      "bounds": [
+        26,
+        8,
+        70,
+        92
+      ]
+    },
+    {
+      "actor": "ethan",
+      "action": "idle",
+      "direction": "down",
+      "frame": 3,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "6a2a7dd9870dbd1af3b9afecc3a494db35bfcad0274386b35edbaed12dc5b8c8",
+      "bounds": [
+        27,
+        8,
+        70,
+        92
+      ]
+    },
+    {
+      "actor": "ethan",
+      "action": "walk",
+      "direction": "down",
+      "frame": 0,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "f2820f55d1422fbfbdcf2d945ec749924b45030c5c94a647946a0e9b0cef4357",
+      "bounds": [
+        29,
+        7,
+        67,
+        92
+      ]
+    },
+    {
+      "actor": "ethan",
+      "action": "walk",
+      "direction": "down",
+      "frame": 1,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "6b99e9dc404c76b71633d9276652a772d925b8b17084ff94e440e6d665b83a53",
+      "bounds": [
+        28,
+        8,
+        67,
+        92
+      ]
+    },
+    {
+      "actor": "ethan",
+      "action": "walk",
+      "direction": "down",
+      "frame": 2,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "3f96c4b7dd11b92c7e244b44c745cf41d8517e4d3ba855f12ab387411d31b464",
+      "bounds": [
+        29,
+        8,
+        67,
+        92
+      ]
+    },
+    {
+      "actor": "ethan",
+      "action": "walk",
+      "direction": "down",
+      "frame": 3,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "abd08532c2a587065d677ed539770a27b1af42cc69963d45b83fdbf10ae98dee",
+      "bounds": [
+        28,
+        7,
+        67,
+        92
+      ]
+    },
+    {
+      "actor": "ethan",
+      "action": "walk",
+      "direction": "down",
+      "frame": 4,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "eb353159a5bb61f76cbae4662d1c5fe1efdc3d49c0598d4bf0a1ae052aa7d78b",
+      "bounds": [
+        29,
+        8,
+        67,
+        92
+      ]
+    },
+    {
+      "actor": "ethan",
+      "action": "walk",
+      "direction": "down",
+      "frame": 5,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "c7e6025faa98c6cc6fb5b50b71269fc0df091da7437f5f9ef685b02136c4ec40",
+      "bounds": [
+        29,
+        8,
+        67,
+        92
+      ]
+    },
+    {
+      "actor": "ethan",
+      "action": "idle",
+      "direction": "left",
+      "frame": 0,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "3d272a6525b79780ca5fb7f276842dbb75d1482082069e41a02c1a9cacef8362",
+      "bounds": [
+        28,
+        8,
+        73,
+        92
+      ]
+    },
+    {
+      "actor": "ethan",
+      "action": "idle",
+      "direction": "left",
+      "frame": 1,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "02270c06003935c0f556cdb4fc3cccc9ae0abee2ca62476f2dad02641c0ed090",
+      "bounds": [
+        28,
+        8,
+        74,
+        92
+      ]
+    },
+    {
+      "actor": "ethan",
+      "action": "idle",
+      "direction": "left",
+      "frame": 2,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "b22d24f1b68a5293e34afaaabfb751cec45c000f06baae2c066605c79ec4f62f",
+      "bounds": [
+        28,
+        8,
+        75,
+        92
+      ]
+    },
+    {
+      "actor": "ethan",
+      "action": "idle",
+      "direction": "left",
+      "frame": 3,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "3b61d9283701b9784766b5fd5d4ffb98ea49d13a3058762c05283789271a17b4",
+      "bounds": [
+        28,
+        8,
+        74,
+        92
+      ]
+    },
+    {
+      "actor": "ethan",
+      "action": "walk",
+      "direction": "left",
+      "frame": 0,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "81d04a7086974d223118d66a6162558215f312b405af6475bcec0fb787017fa8",
+      "bounds": [
+        25,
+        9,
+        72,
+        92
+      ]
+    },
+    {
+      "actor": "ethan",
+      "action": "walk",
+      "direction": "left",
+      "frame": 1,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "fabe2b1b8e7de3aab1c7c10e0cc8b4487061e01c61e19c890455c0d0f838682f",
+      "bounds": [
+        26,
+        8,
+        70,
+        92
+      ]
+    },
+    {
+      "actor": "ethan",
+      "action": "walk",
+      "direction": "left",
+      "frame": 2,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "43d898c7075867eca7cd711b114460e3ee6492beea8ee5c69f51192919a27655",
+      "bounds": [
+        26,
+        8,
+        70,
+        92
+      ]
+    },
+    {
+      "actor": "ethan",
+      "action": "walk",
+      "direction": "left",
+      "frame": 3,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "c15680c6da041dfd939d8ea667ab246efaa1ad3e91c32f726233b539f884e59a",
+      "bounds": [
+        26,
+        8,
+        71,
+        92
+      ]
+    },
+    {
+      "actor": "ethan",
+      "action": "walk",
+      "direction": "left",
+      "frame": 4,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "abc7bf791dd99b18be91d9106d8773c47824a84da592e39b3bac11dc312be166",
+      "bounds": [
+        26,
+        8,
+        70,
+        92
+      ]
+    },
+    {
+      "actor": "ethan",
+      "action": "walk",
+      "direction": "left",
+      "frame": 5,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "1d6b6f6312057024b0ca7cef9ba1c57693e73bdbc42753b448ce41187152d8d9",
+      "bounds": [
+        26,
+        8,
+        70,
+        92
+      ]
+    },
+    {
+      "actor": "ethan",
+      "action": "idle",
+      "direction": "up",
+      "frame": 0,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "5b9a5a7baca2f6a01e11eb102ab09e8e4ae6dfcc91cab8ce022f94690e24a443",
+      "bounds": [
+        28,
+        8,
+        69,
+        92
+      ]
+    },
+    {
+      "actor": "ethan",
+      "action": "idle",
+      "direction": "up",
+      "frame": 1,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "7863624f0a040ad76babc6991eeff2fcdef13b7b4ae5e5be6270c135bda8fd39",
+      "bounds": [
+        28,
+        8,
+        70,
+        92
+      ]
+    },
+    {
+      "actor": "ethan",
+      "action": "idle",
+      "direction": "up",
+      "frame": 2,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "8afedcd83524e2b662995d06c44d98961eaea733a3de0e102252c0fa8c80eefb",
+      "bounds": [
+        27,
+        7,
+        70,
+        92
+      ]
+    },
+    {
+      "actor": "ethan",
+      "action": "idle",
+      "direction": "up",
+      "frame": 3,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "d9bd439b1610ecb488231eedcf6340373f2edd008505cbe7e40d1be68c1cb4fe",
+      "bounds": [
+        28,
+        8,
+        69,
+        92
+      ]
+    },
+    {
+      "actor": "ethan",
+      "action": "walk",
+      "direction": "up",
+      "frame": 0,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "8e18f813da1bd9947f0dd96a5aafcf9c116142fc1521b9f7b66a981d88408574",
+      "bounds": [
+        30,
+        8,
+        66,
+        92
+      ]
+    },
+    {
+      "actor": "ethan",
+      "action": "walk",
+      "direction": "up",
+      "frame": 1,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "f9f80ea61c28af1f22e043badb8f21c228043249ed6bcf4d9333c04178290fce",
+      "bounds": [
+        30,
+        8,
+        66,
+        92
+      ]
+    },
+    {
+      "actor": "ethan",
+      "action": "walk",
+      "direction": "up",
+      "frame": 2,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "7360874520e3bdaf3bd69b334b32e7111041aad716cd63681e091be109bda1d9",
+      "bounds": [
+        30,
+        8,
+        66,
+        92
+      ]
+    },
+    {
+      "actor": "ethan",
+      "action": "walk",
+      "direction": "up",
+      "frame": 3,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "eeacd5a8c9b88c1c92bf7306c55543b975f4ddb71a1e42e60180ae3eb82ff96e",
+      "bounds": [
+        30,
+        8,
+        66,
+        92
+      ]
+    },
+    {
+      "actor": "ethan",
+      "action": "walk",
+      "direction": "up",
+      "frame": 4,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "17d8931044b176a59e3cd586907074b1463aca0cab96330a9bb7111c53c08b78",
+      "bounds": [
+        30,
+        8,
+        66,
+        92
+      ]
+    },
+    {
+      "actor": "ethan",
+      "action": "walk",
+      "direction": "up",
+      "frame": 5,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "e7f88ebda22f1af2283ec429d84c7151af449dd42326be1933b6cd93ab67c788",
+      "bounds": [
+        30,
+        8,
+        66,
+        92
+      ]
+    },
+    {
+      "actor": "ethan",
+      "action": "idle",
+      "direction": "right",
+      "frame": 0,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "43bbae2ceabc11a1763a1bfb852c807c4d9e76efa26577a309a752c2a7f1e9c8",
+      "bounds": [
+        24,
+        8,
+        66,
+        92
+      ]
+    },
+    {
+      "actor": "ethan",
+      "action": "idle",
+      "direction": "right",
+      "frame": 1,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "3b35ff3670b700d7cff97254b59d6af59e6b28da2b02e5fcde44237c5728cf55",
+      "bounds": [
+        23,
+        8,
+        65,
+        92
+      ]
+    },
+    {
+      "actor": "ethan",
+      "action": "idle",
+      "direction": "right",
+      "frame": 2,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "abff8950ac8d167dc5704e3d8591cacf3e0b41b0acc9439eecc4d90cef9e8a13",
+      "bounds": [
+        22,
+        8,
+        65,
+        92
+      ]
+    },
+    {
+      "actor": "ethan",
+      "action": "idle",
+      "direction": "right",
+      "frame": 3,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "f841bf84076d618361acf20613872a6c3275f2cca37977ac342f03265abbf831",
+      "bounds": [
+        23,
+        8,
+        65,
+        92
+      ]
+    },
+    {
+      "actor": "ethan",
+      "action": "walk",
+      "direction": "right",
+      "frame": 0,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "6522cfd5f7382312a045a983cef8a354b9629d19062799c40d8005cb89c0a7aa",
+      "bounds": [
+        28,
+        8,
+        69,
+        92
+      ]
+    },
+    {
+      "actor": "ethan",
+      "action": "walk",
+      "direction": "right",
+      "frame": 1,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "957d5839ac4499eb34548434f7d3cc149cb590005548f8ab573d0af151069da0",
+      "bounds": [
+        28,
+        8,
+        69,
+        92
+      ]
+    },
+    {
+      "actor": "ethan",
+      "action": "walk",
+      "direction": "right",
+      "frame": 2,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "c76c01c073f76255ff53f4813a60703b42061b913104a5dcfe5e9ea25e64930f",
+      "bounds": [
+        27,
+        8,
+        69,
+        92
+      ]
+    },
+    {
+      "actor": "ethan",
+      "action": "walk",
+      "direction": "right",
+      "frame": 3,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "daa9512f50fe5017e5eb0f17a080cd67a5b4e68bf78d8546c355ab4beb40ba60",
+      "bounds": [
+        28,
+        8,
+        69,
+        92
+      ]
+    },
+    {
+      "actor": "ethan",
+      "action": "walk",
+      "direction": "right",
+      "frame": 4,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "3a1338a489cf1f9d5190ec321cafef8614b3d08d9d4c6e3343a0662568412b63",
+      "bounds": [
+        28,
+        8,
+        69,
+        92
+      ]
+    },
+    {
+      "actor": "ethan",
+      "action": "walk",
+      "direction": "right",
+      "frame": 5,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "7975d2150627cc37a544bc6cb7d0dd8d06bf0337ce55b5e2b1581be9e944d24e",
+      "bounds": [
+        28,
+        8,
+        69,
+        92
+      ]
+    },
+    {
+      "actor": "player",
+      "action": "idle",
+      "direction": "down",
+      "frame": 0,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "9d27dd622c26736a6572a306eb873edc7aea242602abc050ff2f318c3fb96301",
+      "bounds": [
+        26,
+        9,
+        71,
+        92
+      ]
+    },
+    {
+      "actor": "player",
+      "action": "idle",
+      "direction": "down",
+      "frame": 1,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "443675820812d4b68cbd3030e3db07a17b89a61d2cba93194d1cb7608981588a",
+      "bounds": [
+        26,
+        7,
+        70,
+        92
+      ]
+    },
+    {
+      "actor": "player",
+      "action": "idle",
+      "direction": "down",
+      "frame": 2,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "6d8a7646b94fa3097df3497c29416c01f84e440f0f7a5eacdca0ac37b6038ad5",
+      "bounds": [
+        26,
+        7,
+        71,
+        92
+      ]
+    },
+    {
+      "actor": "player",
+      "action": "idle",
+      "direction": "down",
+      "frame": 3,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "cafabcfd4de3a8926a47dd69a3a104abe48eaeb84852f8ab6647a3781c5cb8b9",
+      "bounds": [
+        25,
+        10,
+        71,
+        92
+      ]
+    },
+    {
+      "actor": "player",
+      "action": "walk",
+      "direction": "down",
+      "frame": 0,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "c8d75441addc4d2c02421a7d10901c3681d41a9eb0378709b33ef1cd1e70c407",
+      "bounds": [
+        26,
+        8,
+        71,
+        92
+      ]
+    },
+    {
+      "actor": "player",
+      "action": "walk",
+      "direction": "down",
+      "frame": 1,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "dc8c7bdb5020e531ecccb428c47945bea39cfbf9ad18ae6e52996ffa1196b9ad",
+      "bounds": [
+        26,
+        8,
+        71,
+        92
+      ]
+    },
+    {
+      "actor": "player",
+      "action": "walk",
+      "direction": "down",
+      "frame": 2,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "fea94731e38c85a9e7dd249b9bc566d66e8603cc44fad664ff962b3c39388ff3",
+      "bounds": [
+        27,
+        8,
+        70,
+        92
+      ]
+    },
+    {
+      "actor": "player",
+      "action": "walk",
+      "direction": "down",
+      "frame": 3,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "3461806dacffe19af98ff06aca2d985ce8f075f168935be0e3efd3c1b1ee2e46",
+      "bounds": [
+        26,
+        8,
+        71,
+        92
+      ]
+    },
+    {
+      "actor": "player",
+      "action": "walk",
+      "direction": "down",
+      "frame": 4,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "a08f1fa4ab46bf2011914251d105093ef2be5d25a3b10b40edf0491225b8fbc4",
+      "bounds": [
+        25,
+        9,
+        71,
+        92
+      ]
+    },
+    {
+      "actor": "player",
+      "action": "walk",
+      "direction": "down",
+      "frame": 5,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "24a153081f152166830cff09a04f2bfeda5d83cce638263469eb2f6e99a0a951",
+      "bounds": [
+        26,
+        8,
+        70,
+        92
+      ]
+    },
+    {
+      "actor": "player",
+      "action": "idle",
+      "direction": "left",
+      "frame": 0,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "8484a36534aa0de991a2510dc23e5c4beb738a060415fc7e2c713cab7718a442",
+      "bounds": [
+        36,
+        8,
+        70,
+        92
+      ]
+    },
+    {
+      "actor": "player",
+      "action": "idle",
+      "direction": "left",
+      "frame": 1,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "4df11d72f6d5dbaf353613076b3e9d246ecbfe24bceac6878cad59859668f538",
+      "bounds": [
+        36,
+        8,
+        69,
+        92
+      ]
+    },
+    {
+      "actor": "player",
+      "action": "idle",
+      "direction": "left",
+      "frame": 2,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "9773f75b01498d175739b7768c981e4951f33d62685dd546076c14443d47230c",
+      "bounds": [
+        36,
+        6,
+        71,
+        92
+      ]
+    },
+    {
+      "actor": "player",
+      "action": "idle",
+      "direction": "left",
+      "frame": 3,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "17635f4d5f11b5c3972cc1838a3849f3cdc053d750266142971b39854ddd0011",
+      "bounds": [
+        36,
+        9,
+        70,
+        92
+      ]
+    },
+    {
+      "actor": "player",
+      "action": "walk",
+      "direction": "left",
+      "frame": 0,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "7f9dcd3c44bc41572b171def49739056d16e6982c9c9079b0fef3903b9b98330",
+      "bounds": [
+        24,
+        8,
+        72,
+        92
+      ]
+    },
+    {
+      "actor": "player",
+      "action": "walk",
+      "direction": "left",
+      "frame": 1,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "eec302a60d0fc79cf4095b15d68b2ed8e2c9e6bf7d023f954216f1f0c18492fa",
+      "bounds": [
+        26,
+        8,
+        71,
+        92
+      ]
+    },
+    {
+      "actor": "player",
+      "action": "walk",
+      "direction": "left",
+      "frame": 2,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "c41e1241148d136dc952a865837166d8bae71a1ca21edff87f7a15ecdd5a18f2",
+      "bounds": [
+        26,
+        8,
+        70,
+        92
+      ]
+    },
+    {
+      "actor": "player",
+      "action": "walk",
+      "direction": "left",
+      "frame": 3,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "b90fd4722ed9b4f0dc54ddc73d9edb2246b048acc0213f24f9dd36865947307a",
+      "bounds": [
+        24,
+        8,
+        72,
+        92
+      ]
+    },
+    {
+      "actor": "player",
+      "action": "walk",
+      "direction": "left",
+      "frame": 4,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "835f1e991531ab50cd8ce60f80c481598a149c9cf59f90c43e55d14cc95326c8",
+      "bounds": [
+        25,
+        8,
+        72,
+        92
+      ]
+    },
+    {
+      "actor": "player",
+      "action": "walk",
+      "direction": "left",
+      "frame": 5,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "3f5ed80be0bf171f922d3d5fa86635c1035580d86d80ea89c2df0267231a7eb7",
+      "bounds": [
+        24,
+        7,
+        73,
+        92
+      ]
+    },
+    {
+      "actor": "player",
+      "action": "idle",
+      "direction": "up",
+      "frame": 0,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "fe28f566b7430d37ff7546da8be64fa589bf370fdae8cf13d2dd39dcad563346",
+      "bounds": [
+        26,
+        8,
+        71,
+        92
+      ]
+    },
+    {
+      "actor": "player",
+      "action": "idle",
+      "direction": "up",
+      "frame": 1,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "df5cf7179264d70ce5ca4c789a241797392a0607d5f908bb204ce20f79ec1d5b",
+      "bounds": [
+        26,
+        8,
+        72,
+        92
+      ]
+    },
+    {
+      "actor": "player",
+      "action": "idle",
+      "direction": "up",
+      "frame": 2,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "eb6b703c34236ecbecc2fbc65239598855f55d1375b6faf06f7decf9f58b0850",
+      "bounds": [
+        25,
+        7,
+        71,
+        92
+      ]
+    },
+    {
+      "actor": "player",
+      "action": "idle",
+      "direction": "up",
+      "frame": 3,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "c62382188efdc74c6361ca90c51f5fc7452d8364acdc675675c70a358a91a6e3",
+      "bounds": [
+        25,
+        9,
+        71,
+        92
+      ]
+    },
+    {
+      "actor": "player",
+      "action": "walk",
+      "direction": "up",
+      "frame": 0,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "03d499b3766604a92528830862b983b407c26204a2faf25f6209e26b1ae68e04",
+      "bounds": [
+        29,
+        8,
+        68,
+        92
+      ]
+    },
+    {
+      "actor": "player",
+      "action": "walk",
+      "direction": "up",
+      "frame": 1,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "b1ca84b331375e99f67a6110dec65f41f2404ecf641be6a7cb6570e45665fb0b",
+      "bounds": [
+        29,
+        8,
+        68,
+        92
+      ]
+    },
+    {
+      "actor": "player",
+      "action": "walk",
+      "direction": "up",
+      "frame": 2,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "dbeac451d3ee901483d5519da9fb92cca468914c6b8b9e38d40c6d1cfdfe5b40",
+      "bounds": [
+        28,
+        8,
+        69,
+        92
+      ]
+    },
+    {
+      "actor": "player",
+      "action": "walk",
+      "direction": "up",
+      "frame": 3,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "a702e4e02b9f9c92b48f15f2c320308f826f3a766e0f2d0c778b9477b5a5ea09",
+      "bounds": [
+        28,
+        8,
+        68,
+        92
+      ]
+    },
+    {
+      "actor": "player",
+      "action": "walk",
+      "direction": "up",
+      "frame": 4,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "c1c49d50673fd8c54ed511a10d55c3a1d9a4b640daec27d9b68f37ac8e809dbf",
+      "bounds": [
+        29,
+        8,
+        68,
+        92
+      ]
+    },
+    {
+      "actor": "player",
+      "action": "walk",
+      "direction": "up",
+      "frame": 5,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "c2792cc10d649709b730c6a1d24f8f28d8b43e6e26ccef98dfe49c6d7261068f",
+      "bounds": [
+        26,
+        8,
+        70,
+        92
+      ]
+    },
+    {
+      "actor": "player",
+      "action": "idle",
+      "direction": "right",
+      "frame": 0,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "c3565525bd931407b048939933df7ce0281f3c8d9b1f6394f39f6f9aac3a0170",
+      "bounds": [
+        29,
+        8,
+        61,
+        92
+      ]
+    },
+    {
+      "actor": "player",
+      "action": "idle",
+      "direction": "right",
+      "frame": 1,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "8d0acbaa99c8c98c857f23522954cb1611d137747d3b01e44bfbd5e1686337bf",
+      "bounds": [
+        28,
+        8,
+        60,
+        92
+      ]
+    },
+    {
+      "actor": "player",
+      "action": "idle",
+      "direction": "right",
+      "frame": 2,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "8277c7897d818ecc6347b34e989cd9d2e9060eaa228dde3e1e7f808cb8dffde8",
+      "bounds": [
+        28,
+        7,
+        61,
+        92
+      ]
+    },
+    {
+      "actor": "player",
+      "action": "idle",
+      "direction": "right",
+      "frame": 3,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "2b0c018989e4542e5c3d738acc22114cf3e697ad0ec32b01f8c1fd57116da6d4",
+      "bounds": [
+        28,
+        9,
+        61,
+        92
+      ]
+    },
+    {
+      "actor": "player",
+      "action": "walk",
+      "direction": "right",
+      "frame": 0,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "7cebf70e8e64ba1fac92ee6a42ff82dddfb59ee89fb708b2440c4b7f6b2351ec",
+      "bounds": [
+        25,
+        7,
+        72,
+        92
+      ]
+    },
+    {
+      "actor": "player",
+      "action": "walk",
+      "direction": "right",
+      "frame": 1,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "2b866a6223ee6072bada9421aa79136fd8cda9fda2d51420681a63c8787e4671",
+      "bounds": [
+        31,
+        8,
+        65,
+        92
+      ]
+    },
+    {
+      "actor": "player",
+      "action": "walk",
+      "direction": "right",
+      "frame": 2,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "aea2e74a96f0ce444943989323f3ac4a8dec435a07f8e59a41d2f958ff5e915e",
+      "bounds": [
+        30,
+        8,
+        67,
+        92
+      ]
+    },
+    {
+      "actor": "player",
+      "action": "walk",
+      "direction": "right",
+      "frame": 3,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "12cf40bc1338261b95f039fed3c95b3359ae07a3bc85e826acd4e83855c16675",
+      "bounds": [
+        25,
+        8,
+        72,
+        92
+      ]
+    },
+    {
+      "actor": "player",
+      "action": "walk",
+      "direction": "right",
+      "frame": 4,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "40427ccd7076254ff7d839f4e786ec6140eadb78e6ea6ac4372c1cb65f658ea8",
+      "bounds": [
+        27,
+        8,
+        69,
+        92
+      ]
+    },
+    {
+      "actor": "player",
+      "action": "walk",
+      "direction": "right",
+      "frame": 5,
+      "rgbaUnchanged": true,
+      "rgbaSha256": "d192ef252a47cbed3596935cbddb4101c3c84c0e08ba6de9d7d1702f26d441df",
+      "bounds": [
+        27,
+        8,
+        69,
+        92
+      ]
+    }
+  ],
+  "counts": {
+    "actorsWithWalk": 9,
+    "walkFrames": 216,
+    "idleFrames": 144,
+    "staticFrames": 40
+  },
+  "statusWarning": "File validation is not visual approval."
+}

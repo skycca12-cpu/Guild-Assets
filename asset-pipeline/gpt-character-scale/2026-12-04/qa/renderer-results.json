@@ -1,0 +1,815 @@
+{
+  "engine": "Node.js + @napi-rs/canvas, NOT Chromium",
+  "originalRenderer": "REGION-PILOT-04 sdV2Renderer module",
+  "tests": [
+    {
+      "name": "elena exact-render 1x idle_down f0",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 1x idle_down f1",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 1x idle_down f2",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 1x idle_down f3",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 1x idle_left f0",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 1x idle_left f1",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 1x idle_left f2",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 1x idle_left f3",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 1x idle_up f0",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 1x idle_up f1",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 1x idle_up f2",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 1x idle_up f3",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 1x idle_right f0",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 1x idle_right f1",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 1x idle_right f2",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 1x idle_right f3",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 1x walk_down f0",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 1x walk_down f1",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 1x walk_down f2",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 1x walk_down f3",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 1x walk_down f4",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 1x walk_down f5",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 1x walk_left f0",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 1x walk_left f1",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 1x walk_left f2",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 1x walk_left f3",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 1x walk_left f4",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 1x walk_left f5",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 1x walk_up f0",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 1x walk_up f1",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 1x walk_up f2",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 1x walk_up f3",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 1x walk_up f4",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 1x walk_up f5",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 1x walk_right f0",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 1x walk_right f1",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 1x walk_right f2",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 1x walk_right f3",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 1x walk_right f4",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 1x walk_right f5",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 4x idle_down f0",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 4x idle_down f1",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 4x idle_down f2",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 4x idle_down f3",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 4x idle_left f0",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 4x idle_left f1",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 4x idle_left f2",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 4x idle_left f3",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 4x idle_up f0",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 4x idle_up f1",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 4x idle_up f2",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 4x idle_up f3",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 4x idle_right f0",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 4x idle_right f1",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 4x idle_right f2",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 4x idle_right f3",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 4x walk_down f0",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 4x walk_down f1",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 4x walk_down f2",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 4x walk_down f3",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 4x walk_down f4",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 4x walk_down f5",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 4x walk_left f0",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 4x walk_left f1",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 4x walk_left f2",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 4x walk_left f3",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 4x walk_left f4",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 4x walk_left f5",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 4x walk_up f0",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 4x walk_up f1",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 4x walk_up f2",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 4x walk_up f3",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 4x walk_up f4",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 4x walk_up f5",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 4x walk_right f0",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 4x walk_right f1",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 4x walk_right f2",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 4x walk_right f3",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 4x walk_right f4",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 4x walk_right f5",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 8x idle_down f0",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 8x idle_down f1",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 8x idle_down f2",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 8x idle_down f3",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 8x idle_left f0",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 8x idle_left f1",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 8x idle_left f2",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 8x idle_left f3",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 8x idle_up f0",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 8x idle_up f1",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 8x idle_up f2",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 8x idle_up f3",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 8x idle_right f0",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 8x idle_right f1",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 8x idle_right f2",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 8x idle_right f3",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 8x walk_down f0",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 8x walk_down f1",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 8x walk_down f2",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 8x walk_down f3",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 8x walk_down f4",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 8x walk_down f5",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 8x walk_left f0",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 8x walk_left f1",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 8x walk_left f2",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 8x walk_left f3",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 8x walk_left f4",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 8x walk_left f5",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 8x walk_up f0",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 8x walk_up f1",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 8x walk_up f2",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 8x walk_up f3",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 8x walk_up f4",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 8x walk_up f5",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 8x walk_right f0",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 8x walk_right f1",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 8x walk_right f2",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 8x walk_right f3",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 8x walk_right f4",
+      "passed": true
+    },
+    {
+      "name": "elena exact-render 8x walk_right f5",
+      "passed": true
+    },
+    {
+      "name": "elena idle_down frame coverage and source timing",
+      "passed": true
+    },
+    {
+      "name": "elena walk_down frame coverage and source timing",
+      "passed": true
+    },
+    {
+      "name": "elena idle_left frame coverage and source timing",
+      "passed": true
+    },
+    {
+      "name": "elena walk_left frame coverage and source timing",
+      "passed": true
+    },
+    {
+      "name": "elena idle_up frame coverage and source timing",
+      "passed": true
+    },
+    {
+      "name": "elena walk_up frame coverage and source timing",
+      "passed": true
+    },
+    {
+      "name": "elena idle_right frame coverage and source timing",
+      "passed": true
+    },
+    {
+      "name": "elena walk_right frame coverage and source timing",
+      "passed": true
+    },
+    {
+      "name": "sophia idle_down frame coverage and source timing",
+      "passed": true
+    },
+    {
+      "name": "sophia walk_down frame coverage and source timing",
+      "passed": true
+    },
+    {
+      "name": "sophia idle_left frame coverage and source timing",
+      "passed": true
+    },
+    {
+      "name": "sophia walk_left frame coverage and source timing",
+      "passed": true
+    },
+    {
+      "name": "sophia idle_up frame coverage and source timing",
+      "passed": true
+    },
+    {
+      "name": "sophia walk_up frame coverage and source timing",
+      "passed": true
+    },
+    {
+      "name": "sophia idle_right frame coverage and source timing",
+      "passed": true
+    },
+    {
+      "name": "sophia walk_right frame coverage and source timing",
+      "passed": true
+    },
+    {
+      "name": "lilith idle_down frame coverage and source timing",
+      "passed": true
+    },
+    {
+      "name": "lilith walk_down frame coverage and source timing",
+      "passed": true
+    },
+    {
+      "name": "lilith idle_left frame coverage and source timing",
+      "passed": true
+    },
+    {
+      "name": "lilith walk_left frame coverage and source timing",
+      "passed": true
+    },
+    {
+      "name": "lilith idle_up frame coverage and source timing",
+      "passed": true
+    },
+    {
+      "name": "lilith walk_up frame coverage and source timing",
+      "passed": true
+    },
+    {
+      "name": "lilith idle_right frame coverage and source timing",
+      "passed": true
+    },
+    {
+      "name": "lilith walk_right frame coverage and source timing",
+      "passed": true
+    },
+    {
+      "name": "belpina idle_down frame coverage and source timing",
+      "passed": true
+    },
+    {
+      "name": "belpina walk_down frame coverage and source timing",
+      "passed": true
+    },
+    {
+      "name": "belpina idle_left frame coverage and source timing",
+      "passed": true
+    },
+    {
+      "name": "belpina walk_left frame coverage and source timing",
+      "passed": true
+    },
+    {
+      "name": "belpina idle_up frame coverage and source timing",
+      "passed": true
+    },
+    {
+      "name": "belpina walk_up frame coverage and source timing",
+      "passed": true
+    },
+    {
+      "name": "belpina idle_right frame coverage and source timing",
+      "passed": true
+    },
+    {
+      "name": "belpina walk_right frame coverage and source timing",
+      "passed": true
+    },
+    {
+      "name": "marta idle_down frame coverage and source timing",
+      "passed": true
+    },
+    {
+      "name": "marta walk_down frame coverage and source timing",
+      "passed": true
+    },
+    {
+      "name": "marta idle_left frame coverage and source timing",
+      "passed": true
+    },
+    {
+      "name": "marta walk_left frame coverage and source timing",
+      "passed": true
+    },
+    {
+      "name": "marta idle_up frame coverage and source timing",
+      "passed": true
+    },
+    {
+      "name": "marta walk_up frame coverage and source timing",
+      "passed": true
+    },
+    {
+      "name": "marta idle_right frame coverage and source timing",
+      "passed": true
+    },
+    {
+      "name": "marta walk_right frame coverage and source timing",
+      "passed": true
+    },
+    {
+      "name": "bram idle_down frame coverage and source timing",
+      "passed": true
+    },
+    {
+      "name": "bram walk_down frame coverage and source timing",
+      "passed": true
+    },
+    {
+      "name": "bram idle_left frame coverage and source timing",
+      "passed": true
+    },
+    {
+      "name": "bram walk_left frame coverage and source timing",
+      "passed": true
+    },
+    {
+      "name": "bram idle_up frame coverage and source timing",
+      "passed": true
+    },
+    {
+      "name": "bram walk_up frame coverage and source timing",
+      "passed": true
+    },
+    {
+      "name": "bram idle_right frame coverage and source timing",
+      "passed": true
+    },
+    {
+      "name": "bram walk_right frame coverage and source timing",
+      "passed": true
+    },
+    {
+      "name": "kyle idle_down frame coverage and source timing",
+      "passed": true
+    },
+    {
+      "name": "kyle walk_down frame coverage and source timing",
+      "passed": true
+    },
+    {
+      "name": "kyle idle_left frame coverage and source timing",
+      "passed": true
+    },
+    {
+      "name": "kyle walk_left frame coverage and source timing",
+      "passed": true
+    },
+    {
+      "name": "kyle idle_up frame coverage and source timing",
+      "passed": true
+    },
+    {
+      "name": "kyle walk_up frame coverage and source timing",
+      "passed": true
+    },
+    {
+      "name": "kyle idle_right frame coverage and source timing",
+      "passed": true
+    },
+    {
+      "name": "kyle walk_right frame coverage and source timing",
+      "passed": true
+    },
+    {
+      "name": "ethan idle_down frame coverage and source timing",
+      "passed": true
+    },
+    {
+      "name": "ethan walk_down frame coverage and source timing",
+      "passed": true
+    },
+    {
+      "name": "ethan idle_left frame coverage and source timing",
+      "passed": true
+    },
+    {
+      "name": "ethan walk_left frame coverage and source timing",
+      "passed": true
+    },
+    {
+      "name": "ethan idle_up frame coverage and source timing",
+      "passed": true
+    },
+    {
+      "name": "ethan walk_up frame coverage and source timing",
+      "passed": true
+    },
+    {
+      "name": "ethan idle_right frame coverage and source timing",
+      "passed": true
+    },
+    {
+      "name": "ethan walk_right frame coverage and source timing",
+      "passed": true
+    },
+    {
+      "name": "player idle_down frame coverage and source timing",
+      "passed": true
+    },
+    {
+      "name": "player walk_down frame coverage and source timing",
+      "passed": true
+    },
+    {
+      "name": "player idle_left frame coverage and source timing",
+      "passed": true
+    },
+    {
+      "name": "player walk_left frame coverage and source timing",
+      "passed": true
+    },
+    {
+      "name": "player idle_up frame coverage and source timing",
+      "passed": true
+    },
+    {
+      "name": "player walk_up frame coverage and source timing",
+      "passed": true
+    },
+    {
+      "name": "player idle_right frame coverage and source timing",
+      "passed": true
+    },
+    {
+      "name": "player walk_right frame coverage and source timing",
+      "passed": true
+    },
+    {
+      "name": "quarantine lilith down",
+      "passed": true
+    },
+    {
+      "name": "quarantine lilith up",
+      "passed": true
+    },
+    {
+      "name": "quarantine marta up",
+      "passed": true
+    },
+    {
+      "name": "quarantine ethan down",
+      "passed": true
+    },
+    {
+      "name": "quarantine ethan up",
+      "passed": true
+    },
+    {
+      "name": "karen missing walk down",
+      "passed": true
+    },
+    {
+      "name": "karen missing walk left",
+      "passed": true
+    },
+    {
+      "name": "karen missing walk up",
+      "passed": true
+    },
+    {
+      "name": "karen missing walk right",
+      "passed": true
+    }
+  ],
+  "passed": 201,
+  "failed": 0,
+  "browser": "blocked: Chromium binary absent; official download403; cloud localhost refused",
+  "movementContact": "unverified in actual walking browser session",
+  "userApproved": false
+}

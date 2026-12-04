@@ -1,0 +1,652 @@
+{
+  "id": "belpina",
+  "nameKo": "벨피나",
+  "profileId": "humanoid-elena-v2-scale-trial-1",
+  "status": "그래픽검수대기",
+  "userApproved": false,
+  "newArt": false,
+  "atlas": "actors/belpina/atlas.png",
+  "staticSheet": "actors/belpina/static.png",
+  "clips": {
+    "static_down": {
+      "sheet": "static",
+      "row": 0,
+      "columns": [
+        0
+      ],
+      "frameCount": 1,
+      "frameDurationsMs": [
+        1000
+      ],
+      "loop": true,
+      "visualApproved": false
+    },
+    "idle_down": {
+      "sheet": "atlas",
+      "row": 0,
+      "columns": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "frameCount": 4,
+      "frameDurationsMs": [
+        222.22222222222223,
+        222.22222222222223,
+        222.22222222222223,
+        222.22222222222223
+      ],
+      "sourceFrameDurationsMs": [
+        350,
+        240,
+        130,
+        300
+      ],
+      "sourceCycleMs": 1020,
+      "cycleMs": 888.8888888888889,
+      "loop": true,
+      "visualApproved": false,
+      "uniquePixelFrames": 4,
+      "bounds": [
+        [
+          21,
+          8,
+          75,
+          92
+        ],
+        [
+          19,
+          8,
+          76,
+          92
+        ],
+        [
+          19,
+          8,
+          78,
+          92
+        ],
+        [
+          22,
+          8,
+          75,
+          92
+        ]
+      ],
+      "sourcePath": "docs/assets/belpina-idle-down/belpina_idle_down_sheet.png",
+      "knownSourceDefect": false
+    },
+    "walk_down": {
+      "sheet": "atlas",
+      "row": 4,
+      "columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "frameCount": 6,
+      "frameDurationsMs": [
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684
+      ],
+      "sourceFrameDurationsMs": [
+        130,
+        120,
+        110,
+        130,
+        120,
+        110
+      ],
+      "sourceCycleMs": 720,
+      "cycleMs": 631.578947368421,
+      "loop": true,
+      "visualApproved": false,
+      "uniquePixelFrames": 6,
+      "bounds": [
+        [
+          21,
+          8,
+          75,
+          92
+        ],
+        [
+          21,
+          8,
+          75,
+          92
+        ],
+        [
+          21,
+          8,
+          76,
+          92
+        ],
+        [
+          21,
+          8,
+          75,
+          92
+        ],
+        [
+          21,
+          8,
+          75,
+          92
+        ],
+        [
+          20,
+          8,
+          76,
+          92
+        ]
+      ],
+      "sourcePath": "docs/assets/belpina-walk-down/belpina_walk_down_sheet.png",
+      "knownSourceDefect": false
+    },
+    "static_left": {
+      "sheet": "static",
+      "row": 0,
+      "columns": [
+        1
+      ],
+      "frameCount": 1,
+      "frameDurationsMs": [
+        1000
+      ],
+      "loop": true,
+      "visualApproved": false
+    },
+    "idle_left": {
+      "sheet": "atlas",
+      "row": 1,
+      "columns": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "frameCount": 4,
+      "frameDurationsMs": [
+        250.0,
+        250.0,
+        250.0,
+        250.0
+      ],
+      "sourceFrameDurationsMs": [
+        350,
+        240,
+        130,
+        300
+      ],
+      "sourceCycleMs": 1020,
+      "cycleMs": 1000.0,
+      "loop": true,
+      "visualApproved": false,
+      "uniquePixelFrames": 4,
+      "bounds": [
+        [
+          31,
+          8,
+          76,
+          92
+        ],
+        [
+          31,
+          8,
+          75,
+          92
+        ],
+        [
+          31,
+          8,
+          75,
+          92
+        ],
+        [
+          31,
+          8,
+          76,
+          92
+        ]
+      ],
+      "sourcePath": "docs/assets/belpina-idle-left/belpina_idle_left_sheet.png",
+      "knownSourceDefect": false
+    },
+    "walk_left": {
+      "sheet": "atlas",
+      "row": 5,
+      "columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "frameCount": 6,
+      "frameDurationsMs": [
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684
+      ],
+      "sourceFrameDurationsMs": [
+        130,
+        120,
+        110,
+        130,
+        120,
+        110
+      ],
+      "sourceCycleMs": 720,
+      "cycleMs": 631.578947368421,
+      "loop": true,
+      "visualApproved": false,
+      "uniquePixelFrames": 6,
+      "bounds": [
+        [
+          21,
+          8,
+          75,
+          92
+        ],
+        [
+          26,
+          8,
+          71,
+          92
+        ],
+        [
+          25,
+          8,
+          71,
+          92
+        ],
+        [
+          22,
+          8,
+          74,
+          92
+        ],
+        [
+          26,
+          8,
+          71,
+          92
+        ],
+        [
+          25,
+          8,
+          71,
+          92
+        ]
+      ],
+      "sourcePath": "docs/assets/belpina-walk-left/belpina_walk_left_sheet.png",
+      "knownSourceDefect": false
+    },
+    "static_up": {
+      "sheet": "static",
+      "row": 0,
+      "columns": [
+        2
+      ],
+      "frameCount": 1,
+      "frameDurationsMs": [
+        1000
+      ],
+      "loop": true,
+      "visualApproved": false
+    },
+    "idle_up": {
+      "sheet": "atlas",
+      "row": 2,
+      "columns": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "frameCount": 4,
+      "frameDurationsMs": [
+        250.0,
+        250.0,
+        250.0,
+        250.0
+      ],
+      "sourceFrameDurationsMs": [
+        350,
+        240,
+        130,
+        300
+      ],
+      "sourceCycleMs": 1020,
+      "cycleMs": 1000.0,
+      "loop": true,
+      "visualApproved": false,
+      "uniquePixelFrames": 4,
+      "bounds": [
+        [
+          25,
+          8,
+          72,
+          92
+        ],
+        [
+          25,
+          8,
+          72,
+          92
+        ],
+        [
+          23,
+          8,
+          73,
+          92
+        ],
+        [
+          25,
+          8,
+          71,
+          92
+        ]
+      ],
+      "sourcePath": "docs/assets/belpina-idle-up/belpina_idle_up_sheet.png",
+      "knownSourceDefect": false
+    },
+    "walk_up": {
+      "sheet": "atlas",
+      "row": 6,
+      "columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "frameCount": 6,
+      "frameDurationsMs": [
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684
+      ],
+      "sourceFrameDurationsMs": [
+        130,
+        120,
+        110,
+        130,
+        120,
+        110
+      ],
+      "sourceCycleMs": 720,
+      "cycleMs": 631.578947368421,
+      "loop": true,
+      "visualApproved": false,
+      "uniquePixelFrames": 6,
+      "bounds": [
+        [
+          23,
+          8,
+          73,
+          92
+        ],
+        [
+          23,
+          8,
+          73,
+          92
+        ],
+        [
+          24,
+          8,
+          73,
+          92
+        ],
+        [
+          23,
+          8,
+          73,
+          92
+        ],
+        [
+          23,
+          8,
+          73,
+          92
+        ],
+        [
+          24,
+          8,
+          73,
+          92
+        ]
+      ],
+      "sourcePath": "docs/assets/belpina-walk-up/belpina_walk_up_sheet.png",
+      "knownSourceDefect": false
+    },
+    "static_right": {
+      "sheet": "static",
+      "row": 0,
+      "columns": [
+        3
+      ],
+      "frameCount": 1,
+      "frameDurationsMs": [
+        1000
+      ],
+      "loop": true,
+      "visualApproved": false
+    },
+    "idle_right": {
+      "sheet": "atlas",
+      "row": 3,
+      "columns": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "frameCount": 4,
+      "frameDurationsMs": [
+        250.0,
+        250.0,
+        250.0,
+        250.0
+      ],
+      "sourceFrameDurationsMs": [
+        350,
+        240,
+        130,
+        300
+      ],
+      "sourceCycleMs": 1020,
+      "cycleMs": 1000.0,
+      "loop": true,
+      "visualApproved": false,
+      "uniquePixelFrames": 4,
+      "bounds": [
+        [
+          19,
+          8,
+          63,
+          92
+        ],
+        [
+          19,
+          8,
+          63,
+          92
+        ],
+        [
+          18,
+          8,
+          63,
+          92
+        ],
+        [
+          19,
+          8,
+          63,
+          92
+        ]
+      ],
+      "sourcePath": "docs/assets/belpina-idle-right/belpina_idle_right_sheet.png",
+      "knownSourceDefect": false
+    },
+    "walk_right": {
+      "sheet": "atlas",
+      "row": 7,
+      "columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "frameCount": 6,
+      "frameDurationsMs": [
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684
+      ],
+      "sourceFrameDurationsMs": [
+        130,
+        120,
+        110,
+        130,
+        120,
+        110
+      ],
+      "sourceCycleMs": 720,
+      "cycleMs": 631.578947368421,
+      "loop": true,
+      "visualApproved": false,
+      "uniquePixelFrames": 6,
+      "bounds": [
+        [
+          23,
+          8,
+          74,
+          92
+        ],
+        [
+          26,
+          8,
+          70,
+          92
+        ],
+        [
+          27,
+          8,
+          70,
+          92
+        ],
+        [
+          23,
+          8,
+          74,
+          92
+        ],
+        [
+          26,
+          8,
+          70,
+          92
+        ],
+        [
+          27,
+          8,
+          70,
+          92
+        ]
+      ],
+      "sourcePath": "docs/assets/belpina-walk-right/belpina_walk_right_sheet.png",
+      "knownSourceDefect": false
+    }
+  },
+  "sources": [
+    {
+      "path": "docs/assets/belpina-static-down/belpina-static-down.png",
+      "sha256": "da00a5443857120868f6e882d08ba3e999c8b6c36bfa1fb44b8ab8de00e7ef4b",
+      "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+    },
+    {
+      "path": "docs/assets/belpina-idle-down/belpina_idle_down_sheet.png",
+      "sha256": "87cb0f3292b5a3c1d5badcaf128159e42b4a8de9de48cbf47aa2831aadb98cf0",
+      "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+    },
+    {
+      "path": "docs/assets/belpina-walk-down/belpina_walk_down_sheet.png",
+      "sha256": "9664185f35bb5e4ee0f6fdb5df73c44ba1a095d0ded04a24202784ad975b0763",
+      "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+    },
+    {
+      "path": "docs/assets/belpina-static-left/belpina-static-left.png",
+      "sha256": "2f561666fc512e6ae935951ee7780628ff9cff2cb4b14c94d903746593b75b6c",
+      "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+    },
+    {
+      "path": "docs/assets/belpina-idle-left/belpina_idle_left_sheet.png",
+      "sha256": "065b6a41a073774c9fb9f084a140aeda68e480830a2d4c0b1c3ce3454b17e19e",
+      "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+    },
+    {
+      "path": "docs/assets/belpina-walk-left/belpina_walk_left_sheet.png",
+      "sha256": "17a5ab2e3589ebb18cce2424080b387575eac245e40d9dec56037507aa986f67",
+      "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+    },
+    {
+      "path": "docs/assets/belpina-static-up/belpina-static-up.png",
+      "sha256": "b162ef5440a97b65610e42ae064223cfd6af6363274c53a762832dbdb1de1fc4",
+      "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+    },
+    {
+      "path": "docs/assets/belpina-idle-up/belpina_idle_up_sheet.png",
+      "sha256": "8f84784f1778fde7aa6b2afd986df754f551ff4ae71a49922df043397b01acf1",
+      "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+    },
+    {
+      "path": "docs/assets/belpina-walk-up/belpina_walk_up_sheet.png",
+      "sha256": "8de201a4817a27757367521bec5760637675fb9a60ef7dc555bc7c0e64516488",
+      "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+    },
+    {
+      "path": "docs/assets/belpina-static-right/belpina-static-right.png",
+      "sha256": "3c362773d7e568516d9f762afea99df97670abc61086cf0d142daf0e024cbf6e",
+      "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+    },
+    {
+      "path": "docs/assets/belpina-idle-right/belpina_idle_right_sheet.png",
+      "sha256": "4bb954c0a5e5e1b1ec3bc5ac30596ab2c30f509d677401fc4c045e3c9f984ae6",
+      "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+    },
+    {
+      "path": "docs/assets/belpina-walk-right/belpina_walk_right_sheet.png",
+      "sha256": "d4212612a4958494fb812cc1b8d67587f2274a4f6fc8c985085624dcefcbce3c",
+      "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+    }
+  ],
+  "blockedDirections": {
+    "walk": []
+  },
+  "limitations": [
+    "Repacked existing frames, not newly drawn frames. Browser movement still unverified."
+  ]
+}

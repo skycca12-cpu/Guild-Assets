@@ -1,0 +1,593 @@
+{
+  "id": "elena",
+  "nameKo": "엘레나",
+  "profileId": "humanoid-elena-v2-scale-trial-1",
+  "status": "그래픽검수대기",
+  "userApproved": false,
+  "newArt": false,
+  "atlas": "actors/elena/atlas.png",
+  "staticSheet": "actors/elena/static.png",
+  "clips": {
+    "static_down": {
+      "sheet": "static",
+      "row": 0,
+      "columns": [
+        0
+      ],
+      "frameCount": 1,
+      "frameDurationsMs": [
+        1000
+      ],
+      "loop": true,
+      "visualApproved": false
+    },
+    "idle_down": {
+      "sheet": "atlas",
+      "row": 0,
+      "columns": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "frameCount": 4,
+      "frameDurationsMs": [
+        222.22222222222223,
+        222.22222222222223,
+        222.22222222222223,
+        222.22222222222223
+      ],
+      "sourceFrameDurationsMs": [
+        222.22222222222223,
+        222.22222222222223,
+        222.22222222222223,
+        222.22222222222223
+      ],
+      "sourceCycleMs": 888.8888888888889,
+      "cycleMs": 888.8888888888889,
+      "loop": true,
+      "visualApproved": false,
+      "uniquePixelFrames": 4,
+      "bounds": [
+        [
+          21,
+          5,
+          75,
+          93
+        ],
+        [
+          22,
+          4,
+          75,
+          93
+        ],
+        [
+          22,
+          5,
+          75,
+          93
+        ],
+        [
+          21,
+          5,
+          76,
+          93
+        ]
+      ],
+      "sourcePath": "public/assets/sd_v2/elena_v2_sheet.png",
+      "knownSourceDefect": false
+    },
+    "walk_down": {
+      "sheet": "atlas",
+      "row": 4,
+      "columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "frameCount": 6,
+      "frameDurationsMs": [
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684
+      ],
+      "sourceFrameDurationsMs": [
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684
+      ],
+      "sourceCycleMs": 631.578947368421,
+      "cycleMs": 631.578947368421,
+      "loop": true,
+      "visualApproved": false,
+      "uniquePixelFrames": 6,
+      "bounds": [
+        [
+          22,
+          6,
+          76,
+          93
+        ],
+        [
+          21,
+          4,
+          75,
+          93
+        ],
+        [
+          21,
+          4,
+          75,
+          93
+        ],
+        [
+          20,
+          6,
+          74,
+          93
+        ],
+        [
+          21,
+          4,
+          75,
+          93
+        ],
+        [
+          21,
+          5,
+          75,
+          93
+        ]
+      ],
+      "sourcePath": "public/assets/sd_v2/elena_v2_sheet.png",
+      "knownSourceDefect": false
+    },
+    "static_left": {
+      "sheet": "static",
+      "row": 0,
+      "columns": [
+        1
+      ],
+      "frameCount": 1,
+      "frameDurationsMs": [
+        1000
+      ],
+      "loop": true,
+      "visualApproved": false
+    },
+    "idle_left": {
+      "sheet": "atlas",
+      "row": 1,
+      "columns": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "frameCount": 4,
+      "frameDurationsMs": [
+        250.0,
+        250.0,
+        250.0,
+        250.0
+      ],
+      "sourceFrameDurationsMs": [
+        250.0,
+        250.0,
+        250.0,
+        250.0
+      ],
+      "sourceCycleMs": 1000.0,
+      "cycleMs": 1000.0,
+      "loop": true,
+      "visualApproved": false,
+      "uniquePixelFrames": 2,
+      "bounds": [
+        [
+          24,
+          7,
+          75,
+          93
+        ],
+        [
+          24,
+          6,
+          75,
+          93
+        ],
+        [
+          24,
+          6,
+          75,
+          93
+        ],
+        [
+          24,
+          7,
+          75,
+          93
+        ]
+      ],
+      "sourcePath": "public/assets/sd_v2/elena_v2_sheet.png",
+      "knownSourceDefect": false
+    },
+    "walk_left": {
+      "sheet": "atlas",
+      "row": 5,
+      "columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "frameCount": 6,
+      "frameDurationsMs": [
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684
+      ],
+      "sourceFrameDurationsMs": [
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684
+      ],
+      "sourceCycleMs": 631.578947368421,
+      "cycleMs": 631.578947368421,
+      "loop": true,
+      "visualApproved": false,
+      "uniquePixelFrames": 6,
+      "bounds": [
+        [
+          21,
+          5,
+          75,
+          93
+        ],
+        [
+          23,
+          5,
+          74,
+          93
+        ],
+        [
+          22,
+          5,
+          74,
+          93
+        ],
+        [
+          22,
+          5,
+          74,
+          93
+        ],
+        [
+          22,
+          5,
+          74,
+          93
+        ],
+        [
+          22,
+          4,
+          73,
+          93
+        ]
+      ],
+      "sourcePath": "public/assets/sd_v2/elena_v2_sheet.png",
+      "knownSourceDefect": false
+    },
+    "static_up": {
+      "sheet": "static",
+      "row": 0,
+      "columns": [
+        2
+      ],
+      "frameCount": 1,
+      "frameDurationsMs": [
+        1000
+      ],
+      "loop": true,
+      "visualApproved": false
+    },
+    "idle_up": {
+      "sheet": "atlas",
+      "row": 2,
+      "columns": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "frameCount": 4,
+      "frameDurationsMs": [
+        250.0,
+        250.0,
+        250.0,
+        250.0
+      ],
+      "sourceFrameDurationsMs": [
+        250.0,
+        250.0,
+        250.0,
+        250.0
+      ],
+      "sourceCycleMs": 1000.0,
+      "cycleMs": 1000.0,
+      "loop": true,
+      "visualApproved": false,
+      "uniquePixelFrames": 2,
+      "bounds": [
+        [
+          27,
+          7,
+          70,
+          93
+        ],
+        [
+          27,
+          6,
+          70,
+          93
+        ],
+        [
+          27,
+          6,
+          70,
+          93
+        ],
+        [
+          27,
+          7,
+          70,
+          93
+        ]
+      ],
+      "sourcePath": "public/assets/sd_v2/elena_v2_sheet.png",
+      "knownSourceDefect": false
+    },
+    "walk_up": {
+      "sheet": "atlas",
+      "row": 6,
+      "columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "frameCount": 6,
+      "frameDurationsMs": [
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684
+      ],
+      "sourceFrameDurationsMs": [
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684
+      ],
+      "sourceCycleMs": 631.578947368421,
+      "cycleMs": 631.578947368421,
+      "loop": true,
+      "visualApproved": false,
+      "uniquePixelFrames": 6,
+      "bounds": [
+        [
+          28,
+          8,
+          71,
+          93
+        ],
+        [
+          27,
+          6,
+          70,
+          93
+        ],
+        [
+          27,
+          6,
+          70,
+          92
+        ],
+        [
+          26,
+          8,
+          69,
+          92
+        ],
+        [
+          27,
+          6,
+          70,
+          92
+        ],
+        [
+          27,
+          7,
+          70,
+          93
+        ]
+      ],
+      "sourcePath": "public/assets/sd_v2/elena_v2_sheet.png",
+      "knownSourceDefect": false
+    },
+    "static_right": {
+      "sheet": "static",
+      "row": 0,
+      "columns": [
+        3
+      ],
+      "frameCount": 1,
+      "frameDurationsMs": [
+        1000
+      ],
+      "loop": true,
+      "visualApproved": false
+    },
+    "idle_right": {
+      "sheet": "atlas",
+      "row": 3,
+      "columns": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "frameCount": 4,
+      "frameDurationsMs": [
+        250.0,
+        250.0,
+        250.0,
+        250.0
+      ],
+      "sourceFrameDurationsMs": [
+        250.0,
+        250.0,
+        250.0,
+        250.0
+      ],
+      "sourceCycleMs": 1000.0,
+      "cycleMs": 1000.0,
+      "loop": true,
+      "visualApproved": false,
+      "uniquePixelFrames": 2,
+      "bounds": [
+        [
+          23,
+          8,
+          73,
+          93
+        ],
+        [
+          23,
+          7,
+          73,
+          93
+        ],
+        [
+          23,
+          7,
+          73,
+          93
+        ],
+        [
+          23,
+          8,
+          73,
+          93
+        ]
+      ],
+      "sourcePath": "public/assets/sd_v2/elena_v2_sheet.png",
+      "knownSourceDefect": false
+    },
+    "walk_right": {
+      "sheet": "atlas",
+      "row": 7,
+      "columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "frameCount": 6,
+      "frameDurationsMs": [
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684
+      ],
+      "sourceFrameDurationsMs": [
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684
+      ],
+      "sourceCycleMs": 631.578947368421,
+      "cycleMs": 631.578947368421,
+      "loop": true,
+      "visualApproved": false,
+      "uniquePixelFrames": 6,
+      "bounds": [
+        [
+          21,
+          5,
+          75,
+          93
+        ],
+        [
+          22,
+          5,
+          73,
+          93
+        ],
+        [
+          22,
+          5,
+          74,
+          93
+        ],
+        [
+          22,
+          5,
+          74,
+          93
+        ],
+        [
+          22,
+          5,
+          74,
+          93
+        ],
+        [
+          23,
+          4,
+          74,
+          93
+        ]
+      ],
+      "sourcePath": "public/assets/sd_v2/elena_v2_sheet.png",
+      "knownSourceDefect": false
+    }
+  },
+  "sources": [],
+  "blockedDirections": {
+    "walk": []
+  },
+  "limitations": [
+    "Right walk is exact mirror of left; transition/lighting needs movement review.",
+    "Back walk has limited foot separation; actual moving foot slip is unverified.",
+    "Side/back idle contains intentional repeated slots; preserved exactly."
+  ]
+}

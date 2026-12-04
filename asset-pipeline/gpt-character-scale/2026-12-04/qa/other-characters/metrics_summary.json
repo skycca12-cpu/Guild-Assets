@@ -1,0 +1,1474 @@
+[
+  {
+    "actor": "sophia",
+    "direction": "down",
+    "static": {
+      "height": [
+        84,
+        84
+      ],
+      "width": [
+        32,
+        32
+      ],
+      "bottomY": [
+        91
+      ],
+      "unique": 1
+    },
+    "idle": {
+      "height": [
+        84,
+        84
+      ],
+      "width": [
+        31,
+        32
+      ],
+      "bottomY": [
+        91
+      ],
+      "unique": 4
+    },
+    "walk": {
+      "height": [
+        83,
+        84
+      ],
+      "width": [
+        30,
+        36
+      ],
+      "bottomY": [
+        91
+      ],
+      "unique": 6
+    }
+  },
+  {
+    "actor": "sophia",
+    "direction": "left",
+    "static": {
+      "height": [
+        84,
+        84
+      ],
+      "width": [
+        36,
+        36
+      ],
+      "bottomY": [
+        91
+      ],
+      "unique": 1
+    },
+    "idle": {
+      "height": [
+        84,
+        84
+      ],
+      "width": [
+        34,
+        34
+      ],
+      "bottomY": [
+        91
+      ],
+      "unique": 4
+    },
+    "walk": {
+      "height": [
+        83,
+        85
+      ],
+      "width": [
+        34,
+        47
+      ],
+      "bottomY": [
+        91
+      ],
+      "unique": 6
+    }
+  },
+  {
+    "actor": "sophia",
+    "direction": "up",
+    "static": {
+      "height": [
+        84,
+        84
+      ],
+      "width": [
+        31,
+        31
+      ],
+      "bottomY": [
+        91
+      ],
+      "unique": 1
+    },
+    "idle": {
+      "height": [
+        83,
+        84
+      ],
+      "width": [
+        30,
+        32
+      ],
+      "bottomY": [
+        91
+      ],
+      "unique": 4
+    },
+    "walk": {
+      "height": [
+        83,
+        84
+      ],
+      "width": [
+        32,
+        33
+      ],
+      "bottomY": [
+        91
+      ],
+      "unique": 6
+    }
+  },
+  {
+    "actor": "sophia",
+    "direction": "right",
+    "static": {
+      "height": [
+        84,
+        84
+      ],
+      "width": [
+        35,
+        35
+      ],
+      "bottomY": [
+        91
+      ],
+      "unique": 1
+    },
+    "idle": {
+      "height": [
+        83,
+        84
+      ],
+      "width": [
+        29,
+        30
+      ],
+      "bottomY": [
+        91
+      ],
+      "unique": 4
+    },
+    "walk": {
+      "height": [
+        83,
+        84
+      ],
+      "width": [
+        34,
+        41
+      ],
+      "bottomY": [
+        91
+      ],
+      "unique": 6
+    }
+  },
+  {
+    "actor": "lilith",
+    "direction": "down",
+    "static": {
+      "height": [
+        84,
+        84
+      ],
+      "width": [
+        48,
+        48
+      ],
+      "bottomY": [
+        91
+      ],
+      "unique": 1
+    },
+    "idle": {
+      "height": [
+        84,
+        84
+      ],
+      "width": [
+        48,
+        51
+      ],
+      "bottomY": [
+        91
+      ],
+      "unique": 4
+    },
+    "walk": {
+      "height": [
+        83,
+        84
+      ],
+      "width": [
+        42,
+        43
+      ],
+      "bottomY": [
+        91
+      ],
+      "unique": 6
+    }
+  },
+  {
+    "actor": "lilith",
+    "direction": "left",
+    "static": {
+      "height": [
+        84,
+        84
+      ],
+      "width": [
+        40,
+        40
+      ],
+      "bottomY": [
+        91
+      ],
+      "unique": 1
+    },
+    "idle": {
+      "height": [
+        84,
+        85
+      ],
+      "width": [
+        41,
+        41
+      ],
+      "bottomY": [
+        91
+      ],
+      "unique": 4
+    },
+    "walk": {
+      "height": [
+        83,
+        84
+      ],
+      "width": [
+        41,
+        46
+      ],
+      "bottomY": [
+        91
+      ],
+      "unique": 6
+    }
+  },
+  {
+    "actor": "lilith",
+    "direction": "up",
+    "static": {
+      "height": [
+        84,
+        84
+      ],
+      "width": [
+        47,
+        47
+      ],
+      "bottomY": [
+        91
+      ],
+      "unique": 1
+    },
+    "idle": {
+      "height": [
+        83,
+        85
+      ],
+      "width": [
+        46,
+        52
+      ],
+      "bottomY": [
+        91
+      ],
+      "unique": 4
+    },
+    "walk": {
+      "height": [
+        83,
+        85
+      ],
+      "width": [
+        36,
+        37
+      ],
+      "bottomY": [
+        91
+      ],
+      "unique": 6
+    }
+  },
+  {
+    "actor": "lilith",
+    "direction": "right",
+    "static": {
+      "height": [
+        84,
+        84
+      ],
+      "width": [
+        40,
+        40
+      ],
+      "bottomY": [
+        91
+      ],
+      "unique": 1
+    },
+    "idle": {
+      "height": [
+        83,
+        84
+      ],
+      "width": [
+        41,
+        42
+      ],
+      "bottomY": [
+        91
+      ],
+      "unique": 4
+    },
+    "walk": {
+      "height": [
+        84,
+        84
+      ],
+      "width": [
+        40,
+        45
+      ],
+      "bottomY": [
+        91
+      ],
+      "unique": 6
+    }
+  },
+  {
+    "actor": "belpina",
+    "direction": "down",
+    "static": {
+      "height": [
+        85,
+        85
+      ],
+      "width": [
+        60,
+        60
+      ],
+      "bottomY": [
+        91
+      ],
+      "unique": 1
+    },
+    "idle": {
+      "height": [
+        84,
+        84
+      ],
+      "width": [
+        53,
+        59
+      ],
+      "bottomY": [
+        91
+      ],
+      "unique": 4
+    },
+    "walk": {
+      "height": [
+        84,
+        84
+      ],
+      "width": [
+        54,
+        56
+      ],
+      "bottomY": [
+        91
+      ],
+      "unique": 6
+    }
+  },
+  {
+    "actor": "belpina",
+    "direction": "left",
+    "static": {
+      "height": [
+        85,
+        85
+      ],
+      "width": [
+        47,
+        47
+      ],
+      "bottomY": [
+        91
+      ],
+      "unique": 1
+    },
+    "idle": {
+      "height": [
+        84,
+        84
+      ],
+      "width": [
+        44,
+        45
+      ],
+      "bottomY": [
+        91
+      ],
+      "unique": 4
+    },
+    "walk": {
+      "height": [
+        84,
+        84
+      ],
+      "width": [
+        45,
+        54
+      ],
+      "bottomY": [
+        91
+      ],
+      "unique": 6
+    }
+  },
+  {
+    "actor": "belpina",
+    "direction": "up",
+    "static": {
+      "height": [
+        85,
+        85
+      ],
+      "width": [
+        60,
+        60
+      ],
+      "bottomY": [
+        91
+      ],
+      "unique": 1
+    },
+    "idle": {
+      "height": [
+        84,
+        84
+      ],
+      "width": [
+        46,
+        50
+      ],
+      "bottomY": [
+        91
+      ],
+      "unique": 4
+    },
+    "walk": {
+      "height": [
+        84,
+        84
+      ],
+      "width": [
+        49,
+        50
+      ],
+      "bottomY": [
+        91
+      ],
+      "unique": 6
+    }
+  },
+  {
+    "actor": "belpina",
+    "direction": "right",
+    "static": {
+      "height": [
+        85,
+        85
+      ],
+      "width": [
+        48,
+        48
+      ],
+      "bottomY": [
+        91
+      ],
+      "unique": 1
+    },
+    "idle": {
+      "height": [
+        84,
+        84
+      ],
+      "width": [
+        44,
+        45
+      ],
+      "bottomY": [
+        91
+      ],
+      "unique": 4
+    },
+    "walk": {
+      "height": [
+        84,
+        84
+      ],
+      "width": [
+        43,
+        51
+      ],
+      "bottomY": [
+        91
+      ],
+      "unique": 6
+    }
+  },
+  {
+    "actor": "marta",
+    "direction": "down",
+    "static": {
+      "height": [
+        85,
+        85
+      ],
+      "width": [
+        47,
+        47
+      ],
+      "bottomY": [
+        91
+      ],
+      "unique": 1
+    },
+    "idle": {
+      "height": [
+        84,
+        84
+      ],
+      "width": [
+        46,
+        47
+      ],
+      "bottomY": [
+        91
+      ],
+      "unique": 4
+    },
+    "walk": {
+      "height": [
+        84,
+        85
+      ],
+      "width": [
+        44,
+        47
+      ],
+      "bottomY": [
+        91
+      ],
+      "unique": 6
+    }
+  },
+  {
+    "actor": "marta",
+    "direction": "left",
+    "static": {
+      "height": [
+        85,
+        85
+      ],
+      "width": [
+        44,
+        44
+      ],
+      "bottomY": [
+        91
+      ],
+      "unique": 1
+    },
+    "idle": {
+      "height": [
+        84,
+        84
+      ],
+      "width": [
+        41,
+        41
+      ],
+      "bottomY": [
+        91
+      ],
+      "unique": 4
+    },
+    "walk": {
+      "height": [
+        84,
+        84
+      ],
+      "width": [
+        39,
+        49
+      ],
+      "bottomY": [
+        91
+      ],
+      "unique": 6
+    }
+  },
+  {
+    "actor": "marta",
+    "direction": "up",
+    "static": {
+      "height": [
+        85,
+        85
+      ],
+      "width": [
+        43,
+        43
+      ],
+      "bottomY": [
+        91
+      ],
+      "unique": 1
+    },
+    "idle": {
+      "height": [
+        84,
+        85
+      ],
+      "width": [
+        40,
+        41
+      ],
+      "bottomY": [
+        91
+      ],
+      "unique": 4
+    },
+    "walk": {
+      "height": [
+        84,
+        84
+      ],
+      "width": [
+        30,
+        32
+      ],
+      "bottomY": [
+        91
+      ],
+      "unique": 6
+    }
+  },
+  {
+    "actor": "marta",
+    "direction": "right",
+    "static": {
+      "height": [
+        85,
+        85
+      ],
+      "width": [
+        44,
+        44
+      ],
+      "bottomY": [
+        91
+      ],
+      "unique": 1
+    },
+    "idle": {
+      "height": [
+        84,
+        84
+      ],
+      "width": [
+        42,
+        43
+      ],
+      "bottomY": [
+        91
+      ],
+      "unique": 4
+    },
+    "walk": {
+      "height": [
+        84,
+        84
+      ],
+      "width": [
+        42,
+        49
+      ],
+      "bottomY": [
+        91
+      ],
+      "unique": 6
+    }
+  },
+  {
+    "actor": "bram",
+    "direction": "down",
+    "static": {
+      "height": [
+        85,
+        85
+      ],
+      "width": [
+        55,
+        55
+      ],
+      "bottomY": [
+        91
+      ],
+      "unique": 1
+    },
+    "idle": {
+      "height": [
+        84,
+        84
+      ],
+      "width": [
+        49,
+        50
+      ],
+      "bottomY": [
+        91
+      ],
+      "unique": 4
+    },
+    "walk": {
+      "height": [
+        84,
+        85
+      ],
+      "width": [
+        47,
+        51
+      ],
+      "bottomY": [
+        91
+      ],
+      "unique": 6
+    }
+  },
+  {
+    "actor": "bram",
+    "direction": "left",
+    "static": {
+      "height": [
+        85,
+        85
+      ],
+      "width": [
+        41,
+        41
+      ],
+      "bottomY": [
+        91
+      ],
+      "unique": 1
+    },
+    "idle": {
+      "height": [
+        83,
+        85
+      ],
+      "width": [
+        38,
+        40
+      ],
+      "bottomY": [
+        91
+      ],
+      "unique": 4
+    },
+    "walk": {
+      "height": [
+        84,
+        84
+      ],
+      "width": [
+        34,
+        53
+      ],
+      "bottomY": [
+        91
+      ],
+      "unique": 6
+    }
+  },
+  {
+    "actor": "bram",
+    "direction": "up",
+    "static": {
+      "height": [
+        85,
+        85
+      ],
+      "width": [
+        55,
+        55
+      ],
+      "bottomY": [
+        91
+      ],
+      "unique": 1
+    },
+    "idle": {
+      "height": [
+        84,
+        85
+      ],
+      "width": [
+        48,
+        49
+      ],
+      "bottomY": [
+        91
+      ],
+      "unique": 4
+    },
+    "walk": {
+      "height": [
+        84,
+        84
+      ],
+      "width": [
+        48,
+        52
+      ],
+      "bottomY": [
+        91
+      ],
+      "unique": 6
+    }
+  },
+  {
+    "actor": "bram",
+    "direction": "right",
+    "static": {
+      "height": [
+        84,
+        84
+      ],
+      "width": [
+        40,
+        40
+      ],
+      "bottomY": [
+        91
+      ],
+      "unique": 1
+    },
+    "idle": {
+      "height": [
+        84,
+        84
+      ],
+      "width": [
+        34,
+        34
+      ],
+      "bottomY": [
+        91
+      ],
+      "unique": 4
+    },
+    "walk": {
+      "height": [
+        84,
+        84
+      ],
+      "width": [
+        35,
+        51
+      ],
+      "bottomY": [
+        91
+      ],
+      "unique": 6
+    }
+  },
+  {
+    "actor": "kyle",
+    "direction": "down",
+    "static": {
+      "height": [
+        85,
+        85
+      ],
+      "width": [
+        38,
+        38
+      ],
+      "bottomY": [
+        91
+      ],
+      "unique": 1
+    },
+    "idle": {
+      "height": [
+        82,
+        85
+      ],
+      "width": [
+        35,
+        38
+      ],
+      "bottomY": [
+        91
+      ],
+      "unique": 4
+    },
+    "walk": {
+      "height": [
+        84,
+        84
+      ],
+      "width": [
+        36,
+        36
+      ],
+      "bottomY": [
+        91
+      ],
+      "unique": 6
+    }
+  },
+  {
+    "actor": "kyle",
+    "direction": "left",
+    "static": {
+      "height": [
+        85,
+        85
+      ],
+      "width": [
+        38,
+        38
+      ],
+      "bottomY": [
+        91
+      ],
+      "unique": 1
+    },
+    "idle": {
+      "height": [
+        84,
+        84
+      ],
+      "width": [
+        35,
+        35
+      ],
+      "bottomY": [
+        91
+      ],
+      "unique": 4
+    },
+    "walk": {
+      "height": [
+        84,
+        84
+      ],
+      "width": [
+        36,
+        51
+      ],
+      "bottomY": [
+        91
+      ],
+      "unique": 6
+    }
+  },
+  {
+    "actor": "kyle",
+    "direction": "up",
+    "static": {
+      "height": [
+        85,
+        85
+      ],
+      "width": [
+        39,
+        39
+      ],
+      "bottomY": [
+        91
+      ],
+      "unique": 1
+    },
+    "idle": {
+      "height": [
+        84,
+        84
+      ],
+      "width": [
+        36,
+        38
+      ],
+      "bottomY": [
+        91
+      ],
+      "unique": 4
+    },
+    "walk": {
+      "height": [
+        82,
+        84
+      ],
+      "width": [
+        34,
+        36
+      ],
+      "bottomY": [
+        91
+      ],
+      "unique": 6
+    }
+  },
+  {
+    "actor": "kyle",
+    "direction": "right",
+    "static": {
+      "height": [
+        85,
+        85
+      ],
+      "width": [
+        38,
+        38
+      ],
+      "bottomY": [
+        91
+      ],
+      "unique": 1
+    },
+    "idle": {
+      "height": [
+        84,
+        84
+      ],
+      "width": [
+        38,
+        39
+      ],
+      "bottomY": [
+        91
+      ],
+      "unique": 4
+    },
+    "walk": {
+      "height": [
+        83,
+        84
+      ],
+      "width": [
+        35,
+        42
+      ],
+      "bottomY": [
+        91
+      ],
+      "unique": 6
+    }
+  },
+  {
+    "actor": "ethan",
+    "direction": "down",
+    "static": {
+      "height": [
+        85,
+        85
+      ],
+      "width": [
+        44,
+        44
+      ],
+      "bottomY": [
+        91
+      ],
+      "unique": 1
+    },
+    "idle": {
+      "height": [
+        84,
+        84
+      ],
+      "width": [
+        43,
+        44
+      ],
+      "bottomY": [
+        91
+      ],
+      "unique": 4
+    },
+    "walk": {
+      "height": [
+        84,
+        85
+      ],
+      "width": [
+        38,
+        39
+      ],
+      "bottomY": [
+        91
+      ],
+      "unique": 6
+    }
+  },
+  {
+    "actor": "ethan",
+    "direction": "left",
+    "static": {
+      "height": [
+        85,
+        85
+      ],
+      "width": [
+        44,
+        44
+      ],
+      "bottomY": [
+        91
+      ],
+      "unique": 1
+    },
+    "idle": {
+      "height": [
+        84,
+        84
+      ],
+      "width": [
+        45,
+        47
+      ],
+      "bottomY": [
+        91
+      ],
+      "unique": 4
+    },
+    "walk": {
+      "height": [
+        83,
+        84
+      ],
+      "width": [
+        44,
+        47
+      ],
+      "bottomY": [
+        91
+      ],
+      "unique": 6
+    }
+  },
+  {
+    "actor": "ethan",
+    "direction": "up",
+    "static": {
+      "height": [
+        85,
+        85
+      ],
+      "width": [
+        43,
+        43
+      ],
+      "bottomY": [
+        91
+      ],
+      "unique": 1
+    },
+    "idle": {
+      "height": [
+        84,
+        85
+      ],
+      "width": [
+        41,
+        43
+      ],
+      "bottomY": [
+        91
+      ],
+      "unique": 4
+    },
+    "walk": {
+      "height": [
+        84,
+        84
+      ],
+      "width": [
+        36,
+        36
+      ],
+      "bottomY": [
+        91
+      ],
+      "unique": 6
+    }
+  },
+  {
+    "actor": "ethan",
+    "direction": "right",
+    "static": {
+      "height": [
+        85,
+        85
+      ],
+      "width": [
+        43,
+        43
+      ],
+      "bottomY": [
+        91
+      ],
+      "unique": 1
+    },
+    "idle": {
+      "height": [
+        84,
+        84
+      ],
+      "width": [
+        42,
+        43
+      ],
+      "bottomY": [
+        91
+      ],
+      "unique": 4
+    },
+    "walk": {
+      "height": [
+        84,
+        84
+      ],
+      "width": [
+        41,
+        42
+      ],
+      "bottomY": [
+        91
+      ],
+      "unique": 6
+    }
+  },
+  {
+    "actor": "player",
+    "direction": "down",
+    "static": {
+      "height": [
+        84,
+        84
+      ],
+      "width": [
+        44,
+        44
+      ],
+      "bottomY": [
+        91
+      ],
+      "unique": 1
+    },
+    "idle": {
+      "height": [
+        82,
+        85
+      ],
+      "width": [
+        44,
+        46
+      ],
+      "bottomY": [
+        91
+      ],
+      "unique": 4
+    },
+    "walk": {
+      "height": [
+        83,
+        84
+      ],
+      "width": [
+        43,
+        46
+      ],
+      "bottomY": [
+        91
+      ],
+      "unique": 6
+    }
+  },
+  {
+    "actor": "player",
+    "direction": "left",
+    "static": {
+      "height": [
+        84,
+        84
+      ],
+      "width": [
+        36,
+        36
+      ],
+      "bottomY": [
+        91
+      ],
+      "unique": 1
+    },
+    "idle": {
+      "height": [
+        83,
+        86
+      ],
+      "width": [
+        33,
+        35
+      ],
+      "bottomY": [
+        91
+      ],
+      "unique": 4
+    },
+    "walk": {
+      "height": [
+        84,
+        85
+      ],
+      "width": [
+        44,
+        49
+      ],
+      "bottomY": [
+        91
+      ],
+      "unique": 6
+    }
+  },
+  {
+    "actor": "player",
+    "direction": "up",
+    "static": {
+      "height": [
+        84,
+        84
+      ],
+      "width": [
+        44,
+        44
+      ],
+      "bottomY": [
+        91
+      ],
+      "unique": 1
+    },
+    "idle": {
+      "height": [
+        83,
+        85
+      ],
+      "width": [
+        45,
+        46
+      ],
+      "bottomY": [
+        91
+      ],
+      "unique": 4
+    },
+    "walk": {
+      "height": [
+        84,
+        84
+      ],
+      "width": [
+        39,
+        44
+      ],
+      "bottomY": [
+        91
+      ],
+      "unique": 6
+    }
+  },
+  {
+    "actor": "player",
+    "direction": "right",
+    "static": {
+      "height": [
+        84,
+        84
+      ],
+      "width": [
+        36,
+        36
+      ],
+      "bottomY": [
+        91
+      ],
+      "unique": 1
+    },
+    "idle": {
+      "height": [
+        83,
+        85
+      ],
+      "width": [
+        32,
+        33
+      ],
+      "bottomY": [
+        91
+      ],
+      "unique": 4
+    },
+    "walk": {
+      "height": [
+        84,
+        85
+      ],
+      "width": [
+        34,
+        47
+      ],
+      "bottomY": [
+        91
+      ],
+      "unique": 6
+    }
+  }
+]

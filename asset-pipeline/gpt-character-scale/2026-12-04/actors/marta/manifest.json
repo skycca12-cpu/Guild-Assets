@@ -1,0 +1,655 @@
+{
+  "id": "marta",
+  "nameKo": "마르타",
+  "profileId": "humanoid-elena-v2-scale-trial-1",
+  "status": "수정필요",
+  "userApproved": false,
+  "newArt": false,
+  "atlas": "actors/marta/atlas.png",
+  "staticSheet": "actors/marta/static.png",
+  "clips": {
+    "static_down": {
+      "sheet": "static",
+      "row": 0,
+      "columns": [
+        0
+      ],
+      "frameCount": 1,
+      "frameDurationsMs": [
+        1000
+      ],
+      "loop": true,
+      "visualApproved": false
+    },
+    "idle_down": {
+      "sheet": "atlas",
+      "row": 0,
+      "columns": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "frameCount": 4,
+      "frameDurationsMs": [
+        222.22222222222223,
+        222.22222222222223,
+        222.22222222222223,
+        222.22222222222223
+      ],
+      "sourceFrameDurationsMs": [
+        350,
+        240,
+        130,
+        300
+      ],
+      "sourceCycleMs": 1020,
+      "cycleMs": 888.8888888888889,
+      "loop": true,
+      "visualApproved": false,
+      "uniquePixelFrames": 4,
+      "bounds": [
+        [
+          27,
+          8,
+          74,
+          92
+        ],
+        [
+          27,
+          8,
+          73,
+          92
+        ],
+        [
+          27,
+          8,
+          73,
+          92
+        ],
+        [
+          27,
+          8,
+          74,
+          92
+        ]
+      ],
+      "sourcePath": "docs/assets/marta-idle-down/marta_idle_down_sheet.png",
+      "knownSourceDefect": false
+    },
+    "walk_down": {
+      "sheet": "atlas",
+      "row": 4,
+      "columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "frameCount": 6,
+      "frameDurationsMs": [
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684
+      ],
+      "sourceFrameDurationsMs": [
+        130,
+        120,
+        110,
+        130,
+        120,
+        110
+      ],
+      "sourceCycleMs": 720,
+      "cycleMs": 631.578947368421,
+      "loop": true,
+      "visualApproved": false,
+      "uniquePixelFrames": 6,
+      "bounds": [
+        [
+          25,
+          8,
+          71,
+          92
+        ],
+        [
+          25,
+          8,
+          72,
+          92
+        ],
+        [
+          25,
+          8,
+          72,
+          92
+        ],
+        [
+          26,
+          8,
+          71,
+          92
+        ],
+        [
+          25,
+          8,
+          71,
+          92
+        ],
+        [
+          26,
+          7,
+          70,
+          92
+        ]
+      ],
+      "sourcePath": "docs/assets/marta-walk-down/marta_walk_down_sheet.png",
+      "knownSourceDefect": false
+    },
+    "static_left": {
+      "sheet": "static",
+      "row": 0,
+      "columns": [
+        1
+      ],
+      "frameCount": 1,
+      "frameDurationsMs": [
+        1000
+      ],
+      "loop": true,
+      "visualApproved": false
+    },
+    "idle_left": {
+      "sheet": "atlas",
+      "row": 1,
+      "columns": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "frameCount": 4,
+      "frameDurationsMs": [
+        250.0,
+        250.0,
+        250.0,
+        250.0
+      ],
+      "sourceFrameDurationsMs": [
+        350,
+        240,
+        130,
+        300
+      ],
+      "sourceCycleMs": 1020,
+      "cycleMs": 1000.0,
+      "loop": true,
+      "visualApproved": false,
+      "uniquePixelFrames": 4,
+      "bounds": [
+        [
+          32,
+          8,
+          73,
+          92
+        ],
+        [
+          32,
+          8,
+          73,
+          92
+        ],
+        [
+          33,
+          8,
+          74,
+          92
+        ],
+        [
+          32,
+          8,
+          73,
+          92
+        ]
+      ],
+      "sourcePath": "docs/assets/marta-idle-left/marta_idle_left_sheet.png",
+      "knownSourceDefect": false
+    },
+    "walk_left": {
+      "sheet": "atlas",
+      "row": 5,
+      "columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "frameCount": 6,
+      "frameDurationsMs": [
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684
+      ],
+      "sourceFrameDurationsMs": [
+        130,
+        120,
+        110,
+        130,
+        120,
+        110
+      ],
+      "sourceCycleMs": 720,
+      "cycleMs": 631.578947368421,
+      "loop": true,
+      "visualApproved": false,
+      "uniquePixelFrames": 6,
+      "bounds": [
+        [
+          25,
+          8,
+          72,
+          92
+        ],
+        [
+          28,
+          8,
+          69,
+          92
+        ],
+        [
+          29,
+          8,
+          68,
+          92
+        ],
+        [
+          24,
+          8,
+          72,
+          92
+        ],
+        [
+          24,
+          8,
+          73,
+          92
+        ],
+        [
+          25,
+          8,
+          70,
+          92
+        ]
+      ],
+      "sourcePath": "docs/assets/marta-walk-left/marta_walk_left_sheet.png",
+      "knownSourceDefect": false
+    },
+    "static_up": {
+      "sheet": "static",
+      "row": 0,
+      "columns": [
+        2
+      ],
+      "frameCount": 1,
+      "frameDurationsMs": [
+        1000
+      ],
+      "loop": true,
+      "visualApproved": false
+    },
+    "idle_up": {
+      "sheet": "atlas",
+      "row": 2,
+      "columns": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "frameCount": 4,
+      "frameDurationsMs": [
+        250.0,
+        250.0,
+        250.0,
+        250.0
+      ],
+      "sourceFrameDurationsMs": [
+        350,
+        240,
+        130,
+        300
+      ],
+      "sourceCycleMs": 1020,
+      "cycleMs": 1000.0,
+      "loop": true,
+      "visualApproved": false,
+      "uniquePixelFrames": 4,
+      "bounds": [
+        [
+          28,
+          8,
+          68,
+          92
+        ],
+        [
+          28,
+          8,
+          68,
+          92
+        ],
+        [
+          28,
+          7,
+          69,
+          92
+        ],
+        [
+          28,
+          8,
+          68,
+          92
+        ]
+      ],
+      "sourcePath": "docs/assets/marta-idle-up/marta_idle_up_sheet.png",
+      "knownSourceDefect": false
+    },
+    "walk_up": {
+      "sheet": "atlas",
+      "row": 6,
+      "columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "frameCount": 6,
+      "frameDurationsMs": [
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684
+      ],
+      "sourceFrameDurationsMs": [
+        130,
+        120,
+        110,
+        130,
+        120,
+        110
+      ],
+      "sourceCycleMs": 720,
+      "cycleMs": 631.578947368421,
+      "loop": true,
+      "visualApproved": false,
+      "uniquePixelFrames": 6,
+      "bounds": [
+        [
+          33,
+          8,
+          64,
+          92
+        ],
+        [
+          32,
+          8,
+          64,
+          92
+        ],
+        [
+          33,
+          8,
+          64,
+          92
+        ],
+        [
+          33,
+          8,
+          63,
+          92
+        ],
+        [
+          33,
+          8,
+          64,
+          92
+        ],
+        [
+          32,
+          8,
+          64,
+          92
+        ]
+      ],
+      "sourcePath": "docs/assets/marta-walk-up/marta_walk_up_sheet.png",
+      "knownSourceDefect": true
+    },
+    "static_right": {
+      "sheet": "static",
+      "row": 0,
+      "columns": [
+        3
+      ],
+      "frameCount": 1,
+      "frameDurationsMs": [
+        1000
+      ],
+      "loop": true,
+      "visualApproved": false
+    },
+    "idle_right": {
+      "sheet": "atlas",
+      "row": 3,
+      "columns": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "frameCount": 4,
+      "frameDurationsMs": [
+        250.0,
+        250.0,
+        250.0,
+        250.0
+      ],
+      "sourceFrameDurationsMs": [
+        350,
+        240,
+        130,
+        300
+      ],
+      "sourceCycleMs": 1020,
+      "cycleMs": 1000.0,
+      "loop": true,
+      "visualApproved": false,
+      "uniquePixelFrames": 4,
+      "bounds": [
+        [
+          21,
+          8,
+          64,
+          92
+        ],
+        [
+          21,
+          8,
+          64,
+          92
+        ],
+        [
+          22,
+          8,
+          64,
+          92
+        ],
+        [
+          21,
+          8,
+          64,
+          92
+        ]
+      ],
+      "sourcePath": "docs/assets/marta-idle-right/marta_idle_right_sheet.png",
+      "knownSourceDefect": false
+    },
+    "walk_right": {
+      "sheet": "atlas",
+      "row": 7,
+      "columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "frameCount": 6,
+      "frameDurationsMs": [
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684
+      ],
+      "sourceFrameDurationsMs": [
+        130,
+        120,
+        110,
+        130,
+        120,
+        110
+      ],
+      "sourceCycleMs": 720,
+      "cycleMs": 631.578947368421,
+      "loop": true,
+      "visualApproved": false,
+      "uniquePixelFrames": 6,
+      "bounds": [
+        [
+          25,
+          8,
+          71,
+          92
+        ],
+        [
+          27,
+          8,
+          70,
+          92
+        ],
+        [
+          27,
+          8,
+          69,
+          92
+        ],
+        [
+          24,
+          8,
+          73,
+          92
+        ],
+        [
+          26,
+          8,
+          70,
+          92
+        ],
+        [
+          26,
+          8,
+          70,
+          92
+        ]
+      ],
+      "sourcePath": "docs/assets/marta-walk-right/marta_walk_right_sheet.png",
+      "knownSourceDefect": false
+    }
+  },
+  "sources": [
+    {
+      "path": "docs/assets/marta-static-down/marta-static-down.png",
+      "sha256": "3425e43cc31b918704d653f773883d94cb9aaf39f2b90945964a2da18e01a363",
+      "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+    },
+    {
+      "path": "docs/assets/marta-idle-down/marta_idle_down_sheet.png",
+      "sha256": "8a53ee8293002e48505496ad1ed5dd388cf948e4b4df5b16a567a7117d8eeb43",
+      "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+    },
+    {
+      "path": "docs/assets/marta-walk-down/marta_walk_down_sheet.png",
+      "sha256": "2a9f14c18c68cabff0516a30cedfa17e3418e2402f6b1bbfd8518df59a3a6fbc",
+      "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+    },
+    {
+      "path": "docs/assets/marta-static-left/marta-static-left.png",
+      "sha256": "22bbb0a04bd184431181b52dcdbe62003be78d78a09aa69cee538a75c55d056a",
+      "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+    },
+    {
+      "path": "docs/assets/marta-idle-left/marta_idle_left_sheet.png",
+      "sha256": "8eb8b8dda6fcb8c667296221a1eccbc9f2af51a97ed80ee851900010336f75d8",
+      "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+    },
+    {
+      "path": "docs/assets/marta-walk-left/marta_walk_left_sheet.png",
+      "sha256": "9d739dfebce10be7d2fb26aa1590b89587570a12bf002125a76a7d79e5d6dcb6",
+      "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+    },
+    {
+      "path": "docs/assets/marta-static-up/marta-static-up.png",
+      "sha256": "b7befb198b97b896bbce26f3076f4b17303c1e6b6c1aa07a7cba0a93a8b24ffa",
+      "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+    },
+    {
+      "path": "docs/assets/marta-idle-up/marta_idle_up_sheet.png",
+      "sha256": "b57adbc40994994024000c5bba0eb7c3470dc22e200269c8917e753c187850a6",
+      "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+    },
+    {
+      "path": "docs/assets/marta-walk-up/marta_walk_up_sheet.png",
+      "sha256": "e8c28d879f7a8ef974c5e8d10368e56bac57c5a5de4b34b690de8b1c1168d34c",
+      "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+    },
+    {
+      "path": "docs/assets/marta-static-right/marta-static-right.png",
+      "sha256": "8e7c4d888f0b328d3d11f4a48c458db380759544efd36d39a57f8eccbd37c5be",
+      "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+    },
+    {
+      "path": "docs/assets/marta-idle-right/marta_idle_right_sheet.png",
+      "sha256": "2ee924c7e679e041727153874dc5d4cccdadddc8420f903701680cea85d28d6a",
+      "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+    },
+    {
+      "path": "docs/assets/marta-walk-right/marta_walk_right_sheet.png",
+      "sha256": "59ac8012abe33fb7063ccafff5932df8840f986d3149bd2e7c24768a4aa8744d",
+      "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+    }
+  ],
+  "blockedDirections": {
+    "walk": [
+      "up"
+    ]
+  },
+  "limitations": [
+    "Repacked existing frames, not newly drawn frames. Browser movement still unverified.",
+    "Known source silhouette drift in some walking directions; excluded by default in game trial."
+  ]
+}

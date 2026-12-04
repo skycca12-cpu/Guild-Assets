@@ -1,0 +1,1322 @@
+[
+  {
+    "file": "adv_archer.png",
+    "sha256": "e17257d87007bfb0fa039b2b737383485d98d98ef1f048b73162791712a18428",
+    "sheet_size": [
+      384,
+      96
+    ],
+    "frames_per_direction": 1,
+    "directions": [
+      {
+        "direction": "down",
+        "bbox_alpha_gt_28": [
+          26,
+          8,
+          71,
+          96
+        ],
+        "visible_height_at_draw18": 16.5,
+        "bottom_edge_at_elena_origin": 0.6
+      },
+      {
+        "direction": "left",
+        "bbox_alpha_gt_28": [
+          29,
+          8,
+          67,
+          96
+        ],
+        "visible_height_at_draw18": 16.5,
+        "bottom_edge_at_elena_origin": 0.6
+      },
+      {
+        "direction": "up",
+        "bbox_alpha_gt_28": [
+          26,
+          8,
+          71,
+          96
+        ],
+        "visible_height_at_draw18": 16.5,
+        "bottom_edge_at_elena_origin": 0.6
+      },
+      {
+        "direction": "right",
+        "bbox_alpha_gt_28": [
+          27,
+          8,
+          70,
+          96
+        ],
+        "visible_height_at_draw18": 16.5,
+        "bottom_edge_at_elena_origin": 0.6
+      }
+    ]
+  },
+  {
+    "file": "adv_assassin.png",
+    "sha256": "6aa914738d5a8df13263ccd6145bfa0f642541b7df25f90f407dbc655d379e10",
+    "sheet_size": [
+      384,
+      96
+    ],
+    "frames_per_direction": 1,
+    "directions": [
+      {
+        "direction": "down",
+        "bbox_alpha_gt_28": [
+          28,
+          8,
+          69,
+          94
+        ],
+        "visible_height_at_draw18": 16.125,
+        "bottom_edge_at_elena_origin": 0.225
+      },
+      {
+        "direction": "left",
+        "bbox_alpha_gt_28": [
+          33,
+          8,
+          63,
+          94
+        ],
+        "visible_height_at_draw18": 16.125,
+        "bottom_edge_at_elena_origin": 0.225
+      },
+      {
+        "direction": "up",
+        "bbox_alpha_gt_28": [
+          28,
+          9,
+          68,
+          94
+        ],
+        "visible_height_at_draw18": 15.938,
+        "bottom_edge_at_elena_origin": 0.225
+      },
+      {
+        "direction": "right",
+        "bbox_alpha_gt_28": [
+          33,
+          8,
+          63,
+          94
+        ],
+        "visible_height_at_draw18": 16.125,
+        "bottom_edge_at_elena_origin": 0.225
+      }
+    ]
+  },
+  {
+    "file": "adv_bard.png",
+    "sha256": "09318738182352b04d9c9d70b0df37b74103263b8b7bcdd6d6e465d724712de5",
+    "sheet_size": [
+      384,
+      96
+    ],
+    "frames_per_direction": 1,
+    "directions": [
+      {
+        "direction": "down",
+        "bbox_alpha_gt_28": [
+          28,
+          8,
+          69,
+          94
+        ],
+        "visible_height_at_draw18": 16.125,
+        "bottom_edge_at_elena_origin": 0.225
+      },
+      {
+        "direction": "left",
+        "bbox_alpha_gt_28": [
+          30,
+          8,
+          66,
+          94
+        ],
+        "visible_height_at_draw18": 16.125,
+        "bottom_edge_at_elena_origin": 0.225
+      },
+      {
+        "direction": "up",
+        "bbox_alpha_gt_28": [
+          28,
+          9,
+          69,
+          94
+        ],
+        "visible_height_at_draw18": 15.938,
+        "bottom_edge_at_elena_origin": 0.225
+      },
+      {
+        "direction": "right",
+        "bbox_alpha_gt_28": [
+          29,
+          8,
+          68,
+          94
+        ],
+        "visible_height_at_draw18": 16.125,
+        "bottom_edge_at_elena_origin": 0.225
+      }
+    ]
+  },
+  {
+    "file": "adv_berserker.png",
+    "sha256": "9ecea6796ae2a27c241bf21f7aefe838c96f9af047d885b6ddc07c3c90ee708c",
+    "sheet_size": [
+      384,
+      96
+    ],
+    "frames_per_direction": 1,
+    "directions": [
+      {
+        "direction": "down",
+        "bbox_alpha_gt_28": [
+          27,
+          8,
+          70,
+          94
+        ],
+        "visible_height_at_draw18": 16.125,
+        "bottom_edge_at_elena_origin": 0.225
+      },
+      {
+        "direction": "left",
+        "bbox_alpha_gt_28": [
+          31,
+          8,
+          66,
+          94
+        ],
+        "visible_height_at_draw18": 16.125,
+        "bottom_edge_at_elena_origin": 0.225
+      },
+      {
+        "direction": "up",
+        "bbox_alpha_gt_28": [
+          27,
+          8,
+          70,
+          94
+        ],
+        "visible_height_at_draw18": 16.125,
+        "bottom_edge_at_elena_origin": 0.225
+      },
+      {
+        "direction": "right",
+        "bbox_alpha_gt_28": [
+          31,
+          8,
+          66,
+          94
+        ],
+        "visible_height_at_draw18": 16.125,
+        "bottom_edge_at_elena_origin": 0.225
+      }
+    ]
+  },
+  {
+    "file": "adv_cleric.png",
+    "sha256": "69fb8cd44bfac9297816304904092497cae9e792e4dbee179316bde7848785ef",
+    "sheet_size": [
+      384,
+      96
+    ],
+    "frames_per_direction": 1,
+    "directions": [
+      {
+        "direction": "down",
+        "bbox_alpha_gt_28": [
+          27,
+          8,
+          70,
+          96
+        ],
+        "visible_height_at_draw18": 16.5,
+        "bottom_edge_at_elena_origin": 0.6
+      },
+      {
+        "direction": "left",
+        "bbox_alpha_gt_28": [
+          29,
+          8,
+          68,
+          96
+        ],
+        "visible_height_at_draw18": 16.5,
+        "bottom_edge_at_elena_origin": 0.6
+      },
+      {
+        "direction": "up",
+        "bbox_alpha_gt_28": [
+          28,
+          8,
+          68,
+          96
+        ],
+        "visible_height_at_draw18": 16.5,
+        "bottom_edge_at_elena_origin": 0.6
+      },
+      {
+        "direction": "right",
+        "bbox_alpha_gt_28": [
+          29,
+          8,
+          68,
+          96
+        ],
+        "visible_height_at_draw18": 16.5,
+        "bottom_edge_at_elena_origin": 0.6
+      }
+    ]
+  },
+  {
+    "file": "adv_knight.png",
+    "sha256": "ee21d4ef1eac88af263f49c3f5ca6533c27818d55b9705922fd4b089f956c151",
+    "sheet_size": [
+      384,
+      96
+    ],
+    "frames_per_direction": 1,
+    "directions": [
+      {
+        "direction": "down",
+        "bbox_alpha_gt_28": [
+          26,
+          8,
+          71,
+          96
+        ],
+        "visible_height_at_draw18": 16.5,
+        "bottom_edge_at_elena_origin": 0.6
+      },
+      {
+        "direction": "left",
+        "bbox_alpha_gt_28": [
+          29,
+          8,
+          68,
+          96
+        ],
+        "visible_height_at_draw18": 16.5,
+        "bottom_edge_at_elena_origin": 0.6
+      },
+      {
+        "direction": "up",
+        "bbox_alpha_gt_28": [
+          26,
+          8,
+          70,
+          96
+        ],
+        "visible_height_at_draw18": 16.5,
+        "bottom_edge_at_elena_origin": 0.6
+      },
+      {
+        "direction": "right",
+        "bbox_alpha_gt_28": [
+          29,
+          8,
+          67,
+          96
+        ],
+        "visible_height_at_draw18": 16.5,
+        "bottom_edge_at_elena_origin": 0.6
+      }
+    ]
+  },
+  {
+    "file": "adv_mage.png",
+    "sha256": "7c3050c31f475656af72f5fe39be3854538362410a43c2ab7678292bb549749d",
+    "sheet_size": [
+      384,
+      96
+    ],
+    "frames_per_direction": 1,
+    "directions": [
+      {
+        "direction": "down",
+        "bbox_alpha_gt_28": [
+          24,
+          8,
+          72,
+          96
+        ],
+        "visible_height_at_draw18": 16.5,
+        "bottom_edge_at_elena_origin": 0.6
+      },
+      {
+        "direction": "left",
+        "bbox_alpha_gt_28": [
+          25,
+          8,
+          71,
+          96
+        ],
+        "visible_height_at_draw18": 16.5,
+        "bottom_edge_at_elena_origin": 0.6
+      },
+      {
+        "direction": "up",
+        "bbox_alpha_gt_28": [
+          26,
+          8,
+          71,
+          96
+        ],
+        "visible_height_at_draw18": 16.5,
+        "bottom_edge_at_elena_origin": 0.6
+      },
+      {
+        "direction": "right",
+        "bbox_alpha_gt_28": [
+          25,
+          8,
+          71,
+          96
+        ],
+        "visible_height_at_draw18": 16.5,
+        "bottom_edge_at_elena_origin": 0.6
+      }
+    ]
+  },
+  {
+    "file": "adv_paladin.png",
+    "sha256": "121999e463e6165896fd28ebaf24f36ecec410fe2745f18c6c72345bf6059eaf",
+    "sheet_size": [
+      384,
+      96
+    ],
+    "frames_per_direction": 1,
+    "directions": [
+      {
+        "direction": "down",
+        "bbox_alpha_gt_28": [
+          27,
+          8,
+          69,
+          94
+        ],
+        "visible_height_at_draw18": 16.125,
+        "bottom_edge_at_elena_origin": 0.225
+      },
+      {
+        "direction": "left",
+        "bbox_alpha_gt_28": [
+          31,
+          8,
+          66,
+          94
+        ],
+        "visible_height_at_draw18": 16.125,
+        "bottom_edge_at_elena_origin": 0.225
+      },
+      {
+        "direction": "up",
+        "bbox_alpha_gt_28": [
+          28,
+          8,
+          69,
+          94
+        ],
+        "visible_height_at_draw18": 16.125,
+        "bottom_edge_at_elena_origin": 0.225
+      },
+      {
+        "direction": "right",
+        "bbox_alpha_gt_28": [
+          31,
+          8,
+          66,
+          94
+        ],
+        "visible_height_at_draw18": 16.125,
+        "bottom_edge_at_elena_origin": 0.225
+      }
+    ]
+  },
+  {
+    "file": "adv_rogue.png",
+    "sha256": "f0fe7c918db336c73915ca2045420430514455557764ed7b4f65e08f1416cc4c",
+    "sheet_size": [
+      384,
+      96
+    ],
+    "frames_per_direction": 1,
+    "directions": [
+      {
+        "direction": "down",
+        "bbox_alpha_gt_28": [
+          29,
+          8,
+          67,
+          96
+        ],
+        "visible_height_at_draw18": 16.5,
+        "bottom_edge_at_elena_origin": 0.6
+      },
+      {
+        "direction": "left",
+        "bbox_alpha_gt_28": [
+          30,
+          8,
+          66,
+          96
+        ],
+        "visible_height_at_draw18": 16.5,
+        "bottom_edge_at_elena_origin": 0.6
+      },
+      {
+        "direction": "up",
+        "bbox_alpha_gt_28": [
+          29,
+          8,
+          67,
+          96
+        ],
+        "visible_height_at_draw18": 16.5,
+        "bottom_edge_at_elena_origin": 0.6
+      },
+      {
+        "direction": "right",
+        "bbox_alpha_gt_28": [
+          30,
+          8,
+          66,
+          96
+        ],
+        "visible_height_at_draw18": 16.5,
+        "bottom_edge_at_elena_origin": 0.6
+      }
+    ]
+  },
+  {
+    "file": "adv_warrior.png",
+    "sha256": "8f97827ea2cdf73a354cc883c90947adcb83e838f58a57a1ff2578bdf1d13767",
+    "sheet_size": [
+      384,
+      96
+    ],
+    "frames_per_direction": 1,
+    "directions": [
+      {
+        "direction": "down",
+        "bbox_alpha_gt_28": [
+          27,
+          8,
+          70,
+          96
+        ],
+        "visible_height_at_draw18": 16.5,
+        "bottom_edge_at_elena_origin": 0.6
+      },
+      {
+        "direction": "left",
+        "bbox_alpha_gt_28": [
+          29,
+          8,
+          67,
+          96
+        ],
+        "visible_height_at_draw18": 16.5,
+        "bottom_edge_at_elena_origin": 0.6
+      },
+      {
+        "direction": "up",
+        "bbox_alpha_gt_28": [
+          27,
+          8,
+          69,
+          96
+        ],
+        "visible_height_at_draw18": 16.5,
+        "bottom_edge_at_elena_origin": 0.6
+      },
+      {
+        "direction": "right",
+        "bbox_alpha_gt_28": [
+          29,
+          8,
+          67,
+          96
+        ],
+        "visible_height_at_draw18": 16.5,
+        "bottom_edge_at_elena_origin": 0.6
+      }
+    ]
+  },
+  {
+    "file": "mon_ancient_knight.png",
+    "sha256": "3ec53f944fe94cbf26b0b35c023780286a971235c7a102e578c698e3fbc10005",
+    "sheet_size": [
+      384,
+      96
+    ],
+    "frames_per_direction": 1,
+    "directions": [
+      {
+        "direction": "down",
+        "bbox_alpha_gt_28": [
+          26,
+          8,
+          70,
+          96
+        ],
+        "visible_height_at_draw18": 16.5,
+        "bottom_edge_at_elena_origin": 0.6
+      },
+      {
+        "direction": "left",
+        "bbox_alpha_gt_28": [
+          29,
+          8,
+          67,
+          96
+        ],
+        "visible_height_at_draw18": 16.5,
+        "bottom_edge_at_elena_origin": 0.6
+      },
+      {
+        "direction": "up",
+        "bbox_alpha_gt_28": [
+          26,
+          8,
+          71,
+          96
+        ],
+        "visible_height_at_draw18": 16.5,
+        "bottom_edge_at_elena_origin": 0.6
+      },
+      {
+        "direction": "right",
+        "bbox_alpha_gt_28": [
+          28,
+          8,
+          68,
+          96
+        ],
+        "visible_height_at_draw18": 16.5,
+        "bottom_edge_at_elena_origin": 0.6
+      }
+    ]
+  },
+  {
+    "file": "mon_dragon.png",
+    "sha256": "ad9dc50b10be4213439c75b232d0369d73c11b965e555d896331c5b3193de574",
+    "sheet_size": [
+      384,
+      96
+    ],
+    "frames_per_direction": 1,
+    "directions": [
+      {
+        "direction": "down",
+        "bbox_alpha_gt_28": [
+          26,
+          8,
+          70,
+          96
+        ],
+        "visible_height_at_draw18": 16.5,
+        "bottom_edge_at_elena_origin": 0.6
+      },
+      {
+        "direction": "left",
+        "bbox_alpha_gt_28": [
+          27,
+          8,
+          69,
+          96
+        ],
+        "visible_height_at_draw18": 16.5,
+        "bottom_edge_at_elena_origin": 0.6
+      },
+      {
+        "direction": "up",
+        "bbox_alpha_gt_28": [
+          26,
+          8,
+          70,
+          96
+        ],
+        "visible_height_at_draw18": 16.5,
+        "bottom_edge_at_elena_origin": 0.6
+      },
+      {
+        "direction": "right",
+        "bbox_alpha_gt_28": [
+          28,
+          8,
+          69,
+          96
+        ],
+        "visible_height_at_draw18": 16.5,
+        "bottom_edge_at_elena_origin": 0.6
+      }
+    ]
+  },
+  {
+    "file": "mon_goblin.png",
+    "sha256": "daec55e3458be094a7a8ad1a0013fb2c96833dfa09030d393a8e0a4024a8b0a9",
+    "sheet_size": [
+      384,
+      96
+    ],
+    "frames_per_direction": 1,
+    "directions": [
+      {
+        "direction": "down",
+        "bbox_alpha_gt_28": [
+          19,
+          8,
+          78,
+          96
+        ],
+        "visible_height_at_draw18": 16.5,
+        "bottom_edge_at_elena_origin": 0.6
+      },
+      {
+        "direction": "left",
+        "bbox_alpha_gt_28": [
+          24,
+          8,
+          72,
+          96
+        ],
+        "visible_height_at_draw18": 16.5,
+        "bottom_edge_at_elena_origin": 0.6
+      },
+      {
+        "direction": "up",
+        "bbox_alpha_gt_28": [
+          19,
+          8,
+          78,
+          96
+        ],
+        "visible_height_at_draw18": 16.5,
+        "bottom_edge_at_elena_origin": 0.6
+      },
+      {
+        "direction": "right",
+        "bbox_alpha_gt_28": [
+          24,
+          8,
+          72,
+          96
+        ],
+        "visible_height_at_draw18": 16.5,
+        "bottom_edge_at_elena_origin": 0.6
+      }
+    ]
+  },
+  {
+    "file": "mon_minotaur.png",
+    "sha256": "8c56a7d544176afc940ac7e1f6f37975bd1d00a0ca6a9cbe0e6d2ad786721f6a",
+    "sheet_size": [
+      384,
+      96
+    ],
+    "frames_per_direction": 1,
+    "directions": [
+      {
+        "direction": "down",
+        "bbox_alpha_gt_28": [
+          23,
+          8,
+          74,
+          96
+        ],
+        "visible_height_at_draw18": 16.5,
+        "bottom_edge_at_elena_origin": 0.6
+      },
+      {
+        "direction": "left",
+        "bbox_alpha_gt_28": [
+          29,
+          8,
+          67,
+          96
+        ],
+        "visible_height_at_draw18": 16.5,
+        "bottom_edge_at_elena_origin": 0.6
+      },
+      {
+        "direction": "up",
+        "bbox_alpha_gt_28": [
+          23,
+          8,
+          73,
+          96
+        ],
+        "visible_height_at_draw18": 16.5,
+        "bottom_edge_at_elena_origin": 0.6
+      },
+      {
+        "direction": "right",
+        "bbox_alpha_gt_28": [
+          27,
+          8,
+          70,
+          96
+        ],
+        "visible_height_at_draw18": 16.5,
+        "bottom_edge_at_elena_origin": 0.6
+      }
+    ]
+  },
+  {
+    "file": "mon_orc.png",
+    "sha256": "38ba1793ef5524a7da57c1790a75514295dee53efe4bfa57611b70f896e4ff5a",
+    "sheet_size": [
+      384,
+      96
+    ],
+    "frames_per_direction": 1,
+    "directions": [
+      {
+        "direction": "down",
+        "bbox_alpha_gt_28": [
+          24,
+          8,
+          72,
+          96
+        ],
+        "visible_height_at_draw18": 16.5,
+        "bottom_edge_at_elena_origin": 0.6
+      },
+      {
+        "direction": "left",
+        "bbox_alpha_gt_28": [
+          31,
+          8,
+          66,
+          96
+        ],
+        "visible_height_at_draw18": 16.5,
+        "bottom_edge_at_elena_origin": 0.6
+      },
+      {
+        "direction": "up",
+        "bbox_alpha_gt_28": [
+          25,
+          8,
+          72,
+          96
+        ],
+        "visible_height_at_draw18": 16.5,
+        "bottom_edge_at_elena_origin": 0.6
+      },
+      {
+        "direction": "right",
+        "bbox_alpha_gt_28": [
+          29,
+          8,
+          67,
+          96
+        ],
+        "visible_height_at_draw18": 16.5,
+        "bottom_edge_at_elena_origin": 0.6
+      }
+    ]
+  },
+  {
+    "file": "mon_skeleton.png",
+    "sha256": "2488a201bd05d4ad35f277d6a7ce34c5a45a50eb1ba9ec5a5d269bdecd38e61e",
+    "sheet_size": [
+      384,
+      96
+    ],
+    "frames_per_direction": 1,
+    "directions": [
+      {
+        "direction": "down",
+        "bbox_alpha_gt_28": [
+          26,
+          8,
+          71,
+          96
+        ],
+        "visible_height_at_draw18": 16.5,
+        "bottom_edge_at_elena_origin": 0.6
+      },
+      {
+        "direction": "left",
+        "bbox_alpha_gt_28": [
+          31,
+          8,
+          65,
+          96
+        ],
+        "visible_height_at_draw18": 16.5,
+        "bottom_edge_at_elena_origin": 0.6
+      },
+      {
+        "direction": "up",
+        "bbox_alpha_gt_28": [
+          26,
+          8,
+          71,
+          96
+        ],
+        "visible_height_at_draw18": 16.5,
+        "bottom_edge_at_elena_origin": 0.6
+      },
+      {
+        "direction": "right",
+        "bbox_alpha_gt_28": [
+          31,
+          8,
+          66,
+          96
+        ],
+        "visible_height_at_draw18": 16.5,
+        "bottom_edge_at_elena_origin": 0.6
+      }
+    ]
+  },
+  {
+    "file": "mon_slime.png",
+    "sha256": "6b5593b139332b497f16ab98aa3beb80c13dc3ac2eb05bf1357378c0eb7cfd1b",
+    "sheet_size": [
+      384,
+      96
+    ],
+    "frames_per_direction": 1,
+    "directions": [
+      {
+        "direction": "down",
+        "bbox_alpha_gt_28": [
+          12,
+          27,
+          84,
+          96
+        ],
+        "visible_height_at_draw18": 12.938,
+        "bottom_edge_at_elena_origin": 0.6
+      },
+      {
+        "direction": "left",
+        "bbox_alpha_gt_28": [
+          12,
+          27,
+          84,
+          96
+        ],
+        "visible_height_at_draw18": 12.938,
+        "bottom_edge_at_elena_origin": 0.6
+      },
+      {
+        "direction": "up",
+        "bbox_alpha_gt_28": [
+          12,
+          27,
+          84,
+          96
+        ],
+        "visible_height_at_draw18": 12.938,
+        "bottom_edge_at_elena_origin": 0.6
+      },
+      {
+        "direction": "right",
+        "bbox_alpha_gt_28": [
+          12,
+          27,
+          84,
+          96
+        ],
+        "visible_height_at_draw18": 12.938,
+        "bottom_edge_at_elena_origin": 0.6
+      }
+    ]
+  },
+  {
+    "file": "npc_caretaker_b.png",
+    "sha256": "ce3591800789ed822cc31cd9c0652c74e8f435e5f8bff44af7e3cd206c5292ce",
+    "sheet_size": [
+      384,
+      96
+    ],
+    "frames_per_direction": 1,
+    "directions": [
+      {
+        "direction": "down",
+        "bbox_alpha_gt_28": [
+          24,
+          8,
+          72,
+          96
+        ],
+        "visible_height_at_draw18": 16.5,
+        "bottom_edge_at_elena_origin": 0.6
+      },
+      {
+        "direction": "left",
+        "bbox_alpha_gt_28": [
+          29,
+          8,
+          67,
+          96
+        ],
+        "visible_height_at_draw18": 16.5,
+        "bottom_edge_at_elena_origin": 0.6
+      },
+      {
+        "direction": "up",
+        "bbox_alpha_gt_28": [
+          25,
+          8,
+          71,
+          96
+        ],
+        "visible_height_at_draw18": 16.5,
+        "bottom_edge_at_elena_origin": 0.6
+      },
+      {
+        "direction": "right",
+        "bbox_alpha_gt_28": [
+          29,
+          8,
+          67,
+          96
+        ],
+        "visible_height_at_draw18": 16.5,
+        "bottom_edge_at_elena_origin": 0.6
+      }
+    ]
+  },
+  {
+    "file": "npc_chef.png",
+    "sha256": "ed7abe3788f3b55e753aceb577b64e9550da7e7e4047d1676dd689841470d6bc",
+    "sheet_size": [
+      384,
+      96
+    ],
+    "frames_per_direction": 1,
+    "directions": [
+      {
+        "direction": "down",
+        "bbox_alpha_gt_28": [
+          28,
+          8,
+          68,
+          94
+        ],
+        "visible_height_at_draw18": 16.125,
+        "bottom_edge_at_elena_origin": 0.225
+      },
+      {
+        "direction": "left",
+        "bbox_alpha_gt_28": [
+          31,
+          8,
+          66,
+          94
+        ],
+        "visible_height_at_draw18": 16.125,
+        "bottom_edge_at_elena_origin": 0.225
+      },
+      {
+        "direction": "up",
+        "bbox_alpha_gt_28": [
+          30,
+          8,
+          67,
+          94
+        ],
+        "visible_height_at_draw18": 16.125,
+        "bottom_edge_at_elena_origin": 0.225
+      },
+      {
+        "direction": "right",
+        "bbox_alpha_gt_28": [
+          31,
+          8,
+          66,
+          94
+        ],
+        "visible_height_at_draw18": 16.125,
+        "bottom_edge_at_elena_origin": 0.225
+      }
+    ]
+  },
+  {
+    "file": "npc_manager.png",
+    "sha256": "c0e39073955a85825d7ef5b28735d9aea96e99bdad1496c4d56a36990422bd37",
+    "sheet_size": [
+      384,
+      96
+    ],
+    "frames_per_direction": 1,
+    "directions": [
+      {
+        "direction": "down",
+        "bbox_alpha_gt_28": [
+          27,
+          8,
+          69,
+          96
+        ],
+        "visible_height_at_draw18": 16.5,
+        "bottom_edge_at_elena_origin": 0.6
+      },
+      {
+        "direction": "left",
+        "bbox_alpha_gt_28": [
+          34,
+          8,
+          63,
+          96
+        ],
+        "visible_height_at_draw18": 16.5,
+        "bottom_edge_at_elena_origin": 0.6
+      },
+      {
+        "direction": "up",
+        "bbox_alpha_gt_28": [
+          28,
+          8,
+          68,
+          96
+        ],
+        "visible_height_at_draw18": 16.5,
+        "bottom_edge_at_elena_origin": 0.6
+      },
+      {
+        "direction": "right",
+        "bbox_alpha_gt_28": [
+          34,
+          8,
+          63,
+          96
+        ],
+        "visible_height_at_draw18": 16.5,
+        "bottom_edge_at_elena_origin": 0.6
+      }
+    ]
+  },
+  {
+    "file": "npc_receptionist_a.png",
+    "sha256": "e71c7c614910d599a55ecf8a89b3186243a37ca113e0205f23b4b08b1cd44681",
+    "sheet_size": [
+      384,
+      96
+    ],
+    "frames_per_direction": 1,
+    "directions": [
+      {
+        "direction": "down",
+        "bbox_alpha_gt_28": [
+          31,
+          8,
+          66,
+          96
+        ],
+        "visible_height_at_draw18": 16.5,
+        "bottom_edge_at_elena_origin": 0.6
+      },
+      {
+        "direction": "left",
+        "bbox_alpha_gt_28": [
+          32,
+          8,
+          64,
+          96
+        ],
+        "visible_height_at_draw18": 16.5,
+        "bottom_edge_at_elena_origin": 0.6
+      },
+      {
+        "direction": "up",
+        "bbox_alpha_gt_28": [
+          31,
+          8,
+          66,
+          96
+        ],
+        "visible_height_at_draw18": 16.5,
+        "bottom_edge_at_elena_origin": 0.6
+      },
+      {
+        "direction": "right",
+        "bbox_alpha_gt_28": [
+          31,
+          8,
+          65,
+          96
+        ],
+        "visible_height_at_draw18": 16.5,
+        "bottom_edge_at_elena_origin": 0.6
+      }
+    ]
+  },
+  {
+    "file": "npc_receptionist_b.png",
+    "sha256": "0547c0e062cb72c5465ef18d1e74d16db7389d547519562892153d4feb1c870c",
+    "sheet_size": [
+      384,
+      96
+    ],
+    "frames_per_direction": 1,
+    "directions": [
+      {
+        "direction": "down",
+        "bbox_alpha_gt_28": [
+          29,
+          8,
+          68,
+          96
+        ],
+        "visible_height_at_draw18": 16.5,
+        "bottom_edge_at_elena_origin": 0.6
+      },
+      {
+        "direction": "left",
+        "bbox_alpha_gt_28": [
+          31,
+          8,
+          66,
+          96
+        ],
+        "visible_height_at_draw18": 16.5,
+        "bottom_edge_at_elena_origin": 0.6
+      },
+      {
+        "direction": "up",
+        "bbox_alpha_gt_28": [
+          28,
+          8,
+          68,
+          96
+        ],
+        "visible_height_at_draw18": 16.5,
+        "bottom_edge_at_elena_origin": 0.6
+      },
+      {
+        "direction": "right",
+        "bbox_alpha_gt_28": [
+          30,
+          8,
+          67,
+          96
+        ],
+        "visible_height_at_draw18": 16.5,
+        "bottom_edge_at_elena_origin": 0.6
+      }
+    ]
+  },
+  {
+    "file": "npc_receptionist_c.png",
+    "sha256": "9647de8d577d19cb844ecd6219b7a1b916161be31f4799684adbb6c338100f32",
+    "sheet_size": [
+      384,
+      96
+    ],
+    "frames_per_direction": 1,
+    "directions": [
+      {
+        "direction": "down",
+        "bbox_alpha_gt_28": [
+          25,
+          8,
+          71,
+          96
+        ],
+        "visible_height_at_draw18": 16.5,
+        "bottom_edge_at_elena_origin": 0.6
+      },
+      {
+        "direction": "left",
+        "bbox_alpha_gt_28": [
+          29,
+          8,
+          67,
+          96
+        ],
+        "visible_height_at_draw18": 16.5,
+        "bottom_edge_at_elena_origin": 0.6
+      },
+      {
+        "direction": "up",
+        "bbox_alpha_gt_28": [
+          25,
+          8,
+          71,
+          96
+        ],
+        "visible_height_at_draw18": 16.5,
+        "bottom_edge_at_elena_origin": 0.6
+      },
+      {
+        "direction": "right",
+        "bbox_alpha_gt_28": [
+          29,
+          8,
+          68,
+          96
+        ],
+        "visible_height_at_draw18": 16.5,
+        "bottom_edge_at_elena_origin": 0.6
+      }
+    ]
+  },
+  {
+    "file": "npc_scouter.png",
+    "sha256": "a5ee33deee5dfdc9808e5f05657e6eb4bb6ad1e30823649e018e5261506decc1",
+    "sheet_size": [
+      384,
+      96
+    ],
+    "frames_per_direction": 1,
+    "directions": [
+      {
+        "direction": "down",
+        "bbox_alpha_gt_28": [
+          25,
+          8,
+          71,
+          96
+        ],
+        "visible_height_at_draw18": 16.5,
+        "bottom_edge_at_elena_origin": 0.6
+      },
+      {
+        "direction": "left",
+        "bbox_alpha_gt_28": [
+          25,
+          8,
+          71,
+          96
+        ],
+        "visible_height_at_draw18": 16.5,
+        "bottom_edge_at_elena_origin": 0.6
+      },
+      {
+        "direction": "up",
+        "bbox_alpha_gt_28": [
+          26,
+          8,
+          70,
+          96
+        ],
+        "visible_height_at_draw18": 16.5,
+        "bottom_edge_at_elena_origin": 0.6
+      },
+      {
+        "direction": "right",
+        "bbox_alpha_gt_28": [
+          26,
+          8,
+          71,
+          96
+        ],
+        "visible_height_at_draw18": 16.5,
+        "bottom_edge_at_elena_origin": 0.6
+      }
+    ]
+  }
+]

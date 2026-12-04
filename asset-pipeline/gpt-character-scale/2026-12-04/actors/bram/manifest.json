@@ -1,0 +1,652 @@
+{
+  "id": "bram",
+  "nameKo": "브람",
+  "profileId": "humanoid-elena-v2-scale-trial-1",
+  "status": "그래픽검수대기",
+  "userApproved": false,
+  "newArt": false,
+  "atlas": "actors/bram/atlas.png",
+  "staticSheet": "actors/bram/static.png",
+  "clips": {
+    "static_down": {
+      "sheet": "static",
+      "row": 0,
+      "columns": [
+        0
+      ],
+      "frameCount": 1,
+      "frameDurationsMs": [
+        1000
+      ],
+      "loop": true,
+      "visualApproved": false
+    },
+    "idle_down": {
+      "sheet": "atlas",
+      "row": 0,
+      "columns": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "frameCount": 4,
+      "frameDurationsMs": [
+        222.22222222222223,
+        222.22222222222223,
+        222.22222222222223,
+        222.22222222222223
+      ],
+      "sourceFrameDurationsMs": [
+        350,
+        240,
+        130,
+        300
+      ],
+      "sourceCycleMs": 1020,
+      "cycleMs": 888.8888888888889,
+      "loop": true,
+      "visualApproved": false,
+      "uniquePixelFrames": 4,
+      "bounds": [
+        [
+          23,
+          8,
+          72,
+          92
+        ],
+        [
+          23,
+          8,
+          73,
+          92
+        ],
+        [
+          23,
+          8,
+          73,
+          92
+        ],
+        [
+          23,
+          8,
+          73,
+          92
+        ]
+      ],
+      "sourcePath": "docs/assets/bram-idle-down/bram_idle_down_sheet.png",
+      "knownSourceDefect": false
+    },
+    "walk_down": {
+      "sheet": "atlas",
+      "row": 4,
+      "columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "frameCount": 6,
+      "frameDurationsMs": [
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684
+      ],
+      "sourceFrameDurationsMs": [
+        130,
+        120,
+        110,
+        130,
+        120,
+        110
+      ],
+      "sourceCycleMs": 720,
+      "cycleMs": 631.578947368421,
+      "loop": true,
+      "visualApproved": false,
+      "uniquePixelFrames": 6,
+      "bounds": [
+        [
+          23,
+          7,
+          74,
+          92
+        ],
+        [
+          25,
+          8,
+          72,
+          92
+        ],
+        [
+          23,
+          8,
+          74,
+          92
+        ],
+        [
+          23,
+          8,
+          73,
+          92
+        ],
+        [
+          23,
+          8,
+          73,
+          92
+        ],
+        [
+          23,
+          8,
+          73,
+          92
+        ]
+      ],
+      "sourcePath": "docs/assets/bram-walk-down/bram_walk_down_sheet.png",
+      "knownSourceDefect": false
+    },
+    "static_left": {
+      "sheet": "static",
+      "row": 0,
+      "columns": [
+        1
+      ],
+      "frameCount": 1,
+      "frameDurationsMs": [
+        1000
+      ],
+      "loop": true,
+      "visualApproved": false
+    },
+    "idle_left": {
+      "sheet": "atlas",
+      "row": 1,
+      "columns": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "frameCount": 4,
+      "frameDurationsMs": [
+        250.0,
+        250.0,
+        250.0,
+        250.0
+      ],
+      "sourceFrameDurationsMs": [
+        350,
+        240,
+        130,
+        300
+      ],
+      "sourceCycleMs": 1020,
+      "cycleMs": 1000.0,
+      "loop": true,
+      "visualApproved": false,
+      "uniquePixelFrames": 4,
+      "bounds": [
+        [
+          31,
+          9,
+          70,
+          92
+        ],
+        [
+          31,
+          8,
+          71,
+          92
+        ],
+        [
+          31,
+          7,
+          69,
+          92
+        ],
+        [
+          31,
+          8,
+          69,
+          92
+        ]
+      ],
+      "sourcePath": "docs/assets/bram-idle-left/bram_idle_left_sheet.png",
+      "knownSourceDefect": false
+    },
+    "walk_left": {
+      "sheet": "atlas",
+      "row": 5,
+      "columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "frameCount": 6,
+      "frameDurationsMs": [
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684
+      ],
+      "sourceFrameDurationsMs": [
+        130,
+        120,
+        110,
+        130,
+        120,
+        110
+      ],
+      "sourceCycleMs": 720,
+      "cycleMs": 631.578947368421,
+      "loop": true,
+      "visualApproved": false,
+      "uniquePixelFrames": 6,
+      "bounds": [
+        [
+          24,
+          8,
+          73,
+          92
+        ],
+        [
+          30,
+          8,
+          67,
+          92
+        ],
+        [
+          31,
+          8,
+          65,
+          92
+        ],
+        [
+          22,
+          8,
+          75,
+          92
+        ],
+        [
+          29,
+          8,
+          68,
+          92
+        ],
+        [
+          27,
+          8,
+          70,
+          92
+        ]
+      ],
+      "sourcePath": "docs/assets/bram-walk-left/bram_walk_left_sheet.png",
+      "knownSourceDefect": false
+    },
+    "static_up": {
+      "sheet": "static",
+      "row": 0,
+      "columns": [
+        2
+      ],
+      "frameCount": 1,
+      "frameDurationsMs": [
+        1000
+      ],
+      "loop": true,
+      "visualApproved": false
+    },
+    "idle_up": {
+      "sheet": "atlas",
+      "row": 2,
+      "columns": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "frameCount": 4,
+      "frameDurationsMs": [
+        250.0,
+        250.0,
+        250.0,
+        250.0
+      ],
+      "sourceFrameDurationsMs": [
+        350,
+        240,
+        130,
+        300
+      ],
+      "sourceCycleMs": 1020,
+      "cycleMs": 1000.0,
+      "loop": true,
+      "visualApproved": false,
+      "uniquePixelFrames": 4,
+      "bounds": [
+        [
+          24,
+          8,
+          72,
+          92
+        ],
+        [
+          24,
+          8,
+          72,
+          92
+        ],
+        [
+          24,
+          7,
+          73,
+          92
+        ],
+        [
+          24,
+          8,
+          72,
+          92
+        ]
+      ],
+      "sourcePath": "docs/assets/bram-idle-up/bram_idle_up_sheet.png",
+      "knownSourceDefect": false
+    },
+    "walk_up": {
+      "sheet": "atlas",
+      "row": 6,
+      "columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "frameCount": 6,
+      "frameDurationsMs": [
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684
+      ],
+      "sourceFrameDurationsMs": [
+        130,
+        120,
+        110,
+        130,
+        120,
+        110
+      ],
+      "sourceCycleMs": 720,
+      "cycleMs": 631.578947368421,
+      "loop": true,
+      "visualApproved": false,
+      "uniquePixelFrames": 6,
+      "bounds": [
+        [
+          24,
+          8,
+          73,
+          92
+        ],
+        [
+          24,
+          8,
+          72,
+          92
+        ],
+        [
+          24,
+          8,
+          72,
+          92
+        ],
+        [
+          22,
+          8,
+          74,
+          92
+        ],
+        [
+          23,
+          8,
+          74,
+          92
+        ],
+        [
+          24,
+          8,
+          72,
+          92
+        ]
+      ],
+      "sourcePath": "docs/assets/bram-walk-up/bram_walk_up_sheet.png",
+      "knownSourceDefect": false
+    },
+    "static_right": {
+      "sheet": "static",
+      "row": 0,
+      "columns": [
+        3
+      ],
+      "frameCount": 1,
+      "frameDurationsMs": [
+        1000
+      ],
+      "loop": true,
+      "visualApproved": false
+    },
+    "idle_right": {
+      "sheet": "atlas",
+      "row": 3,
+      "columns": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "frameCount": 4,
+      "frameDurationsMs": [
+        250.0,
+        250.0,
+        250.0,
+        250.0
+      ],
+      "sourceFrameDurationsMs": [
+        350,
+        240,
+        130,
+        300
+      ],
+      "sourceCycleMs": 1020,
+      "cycleMs": 1000.0,
+      "loop": true,
+      "visualApproved": false,
+      "uniquePixelFrames": 4,
+      "bounds": [
+        [
+          29,
+          8,
+          63,
+          92
+        ],
+        [
+          29,
+          8,
+          63,
+          92
+        ],
+        [
+          29,
+          8,
+          63,
+          92
+        ],
+        [
+          29,
+          8,
+          63,
+          92
+        ]
+      ],
+      "sourcePath": "docs/assets/bram-idle-right/bram_idle_right_sheet.png",
+      "knownSourceDefect": false
+    },
+    "walk_right": {
+      "sheet": "atlas",
+      "row": 7,
+      "columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "frameCount": 6,
+      "frameDurationsMs": [
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684
+      ],
+      "sourceFrameDurationsMs": [
+        130,
+        120,
+        110,
+        130,
+        120,
+        110
+      ],
+      "sourceCycleMs": 720,
+      "cycleMs": 631.578947368421,
+      "loop": true,
+      "visualApproved": false,
+      "uniquePixelFrames": 6,
+      "bounds": [
+        [
+          24,
+          8,
+          72,
+          92
+        ],
+        [
+          30,
+          8,
+          67,
+          92
+        ],
+        [
+          31,
+          8,
+          66,
+          92
+        ],
+        [
+          23,
+          8,
+          74,
+          92
+        ],
+        [
+          28,
+          8,
+          69,
+          92
+        ],
+        [
+          31,
+          8,
+          66,
+          92
+        ]
+      ],
+      "sourcePath": "docs/assets/bram-walk-right/bram_walk_right_sheet.png",
+      "knownSourceDefect": false
+    }
+  },
+  "sources": [
+    {
+      "path": "docs/assets/bram-static-down/bram-static-down.png",
+      "sha256": "c22e775df180389b9562d080e111552810023310d23a40406b0d9d992e8d1b16",
+      "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+    },
+    {
+      "path": "docs/assets/bram-idle-down/bram_idle_down_sheet.png",
+      "sha256": "4f576c7a67b1cee7cb24b7f9dfb0b66f4fcabd18ad766c1f3625a27983d5971a",
+      "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+    },
+    {
+      "path": "docs/assets/bram-walk-down/bram_walk_down_sheet.png",
+      "sha256": "ba9fc016fa8b20b0855bf769d5ac5a347aad24958ea00aa29ccce185ff23f932",
+      "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+    },
+    {
+      "path": "docs/assets/bram-static-left/bram-static-left.png",
+      "sha256": "0bb7099ac2265e12f940e2c61155ae1b7f9e27c433cc28ac06b385f9a805105a",
+      "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+    },
+    {
+      "path": "docs/assets/bram-idle-left/bram_idle_left_sheet.png",
+      "sha256": "2cb3160398b8d63195ddc16af11222cfa14057c9f2c98c4ba5625b457e6d080d",
+      "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+    },
+    {
+      "path": "docs/assets/bram-walk-left/bram_walk_left_sheet.png",
+      "sha256": "5e73afe8d7a94f70ef945b7f41e779ae9ee2abbc7cd21d5ab9b870ad2b50a14b",
+      "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+    },
+    {
+      "path": "docs/assets/bram-static-up/bram-static-up.png",
+      "sha256": "a682ca41a18f9e2d298d9306c9581c2619750fdf83c5dd32925ade16bc42b430",
+      "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+    },
+    {
+      "path": "docs/assets/bram-idle-up/bram_idle_up_sheet.png",
+      "sha256": "895c5232ae954d48cd1b726664e58185c2043d745d4949859d60fe87acb42905",
+      "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+    },
+    {
+      "path": "docs/assets/bram-walk-up/bram_walk_up_sheet.png",
+      "sha256": "f783bc0d9e695ee0b895f5ce20407727015b16706880d7b83c9c8e778d13ddec",
+      "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+    },
+    {
+      "path": "docs/assets/bram-static-right/bram-static-right.png",
+      "sha256": "7b02080717ca3c570ec678f14d0a9d727cd731091b02f71359badde067bccbb5",
+      "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+    },
+    {
+      "path": "docs/assets/bram-idle-right/bram_idle_right_sheet.png",
+      "sha256": "b534cdc05d2e52b7d273c3d3a1fb2cb983cf5a43afb0ec5c68cd0455789f9d5b",
+      "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+    },
+    {
+      "path": "docs/assets/bram-walk-right/bram_walk_right_sheet.png",
+      "sha256": "35491991dac41bfa4d58794bd626342d2303edf36ccb953d833fa75b05abcbe9",
+      "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+    }
+  ],
+  "blockedDirections": {
+    "walk": []
+  },
+  "limitations": [
+    "Repacked existing frames, not newly drawn frames. Browser movement still unverified."
+  ]
+}

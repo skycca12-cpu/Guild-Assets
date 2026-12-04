@@ -1,0 +1,71 @@
+{
+  "id": "karen",
+  "nameKo": "카렌",
+  "profileId": "humanoid-elena-v2-scale-trial-1",
+  "status": "제작중",
+  "userApproved": false,
+  "newArt": false,
+  "atlas": null,
+  "staticSheet": "actors/karen/static.png",
+  "clips": {
+    "static_down": {
+      "sheet": "static",
+      "row": 0,
+      "columns": [
+        0
+      ],
+      "frameCount": 1,
+      "frameDurationsMs": [
+        1000
+      ],
+      "loop": true,
+      "visualApproved": false
+    },
+    "static_left": {
+      "sheet": "static",
+      "row": 0,
+      "columns": [
+        1
+      ],
+      "frameCount": 1,
+      "frameDurationsMs": [
+        1000
+      ],
+      "loop": true,
+      "visualApproved": false
+    },
+    "static_up": {
+      "sheet": "static",
+      "row": 0,
+      "columns": [
+        2
+      ],
+      "frameCount": 1,
+      "frameDurationsMs": [
+        1000
+      ],
+      "loop": true,
+      "visualApproved": false
+    },
+    "static_right": {
+      "sheet": "static",
+      "row": 0,
+      "columns": [
+        3
+      ],
+      "frameCount": 1,
+      "frameDurationsMs": [
+        1000
+      ],
+      "loop": true,
+      "visualApproved": false
+    }
+  },
+  "sources": [],
+  "blockedDirections": {
+    "walk": []
+  },
+  "limitations": [
+    "Existing 4-direction static only; no source walk. No synthetic walking created."
+  ]
+}

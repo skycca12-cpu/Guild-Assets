@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>엘레나 기준 · 캐릭터 4방향 검수</title>
+<style>
+:root{color-scheme:dark;--bg:#171d1b;--panel:#232c28;--line:#405047;--ink:#f5eee2;--muted:#b2c0b5;--accent:#e9bd73}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.65 system-ui,"Malgun Gothic",sans-serif}main{max-width:1200px;margin:auto;padding:30px 24px 60px}h1{font-size:29px;margin:3px 0 8px}h2{font-size:19px;margin:0 0 12px}.eyebrow{color:var(--accent);font-size:12px;letter-spacing:.13em}.muted{color:var(--muted)}.notice{padding:12px 16px;border-left:3px solid var(--accent);background:#302f25;margin:16px 0}section{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px;margin:18px 0}.controls{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin:12px 0}button,select{border:1px solid #657366;border-radius:7px;padding:8px 12px;background:#303e35;color:var(--ink);font:inherit}button:hover{border-color:var(--accent)}button[aria-pressed=true]{background:#715d3c}.row{display:grid;grid-template-columns:1fr 1fr;gap:18px}.wide{width:100%;height:auto;border-radius:8px;background:#2d3931}label{display:inline-flex;gap:7px;align-items:center}input[type=range]{width:220px}#status{padding:10px 0;color:#dfbd7e}#log{white-space:pre-wrap;font:12px/1.6 ui-monospace,monospace;color:#c4d8c8}.pill{border:1px solid #667560;border-radius:20px;padding:4px 10px;font-size:12px}.help{font-size:13px;color:var(--muted)}.bad{color:#f6bd8d}footer{font-size:13px;color:var(--muted)}@media(max-width:760px){.row{grid-template-columns:1fr}main{padding:18px 12px}h1{font-size:23px}}
+</style></head><body><main>
+<div class="eyebrow">던전은 오늘도 영업 중 / CHARACTER REVIEW</div>
+<h1>엘레나 기준 · 4방향과 걷기</h1>
+<p class="muted">같은 크기, 같은 발 기준, 같은 카메라로 원본을 비교합니다.</p>
+<div class="notice">검수 후보입니다. 기존 승인 원본은 그대로 보존했습니다. 이 화면의 크기·재생 검사는 그래픽 승인이나 정식 게임 통합을 뜻하지 않습니다.</div>
+<div class="controls"><span class="pill">96 × 96 원본 셀</span><span class="pill">18 × 18 게임 표시</span><span class="pill">바닥 16px</span><span class="pill">걷기 6장 / 9.5fps</span></div>
+<section><h2>캐릭터 선택</h2><div class="controls">
+<label>인물 <select id="actor"></select></label><label>동작 <select id="action"><option value="idle">기본 대기</option><option value="walk" selected>걷기</option><option value="static">방향 원본</option></select></label>
+<label>방향 <select id="direction"><option value="down">정면</option><option value="left">왼쪽</option><option value="up">뒷면</option><option value="right">오른쪽</option></select></label>
+<label>속도 <select id="timing"><option value="elena_reference">엘레나 기준</option><option value="source">원본 타이밍</option></select></label>
+<button id="play" aria-pressed="true">일시 정지</button><button id="step">한 프레임</button>
+<label>프레임 <input id="frame" type="range" min="0" max="5" value="0"><output id="frameNumber">1 / 6</output></label>
+</div><div class="controls"><label><input type="checkbox" id="showDefects" checked>수정 대상 원본도 비교</label><label><input type="checkbox" id="move">도보 이동 비교</label><label><input type="checkbox" id="oldScale">기존 외부 표시 크기(20.7px) 비교</label></div>
+<div id="status" role="status">이미지를 불러오는 중…</div>
+<canvas id="compare" class="wide" width="1100" height="300" tabindex="0" aria-label="엘레나 원본과 선택 인물의 같은 배율 비교"></canvas>
+<p class="help">왼쪽은 엘레나, 오른쪽은 선택한 인물입니다. 위 화면은 8배 카메라, 아래 작은 모습은 실제 논리 배율입니다. 이동 비교 속도는 시험값이며 실제 게임 접지를 승인하는 검사가 아닙니다.</p></section>
+<section><h2>선택한 인물 · 네 방향</h2><canvas id="four" class="wide" width="1100" height="210" aria-label="4방향 기본 자세 및 걷기 비교"></canvas></section>
+<section><h2>전체 크기 비교</h2><canvas id="lineup" class="wide" width="1100" height="200" aria-label="캐릭터 전체 같은 규격 비교"></canvas><p class="help">성별·종족별 원래 체격은 유지합니다. 카렌은 4방향 원본만 있고 실제 걷기 프레임이 없어 정적 표시로 남겼습니다.</p></section>
+<section><h2>검수 제한</h2><p>리리스의 정면·후면, 마르타의 후면, 에단의 정면·후면 걷기는 기존 정지 원본 대비 체형 차이가 발견되었습니다. <strong>수정 대상 원본도 비교</strong>를 해제하면 해당 방향은 같은 방향의 정지 원본으로 표시하며, 걷기 완료로 집계하지 않습니다.</p><p>로컬 브라우저 실행 본체가 없어 이 환경의 전체 게임 브라우저 이동 검수는 미완료입니다. 실제 게임 렌더 함수를 Node Canvas에서 실행한 결과와 파일 검사를 별도로 제공합니다.</p><details><summary>재생 정보</summary><pre id="log"></pre></details></section>
+<footer>원본 보존 · 새로운 걷기 도형 합성 없음 · 사용자 승인 전 후보 · 2026-12-04</footer>
+</main>
+<script src="src/asset-data.js"></script>
+<script src="src/character-trial-renderer.js"></script>
+<script>
+(async()=>{
+ const data=globalThis.CHARACTER_TRIAL_DATA,r=CharacterTrial.createRenderer(data);await r.ready;
+ const $=id=>document.getElementById(id),actor=$('actor'),action=$('action'),dir=$('direction'),frame=$('frame');
+ const names=data.manifest.actors,dirs=['down','left','up','right'],labels=['정면','왼쪽','뒷면','오른쪽'];
+ for(const id of data.manifest.order){const o=document.createElement('option');o.value=id;o.textContent=names[id].nameKo;actor.appendChild(o)}actor.value='sophia';
+ let playing=true,elapsed=0,last=performance.now(),forced=null;
+ $('play').onclick=()=>{playing=!playing;forced=null;$('play').textContent=playing?'일시 정지':'재생';$('play').setAttribute('aria-pressed',String(playing))};
+ $('step').onclick=()=>{playing=false;$('play').textContent='재생';forced=(Number(frame.value)+1)%(Number(frame.max)+1);frame.value=forced};
+ frame.oninput=()=>{forced=Number(frame.value);playing=false;$('play').textContent='재생'};
+ function reset(){elapsed=0;forced=null;const c=names[actor.value].clips[action.value+'_'+dir.value]||names[actor.value].clips['static_'+dir.value];frame.max=c.frameCount-1;frame.value=0}
+ for(const e of [actor,action,dir])e.onchange=reset;
+ function bg(ctx,w,h){ctx.fillStyle='#2d3931';ctx.fillRect(0,0,w,h);ctx.strokeStyle='#455447';ctx.lineWidth=1;for(let x=0;x<w;x+=64){ctx.beginPath();ctx.moveTo(x,0);ctx.lineTo(x,h);ctx.stroke()}for(let y=45;y<h;y+=64){ctx.beginPath();ctx.moveTo(0,y);ctx.lineTo(w,y);ctx.stroke()}}
+ function label(ctx,text,x,y,color='#f5eee2'){ctx.fillStyle=color;ctx.font='15px system-ui';ctx.fillText(text,x,y)}
+ function drawAt(ctx,id,a,d,x,y,scale,size=18,useForced=false){ctx.save();ctx.translate(x,y);ctx.scale(scale,scale);const result=r.draw(ctx,{id,action:a,direction:d,elapsedSec:elapsed,frameIndex:useForced&&forced!==null?forced:undefined,x:0,y:0,drawSize:size,originOffsetY:size===20.7?2:0.6,sourceTimingMode:$('timing').value,allowKnownDefects:$('showDefects').checked});ctx.restore();return result}
+ function tick(now){if(playing)elapsed+=(now-last)/1000;last=now;
+  const id=actor.value,a=action.value,d=dir.value,c=names[id].clips[a+'_'+d]||names[id].clips['static_'+d];
+  const fi=forced===null?r.frameAt(c,elapsed,$('timing').value):forced;frame.value=fi;$('frameNumber').textContent=(fi+1)+' / '+c.frameCount;
+  let canvas=$('compare'),ctx=canvas.getContext('2d');bg(ctx,1100,300);let offset=$('move').checked?Math.sin(elapsed*.8)*60:0;
+  label(ctx,'엘레나 V2 · 기준',44,32);label(ctx,names[id].nameKo+' · '+($('oldScale').checked?'기존 외부 20.7px':'공통 18px'),584,32);
+  drawAt(ctx,'elena',a,d,260+offset,205,8,18,true);const shown=drawAt(ctx,id,a,d,810+offset,205,8,$('oldScale').checked?20.7:18,true);
+  ctx.strokeStyle='#d0c383';ctx.beginPath();ctx.moveTo(20,205);ctx.lineTo(1080,205);ctx.stroke();
+  drawAt(ctx,'elena',a,d,250,270,1,18,true);drawAt(ctx,id,a,d,800,270,1,$('oldScale').checked?20.7:18,true);
+  label(ctx,'기본 배율',285,269,'#afc3b5');label(ctx,'기본 배율',835,269,'#afc3b5');
+  $('status').textContent=names[id].nameKo+' · '+names[id].status+(shown.staticOnly?' · 정지 원본 표시 (걷기 완료 아님)':' · 원본 프레임 '+(shown.frameIndex+1))+' · 사용자 승인 전';
+  canvas=$('four');ctx=canvas.getContext('2d');bg(ctx,1100,210);
+  for(let i=0;i<4;i++){label(ctx,labels[i],i*275+28,28);drawAt(ctx,id,'static',dirs[i],i*275+75,153,5);drawAt(ctx,id,a,dirs[i],i*275+190,153,5);label(ctx,'기준 / '+(a==='walk'?'걷기':a==='idle'?'대기':'정지'),i*275+72,187,'#afc3b5')}
+  canvas=$('lineup');ctx=canvas.getContext('2d');bg(ctx,1100,200);
+  data.manifest.order.forEach((key,i)=>{const x=55+i*110;drawAt(ctx,key,'static','down',x,125,4);ctx.font='13px system-ui';ctx.fillStyle=key==='elena'?'#e9bd73':'#f5eee2';ctx.textAlign='center';ctx.fillText(names[key].nameKo,x,155);ctx.textAlign='left';drawAt(ctx,key,'static','down',x,189,1)});
+  $('log').textContent=JSON.stringify({selected:id,action:a,direction:d,elapsed:elapsed.toFixed(3),frame:fi,clip:c,status:shown},null,2);
+  requestAnimationFrame(tick);
+ }reset();requestAnimationFrame(tick);
+})().catch(e=>{document.getElementById('status').textContent='로딩 실패: '+e.message;console.error(e)});
+</script></body></html>

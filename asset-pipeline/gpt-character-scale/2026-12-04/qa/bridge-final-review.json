@@ -1,0 +1,176 @@
+{
+  "reviewer": "independent game_runtime_audit agent",
+  "runtime": "Node VM + @napi-rs/canvas; no browser",
+  "browserVerified": false,
+  "visualApproved": false,
+  "userApproved": false,
+  "fixes": [
+    {
+      "issue": "Double ground shadow in actual game path",
+      "fix": "drawShadow:false only in live install hook; standalone preview unchanged"
+    },
+    {
+      "issue": "Untargeted adventurers/NPCs replaced with static fallback",
+      "fix": "Trial restricted to explicit candidateKeys; untargeted actors delegate to original renderer"
+    }
+  ],
+  "checks": [
+    {
+      "name": "installer completes and trial notice is visibly labeled",
+      "pass": true
+    },
+    {
+      "name": "protected receptionist_a retains original renderer",
+      "pass": true
+    },
+    {
+      "name": "monster retains original renderer",
+      "pass": true
+    },
+    {
+      "name": "untargeted adventurer retains original renderer",
+      "pass": true
+    },
+    {
+      "name": "untargeted fixed NPC retains original renderer",
+      "pass": true
+    },
+    {
+      "name": "non-moving furniture states retain original renderer",
+      "pass": true,
+      "detail": [
+        "sitting",
+        "resting",
+        "eating",
+        "drinking",
+        "reading",
+        "working",
+        "cooking",
+        "bathing",
+        "sleeping"
+      ]
+    },
+    {
+      "name": "unknown manager appearance remains protected",
+      "pass": true
+    },
+    {
+      "name": "observed default manager uses 18px candidate",
+      "pass": true
+    },
+    {
+      "name": "observed custom manager remains protected",
+      "pass": true
+    },
+    {
+      "name": "customization setter forwards the exact original argument",
+      "pass": true
+    },
+    {
+      "name": "live candidate renderer does not duplicate the outer game ground shadow",
+      "pass": true
+    },
+    {
+      "name": "all five known-bad walk directions are quarantined to the exact-direction static frame",
+      "pass": true,
+      "detail": [
+        {
+          "id": "lilith",
+          "dir": "down",
+          "staticOnly": true,
+          "direction": "down",
+          "traceStatic": true,
+          "traceReason": "same_direction_static_no_walk"
+        },
+        {
+          "id": "lilith",
+          "dir": "up",
+          "staticOnly": true,
+          "direction": "up",
+          "traceStatic": true,
+          "traceReason": "same_direction_static_no_walk"
+        },
+        {
+          "id": "marta",
+          "dir": "up",
+          "staticOnly": true,
+          "direction": "up",
+          "traceStatic": true,
+          "traceReason": "same_direction_static_no_walk"
+        },
+        {
+          "id": "ethan",
+          "dir": "down",
+          "staticOnly": true,
+          "direction": "down",
+          "traceStatic": true,
+          "traceReason": "same_direction_static_no_walk"
+        },
+        {
+          "id": "ethan",
+          "dir": "up",
+          "staticOnly": true,
+          "direction": "up",
+          "traceStatic": true,
+          "traceReason": "same_direction_static_no_walk"
+        }
+      ]
+    },
+    {
+      "name": "Karen missing walk stays static in each requested direction",
+      "pass": true
+    },
+    {
+      "name": "trial traces never claim approval",
+      "pass": true
+    },
+    {
+      "name": "script load order ../character_game_copy/START_CHARACTER_TRIAL.html",
+      "pass": true
+    },
+    {
+      "name": "script load order game-overlay/START_CHARACTER_TRIAL.html",
+      "pass": true
+    },
+    {
+      "name": "root/overlay/game-copy sources are byte-identical",
+      "pass": true,
+      "detail": [
+        {
+          "name": "character-trial-renderer.js",
+          "sha256": "12b980492f1b397ec51ffe6d96e6f959c52e2f972dbbf6d7a84e83ae1675aedc",
+          "overlay": "12b980492f1b397ec51ffe6d96e6f959c52e2f972dbbf6d7a84e83ae1675aedc",
+          "game": "12b980492f1b397ec51ffe6d96e6f959c52e2f972dbbf6d7a84e83ae1675aedc"
+        },
+        {
+          "name": "candidate_renderer_bridge.js",
+          "sha256": "6939d633bafa71bca680fa7a04149ff4a0794c06f7ca18814862fe4a3bc87975",
+          "overlay": "6939d633bafa71bca680fa7a04149ff4a0794c06f7ca18814862fe4a3bc87975",
+          "game": "6939d633bafa71bca680fa7a04149ff4a0794c06f7ca18814862fe4a3bc87975"
+        },
+        {
+          "name": "install-game-trial.js",
+          "sha256": "190453487ebd5ca875a51d6c0324ad7f2056566156ee90a374008137cd8888e0",
+          "overlay": "190453487ebd5ca875a51d6c0324ad7f2056566156ee90a374008137cd8888e0",
+          "game": "190453487ebd5ca875a51d6c0324ad7f2056566156ee90a374008137cd8888e0"
+        }
+      ]
+    },
+    {
+      "name": "original game bundle is unchanged",
+      "pass": true
+    },
+    {
+      "name": "protected Elena PNG is unchanged",
+      "pass": true
+    }
+  ],
+  "passed": 19,
+  "failed": 0,
+  "remainingLimitations": [
+    "Browser could not run in this environment; load order and routing are code/Node checks, not a browser pass.",
+    "Known-bad or missing walk clips deliberately display same-direction static frames; sliding while moving is expected and is not a finished walk.",
+    "Unknown/default manager remains on the original render route until customization state is observed; size may temporarily remain the original 18.75.",
+    "Original furniture-action art and logic are preserved, not newly approved by this basic idle/walk trial."
+  ]
+}

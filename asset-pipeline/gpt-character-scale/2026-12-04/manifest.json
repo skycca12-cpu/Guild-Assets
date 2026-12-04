@@ -1,0 +1,5962 @@
+{
+  "version": "2026-12-04-elena-scale-1",
+  "status": "그래픽검수대기",
+  "userApproved": false,
+  "profile": {
+    "id": "humanoid-elena-v2-scale-trial-1",
+    "status": "그래픽검수대기",
+    "userApproved": false,
+    "cellSize": {
+      "width": 96,
+      "height": 96
+    },
+    "tileSize": 16,
+    "drawSize": 18,
+    "footAnchor": {
+      "x": 48,
+      "y": 92
+    },
+    "destination": {
+      "x": "worldX - drawSize / 2",
+      "y": "worldY + 0.6 - drawSize"
+    },
+    "sampler": "pixel_snap_high",
+    "sourceInset": 0.2,
+    "sourceSpan": 95.6,
+    "walkFps": 9.5,
+    "idleFps": {
+      "down": 4.5,
+      "left": 4,
+      "up": 4,
+      "right": 4
+    },
+    "collisionRadiusReference": 4.6,
+    "productionCollisionChanged": false,
+    "sourcePixelTransforms": [],
+    "proceduralBodyCutWalk": false,
+    "perFrameScale": false,
+    "missingWalkPolicy": "same-direction static; explicitly not a completed walk animation",
+    "reference": {
+      "repository": "skycca12-cpu/Dungeon-Guild-Game",
+      "commit": "e5b7c876a08c5a58428c4726bf65336f2a715c2f",
+      "path": "public/assets/sd_v2/elena_v2_sheet.png",
+      "sha256": "47fe1ff6ce7e89384556e209fa9181b119e01c15add3160fe7909308e7185a4f"
+    },
+    "notes": [
+      "96x96 is a frame canvas, not an 18px-tall opaque body.",
+      "Elena visible body height is 15.75–16.69 world px at drawSize 18.",
+      "Original proportions and character-specific silhouettes are preserved.",
+      "Source timings are preserved in each manifest; trial default uses Elena timing.",
+      "All resampling occurs once in the renderer; the PNG pixels are unchanged.",
+      "Formal game, saves, multiplayer, furniture actions and approval state are unchanged."
+    ]
+  },
+  "order": [
+    "elena",
+    "sophia",
+    "lilith",
+    "belpina",
+    "marta",
+    "bram",
+    "kyle",
+    "ethan",
+    "player",
+    "karen"
+  ],
+  "actors": {
+    "elena": {
+      "id": "elena",
+      "nameKo": "엘레나",
+      "profileId": "humanoid-elena-v2-scale-trial-1",
+      "status": "그래픽검수대기",
+      "userApproved": false,
+      "newArt": false,
+      "atlas": "actors/elena/atlas.png",
+      "staticSheet": "actors/elena/static.png",
+      "clips": {
+        "static_down": {
+          "sheet": "static",
+          "row": 0,
+          "columns": [
+            0
+          ],
+          "frameCount": 1,
+          "frameDurationsMs": [
+            1000
+          ],
+          "loop": true,
+          "visualApproved": false
+        },
+        "idle_down": {
+          "sheet": "atlas",
+          "row": 0,
+          "columns": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "frameCount": 4,
+          "frameDurationsMs": [
+            222.22222222222223,
+            222.22222222222223,
+            222.22222222222223,
+            222.22222222222223
+          ],
+          "sourceFrameDurationsMs": [
+            222.22222222222223,
+            222.22222222222223,
+            222.22222222222223,
+            222.22222222222223
+          ],
+          "sourceCycleMs": 888.8888888888889,
+          "cycleMs": 888.8888888888889,
+          "loop": true,
+          "visualApproved": false,
+          "uniquePixelFrames": 4,
+          "bounds": [
+            [
+              21,
+              5,
+              75,
+              93
+            ],
+            [
+              22,
+              4,
+              75,
+              93
+            ],
+            [
+              22,
+              5,
+              75,
+              93
+            ],
+            [
+              21,
+              5,
+              76,
+              93
+            ]
+          ],
+          "sourcePath": "public/assets/sd_v2/elena_v2_sheet.png",
+          "knownSourceDefect": false
+        },
+        "walk_down": {
+          "sheet": "atlas",
+          "row": 4,
+          "columns": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "frameCount": 6,
+          "frameDurationsMs": [
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684
+          ],
+          "sourceFrameDurationsMs": [
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684
+          ],
+          "sourceCycleMs": 631.578947368421,
+          "cycleMs": 631.578947368421,
+          "loop": true,
+          "visualApproved": false,
+          "uniquePixelFrames": 6,
+          "bounds": [
+            [
+              22,
+              6,
+              76,
+              93
+            ],
+            [
+              21,
+              4,
+              75,
+              93
+            ],
+            [
+              21,
+              4,
+              75,
+              93
+            ],
+            [
+              20,
+              6,
+              74,
+              93
+            ],
+            [
+              21,
+              4,
+              75,
+              93
+            ],
+            [
+              21,
+              5,
+              75,
+              93
+            ]
+          ],
+          "sourcePath": "public/assets/sd_v2/elena_v2_sheet.png",
+          "knownSourceDefect": false
+        },
+        "static_left": {
+          "sheet": "static",
+          "row": 0,
+          "columns": [
+            1
+          ],
+          "frameCount": 1,
+          "frameDurationsMs": [
+            1000
+          ],
+          "loop": true,
+          "visualApproved": false
+        },
+        "idle_left": {
+          "sheet": "atlas",
+          "row": 1,
+          "columns": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "frameCount": 4,
+          "frameDurationsMs": [
+            250.0,
+            250.0,
+            250.0,
+            250.0
+          ],
+          "sourceFrameDurationsMs": [
+            250.0,
+            250.0,
+            250.0,
+            250.0
+          ],
+          "sourceCycleMs": 1000.0,
+          "cycleMs": 1000.0,
+          "loop": true,
+          "visualApproved": false,
+          "uniquePixelFrames": 2,
+          "bounds": [
+            [
+              24,
+              7,
+              75,
+              93
+            ],
+            [
+              24,
+              6,
+              75,
+              93
+            ],
+            [
+              24,
+              6,
+              75,
+              93
+            ],
+            [
+              24,
+              7,
+              75,
+              93
+            ]
+          ],
+          "sourcePath": "public/assets/sd_v2/elena_v2_sheet.png",
+          "knownSourceDefect": false
+        },
+        "walk_left": {
+          "sheet": "atlas",
+          "row": 5,
+          "columns": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "frameCount": 6,
+          "frameDurationsMs": [
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684
+          ],
+          "sourceFrameDurationsMs": [
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684
+          ],
+          "sourceCycleMs": 631.578947368421,
+          "cycleMs": 631.578947368421,
+          "loop": true,
+          "visualApproved": false,
+          "uniquePixelFrames": 6,
+          "bounds": [
+            [
+              21,
+              5,
+              75,
+              93
+            ],
+            [
+              23,
+              5,
+              74,
+              93
+            ],
+            [
+              22,
+              5,
+              74,
+              93
+            ],
+            [
+              22,
+              5,
+              74,
+              93
+            ],
+            [
+              22,
+              5,
+              74,
+              93
+            ],
+            [
+              22,
+              4,
+              73,
+              93
+            ]
+          ],
+          "sourcePath": "public/assets/sd_v2/elena_v2_sheet.png",
+          "knownSourceDefect": false
+        },
+        "static_up": {
+          "sheet": "static",
+          "row": 0,
+          "columns": [
+            2
+          ],
+          "frameCount": 1,
+          "frameDurationsMs": [
+            1000
+          ],
+          "loop": true,
+          "visualApproved": false
+        },
+        "idle_up": {
+          "sheet": "atlas",
+          "row": 2,
+          "columns": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "frameCount": 4,
+          "frameDurationsMs": [
+            250.0,
+            250.0,
+            250.0,
+            250.0
+          ],
+          "sourceFrameDurationsMs": [
+            250.0,
+            250.0,
+            250.0,
+            250.0
+          ],
+          "sourceCycleMs": 1000.0,
+          "cycleMs": 1000.0,
+          "loop": true,
+          "visualApproved": false,
+          "uniquePixelFrames": 2,
+          "bounds": [
+            [
+              27,
+              7,
+              70,
+              93
+            ],
+            [
+              27,
+              6,
+              70,
+              93
+            ],
+            [
+              27,
+              6,
+              70,
+              93
+            ],
+            [
+              27,
+              7,
+              70,
+              93
+            ]
+          ],
+          "sourcePath": "public/assets/sd_v2/elena_v2_sheet.png",
+          "knownSourceDefect": false
+        },
+        "walk_up": {
+          "sheet": "atlas",
+          "row": 6,
+          "columns": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "frameCount": 6,
+          "frameDurationsMs": [
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684
+          ],
+          "sourceFrameDurationsMs": [
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684
+          ],
+          "sourceCycleMs": 631.578947368421,
+          "cycleMs": 631.578947368421,
+          "loop": true,
+          "visualApproved": false,
+          "uniquePixelFrames": 6,
+          "bounds": [
+            [
+              28,
+              8,
+              71,
+              93
+            ],
+            [
+              27,
+              6,
+              70,
+              93
+            ],
+            [
+              27,
+              6,
+              70,
+              92
+            ],
+            [
+              26,
+              8,
+              69,
+              92
+            ],
+            [
+              27,
+              6,
+              70,
+              92
+            ],
+            [
+              27,
+              7,
+              70,
+              93
+            ]
+          ],
+          "sourcePath": "public/assets/sd_v2/elena_v2_sheet.png",
+          "knownSourceDefect": false
+        },
+        "static_right": {
+          "sheet": "static",
+          "row": 0,
+          "columns": [
+            3
+          ],
+          "frameCount": 1,
+          "frameDurationsMs": [
+            1000
+          ],
+          "loop": true,
+          "visualApproved": false
+        },
+        "idle_right": {
+          "sheet": "atlas",
+          "row": 3,
+          "columns": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "frameCount": 4,
+          "frameDurationsMs": [
+            250.0,
+            250.0,
+            250.0,
+            250.0
+          ],
+          "sourceFrameDurationsMs": [
+            250.0,
+            250.0,
+            250.0,
+            250.0
+          ],
+          "sourceCycleMs": 1000.0,
+          "cycleMs": 1000.0,
+          "loop": true,
+          "visualApproved": false,
+          "uniquePixelFrames": 2,
+          "bounds": [
+            [
+              23,
+              8,
+              73,
+              93
+            ],
+            [
+              23,
+              7,
+              73,
+              93
+            ],
+            [
+              23,
+              7,
+              73,
+              93
+            ],
+            [
+              23,
+              8,
+              73,
+              93
+            ]
+          ],
+          "sourcePath": "public/assets/sd_v2/elena_v2_sheet.png",
+          "knownSourceDefect": false
+        },
+        "walk_right": {
+          "sheet": "atlas",
+          "row": 7,
+          "columns": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "frameCount": 6,
+          "frameDurationsMs": [
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684
+          ],
+          "sourceFrameDurationsMs": [
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684
+          ],
+          "sourceCycleMs": 631.578947368421,
+          "cycleMs": 631.578947368421,
+          "loop": true,
+          "visualApproved": false,
+          "uniquePixelFrames": 6,
+          "bounds": [
+            [
+              21,
+              5,
+              75,
+              93
+            ],
+            [
+              22,
+              5,
+              73,
+              93
+            ],
+            [
+              22,
+              5,
+              74,
+              93
+            ],
+            [
+              22,
+              5,
+              74,
+              93
+            ],
+            [
+              22,
+              5,
+              74,
+              93
+            ],
+            [
+              23,
+              4,
+              74,
+              93
+            ]
+          ],
+          "sourcePath": "public/assets/sd_v2/elena_v2_sheet.png",
+          "knownSourceDefect": false
+        }
+      },
+      "sources": [],
+      "blockedDirections": {
+        "walk": []
+      },
+      "limitations": [
+        "Right walk is exact mirror of left; transition/lighting needs movement review.",
+        "Back walk has limited foot separation; actual moving foot slip is unverified.",
+        "Side/back idle contains intentional repeated slots; preserved exactly."
+      ]
+    },
+    "sophia": {
+      "id": "sophia",
+      "nameKo": "소피아",
+      "profileId": "humanoid-elena-v2-scale-trial-1",
+      "status": "그래픽검수대기",
+      "userApproved": false,
+      "newArt": false,
+      "atlas": "actors/sophia/atlas.png",
+      "staticSheet": "actors/sophia/static.png",
+      "clips": {
+        "static_down": {
+          "sheet": "static",
+          "row": 0,
+          "columns": [
+            0
+          ],
+          "frameCount": 1,
+          "frameDurationsMs": [
+            1000
+          ],
+          "loop": true,
+          "visualApproved": false
+        },
+        "idle_down": {
+          "sheet": "atlas",
+          "row": 0,
+          "columns": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "frameCount": 4,
+          "frameDurationsMs": [
+            222.22222222222223,
+            222.22222222222223,
+            222.22222222222223,
+            222.22222222222223
+          ],
+          "sourceFrameDurationsMs": [
+            350,
+            240,
+            130,
+            300
+          ],
+          "sourceCycleMs": 1020,
+          "cycleMs": 888.8888888888889,
+          "loop": true,
+          "visualApproved": false,
+          "uniquePixelFrames": 4,
+          "bounds": [
+            [
+              33,
+              8,
+              64,
+              92
+            ],
+            [
+              32,
+              8,
+              64,
+              92
+            ],
+            [
+              32,
+              8,
+              64,
+              92
+            ],
+            [
+              33,
+              8,
+              64,
+              92
+            ]
+          ],
+          "sourcePath": "docs/assets/sophia-idle-down/sophia_idle_down_sheet.png",
+          "knownSourceDefect": false
+        },
+        "walk_down": {
+          "sheet": "atlas",
+          "row": 4,
+          "columns": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "frameCount": 6,
+          "frameDurationsMs": [
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684
+          ],
+          "sourceFrameDurationsMs": [
+            130,
+            120,
+            110,
+            130,
+            120,
+            110
+          ],
+          "sourceCycleMs": 720,
+          "cycleMs": 631.578947368421,
+          "loop": true,
+          "visualApproved": false,
+          "uniquePixelFrames": 6,
+          "bounds": [
+            [
+              32,
+              8,
+              64,
+              92
+            ],
+            [
+              32,
+              9,
+              65,
+              92
+            ],
+            [
+              30,
+              8,
+              66,
+              92
+            ],
+            [
+              33,
+              8,
+              63,
+              92
+            ],
+            [
+              32,
+              8,
+              65,
+              92
+            ],
+            [
+              33,
+              8,
+              64,
+              92
+            ]
+          ],
+          "sourcePath": "docs/assets/sophia-walk-down/sophia_walk_down_sheet.png",
+          "knownSourceDefect": false
+        },
+        "static_left": {
+          "sheet": "static",
+          "row": 0,
+          "columns": [
+            1
+          ],
+          "frameCount": 1,
+          "frameDurationsMs": [
+            1000
+          ],
+          "loop": true,
+          "visualApproved": false
+        },
+        "idle_left": {
+          "sheet": "atlas",
+          "row": 1,
+          "columns": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "frameCount": 4,
+          "frameDurationsMs": [
+            250.0,
+            250.0,
+            250.0,
+            250.0
+          ],
+          "sourceFrameDurationsMs": [
+            350,
+            240,
+            130,
+            300
+          ],
+          "sourceCycleMs": 1020,
+          "cycleMs": 1000.0,
+          "loop": true,
+          "visualApproved": false,
+          "uniquePixelFrames": 4,
+          "bounds": [
+            [
+              35,
+              8,
+              69,
+              92
+            ],
+            [
+              35,
+              8,
+              69,
+              92
+            ],
+            [
+              35,
+              8,
+              69,
+              92
+            ],
+            [
+              35,
+              8,
+              69,
+              92
+            ]
+          ],
+          "sourcePath": "docs/assets/sophia-idle-left/sophia_idle_left_sheet.png",
+          "knownSourceDefect": false
+        },
+        "walk_left": {
+          "sheet": "atlas",
+          "row": 5,
+          "columns": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "frameCount": 6,
+          "frameDurationsMs": [
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684
+          ],
+          "sourceFrameDurationsMs": [
+            130,
+            120,
+            110,
+            130,
+            120,
+            110
+          ],
+          "sourceCycleMs": 720,
+          "cycleMs": 631.578947368421,
+          "loop": true,
+          "visualApproved": false,
+          "uniquePixelFrames": 6,
+          "bounds": [
+            [
+              29,
+              8,
+              68,
+              92
+            ],
+            [
+              31,
+              9,
+              66,
+              92
+            ],
+            [
+              25,
+              7,
+              72,
+              92
+            ],
+            [
+              28,
+              8,
+              69,
+              92
+            ],
+            [
+              31,
+              9,
+              66,
+              92
+            ],
+            [
+              31,
+              7,
+              65,
+              92
+            ]
+          ],
+          "sourcePath": "docs/assets/sophia-walk-left/sophia_walk_left_sheet.png",
+          "knownSourceDefect": false
+        },
+        "static_up": {
+          "sheet": "static",
+          "row": 0,
+          "columns": [
+            2
+          ],
+          "frameCount": 1,
+          "frameDurationsMs": [
+            1000
+          ],
+          "loop": true,
+          "visualApproved": false
+        },
+        "idle_up": {
+          "sheet": "atlas",
+          "row": 2,
+          "columns": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "frameCount": 4,
+          "frameDurationsMs": [
+            250.0,
+            250.0,
+            250.0,
+            250.0
+          ],
+          "sourceFrameDurationsMs": [
+            350,
+            240,
+            130,
+            300
+          ],
+          "sourceCycleMs": 1020,
+          "cycleMs": 1000.0,
+          "loop": true,
+          "visualApproved": false,
+          "uniquePixelFrames": 4,
+          "bounds": [
+            [
+              32,
+              8,
+              64,
+              92
+            ],
+            [
+              33,
+              8,
+              64,
+              92
+            ],
+            [
+              33,
+              8,
+              63,
+              92
+            ],
+            [
+              33,
+              9,
+              64,
+              92
+            ]
+          ],
+          "sourcePath": "docs/assets/sophia-idle-up/sophia_idle_up_sheet.png",
+          "knownSourceDefect": false
+        },
+        "walk_up": {
+          "sheet": "atlas",
+          "row": 6,
+          "columns": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "frameCount": 6,
+          "frameDurationsMs": [
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684
+          ],
+          "sourceFrameDurationsMs": [
+            130,
+            120,
+            110,
+            130,
+            120,
+            110
+          ],
+          "sourceCycleMs": 720,
+          "cycleMs": 631.578947368421,
+          "loop": true,
+          "visualApproved": false,
+          "uniquePixelFrames": 6,
+          "bounds": [
+            [
+              32,
+              8,
+              65,
+              92
+            ],
+            [
+              32,
+              8,
+              64,
+              92
+            ],
+            [
+              32,
+              8,
+              64,
+              92
+            ],
+            [
+              32,
+              8,
+              65,
+              92
+            ],
+            [
+              32,
+              9,
+              64,
+              92
+            ],
+            [
+              32,
+              8,
+              64,
+              92
+            ]
+          ],
+          "sourcePath": "docs/assets/sophia-walk-up/sophia_walk_up_sheet.png",
+          "knownSourceDefect": false
+        },
+        "static_right": {
+          "sheet": "static",
+          "row": 0,
+          "columns": [
+            3
+          ],
+          "frameCount": 1,
+          "frameDurationsMs": [
+            1000
+          ],
+          "loop": true,
+          "visualApproved": false
+        },
+        "idle_right": {
+          "sheet": "atlas",
+          "row": 3,
+          "columns": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "frameCount": 4,
+          "frameDurationsMs": [
+            250.0,
+            250.0,
+            250.0,
+            250.0
+          ],
+          "sourceFrameDurationsMs": [
+            350,
+            240,
+            130,
+            300
+          ],
+          "sourceCycleMs": 1020,
+          "cycleMs": 1000.0,
+          "loop": true,
+          "visualApproved": false,
+          "uniquePixelFrames": 4,
+          "bounds": [
+            [
+              30,
+              8,
+              60,
+              92
+            ],
+            [
+              30,
+              8,
+              60,
+              92
+            ],
+            [
+              31,
+              8,
+              60,
+              92
+            ],
+            [
+              31,
+              9,
+              60,
+              92
+            ]
+          ],
+          "sourcePath": "docs/assets/sophia-idle-right/sophia_idle_right_sheet.png",
+          "knownSourceDefect": false
+        },
+        "walk_right": {
+          "sheet": "atlas",
+          "row": 7,
+          "columns": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "frameCount": 6,
+          "frameDurationsMs": [
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684
+          ],
+          "sourceFrameDurationsMs": [
+            130,
+            120,
+            110,
+            130,
+            120,
+            110
+          ],
+          "sourceCycleMs": 720,
+          "cycleMs": 631.578947368421,
+          "loop": true,
+          "visualApproved": false,
+          "uniquePixelFrames": 6,
+          "bounds": [
+            [
+              28,
+              9,
+              69,
+              92
+            ],
+            [
+              31,
+              8,
+              65,
+              92
+            ],
+            [
+              30,
+              8,
+              66,
+              92
+            ],
+            [
+              29,
+              8,
+              68,
+              92
+            ],
+            [
+              31,
+              8,
+              66,
+              92
+            ],
+            [
+              29,
+              8,
+              68,
+              92
+            ]
+          ],
+          "sourcePath": "docs/assets/sophia-walk-right/sophia_walk_right_sheet.png",
+          "knownSourceDefect": false
+        }
+      },
+      "sources": [
+        {
+          "path": "docs/assets/sophia-static-down/sophia-static-down.png",
+          "sha256": "6c9155afd901a8a58cb498b3219ec5c9b9331b8fffb71fb0c08c1426bd556725",
+          "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+        },
+        {
+          "path": "docs/assets/sophia-idle-down/sophia_idle_down_sheet.png",
+          "sha256": "f00e080060e938c601e29613ec23881df4dcc46c8f23ce2e2f074c741a96d2df",
+          "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+        },
+        {
+          "path": "docs/assets/sophia-walk-down/sophia_walk_down_sheet.png",
+          "sha256": "14ee172951993f44d6d967b75867852971f0538350f421555a4bc75e01bfc04f",
+          "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+        },
+        {
+          "path": "docs/assets/sophia-static-left/sophia-static-left.png",
+          "sha256": "6e870ee1a5fe441647315d0667bb9992c64c0857cea8047e5824b3fcc028be96",
+          "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+        },
+        {
+          "path": "docs/assets/sophia-idle-left/sophia_idle_left_sheet.png",
+          "sha256": "943329c68af8d8deea68b7425bcac171234dfd13c609dfc5f10df959c347cadb",
+          "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+        },
+        {
+          "path": "docs/assets/sophia-walk-left/sophia_walk_left_sheet.png",
+          "sha256": "1ad1bb697b3144bbe109d19755ab4cf0c628979db9d6663855a2d35cd19b7167",
+          "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+        },
+        {
+          "path": "docs/assets/sophia-static-up/sophia-static-up.png",
+          "sha256": "22f5a1f8a0ebb5b3b1357b5e79d71481fd1e91db0b5f6f3437988c17ad886e45",
+          "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+        },
+        {
+          "path": "docs/assets/sophia-idle-up/sophia_idle_up_sheet.png",
+          "sha256": "5fae9ea1dcae452b96da2e15b948bf7e094187f94df094958da090e41a0b81d3",
+          "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+        },
+        {
+          "path": "docs/assets/sophia-walk-up/sophia_walk_up_sheet.png",
+          "sha256": "997232ac327d9c9163f57a052b906c71a957dc210818d5dedab3957bfaf7ffd4",
+          "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+        },
+        {
+          "path": "docs/assets/sophia-static-right/sophia-static-right.png",
+          "sha256": "7c67053168ab7113a0f35ba3fb409efe9aacdd1eaaa94f82accfd620b35dedda",
+          "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+        },
+        {
+          "path": "docs/assets/sophia-idle-right/sophia_idle_right_sheet.png",
+          "sha256": "d44fdbb0dfc74e10d5d177011d80e08996d6f03d25616d572ce244c32c0485e8",
+          "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+        },
+        {
+          "path": "docs/assets/sophia-walk-right/sophia_walk_right_sheet.png",
+          "sha256": "2d6f0315a3e20a5ef762c7b46e78f6fcff04b3982a62c90bed20ac10d726a4e2",
+          "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+        }
+      ],
+      "blockedDirections": {
+        "walk": []
+      },
+      "limitations": [
+        "Repacked existing frames, not newly drawn frames. Browser movement still unverified."
+      ]
+    },
+    "lilith": {
+      "id": "lilith",
+      "nameKo": "리리스",
+      "profileId": "humanoid-elena-v2-scale-trial-1",
+      "status": "수정필요",
+      "userApproved": false,
+      "newArt": false,
+      "atlas": "actors/lilith/atlas.png",
+      "staticSheet": "actors/lilith/static.png",
+      "clips": {
+        "static_down": {
+          "sheet": "static",
+          "row": 0,
+          "columns": [
+            0
+          ],
+          "frameCount": 1,
+          "frameDurationsMs": [
+            1000
+          ],
+          "loop": true,
+          "visualApproved": false
+        },
+        "idle_down": {
+          "sheet": "atlas",
+          "row": 0,
+          "columns": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "frameCount": 4,
+          "frameDurationsMs": [
+            222.22222222222223,
+            222.22222222222223,
+            222.22222222222223,
+            222.22222222222223
+          ],
+          "sourceFrameDurationsMs": [
+            350,
+            240,
+            130,
+            300
+          ],
+          "sourceCycleMs": 1020,
+          "cycleMs": 888.8888888888889,
+          "loop": true,
+          "visualApproved": false,
+          "uniquePixelFrames": 4,
+          "bounds": [
+            [
+              23,
+              8,
+              72,
+              92
+            ],
+            [
+              23,
+              8,
+              72,
+              92
+            ],
+            [
+              22,
+              8,
+              73,
+              92
+            ],
+            [
+              23,
+              8,
+              71,
+              92
+            ]
+          ],
+          "sourcePath": "docs/assets/lilith-idle-down/lilith_idle_down_sheet.png",
+          "knownSourceDefect": false
+        },
+        "walk_down": {
+          "sheet": "atlas",
+          "row": 4,
+          "columns": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "frameCount": 6,
+          "frameDurationsMs": [
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684
+          ],
+          "sourceFrameDurationsMs": [
+            130,
+            120,
+            110,
+            130,
+            120,
+            110
+          ],
+          "sourceCycleMs": 720,
+          "cycleMs": 631.578947368421,
+          "loop": true,
+          "visualApproved": false,
+          "uniquePixelFrames": 6,
+          "bounds": [
+            [
+              27,
+              8,
+              70,
+              92
+            ],
+            [
+              27,
+              8,
+              69,
+              92
+            ],
+            [
+              26,
+              9,
+              68,
+              92
+            ],
+            [
+              27,
+              8,
+              70,
+              92
+            ],
+            [
+              27,
+              8,
+              69,
+              92
+            ],
+            [
+              27,
+              8,
+              70,
+              92
+            ]
+          ],
+          "sourcePath": "docs/assets/lilith-walk-down/lilith_walk_down_sheet.png",
+          "knownSourceDefect": true
+        },
+        "static_left": {
+          "sheet": "static",
+          "row": 0,
+          "columns": [
+            1
+          ],
+          "frameCount": 1,
+          "frameDurationsMs": [
+            1000
+          ],
+          "loop": true,
+          "visualApproved": false
+        },
+        "idle_left": {
+          "sheet": "atlas",
+          "row": 1,
+          "columns": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "frameCount": 4,
+          "frameDurationsMs": [
+            250.0,
+            250.0,
+            250.0,
+            250.0
+          ],
+          "sourceFrameDurationsMs": [
+            350,
+            240,
+            130,
+            300
+          ],
+          "sourceCycleMs": 1020,
+          "cycleMs": 1000.0,
+          "loop": true,
+          "visualApproved": false,
+          "uniquePixelFrames": 4,
+          "bounds": [
+            [
+              34,
+              8,
+              75,
+              92
+            ],
+            [
+              34,
+              8,
+              75,
+              92
+            ],
+            [
+              34,
+              7,
+              75,
+              92
+            ],
+            [
+              34,
+              8,
+              75,
+              92
+            ]
+          ],
+          "sourcePath": "docs/assets/lilith-idle-left/lilith_idle_left_sheet.png",
+          "knownSourceDefect": false
+        },
+        "walk_left": {
+          "sheet": "atlas",
+          "row": 5,
+          "columns": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "frameCount": 6,
+          "frameDurationsMs": [
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684
+          ],
+          "sourceFrameDurationsMs": [
+            130,
+            120,
+            110,
+            130,
+            120,
+            110
+          ],
+          "sourceCycleMs": 720,
+          "cycleMs": 631.578947368421,
+          "loop": true,
+          "visualApproved": false,
+          "uniquePixelFrames": 6,
+          "bounds": [
+            [
+              25,
+              8,
+              71,
+              92
+            ],
+            [
+              28,
+              8,
+              69,
+              92
+            ],
+            [
+              28,
+              8,
+              69,
+              92
+            ],
+            [
+              25,
+              9,
+              71,
+              92
+            ],
+            [
+              28,
+              8,
+              69,
+              92
+            ],
+            [
+              28,
+              8,
+              69,
+              92
+            ]
+          ],
+          "sourcePath": "docs/assets/lilith-walk-left/lilith_walk_left_sheet.png",
+          "knownSourceDefect": false
+        },
+        "static_up": {
+          "sheet": "static",
+          "row": 0,
+          "columns": [
+            2
+          ],
+          "frameCount": 1,
+          "frameDurationsMs": [
+            1000
+          ],
+          "loop": true,
+          "visualApproved": false
+        },
+        "idle_up": {
+          "sheet": "atlas",
+          "row": 2,
+          "columns": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "frameCount": 4,
+          "frameDurationsMs": [
+            250.0,
+            250.0,
+            250.0,
+            250.0
+          ],
+          "sourceFrameDurationsMs": [
+            350,
+            240,
+            130,
+            300
+          ],
+          "sourceCycleMs": 1020,
+          "cycleMs": 1000.0,
+          "loop": true,
+          "visualApproved": false,
+          "uniquePixelFrames": 4,
+          "bounds": [
+            [
+              25,
+              8,
+              72,
+              92
+            ],
+            [
+              24,
+              8,
+              71,
+              92
+            ],
+            [
+              22,
+              7,
+              74,
+              92
+            ],
+            [
+              25,
+              9,
+              71,
+              92
+            ]
+          ],
+          "sourcePath": "docs/assets/lilith-idle-up/lilith_idle_up_sheet.png",
+          "knownSourceDefect": false
+        },
+        "walk_up": {
+          "sheet": "atlas",
+          "row": 6,
+          "columns": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "frameCount": 6,
+          "frameDurationsMs": [
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684
+          ],
+          "sourceFrameDurationsMs": [
+            130,
+            120,
+            110,
+            130,
+            120,
+            110
+          ],
+          "sourceCycleMs": 720,
+          "cycleMs": 631.578947368421,
+          "loop": true,
+          "visualApproved": false,
+          "uniquePixelFrames": 6,
+          "bounds": [
+            [
+              30,
+              8,
+              66,
+              92
+            ],
+            [
+              30,
+              7,
+              66,
+              92
+            ],
+            [
+              30,
+              9,
+              66,
+              92
+            ],
+            [
+              30,
+              8,
+              66,
+              92
+            ],
+            [
+              30,
+              8,
+              67,
+              92
+            ],
+            [
+              30,
+              8,
+              67,
+              92
+            ]
+          ],
+          "sourcePath": "docs/assets/lilith-walk-up/lilith_walk_up_sheet.png",
+          "knownSourceDefect": true
+        },
+        "static_right": {
+          "sheet": "static",
+          "row": 0,
+          "columns": [
+            3
+          ],
+          "frameCount": 1,
+          "frameDurationsMs": [
+            1000
+          ],
+          "loop": true,
+          "visualApproved": false
+        },
+        "idle_right": {
+          "sheet": "atlas",
+          "row": 3,
+          "columns": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "frameCount": 4,
+          "frameDurationsMs": [
+            250.0,
+            250.0,
+            250.0,
+            250.0
+          ],
+          "sourceFrameDurationsMs": [
+            350,
+            240,
+            130,
+            300
+          ],
+          "sourceCycleMs": 1020,
+          "cycleMs": 1000.0,
+          "loop": true,
+          "visualApproved": false,
+          "uniquePixelFrames": 4,
+          "bounds": [
+            [
+              21,
+              8,
+              63,
+              92
+            ],
+            [
+              21,
+              8,
+              63,
+              92
+            ],
+            [
+              21,
+              8,
+              63,
+              92
+            ],
+            [
+              22,
+              9,
+              63,
+              92
+            ]
+          ],
+          "sourcePath": "docs/assets/lilith-idle-right/lilith_idle_right_sheet.png",
+          "knownSourceDefect": false
+        },
+        "walk_right": {
+          "sheet": "atlas",
+          "row": 7,
+          "columns": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "frameCount": 6,
+          "frameDurationsMs": [
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684
+          ],
+          "sourceFrameDurationsMs": [
+            130,
+            120,
+            110,
+            130,
+            120,
+            110
+          ],
+          "sourceCycleMs": 720,
+          "cycleMs": 631.578947368421,
+          "loop": true,
+          "visualApproved": false,
+          "uniquePixelFrames": 6,
+          "bounds": [
+            [
+              27,
+              8,
+              70,
+              92
+            ],
+            [
+              28,
+              8,
+              68,
+              92
+            ],
+            [
+              28,
+              8,
+              68,
+              92
+            ],
+            [
+              26,
+              8,
+              71,
+              92
+            ],
+            [
+              28,
+              8,
+              69,
+              92
+            ],
+            [
+              28,
+              8,
+              68,
+              92
+            ]
+          ],
+          "sourcePath": "docs/assets/lilith-walk-right/lilith_walk_right_sheet.png",
+          "knownSourceDefect": false
+        }
+      },
+      "sources": [
+        {
+          "path": "docs/assets/lilith-static-down/lilith-static-down.png",
+          "sha256": "e442da20324a509a4ab6b3c05639536d9fc39410aeea5fd69592df6435a263fb",
+          "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+        },
+        {
+          "path": "docs/assets/lilith-idle-down/lilith_idle_down_sheet.png",
+          "sha256": "3c20382a62c58b334153780710f37dc01fac229071e39fab879266ac99aef74c",
+          "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+        },
+        {
+          "path": "docs/assets/lilith-walk-down/lilith_walk_down_sheet.png",
+          "sha256": "4bca1f7604795656778b12ede85e6a16501b94220a463fee40ef94c481996c36",
+          "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+        },
+        {
+          "path": "docs/assets/lilith-static-left/lilith-static-left.png",
+          "sha256": "1c467b224ecf8ff4d16fa55a07edb8657310880c81cd45cf5246d547090e7f13",
+          "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+        },
+        {
+          "path": "docs/assets/lilith-idle-left/lilith_idle_left_sheet.png",
+          "sha256": "4edef60588b0770e716b1833a3664f1eccd078b2248df3cd8655f0f9351f0f4c",
+          "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+        },
+        {
+          "path": "docs/assets/lilith-walk-left/lilith_walk_left_sheet.png",
+          "sha256": "3e8d2d81c195d898c983e31b19a9f396ce38941f22256af5ea604f572cd33681",
+          "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+        },
+        {
+          "path": "docs/assets/lilith-static-up/lilith-static-up.png",
+          "sha256": "b0552e68a23847936a587411cf6f929dea528c95eda37d6f19029aa136ba6c26",
+          "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+        },
+        {
+          "path": "docs/assets/lilith-idle-up/lilith_idle_up_sheet.png",
+          "sha256": "28e4cd2de4a1a0f4d5d5f854d84f6cb48d9d432a8ef82ed6dabf5c641352c4c2",
+          "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+        },
+        {
+          "path": "docs/assets/lilith-walk-up/lilith_walk_up_sheet.png",
+          "sha256": "f222d8697bd8435f75432ad4b9a77f74e51029c78c41f7f531505ec0e5d62e70",
+          "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+        },
+        {
+          "path": "docs/assets/lilith-static-right/lilith-static-right.png",
+          "sha256": "4deef47e04e181300682464a2f3d4c956eb711387f7eb1c7a619185a10431cff",
+          "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+        },
+        {
+          "path": "docs/assets/lilith-idle-right/lilith_idle_right_sheet.png",
+          "sha256": "5511379255e22009f32406de47285cec644c4f959018628ffae3c5b74a5c1451",
+          "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+        },
+        {
+          "path": "docs/assets/lilith-walk-right/lilith_walk_right_sheet.png",
+          "sha256": "4fd7d0198241a0694dd8f1cf0cb13dd1373c060d16442dab14f571b68eec6ba5",
+          "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+        }
+      ],
+      "blockedDirections": {
+        "walk": [
+          "down",
+          "up"
+        ]
+      },
+      "limitations": [
+        "Repacked existing frames, not newly drawn frames. Browser movement still unverified.",
+        "Known source silhouette drift in some walking directions; excluded by default in game trial."
+      ]
+    },
+    "belpina": {
+      "id": "belpina",
+      "nameKo": "벨피나",
+      "profileId": "humanoid-elena-v2-scale-trial-1",
+      "status": "그래픽검수대기",
+      "userApproved": false,
+      "newArt": false,
+      "atlas": "actors/belpina/atlas.png",
+      "staticSheet": "actors/belpina/static.png",
+      "clips": {
+        "static_down": {
+          "sheet": "static",
+          "row": 0,
+          "columns": [
+            0
+          ],
+          "frameCount": 1,
+          "frameDurationsMs": [
+            1000
+          ],
+          "loop": true,
+          "visualApproved": false
+        },
+        "idle_down": {
+          "sheet": "atlas",
+          "row": 0,
+          "columns": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "frameCount": 4,
+          "frameDurationsMs": [
+            222.22222222222223,
+            222.22222222222223,
+            222.22222222222223,
+            222.22222222222223
+          ],
+          "sourceFrameDurationsMs": [
+            350,
+            240,
+            130,
+            300
+          ],
+          "sourceCycleMs": 1020,
+          "cycleMs": 888.8888888888889,
+          "loop": true,
+          "visualApproved": false,
+          "uniquePixelFrames": 4,
+          "bounds": [
+            [
+              21,
+              8,
+              75,
+              92
+            ],
+            [
+              19,
+              8,
+              76,
+              92
+            ],
+            [
+              19,
+              8,
+              78,
+              92
+            ],
+            [
+              22,
+              8,
+              75,
+              92
+            ]
+          ],
+          "sourcePath": "docs/assets/belpina-idle-down/belpina_idle_down_sheet.png",
+          "knownSourceDefect": false
+        },
+        "walk_down": {
+          "sheet": "atlas",
+          "row": 4,
+          "columns": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "frameCount": 6,
+          "frameDurationsMs": [
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684
+          ],
+          "sourceFrameDurationsMs": [
+            130,
+            120,
+            110,
+            130,
+            120,
+            110
+          ],
+          "sourceCycleMs": 720,
+          "cycleMs": 631.578947368421,
+          "loop": true,
+          "visualApproved": false,
+          "uniquePixelFrames": 6,
+          "bounds": [
+            [
+              21,
+              8,
+              75,
+              92
+            ],
+            [
+              21,
+              8,
+              75,
+              92
+            ],
+            [
+              21,
+              8,
+              76,
+              92
+            ],
+            [
+              21,
+              8,
+              75,
+              92
+            ],
+            [
+              21,
+              8,
+              75,
+              92
+            ],
+            [
+              20,
+              8,
+              76,
+              92
+            ]
+          ],
+          "sourcePath": "docs/assets/belpina-walk-down/belpina_walk_down_sheet.png",
+          "knownSourceDefect": false
+        },
+        "static_left": {
+          "sheet": "static",
+          "row": 0,
+          "columns": [
+            1
+          ],
+          "frameCount": 1,
+          "frameDurationsMs": [
+            1000
+          ],
+          "loop": true,
+          "visualApproved": false
+        },
+        "idle_left": {
+          "sheet": "atlas",
+          "row": 1,
+          "columns": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "frameCount": 4,
+          "frameDurationsMs": [
+            250.0,
+            250.0,
+            250.0,
+            250.0
+          ],
+          "sourceFrameDurationsMs": [
+            350,
+            240,
+            130,
+            300
+          ],
+          "sourceCycleMs": 1020,
+          "cycleMs": 1000.0,
+          "loop": true,
+          "visualApproved": false,
+          "uniquePixelFrames": 4,
+          "bounds": [
+            [
+              31,
+              8,
+              76,
+              92
+            ],
+            [
+              31,
+              8,
+              75,
+              92
+            ],
+            [
+              31,
+              8,
+              75,
+              92
+            ],
+            [
+              31,
+              8,
+              76,
+              92
+            ]
+          ],
+          "sourcePath": "docs/assets/belpina-idle-left/belpina_idle_left_sheet.png",
+          "knownSourceDefect": false
+        },
+        "walk_left": {
+          "sheet": "atlas",
+          "row": 5,
+          "columns": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "frameCount": 6,
+          "frameDurationsMs": [
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684
+          ],
+          "sourceFrameDurationsMs": [
+            130,
+            120,
+            110,
+            130,
+            120,
+            110
+          ],
+          "sourceCycleMs": 720,
+          "cycleMs": 631.578947368421,
+          "loop": true,
+          "visualApproved": false,
+          "uniquePixelFrames": 6,
+          "bounds": [
+            [
+              21,
+              8,
+              75,
+              92
+            ],
+            [
+              26,
+              8,
+              71,
+              92
+            ],
+            [
+              25,
+              8,
+              71,
+              92
+            ],
+            [
+              22,
+              8,
+              74,
+              92
+            ],
+            [
+              26,
+              8,
+              71,
+              92
+            ],
+            [
+              25,
+              8,
+              71,
+              92
+            ]
+          ],
+          "sourcePath": "docs/assets/belpina-walk-left/belpina_walk_left_sheet.png",
+          "knownSourceDefect": false
+        },
+        "static_up": {
+          "sheet": "static",
+          "row": 0,
+          "columns": [
+            2
+          ],
+          "frameCount": 1,
+          "frameDurationsMs": [
+            1000
+          ],
+          "loop": true,
+          "visualApproved": false
+        },
+        "idle_up": {
+          "sheet": "atlas",
+          "row": 2,
+          "columns": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "frameCount": 4,
+          "frameDurationsMs": [
+            250.0,
+            250.0,
+            250.0,
+            250.0
+          ],
+          "sourceFrameDurationsMs": [
+            350,
+            240,
+            130,
+            300
+          ],
+          "sourceCycleMs": 1020,
+          "cycleMs": 1000.0,
+          "loop": true,
+          "visualApproved": false,
+          "uniquePixelFrames": 4,
+          "bounds": [
+            [
+              25,
+              8,
+              72,
+              92
+            ],
+            [
+              25,
+              8,
+              72,
+              92
+            ],
+            [
+              23,
+              8,
+              73,
+              92
+            ],
+            [
+              25,
+              8,
+              71,
+              92
+            ]
+          ],
+          "sourcePath": "docs/assets/belpina-idle-up/belpina_idle_up_sheet.png",
+          "knownSourceDefect": false
+        },
+        "walk_up": {
+          "sheet": "atlas",
+          "row": 6,
+          "columns": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "frameCount": 6,
+          "frameDurationsMs": [
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684
+          ],
+          "sourceFrameDurationsMs": [
+            130,
+            120,
+            110,
+            130,
+            120,
+            110
+          ],
+          "sourceCycleMs": 720,
+          "cycleMs": 631.578947368421,
+          "loop": true,
+          "visualApproved": false,
+          "uniquePixelFrames": 6,
+          "bounds": [
+            [
+              23,
+              8,
+              73,
+              92
+            ],
+            [
+              23,
+              8,
+              73,
+              92
+            ],
+            [
+              24,
+              8,
+              73,
+              92
+            ],
+            [
+              23,
+              8,
+              73,
+              92
+            ],
+            [
+              23,
+              8,
+              73,
+              92
+            ],
+            [
+              24,
+              8,
+              73,
+              92
+            ]
+          ],
+          "sourcePath": "docs/assets/belpina-walk-up/belpina_walk_up_sheet.png",
+          "knownSourceDefect": false
+        },
+        "static_right": {
+          "sheet": "static",
+          "row": 0,
+          "columns": [
+            3
+          ],
+          "frameCount": 1,
+          "frameDurationsMs": [
+            1000
+          ],
+          "loop": true,
+          "visualApproved": false
+        },
+        "idle_right": {
+          "sheet": "atlas",
+          "row": 3,
+          "columns": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "frameCount": 4,
+          "frameDurationsMs": [
+            250.0,
+            250.0,
+            250.0,
+            250.0
+          ],
+          "sourceFrameDurationsMs": [
+            350,
+            240,
+            130,
+            300
+          ],
+          "sourceCycleMs": 1020,
+          "cycleMs": 1000.0,
+          "loop": true,
+          "visualApproved": false,
+          "uniquePixelFrames": 4,
+          "bounds": [
+            [
+              19,
+              8,
+              63,
+              92
+            ],
+            [
+              19,
+              8,
+              63,
+              92
+            ],
+            [
+              18,
+              8,
+              63,
+              92
+            ],
+            [
+              19,
+              8,
+              63,
+              92
+            ]
+          ],
+          "sourcePath": "docs/assets/belpina-idle-right/belpina_idle_right_sheet.png",
+          "knownSourceDefect": false
+        },
+        "walk_right": {
+          "sheet": "atlas",
+          "row": 7,
+          "columns": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "frameCount": 6,
+          "frameDurationsMs": [
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684
+          ],
+          "sourceFrameDurationsMs": [
+            130,
+            120,
+            110,
+            130,
+            120,
+            110
+          ],
+          "sourceCycleMs": 720,
+          "cycleMs": 631.578947368421,
+          "loop": true,
+          "visualApproved": false,
+          "uniquePixelFrames": 6,
+          "bounds": [
+            [
+              23,
+              8,
+              74,
+              92
+            ],
+            [
+              26,
+              8,
+              70,
+              92
+            ],
+            [
+              27,
+              8,
+              70,
+              92
+            ],
+            [
+              23,
+              8,
+              74,
+              92
+            ],
+            [
+              26,
+              8,
+              70,
+              92
+            ],
+            [
+              27,
+              8,
+              70,
+              92
+            ]
+          ],
+          "sourcePath": "docs/assets/belpina-walk-right/belpina_walk_right_sheet.png",
+          "knownSourceDefect": false
+        }
+      },
+      "sources": [
+        {
+          "path": "docs/assets/belpina-static-down/belpina-static-down.png",
+          "sha256": "da00a5443857120868f6e882d08ba3e999c8b6c36bfa1fb44b8ab8de00e7ef4b",
+          "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+        },
+        {
+          "path": "docs/assets/belpina-idle-down/belpina_idle_down_sheet.png",
+          "sha256": "87cb0f3292b5a3c1d5badcaf128159e42b4a8de9de48cbf47aa2831aadb98cf0",
+          "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+        },
+        {
+          "path": "docs/assets/belpina-walk-down/belpina_walk_down_sheet.png",
+          "sha256": "9664185f35bb5e4ee0f6fdb5df73c44ba1a095d0ded04a24202784ad975b0763",
+          "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+        },
+        {
+          "path": "docs/assets/belpina-static-left/belpina-static-left.png",
+          "sha256": "2f561666fc512e6ae935951ee7780628ff9cff2cb4b14c94d903746593b75b6c",
+          "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+        },
+        {
+          "path": "docs/assets/belpina-idle-left/belpina_idle_left_sheet.png",
+          "sha256": "065b6a41a073774c9fb9f084a140aeda68e480830a2d4c0b1c3ce3454b17e19e",
+          "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+        },
+        {
+          "path": "docs/assets/belpina-walk-left/belpina_walk_left_sheet.png",
+          "sha256": "17a5ab2e3589ebb18cce2424080b387575eac245e40d9dec56037507aa986f67",
+          "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+        },
+        {
+          "path": "docs/assets/belpina-static-up/belpina-static-up.png",
+          "sha256": "b162ef5440a97b65610e42ae064223cfd6af6363274c53a762832dbdb1de1fc4",
+          "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+        },
+        {
+          "path": "docs/assets/belpina-idle-up/belpina_idle_up_sheet.png",
+          "sha256": "8f84784f1778fde7aa6b2afd986df754f551ff4ae71a49922df043397b01acf1",
+          "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+        },
+        {
+          "path": "docs/assets/belpina-walk-up/belpina_walk_up_sheet.png",
+          "sha256": "8de201a4817a27757367521bec5760637675fb9a60ef7dc555bc7c0e64516488",
+          "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+        },
+        {
+          "path": "docs/assets/belpina-static-right/belpina-static-right.png",
+          "sha256": "3c362773d7e568516d9f762afea99df97670abc61086cf0d142daf0e024cbf6e",
+          "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+        },
+        {
+          "path": "docs/assets/belpina-idle-right/belpina_idle_right_sheet.png",
+          "sha256": "4bb954c0a5e5e1b1ec3bc5ac30596ab2c30f509d677401fc4c045e3c9f984ae6",
+          "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+        },
+        {
+          "path": "docs/assets/belpina-walk-right/belpina_walk_right_sheet.png",
+          "sha256": "d4212612a4958494fb812cc1b8d67587f2274a4f6fc8c985085624dcefcbce3c",
+          "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+        }
+      ],
+      "blockedDirections": {
+        "walk": []
+      },
+      "limitations": [
+        "Repacked existing frames, not newly drawn frames. Browser movement still unverified."
+      ]
+    },
+    "marta": {
+      "id": "marta",
+      "nameKo": "마르타",
+      "profileId": "humanoid-elena-v2-scale-trial-1",
+      "status": "수정필요",
+      "userApproved": false,
+      "newArt": false,
+      "atlas": "actors/marta/atlas.png",
+      "staticSheet": "actors/marta/static.png",
+      "clips": {
+        "static_down": {
+          "sheet": "static",
+          "row": 0,
+          "columns": [
+            0
+          ],
+          "frameCount": 1,
+          "frameDurationsMs": [
+            1000
+          ],
+          "loop": true,
+          "visualApproved": false
+        },
+        "idle_down": {
+          "sheet": "atlas",
+          "row": 0,
+          "columns": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "frameCount": 4,
+          "frameDurationsMs": [
+            222.22222222222223,
+            222.22222222222223,
+            222.22222222222223,
+            222.22222222222223
+          ],
+          "sourceFrameDurationsMs": [
+            350,
+            240,
+            130,
+            300
+          ],
+          "sourceCycleMs": 1020,
+          "cycleMs": 888.8888888888889,
+          "loop": true,
+          "visualApproved": false,
+          "uniquePixelFrames": 4,
+          "bounds": [
+            [
+              27,
+              8,
+              74,
+              92
+            ],
+            [
+              27,
+              8,
+              73,
+              92
+            ],
+            [
+              27,
+              8,
+              73,
+              92
+            ],
+            [
+              27,
+              8,
+              74,
+              92
+            ]
+          ],
+          "sourcePath": "docs/assets/marta-idle-down/marta_idle_down_sheet.png",
+          "knownSourceDefect": false
+        },
+        "walk_down": {
+          "sheet": "atlas",
+          "row": 4,
+          "columns": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "frameCount": 6,
+          "frameDurationsMs": [
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684
+          ],
+          "sourceFrameDurationsMs": [
+            130,
+            120,
+            110,
+            130,
+            120,
+            110
+          ],
+          "sourceCycleMs": 720,
+          "cycleMs": 631.578947368421,
+          "loop": true,
+          "visualApproved": false,
+          "uniquePixelFrames": 6,
+          "bounds": [
+            [
+              25,
+              8,
+              71,
+              92
+            ],
+            [
+              25,
+              8,
+              72,
+              92
+            ],
+            [
+              25,
+              8,
+              72,
+              92
+            ],
+            [
+              26,
+              8,
+              71,
+              92
+            ],
+            [
+              25,
+              8,
+              71,
+              92
+            ],
+            [
+              26,
+              7,
+              70,
+              92
+            ]
+          ],
+          "sourcePath": "docs/assets/marta-walk-down/marta_walk_down_sheet.png",
+          "knownSourceDefect": false
+        },
+        "static_left": {
+          "sheet": "static",
+          "row": 0,
+          "columns": [
+            1
+          ],
+          "frameCount": 1,
+          "frameDurationsMs": [
+            1000
+          ],
+          "loop": true,
+          "visualApproved": false
+        },
+        "idle_left": {
+          "sheet": "atlas",
+          "row": 1,
+          "columns": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "frameCount": 4,
+          "frameDurationsMs": [
+            250.0,
+            250.0,
+            250.0,
+            250.0
+          ],
+          "sourceFrameDurationsMs": [
+            350,
+            240,
+            130,
+            300
+          ],
+          "sourceCycleMs": 1020,
+          "cycleMs": 1000.0,
+          "loop": true,
+          "visualApproved": false,
+          "uniquePixelFrames": 4,
+          "bounds": [
+            [
+              32,
+              8,
+              73,
+              92
+            ],
+            [
+              32,
+              8,
+              73,
+              92
+            ],
+            [
+              33,
+              8,
+              74,
+              92
+            ],
+            [
+              32,
+              8,
+              73,
+              92
+            ]
+          ],
+          "sourcePath": "docs/assets/marta-idle-left/marta_idle_left_sheet.png",
+          "knownSourceDefect": false
+        },
+        "walk_left": {
+          "sheet": "atlas",
+          "row": 5,
+          "columns": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "frameCount": 6,
+          "frameDurationsMs": [
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684
+          ],
+          "sourceFrameDurationsMs": [
+            130,
+            120,
+            110,
+            130,
+            120,
+            110
+          ],
+          "sourceCycleMs": 720,
+          "cycleMs": 631.578947368421,
+          "loop": true,
+          "visualApproved": false,
+          "uniquePixelFrames": 6,
+          "bounds": [
+            [
+              25,
+              8,
+              72,
+              92
+            ],
+            [
+              28,
+              8,
+              69,
+              92
+            ],
+            [
+              29,
+              8,
+              68,
+              92
+            ],
+            [
+              24,
+              8,
+              72,
+              92
+            ],
+            [
+              24,
+              8,
+              73,
+              92
+            ],
+            [
+              25,
+              8,
+              70,
+              92
+            ]
+          ],
+          "sourcePath": "docs/assets/marta-walk-left/marta_walk_left_sheet.png",
+          "knownSourceDefect": false
+        },
+        "static_up": {
+          "sheet": "static",
+          "row": 0,
+          "columns": [
+            2
+          ],
+          "frameCount": 1,
+          "frameDurationsMs": [
+            1000
+          ],
+          "loop": true,
+          "visualApproved": false
+        },
+        "idle_up": {
+          "sheet": "atlas",
+          "row": 2,
+          "columns": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "frameCount": 4,
+          "frameDurationsMs": [
+            250.0,
+            250.0,
+            250.0,
+            250.0
+          ],
+          "sourceFrameDurationsMs": [
+            350,
+            240,
+            130,
+            300
+          ],
+          "sourceCycleMs": 1020,
+          "cycleMs": 1000.0,
+          "loop": true,
+          "visualApproved": false,
+          "uniquePixelFrames": 4,
+          "bounds": [
+            [
+              28,
+              8,
+              68,
+              92
+            ],
+            [
+              28,
+              8,
+              68,
+              92
+            ],
+            [
+              28,
+              7,
+              69,
+              92
+            ],
+            [
+              28,
+              8,
+              68,
+              92
+            ]
+          ],
+          "sourcePath": "docs/assets/marta-idle-up/marta_idle_up_sheet.png",
+          "knownSourceDefect": false
+        },
+        "walk_up": {
+          "sheet": "atlas",
+          "row": 6,
+          "columns": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "frameCount": 6,
+          "frameDurationsMs": [
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684
+          ],
+          "sourceFrameDurationsMs": [
+            130,
+            120,
+            110,
+            130,
+            120,
+            110
+          ],
+          "sourceCycleMs": 720,
+          "cycleMs": 631.578947368421,
+          "loop": true,
+          "visualApproved": false,
+          "uniquePixelFrames": 6,
+          "bounds": [
+            [
+              33,
+              8,
+              64,
+              92
+            ],
+            [
+              32,
+              8,
+              64,
+              92
+            ],
+            [
+              33,
+              8,
+              64,
+              92
+            ],
+            [
+              33,
+              8,
+              63,
+              92
+            ],
+            [
+              33,
+              8,
+              64,
+              92
+            ],
+            [
+              32,
+              8,
+              64,
+              92
+            ]
+          ],
+          "sourcePath": "docs/assets/marta-walk-up/marta_walk_up_sheet.png",
+          "knownSourceDefect": true
+        },
+        "static_right": {
+          "sheet": "static",
+          "row": 0,
+          "columns": [
+            3
+          ],
+          "frameCount": 1,
+          "frameDurationsMs": [
+            1000
+          ],
+          "loop": true,
+          "visualApproved": false
+        },
+        "idle_right": {
+          "sheet": "atlas",
+          "row": 3,
+          "columns": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "frameCount": 4,
+          "frameDurationsMs": [
+            250.0,
+            250.0,
+            250.0,
+            250.0
+          ],
+          "sourceFrameDurationsMs": [
+            350,
+            240,
+            130,
+            300
+          ],
+          "sourceCycleMs": 1020,
+          "cycleMs": 1000.0,
+          "loop": true,
+          "visualApproved": false,
+          "uniquePixelFrames": 4,
+          "bounds": [
+            [
+              21,
+              8,
+              64,
+              92
+            ],
+            [
+              21,
+              8,
+              64,
+              92
+            ],
+            [
+              22,
+              8,
+              64,
+              92
+            ],
+            [
+              21,
+              8,
+              64,
+              92
+            ]
+          ],
+          "sourcePath": "docs/assets/marta-idle-right/marta_idle_right_sheet.png",
+          "knownSourceDefect": false
+        },
+        "walk_right": {
+          "sheet": "atlas",
+          "row": 7,
+          "columns": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "frameCount": 6,
+          "frameDurationsMs": [
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684
+          ],
+          "sourceFrameDurationsMs": [
+            130,
+            120,
+            110,
+            130,
+            120,
+            110
+          ],
+          "sourceCycleMs": 720,
+          "cycleMs": 631.578947368421,
+          "loop": true,
+          "visualApproved": false,
+          "uniquePixelFrames": 6,
+          "bounds": [
+            [
+              25,
+              8,
+              71,
+              92
+            ],
+            [
+              27,
+              8,
+              70,
+              92
+            ],
+            [
+              27,
+              8,
+              69,
+              92
+            ],
+            [
+              24,
+              8,
+              73,
+              92
+            ],
+            [
+              26,
+              8,
+              70,
+              92
+            ],
+            [
+              26,
+              8,
+              70,
+              92
+            ]
+          ],
+          "sourcePath": "docs/assets/marta-walk-right/marta_walk_right_sheet.png",
+          "knownSourceDefect": false
+        }
+      },
+      "sources": [
+        {
+          "path": "docs/assets/marta-static-down/marta-static-down.png",
+          "sha256": "3425e43cc31b918704d653f773883d94cb9aaf39f2b90945964a2da18e01a363",
+          "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+        },
+        {
+          "path": "docs/assets/marta-idle-down/marta_idle_down_sheet.png",
+          "sha256": "8a53ee8293002e48505496ad1ed5dd388cf948e4b4df5b16a567a7117d8eeb43",
+          "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+        },
+        {
+          "path": "docs/assets/marta-walk-down/marta_walk_down_sheet.png",
+          "sha256": "2a9f14c18c68cabff0516a30cedfa17e3418e2402f6b1bbfd8518df59a3a6fbc",
+          "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+        },
+        {
+          "path": "docs/assets/marta-static-left/marta-static-left.png",
+          "sha256": "22bbb0a04bd184431181b52dcdbe62003be78d78a09aa69cee538a75c55d056a",
+          "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+        },
+        {
+          "path": "docs/assets/marta-idle-left/marta_idle_left_sheet.png",
+          "sha256": "8eb8b8dda6fcb8c667296221a1eccbc9f2af51a97ed80ee851900010336f75d8",
+          "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+        },
+        {
+          "path": "docs/assets/marta-walk-left/marta_walk_left_sheet.png",
+          "sha256": "9d739dfebce10be7d2fb26aa1590b89587570a12bf002125a76a7d79e5d6dcb6",
+          "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+        },
+        {
+          "path": "docs/assets/marta-static-up/marta-static-up.png",
+          "sha256": "b7befb198b97b896bbce26f3076f4b17303c1e6b6c1aa07a7cba0a93a8b24ffa",
+          "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+        },
+        {
+          "path": "docs/assets/marta-idle-up/marta_idle_up_sheet.png",
+          "sha256": "b57adbc40994994024000c5bba0eb7c3470dc22e200269c8917e753c187850a6",
+          "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+        },
+        {
+          "path": "docs/assets/marta-walk-up/marta_walk_up_sheet.png",
+          "sha256": "e8c28d879f7a8ef974c5e8d10368e56bac57c5a5de4b34b690de8b1c1168d34c",
+          "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+        },
+        {
+          "path": "docs/assets/marta-static-right/marta-static-right.png",
+          "sha256": "8e7c4d888f0b328d3d11f4a48c458db380759544efd36d39a57f8eccbd37c5be",
+          "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+        },
+        {
+          "path": "docs/assets/marta-idle-right/marta_idle_right_sheet.png",
+          "sha256": "2ee924c7e679e041727153874dc5d4cccdadddc8420f903701680cea85d28d6a",
+          "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+        },
+        {
+          "path": "docs/assets/marta-walk-right/marta_walk_right_sheet.png",
+          "sha256": "59ac8012abe33fb7063ccafff5932df8840f986d3149bd2e7c24768a4aa8744d",
+          "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+        }
+      ],
+      "blockedDirections": {
+        "walk": [
+          "up"
+        ]
+      },
+      "limitations": [
+        "Repacked existing frames, not newly drawn frames. Browser movement still unverified.",
+        "Known source silhouette drift in some walking directions; excluded by default in game trial."
+      ]
+    },
+    "bram": {
+      "id": "bram",
+      "nameKo": "브람",
+      "profileId": "humanoid-elena-v2-scale-trial-1",
+      "status": "그래픽검수대기",
+      "userApproved": false,
+      "newArt": false,
+      "atlas": "actors/bram/atlas.png",
+      "staticSheet": "actors/bram/static.png",
+      "clips": {
+        "static_down": {
+          "sheet": "static",
+          "row": 0,
+          "columns": [
+            0
+          ],
+          "frameCount": 1,
+          "frameDurationsMs": [
+            1000
+          ],
+          "loop": true,
+          "visualApproved": false
+        },
+        "idle_down": {
+          "sheet": "atlas",
+          "row": 0,
+          "columns": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "frameCount": 4,
+          "frameDurationsMs": [
+            222.22222222222223,
+            222.22222222222223,
+            222.22222222222223,
+            222.22222222222223
+          ],
+          "sourceFrameDurationsMs": [
+            350,
+            240,
+            130,
+            300
+          ],
+          "sourceCycleMs": 1020,
+          "cycleMs": 888.8888888888889,
+          "loop": true,
+          "visualApproved": false,
+          "uniquePixelFrames": 4,
+          "bounds": [
+            [
+              23,
+              8,
+              72,
+              92
+            ],
+            [
+              23,
+              8,
+              73,
+              92
+            ],
+            [
+              23,
+              8,
+              73,
+              92
+            ],
+            [
+              23,
+              8,
+              73,
+              92
+            ]
+          ],
+          "sourcePath": "docs/assets/bram-idle-down/bram_idle_down_sheet.png",
+          "knownSourceDefect": false
+        },
+        "walk_down": {
+          "sheet": "atlas",
+          "row": 4,
+          "columns": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "frameCount": 6,
+          "frameDurationsMs": [
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684
+          ],
+          "sourceFrameDurationsMs": [
+            130,
+            120,
+            110,
+            130,
+            120,
+            110
+          ],
+          "sourceCycleMs": 720,
+          "cycleMs": 631.578947368421,
+          "loop": true,
+          "visualApproved": false,
+          "uniquePixelFrames": 6,
+          "bounds": [
+            [
+              23,
+              7,
+              74,
+              92
+            ],
+            [
+              25,
+              8,
+              72,
+              92
+            ],
+            [
+              23,
+              8,
+              74,
+              92
+            ],
+            [
+              23,
+              8,
+              73,
+              92
+            ],
+            [
+              23,
+              8,
+              73,
+              92
+            ],
+            [
+              23,
+              8,
+              73,
+              92
+            ]
+          ],
+          "sourcePath": "docs/assets/bram-walk-down/bram_walk_down_sheet.png",
+          "knownSourceDefect": false
+        },
+        "static_left": {
+          "sheet": "static",
+          "row": 0,
+          "columns": [
+            1
+          ],
+          "frameCount": 1,
+          "frameDurationsMs": [
+            1000
+          ],
+          "loop": true,
+          "visualApproved": false
+        },
+        "idle_left": {
+          "sheet": "atlas",
+          "row": 1,
+          "columns": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "frameCount": 4,
+          "frameDurationsMs": [
+            250.0,
+            250.0,
+            250.0,
+            250.0
+          ],
+          "sourceFrameDurationsMs": [
+            350,
+            240,
+            130,
+            300
+          ],
+          "sourceCycleMs": 1020,
+          "cycleMs": 1000.0,
+          "loop": true,
+          "visualApproved": false,
+          "uniquePixelFrames": 4,
+          "bounds": [
+            [
+              31,
+              9,
+              70,
+              92
+            ],
+            [
+              31,
+              8,
+              71,
+              92
+            ],
+            [
+              31,
+              7,
+              69,
+              92
+            ],
+            [
+              31,
+              8,
+              69,
+              92
+            ]
+          ],
+          "sourcePath": "docs/assets/bram-idle-left/bram_idle_left_sheet.png",
+          "knownSourceDefect": false
+        },
+        "walk_left": {
+          "sheet": "atlas",
+          "row": 5,
+          "columns": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "frameCount": 6,
+          "frameDurationsMs": [
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684
+          ],
+          "sourceFrameDurationsMs": [
+            130,
+            120,
+            110,
+            130,
+            120,
+            110
+          ],
+          "sourceCycleMs": 720,
+          "cycleMs": 631.578947368421,
+          "loop": true,
+          "visualApproved": false,
+          "uniquePixelFrames": 6,
+          "bounds": [
+            [
+              24,
+              8,
+              73,
+              92
+            ],
+            [
+              30,
+              8,
+              67,
+              92
+            ],
+            [
+              31,
+              8,
+              65,
+              92
+            ],
+            [
+              22,
+              8,
+              75,
+              92
+            ],
+            [
+              29,
+              8,
+              68,
+              92
+            ],
+            [
+              27,
+              8,
+              70,
+              92
+            ]
+          ],
+          "sourcePath": "docs/assets/bram-walk-left/bram_walk_left_sheet.png",
+          "knownSourceDefect": false
+        },
+        "static_up": {
+          "sheet": "static",
+          "row": 0,
+          "columns": [
+            2
+          ],
+          "frameCount": 1,
+          "frameDurationsMs": [
+            1000
+          ],
+          "loop": true,
+          "visualApproved": false
+        },
+        "idle_up": {
+          "sheet": "atlas",
+          "row": 2,
+          "columns": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "frameCount": 4,
+          "frameDurationsMs": [
+            250.0,
+            250.0,
+            250.0,
+            250.0
+          ],
+          "sourceFrameDurationsMs": [
+            350,
+            240,
+            130,
+            300
+          ],
+          "sourceCycleMs": 1020,
+          "cycleMs": 1000.0,
+          "loop": true,
+          "visualApproved": false,
+          "uniquePixelFrames": 4,
+          "bounds": [
+            [
+              24,
+              8,
+              72,
+              92
+            ],
+            [
+              24,
+              8,
+              72,
+              92
+            ],
+            [
+              24,
+              7,
+              73,
+              92
+            ],
+            [
+              24,
+              8,
+              72,
+              92
+            ]
+          ],
+          "sourcePath": "docs/assets/bram-idle-up/bram_idle_up_sheet.png",
+          "knownSourceDefect": false
+        },
+        "walk_up": {
+          "sheet": "atlas",
+          "row": 6,
+          "columns": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "frameCount": 6,
+          "frameDurationsMs": [
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684
+          ],
+          "sourceFrameDurationsMs": [
+            130,
+            120,
+            110,
+            130,
+            120,
+            110
+          ],
+          "sourceCycleMs": 720,
+          "cycleMs": 631.578947368421,
+          "loop": true,
+          "visualApproved": false,
+          "uniquePixelFrames": 6,
+          "bounds": [
+            [
+              24,
+              8,
+              73,
+              92
+            ],
+            [
+              24,
+              8,
+              72,
+              92
+            ],
+            [
+              24,
+              8,
+              72,
+              92
+            ],
+            [
+              22,
+              8,
+              74,
+              92
+            ],
+            [
+              23,
+              8,
+              74,
+              92
+            ],
+            [
+              24,
+              8,
+              72,
+              92
+            ]
+          ],
+          "sourcePath": "docs/assets/bram-walk-up/bram_walk_up_sheet.png",
+          "knownSourceDefect": false
+        },
+        "static_right": {
+          "sheet": "static",
+          "row": 0,
+          "columns": [
+            3
+          ],
+          "frameCount": 1,
+          "frameDurationsMs": [
+            1000
+          ],
+          "loop": true,
+          "visualApproved": false
+        },
+        "idle_right": {
+          "sheet": "atlas",
+          "row": 3,
+          "columns": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "frameCount": 4,
+          "frameDurationsMs": [
+            250.0,
+            250.0,
+            250.0,
+            250.0
+          ],
+          "sourceFrameDurationsMs": [
+            350,
+            240,
+            130,
+            300
+          ],
+          "sourceCycleMs": 1020,
+          "cycleMs": 1000.0,
+          "loop": true,
+          "visualApproved": false,
+          "uniquePixelFrames": 4,
+          "bounds": [
+            [
+              29,
+              8,
+              63,
+              92
+            ],
+            [
+              29,
+              8,
+              63,
+              92
+            ],
+            [
+              29,
+              8,
+              63,
+              92
+            ],
+            [
+              29,
+              8,
+              63,
+              92
+            ]
+          ],
+          "sourcePath": "docs/assets/bram-idle-right/bram_idle_right_sheet.png",
+          "knownSourceDefect": false
+        },
+        "walk_right": {
+          "sheet": "atlas",
+          "row": 7,
+          "columns": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "frameCount": 6,
+          "frameDurationsMs": [
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684
+          ],
+          "sourceFrameDurationsMs": [
+            130,
+            120,
+            110,
+            130,
+            120,
+            110
+          ],
+          "sourceCycleMs": 720,
+          "cycleMs": 631.578947368421,
+          "loop": true,
+          "visualApproved": false,
+          "uniquePixelFrames": 6,
+          "bounds": [
+            [
+              24,
+              8,
+              72,
+              92
+            ],
+            [
+              30,
+              8,
+              67,
+              92
+            ],
+            [
+              31,
+              8,
+              66,
+              92
+            ],
+            [
+              23,
+              8,
+              74,
+              92
+            ],
+            [
+              28,
+              8,
+              69,
+              92
+            ],
+            [
+              31,
+              8,
+              66,
+              92
+            ]
+          ],
+          "sourcePath": "docs/assets/bram-walk-right/bram_walk_right_sheet.png",
+          "knownSourceDefect": false
+        }
+      },
+      "sources": [
+        {
+          "path": "docs/assets/bram-static-down/bram-static-down.png",
+          "sha256": "c22e775df180389b9562d080e111552810023310d23a40406b0d9d992e8d1b16",
+          "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+        },
+        {
+          "path": "docs/assets/bram-idle-down/bram_idle_down_sheet.png",
+          "sha256": "4f576c7a67b1cee7cb24b7f9dfb0b66f4fcabd18ad766c1f3625a27983d5971a",
+          "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+        },
+        {
+          "path": "docs/assets/bram-walk-down/bram_walk_down_sheet.png",
+          "sha256": "ba9fc016fa8b20b0855bf769d5ac5a347aad24958ea00aa29ccce185ff23f932",
+          "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+        },
+        {
+          "path": "docs/assets/bram-static-left/bram-static-left.png",
+          "sha256": "0bb7099ac2265e12f940e2c61155ae1b7f9e27c433cc28ac06b385f9a805105a",
+          "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+        },
+        {
+          "path": "docs/assets/bram-idle-left/bram_idle_left_sheet.png",
+          "sha256": "2cb3160398b8d63195ddc16af11222cfa14057c9f2c98c4ba5625b457e6d080d",
+          "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+        },
+        {
+          "path": "docs/assets/bram-walk-left/bram_walk_left_sheet.png",
+          "sha256": "5e73afe8d7a94f70ef945b7f41e779ae9ee2abbc7cd21d5ab9b870ad2b50a14b",
+          "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+        },
+        {
+          "path": "docs/assets/bram-static-up/bram-static-up.png",
+          "sha256": "a682ca41a18f9e2d298d9306c9581c2619750fdf83c5dd32925ade16bc42b430",
+          "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+        },
+        {
+          "path": "docs/assets/bram-idle-up/bram_idle_up_sheet.png",
+          "sha256": "895c5232ae954d48cd1b726664e58185c2043d745d4949859d60fe87acb42905",
+          "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+        },
+        {
+          "path": "docs/assets/bram-walk-up/bram_walk_up_sheet.png",
+          "sha256": "f783bc0d9e695ee0b895f5ce20407727015b16706880d7b83c9c8e778d13ddec",
+          "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+        },
+        {
+          "path": "docs/assets/bram-static-right/bram-static-right.png",
+          "sha256": "7b02080717ca3c570ec678f14d0a9d727cd731091b02f71359badde067bccbb5",
+          "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+        },
+        {
+          "path": "docs/assets/bram-idle-right/bram_idle_right_sheet.png",
+          "sha256": "b534cdc05d2e52b7d273c3d3a1fb2cb983cf5a43afb0ec5c68cd0455789f9d5b",
+          "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+        },
+        {
+          "path": "docs/assets/bram-walk-right/bram_walk_right_sheet.png",
+          "sha256": "35491991dac41bfa4d58794bd626342d2303edf36ccb953d833fa75b05abcbe9",
+          "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+        }
+      ],
+      "blockedDirections": {
+        "walk": []
+      },
+      "limitations": [
+        "Repacked existing frames, not newly drawn frames. Browser movement still unverified."
+      ]
+    },
+    "kyle": {
+      "id": "kyle",
+      "nameKo": "카일",
+      "profileId": "humanoid-elena-v2-scale-trial-1",
+      "status": "그래픽검수대기",
+      "userApproved": false,
+      "newArt": false,
+      "atlas": "actors/kyle/atlas.png",
+      "staticSheet": "actors/kyle/static.png",
+      "clips": {
+        "static_down": {
+          "sheet": "static",
+          "row": 0,
+          "columns": [
+            0
+          ],
+          "frameCount": 1,
+          "frameDurationsMs": [
+            1000
+          ],
+          "loop": true,
+          "visualApproved": false
+        },
+        "idle_down": {
+          "sheet": "atlas",
+          "row": 0,
+          "columns": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "frameCount": 4,
+          "frameDurationsMs": [
+            222.22222222222223,
+            222.22222222222223,
+            222.22222222222223,
+            222.22222222222223
+          ],
+          "sourceFrameDurationsMs": [
+            350,
+            240,
+            130,
+            300
+          ],
+          "sourceCycleMs": 1020,
+          "cycleMs": 888.8888888888889,
+          "loop": true,
+          "visualApproved": false,
+          "uniquePixelFrames": 4,
+          "bounds": [
+            [
+              30,
+              8,
+              66,
+              92
+            ],
+            [
+              29,
+              8,
+              67,
+              92
+            ],
+            [
+              30,
+              7,
+              66,
+              92
+            ],
+            [
+              30,
+              10,
+              65,
+              92
+            ]
+          ],
+          "sourcePath": "docs/assets/kyle-idle-down/kyle_idle_down_sheet.png",
+          "knownSourceDefect": false
+        },
+        "walk_down": {
+          "sheet": "atlas",
+          "row": 4,
+          "columns": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "frameCount": 6,
+          "frameDurationsMs": [
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684
+          ],
+          "sourceFrameDurationsMs": [
+            130,
+            120,
+            110,
+            130,
+            120,
+            110
+          ],
+          "sourceCycleMs": 720,
+          "cycleMs": 631.578947368421,
+          "loop": true,
+          "visualApproved": false,
+          "uniquePixelFrames": 6,
+          "bounds": [
+            [
+              31,
+              8,
+              67,
+              92
+            ],
+            [
+              30,
+              8,
+              66,
+              92
+            ],
+            [
+              30,
+              8,
+              66,
+              92
+            ],
+            [
+              30,
+              8,
+              66,
+              92
+            ],
+            [
+              30,
+              8,
+              66,
+              92
+            ],
+            [
+              30,
+              8,
+              66,
+              92
+            ]
+          ],
+          "sourcePath": "docs/assets/kyle-walk-down/kyle_walk_down_sheet.png",
+          "knownSourceDefect": false
+        },
+        "static_left": {
+          "sheet": "static",
+          "row": 0,
+          "columns": [
+            1
+          ],
+          "frameCount": 1,
+          "frameDurationsMs": [
+            1000
+          ],
+          "loop": true,
+          "visualApproved": false
+        },
+        "idle_left": {
+          "sheet": "atlas",
+          "row": 1,
+          "columns": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "frameCount": 4,
+          "frameDurationsMs": [
+            250.0,
+            250.0,
+            250.0,
+            250.0
+          ],
+          "sourceFrameDurationsMs": [
+            350,
+            240,
+            130,
+            300
+          ],
+          "sourceCycleMs": 1020,
+          "cycleMs": 1000.0,
+          "loop": true,
+          "visualApproved": false,
+          "uniquePixelFrames": 4,
+          "bounds": [
+            [
+              34,
+              8,
+              69,
+              92
+            ],
+            [
+              34,
+              8,
+              69,
+              92
+            ],
+            [
+              34,
+              8,
+              69,
+              92
+            ],
+            [
+              34,
+              8,
+              69,
+              92
+            ]
+          ],
+          "sourcePath": "docs/assets/kyle-idle-left/kyle_idle_left_sheet.png",
+          "knownSourceDefect": false
+        },
+        "walk_left": {
+          "sheet": "atlas",
+          "row": 5,
+          "columns": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "frameCount": 6,
+          "frameDurationsMs": [
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684
+          ],
+          "sourceFrameDurationsMs": [
+            130,
+            120,
+            110,
+            130,
+            120,
+            110
+          ],
+          "sourceCycleMs": 720,
+          "cycleMs": 631.578947368421,
+          "loop": true,
+          "visualApproved": false,
+          "uniquePixelFrames": 6,
+          "bounds": [
+            [
+              26,
+              8,
+              70,
+              92
+            ],
+            [
+              30,
+              8,
+              66,
+              92
+            ],
+            [
+              30,
+              8,
+              66,
+              92
+            ],
+            [
+              23,
+              8,
+              74,
+              92
+            ],
+            [
+              28,
+              8,
+              68,
+              92
+            ],
+            [
+              25,
+              8,
+              71,
+              92
+            ]
+          ],
+          "sourcePath": "docs/assets/kyle-walk-left/kyle_walk_left_sheet.png",
+          "knownSourceDefect": false
+        },
+        "static_up": {
+          "sheet": "static",
+          "row": 0,
+          "columns": [
+            2
+          ],
+          "frameCount": 1,
+          "frameDurationsMs": [
+            1000
+          ],
+          "loop": true,
+          "visualApproved": false
+        },
+        "idle_up": {
+          "sheet": "atlas",
+          "row": 2,
+          "columns": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "frameCount": 4,
+          "frameDurationsMs": [
+            250.0,
+            250.0,
+            250.0,
+            250.0
+          ],
+          "sourceFrameDurationsMs": [
+            350,
+            240,
+            130,
+            300
+          ],
+          "sourceCycleMs": 1020,
+          "cycleMs": 1000.0,
+          "loop": true,
+          "visualApproved": false,
+          "uniquePixelFrames": 4,
+          "bounds": [
+            [
+              30,
+              8,
+              66,
+              92
+            ],
+            [
+              29,
+              8,
+              67,
+              92
+            ],
+            [
+              30,
+              8,
+              67,
+              92
+            ],
+            [
+              30,
+              8,
+              67,
+              92
+            ]
+          ],
+          "sourcePath": "docs/assets/kyle-idle-up/kyle_idle_up_sheet.png",
+          "knownSourceDefect": false
+        },
+        "walk_up": {
+          "sheet": "atlas",
+          "row": 6,
+          "columns": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "frameCount": 6,
+          "frameDurationsMs": [
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684
+          ],
+          "sourceFrameDurationsMs": [
+            130,
+            120,
+            110,
+            130,
+            120,
+            110
+          ],
+          "sourceCycleMs": 720,
+          "cycleMs": 631.578947368421,
+          "loop": true,
+          "visualApproved": false,
+          "uniquePixelFrames": 6,
+          "bounds": [
+            [
+              30,
+              8,
+              66,
+              92
+            ],
+            [
+              31,
+              8,
+              65,
+              92
+            ],
+            [
+              30,
+              8,
+              66,
+              92
+            ],
+            [
+              30,
+              8,
+              66,
+              92
+            ],
+            [
+              31,
+              10,
+              66,
+              92
+            ],
+            [
+              30,
+              8,
+              66,
+              92
+            ]
+          ],
+          "sourcePath": "docs/assets/kyle-walk-up/kyle_walk_up_sheet.png",
+          "knownSourceDefect": false
+        },
+        "static_right": {
+          "sheet": "static",
+          "row": 0,
+          "columns": [
+            3
+          ],
+          "frameCount": 1,
+          "frameDurationsMs": [
+            1000
+          ],
+          "loop": true,
+          "visualApproved": false
+        },
+        "idle_right": {
+          "sheet": "atlas",
+          "row": 3,
+          "columns": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "frameCount": 4,
+          "frameDurationsMs": [
+            250.0,
+            250.0,
+            250.0,
+            250.0
+          ],
+          "sourceFrameDurationsMs": [
+            350,
+            240,
+            130,
+            300
+          ],
+          "sourceCycleMs": 1020,
+          "cycleMs": 1000.0,
+          "loop": true,
+          "visualApproved": false,
+          "uniquePixelFrames": 4,
+          "bounds": [
+            [
+              26,
+              8,
+              64,
+              92
+            ],
+            [
+              26,
+              8,
+              64,
+              92
+            ],
+            [
+              26,
+              8,
+              65,
+              92
+            ],
+            [
+              26,
+              8,
+              64,
+              92
+            ]
+          ],
+          "sourcePath": "docs/assets/kyle-idle-right/kyle_idle_right_sheet.png",
+          "knownSourceDefect": false
+        },
+        "walk_right": {
+          "sheet": "atlas",
+          "row": 7,
+          "columns": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "frameCount": 6,
+          "frameDurationsMs": [
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684
+          ],
+          "sourceFrameDurationsMs": [
+            130,
+            120,
+            110,
+            130,
+            120,
+            110
+          ],
+          "sourceCycleMs": 720,
+          "cycleMs": 631.578947368421,
+          "loop": true,
+          "visualApproved": false,
+          "uniquePixelFrames": 6,
+          "bounds": [
+            [
+              30,
+              9,
+              68,
+              92
+            ],
+            [
+              31,
+              8,
+              66,
+              92
+            ],
+            [
+              31,
+              8,
+              66,
+              92
+            ],
+            [
+              27,
+              9,
+              69,
+              92
+            ],
+            [
+              27,
+              8,
+              69,
+              92
+            ],
+            [
+              28,
+              8,
+              68,
+              92
+            ]
+          ],
+          "sourcePath": "docs/assets/kyle-walk-right/kyle_walk_right_sheet.png",
+          "knownSourceDefect": false
+        }
+      },
+      "sources": [
+        {
+          "path": "docs/assets/kyle-static-down/kyle-static-down.png",
+          "sha256": "a04690a2a36f8ce7d7d7825e781f3d22b5eac2b4ecbd8c6f7a21adaa50aef59d",
+          "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+        },
+        {
+          "path": "docs/assets/kyle-idle-down/kyle_idle_down_sheet.png",
+          "sha256": "7d6c451c2be730dc7d6fcffbba2ed6464b565dda3a9bbb60d882f22be4ec6a4f",
+          "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+        },
+        {
+          "path": "docs/assets/kyle-walk-down/kyle_walk_down_sheet.png",
+          "sha256": "01db6bf58d0ed0886771cd3a493c9bba86806218e852c0a0b3aa5e01792e5c42",
+          "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+        },
+        {
+          "path": "docs/assets/kyle-static-left/kyle-static-left.png",
+          "sha256": "9568491de73a43946bdde6649d85860bde8f25d2edee8eb6c04cf34441f8caab",
+          "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+        },
+        {
+          "path": "docs/assets/kyle-idle-left/kyle_idle_left_sheet.png",
+          "sha256": "e84321ef92a7ff9242f40df84a0c2196adc25d5b3e367b0a87f08a512fb5e2d9",
+          "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+        },
+        {
+          "path": "docs/assets/kyle-walk-left/kyle_walk_left_sheet.png",
+          "sha256": "d7d5fab10cd819057ebe4af5c0a407d404c86da8c2efb62767aa358cacb972f2",
+          "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+        },
+        {
+          "path": "docs/assets/kyle-static-up/kyle-static-up.png",
+          "sha256": "f5e2b41180661ba5fd3eb3e4040ae069b24088824e3c8fad730edd14de524f12",
+          "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+        },
+        {
+          "path": "docs/assets/kyle-idle-up/kyle_idle_up_sheet.png",
+          "sha256": "987bdd53a7a54effe58329a382244867d07e400fcd006edcb08abd5ddf1e8e40",
+          "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+        },
+        {
+          "path": "docs/assets/kyle-walk-up/kyle_walk_up_sheet.png",
+          "sha256": "5eda49f4a450b85088c753362fb0720958f20b204834c59e7a18c9870a94f63b",
+          "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+        },
+        {
+          "path": "docs/assets/kyle-static-right/kyle-static-right.png",
+          "sha256": "b59a669e64b41f89262613eee32ae1acfb74ef0d97a18c46b44582da97039e3f",
+          "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+        },
+        {
+          "path": "docs/assets/kyle-idle-right/kyle_idle_right_sheet.png",
+          "sha256": "ada6722d7ebe8d6daace434ef8570285638e6649324837a69390ed79d7b8a4f5",
+          "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+        },
+        {
+          "path": "docs/assets/kyle-walk-right/kyle_walk_right_sheet.png",
+          "sha256": "9d403fbd5d2afbe67ea1e9ff9ba2656224ea9e7bf039dbc3c7dbf72cdcd31b8a",
+          "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+        }
+      ],
+      "blockedDirections": {
+        "walk": []
+      },
+      "limitations": [
+        "Repacked existing frames, not newly drawn frames. Browser movement still unverified."
+      ]
+    },
+    "ethan": {
+      "id": "ethan",
+      "nameKo": "에단",
+      "profileId": "humanoid-elena-v2-scale-trial-1",
+      "status": "수정필요",
+      "userApproved": false,
+      "newArt": false,
+      "atlas": "actors/ethan/atlas.png",
+      "staticSheet": "actors/ethan/static.png",
+      "clips": {
+        "static_down": {
+          "sheet": "static",
+          "row": 0,
+          "columns": [
+            0
+          ],
+          "frameCount": 1,
+          "frameDurationsMs": [
+            1000
+          ],
+          "loop": true,
+          "visualApproved": false
+        },
+        "idle_down": {
+          "sheet": "atlas",
+          "row": 0,
+          "columns": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "frameCount": 4,
+          "frameDurationsMs": [
+            222.22222222222223,
+            222.22222222222223,
+            222.22222222222223,
+            222.22222222222223
+          ],
+          "sourceFrameDurationsMs": [
+            350,
+            240,
+            130,
+            300
+          ],
+          "sourceCycleMs": 1020,
+          "cycleMs": 888.8888888888889,
+          "loop": true,
+          "visualApproved": false,
+          "uniquePixelFrames": 4,
+          "bounds": [
+            [
+              26,
+              8,
+              70,
+              92
+            ],
+            [
+              26,
+              8,
+              70,
+              92
+            ],
+            [
+              26,
+              8,
+              70,
+              92
+            ],
+            [
+              27,
+              8,
+              70,
+              92
+            ]
+          ],
+          "sourcePath": "docs/assets/ethan-idle-down/ethan_idle_down_sheet.png",
+          "knownSourceDefect": false
+        },
+        "walk_down": {
+          "sheet": "atlas",
+          "row": 4,
+          "columns": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "frameCount": 6,
+          "frameDurationsMs": [
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684
+          ],
+          "sourceFrameDurationsMs": [
+            130,
+            120,
+            110,
+            130,
+            120,
+            110
+          ],
+          "sourceCycleMs": 720,
+          "cycleMs": 631.578947368421,
+          "loop": true,
+          "visualApproved": false,
+          "uniquePixelFrames": 6,
+          "bounds": [
+            [
+              29,
+              7,
+              67,
+              92
+            ],
+            [
+              28,
+              8,
+              67,
+              92
+            ],
+            [
+              29,
+              8,
+              67,
+              92
+            ],
+            [
+              28,
+              7,
+              67,
+              92
+            ],
+            [
+              29,
+              8,
+              67,
+              92
+            ],
+            [
+              29,
+              8,
+              67,
+              92
+            ]
+          ],
+          "sourcePath": "docs/assets/ethan-walk-down/ethan_walk_down_sheet.png",
+          "knownSourceDefect": true
+        },
+        "static_left": {
+          "sheet": "static",
+          "row": 0,
+          "columns": [
+            1
+          ],
+          "frameCount": 1,
+          "frameDurationsMs": [
+            1000
+          ],
+          "loop": true,
+          "visualApproved": false
+        },
+        "idle_left": {
+          "sheet": "atlas",
+          "row": 1,
+          "columns": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "frameCount": 4,
+          "frameDurationsMs": [
+            250.0,
+            250.0,
+            250.0,
+            250.0
+          ],
+          "sourceFrameDurationsMs": [
+            350,
+            240,
+            130,
+            300
+          ],
+          "sourceCycleMs": 1020,
+          "cycleMs": 1000.0,
+          "loop": true,
+          "visualApproved": false,
+          "uniquePixelFrames": 4,
+          "bounds": [
+            [
+              28,
+              8,
+              73,
+              92
+            ],
+            [
+              28,
+              8,
+              74,
+              92
+            ],
+            [
+              28,
+              8,
+              75,
+              92
+            ],
+            [
+              28,
+              8,
+              74,
+              92
+            ]
+          ],
+          "sourcePath": "docs/assets/ethan-idle-left/ethan_idle_left_sheet.png",
+          "knownSourceDefect": false
+        },
+        "walk_left": {
+          "sheet": "atlas",
+          "row": 5,
+          "columns": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "frameCount": 6,
+          "frameDurationsMs": [
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684
+          ],
+          "sourceFrameDurationsMs": [
+            130,
+            120,
+            110,
+            130,
+            120,
+            110
+          ],
+          "sourceCycleMs": 720,
+          "cycleMs": 631.578947368421,
+          "loop": true,
+          "visualApproved": false,
+          "uniquePixelFrames": 6,
+          "bounds": [
+            [
+              25,
+              9,
+              72,
+              92
+            ],
+            [
+              26,
+              8,
+              70,
+              92
+            ],
+            [
+              26,
+              8,
+              70,
+              92
+            ],
+            [
+              26,
+              8,
+              71,
+              92
+            ],
+            [
+              26,
+              8,
+              70,
+              92
+            ],
+            [
+              26,
+              8,
+              70,
+              92
+            ]
+          ],
+          "sourcePath": "docs/assets/ethan-walk-left/ethan_walk_left_sheet.png",
+          "knownSourceDefect": false
+        },
+        "static_up": {
+          "sheet": "static",
+          "row": 0,
+          "columns": [
+            2
+          ],
+          "frameCount": 1,
+          "frameDurationsMs": [
+            1000
+          ],
+          "loop": true,
+          "visualApproved": false
+        },
+        "idle_up": {
+          "sheet": "atlas",
+          "row": 2,
+          "columns": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "frameCount": 4,
+          "frameDurationsMs": [
+            250.0,
+            250.0,
+            250.0,
+            250.0
+          ],
+          "sourceFrameDurationsMs": [
+            350,
+            240,
+            130,
+            300
+          ],
+          "sourceCycleMs": 1020,
+          "cycleMs": 1000.0,
+          "loop": true,
+          "visualApproved": false,
+          "uniquePixelFrames": 4,
+          "bounds": [
+            [
+              28,
+              8,
+              69,
+              92
+            ],
+            [
+              28,
+              8,
+              70,
+              92
+            ],
+            [
+              27,
+              7,
+              70,
+              92
+            ],
+            [
+              28,
+              8,
+              69,
+              92
+            ]
+          ],
+          "sourcePath": "docs/assets/ethan-idle-up/ethan_idle_up_sheet.png",
+          "knownSourceDefect": false
+        },
+        "walk_up": {
+          "sheet": "atlas",
+          "row": 6,
+          "columns": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "frameCount": 6,
+          "frameDurationsMs": [
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684
+          ],
+          "sourceFrameDurationsMs": [
+            130,
+            120,
+            110,
+            130,
+            120,
+            110
+          ],
+          "sourceCycleMs": 720,
+          "cycleMs": 631.578947368421,
+          "loop": true,
+          "visualApproved": false,
+          "uniquePixelFrames": 6,
+          "bounds": [
+            [
+              30,
+              8,
+              66,
+              92
+            ],
+            [
+              30,
+              8,
+              66,
+              92
+            ],
+            [
+              30,
+              8,
+              66,
+              92
+            ],
+            [
+              30,
+              8,
+              66,
+              92
+            ],
+            [
+              30,
+              8,
+              66,
+              92
+            ],
+            [
+              30,
+              8,
+              66,
+              92
+            ]
+          ],
+          "sourcePath": "docs/assets/ethan-walk-up/ethan_walk_up_sheet.png",
+          "knownSourceDefect": true
+        },
+        "static_right": {
+          "sheet": "static",
+          "row": 0,
+          "columns": [
+            3
+          ],
+          "frameCount": 1,
+          "frameDurationsMs": [
+            1000
+          ],
+          "loop": true,
+          "visualApproved": false
+        },
+        "idle_right": {
+          "sheet": "atlas",
+          "row": 3,
+          "columns": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "frameCount": 4,
+          "frameDurationsMs": [
+            250.0,
+            250.0,
+            250.0,
+            250.0
+          ],
+          "sourceFrameDurationsMs": [
+            350,
+            240,
+            130,
+            300
+          ],
+          "sourceCycleMs": 1020,
+          "cycleMs": 1000.0,
+          "loop": true,
+          "visualApproved": false,
+          "uniquePixelFrames": 4,
+          "bounds": [
+            [
+              24,
+              8,
+              66,
+              92
+            ],
+            [
+              23,
+              8,
+              65,
+              92
+            ],
+            [
+              22,
+              8,
+              65,
+              92
+            ],
+            [
+              23,
+              8,
+              65,
+              92
+            ]
+          ],
+          "sourcePath": "docs/assets/ethan-idle-right/ethan_idle_right_sheet.png",
+          "knownSourceDefect": false
+        },
+        "walk_right": {
+          "sheet": "atlas",
+          "row": 7,
+          "columns": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "frameCount": 6,
+          "frameDurationsMs": [
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684
+          ],
+          "sourceFrameDurationsMs": [
+            130,
+            120,
+            110,
+            130,
+            120,
+            110
+          ],
+          "sourceCycleMs": 720,
+          "cycleMs": 631.578947368421,
+          "loop": true,
+          "visualApproved": false,
+          "uniquePixelFrames": 6,
+          "bounds": [
+            [
+              28,
+              8,
+              69,
+              92
+            ],
+            [
+              28,
+              8,
+              69,
+              92
+            ],
+            [
+              27,
+              8,
+              69,
+              92
+            ],
+            [
+              28,
+              8,
+              69,
+              92
+            ],
+            [
+              28,
+              8,
+              69,
+              92
+            ],
+            [
+              28,
+              8,
+              69,
+              92
+            ]
+          ],
+          "sourcePath": "docs/assets/ethan-walk-right/ethan_walk_right_sheet.png",
+          "knownSourceDefect": false
+        }
+      },
+      "sources": [
+        {
+          "path": "docs/assets/ethan-static-down/ethan-static-down.png",
+          "sha256": "32ec2d8328d3ad7bea2f7cb1b79d8e423ec5610e3b8ab041d6a7d63a779e221f",
+          "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+        },
+        {
+          "path": "docs/assets/ethan-idle-down/ethan_idle_down_sheet.png",
+          "sha256": "9b326fba50658efb93e61ae8e7e8883c30345cec26a3a87ffc2787ae8deaf9d1",
+          "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+        },
+        {
+          "path": "docs/assets/ethan-walk-down/ethan_walk_down_sheet.png",
+          "sha256": "64d421d806c5701e65802932af0b087caf864c050825d6850e734e28ea5e5c66",
+          "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+        },
+        {
+          "path": "docs/assets/ethan-static-left/ethan-static-left.png",
+          "sha256": "ba4f4e591b7dd2e997f9fbb2288be4d0fc3ff3650616f30001ab942c4e334745",
+          "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+        },
+        {
+          "path": "docs/assets/ethan-idle-left/ethan_idle_left_sheet.png",
+          "sha256": "06ca71739bd32263033b93532591befbf8523ee79fdf0073fa6d051b246ecb2b",
+          "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+        },
+        {
+          "path": "docs/assets/ethan-walk-left/ethan_walk_left_sheet.png",
+          "sha256": "3426acc8664e3ae437736c719d16304ba7c2cfd76086a53efaa9b402511d129d",
+          "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+        },
+        {
+          "path": "docs/assets/ethan-static-up/ethan-static-up.png",
+          "sha256": "b82676be04c5a8f278eb73a9dace080a9be3339691546b5c8f21a968caa33567",
+          "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+        },
+        {
+          "path": "docs/assets/ethan-idle-up/ethan_idle_up_sheet.png",
+          "sha256": "ac60cbe1845a1d5d70f8de6bc9c291b7461a05c7f815eee796f81a361bdca52a",
+          "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+        },
+        {
+          "path": "docs/assets/ethan-walk-up/ethan_walk_up_sheet.png",
+          "sha256": "ab4230c7a36c3ff78c2f146dd3b515cb382225c1a43f383a4461f29356b8ccef",
+          "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+        },
+        {
+          "path": "docs/assets/ethan-static-right/ethan-static-right.png",
+          "sha256": "93cb9cb89db7e551d1a001751a32f3babe265c45ee39da36ba862723a60bcf97",
+          "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+        },
+        {
+          "path": "docs/assets/ethan-idle-right/ethan_idle_right_sheet.png",
+          "sha256": "071375cde3b94f0b0bed1d3116e01b109731823130f459678dff8944c851d672",
+          "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+        },
+        {
+          "path": "docs/assets/ethan-walk-right/ethan_walk_right_sheet.png",
+          "sha256": "b8e30eebdcaebf11bdca55a219b731d504472a08dde272ae0a45afdbfbfcf583",
+          "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+        }
+      ],
+      "blockedDirections": {
+        "walk": [
+          "down",
+          "up"
+        ]
+      },
+      "limitations": [
+        "Repacked existing frames, not newly drawn frames. Browser movement still unverified.",
+        "Known source silhouette drift in some walking directions; excluded by default in game trial."
+      ]
+    },
+    "player": {
+      "id": "player",
+      "nameKo": "주인공",
+      "profileId": "humanoid-elena-v2-scale-trial-1",
+      "status": "그래픽검수대기",
+      "userApproved": false,
+      "newArt": false,
+      "atlas": "actors/player/atlas.png",
+      "staticSheet": "actors/player/static.png",
+      "clips": {
+        "static_down": {
+          "sheet": "static",
+          "row": 0,
+          "columns": [
+            0
+          ],
+          "frameCount": 1,
+          "frameDurationsMs": [
+            1000
+          ],
+          "loop": true,
+          "visualApproved": false
+        },
+        "idle_down": {
+          "sheet": "atlas",
+          "row": 0,
+          "columns": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "frameCount": 4,
+          "frameDurationsMs": [
+            222.22222222222223,
+            222.22222222222223,
+            222.22222222222223,
+            222.22222222222223
+          ],
+          "sourceFrameDurationsMs": [
+            350,
+            240,
+            130,
+            300
+          ],
+          "sourceCycleMs": 1020,
+          "cycleMs": 888.8888888888889,
+          "loop": true,
+          "visualApproved": false,
+          "uniquePixelFrames": 4,
+          "bounds": [
+            [
+              26,
+              9,
+              71,
+              92
+            ],
+            [
+              26,
+              7,
+              70,
+              92
+            ],
+            [
+              26,
+              7,
+              71,
+              92
+            ],
+            [
+              25,
+              10,
+              71,
+              92
+            ]
+          ],
+          "sourcePath": "docs/assets/player-idle-down/player_idle_down_sheet.png",
+          "knownSourceDefect": false
+        },
+        "walk_down": {
+          "sheet": "atlas",
+          "row": 4,
+          "columns": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "frameCount": 6,
+          "frameDurationsMs": [
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684
+          ],
+          "sourceFrameDurationsMs": [
+            130,
+            120,
+            110,
+            130,
+            120,
+            110
+          ],
+          "sourceCycleMs": 720,
+          "cycleMs": 631.578947368421,
+          "loop": true,
+          "visualApproved": false,
+          "uniquePixelFrames": 6,
+          "bounds": [
+            [
+              26,
+              8,
+              71,
+              92
+            ],
+            [
+              26,
+              8,
+              71,
+              92
+            ],
+            [
+              27,
+              8,
+              70,
+              92
+            ],
+            [
+              26,
+              8,
+              71,
+              92
+            ],
+            [
+              25,
+              9,
+              71,
+              92
+            ],
+            [
+              26,
+              8,
+              70,
+              92
+            ]
+          ],
+          "sourcePath": "docs/assets/player-walk-down/player_walk_down_sheet.png",
+          "knownSourceDefect": false
+        },
+        "static_left": {
+          "sheet": "static",
+          "row": 0,
+          "columns": [
+            1
+          ],
+          "frameCount": 1,
+          "frameDurationsMs": [
+            1000
+          ],
+          "loop": true,
+          "visualApproved": false
+        },
+        "idle_left": {
+          "sheet": "atlas",
+          "row": 1,
+          "columns": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "frameCount": 4,
+          "frameDurationsMs": [
+            250.0,
+            250.0,
+            250.0,
+            250.0
+          ],
+          "sourceFrameDurationsMs": [
+            350,
+            240,
+            130,
+            300
+          ],
+          "sourceCycleMs": 1020,
+          "cycleMs": 1000.0,
+          "loop": true,
+          "visualApproved": false,
+          "uniquePixelFrames": 4,
+          "bounds": [
+            [
+              36,
+              8,
+              70,
+              92
+            ],
+            [
+              36,
+              8,
+              69,
+              92
+            ],
+            [
+              36,
+              6,
+              71,
+              92
+            ],
+            [
+              36,
+              9,
+              70,
+              92
+            ]
+          ],
+          "sourcePath": "docs/assets/player-idle-left/player_idle_left_sheet.png",
+          "knownSourceDefect": false
+        },
+        "walk_left": {
+          "sheet": "atlas",
+          "row": 5,
+          "columns": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "frameCount": 6,
+          "frameDurationsMs": [
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684
+          ],
+          "sourceFrameDurationsMs": [
+            130,
+            120,
+            110,
+            130,
+            120,
+            110
+          ],
+          "sourceCycleMs": 720,
+          "cycleMs": 631.578947368421,
+          "loop": true,
+          "visualApproved": false,
+          "uniquePixelFrames": 6,
+          "bounds": [
+            [
+              24,
+              8,
+              72,
+              92
+            ],
+            [
+              26,
+              8,
+              71,
+              92
+            ],
+            [
+              26,
+              8,
+              70,
+              92
+            ],
+            [
+              24,
+              8,
+              72,
+              92
+            ],
+            [
+              25,
+              8,
+              72,
+              92
+            ],
+            [
+              24,
+              7,
+              73,
+              92
+            ]
+          ],
+          "sourcePath": "docs/assets/player-walk-left/player_walk_left_sheet.png",
+          "knownSourceDefect": false
+        },
+        "static_up": {
+          "sheet": "static",
+          "row": 0,
+          "columns": [
+            2
+          ],
+          "frameCount": 1,
+          "frameDurationsMs": [
+            1000
+          ],
+          "loop": true,
+          "visualApproved": false
+        },
+        "idle_up": {
+          "sheet": "atlas",
+          "row": 2,
+          "columns": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "frameCount": 4,
+          "frameDurationsMs": [
+            250.0,
+            250.0,
+            250.0,
+            250.0
+          ],
+          "sourceFrameDurationsMs": [
+            350,
+            240,
+            130,
+            300
+          ],
+          "sourceCycleMs": 1020,
+          "cycleMs": 1000.0,
+          "loop": true,
+          "visualApproved": false,
+          "uniquePixelFrames": 4,
+          "bounds": [
+            [
+              26,
+              8,
+              71,
+              92
+            ],
+            [
+              26,
+              8,
+              72,
+              92
+            ],
+            [
+              25,
+              7,
+              71,
+              92
+            ],
+            [
+              25,
+              9,
+              71,
+              92
+            ]
+          ],
+          "sourcePath": "docs/assets/player-idle-up/player_idle_up_sheet.png",
+          "knownSourceDefect": false
+        },
+        "walk_up": {
+          "sheet": "atlas",
+          "row": 6,
+          "columns": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "frameCount": 6,
+          "frameDurationsMs": [
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684
+          ],
+          "sourceFrameDurationsMs": [
+            130,
+            120,
+            110,
+            130,
+            120,
+            110
+          ],
+          "sourceCycleMs": 720,
+          "cycleMs": 631.578947368421,
+          "loop": true,
+          "visualApproved": false,
+          "uniquePixelFrames": 6,
+          "bounds": [
+            [
+              29,
+              8,
+              68,
+              92
+            ],
+            [
+              29,
+              8,
+              68,
+              92
+            ],
+            [
+              28,
+              8,
+              69,
+              92
+            ],
+            [
+              28,
+              8,
+              68,
+              92
+            ],
+            [
+              29,
+              8,
+              68,
+              92
+            ],
+            [
+              26,
+              8,
+              70,
+              92
+            ]
+          ],
+          "sourcePath": "docs/assets/player-walk-up/player_walk_up_sheet.png",
+          "knownSourceDefect": false
+        },
+        "static_right": {
+          "sheet": "static",
+          "row": 0,
+          "columns": [
+            3
+          ],
+          "frameCount": 1,
+          "frameDurationsMs": [
+            1000
+          ],
+          "loop": true,
+          "visualApproved": false
+        },
+        "idle_right": {
+          "sheet": "atlas",
+          "row": 3,
+          "columns": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "frameCount": 4,
+          "frameDurationsMs": [
+            250.0,
+            250.0,
+            250.0,
+            250.0
+          ],
+          "sourceFrameDurationsMs": [
+            350,
+            240,
+            130,
+            300
+          ],
+          "sourceCycleMs": 1020,
+          "cycleMs": 1000.0,
+          "loop": true,
+          "visualApproved": false,
+          "uniquePixelFrames": 4,
+          "bounds": [
+            [
+              29,
+              8,
+              61,
+              92
+            ],
+            [
+              28,
+              8,
+              60,
+              92
+            ],
+            [
+              28,
+              7,
+              61,
+              92
+            ],
+            [
+              28,
+              9,
+              61,
+              92
+            ]
+          ],
+          "sourcePath": "docs/assets/player-idle-right/player_idle_right_sheet.png",
+          "knownSourceDefect": false
+        },
+        "walk_right": {
+          "sheet": "atlas",
+          "row": 7,
+          "columns": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "frameCount": 6,
+          "frameDurationsMs": [
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684,
+            105.26315789473684
+          ],
+          "sourceFrameDurationsMs": [
+            130,
+            120,
+            110,
+            130,
+            120,
+            110
+          ],
+          "sourceCycleMs": 720,
+          "cycleMs": 631.578947368421,
+          "loop": true,
+          "visualApproved": false,
+          "uniquePixelFrames": 6,
+          "bounds": [
+            [
+              25,
+              7,
+              72,
+              92
+            ],
+            [
+              31,
+              8,
+              65,
+              92
+            ],
+            [
+              30,
+              8,
+              67,
+              92
+            ],
+            [
+              25,
+              8,
+              72,
+              92
+            ],
+            [
+              27,
+              8,
+              69,
+              92
+            ],
+            [
+              27,
+              8,
+              69,
+              92
+            ]
+          ],
+          "sourcePath": "docs/assets/player-walk-right/player_walk_right_sheet.png",
+          "knownSourceDefect": false
+        }
+      },
+      "sources": [
+        {
+          "path": "docs/assets/player-static-down/player-static-down.png",
+          "sha256": "19ea89f6183cd2359736a73f447ce856ffb936775ecb9f71ad91fe879e3e9bf8",
+          "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+        },
+        {
+          "path": "docs/assets/player-idle-down/player_idle_down_sheet.png",
+          "sha256": "9fc2f8db8dd64289a338663abdd33e7ee73a6db620cc9d7f279104f7e158c63e",
+          "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+        },
+        {
+          "path": "docs/assets/player-walk-down/player_walk_down_sheet.png",
+          "sha256": "db838a2efc93b431aba0f8794c3c0426c29e6cd1434a1e01819b670e66f6f05b",
+          "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+        },
+        {
+          "path": "docs/assets/player-static-left/player-static-left.png",
+          "sha256": "2e7236e3d2ebd45d0e08c7057fc2ef09f1fced69da975d1761fbfe02849ac225",
+          "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+        },
+        {
+          "path": "docs/assets/player-idle-left/player_idle_left_sheet.png",
+          "sha256": "42b1d5ca5bf5bd0394cd9f5888013687fb6e67ca72fce2633eb342e3bf16230a",
+          "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+        },
+        {
+          "path": "docs/assets/player-walk-left/player_walk_left_sheet.png",
+          "sha256": "a66536a2e06cb55be2054902980259d5c73a479466ac0bfb6c054fb814f3e8ca",
+          "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+        },
+        {
+          "path": "docs/assets/player-static-up/player-static-up.png",
+          "sha256": "78308710c66d4a8b293d46f33e5a78bccd95308b833b1b9f2d81133715d8c42a",
+          "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+        },
+        {
+          "path": "docs/assets/player-idle-up/player_idle_up_sheet.png",
+          "sha256": "5bad9a877d8f467ad3f2a35ca25ee2450a3ebe194aba1bf7d5ef2fba1b5799c8",
+          "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+        },
+        {
+          "path": "docs/assets/player-walk-up/player_walk_up_sheet.png",
+          "sha256": "ccf7ab35bb1c70f9118fbc9b31a11e3f817b06f9c8db6b04f276ebf9e0d10e99",
+          "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+        },
+        {
+          "path": "docs/assets/player-static-right/player-static-right.png",
+          "sha256": "5d7ca7052333d3a334fdde7fa59ad14016bf496bfbb228979b12dc8e0f9a913a",
+          "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+        },
+        {
+          "path": "docs/assets/player-idle-right/player_idle_right_sheet.png",
+          "sha256": "f02ca235e191f8f10b869b2fc3a8ae6f0636b97c737e9b0e44c5648c4cfb6c5d",
+          "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+        },
+        {
+          "path": "docs/assets/player-walk-right/player_walk_right_sheet.png",
+          "sha256": "1aa974610274843d3dfb3de0f955b2d9d23551a88b5827bb0c231daededd6ff4",
+          "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+        }
+      ],
+      "blockedDirections": {
+        "walk": []
+      },
+      "limitations": [
+        "Repacked existing frames, not newly drawn frames. Browser movement still unverified."
+      ]
+    },
+    "karen": {
+      "id": "karen",
+      "nameKo": "카렌",
+      "profileId": "humanoid-elena-v2-scale-trial-1",
+      "status": "제작중",
+      "userApproved": false,
+      "newArt": false,
+      "atlas": null,
+      "staticSheet": "actors/karen/static.png",
+      "clips": {
+        "static_down": {
+          "sheet": "static",
+          "row": 0,
+          "columns": [
+            0
+          ],
+          "frameCount": 1,
+          "frameDurationsMs": [
+            1000
+          ],
+          "loop": true,
+          "visualApproved": false
+        },
+        "static_left": {
+          "sheet": "static",
+          "row": 0,
+          "columns": [
+            1
+          ],
+          "frameCount": 1,
+          "frameDurationsMs": [
+            1000
+          ],
+          "loop": true,
+          "visualApproved": false
+        },
+        "static_up": {
+          "sheet": "static",
+          "row": 0,
+          "columns": [
+            2
+          ],
+          "frameCount": 1,
+          "frameDurationsMs": [
+            1000
+          ],
+          "loop": true,
+          "visualApproved": false
+        },
+        "static_right": {
+          "sheet": "static",
+          "row": 0,
+          "columns": [
+            3
+          ],
+          "frameCount": 1,
+          "frameDurationsMs": [
+            1000
+          ],
+          "loop": true,
+          "visualApproved": false
+        }
+      },
+      "sources": [],
+      "blockedDirections": {
+        "walk": []
+      },
+      "limitations": [
+        "Existing 4-direction static only; no source walk. No synthetic walking created."
+      ]
+    }
+  },
+  "trialGameBase": "REGION-PILOT-04 attachment; not latest main build",
+  "remoteAssetsCommit": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37",
+  "remoteGameCommit": "e5b7c876a08c5a58428c4726bf65336f2a715c2f"
+}

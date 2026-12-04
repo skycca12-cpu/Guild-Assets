@@ -1,0 +1,781 @@
+{
+  "status": "수정필요 / 미채택",
+  "generation_completed": true,
+  "generation_count": 1,
+  "preflight_schema_failures": 1,
+  "schema_failure": "referenced_image_paths permits at most 5, changed to static 4 dirs + up walk",
+  "tool": "built-in image_gen.imagegen",
+  "transparent_background_requested": true,
+  "size": [
+    1536,
+    1024
+  ],
+  "mode": "RGBA",
+  "alpha_extrema": [
+    0,
+    254
+  ],
+  "transparent_pixel_count": 691861,
+  "sha256": "6505cc920235496574f8e6977e14448a36dd42448383f3eb07e9d4a92a661457",
+  "approved": false,
+  "selected_for_runtime": false,
+  "issues": [
+    {
+      "severity": "blocker",
+      "issue": "Back-view frames show an additional side tail-like form alongside the centered tail, departing from the approved static silhouette."
+    },
+    {
+      "severity": "major",
+      "issue": "Line/pixel density and face/hair rendering drift from the 96px references; same-scale visual consistency is not established."
+    },
+    {
+      "severity": "unverified",
+      "issue": "Contact poses in frames 1/4 appear strongly similar; a natural alternating planted-foot walk loop is not verified."
+    },
+    {
+      "severity": "major",
+      "issue": "Generated frame bounds are shifted right and rear-view silhouette is 47–48 virtual pixels wide versus approved static 43 px at alpha≥128; frame anchor/size invariants are not met."
+    }
+  ],
+  "frames": [
+    {
+      "direction": "down",
+      "frame": 0,
+      "file": "rejected_frames_256/marta_walk_down_01_REJECTED.png",
+      "source_rect": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "alpha_extrema": [
+        0,
+        254
+      ],
+      "usable_game_asset": false,
+      "alpha128_bounds256": [
+        98,
+        18,
+        227,
+        242
+      ],
+      "virtual96_alpha128_bounds": [
+        36.75,
+        6.75,
+        85.12,
+        90.75
+      ]
+    },
+    {
+      "direction": "down",
+      "frame": 1,
+      "file": "rejected_frames_256/marta_walk_down_02_REJECTED.png",
+      "source_rect": [
+        256,
+        0,
+        256,
+        256
+      ],
+      "alpha_extrema": [
+        0,
+        253
+      ],
+      "usable_game_asset": false,
+      "alpha128_bounds256": [
+        99,
+        23,
+        225,
+        242
+      ],
+      "virtual96_alpha128_bounds": [
+        37.12,
+        8.62,
+        84.38,
+        90.75
+      ]
+    },
+    {
+      "direction": "down",
+      "frame": 2,
+      "file": "rejected_frames_256/marta_walk_down_03_REJECTED.png",
+      "source_rect": [
+        512,
+        0,
+        256,
+        256
+      ],
+      "alpha_extrema": [
+        0,
+        254
+      ],
+      "usable_game_asset": false,
+      "alpha128_bounds256": [
+        98,
+        18,
+        224,
+        242
+      ],
+      "virtual96_alpha128_bounds": [
+        36.75,
+        6.75,
+        84.0,
+        90.75
+      ]
+    },
+    {
+      "direction": "down",
+      "frame": 3,
+      "file": "rejected_frames_256/marta_walk_down_04_REJECTED.png",
+      "source_rect": [
+        768,
+        0,
+        256,
+        256
+      ],
+      "alpha_extrema": [
+        0,
+        253
+      ],
+      "usable_game_asset": false,
+      "alpha128_bounds256": [
+        99,
+        18,
+        226,
+        242
+      ],
+      "virtual96_alpha128_bounds": [
+        37.12,
+        6.75,
+        84.75,
+        90.75
+      ]
+    },
+    {
+      "direction": "down",
+      "frame": 4,
+      "file": "rejected_frames_256/marta_walk_down_05_REJECTED.png",
+      "source_rect": [
+        1024,
+        0,
+        256,
+        256
+      ],
+      "alpha_extrema": [
+        0,
+        253
+      ],
+      "usable_game_asset": false,
+      "alpha128_bounds256": [
+        99,
+        24,
+        224,
+        240
+      ],
+      "virtual96_alpha128_bounds": [
+        37.12,
+        9.0,
+        84.0,
+        90.0
+      ]
+    },
+    {
+      "direction": "down",
+      "frame": 5,
+      "file": "rejected_frames_256/marta_walk_down_06_REJECTED.png",
+      "source_rect": [
+        1280,
+        0,
+        256,
+        256
+      ],
+      "alpha_extrema": [
+        0,
+        253
+      ],
+      "usable_game_asset": false,
+      "alpha128_bounds256": [
+        99,
+        18,
+        224,
+        242
+      ],
+      "virtual96_alpha128_bounds": [
+        37.12,
+        6.75,
+        84.0,
+        90.75
+      ]
+    },
+    {
+      "direction": "left",
+      "frame": 0,
+      "file": "rejected_frames_256/marta_walk_left_01_REJECTED.png",
+      "source_rect": [
+        0,
+        256,
+        256,
+        256
+      ],
+      "alpha_extrema": [
+        0,
+        253
+      ],
+      "usable_game_asset": false,
+      "alpha128_bounds256": [
+        87,
+        12,
+        217,
+        239
+      ],
+      "virtual96_alpha128_bounds": [
+        32.62,
+        4.5,
+        81.38,
+        89.62
+      ]
+    },
+    {
+      "direction": "left",
+      "frame": 1,
+      "file": "rejected_frames_256/marta_walk_left_02_REJECTED.png",
+      "source_rect": [
+        256,
+        256,
+        256,
+        256
+      ],
+      "alpha_extrema": [
+        0,
+        253
+      ],
+      "usable_game_asset": false,
+      "alpha128_bounds256": [
+        88,
+        18,
+        215,
+        238
+      ],
+      "virtual96_alpha128_bounds": [
+        33.0,
+        6.75,
+        80.62,
+        89.25
+      ]
+    },
+    {
+      "direction": "left",
+      "frame": 2,
+      "file": "rejected_frames_256/marta_walk_left_03_REJECTED.png",
+      "source_rect": [
+        512,
+        256,
+        256,
+        256
+      ],
+      "alpha_extrema": [
+        0,
+        254
+      ],
+      "usable_game_asset": false,
+      "alpha128_bounds256": [
+        89,
+        13,
+        216,
+        233
+      ],
+      "virtual96_alpha128_bounds": [
+        33.38,
+        4.88,
+        81.0,
+        87.38
+      ]
+    },
+    {
+      "direction": "left",
+      "frame": 3,
+      "file": "rejected_frames_256/marta_walk_left_04_REJECTED.png",
+      "source_rect": [
+        768,
+        256,
+        256,
+        256
+      ],
+      "alpha_extrema": [
+        0,
+        253
+      ],
+      "usable_game_asset": false,
+      "alpha128_bounds256": [
+        88,
+        11,
+        217,
+        238
+      ],
+      "virtual96_alpha128_bounds": [
+        33.0,
+        4.12,
+        81.38,
+        89.25
+      ]
+    },
+    {
+      "direction": "left",
+      "frame": 4,
+      "file": "rejected_frames_256/marta_walk_left_05_REJECTED.png",
+      "source_rect": [
+        1024,
+        256,
+        256,
+        256
+      ],
+      "alpha_extrema": [
+        0,
+        253
+      ],
+      "usable_game_asset": false,
+      "alpha128_bounds256": [
+        89,
+        19,
+        216,
+        238
+      ],
+      "virtual96_alpha128_bounds": [
+        33.38,
+        7.12,
+        81.0,
+        89.25
+      ]
+    },
+    {
+      "direction": "left",
+      "frame": 5,
+      "file": "rejected_frames_256/marta_walk_left_06_REJECTED.png",
+      "source_rect": [
+        1280,
+        256,
+        256,
+        256
+      ],
+      "alpha_extrema": [
+        0,
+        253
+      ],
+      "usable_game_asset": false,
+      "alpha128_bounds256": [
+        90,
+        12,
+        216,
+        236
+      ],
+      "virtual96_alpha128_bounds": [
+        33.75,
+        4.5,
+        81.0,
+        88.5
+      ]
+    },
+    {
+      "direction": "up",
+      "frame": 0,
+      "file": "rejected_frames_256/marta_walk_up_01_REJECTED.png",
+      "source_rect": [
+        0,
+        512,
+        256,
+        256
+      ],
+      "alpha_extrema": [
+        0,
+        254
+      ],
+      "usable_game_asset": false,
+      "alpha128_bounds256": [
+        100,
+        15,
+        227,
+        241
+      ],
+      "virtual96_alpha128_bounds": [
+        37.5,
+        5.62,
+        85.12,
+        90.38
+      ]
+    },
+    {
+      "direction": "up",
+      "frame": 1,
+      "file": "rejected_frames_256/marta_walk_up_02_REJECTED.png",
+      "source_rect": [
+        256,
+        512,
+        256,
+        256
+      ],
+      "alpha_extrema": [
+        0,
+        254
+      ],
+      "usable_game_asset": false,
+      "alpha128_bounds256": [
+        99,
+        20,
+        225,
+        235
+      ],
+      "virtual96_alpha128_bounds": [
+        37.12,
+        7.5,
+        84.38,
+        88.12
+      ]
+    },
+    {
+      "direction": "up",
+      "frame": 2,
+      "file": "rejected_frames_256/marta_walk_up_03_REJECTED.png",
+      "source_rect": [
+        512,
+        512,
+        256,
+        256
+      ],
+      "alpha_extrema": [
+        0,
+        253
+      ],
+      "usable_game_asset": false,
+      "alpha128_bounds256": [
+        99,
+        15,
+        225,
+        241
+      ],
+      "virtual96_alpha128_bounds": [
+        37.12,
+        5.62,
+        84.38,
+        90.38
+      ]
+    },
+    {
+      "direction": "up",
+      "frame": 3,
+      "file": "rejected_frames_256/marta_walk_up_04_REJECTED.png",
+      "source_rect": [
+        768,
+        512,
+        256,
+        256
+      ],
+      "alpha_extrema": [
+        0,
+        253
+      ],
+      "usable_game_asset": false,
+      "alpha128_bounds256": [
+        99,
+        15,
+        226,
+        240
+      ],
+      "virtual96_alpha128_bounds": [
+        37.12,
+        5.62,
+        84.75,
+        90.0
+      ]
+    },
+    {
+      "direction": "up",
+      "frame": 4,
+      "file": "rejected_frames_256/marta_walk_up_05_REJECTED.png",
+      "source_rect": [
+        1024,
+        512,
+        256,
+        256
+      ],
+      "alpha_extrema": [
+        0,
+        253
+      ],
+      "usable_game_asset": false,
+      "alpha128_bounds256": [
+        98,
+        22,
+        227,
+        234
+      ],
+      "virtual96_alpha128_bounds": [
+        36.75,
+        8.25,
+        85.12,
+        87.75
+      ]
+    },
+    {
+      "direction": "up",
+      "frame": 5,
+      "file": "rejected_frames_256/marta_walk_up_06_REJECTED.png",
+      "source_rect": [
+        1280,
+        512,
+        256,
+        256
+      ],
+      "alpha_extrema": [
+        0,
+        253
+      ],
+      "usable_game_asset": false,
+      "alpha128_bounds256": [
+        101,
+        15,
+        227,
+        240
+      ],
+      "virtual96_alpha128_bounds": [
+        37.88,
+        5.62,
+        85.12,
+        90.0
+      ]
+    },
+    {
+      "direction": "right",
+      "frame": 0,
+      "file": "rejected_frames_256/marta_walk_right_01_REJECTED.png",
+      "source_rect": [
+        0,
+        768,
+        256,
+        256
+      ],
+      "alpha_extrema": [
+        0,
+        254
+      ],
+      "usable_game_asset": false,
+      "alpha128_bounds256": [
+        87,
+        12,
+        220,
+        238
+      ],
+      "virtual96_alpha128_bounds": [
+        32.62,
+        4.5,
+        82.5,
+        89.25
+      ]
+    },
+    {
+      "direction": "right",
+      "frame": 1,
+      "file": "rejected_frames_256/marta_walk_right_02_REJECTED.png",
+      "source_rect": [
+        256,
+        768,
+        256,
+        256
+      ],
+      "alpha_extrema": [
+        0,
+        254
+      ],
+      "usable_game_asset": false,
+      "alpha128_bounds256": [
+        92,
+        19,
+        225,
+        238
+      ],
+      "virtual96_alpha128_bounds": [
+        34.5,
+        7.12,
+        84.38,
+        89.25
+      ]
+    },
+    {
+      "direction": "right",
+      "frame": 2,
+      "file": "rejected_frames_256/marta_walk_right_03_REJECTED.png",
+      "source_rect": [
+        512,
+        768,
+        256,
+        256
+      ],
+      "alpha_extrema": [
+        0,
+        253
+      ],
+      "usable_game_asset": false,
+      "alpha128_bounds256": [
+        95,
+        12,
+        223,
+        238
+      ],
+      "virtual96_alpha128_bounds": [
+        35.62,
+        4.5,
+        83.62,
+        89.25
+      ]
+    },
+    {
+      "direction": "right",
+      "frame": 3,
+      "file": "rejected_frames_256/marta_walk_right_04_REJECTED.png",
+      "source_rect": [
+        768,
+        768,
+        256,
+        256
+      ],
+      "alpha_extrema": [
+        0,
+        253
+      ],
+      "usable_game_asset": false,
+      "alpha128_bounds256": [
+        97,
+        12,
+        223,
+        238
+      ],
+      "virtual96_alpha128_bounds": [
+        36.38,
+        4.5,
+        83.62,
+        89.25
+      ]
+    },
+    {
+      "direction": "right",
+      "frame": 4,
+      "file": "rejected_frames_256/marta_walk_right_05_REJECTED.png",
+      "source_rect": [
+        1024,
+        768,
+        256,
+        256
+      ],
+      "alpha_extrema": [
+        0,
+        253
+      ],
+      "usable_game_asset": false,
+      "alpha128_bounds256": [
+        98,
+        19,
+        224,
+        238
+      ],
+      "virtual96_alpha128_bounds": [
+        36.75,
+        7.12,
+        84.0,
+        89.25
+      ]
+    },
+    {
+      "direction": "right",
+      "frame": 5,
+      "file": "rejected_frames_256/marta_walk_right_06_REJECTED.png",
+      "source_rect": [
+        1280,
+        768,
+        256,
+        256
+      ],
+      "alpha_extrema": [
+        0,
+        253
+      ],
+      "usable_game_asset": false,
+      "alpha128_bounds256": [
+        98,
+        12,
+        223,
+        237
+      ],
+      "virtual96_alpha128_bounds": [
+        36.75,
+        4.5,
+        83.62,
+        88.88
+      ]
+    }
+  ],
+  "alpha_statistics": {
+    "zero_fraction": 0.4398733774820964,
+    "low_nonzero_alpha_fraction": 0.27231407165527344,
+    "alpha_ge128_fraction": 0.2789471944173177,
+    "cell_10px_border_max_alpha": 10,
+    "cell_10px_border_nonzero_fraction": 0.2638719512195122
+  },
+  "transparent_background_present": true,
+  "retracted_initial_preview_observation": "Displayed tool thumbnail appeared brown; file-level check confirms transparency. Opaque-background issue was withdrawn.",
+  "same_scale_bounds": {
+    "down": {
+      "static_alpha128_bounds96": [
+        25,
+        7,
+        72,
+        92
+      ],
+      "static_width96": 47,
+      "static_height96": 85,
+      "generated_width96_range": [
+        46.88,
+        48.370000000000005
+      ]
+    },
+    "left": {
+      "static_alpha128_bounds96": [
+        32,
+        7,
+        76,
+        92
+      ],
+      "static_width96": 44,
+      "static_height96": 85,
+      "generated_width96_range": [
+        47.25,
+        48.76
+      ]
+    },
+    "up": {
+      "static_alpha128_bounds96": [
+        28,
+        7,
+        71,
+        92
+      ],
+      "static_width96": 43,
+      "static_height96": 85,
+      "generated_width96_range": [
+        47.24,
+        48.370000000000005
+      ]
+    },
+    "right": {
+      "static_alpha128_bounds96": [
+        21,
+        7,
+        65,
+        92
+      ],
+      "static_width96": 44,
+      "static_height96": 85,
+      "generated_width96_range": [
+        46.870000000000005,
+        49.88
+      ]
+    }
+  }
+}

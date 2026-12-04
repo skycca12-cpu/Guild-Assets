@@ -1,0 +1,33 @@
+{
+  "runtime": "Node VM logic-only; not browser and not visual approval",
+  "checks": [
+    {
+      "name": "candidate map + 18px + y0.6 + walk9.5",
+      "pass": true
+    },
+    {
+      "name": "protected Elena delegates original",
+      "pass": true
+    },
+    {
+      "name": "missing walk => exact-direction static only, no original sliced fallback",
+      "pass": true
+    },
+    {
+      "name": "furniture action not replaced",
+      "pass": true
+    },
+    {
+      "name": "manager protection opt-in",
+      "pass": true
+    },
+    {
+      "name": "source duration boundaries retained",
+      "pass": true
+    },
+    {
+      "name": "reversible export-only patch",
+      "pass": true
+    }
+  ]
+}

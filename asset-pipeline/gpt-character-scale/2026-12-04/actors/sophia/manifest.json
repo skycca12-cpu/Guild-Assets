@@ -1,0 +1,652 @@
+{
+  "id": "sophia",
+  "nameKo": "소피아",
+  "profileId": "humanoid-elena-v2-scale-trial-1",
+  "status": "그래픽검수대기",
+  "userApproved": false,
+  "newArt": false,
+  "atlas": "actors/sophia/atlas.png",
+  "staticSheet": "actors/sophia/static.png",
+  "clips": {
+    "static_down": {
+      "sheet": "static",
+      "row": 0,
+      "columns": [
+        0
+      ],
+      "frameCount": 1,
+      "frameDurationsMs": [
+        1000
+      ],
+      "loop": true,
+      "visualApproved": false
+    },
+    "idle_down": {
+      "sheet": "atlas",
+      "row": 0,
+      "columns": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "frameCount": 4,
+      "frameDurationsMs": [
+        222.22222222222223,
+        222.22222222222223,
+        222.22222222222223,
+        222.22222222222223
+      ],
+      "sourceFrameDurationsMs": [
+        350,
+        240,
+        130,
+        300
+      ],
+      "sourceCycleMs": 1020,
+      "cycleMs": 888.8888888888889,
+      "loop": true,
+      "visualApproved": false,
+      "uniquePixelFrames": 4,
+      "bounds": [
+        [
+          33,
+          8,
+          64,
+          92
+        ],
+        [
+          32,
+          8,
+          64,
+          92
+        ],
+        [
+          32,
+          8,
+          64,
+          92
+        ],
+        [
+          33,
+          8,
+          64,
+          92
+        ]
+      ],
+      "sourcePath": "docs/assets/sophia-idle-down/sophia_idle_down_sheet.png",
+      "knownSourceDefect": false
+    },
+    "walk_down": {
+      "sheet": "atlas",
+      "row": 4,
+      "columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "frameCount": 6,
+      "frameDurationsMs": [
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684
+      ],
+      "sourceFrameDurationsMs": [
+        130,
+        120,
+        110,
+        130,
+        120,
+        110
+      ],
+      "sourceCycleMs": 720,
+      "cycleMs": 631.578947368421,
+      "loop": true,
+      "visualApproved": false,
+      "uniquePixelFrames": 6,
+      "bounds": [
+        [
+          32,
+          8,
+          64,
+          92
+        ],
+        [
+          32,
+          9,
+          65,
+          92
+        ],
+        [
+          30,
+          8,
+          66,
+          92
+        ],
+        [
+          33,
+          8,
+          63,
+          92
+        ],
+        [
+          32,
+          8,
+          65,
+          92
+        ],
+        [
+          33,
+          8,
+          64,
+          92
+        ]
+      ],
+      "sourcePath": "docs/assets/sophia-walk-down/sophia_walk_down_sheet.png",
+      "knownSourceDefect": false
+    },
+    "static_left": {
+      "sheet": "static",
+      "row": 0,
+      "columns": [
+        1
+      ],
+      "frameCount": 1,
+      "frameDurationsMs": [
+        1000
+      ],
+      "loop": true,
+      "visualApproved": false
+    },
+    "idle_left": {
+      "sheet": "atlas",
+      "row": 1,
+      "columns": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "frameCount": 4,
+      "frameDurationsMs": [
+        250.0,
+        250.0,
+        250.0,
+        250.0
+      ],
+      "sourceFrameDurationsMs": [
+        350,
+        240,
+        130,
+        300
+      ],
+      "sourceCycleMs": 1020,
+      "cycleMs": 1000.0,
+      "loop": true,
+      "visualApproved": false,
+      "uniquePixelFrames": 4,
+      "bounds": [
+        [
+          35,
+          8,
+          69,
+          92
+        ],
+        [
+          35,
+          8,
+          69,
+          92
+        ],
+        [
+          35,
+          8,
+          69,
+          92
+        ],
+        [
+          35,
+          8,
+          69,
+          92
+        ]
+      ],
+      "sourcePath": "docs/assets/sophia-idle-left/sophia_idle_left_sheet.png",
+      "knownSourceDefect": false
+    },
+    "walk_left": {
+      "sheet": "atlas",
+      "row": 5,
+      "columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "frameCount": 6,
+      "frameDurationsMs": [
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684
+      ],
+      "sourceFrameDurationsMs": [
+        130,
+        120,
+        110,
+        130,
+        120,
+        110
+      ],
+      "sourceCycleMs": 720,
+      "cycleMs": 631.578947368421,
+      "loop": true,
+      "visualApproved": false,
+      "uniquePixelFrames": 6,
+      "bounds": [
+        [
+          29,
+          8,
+          68,
+          92
+        ],
+        [
+          31,
+          9,
+          66,
+          92
+        ],
+        [
+          25,
+          7,
+          72,
+          92
+        ],
+        [
+          28,
+          8,
+          69,
+          92
+        ],
+        [
+          31,
+          9,
+          66,
+          92
+        ],
+        [
+          31,
+          7,
+          65,
+          92
+        ]
+      ],
+      "sourcePath": "docs/assets/sophia-walk-left/sophia_walk_left_sheet.png",
+      "knownSourceDefect": false
+    },
+    "static_up": {
+      "sheet": "static",
+      "row": 0,
+      "columns": [
+        2
+      ],
+      "frameCount": 1,
+      "frameDurationsMs": [
+        1000
+      ],
+      "loop": true,
+      "visualApproved": false
+    },
+    "idle_up": {
+      "sheet": "atlas",
+      "row": 2,
+      "columns": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "frameCount": 4,
+      "frameDurationsMs": [
+        250.0,
+        250.0,
+        250.0,
+        250.0
+      ],
+      "sourceFrameDurationsMs": [
+        350,
+        240,
+        130,
+        300
+      ],
+      "sourceCycleMs": 1020,
+      "cycleMs": 1000.0,
+      "loop": true,
+      "visualApproved": false,
+      "uniquePixelFrames": 4,
+      "bounds": [
+        [
+          32,
+          8,
+          64,
+          92
+        ],
+        [
+          33,
+          8,
+          64,
+          92
+        ],
+        [
+          33,
+          8,
+          63,
+          92
+        ],
+        [
+          33,
+          9,
+          64,
+          92
+        ]
+      ],
+      "sourcePath": "docs/assets/sophia-idle-up/sophia_idle_up_sheet.png",
+      "knownSourceDefect": false
+    },
+    "walk_up": {
+      "sheet": "atlas",
+      "row": 6,
+      "columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "frameCount": 6,
+      "frameDurationsMs": [
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684
+      ],
+      "sourceFrameDurationsMs": [
+        130,
+        120,
+        110,
+        130,
+        120,
+        110
+      ],
+      "sourceCycleMs": 720,
+      "cycleMs": 631.578947368421,
+      "loop": true,
+      "visualApproved": false,
+      "uniquePixelFrames": 6,
+      "bounds": [
+        [
+          32,
+          8,
+          65,
+          92
+        ],
+        [
+          32,
+          8,
+          64,
+          92
+        ],
+        [
+          32,
+          8,
+          64,
+          92
+        ],
+        [
+          32,
+          8,
+          65,
+          92
+        ],
+        [
+          32,
+          9,
+          64,
+          92
+        ],
+        [
+          32,
+          8,
+          64,
+          92
+        ]
+      ],
+      "sourcePath": "docs/assets/sophia-walk-up/sophia_walk_up_sheet.png",
+      "knownSourceDefect": false
+    },
+    "static_right": {
+      "sheet": "static",
+      "row": 0,
+      "columns": [
+        3
+      ],
+      "frameCount": 1,
+      "frameDurationsMs": [
+        1000
+      ],
+      "loop": true,
+      "visualApproved": false
+    },
+    "idle_right": {
+      "sheet": "atlas",
+      "row": 3,
+      "columns": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "frameCount": 4,
+      "frameDurationsMs": [
+        250.0,
+        250.0,
+        250.0,
+        250.0
+      ],
+      "sourceFrameDurationsMs": [
+        350,
+        240,
+        130,
+        300
+      ],
+      "sourceCycleMs": 1020,
+      "cycleMs": 1000.0,
+      "loop": true,
+      "visualApproved": false,
+      "uniquePixelFrames": 4,
+      "bounds": [
+        [
+          30,
+          8,
+          60,
+          92
+        ],
+        [
+          30,
+          8,
+          60,
+          92
+        ],
+        [
+          31,
+          8,
+          60,
+          92
+        ],
+        [
+          31,
+          9,
+          60,
+          92
+        ]
+      ],
+      "sourcePath": "docs/assets/sophia-idle-right/sophia_idle_right_sheet.png",
+      "knownSourceDefect": false
+    },
+    "walk_right": {
+      "sheet": "atlas",
+      "row": 7,
+      "columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "frameCount": 6,
+      "frameDurationsMs": [
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684
+      ],
+      "sourceFrameDurationsMs": [
+        130,
+        120,
+        110,
+        130,
+        120,
+        110
+      ],
+      "sourceCycleMs": 720,
+      "cycleMs": 631.578947368421,
+      "loop": true,
+      "visualApproved": false,
+      "uniquePixelFrames": 6,
+      "bounds": [
+        [
+          28,
+          9,
+          69,
+          92
+        ],
+        [
+          31,
+          8,
+          65,
+          92
+        ],
+        [
+          30,
+          8,
+          66,
+          92
+        ],
+        [
+          29,
+          8,
+          68,
+          92
+        ],
+        [
+          31,
+          8,
+          66,
+          92
+        ],
+        [
+          29,
+          8,
+          68,
+          92
+        ]
+      ],
+      "sourcePath": "docs/assets/sophia-walk-right/sophia_walk_right_sheet.png",
+      "knownSourceDefect": false
+    }
+  },
+  "sources": [
+    {
+      "path": "docs/assets/sophia-static-down/sophia-static-down.png",
+      "sha256": "6c9155afd901a8a58cb498b3219ec5c9b9331b8fffb71fb0c08c1426bd556725",
+      "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+    },
+    {
+      "path": "docs/assets/sophia-idle-down/sophia_idle_down_sheet.png",
+      "sha256": "f00e080060e938c601e29613ec23881df4dcc46c8f23ce2e2f074c741a96d2df",
+      "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+    },
+    {
+      "path": "docs/assets/sophia-walk-down/sophia_walk_down_sheet.png",
+      "sha256": "14ee172951993f44d6d967b75867852971f0538350f421555a4bc75e01bfc04f",
+      "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+    },
+    {
+      "path": "docs/assets/sophia-static-left/sophia-static-left.png",
+      "sha256": "6e870ee1a5fe441647315d0667bb9992c64c0857cea8047e5824b3fcc028be96",
+      "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+    },
+    {
+      "path": "docs/assets/sophia-idle-left/sophia_idle_left_sheet.png",
+      "sha256": "943329c68af8d8deea68b7425bcac171234dfd13c609dfc5f10df959c347cadb",
+      "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+    },
+    {
+      "path": "docs/assets/sophia-walk-left/sophia_walk_left_sheet.png",
+      "sha256": "1ad1bb697b3144bbe109d19755ab4cf0c628979db9d6663855a2d35cd19b7167",
+      "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+    },
+    {
+      "path": "docs/assets/sophia-static-up/sophia-static-up.png",
+      "sha256": "22f5a1f8a0ebb5b3b1357b5e79d71481fd1e91db0b5f6f3437988c17ad886e45",
+      "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+    },
+    {
+      "path": "docs/assets/sophia-idle-up/sophia_idle_up_sheet.png",
+      "sha256": "5fae9ea1dcae452b96da2e15b948bf7e094187f94df094958da090e41a0b81d3",
+      "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+    },
+    {
+      "path": "docs/assets/sophia-walk-up/sophia_walk_up_sheet.png",
+      "sha256": "997232ac327d9c9163f57a052b906c71a957dc210818d5dedab3957bfaf7ffd4",
+      "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+    },
+    {
+      "path": "docs/assets/sophia-static-right/sophia-static-right.png",
+      "sha256": "7c67053168ab7113a0f35ba3fb409efe9aacdd1eaaa94f82accfd620b35dedda",
+      "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+    },
+    {
+      "path": "docs/assets/sophia-idle-right/sophia_idle_right_sheet.png",
+      "sha256": "d44fdbb0dfc74e10d5d177011d80e08996d6f03d25616d572ce244c32c0485e8",
+      "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+    },
+    {
+      "path": "docs/assets/sophia-walk-right/sophia_walk_right_sheet.png",
+      "sha256": "2d6f0315a3e20a5ef762c7b46e78f6fcff04b3982a62c90bed20ac10d726a4e2",
+      "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+    }
+  ],
+  "blockedDirections": {
+    "walk": []
+  },
+  "limitations": [
+    "Repacked existing frames, not newly drawn frames. Browser movement still unverified."
+  ]
+}

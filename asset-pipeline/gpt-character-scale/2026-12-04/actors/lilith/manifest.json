@@ -1,0 +1,656 @@
+{
+  "id": "lilith",
+  "nameKo": "리리스",
+  "profileId": "humanoid-elena-v2-scale-trial-1",
+  "status": "수정필요",
+  "userApproved": false,
+  "newArt": false,
+  "atlas": "actors/lilith/atlas.png",
+  "staticSheet": "actors/lilith/static.png",
+  "clips": {
+    "static_down": {
+      "sheet": "static",
+      "row": 0,
+      "columns": [
+        0
+      ],
+      "frameCount": 1,
+      "frameDurationsMs": [
+        1000
+      ],
+      "loop": true,
+      "visualApproved": false
+    },
+    "idle_down": {
+      "sheet": "atlas",
+      "row": 0,
+      "columns": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "frameCount": 4,
+      "frameDurationsMs": [
+        222.22222222222223,
+        222.22222222222223,
+        222.22222222222223,
+        222.22222222222223
+      ],
+      "sourceFrameDurationsMs": [
+        350,
+        240,
+        130,
+        300
+      ],
+      "sourceCycleMs": 1020,
+      "cycleMs": 888.8888888888889,
+      "loop": true,
+      "visualApproved": false,
+      "uniquePixelFrames": 4,
+      "bounds": [
+        [
+          23,
+          8,
+          72,
+          92
+        ],
+        [
+          23,
+          8,
+          72,
+          92
+        ],
+        [
+          22,
+          8,
+          73,
+          92
+        ],
+        [
+          23,
+          8,
+          71,
+          92
+        ]
+      ],
+      "sourcePath": "docs/assets/lilith-idle-down/lilith_idle_down_sheet.png",
+      "knownSourceDefect": false
+    },
+    "walk_down": {
+      "sheet": "atlas",
+      "row": 4,
+      "columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "frameCount": 6,
+      "frameDurationsMs": [
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684
+      ],
+      "sourceFrameDurationsMs": [
+        130,
+        120,
+        110,
+        130,
+        120,
+        110
+      ],
+      "sourceCycleMs": 720,
+      "cycleMs": 631.578947368421,
+      "loop": true,
+      "visualApproved": false,
+      "uniquePixelFrames": 6,
+      "bounds": [
+        [
+          27,
+          8,
+          70,
+          92
+        ],
+        [
+          27,
+          8,
+          69,
+          92
+        ],
+        [
+          26,
+          9,
+          68,
+          92
+        ],
+        [
+          27,
+          8,
+          70,
+          92
+        ],
+        [
+          27,
+          8,
+          69,
+          92
+        ],
+        [
+          27,
+          8,
+          70,
+          92
+        ]
+      ],
+      "sourcePath": "docs/assets/lilith-walk-down/lilith_walk_down_sheet.png",
+      "knownSourceDefect": true
+    },
+    "static_left": {
+      "sheet": "static",
+      "row": 0,
+      "columns": [
+        1
+      ],
+      "frameCount": 1,
+      "frameDurationsMs": [
+        1000
+      ],
+      "loop": true,
+      "visualApproved": false
+    },
+    "idle_left": {
+      "sheet": "atlas",
+      "row": 1,
+      "columns": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "frameCount": 4,
+      "frameDurationsMs": [
+        250.0,
+        250.0,
+        250.0,
+        250.0
+      ],
+      "sourceFrameDurationsMs": [
+        350,
+        240,
+        130,
+        300
+      ],
+      "sourceCycleMs": 1020,
+      "cycleMs": 1000.0,
+      "loop": true,
+      "visualApproved": false,
+      "uniquePixelFrames": 4,
+      "bounds": [
+        [
+          34,
+          8,
+          75,
+          92
+        ],
+        [
+          34,
+          8,
+          75,
+          92
+        ],
+        [
+          34,
+          7,
+          75,
+          92
+        ],
+        [
+          34,
+          8,
+          75,
+          92
+        ]
+      ],
+      "sourcePath": "docs/assets/lilith-idle-left/lilith_idle_left_sheet.png",
+      "knownSourceDefect": false
+    },
+    "walk_left": {
+      "sheet": "atlas",
+      "row": 5,
+      "columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "frameCount": 6,
+      "frameDurationsMs": [
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684
+      ],
+      "sourceFrameDurationsMs": [
+        130,
+        120,
+        110,
+        130,
+        120,
+        110
+      ],
+      "sourceCycleMs": 720,
+      "cycleMs": 631.578947368421,
+      "loop": true,
+      "visualApproved": false,
+      "uniquePixelFrames": 6,
+      "bounds": [
+        [
+          25,
+          8,
+          71,
+          92
+        ],
+        [
+          28,
+          8,
+          69,
+          92
+        ],
+        [
+          28,
+          8,
+          69,
+          92
+        ],
+        [
+          25,
+          9,
+          71,
+          92
+        ],
+        [
+          28,
+          8,
+          69,
+          92
+        ],
+        [
+          28,
+          8,
+          69,
+          92
+        ]
+      ],
+      "sourcePath": "docs/assets/lilith-walk-left/lilith_walk_left_sheet.png",
+      "knownSourceDefect": false
+    },
+    "static_up": {
+      "sheet": "static",
+      "row": 0,
+      "columns": [
+        2
+      ],
+      "frameCount": 1,
+      "frameDurationsMs": [
+        1000
+      ],
+      "loop": true,
+      "visualApproved": false
+    },
+    "idle_up": {
+      "sheet": "atlas",
+      "row": 2,
+      "columns": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "frameCount": 4,
+      "frameDurationsMs": [
+        250.0,
+        250.0,
+        250.0,
+        250.0
+      ],
+      "sourceFrameDurationsMs": [
+        350,
+        240,
+        130,
+        300
+      ],
+      "sourceCycleMs": 1020,
+      "cycleMs": 1000.0,
+      "loop": true,
+      "visualApproved": false,
+      "uniquePixelFrames": 4,
+      "bounds": [
+        [
+          25,
+          8,
+          72,
+          92
+        ],
+        [
+          24,
+          8,
+          71,
+          92
+        ],
+        [
+          22,
+          7,
+          74,
+          92
+        ],
+        [
+          25,
+          9,
+          71,
+          92
+        ]
+      ],
+      "sourcePath": "docs/assets/lilith-idle-up/lilith_idle_up_sheet.png",
+      "knownSourceDefect": false
+    },
+    "walk_up": {
+      "sheet": "atlas",
+      "row": 6,
+      "columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "frameCount": 6,
+      "frameDurationsMs": [
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684
+      ],
+      "sourceFrameDurationsMs": [
+        130,
+        120,
+        110,
+        130,
+        120,
+        110
+      ],
+      "sourceCycleMs": 720,
+      "cycleMs": 631.578947368421,
+      "loop": true,
+      "visualApproved": false,
+      "uniquePixelFrames": 6,
+      "bounds": [
+        [
+          30,
+          8,
+          66,
+          92
+        ],
+        [
+          30,
+          7,
+          66,
+          92
+        ],
+        [
+          30,
+          9,
+          66,
+          92
+        ],
+        [
+          30,
+          8,
+          66,
+          92
+        ],
+        [
+          30,
+          8,
+          67,
+          92
+        ],
+        [
+          30,
+          8,
+          67,
+          92
+        ]
+      ],
+      "sourcePath": "docs/assets/lilith-walk-up/lilith_walk_up_sheet.png",
+      "knownSourceDefect": true
+    },
+    "static_right": {
+      "sheet": "static",
+      "row": 0,
+      "columns": [
+        3
+      ],
+      "frameCount": 1,
+      "frameDurationsMs": [
+        1000
+      ],
+      "loop": true,
+      "visualApproved": false
+    },
+    "idle_right": {
+      "sheet": "atlas",
+      "row": 3,
+      "columns": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "frameCount": 4,
+      "frameDurationsMs": [
+        250.0,
+        250.0,
+        250.0,
+        250.0
+      ],
+      "sourceFrameDurationsMs": [
+        350,
+        240,
+        130,
+        300
+      ],
+      "sourceCycleMs": 1020,
+      "cycleMs": 1000.0,
+      "loop": true,
+      "visualApproved": false,
+      "uniquePixelFrames": 4,
+      "bounds": [
+        [
+          21,
+          8,
+          63,
+          92
+        ],
+        [
+          21,
+          8,
+          63,
+          92
+        ],
+        [
+          21,
+          8,
+          63,
+          92
+        ],
+        [
+          22,
+          9,
+          63,
+          92
+        ]
+      ],
+      "sourcePath": "docs/assets/lilith-idle-right/lilith_idle_right_sheet.png",
+      "knownSourceDefect": false
+    },
+    "walk_right": {
+      "sheet": "atlas",
+      "row": 7,
+      "columns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "frameCount": 6,
+      "frameDurationsMs": [
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684,
+        105.26315789473684
+      ],
+      "sourceFrameDurationsMs": [
+        130,
+        120,
+        110,
+        130,
+        120,
+        110
+      ],
+      "sourceCycleMs": 720,
+      "cycleMs": 631.578947368421,
+      "loop": true,
+      "visualApproved": false,
+      "uniquePixelFrames": 6,
+      "bounds": [
+        [
+          27,
+          8,
+          70,
+          92
+        ],
+        [
+          28,
+          8,
+          68,
+          92
+        ],
+        [
+          28,
+          8,
+          68,
+          92
+        ],
+        [
+          26,
+          8,
+          71,
+          92
+        ],
+        [
+          28,
+          8,
+          69,
+          92
+        ],
+        [
+          28,
+          8,
+          68,
+          92
+        ]
+      ],
+      "sourcePath": "docs/assets/lilith-walk-right/lilith_walk_right_sheet.png",
+      "knownSourceDefect": false
+    }
+  },
+  "sources": [
+    {
+      "path": "docs/assets/lilith-static-down/lilith-static-down.png",
+      "sha256": "e442da20324a509a4ab6b3c05639536d9fc39410aeea5fd69592df6435a263fb",
+      "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+    },
+    {
+      "path": "docs/assets/lilith-idle-down/lilith_idle_down_sheet.png",
+      "sha256": "3c20382a62c58b334153780710f37dc01fac229071e39fab879266ac99aef74c",
+      "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+    },
+    {
+      "path": "docs/assets/lilith-walk-down/lilith_walk_down_sheet.png",
+      "sha256": "4bca1f7604795656778b12ede85e6a16501b94220a463fee40ef94c481996c36",
+      "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+    },
+    {
+      "path": "docs/assets/lilith-static-left/lilith-static-left.png",
+      "sha256": "1c467b224ecf8ff4d16fa55a07edb8657310880c81cd45cf5246d547090e7f13",
+      "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+    },
+    {
+      "path": "docs/assets/lilith-idle-left/lilith_idle_left_sheet.png",
+      "sha256": "4edef60588b0770e716b1833a3664f1eccd078b2248df3cd8655f0f9351f0f4c",
+      "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+    },
+    {
+      "path": "docs/assets/lilith-walk-left/lilith_walk_left_sheet.png",
+      "sha256": "3e8d2d81c195d898c983e31b19a9f396ce38941f22256af5ea604f572cd33681",
+      "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+    },
+    {
+      "path": "docs/assets/lilith-static-up/lilith-static-up.png",
+      "sha256": "b0552e68a23847936a587411cf6f929dea528c95eda37d6f19029aa136ba6c26",
+      "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+    },
+    {
+      "path": "docs/assets/lilith-idle-up/lilith_idle_up_sheet.png",
+      "sha256": "28e4cd2de4a1a0f4d5d5f854d84f6cb48d9d432a8ef82ed6dabf5c641352c4c2",
+      "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+    },
+    {
+      "path": "docs/assets/lilith-walk-up/lilith_walk_up_sheet.png",
+      "sha256": "f222d8697bd8435f75432ad4b9a77f74e51029c78c41f7f531505ec0e5d62e70",
+      "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+    },
+    {
+      "path": "docs/assets/lilith-static-right/lilith-static-right.png",
+      "sha256": "4deef47e04e181300682464a2f3d4c956eb711387f7eb1c7a619185a10431cff",
+      "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+    },
+    {
+      "path": "docs/assets/lilith-idle-right/lilith_idle_right_sheet.png",
+      "sha256": "5511379255e22009f32406de47285cec644c4f959018628ffae3c5b74a5c1451",
+      "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+    },
+    {
+      "path": "docs/assets/lilith-walk-right/lilith_walk_right_sheet.png",
+      "sha256": "4fd7d0198241a0694dd8f1cf0cb13dd1373c060d16442dab14f571b68eec6ba5",
+      "ref": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37"
+    }
+  ],
+  "blockedDirections": {
+    "walk": [
+      "down",
+      "up"
+    ]
+  },
+  "limitations": [
+    "Repacked existing frames, not newly drawn frames. Browser movement still unverified.",
+    "Known source silhouette drift in some walking directions; excluded by default in game trial."
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "bundle_sha256": "4888ea8acab692508b4da4ff9cb34e9eef48093a39007f565b3dac028787ce3b",
+  "note": "Exact module bodies extracted from attached region-pilot-04 build; not latest official integration.",
+  "modules": [
+    {
+      "module": "sdV2Renderer",
+      "bundle_lines": [
+        48862,
+        49011
+      ],
+      "sha256": "101a8771c894320ee5464dd8c1989c494e79761db606dbbe1042e4378a9d7670",
+      "file": "original_sdV2Renderer.js"
+    },
+    {
+      "module": "sdCharacters",
+      "bundle_lines": [
+        46643,
+        48859
+      ],
+      "sha256": "be006f21e795daf63f43470166c86b29feaaa741981dbd7421d87d286c91adba",
+      "file": "original_sdCharacters.js"
+    },
+    {
+      "module": "externalAssetSync",
+      "bundle_lines": [
+        28680,
+        30090
+      ],
+      "sha256": "be9f0731da5a113f64b6d79ecaafbc79ca3dbab26059c483a48f74e94ab33421",
+      "file": "original_externalAssetSync.js"
+    },
+    {
+      "module": "renderAssetTracker",
+      "bundle_lines": [
+        45767,
+        45909
+      ],
+      "sha256": "557a8c3b0f2993f1438cac6d1de7ff7b60939d6833fbb6a75f5c2824e9a1d6ea",
+      "file": "original_renderAssetTracker.js"
+    }
+  ]
+}

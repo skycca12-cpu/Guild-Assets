@@ -1,0 +1,49 @@
+{
+  "id": "humanoid-elena-v2-scale-trial-1",
+  "status": "그래픽검수대기",
+  "userApproved": false,
+  "cellSize": {
+    "width": 96,
+    "height": 96
+  },
+  "tileSize": 16,
+  "drawSize": 18,
+  "footAnchor": {
+    "x": 48,
+    "y": 92
+  },
+  "destination": {
+    "x": "worldX - drawSize / 2",
+    "y": "worldY + 0.6 - drawSize"
+  },
+  "sampler": "pixel_snap_high",
+  "sourceInset": 0.2,
+  "sourceSpan": 95.6,
+  "walkFps": 9.5,
+  "idleFps": {
+    "down": 4.5,
+    "left": 4,
+    "up": 4,
+    "right": 4
+  },
+  "collisionRadiusReference": 4.6,
+  "productionCollisionChanged": false,
+  "sourcePixelTransforms": [],
+  "proceduralBodyCutWalk": false,
+  "perFrameScale": false,
+  "missingWalkPolicy": "same-direction static; explicitly not a completed walk animation",
+  "reference": {
+    "repository": "skycca12-cpu/Dungeon-Guild-Game",
+    "commit": "e5b7c876a08c5a58428c4726bf65336f2a715c2f",
+    "path": "public/assets/sd_v2/elena_v2_sheet.png",
+    "sha256": "47fe1ff6ce7e89384556e209fa9181b119e01c15add3160fe7909308e7185a4f"
+  },
+  "notes": [
+    "96x96 is a frame canvas, not an 18px-tall opaque body.",
+    "Elena visible body height is 15.75–16.69 world px at drawSize 18.",
+    "Original proportions and character-specific silhouettes are preserved.",
+    "Source timings are preserved in each manifest; trial default uses Elena timing.",
+    "All resampling occurs once in the renderer; the PNG pixels are unchanged.",
+    "Formal game, saves, multiplayer, furniture actions and approval state are unchanged."
+  ]
+}
