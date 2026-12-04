@@ -1,0 +1,90 @@
+{
+  "task": "WORLD-OAKVALLEY-COHERENCE-04",
+  "sources": {
+    "roofs": {
+      "pack": "A04",
+      "file": "Pixel Crawler - Free Pack/Environment/Structures/Buildings/Roofs.png",
+      "archiveSha256": "d704da1ace748ae5d6dd26a2e821e88ab0b3192b456e708f2140645f1660d36b",
+      "fileSha256": "2e1ab98c501a4d711ae998933d05f586f72444abb790377cab7d268caea63b07",
+      "nativeTilePx": 16,
+      "sourceSize": [
+        400,
+        400
+      ]
+    },
+    "walls": {
+      "pack": "A04",
+      "file": "Pixel Crawler - Free Pack/Environment/Structures/Buildings/Walls.png",
+      "archiveSha256": "d704da1ace748ae5d6dd26a2e821e88ab0b3192b456e708f2140645f1660d36b",
+      "fileSha256": "e4af432e12f09226b8acaaa3f5b0230790a2f6c156a598c03b157a8f5d92b1a9",
+      "nativeTilePx": 16,
+      "sourceSize": [
+        672,
+        800
+      ]
+    },
+    "props": {
+      "pack": "A04",
+      "file": "Pixel Crawler - Free Pack/Environment/Structures/Buildings/Props.png",
+      "archiveSha256": "d704da1ace748ae5d6dd26a2e821e88ab0b3192b456e708f2140645f1660d36b",
+      "fileSha256": "d8dacb0e07d83f74ae4ccbcc70f7a61aad57042ffa17fde55df8d3a2f5dc0e2a",
+      "nativeTilePx": 16,
+      "sourceSize": [
+        400,
+        400
+      ]
+    },
+    "shadows": {
+      "pack": "A04",
+      "file": "Pixel Crawler - Free Pack/Environment/Structures/Buildings/Shadows.png",
+      "archiveSha256": "d704da1ace748ae5d6dd26a2e821e88ab0b3192b456e708f2140645f1660d36b",
+      "fileSha256": "38fc6615b67e85ea167c3375ee84bb7559a091a37f307f0e191dd7670ee033c0",
+      "nativeTilePx": 16,
+      "sourceSize": [
+        400,
+        400
+      ]
+    },
+    "furnace": {
+      "pack": "A04",
+      "file": "Pixel Crawler - Free Pack/Environment/Structures/Stations/Furnace/Furnace.png",
+      "archiveSha256": "d704da1ace748ae5d6dd26a2e821e88ab0b3192b456e708f2140645f1660d36b",
+      "fileSha256": "a5814ce312cd41caac0e3a273a47fbc8909bd84425e093612db49116877ac158",
+      "nativeTilePx": 16,
+      "sourceSize": [
+        192,
+        384
+      ]
+    },
+    "tools": {
+      "pack": "A04",
+      "file": "Pixel Crawler - Free Pack/Environment/Props/Static/Tools.png",
+      "archiveSha256": "d704da1ace748ae5d6dd26a2e821e88ab0b3192b456e708f2140645f1660d36b",
+      "fileSha256": "d41612f8611cb7a8a71ddff79c8084bca0526cf49d3df84f306adc910e3f937a",
+      "nativeTilePx": 16,
+      "sourceSize": [
+        400,
+        400
+      ]
+    }
+  },
+  "originalArchivesModified": false,
+  "candidateRgbChanged": false,
+  "medievalMaterialPass": {
+    "version": 2,
+    "blueSquareWindowsRemoved": true,
+    "stripedCanopyRemoved": true,
+    "originalTimberHatchAndDiamondLatticeSelected": true
+  },
+  "composedBuildingCount": 5,
+  "technicalShadowCount": 5,
+  "newOriginalArtCount": 0,
+  "nativeAssemblyTilePx": 16,
+  "exportedTilePx": 32,
+  "logicalTilePx": 16,
+  "exactIntegerNearestExport": true,
+  "visualReview": "pending",
+  "runtimeReview": "unverified",
+  "userApproval": "unverified",
+  "publicImageUploadAllowed": false
+}

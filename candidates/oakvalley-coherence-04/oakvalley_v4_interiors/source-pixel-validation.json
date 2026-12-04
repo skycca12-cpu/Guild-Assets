@@ -1,0 +1,364 @@
+{
+  "passed": true,
+  "assets": [
+    {
+      "id": "ovi3_wall_cream",
+      "nativeRGBAFromOriginal": true,
+      "visibleReconstructionExact": true,
+      "pngHash": "7643bd044d3b1340f1e4e7ff81a9b930708497a7c3a5c114f396a0ec3995ed9b",
+      "sourceParts": 1
+    },
+    {
+      "id": "ovi3_wall_timber",
+      "nativeRGBAFromOriginal": true,
+      "visibleReconstructionExact": true,
+      "pngHash": "f507c3343fef339c7aa7e492c4dc0e925c85e3de4bc9f93444737e773100b3a2",
+      "sourceParts": 1
+    },
+    {
+      "id": "ovi4_wall_cream_half",
+      "nativeRGBAFromOriginal": true,
+      "visibleReconstructionExact": true,
+      "pngHash": "38d8d762f891478b1f36cb3364460082d8ffe9e361986b77c8269f0fb1078800",
+      "sourceParts": 1
+    },
+    {
+      "id": "ovi4_wall_timber_half",
+      "nativeRGBAFromOriginal": true,
+      "visibleReconstructionExact": true,
+      "pngHash": "0ead2e34dc3255d8ae9577eb12e2a1ba040ce06d11f69edb30beb3d5cd287ad1",
+      "sourceParts": 1
+    },
+    {
+      "id": "ovi3_wall_side",
+      "nativeRGBAFromOriginal": true,
+      "visibleReconstructionExact": true,
+      "pngHash": "526135148b71c838b08343f5a83ccaf518e94226c121d283c5b0d9a7c056bced",
+      "sourceParts": 1
+    },
+    {
+      "id": "ovi3_wall_cutaway",
+      "nativeRGBAFromOriginal": true,
+      "visibleReconstructionExact": true,
+      "pngHash": "c0de92ed04b66433456f97866041fedbdec85276ad91bc7a46486c3b2344ff74",
+      "sourceParts": 1
+    },
+    {
+      "id": "ovi3_window",
+      "nativeRGBAFromOriginal": true,
+      "visibleReconstructionExact": true,
+      "pngHash": "09b872ec47a9e7741ed0dc08a912001a72a6051b50dcacb1bbd8881a257d8b49",
+      "sourceParts": 1
+    },
+    {
+      "id": "ovi3_window_shutters",
+      "nativeRGBAFromOriginal": true,
+      "visibleReconstructionExact": true,
+      "pngHash": "b7afb4150b8a7e417f8360399e0ff072ab490b194d88fd6183ccac744cde7ff3",
+      "sourceParts": 1
+    },
+    {
+      "id": "ovi4_window_closed_shutters",
+      "nativeRGBAFromOriginal": true,
+      "visibleReconstructionExact": true,
+      "pngHash": "895b3e01482068f72a77e79046747b1455267866d3b21a7182b1c45e03b95b0e",
+      "sourceParts": 1
+    },
+    {
+      "id": "ovi3_exit_door",
+      "nativeRGBAFromOriginal": true,
+      "visibleReconstructionExact": true,
+      "pngHash": "844fd5d24f22f96bf3533d8c5f752aeda260c261e6a1d7f04efc802d6ebe32ee",
+      "sourceParts": 1
+    },
+    {
+      "id": "ovi3_bed_single",
+      "nativeRGBAFromOriginal": true,
+      "visibleReconstructionExact": true,
+      "pngHash": "35935b583327d7dc16b5a239e27bc2acc62b6b6287c4a3894e18facb95ef62e3",
+      "sourceParts": 1
+    },
+    {
+      "id": "ovi3_bed_wide",
+      "nativeRGBAFromOriginal": true,
+      "visibleReconstructionExact": true,
+      "pngHash": "0d5e2478b0c3e030036dd1b4735dcd6b04808ccc4d909b3a929dc0b88565c0e2",
+      "sourceParts": 1
+    },
+    {
+      "id": "ovi3_table_long",
+      "nativeRGBAFromOriginal": true,
+      "visibleReconstructionExact": true,
+      "pngHash": "e9d5866ea586b9ad4622b2f7ae8aa87e227abe08817af71d856b93bacda5173f",
+      "sourceParts": 1
+    },
+    {
+      "id": "ovi3_table_round",
+      "nativeRGBAFromOriginal": true,
+      "visibleReconstructionExact": true,
+      "pngHash": "80adaa8a55b8f017f9bd6b223b40d1954257ed60d7a3dccc4fdc1af820194cec",
+      "sourceParts": 1
+    },
+    {
+      "id": "ovi3_chair",
+      "nativeRGBAFromOriginal": true,
+      "visibleReconstructionExact": true,
+      "pngHash": "b537fa868592d2e33a5f987bc720cff20b4e100993e8b12fa9a0884485c09e0f",
+      "sourceParts": 1
+    },
+    {
+      "id": "ovi3_chair_small",
+      "nativeRGBAFromOriginal": true,
+      "visibleReconstructionExact": true,
+      "pngHash": "16b08e62e73e332ed28e426ac3f4c960c7f257a1240244fb7f1455ebdbbb4b09",
+      "sourceParts": 1
+    },
+    {
+      "id": "ovi3_stool",
+      "nativeRGBAFromOriginal": true,
+      "visibleReconstructionExact": true,
+      "pngHash": "32543ae49bde780e067f6ff26c25e5d6b19bf2c2a371a07722138c57edf3cdf2",
+      "sourceParts": 1
+    },
+    {
+      "id": "ovi3_bench",
+      "nativeRGBAFromOriginal": true,
+      "visibleReconstructionExact": true,
+      "pngHash": "669243b145bced10b70d05595ba9de848aeb4c78073357a05ea08305070e6078",
+      "sourceParts": 1
+    },
+    {
+      "id": "ovi3_shelf",
+      "nativeRGBAFromOriginal": true,
+      "visibleReconstructionExact": true,
+      "pngHash": "3fc102033e32641511c6506e2be671a37548ffd4160021784918577e8fd23364",
+      "sourceParts": 1
+    },
+    {
+      "id": "ovi3_pantry",
+      "nativeRGBAFromOriginal": true,
+      "visibleReconstructionExact": true,
+      "pngHash": "28ac99c2b82992d6d12e3cddcda5c6d7d8a108f0cb4d1c67fa8ab52985a3df30",
+      "sourceParts": 1
+    },
+    {
+      "id": "ovi3_hearth",
+      "nativeRGBAFromOriginal": true,
+      "visibleReconstructionExact": true,
+      "pngHash": "e3805a09543b4b0b198a396702f21dcff50432248a582761ae3398657706f0bb",
+      "sourceParts": 1
+    },
+    {
+      "id": "ovi3_chest",
+      "nativeRGBAFromOriginal": true,
+      "visibleReconstructionExact": true,
+      "pngHash": "89e2a64ea42b83ab6376b85a2d8620360fe015340ad53edd9e7520c607a7254b",
+      "sourceParts": 1
+    },
+    {
+      "id": "ovi3_barrel",
+      "nativeRGBAFromOriginal": true,
+      "visibleReconstructionExact": true,
+      "pngHash": "4f282d21a030c8b3d33289a15a60566ba69d632e87d48f912753ec53d9c0e476",
+      "sourceParts": 1
+    },
+    {
+      "id": "ovi4_wood_water_bucket",
+      "nativeRGBAFromOriginal": true,
+      "visibleReconstructionExact": true,
+      "pngHash": "12b32f04bcd26e6ee177ed8b07ad911987dcd83166d22fbbd34ff0ec8a57364d",
+      "sourceParts": 1
+    },
+    {
+      "id": "ovi3_basket",
+      "nativeRGBAFromOriginal": true,
+      "visibleReconstructionExact": true,
+      "pngHash": "25b97e2b44a95462c85fe66d68c28d3ac189cf18dc411432199da019d00d7378",
+      "sourceParts": 1
+    },
+    {
+      "id": "ovi3_leaf_pot",
+      "nativeRGBAFromOriginal": true,
+      "visibleReconstructionExact": true,
+      "pngHash": "5bea579f81fdc2afc4f108138cace2c538e19aba802704b9cfb0d3f3fda88b8f",
+      "sourceParts": 1
+    },
+    {
+      "id": "ovi3_rug_small",
+      "nativeRGBAFromOriginal": true,
+      "visibleReconstructionExact": true,
+      "pngHash": "538567df0ccd3c8cc3aff44d24b96dd26584576e965b8dcbc877c14f60d88749",
+      "sourceParts": 1
+    },
+    {
+      "id": "ovi3_manual_workbench",
+      "nativeRGBAFromOriginal": true,
+      "visibleReconstructionExact": true,
+      "pngHash": "a28d5e6726917f397200278f3c7e2474e85477018cafa1d6cad095e48c489217",
+      "sourceParts": 1
+    },
+    {
+      "id": "ovi3_anvil_station",
+      "nativeRGBAFromOriginal": true,
+      "visibleReconstructionExact": true,
+      "pngHash": "f16faa3e07a3c904fa73c3a9843b6cdcc3f75bf663c1d69dc064d4b31d4b7e11",
+      "sourceParts": 1
+    },
+    {
+      "id": "ovi3_brick_furnace",
+      "nativeRGBAFromOriginal": true,
+      "visibleReconstructionExact": true,
+      "pngHash": "86342dd7b2e7bd778f38893f04f2e2977ddc6ebd85bb1734072bf7bb952a24d4",
+      "sourceParts": 1
+    },
+    {
+      "id": "ovi3_sawing",
+      "nativeRGBAFromOriginal": true,
+      "visibleReconstructionExact": true,
+      "pngHash": "f2edcefac8369ebbd305ee868ff179bbccf46636d223371b8cfd6b8e78e119e8",
+      "sourceParts": 1
+    },
+    {
+      "id": "ovi3_logs",
+      "nativeRGBAFromOriginal": true,
+      "visibleReconstructionExact": true,
+      "pngHash": "b475c8de7ad26987d8fa4575ff7af01c43ec115fb2f2daa93f72180a8f55bc97",
+      "sourceParts": 1
+    },
+    {
+      "id": "ovi3_reading_desk",
+      "nativeRGBAFromOriginal": true,
+      "visibleReconstructionExact": true,
+      "pngHash": "0838b6009573a3399757eb3e5553f5ad947b55b95d74944cc4e664856765c61f",
+      "sourceParts": 3
+    },
+    {
+      "id": "ovi3_dining_set",
+      "nativeRGBAFromOriginal": true,
+      "visibleReconstructionExact": true,
+      "pngHash": "10e043639767b0f832832c21379f209e01c344603c031a4efc97d9701ba16256",
+      "sourceParts": 4
+    },
+    {
+      "id": "ovi3_wares_shelf",
+      "nativeRGBAFromOriginal": true,
+      "visibleReconstructionExact": true,
+      "pngHash": "7a599161720dbb3e7adbf5e5e2b1955bf044ca5be6406a64fe720eb88b70524e",
+      "sourceParts": 4
+    },
+    {
+      "id": "ovi3_floor_wood_0",
+      "nativeRGBAFromOriginal": true,
+      "visibleReconstructionExact": true,
+      "pngHash": "6350dbaf096cb534698606ca69fd5b2c866770a67f1b1ef86a2a62097e5533ed",
+      "sourceParts": 1
+    },
+    {
+      "id": "ovi3_floor_wood_1",
+      "nativeRGBAFromOriginal": true,
+      "visibleReconstructionExact": true,
+      "pngHash": "5bdfcf06ecc752d4a2cf147b3e579c27f2e1e376cc7c2d642cadd61455ca999f",
+      "sourceParts": 1
+    },
+    {
+      "id": "ovi3_floor_wood_2",
+      "nativeRGBAFromOriginal": true,
+      "visibleReconstructionExact": true,
+      "pngHash": "6350dbaf096cb534698606ca69fd5b2c866770a67f1b1ef86a2a62097e5533ed",
+      "sourceParts": 1
+    },
+    {
+      "id": "ovi3_floor_wood_3",
+      "nativeRGBAFromOriginal": true,
+      "visibleReconstructionExact": true,
+      "pngHash": "6350dbaf096cb534698606ca69fd5b2c866770a67f1b1ef86a2a62097e5533ed",
+      "sourceParts": 1
+    },
+    {
+      "id": "ovi3_floor_wood_4",
+      "nativeRGBAFromOriginal": true,
+      "visibleReconstructionExact": true,
+      "pngHash": "5bdfcf06ecc752d4a2cf147b3e579c27f2e1e376cc7c2d642cadd61455ca999f",
+      "sourceParts": 1
+    },
+    {
+      "id": "ovi3_floor_wood_5",
+      "nativeRGBAFromOriginal": true,
+      "visibleReconstructionExact": true,
+      "pngHash": "6350dbaf096cb534698606ca69fd5b2c866770a67f1b1ef86a2a62097e5533ed",
+      "sourceParts": 1
+    },
+    {
+      "id": "ovi3_floor_wood_6",
+      "nativeRGBAFromOriginal": true,
+      "visibleReconstructionExact": true,
+      "pngHash": "6350dbaf096cb534698606ca69fd5b2c866770a67f1b1ef86a2a62097e5533ed",
+      "sourceParts": 1
+    },
+    {
+      "id": "ovi3_floor_wood_7",
+      "nativeRGBAFromOriginal": true,
+      "visibleReconstructionExact": true,
+      "pngHash": "5bdfcf06ecc752d4a2cf147b3e579c27f2e1e376cc7c2d642cadd61455ca999f",
+      "sourceParts": 1
+    },
+    {
+      "id": "ovi3_floor_wood_8",
+      "nativeRGBAFromOriginal": true,
+      "visibleReconstructionExact": true,
+      "pngHash": "6350dbaf096cb534698606ca69fd5b2c866770a67f1b1ef86a2a62097e5533ed",
+      "sourceParts": 1
+    },
+    {
+      "id": "ovi3_floor_parquet_0",
+      "nativeRGBAFromOriginal": true,
+      "visibleReconstructionExact": true,
+      "pngHash": "368b2d35af3a2a6295030abd3edbd40fa379a86541259838076a7b76be7bf361",
+      "sourceParts": 1
+    },
+    {
+      "id": "ovi3_floor_parquet_1",
+      "nativeRGBAFromOriginal": true,
+      "visibleReconstructionExact": true,
+      "pngHash": "d0b6b41bc2f89d42ae225daec8ca49fdedf93ea4da221e9113620746c204554f",
+      "sourceParts": 1
+    },
+    {
+      "id": "ovi3_floor_parquet_2",
+      "nativeRGBAFromOriginal": true,
+      "visibleReconstructionExact": true,
+      "pngHash": "85f0accbdc71335b04f3770bc1ecd432d72bd005a2bc251dbd53eac0b992de9b",
+      "sourceParts": 1
+    },
+    {
+      "id": "ovi3_floor_parquet_3",
+      "nativeRGBAFromOriginal": true,
+      "visibleReconstructionExact": true,
+      "pngHash": "d0b6b41bc2f89d42ae225daec8ca49fdedf93ea4da221e9113620746c204554f",
+      "sourceParts": 1
+    },
+    {
+      "id": "ovi3_floor_parquet_4",
+      "nativeRGBAFromOriginal": true,
+      "visibleReconstructionExact": true,
+      "pngHash": "85f0accbdc71335b04f3770bc1ecd432d72bd005a2bc251dbd53eac0b992de9b",
+      "sourceParts": 1
+    },
+    {
+      "id": "ovi3_floor_parquet_5",
+      "nativeRGBAFromOriginal": true,
+      "visibleReconstructionExact": true,
+      "pngHash": "368b2d35af3a2a6295030abd3edbd40fa379a86541259838076a7b76be7bf361",
+      "sourceParts": 1
+    },
+    {
+      "id": "ovi3_floor_stone",
+      "nativeRGBAFromOriginal": true,
+      "visibleReconstructionExact": true,
+      "pngHash": "0e16e2f979f09fe884081fe4a0f4c8835d82b330c229da2ce604e49ce3d7e403",
+      "sourceParts": 1
+    }
+  ],
+  "existingCharactersByteIdentical": true,
+  "scope": "source bytes/rectangles/RGBA only; visual and runtime review remain separate"
+}

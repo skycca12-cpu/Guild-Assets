@@ -1,0 +1,159 @@
+{
+  "candidateId": "WORLD-OAKVALLEY-COHERENCE-04",
+  "scope": "Five compact candidate interiors; quarter-area floor excludes the unchanged two-tile door apron.",
+  "rooms": [
+    {
+      "regionId": "oakvalley_home_west_interior",
+      "originalFloorTiles": {
+        "w": 20,
+        "h": 16
+      },
+      "originalFloorAreaTiles": 320,
+      "candidateFloorTiles": {
+        "w": 10,
+        "h": 8
+      },
+      "candidateFloorAreaTiles": 80,
+      "areaRatio": 0.25,
+      "floorBoundsPx": {
+        "x": 640,
+        "y": 544,
+        "w": 160,
+        "h": 128
+      },
+      "doorApronExtraTiles": 2,
+      "furnitureScaleChanged": false,
+      "geometryPassed": true
+    },
+    {
+      "regionId": "oakvalley_home_south_interior",
+      "originalFloorTiles": {
+        "w": 20,
+        "h": 16
+      },
+      "originalFloorAreaTiles": 320,
+      "candidateFloorTiles": {
+        "w": 10,
+        "h": 8
+      },
+      "candidateFloorAreaTiles": 80,
+      "areaRatio": 0.25,
+      "floorBoundsPx": {
+        "x": 640,
+        "y": 544,
+        "w": 160,
+        "h": 128
+      },
+      "doorApronExtraTiles": 2,
+      "furnitureScaleChanged": false,
+      "geometryPassed": true
+    },
+    {
+      "regionId": "oakvalley_shop_interior",
+      "originalFloorTiles": {
+        "w": 24,
+        "h": 18
+      },
+      "originalFloorAreaTiles": 432,
+      "candidateFloorTiles": {
+        "w": 12,
+        "h": 9
+      },
+      "candidateFloorAreaTiles": 108,
+      "areaRatio": 0.25,
+      "floorBoundsPx": {
+        "x": 624,
+        "y": 528,
+        "w": 192,
+        "h": 144
+      },
+      "doorApronExtraTiles": 2,
+      "furnitureScaleChanged": false,
+      "geometryPassed": true
+    },
+    {
+      "regionId": "oakvalley_workshop_interior",
+      "originalFloorTiles": {
+        "w": 24,
+        "h": 18
+      },
+      "originalFloorAreaTiles": 432,
+      "candidateFloorTiles": {
+        "w": 12,
+        "h": 9
+      },
+      "candidateFloorAreaTiles": 108,
+      "areaRatio": 0.25,
+      "floorBoundsPx": {
+        "x": 624,
+        "y": 528,
+        "w": 192,
+        "h": 144
+      },
+      "doorApronExtraTiles": 2,
+      "furnitureScaleChanged": false,
+      "geometryPassed": true
+    },
+    {
+      "regionId": "oakvalley_inn_interior",
+      "originalFloorTiles": {
+        "w": 28,
+        "h": 22
+      },
+      "originalFloorAreaTiles": 616,
+      "candidateFloorTiles": {
+        "w": 14,
+        "h": 11
+      },
+      "candidateFloorAreaTiles": 154,
+      "areaRatio": 0.25,
+      "floorBoundsPx": {
+        "x": 608,
+        "y": 496,
+        "w": 224,
+        "h": 176
+      },
+      "doorApronExtraTiles": 2,
+      "furnitureScaleChanged": false,
+      "geometryPassed": true
+    }
+  ],
+  "containerTiles": {
+    "w": 90,
+    "h": 63
+  },
+  "logicalTilePx": 16,
+  "sourceRGBUnchanged": true,
+  "sourceAlphaUnchanged": true,
+  "newArtGenerated": false,
+  "modernLookingFixtureIdsRemoved": [
+    "ovi3_prep",
+    "ovi3_sink",
+    "ovi3_cookpot_stove"
+  ],
+  "materialSelection": "Original dark timber furniture, plaster/wood walls, brick hearths, wooden water pail and original subdued blue bed linen; no recolor filter.",
+  "sourcePixelValidation": "source-pixel-validation.json",
+  "characterSheetsByteIdentical": true,
+  "geometryValidation": "5px player feet, 8px BFS with 2px segment checks, reachable and selectable inspect targets, blocked void/solid furniture checks.",
+  "visualReview": "Original sprite/crop and five rendered room previews inspected; candidate quality only. Parent combined-scene review pending.",
+  "actualBrowserPlayVerified": false,
+  "officialEditorCompatible": false,
+  "productionIntegration": false,
+  "userApproved": false,
+  "commercialQualityApproved": false,
+  "doorContract": "door-contract.json",
+  "outsideDoorOffsetsChanged": false,
+  "interiorSpawn": {
+    "x": 720,
+    "y": 632
+  },
+  "interiorExit": {
+    "x": 720,
+    "y": 680
+  },
+  "remainingLimits": [
+    "Static source furniture has no new use animations.",
+    "Inspect interactions do not add quests, production rewards or household simulation.",
+    "Source-level geometry and PNG rendering are not browser play approval."
+  ]
+}

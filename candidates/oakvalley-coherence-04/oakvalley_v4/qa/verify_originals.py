@@ -1,0 +1,107 @@
+"""Read-only preservation check for the owner's sources and earlier candidates.
+
+The private source index is deliberately not distributed with this verifier.
+This checks historical file bytes, not the in-progress V4 runtime or its art.
+"""
+from pathlib import Path, PurePosixPath
+import hashlib
+import json
+import os
+
+ROOT = Path(os.environ.get('OAKVALLEY_V4_WORKSPACE', Path(__file__).resolve().parents[2])).resolve()
+OUT = ROOT / 'oakvalley_v4/qa/original-preservation-report.json'
+SOURCE_INDEX_DIGEST = 'b99c3e44bdbdb378e97f6eaba0eab58707454e1d8ec7f0d5cfedf46c42dd4b78'
+BASELINES = {
+    'candidate/runtime.js': '9c77b693df4baf5aeb56427e879358ea204583e2df0f0e0fa75ce3b2ab256853',
+    'candidate/bundle.json': 'd38f455e4071e4e7d994daa53cfe96d5d24112f6e77d2ffbdc56cafc5931892b',
+    'meadow_candidate/runtime.js': 'add6d51539de8404b0e7dfad38fe6ceaf103ce7a7ec039b008bdd1f74942ff97',
+    'meadow_candidate/bundle.json': '38b0413657f0f0e6769208f85c1617e92479cf299ccebf8fa85832d55f03c765',
+    'world_candidate/bundle.json': '382c472297e5be0f90e51d52d5841edebed6c5d6d6ea1bcf66e4022aeedd5d29',
+    'world_candidate/runtime.js': '7a0f0b7d55dae5c3b46963c4b985754e612fc8c97a383f0710b07b1bd5e22887',
+    'world_deliverables/World-Story-14-Maps.html': '2425de385dd0e48b856cfcf40f56317f41114e8ecff53de34f9c14c28d55b22d',
+    'oakvalley_v2/bundle.json': '82177126a7b640519626b19852d68fdddb4d1b73716d9f1d4d9e63e232d73379',
+    'oakvalley_v2/runtime.js': 'bb9c04cf2f99bd11d196a00c9b56b636bc8f9e84d7f3288c5d129a6ecc9b7001',
+    'oakvalley_v2/index.template.html': '60049b78a8bc58c677e8c3b18242582754ee2a0792b7ee0b17cd96223308f743',
+    'oakvalley_v2/quest-bridge.js': 'cbd01c16b1481c54b7c6a833ac7ef084f560fffc890decefa9227929637c43e1',
+    'oakvalley_v2/source-quest-engine.js': 'c8f4830729e245ea15bd9fe3a2061e88c423690edbd9dca89dc7a02b622fddcd',
+    'oakvalley_v2_deliverables/Oakvalley-Visual-Rebuild.html': '30b02171125bd8f0aed3edba9b3a918cc35774fc4474ac3a649e2848172f7d78',
+    'oakvalley_v3/bundle.json': 'cc09c262e6f025b6d0ad4153970d4510b983f530cf72d388f6867aa4d9b24aa1',
+    'oakvalley_v3/runtime.js': '2c02d9eada16a896f741659d5e168c0364476aaf0fc94e6c6ced2eeedf8e168b',
+    'oakvalley_v3/index.template.html': 'fcd9921f7e4d56ed908b52139067ffec6ce0396f68f869f4b2dc2bba7f9f524d',
+    'oakvalley_v3/quest-bridge.js': 'cbd01c16b1481c54b7c6a833ac7ef084f560fffc890decefa9227929637c43e1',
+    'oakvalley_v3/source-quest-engine.js': 'c8f4830729e245ea15bd9fe3a2061e88c423690edbd9dca89dc7a02b622fddcd',
+    'oakvalley_v3/door-contract.json': '83731e12d9082ef0bfda0b47657ebdb532dd4a8d705038b7b2213d5d89128458',
+    'oakvalley_v3/qa/verify_livedin.cjs': 'bca437be3d858c5e464c4b4b74e1ab9141b710238d0ed26467ca998abe6d0f33',
+    'oakvalley_v3/qa/v3-focused-qa-report.json': '54378e80e8b8772e04ff43caad2c5991e2cee0770638058f36c63243a64b876c',
+    'oakvalley_v3/runtime-extension-provenance.json': '673b4a67bac48431fc9ed2a09e994f830855d8cae5f5ca1079a28ecb02eb9160',
+    'oakvalley_v3_deliverables/Oakvalley-Lived-In.html': 'cc20914f1bb6d408c006bf6ad1511f532d7f703f6caa7160620b9c407adda259',
+}
+ZIP_SHA = '83ab90bbdd9ea901029f670d2ceaf4e2f6e98988eba96142edb54b0dd1ec8318'
+ZIP_REL = 'library-read-agqmacze/던전은-오늘도-영업-중(20261204-081257).zip'
+
+
+def sha(path):
+    digest = hashlib.sha256()
+    with path.open('rb') as stream:
+        for chunk in iter(lambda: stream.read(1024 * 1024), b''):
+            digest.update(chunk)
+    return digest.hexdigest()
+
+
+def safe_child(root, rel):
+    p = PurePosixPath(rel)
+    if p.is_absolute() or not p.parts or any(part in ('.', '..', '') for part in p.parts):
+        raise ValueError('Unsafe source-index path')
+    child = root.joinpath(*p.parts)
+    child.resolve().relative_to(root.resolve())
+    return child
+
+
+def main():
+    index_path = ROOT / 'world_research/original-source-sha256-private.json'
+    index = json.loads(index_path.read_text(encoding='utf-8'))
+    rows = sorted(index, key=lambda row: row['path'])
+    canonical = '\n'.join(row['path'] + '\t' + row['sourceSha256'] for row in rows).encode()
+    index_digest = hashlib.sha256(canonical).hexdigest()
+    if index_digest != SOURCE_INDEX_DIGEST or len(rows) != 1804:
+        raise AssertionError('Private preservation input differs from the recorded 1,804-file source index.')
+    changed, missing = [], []
+    for row in rows:
+        path = safe_child(ROOT / 'project', row['path'])
+        if not path.is_file():
+            missing.append(row['path'])
+        elif sha(path) != row['sourceSha256']:
+            changed.append(row['path'])
+    prior = []
+    for rel, expected in BASELINES.items():
+        path = safe_child(ROOT, rel)
+        actual = sha(path) if path.is_file() else None
+        prior.append({'path': rel, 'expectedSha256': expected, 'actualSha256': actual,
+                      'unchanged': actual == expected})
+    zip_path = ROOT / ZIP_REL
+    actual_zip = sha(zip_path) if zip_path.is_file() else None
+    report = {
+        'candidateId': 'WORLD-OAKVALLEY-COHERENCE-04',
+        'scope': 'Read-only original-project and previous-candidate byte preservation; V4 art, runtime, delivery and user approval are outside this check.',
+        'sourceIndexSha256': index_digest, 'sourceIndexFileSha256': sha(index_path),
+        'originalProjectFileCount': len(rows), 'originalProjectChanged': changed,
+        'originalProjectMissing': missing, 'originalProjectPreserved': not changed and not missing,
+        'priorCandidateBaselineCount': len(prior), 'priorCandidateBaselines': prior,
+        'v2BundleUnchanged': next(row['unchanged'] for row in prior if row['path'] == 'oakvalley_v2/bundle.json'),
+        'v3BundleUnchanged': next(row['unchanged'] for row in prior if row['path'] == 'oakvalley_v3/bundle.json'),
+        'originalGameArchive': {'expectedSha256': ZIP_SHA, 'actualSha256': actual_zip,
+                                'unchanged': actual_zip == ZIP_SHA},
+        'v3VisualStatus': 'user_rejected',
+        'v3UserDeliveryStatus': 'user_reported_download_link_unavailable_runtime_failure_not_established',
+        'v4VisualStatus': 'unapproved', 'v4UserApproval': False, 'productionIntegration': False,
+    }
+    report['passed'] = report['originalProjectPreserved'] and all(row['unchanged'] for row in prior) and actual_zip == ZIP_SHA
+    OUT.parent.mkdir(parents=True, exist_ok=True)
+    OUT.write_text(json.dumps(report, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+    print(json.dumps({key: report[key] for key in ['passed', 'originalProjectFileCount', 'priorCandidateBaselineCount', 'originalProjectChanged', 'originalProjectMissing', 'v2BundleUnchanged', 'v3BundleUnchanged']}, ensure_ascii=False))
+    if not report['passed']:
+        raise AssertionError('Original or previous-candidate files changed; inspect the report.')
+
+
+if __name__ == '__main__':
+    main()

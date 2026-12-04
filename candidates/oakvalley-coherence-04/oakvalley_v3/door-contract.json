@@ -1,0 +1,256 @@
+{
+  "candidateId": "WORLD-OAKVALLEY-LIVEDIN-03",
+  "candidateSceneExtension": true,
+  "officialEditorCompatibility": false,
+  "productionIntegration": false,
+  "externalRegionId": "oakvalley_village",
+  "interiorDocumentSize": {
+    "width": 90,
+    "height": 63,
+    "tileSize": 16
+  },
+  "returnRule": "Stored targetPortalId position delta from its source position is applied to the authored exterior targetSpawn. Each exterior portal follows its own parentInstanceId.",
+  "placementNote": "Numeric exterior positions come from the V2 source placement. If V3 moves a building, derive portal x/y from that current parent plus sourceDoorOffset and set returnPortal targetSpawn to that door plus (0,24).",
+  "doors": {
+    "village_inn": {
+      "interiorRegionId": "oakvalley_inn_interior",
+      "sourceDoorOffset": {
+        "x": 24.0,
+        "y": 0.0
+      },
+      "portal": {
+        "id": "village_inn_door",
+        "label": "여관 안으로",
+        "x": 544.0,
+        "y": 352.0,
+        "radiusPx": 26,
+        "targetRegionId": "oakvalley_inn_interior",
+        "targetPortalId": "oakvalley_inn_interior_exit",
+        "targetSpawnX": 720,
+        "targetSpawnY": 616,
+        "direction": "N"
+      },
+      "portalBinding": {
+        "parentInstanceId": "village_inn",
+        "portalId": "village_inn_door",
+        "offset": {
+          "x": 24.0,
+          "y": 0.0
+        }
+      },
+      "interaction": {
+        "kind": "door",
+        "portalId": "village_inn_door",
+        "text": "여관 문을 엽니다."
+      },
+      "returnPortal": {
+        "id": "oakvalley_inn_interior_exit",
+        "label": "여관 앞마당",
+        "x": 720,
+        "y": 680,
+        "radiusPx": 26,
+        "targetRegionId": "oakvalley_village",
+        "targetPortalId": "village_inn_door",
+        "targetSpawnX": 544.0,
+        "targetSpawnY": 376.0,
+        "direction": "S"
+      },
+      "interiorSpawn": {
+        "x": 720,
+        "y": 616
+      }
+    },
+    "village_shop": {
+      "interiorRegionId": "oakvalley_shop_interior",
+      "sourceDoorOffset": {
+        "x": 32.0,
+        "y": 0.0
+      },
+      "portal": {
+        "id": "village_shop_door",
+        "label": "가게 안으로",
+        "x": 768.0,
+        "y": 352.0,
+        "radiusPx": 26,
+        "targetRegionId": "oakvalley_shop_interior",
+        "targetPortalId": "oakvalley_shop_interior_exit",
+        "targetSpawnX": 720,
+        "targetSpawnY": 616,
+        "direction": "N"
+      },
+      "portalBinding": {
+        "parentInstanceId": "village_shop",
+        "portalId": "village_shop_door",
+        "offset": {
+          "x": 32.0,
+          "y": 0.0
+        }
+      },
+      "interaction": {
+        "kind": "door",
+        "portalId": "village_shop_door",
+        "text": "가게 문을 엽니다."
+      },
+      "returnPortal": {
+        "id": "oakvalley_shop_interior_exit",
+        "label": "가게 앞마당",
+        "x": 720,
+        "y": 680,
+        "radiusPx": 26,
+        "targetRegionId": "oakvalley_village",
+        "targetPortalId": "village_shop_door",
+        "targetSpawnX": 768.0,
+        "targetSpawnY": 376.0,
+        "direction": "S"
+      },
+      "interiorSpawn": {
+        "x": 720,
+        "y": 616
+      }
+    },
+    "village_workshop": {
+      "interiorRegionId": "oakvalley_workshop_interior",
+      "sourceDoorOffset": {
+        "x": -16.0,
+        "y": 0.0
+      },
+      "portal": {
+        "id": "village_workshop_door",
+        "label": "작업장 안으로",
+        "x": 944.0,
+        "y": 608.0,
+        "radiusPx": 26,
+        "targetRegionId": "oakvalley_workshop_interior",
+        "targetPortalId": "oakvalley_workshop_interior_exit",
+        "targetSpawnX": 720,
+        "targetSpawnY": 616,
+        "direction": "N"
+      },
+      "portalBinding": {
+        "parentInstanceId": "village_workshop",
+        "portalId": "village_workshop_door",
+        "offset": {
+          "x": -16.0,
+          "y": 0.0
+        }
+      },
+      "interaction": {
+        "kind": "door",
+        "portalId": "village_workshop_door",
+        "text": "작업장 문을 엽니다."
+      },
+      "returnPortal": {
+        "id": "oakvalley_workshop_interior_exit",
+        "label": "작업장 앞마당",
+        "x": 720,
+        "y": 680,
+        "radiusPx": 26,
+        "targetRegionId": "oakvalley_village",
+        "targetPortalId": "village_workshop_door",
+        "targetSpawnX": 944.0,
+        "targetSpawnY": 632.0,
+        "direction": "S"
+      },
+      "interiorSpawn": {
+        "x": 720,
+        "y": 616
+      }
+    },
+    "village_home_west": {
+      "interiorRegionId": "oakvalley_home_west_interior",
+      "sourceDoorOffset": {
+        "x": 16.0,
+        "y": 0.0
+      },
+      "portal": {
+        "id": "village_home_west_door",
+        "label": "서쪽 집 안으로",
+        "x": 400.0,
+        "y": 608.0,
+        "radiusPx": 26,
+        "targetRegionId": "oakvalley_home_west_interior",
+        "targetPortalId": "oakvalley_home_west_interior_exit",
+        "targetSpawnX": 720,
+        "targetSpawnY": 616,
+        "direction": "N"
+      },
+      "portalBinding": {
+        "parentInstanceId": "village_home_west",
+        "portalId": "village_home_west_door",
+        "offset": {
+          "x": 16.0,
+          "y": 0.0
+        }
+      },
+      "interaction": {
+        "kind": "door",
+        "portalId": "village_home_west_door",
+        "text": "서쪽 집 문을 엽니다."
+      },
+      "returnPortal": {
+        "id": "oakvalley_home_west_interior_exit",
+        "label": "서쪽 집 앞마당",
+        "x": 720,
+        "y": 680,
+        "radiusPx": 26,
+        "targetRegionId": "oakvalley_village",
+        "targetPortalId": "village_home_west_door",
+        "targetSpawnX": 400.0,
+        "targetSpawnY": 632.0,
+        "direction": "S"
+      },
+      "interiorSpawn": {
+        "x": 720,
+        "y": 616
+      }
+    },
+    "village_home_south": {
+      "interiorRegionId": "oakvalley_home_south_interior",
+      "sourceDoorOffset": {
+        "x": 16.0,
+        "y": 0.0
+      },
+      "portal": {
+        "id": "village_home_south_door",
+        "label": "남쪽 집 안으로",
+        "x": 640.0,
+        "y": 752.0,
+        "radiusPx": 26,
+        "targetRegionId": "oakvalley_home_south_interior",
+        "targetPortalId": "oakvalley_home_south_interior_exit",
+        "targetSpawnX": 720,
+        "targetSpawnY": 616,
+        "direction": "N"
+      },
+      "portalBinding": {
+        "parentInstanceId": "village_home_south",
+        "portalId": "village_home_south_door",
+        "offset": {
+          "x": 16.0,
+          "y": 0.0
+        }
+      },
+      "interaction": {
+        "kind": "door",
+        "portalId": "village_home_south_door",
+        "text": "남쪽 집 문을 엽니다."
+      },
+      "returnPortal": {
+        "id": "oakvalley_home_south_interior_exit",
+        "label": "남쪽 집 앞마당",
+        "x": 720,
+        "y": 680,
+        "radiusPx": 26,
+        "targetRegionId": "oakvalley_village",
+        "targetPortalId": "village_home_south_door",
+        "targetSpawnX": 640.0,
+        "targetSpawnY": 776.0,
+        "direction": "S"
+      },
+      "interiorSpawn": {
+        "x": 720,
+        "y": 616
+      }
+    }
+  }
+}

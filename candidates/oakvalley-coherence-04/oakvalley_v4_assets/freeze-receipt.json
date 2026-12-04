@@ -1,0 +1,38 @@
+{
+  "task": "WORLD-OAKVALLEY-COHERENCE-04",
+  "status": "building_source_and_outputs_frozen_for_parent_map_assembly",
+  "buildingRevision": 2,
+  "files": {
+    "build_coherent_buildings.py": "3ddb84738274fe57e65485fc7fe2e65e88f97f4b98835dc7b2f30d02c5247864",
+    "verify_source_pixels.py": "47f9b071e4065663203c7b9a82f0d55d415a8a7279c5e58b0376acf3db8af00f",
+    "verify_alpha_and_doors.py": "5bb77da9177363fa9b0feaa37c5440750a3f3ff0b67509a072929fa3b072f978",
+    "asset-registry.json": "c1feb3d365aa3b72b42f77956fcb4c2c62db70364239a3d1e8893d05dccd590c",
+    "building-instance-map.json": "ff1b27f548595952c5410ede55c6b66676889ce1c70359ecb415c0720f3ac6a9",
+    "source-receipt.json": "9dcb3679e940deaeffe95f1832456d442609161de4f38bbf01c5ada371d56169",
+    "source-pixel-validation.json": "8fa5263064239842e013a1067e777b642f6bda056298de37bfaea00493c62fba",
+    "building-alpha-and-door-check.json": "bb79c75d648ee0c58703d9a0b1ea13a0357164deb2aeade7a6d8eb1dcf403c11",
+    "README.md": "2f9db874b26ae62b973c3b8a078f6bf27b46b2a006564568f7531173779e5df6",
+    "previews/coherent-buildings-contact.png": "ec265757f0aec880b4c23e600a616a7f5fbc8d47cc5c58bab8f755b1173c0052",
+    "png/ov4_home_south_a04.png": "e435cdc0c7b148da989c61bacf2d4f177dc9cec40d723ae57c90da0623cdafc2",
+    "png/ov4_home_south_shadow_a04.png": "7cd52ed350050ed8cd7a18b81515fd85547787154ad2867696bc86fc596c97ff",
+    "png/ov4_home_west_a04.png": "b78811e5fbf5e1cabc9a9c4d7041cf09577ad568ce2239e0facd8871200c3b24",
+    "png/ov4_home_west_shadow_a04.png": "a25728b388cf6beb0e38a11e3f7980c9fe12bd72c57bd820816370625329260b",
+    "png/ov4_inn_a04.png": "123fcf277d97cd60f2949bf49f1edce10d8850ea9ddb3cc1db40c568f1dd291c",
+    "png/ov4_inn_shadow_a04.png": "3db6c3cb2683a2fa8eeb11439739d4afaa64ea9173981beb42aba00e23b687ea",
+    "png/ov4_shop_a04.png": "b0459f5b3f426a42a2d6f8b08a0817f4a5ea2545f298202945ff82cbb58bcdd5",
+    "png/ov4_shop_shadow_a04.png": "a25728b388cf6beb0e38a11e3f7980c9fe12bd72c57bd820816370625329260b",
+    "png/ov4_workshop_a04.png": "98a2ed9021036e2847b58a1bba2686011ef07aa31f758b2aaadcfa23566207f1",
+    "png/ov4_workshop_shadow_a04.png": "ad62da635abb9ebe51b3244037a385b6773cf149081b9fb30455252c748448f5"
+  },
+  "rootContactSheetReview": "medieval_material_candidate_selected_for_V4_map_test",
+  "previousDoorAndSafeReturnContractByteIdentical": true,
+  "logicalSizePivotCollisionUnchanged": true,
+  "sourcePacksUsed": [
+    "A04"
+  ],
+  "userApproval": "not_approved",
+  "runtimeReview": "pending_parent_integration",
+  "sourceRgbChanged": false,
+  "newOriginalArtCount": 0,
+  "publishedImages": false
+}

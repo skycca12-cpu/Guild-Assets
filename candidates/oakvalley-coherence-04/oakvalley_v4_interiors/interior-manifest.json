@@ -1,0 +1,308 @@
+{
+  "taskId": "OAKVALLEY-V4-LIVING-INTERIORS",
+  "sceneCount": 5,
+  "bundles": {
+    "oakvalley_home_west_interior": "oakvalley_v4_interiors/oakvalley_home_west_interior/bundle.json",
+    "oakvalley_home_south_interior": "oakvalley_v4_interiors/oakvalley_home_south_interior/bundle.json",
+    "oakvalley_shop_interior": "oakvalley_v4_interiors/oakvalley_shop_interior/bundle.json",
+    "oakvalley_workshop_interior": "oakvalley_v4_interiors/oakvalley_workshop_interior/bundle.json",
+    "oakvalley_inn_interior": "oakvalley_v4_interiors/oakvalley_inn_interior/bundle.json"
+  },
+  "reports": {
+    "oakvalley_home_west_interior": {
+      "bundleSha256": "dad984c83725bd252cd481a2f11f7a811661454c5f15aa801200d611cb4f5a0e",
+      "roomSizeTiles": {
+        "w": 10,
+        "h": 8
+      },
+      "objectCount": 39,
+      "furnitureCount": 9,
+      "cameraBounds": {
+        "x": 632,
+        "y": 488,
+        "w": 176,
+        "h": 216
+      },
+      "allRoutesReachable": true,
+      "allBlockedChecksMatch": true,
+      "allInspectsReachableAndSelectable": true
+    },
+    "oakvalley_home_south_interior": {
+      "bundleSha256": "24bccfbe733ce0881d11ac01c950720c3fa9b1404b972d614ad7c3281f2f8179",
+      "roomSizeTiles": {
+        "w": 10,
+        "h": 8
+      },
+      "objectCount": 38,
+      "furnitureCount": 8,
+      "cameraBounds": {
+        "x": 632,
+        "y": 488,
+        "w": 176,
+        "h": 216
+      },
+      "allRoutesReachable": true,
+      "allBlockedChecksMatch": true,
+      "allInspectsReachableAndSelectable": true
+    },
+    "oakvalley_shop_interior": {
+      "bundleSha256": "f86896d61c914648f2e074b0866f25cb649d852099f86c206a17d988ed701e12",
+      "roomSizeTiles": {
+        "w": 12,
+        "h": 9
+      },
+      "objectCount": 47,
+      "furnitureCount": 6,
+      "cameraBounds": {
+        "x": 616,
+        "y": 472,
+        "w": 208,
+        "h": 232
+      },
+      "allRoutesReachable": true,
+      "allBlockedChecksMatch": true,
+      "allInspectsReachableAndSelectable": true
+    },
+    "oakvalley_workshop_interior": {
+      "bundleSha256": "80daa9f142eb6e9987addc3e52dbdea9aca8dbd1e39eca97154e7ddb804cdef9",
+      "roomSizeTiles": {
+        "w": 12,
+        "h": 9
+      },
+      "objectCount": 41,
+      "furnitureCount": 8,
+      "cameraBounds": {
+        "x": 616,
+        "y": 472,
+        "w": 208,
+        "h": 232
+      },
+      "allRoutesReachable": true,
+      "allBlockedChecksMatch": true,
+      "allInspectsReachableAndSelectable": true
+    },
+    "oakvalley_inn_interior": {
+      "bundleSha256": "eee0e3dc5c978f5ac79caa9cefb3151734db6e95f1cfeec7933148da97f590e6",
+      "roomSizeTiles": {
+        "w": 14,
+        "h": 11
+      },
+      "objectCount": 70,
+      "furnitureCount": 14,
+      "cameraBounds": {
+        "x": 600,
+        "y": 440,
+        "w": 240,
+        "h": 264
+      },
+      "allRoutesReachable": true,
+      "allBlockedChecksMatch": true,
+      "allInspectsReachableAndSelectable": true
+    }
+  },
+  "portalContract": {
+    "oakvalley_home_west_interior": {
+      "externalInstanceId": "village_home_west",
+      "externalPortalId": "village_home_west_door",
+      "spawn": {
+        "x": 720,
+        "y": 632
+      },
+      "exit": {
+        "id": "oakvalley_home_west_interior_exit",
+        "x": 720,
+        "y": 680,
+        "radiusPx": 26
+      },
+      "exitDoorInstanceId": "oakvalley_home_west_interior_door",
+      "exitDoorFoot": {
+        "x": 720,
+        "y": 696
+      },
+      "exitPortalOffset": {
+        "x": 0,
+        "y": -16
+      },
+      "targetRegionId": "oakvalley_village",
+      "targetPortalId": "village_home_west_door",
+      "targetSpawnPendingFinalExternalDoor": true
+    },
+    "oakvalley_home_south_interior": {
+      "externalInstanceId": "village_home_south",
+      "externalPortalId": "village_home_south_door",
+      "spawn": {
+        "x": 720,
+        "y": 632
+      },
+      "exit": {
+        "id": "oakvalley_home_south_interior_exit",
+        "x": 720,
+        "y": 680,
+        "radiusPx": 26
+      },
+      "exitDoorInstanceId": "oakvalley_home_south_interior_door",
+      "exitDoorFoot": {
+        "x": 720,
+        "y": 696
+      },
+      "exitPortalOffset": {
+        "x": 0,
+        "y": -16
+      },
+      "targetRegionId": "oakvalley_village",
+      "targetPortalId": "village_home_south_door",
+      "targetSpawnPendingFinalExternalDoor": true
+    },
+    "oakvalley_shop_interior": {
+      "externalInstanceId": "village_shop",
+      "externalPortalId": "village_shop_door",
+      "spawn": {
+        "x": 720,
+        "y": 632
+      },
+      "exit": {
+        "id": "oakvalley_shop_interior_exit",
+        "x": 720,
+        "y": 680,
+        "radiusPx": 26
+      },
+      "exitDoorInstanceId": "oakvalley_shop_interior_door",
+      "exitDoorFoot": {
+        "x": 720,
+        "y": 696
+      },
+      "exitPortalOffset": {
+        "x": 0,
+        "y": -16
+      },
+      "targetRegionId": "oakvalley_village",
+      "targetPortalId": "village_shop_door",
+      "targetSpawnPendingFinalExternalDoor": true
+    },
+    "oakvalley_workshop_interior": {
+      "externalInstanceId": "village_workshop",
+      "externalPortalId": "village_workshop_door",
+      "spawn": {
+        "x": 720,
+        "y": 632
+      },
+      "exit": {
+        "id": "oakvalley_workshop_interior_exit",
+        "x": 720,
+        "y": 680,
+        "radiusPx": 26
+      },
+      "exitDoorInstanceId": "oakvalley_workshop_interior_door",
+      "exitDoorFoot": {
+        "x": 720,
+        "y": 696
+      },
+      "exitPortalOffset": {
+        "x": 0,
+        "y": -16
+      },
+      "targetRegionId": "oakvalley_village",
+      "targetPortalId": "village_workshop_door",
+      "targetSpawnPendingFinalExternalDoor": true
+    },
+    "oakvalley_inn_interior": {
+      "externalInstanceId": "village_inn",
+      "externalPortalId": "village_inn_door",
+      "spawn": {
+        "x": 720,
+        "y": 632
+      },
+      "exit": {
+        "id": "oakvalley_inn_interior_exit",
+        "x": 720,
+        "y": 680,
+        "radiusPx": 26
+      },
+      "exitDoorInstanceId": "oakvalley_inn_interior_door",
+      "exitDoorFoot": {
+        "x": 720,
+        "y": 696
+      },
+      "exitPortalOffset": {
+        "x": 0,
+        "y": -16
+      },
+      "targetRegionId": "oakvalley_village",
+      "targetPortalId": "village_inn_door",
+      "targetSpawnPendingFinalExternalDoor": true
+    }
+  },
+  "sourceReceipt": "oakvalley_v4_interiors/source-receipt.json",
+  "sourceValidation": "oakvalley_v4_interiors/source-pixel-validation.json",
+  "characterReuse": [
+    {
+      "assetId": "ovi3_existing_tomas",
+      "npcId": "vil_tomas",
+      "sourceFile": "project/public/assets/sd_sprites/adv_archer.png",
+      "sourceSha256": "e17257d87007bfb0fa039b2b737383485d98d98ef1f048b73162791712a18428",
+      "copySha256": "e17257d87007bfb0fa039b2b737383485d98d98ef1f048b73162791712a18428",
+      "copiedByteIdentical": true,
+      "drawRect": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 96
+      },
+      "logicalSize": {
+        "w": 32,
+        "h": 32
+      },
+      "mappingEvidence": {
+        "sourceFile": "project/src/game/sdCharacters.ts",
+        "sourceSha256": "24e0225affc7174f6e64ceb6a099515e8ea22db7b81bdf04c1c218cd998335c0",
+        "mapping": "adv_archer",
+        "villagerSourceFile": "project/src/game/exteriorWorldEngine.ts",
+        "villagerSourceSha256": "45040e384136e1a2a07dcbcd06059e0a674b2eddd1d5f3480a591fec479e925e",
+        "existingCottageId": "cottage_farmer",
+        "minRestoredPlots": 0
+      },
+      "staticCandidatePlacementOnly": true,
+      "newCharacterArt": false,
+      "ownershipClaimed": false
+    },
+    {
+      "assetId": "ovi3_existing_leo",
+      "npcId": "vil_leo",
+      "sourceFile": "project/public/assets/sd_sprites/adv_rogue.png",
+      "sourceSha256": "f0fe7c918db336c73915ca2045420430514455557764ed7b4f65e08f1416cc4c",
+      "copySha256": "f0fe7c918db336c73915ca2045420430514455557764ed7b4f65e08f1416cc4c",
+      "copiedByteIdentical": true,
+      "drawRect": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 96
+      },
+      "logicalSize": {
+        "w": 32,
+        "h": 32
+      },
+      "mappingEvidence": {
+        "sourceFile": "project/src/game/sdCharacters.ts",
+        "sourceSha256": "24e0225affc7174f6e64ceb6a099515e8ea22db7b81bdf04c1c218cd998335c0",
+        "mapping": "adv_rogue",
+        "villagerSourceFile": "project/src/game/exteriorWorldEngine.ts",
+        "villagerSourceSha256": "45040e384136e1a2a07dcbcd06059e0a674b2eddd1d5f3480a591fec479e925e",
+        "existingCottageId": "cottage_rancher",
+        "minRestoredPlots": 0
+      },
+      "staticCandidatePlacementOnly": true,
+      "newCharacterArt": false,
+      "ownershipClaimed": false
+    }
+  ],
+  "officialEditorCompatible": false,
+  "productionIntegration": false,
+  "runtimeVerified": false,
+  "userApproved": false,
+  "commercialQualityApproved": false,
+  "referenceUse": "Spatial analysis of owner-requested reference screenshots only; no reference pixels or assets are included.",
+  "sourceRGBUnchanged": true,
+  "newArtCount": 0,
+  "phase": "five_quarter_size_interiors"
+}

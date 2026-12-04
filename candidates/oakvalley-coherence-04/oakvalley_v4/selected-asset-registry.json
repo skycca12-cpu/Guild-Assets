@@ -1,0 +1,942 @@
+[
+  {
+    "id": "ov4_leaf_tree_a04",
+    "version": 1,
+    "name": "마을 활엽수",
+    "category": "nature",
+    "tags": [
+      "원본 재사용",
+      "오크밸리 V4 후보"
+    ],
+    "source": {
+      "pack": "A04",
+      "file": "ov4_leaf_tree_a04.png",
+      "url": "oakv4/selected/ov4_leaf_tree_a04.png",
+      "hash": "3ff7b8b2ed1700eb58b656055e5376c69b0683dc4cae41a635bfd3eec589a585"
+    },
+    "logicalSize": {
+      "w": 80,
+      "h": 128
+    },
+    "originalSize": {
+      "w": 160,
+      "h": 256
+    },
+    "pivot": {
+      "x": 40,
+      "y": 125
+    },
+    "pixelScale": {
+      "sourceNativeTilePx": 16,
+      "logicalTilePx": 16,
+      "exportedTilePx": 32,
+      "resampling": "nearest_integer_2x_only"
+    },
+    "supportedDirections": [
+      "S"
+    ],
+    "allowFlipX": false,
+    "directionalSprites": {
+      "S": {
+        "url": "oakv4/selected/ov4_leaf_tree_a04.png"
+      }
+    },
+    "collisionByDirection": {
+      "S": [
+        {
+          "offsetX": -7,
+          "offsetY": -9,
+          "w": 14,
+          "h": 12
+        }
+      ]
+    },
+    "elevationPolicy": {
+      "blocksMovement": true,
+      "minElevation": 0,
+      "maxElevation": 1
+    },
+    "renderPass": "ySort",
+    "layerGroup": "foliage_props",
+    "height": 125,
+    "functionType": "tree",
+    "implementationStatus": "candidate_static_original",
+    "approvalStatus": "unverified",
+    "licenseStatus": "local_allowed",
+    "distribution": "private_only",
+    "newOriginalArtCount": 0,
+    "connectionRules": {
+      "type": "individual sprite",
+      "overlap": "tree crowns may overlap; trunks and traversable paths remain separate"
+    },
+    "sourceParts": [
+      {
+        "pack": "A04",
+        "file": "Environment/Props/Static/Trees/Model_01/Size_04.png",
+        "archiveSha256": "d704da1ace748ae5d6dd26a2e821e88ab0b3192b456e708f2140645f1660d36b",
+        "fileSha256": "7a2439152dfd93672e196d594b9875133c2f064e151b957a2efed1dd411c8065",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "w": 80,
+          "h": 128
+        },
+        "cropRgbaSha256": "ce486d4d5756063a0a7a13d968a21546a1939d9c5ce4c0a57fc859ac460d335d",
+        "rgbRecolored": false,
+        "scale": 1
+      }
+    ]
+  },
+  {
+    "id": "ov4_young_tree_a04",
+    "version": 1,
+    "name": "어린 활엽수",
+    "category": "nature",
+    "tags": [
+      "원본 재사용",
+      "오크밸리 V4 후보"
+    ],
+    "source": {
+      "pack": "A04",
+      "file": "ov4_young_tree_a04.png",
+      "url": "oakv4/selected/ov4_young_tree_a04.png",
+      "hash": "25f3762b3b45d026d1f1a01a44a9ebc79f07b4bc898ce0c21cbe809a461f48bf"
+    },
+    "logicalSize": {
+      "w": 48,
+      "h": 96
+    },
+    "originalSize": {
+      "w": 96,
+      "h": 192
+    },
+    "pivot": {
+      "x": 24,
+      "y": 93
+    },
+    "pixelScale": {
+      "sourceNativeTilePx": 16,
+      "logicalTilePx": 16,
+      "exportedTilePx": 32,
+      "resampling": "nearest_integer_2x_only"
+    },
+    "supportedDirections": [
+      "S"
+    ],
+    "allowFlipX": false,
+    "directionalSprites": {
+      "S": {
+        "url": "oakv4/selected/ov4_young_tree_a04.png"
+      }
+    },
+    "collisionByDirection": {
+      "S": [
+        {
+          "offsetX": -5,
+          "offsetY": -7,
+          "w": 10,
+          "h": 10
+        }
+      ]
+    },
+    "elevationPolicy": {
+      "blocksMovement": true,
+      "minElevation": 0,
+      "maxElevation": 1
+    },
+    "renderPass": "ySort",
+    "layerGroup": "foliage_props",
+    "height": 93,
+    "functionType": "tree",
+    "implementationStatus": "candidate_static_original",
+    "approvalStatus": "unverified",
+    "licenseStatus": "local_allowed",
+    "distribution": "private_only",
+    "newOriginalArtCount": 0,
+    "connectionRules": {
+      "type": "individual sprite",
+      "overlap": "tree crowns may overlap; trunks and traversable paths remain separate"
+    },
+    "sourceParts": [
+      {
+        "pack": "A04",
+        "file": "Environment/Props/Static/Trees/Model_01/Size_03.png",
+        "archiveSha256": "d704da1ace748ae5d6dd26a2e821e88ab0b3192b456e708f2140645f1660d36b",
+        "fileSha256": "d03005dd4ef7a6bbbf44108269440d3d8cbfc00e89b1af3c41a77ab724a79d38",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "w": 48,
+          "h": 96
+        },
+        "cropRgbaSha256": "f1dc42aa11f47959e9bd2d5c16eb108af6056e8cc91c3b2ce8c8fc47aca6508e",
+        "rgbRecolored": false,
+        "scale": 1
+      }
+    ]
+  },
+  {
+    "id": "ov4_pine_tree_a04",
+    "version": 1,
+    "name": "숲 침엽수",
+    "category": "nature",
+    "tags": [
+      "원본 재사용",
+      "오크밸리 V4 후보"
+    ],
+    "source": {
+      "pack": "A04",
+      "file": "ov4_pine_tree_a04.png",
+      "url": "oakv4/selected/ov4_pine_tree_a04.png",
+      "hash": "f96211e08008028ec6dd736f2ac3003ffe440220e28b371d54fbba95792fee5a"
+    },
+    "logicalSize": {
+      "w": 48,
+      "h": 80
+    },
+    "originalSize": {
+      "w": 96,
+      "h": 160
+    },
+    "pivot": {
+      "x": 24,
+      "y": 77
+    },
+    "pixelScale": {
+      "sourceNativeTilePx": 16,
+      "logicalTilePx": 16,
+      "exportedTilePx": 32,
+      "resampling": "nearest_integer_2x_only"
+    },
+    "supportedDirections": [
+      "S"
+    ],
+    "allowFlipX": false,
+    "directionalSprites": {
+      "S": {
+        "url": "oakv4/selected/ov4_pine_tree_a04.png"
+      }
+    },
+    "collisionByDirection": {
+      "S": [
+        {
+          "offsetX": -5,
+          "offsetY": -7,
+          "w": 10,
+          "h": 10
+        }
+      ]
+    },
+    "elevationPolicy": {
+      "blocksMovement": true,
+      "minElevation": 0,
+      "maxElevation": 1
+    },
+    "renderPass": "ySort",
+    "layerGroup": "foliage_props",
+    "height": 77,
+    "functionType": "tree",
+    "implementationStatus": "candidate_static_original",
+    "approvalStatus": "unverified",
+    "licenseStatus": "local_allowed",
+    "distribution": "private_only",
+    "newOriginalArtCount": 0,
+    "connectionRules": {
+      "type": "individual sprite",
+      "overlap": "tree crowns may overlap; trunks and traversable paths remain separate"
+    },
+    "sourceParts": [
+      {
+        "pack": "A04",
+        "file": "Environment/Props/Static/Trees/Model_02/Size_03.png",
+        "archiveSha256": "d704da1ace748ae5d6dd26a2e821e88ab0b3192b456e708f2140645f1660d36b",
+        "fileSha256": "28cae60c572f54565fcceaa423d886e3ad1b74d92c7349e56c8036790d63ce5c",
+        "rect": {
+          "x": 0,
+          "y": 80,
+          "w": 48,
+          "h": 80
+        },
+        "cropRgbaSha256": "9a611a9c4ffff809085c6fc6212550e623b8e20ff35b07a5538deb275888ad1b",
+        "rgbRecolored": false,
+        "scale": 1
+      }
+    ]
+  },
+  {
+    "id": "ov4_round_bush_a04",
+    "version": 1,
+    "name": "길가 둥근 수풀",
+    "category": "nature",
+    "tags": [
+      "원본 재사용",
+      "오크밸리 V4 후보"
+    ],
+    "source": {
+      "pack": "A04",
+      "file": "ov4_round_bush_a04.png",
+      "url": "oakv4/selected/ov4_round_bush_a04.png",
+      "hash": "de84b53fe6b9bdce241c15e687127bdf5c183930bb19229cb7152ad258fd79aa"
+    },
+    "logicalSize": {
+      "w": 48,
+      "h": 32
+    },
+    "originalSize": {
+      "w": 96,
+      "h": 64
+    },
+    "pivot": {
+      "x": 24,
+      "y": 29
+    },
+    "pixelScale": {
+      "sourceNativeTilePx": 16,
+      "logicalTilePx": 16,
+      "exportedTilePx": 32,
+      "resampling": "nearest_integer_2x_only"
+    },
+    "supportedDirections": [
+      "S"
+    ],
+    "allowFlipX": false,
+    "directionalSprites": {
+      "S": {
+        "url": "oakv4/selected/ov4_round_bush_a04.png"
+      }
+    },
+    "collisionByDirection": {
+      "S": [
+        {
+          "offsetX": -14,
+          "offsetY": -5,
+          "w": 28,
+          "h": 7
+        }
+      ]
+    },
+    "elevationPolicy": {
+      "blocksMovement": true,
+      "minElevation": 0,
+      "maxElevation": 1
+    },
+    "renderPass": "ySort",
+    "layerGroup": "foliage_props",
+    "height": 29,
+    "functionType": "decor",
+    "implementationStatus": "candidate_static_original",
+    "approvalStatus": "unverified",
+    "licenseStatus": "local_allowed",
+    "distribution": "private_only",
+    "newOriginalArtCount": 0,
+    "connectionRules": {
+      "type": "individual sprite",
+      "overlap": "tree crowns may overlap; trunks and traversable paths remain separate"
+    },
+    "sourceParts": [
+      {
+        "pack": "A04",
+        "file": "Environment/Props/Static/Vegetation.png",
+        "archiveSha256": "d704da1ace748ae5d6dd26a2e821e88ab0b3192b456e708f2140645f1660d36b",
+        "fileSha256": "44259a988c5f5b83ca0f15fb980a30d2f44e50e86f486df0b8ae6e68ed8bb65b",
+        "rect": {
+          "x": 0,
+          "y": 32,
+          "w": 48,
+          "h": 32
+        },
+        "cropRgbaSha256": "94fc233dec6bf0438ae51f85952633fd3f19c2b8ea1f04b02826eb74367752ca",
+        "rgbRecolored": false,
+        "scale": 1
+      }
+    ]
+  },
+  {
+    "id": "ov4_low_bush_a04",
+    "version": 1,
+    "name": "마당 낮은 수풀",
+    "category": "nature",
+    "tags": [
+      "원본 재사용",
+      "오크밸리 V4 후보"
+    ],
+    "source": {
+      "pack": "A04",
+      "file": "ov4_low_bush_a04.png",
+      "url": "oakv4/selected/ov4_low_bush_a04.png",
+      "hash": "fb0e48d431182a5285b27e1294c368cc424a2b51014d6f3f98eae88328fa474a"
+    },
+    "logicalSize": {
+      "w": 48,
+      "h": 32
+    },
+    "originalSize": {
+      "w": 96,
+      "h": 64
+    },
+    "pivot": {
+      "x": 24,
+      "y": 29
+    },
+    "pixelScale": {
+      "sourceNativeTilePx": 16,
+      "logicalTilePx": 16,
+      "exportedTilePx": 32,
+      "resampling": "nearest_integer_2x_only"
+    },
+    "supportedDirections": [
+      "S"
+    ],
+    "allowFlipX": false,
+    "directionalSprites": {
+      "S": {
+        "url": "oakv4/selected/ov4_low_bush_a04.png"
+      }
+    },
+    "collisionByDirection": {
+      "S": [
+        {
+          "offsetX": -12,
+          "offsetY": -4,
+          "w": 24,
+          "h": 6
+        }
+      ]
+    },
+    "elevationPolicy": {
+      "blocksMovement": true,
+      "minElevation": 0,
+      "maxElevation": 1
+    },
+    "renderPass": "ySort",
+    "layerGroup": "foliage_props",
+    "height": 29,
+    "functionType": "decor",
+    "implementationStatus": "candidate_static_original",
+    "approvalStatus": "unverified",
+    "licenseStatus": "local_allowed",
+    "distribution": "private_only",
+    "newOriginalArtCount": 0,
+    "connectionRules": {
+      "type": "individual sprite",
+      "overlap": "tree crowns may overlap; trunks and traversable paths remain separate"
+    },
+    "sourceParts": [
+      {
+        "pack": "A04",
+        "file": "Environment/Props/Static/Vegetation.png",
+        "archiveSha256": "d704da1ace748ae5d6dd26a2e821e88ab0b3192b456e708f2140645f1660d36b",
+        "fileSha256": "44259a988c5f5b83ca0f15fb980a30d2f44e50e86f486df0b8ae6e68ed8bb65b",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "w": 48,
+          "h": 32
+        },
+        "cropRgbaSha256": "83d41ba476fc36ffb71051ac5666195a9597df28997d26ede87ec17977ada112",
+        "rgbRecolored": false,
+        "scale": 1
+      }
+    ]
+  },
+  {
+    "id": "ov4_fern_a04",
+    "version": 1,
+    "name": "숲 풀잎",
+    "category": "nature",
+    "tags": [
+      "원본 재사용",
+      "오크밸리 V4 후보"
+    ],
+    "source": {
+      "pack": "A04",
+      "file": "ov4_fern_a04.png",
+      "url": "oakv4/selected/ov4_fern_a04.png",
+      "hash": "1d2d88f867bb96dcf81807c8e5be27fbc52321708f9e588c0f4576af50c71c34"
+    },
+    "logicalSize": {
+      "w": 32,
+      "h": 32
+    },
+    "originalSize": {
+      "w": 64,
+      "h": 64
+    },
+    "pivot": {
+      "x": 16,
+      "y": 29
+    },
+    "pixelScale": {
+      "sourceNativeTilePx": 16,
+      "logicalTilePx": 16,
+      "exportedTilePx": 32,
+      "resampling": "nearest_integer_2x_only"
+    },
+    "supportedDirections": [
+      "S"
+    ],
+    "allowFlipX": false,
+    "directionalSprites": {
+      "S": {
+        "url": "oakv4/selected/ov4_fern_a04.png"
+      }
+    },
+    "collisionByDirection": {
+      "S": []
+    },
+    "elevationPolicy": {
+      "blocksMovement": false,
+      "minElevation": 0,
+      "maxElevation": 1
+    },
+    "renderPass": "ySort",
+    "layerGroup": "foliage_props",
+    "height": 29,
+    "functionType": "decor",
+    "implementationStatus": "candidate_static_original",
+    "approvalStatus": "unverified",
+    "licenseStatus": "local_allowed",
+    "distribution": "private_only",
+    "newOriginalArtCount": 0,
+    "connectionRules": {
+      "type": "individual sprite",
+      "overlap": "tree crowns may overlap; trunks and traversable paths remain separate"
+    },
+    "sourceParts": [
+      {
+        "pack": "A04",
+        "file": "Environment/Props/Static/Vegetation.png",
+        "archiveSha256": "d704da1ace748ae5d6dd26a2e821e88ab0b3192b456e708f2140645f1660d36b",
+        "fileSha256": "44259a988c5f5b83ca0f15fb980a30d2f44e50e86f486df0b8ae6e68ed8bb65b",
+        "rect": {
+          "x": 80,
+          "y": 144,
+          "w": 32,
+          "h": 32
+        },
+        "cropRgbaSha256": "b76519029372fbade7b9adeb207e7480e1f3361e392161a1e8a82e7877c47d34",
+        "rgbRecolored": false,
+        "scale": 1
+      }
+    ]
+  },
+  {
+    "id": "ov4_reeds_a04",
+    "version": 1,
+    "name": "물가 갈대",
+    "category": "nature",
+    "tags": [
+      "원본 재사용",
+      "오크밸리 V4 후보"
+    ],
+    "source": {
+      "pack": "A04",
+      "file": "ov4_reeds_a04.png",
+      "url": "oakv4/selected/ov4_reeds_a04.png",
+      "hash": "0d9c893ac0a47d065c189ec0b3f91bdbb5061ff37b3bdf09fdea5ec786c2f4b5"
+    },
+    "logicalSize": {
+      "w": 32,
+      "h": 32
+    },
+    "originalSize": {
+      "w": 64,
+      "h": 64
+    },
+    "pivot": {
+      "x": 16,
+      "y": 29
+    },
+    "pixelScale": {
+      "sourceNativeTilePx": 16,
+      "logicalTilePx": 16,
+      "exportedTilePx": 32,
+      "resampling": "nearest_integer_2x_only"
+    },
+    "supportedDirections": [
+      "S"
+    ],
+    "allowFlipX": false,
+    "directionalSprites": {
+      "S": {
+        "url": "oakv4/selected/ov4_reeds_a04.png"
+      }
+    },
+    "collisionByDirection": {
+      "S": []
+    },
+    "elevationPolicy": {
+      "blocksMovement": false,
+      "minElevation": 0,
+      "maxElevation": 1
+    },
+    "renderPass": "ySort",
+    "layerGroup": "foliage_props",
+    "height": 29,
+    "functionType": "decor",
+    "implementationStatus": "candidate_static_original",
+    "approvalStatus": "unverified",
+    "licenseStatus": "local_allowed",
+    "distribution": "private_only",
+    "newOriginalArtCount": 0,
+    "connectionRules": {
+      "type": "individual sprite",
+      "overlap": "tree crowns may overlap; trunks and traversable paths remain separate"
+    },
+    "sourceParts": [
+      {
+        "pack": "A04",
+        "file": "Environment/Props/Static/Vegetation.png",
+        "archiveSha256": "d704da1ace748ae5d6dd26a2e821e88ab0b3192b456e708f2140645f1660d36b",
+        "fileSha256": "44259a988c5f5b83ca0f15fb980a30d2f44e50e86f486df0b8ae6e68ed8bb65b",
+        "rect": {
+          "x": 128,
+          "y": 160,
+          "w": 32,
+          "h": 32
+        },
+        "cropRgbaSha256": "71f69e76d43936fc54964051c66e5c253caba4acbaacc3505a238ededa865969",
+        "rgbRecolored": false,
+        "scale": 1
+      }
+    ]
+  },
+  {
+    "id": "ov4_pink_flower_a04",
+    "version": 1,
+    "name": "정원 분홍꽃",
+    "category": "nature",
+    "tags": [
+      "원본 재사용",
+      "오크밸리 V4 후보"
+    ],
+    "source": {
+      "pack": "A04",
+      "file": "ov4_pink_flower_a04.png",
+      "url": "oakv4/selected/ov4_pink_flower_a04.png",
+      "hash": "1a6e5c89ce7c4f58f177c20a4a0352ca59ec4528bbf1211394616351368fe1f0"
+    },
+    "logicalSize": {
+      "w": 32,
+      "h": 32
+    },
+    "originalSize": {
+      "w": 64,
+      "h": 64
+    },
+    "pivot": {
+      "x": 16,
+      "y": 29
+    },
+    "pixelScale": {
+      "sourceNativeTilePx": 16,
+      "logicalTilePx": 16,
+      "exportedTilePx": 32,
+      "resampling": "nearest_integer_2x_only"
+    },
+    "supportedDirections": [
+      "S"
+    ],
+    "allowFlipX": false,
+    "directionalSprites": {
+      "S": {
+        "url": "oakv4/selected/ov4_pink_flower_a04.png"
+      }
+    },
+    "collisionByDirection": {
+      "S": []
+    },
+    "elevationPolicy": {
+      "blocksMovement": false,
+      "minElevation": 0,
+      "maxElevation": 1
+    },
+    "renderPass": "ySort",
+    "layerGroup": "foliage_props",
+    "height": 29,
+    "functionType": "decor",
+    "implementationStatus": "candidate_static_original",
+    "approvalStatus": "unverified",
+    "licenseStatus": "local_allowed",
+    "distribution": "private_only",
+    "newOriginalArtCount": 0,
+    "connectionRules": {
+      "type": "individual sprite",
+      "overlap": "tree crowns may overlap; trunks and traversable paths remain separate"
+    },
+    "sourceParts": [
+      {
+        "pack": "A04",
+        "file": "Environment/Props/Static/Vegetation.png",
+        "archiveSha256": "d704da1ace748ae5d6dd26a2e821e88ab0b3192b456e708f2140645f1660d36b",
+        "fileSha256": "44259a988c5f5b83ca0f15fb980a30d2f44e50e86f486df0b8ae6e68ed8bb65b",
+        "rect": {
+          "x": 192,
+          "y": 160,
+          "w": 32,
+          "h": 32
+        },
+        "cropRgbaSha256": "2884a5ead7885c3f25c68ce042a37ed410d8be75b617927e32a57e370f99ee80",
+        "rgbRecolored": false,
+        "scale": 1
+      }
+    ]
+  },
+  {
+    "id": "ov4_small_sprig_a04",
+    "version": 1,
+    "name": "작은 풀",
+    "category": "nature",
+    "tags": [
+      "원본 재사용",
+      "오크밸리 V4 후보"
+    ],
+    "source": {
+      "pack": "A04",
+      "file": "ov4_small_sprig_a04.png",
+      "url": "oakv4/selected/ov4_small_sprig_a04.png",
+      "hash": "4044d78abff1ee8305719f05ce3b299c49135022302e86dda7b41894a4a4b65d"
+    },
+    "logicalSize": {
+      "w": 16,
+      "h": 16
+    },
+    "originalSize": {
+      "w": 32,
+      "h": 32
+    },
+    "pivot": {
+      "x": 8,
+      "y": 13
+    },
+    "pixelScale": {
+      "sourceNativeTilePx": 16,
+      "logicalTilePx": 16,
+      "exportedTilePx": 32,
+      "resampling": "nearest_integer_2x_only"
+    },
+    "supportedDirections": [
+      "S"
+    ],
+    "allowFlipX": false,
+    "directionalSprites": {
+      "S": {
+        "url": "oakv4/selected/ov4_small_sprig_a04.png"
+      }
+    },
+    "collisionByDirection": {
+      "S": []
+    },
+    "elevationPolicy": {
+      "blocksMovement": false,
+      "minElevation": 0,
+      "maxElevation": 1
+    },
+    "renderPass": "ySort",
+    "layerGroup": "foliage_props",
+    "height": 13,
+    "functionType": "decor",
+    "implementationStatus": "candidate_static_original",
+    "approvalStatus": "unverified",
+    "licenseStatus": "local_allowed",
+    "distribution": "private_only",
+    "newOriginalArtCount": 0,
+    "connectionRules": {
+      "type": "individual sprite",
+      "overlap": "tree crowns may overlap; trunks and traversable paths remain separate"
+    },
+    "sourceParts": [
+      {
+        "pack": "A04",
+        "file": "Environment/Props/Static/Vegetation.png",
+        "archiveSha256": "d704da1ace748ae5d6dd26a2e821e88ab0b3192b456e708f2140645f1660d36b",
+        "fileSha256": "44259a988c5f5b83ca0f15fb980a30d2f44e50e86f486df0b8ae6e68ed8bb65b",
+        "rect": {
+          "x": 32,
+          "y": 144,
+          "w": 16,
+          "h": 16
+        },
+        "cropRgbaSha256": "f46daac45ce4719b44a873733afbaac3fc5bb783fe380758becb33009e6a7f87",
+        "rgbRecolored": false,
+        "scale": 1
+      }
+    ]
+  },
+  {
+    "id": "ov4_wood_bench_a04",
+    "version": 1,
+    "name": "마을 목재 긴 의자",
+    "category": "props",
+    "tags": [
+      "원본 재사용",
+      "오크밸리 V4 후보"
+    ],
+    "source": {
+      "pack": "A04",
+      "file": "ov4_wood_bench_a04.png",
+      "url": "oakv4/selected/ov4_wood_bench_a04.png",
+      "hash": "2e611370a36a9d3b4e26b7bbdeb39b43e2e08cfc4bb3215316a5bd069673b5dd"
+    },
+    "logicalSize": {
+      "w": 48,
+      "h": 32
+    },
+    "originalSize": {
+      "w": 96,
+      "h": 64
+    },
+    "pivot": {
+      "x": 24,
+      "y": 28
+    },
+    "pixelScale": {
+      "sourceNativeTilePx": 16,
+      "logicalTilePx": 16,
+      "exportedTilePx": 32,
+      "resampling": "nearest_integer_2x_only"
+    },
+    "supportedDirections": [
+      "S"
+    ],
+    "allowFlipX": false,
+    "directionalSprites": {
+      "S": {
+        "url": "oakv4/selected/ov4_wood_bench_a04.png"
+      }
+    },
+    "collisionByDirection": {
+      "S": [
+        {
+          "offsetX": -23,
+          "offsetY": -11,
+          "w": 46,
+          "h": 11
+        }
+      ]
+    },
+    "elevationPolicy": {
+      "blocksMovement": true,
+      "minElevation": 0,
+      "maxElevation": 1
+    },
+    "renderPass": "ySort",
+    "layerGroup": "foliage_props",
+    "height": 28,
+    "functionType": "decor",
+    "implementationStatus": "candidate_static_original",
+    "approvalStatus": "unverified",
+    "licenseStatus": "local_allowed",
+    "distribution": "private_only",
+    "newOriginalArtCount": 0,
+    "connectionRules": {
+      "type": "individual sprite",
+      "overlap": "tree crowns may overlap; trunks and traversable paths remain separate"
+    },
+    "sourceParts": [
+      {
+        "pack": "A04",
+        "file": "Environment/Structures/Buildings/Interior/Interior_Props_01.png",
+        "archiveSha256": "d704da1ace748ae5d6dd26a2e821e88ab0b3192b456e708f2140645f1660d36b",
+        "fileSha256": "3d5166208bb7a32c034e2e2c4236afe417d612968965666e2218d8a37872db23",
+        "rect": {
+          "x": 128,
+          "y": 288,
+          "w": 48,
+          "h": 32
+        },
+        "cropRgbaSha256": "a3bc74bd124e2b3581ea57d63b45e160fad07e1a18edec51d16cd4bfdc5e3dff",
+        "rgbRecolored": false,
+        "scale": 1
+      }
+    ]
+  },
+  {
+    "id": "ov4_wood_table_a04",
+    "version": 1,
+    "name": "여관 앞 나무 식탁",
+    "category": "props",
+    "tags": [
+      "원본 재사용",
+      "오크밸리 V4 후보"
+    ],
+    "source": {
+      "pack": "A04",
+      "file": "ov4_wood_table_a04.png",
+      "url": "oakv4/selected/ov4_wood_table_a04.png",
+      "hash": "e3d3a261396ea124cf6e55fdfb372bc70065c12d98f97ab8188386755dadebb5"
+    },
+    "logicalSize": {
+      "w": 64,
+      "h": 32
+    },
+    "originalSize": {
+      "w": 128,
+      "h": 64
+    },
+    "pivot": {
+      "x": 32,
+      "y": 26
+    },
+    "pixelScale": {
+      "sourceNativeTilePx": 16,
+      "logicalTilePx": 16,
+      "exportedTilePx": 32,
+      "resampling": "nearest_integer_2x_only"
+    },
+    "supportedDirections": [
+      "S"
+    ],
+    "allowFlipX": false,
+    "directionalSprites": {
+      "S": {
+        "url": "oakv4/selected/ov4_wood_table_a04.png"
+      }
+    },
+    "collisionByDirection": {
+      "S": [
+        {
+          "offsetX": -30,
+          "offsetY": -18,
+          "w": 60,
+          "h": 18
+        }
+      ]
+    },
+    "elevationPolicy": {
+      "blocksMovement": true,
+      "minElevation": 0,
+      "maxElevation": 1
+    },
+    "renderPass": "ySort",
+    "layerGroup": "foliage_props",
+    "height": 26,
+    "functionType": "decor",
+    "implementationStatus": "candidate_static_original",
+    "approvalStatus": "unverified",
+    "licenseStatus": "local_allowed",
+    "distribution": "private_only",
+    "newOriginalArtCount": 0,
+    "connectionRules": {
+      "type": "individual sprite",
+      "overlap": "tree crowns may overlap; trunks and traversable paths remain separate"
+    },
+    "sourceParts": [
+      {
+        "pack": "A04",
+        "file": "Environment/Structures/Buildings/Interior/Interior_Props_01.png",
+        "archiveSha256": "d704da1ace748ae5d6dd26a2e821e88ab0b3192b456e708f2140645f1660d36b",
+        "fileSha256": "3d5166208bb7a32c034e2e2c4236afe417d612968965666e2218d8a37872db23",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "w": 64,
+          "h": 32
+        },
+        "cropRgbaSha256": "02a470160281f1c5ca785873dd55c3bd42d47950d552a7fa537fb6ba1b789766",
+        "rgbRecolored": false,
+        "scale": 1
+      }
+    ]
+  }
+]

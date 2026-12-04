@@ -1,0 +1,255 @@
+{
+  "oakvalley_home_west_interior": {
+    "waypoints": {
+      "entry": {
+        "x": 720,
+        "y": 632
+      },
+      "exit": {
+        "x": 720,
+        "y": 672
+      },
+      "bedside": {
+        "x": 664,
+        "y": 616
+      },
+      "kitchen": {
+        "x": 776,
+        "y": 640
+      },
+      "dining": {
+        "x": 720,
+        "y": 648
+      },
+      "resident_tomas": {
+        "x": 744,
+        "y": 656
+      }
+    },
+    "blockedPoints": {
+      "outside_void": {
+        "x": 608,
+        "y": 608,
+        "expectedReason": "interior_void"
+      },
+      "north_wall": {
+        "x": 680,
+        "y": 550,
+        "expectedReason": "object"
+      },
+      "bed_body": {
+        "x": 664,
+        "y": 580,
+        "expectedReason": "object"
+      }
+    },
+    "viewpoint": {
+      "x": 720,
+      "y": 632
+    }
+  },
+  "oakvalley_home_south_interior": {
+    "waypoints": {
+      "entry": {
+        "x": 720,
+        "y": 632
+      },
+      "exit": {
+        "x": 720,
+        "y": 672
+      },
+      "bedside": {
+        "x": 768,
+        "y": 616
+      },
+      "hearth": {
+        "x": 664,
+        "y": 640
+      },
+      "reading": {
+        "x": 720,
+        "y": 648
+      },
+      "resident_leo": {
+        "x": 696,
+        "y": 656
+      }
+    },
+    "blockedPoints": {
+      "outside_void": {
+        "x": 608,
+        "y": 608,
+        "expectedReason": "interior_void"
+      },
+      "north_wall": {
+        "x": 680,
+        "y": 550,
+        "expectedReason": "object"
+      },
+      "bed_body": {
+        "x": 768,
+        "y": 580,
+        "expectedReason": "object"
+      }
+    },
+    "viewpoint": {
+      "x": 720,
+      "y": 632
+    }
+  },
+  "oakvalley_shop_interior": {
+    "waypoints": {
+      "entry": {
+        "x": 720,
+        "y": 632
+      },
+      "exit": {
+        "x": 720,
+        "y": 672
+      },
+      "stock": {
+        "x": 688,
+        "y": 584
+      },
+      "counter": {
+        "x": 704,
+        "y": 648
+      },
+      "back_rest": {
+        "x": 784,
+        "y": 608
+      },
+      "rear_entry": {
+        "x": 784,
+        "y": 640
+      }
+    },
+    "blockedPoints": {
+      "outside_void": {
+        "x": 592,
+        "y": 592,
+        "expectedReason": "interior_void"
+      },
+      "north_wall": {
+        "x": 664,
+        "y": 534,
+        "expectedReason": "object"
+      },
+      "display_body": {
+        "x": 656,
+        "y": 576,
+        "expectedReason": "object"
+      }
+    },
+    "viewpoint": {
+      "x": 720,
+      "y": 632
+    }
+  },
+  "oakvalley_workshop_interior": {
+    "waypoints": {
+      "entry": {
+        "x": 720,
+        "y": 632
+      },
+      "exit": {
+        "x": 720,
+        "y": 672
+      },
+      "furnace": {
+        "x": 688,
+        "y": 600
+      },
+      "workbench": {
+        "x": 720,
+        "y": 608
+      },
+      "anvil": {
+        "x": 784,
+        "y": 592
+      },
+      "sawing": {
+        "x": 752,
+        "y": 624
+      },
+      "record": {
+        "x": 704,
+        "y": 648
+      }
+    },
+    "blockedPoints": {
+      "outside_void": {
+        "x": 592,
+        "y": 592,
+        "expectedReason": "interior_void"
+      },
+      "north_wall": {
+        "x": 664,
+        "y": 534,
+        "expectedReason": "object"
+      },
+      "furnace_body": {
+        "x": 656,
+        "y": 584,
+        "expectedReason": "object"
+      }
+    },
+    "viewpoint": {
+      "x": 720,
+      "y": 632
+    }
+  },
+  "oakvalley_inn_interior": {
+    "waypoints": {
+      "entry": {
+        "x": 720,
+        "y": 632
+      },
+      "exit": {
+        "x": 720,
+        "y": 672
+      },
+      "west_guest_room": {
+        "x": 632,
+        "y": 576
+      },
+      "east_guest_room": {
+        "x": 704,
+        "y": 576
+      },
+      "common_table": {
+        "x": 680,
+        "y": 624
+      },
+      "service_counter": {
+        "x": 768,
+        "y": 656
+      },
+      "hearth": {
+        "x": 776,
+        "y": 592
+      }
+    },
+    "blockedPoints": {
+      "outside_void": {
+        "x": 576,
+        "y": 560,
+        "expectedReason": "interior_void"
+      },
+      "north_wall": {
+        "x": 648,
+        "y": 502,
+        "expectedReason": "object"
+      },
+      "guest_bed_body": {
+        "x": 632,
+        "y": 536,
+        "expectedReason": "object"
+      }
+    },
+    "viewpoint": {
+      "x": 720,
+      "y": 632
+    }
+  }
+}

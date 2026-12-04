@@ -1,0 +1,703 @@
+{
+  "passed": true,
+  "candidateId": "WORLD-OAKVALLEY-COHERENCE-04",
+  "inputHashes": {
+    "bundle": "58f63c8e769a2b91f362427946f5951bdf7d99ecf330d35fc8480f2bcc91a173",
+    "runtime.js": "80fb5b8476ab5edab76fba621145901e7c2a8dbccb3d5c22d6503723fb2bc2a7",
+    "quest-bridge.js": "cbd01c16b1481c54b7c6a833ac7ef084f560fffc890decefa9227929637c43e1",
+    "source-quest-engine.js": "c8f4830729e245ea15bd9fe3a2061e88c423690edbd9dca89dc7a02b622fddcd",
+    "index.template.html": "0a930290cdad6479074957d41654ab8025f85a75061910f793a937a15ec6373a",
+    "door-contract.json": "e0b8fadc143c39d269212c8ac3d96b851636c583cbdf0ed8c6bd797cdc6eb6a9",
+    "qa/verify_coherence.cjs": "2dcc51a08f7309d3beacf36ccc7e01051e47121cdd34323e022e02683354e7ba"
+  },
+  "preservedOriginalRegions": [
+    "guild_estate",
+    "sunlit_meadow",
+    "meadow_farm_lake",
+    "outer_forest",
+    "deep_forest",
+    "broken_lilith_altar",
+    "mountain_foothills",
+    "mountain_pass",
+    "dwarf_ruin_village",
+    "mine_entrance",
+    "ancient_battlefield",
+    "dying_forest",
+    "lich_tower",
+    "guild_hall",
+    "lich_tower_interior"
+  ],
+  "originalCharacterImagesPreserved": true,
+  "villageNavigation": {
+    "targets": 47,
+    "reached": 47
+  },
+  "waterBlockedAt": {
+    "x": 1096,
+    "y": 8
+  },
+  "bridgeResults": [
+    {
+      "from": {
+        "id": "bridge_west",
+        "x": 1120,
+        "y": 328
+      },
+      "to": {
+        "id": "bridge_east",
+        "x": 1312,
+        "y": 328
+      },
+      "arrived": {
+        "x": 1311.9999999999814,
+        "y": 327.9999999999997,
+        "z": 0,
+        "facing": "E",
+        "moving": true
+      }
+    },
+    {
+      "from": {
+        "id": "bridge_east",
+        "x": 1312,
+        "y": 328
+      },
+      "to": {
+        "id": "bridge_west",
+        "x": 1120,
+        "y": 328
+      },
+      "arrived": {
+        "x": 1119.9999999999964,
+        "y": 327.9999999999997,
+        "z": 0,
+        "facing": "W",
+        "moving": true
+      }
+    }
+  ],
+  "externalPortals": [
+    {
+      "out": "village_to_estate",
+      "back": "estate_to_village"
+    },
+    {
+      "out": "village_to_meadow",
+      "back": "meadow_to_village"
+    },
+    {
+      "out": "village_to_foothills",
+      "back": "foothills_to_village"
+    },
+    {
+      "out": "village_to_battlefield",
+      "back": "battlefield_to_village"
+    }
+  ],
+  "interiors": [
+    {
+      "building": "village_inn",
+      "regionId": "oakvalley_inn_interior",
+      "entryPortal": "village_inn_door",
+      "exitPortal": "oakvalley_inn_interior_exit",
+      "exitDoorLocked": true,
+      "routeCount": 14,
+      "inspected": [
+        "oakvalley_inn_interior_ovi3_bed_single_056",
+        "oakvalley_inn_interior_ovi3_bed_single_059",
+        "oakvalley_inn_interior_ovi3_brick_furnace_063",
+        "oakvalley_inn_interior_ovi3_reading_desk_065",
+        "oakvalley_inn_interior_ovi3_dining_set_067"
+      ],
+      "blockedResults": [
+        {
+          "point": {
+            "id": "outside_void",
+            "x": 576,
+            "y": 560,
+            "expectedReason": "interior_void"
+          },
+          "result": {
+            "blocked": true,
+            "reason": "interior_void",
+            "zoneId": "oakvalley_inn_interior_void_1"
+          }
+        },
+        {
+          "point": {
+            "id": "north_wall",
+            "x": 648,
+            "y": 502,
+            "expectedReason": "object"
+          },
+          "result": {
+            "blocked": true,
+            "reason": "object",
+            "instanceId": "oakvalley_inn_interior_ovi3_wall_cream_000"
+          }
+        },
+        {
+          "point": {
+            "id": "guest_bed_body",
+            "x": 632,
+            "y": 536,
+            "expectedReason": "object"
+          },
+          "result": {
+            "blocked": true,
+            "reason": "object",
+            "instanceId": "oakvalley_inn_interior_ovi3_bed_single_056"
+          }
+        }
+      ],
+      "insideSaveRestoredAt": {
+        "x": 655.9999999999997,
+        "y": 623.9999999999998,
+        "z": 0,
+        "facing": "W",
+        "moving": false
+      },
+      "returnedTo": {
+        "x": 544,
+        "y": 376,
+        "z": 0,
+        "facing": "S",
+        "moving": false
+      },
+      "heldEReentryPrevented": true
+    },
+    {
+      "building": "village_shop",
+      "regionId": "oakvalley_shop_interior",
+      "entryPortal": "village_shop_door",
+      "exitPortal": "oakvalley_shop_interior_exit",
+      "exitDoorLocked": true,
+      "routeCount": 11,
+      "inspected": [
+        "oakvalley_shop_interior_ovi3_wares_shelf_041",
+        "oakvalley_shop_interior_ovi3_reading_desk_043",
+        "oakvalley_shop_interior_ovi3_bed_single_045"
+      ],
+      "blockedResults": [
+        {
+          "point": {
+            "id": "outside_void",
+            "x": 592,
+            "y": 592,
+            "expectedReason": "interior_void"
+          },
+          "result": {
+            "blocked": true,
+            "reason": "interior_void",
+            "zoneId": "oakvalley_shop_interior_void_1"
+          }
+        },
+        {
+          "point": {
+            "id": "north_wall",
+            "x": 664,
+            "y": 534,
+            "expectedReason": "object"
+          },
+          "result": {
+            "blocked": true,
+            "reason": "object",
+            "instanceId": "oakvalley_shop_interior_ovi3_wall_cream_000"
+          }
+        },
+        {
+          "point": {
+            "id": "display_body",
+            "x": 656,
+            "y": 576,
+            "expectedReason": "object"
+          },
+          "result": {
+            "blocked": true,
+            "reason": "object",
+            "instanceId": "oakvalley_shop_interior_ovi3_wares_shelf_041"
+          }
+        }
+      ],
+      "insideSaveRestoredAt": {
+        "x": 784.0000000000003,
+        "y": 599.9999999999999,
+        "z": 0,
+        "facing": "N",
+        "moving": false
+      },
+      "returnedTo": {
+        "x": 768,
+        "y": 376,
+        "z": 0,
+        "facing": "S",
+        "moving": false
+      },
+      "heldEReentryPrevented": true
+    },
+    {
+      "building": "village_workshop",
+      "regionId": "oakvalley_workshop_interior",
+      "entryPortal": "village_workshop_door",
+      "exitPortal": "oakvalley_workshop_interior_exit",
+      "exitDoorLocked": true,
+      "routeCount": 14,
+      "inspected": [
+        "oakvalley_workshop_interior_ovi3_brick_furnace_033",
+        "oakvalley_workshop_interior_ovi3_manual_workbench_034",
+        "oakvalley_workshop_interior_ovi3_anvil_station_035",
+        "oakvalley_workshop_interior_ovi3_sawing_036",
+        "oakvalley_workshop_interior_ovi3_reading_desk_038"
+      ],
+      "blockedResults": [
+        {
+          "point": {
+            "id": "outside_void",
+            "x": 592,
+            "y": 592,
+            "expectedReason": "interior_void"
+          },
+          "result": {
+            "blocked": true,
+            "reason": "interior_void",
+            "zoneId": "oakvalley_workshop_interior_void_1"
+          }
+        },
+        {
+          "point": {
+            "id": "north_wall",
+            "x": 664,
+            "y": 534,
+            "expectedReason": "object"
+          },
+          "result": {
+            "blocked": true,
+            "reason": "object",
+            "instanceId": "oakvalley_workshop_interior_ovi3_wall_timber_000"
+          }
+        },
+        {
+          "point": {
+            "id": "furnace_body",
+            "x": 656,
+            "y": 584,
+            "expectedReason": "object"
+          },
+          "result": {
+            "blocked": true,
+            "reason": "object",
+            "instanceId": "oakvalley_workshop_interior_ovi3_brick_furnace_033"
+          }
+        }
+      ],
+      "insideSaveRestoredAt": {
+        "x": 663.9999999999997,
+        "y": 623.9999999999999,
+        "z": 0,
+        "facing": "W",
+        "moving": false
+      },
+      "returnedTo": {
+        "x": 944,
+        "y": 632,
+        "z": 0,
+        "facing": "S",
+        "moving": false
+      },
+      "heldEReentryPrevented": true
+    },
+    {
+      "building": "village_home_west",
+      "regionId": "oakvalley_home_west_interior",
+      "entryPortal": "village_home_west_door",
+      "exitPortal": "oakvalley_home_west_interior_exit",
+      "exitDoorLocked": true,
+      "routeCount": 12,
+      "inspected": [
+        "oakvalley_home_west_interior_ovi3_bed_single_030",
+        "oakvalley_home_west_interior_ovi3_brick_furnace_033",
+        "oakvalley_home_west_interior_ovi3_dining_set_035",
+        "oakvalley_home_west_tomas"
+      ],
+      "blockedResults": [
+        {
+          "point": {
+            "id": "outside_void",
+            "x": 608,
+            "y": 608,
+            "expectedReason": "interior_void"
+          },
+          "result": {
+            "blocked": true,
+            "reason": "interior_void",
+            "zoneId": "oakvalley_home_west_interior_void_1"
+          }
+        },
+        {
+          "point": {
+            "id": "north_wall",
+            "x": 680,
+            "y": 550,
+            "expectedReason": "object"
+          },
+          "result": {
+            "blocked": true,
+            "reason": "object",
+            "instanceId": "oakvalley_home_west_interior_ovi3_wall_cream_000"
+          }
+        },
+        {
+          "point": {
+            "id": "bed_body",
+            "x": 664,
+            "y": 580,
+            "expectedReason": "object"
+          },
+          "result": {
+            "blocked": true,
+            "reason": "object",
+            "instanceId": "oakvalley_home_west_interior_ovi3_bed_single_030"
+          }
+        }
+      ],
+      "insideSaveRestoredAt": {
+        "x": 744.0000000000001,
+        "y": 640.0000000000001,
+        "z": 0,
+        "facing": "E",
+        "moving": false
+      },
+      "returnedTo": {
+        "x": 400,
+        "y": 632,
+        "z": 0,
+        "facing": "S",
+        "moving": false
+      },
+      "heldEReentryPrevented": true
+    },
+    {
+      "building": "village_home_south",
+      "regionId": "oakvalley_home_south_interior",
+      "entryPortal": "village_home_south_door",
+      "exitPortal": "oakvalley_home_south_interior_exit",
+      "exitDoorLocked": true,
+      "routeCount": 12,
+      "inspected": [
+        "oakvalley_home_south_interior_ovi3_bed_wide_030",
+        "oakvalley_home_south_interior_ovi3_brick_furnace_033",
+        "oakvalley_home_south_interior_ovi3_reading_desk_034",
+        "oakvalley_home_south_leo"
+      ],
+      "blockedResults": [
+        {
+          "point": {
+            "id": "outside_void",
+            "x": 608,
+            "y": 608,
+            "expectedReason": "interior_void"
+          },
+          "result": {
+            "blocked": true,
+            "reason": "interior_void",
+            "zoneId": "oakvalley_home_south_interior_void_1"
+          }
+        },
+        {
+          "point": {
+            "id": "north_wall",
+            "x": 680,
+            "y": 550,
+            "expectedReason": "object"
+          },
+          "result": {
+            "blocked": true,
+            "reason": "object",
+            "instanceId": "oakvalley_home_south_interior_ovi3_wall_cream_000"
+          }
+        },
+        {
+          "point": {
+            "id": "bed_body",
+            "x": 768,
+            "y": 580,
+            "expectedReason": "object"
+          },
+          "result": {
+            "blocked": true,
+            "reason": "object",
+            "instanceId": "oakvalley_home_south_interior_ovi3_bed_wide_030"
+          }
+        }
+      ],
+      "insideSaveRestoredAt": {
+        "x": 695.9999999999999,
+        "y": 640.0000000000001,
+        "z": 0,
+        "facing": "W",
+        "moving": false
+      },
+      "returnedTo": {
+        "x": 640,
+        "y": 776,
+        "z": 0,
+        "facing": "S",
+        "moving": false
+      },
+      "heldEReentryPrevented": true
+    }
+  ],
+  "movedReturn": {
+    "building": "village_home_west",
+    "delta": {
+      "x": 16,
+      "y": 0
+    },
+    "expected": {
+      "x": 416,
+      "y": 632
+    },
+    "actual": {
+      "x": 416,
+      "y": 632,
+      "z": 0,
+      "facing": "S",
+      "moving": false
+    },
+    "insideReloaded": true
+  },
+  "saveKey": "dungeon-guild:oakvalley-v4:20261204:source-quests-v1",
+  "persistentSaveUtf16Bytes": 15814,
+  "enforcedStorageLimitBytes": 5242880,
+  "previousCandidateSaveKeysPreserved": true,
+  "captures": [
+    {
+      "file": "v4-oakvalley_inn_interior.png",
+      "sha256": "c41e74ff6a96a1cbd7b42a214add8bbc161ee47cab5829f2cc59fc93b7e441d1",
+      "regionId": "oakvalley_inn_interior",
+      "player": {
+        "x": 720,
+        "y": 632,
+        "z": 0,
+        "facing": "N",
+        "moving": false
+      },
+      "camera": {
+        "x": 360,
+        "y": 361.5,
+        "zoom": 2,
+        "w": 720,
+        "h": 421
+      },
+      "cameraBounds": {
+        "x": 600,
+        "y": 440,
+        "w": 240,
+        "h": 264
+      },
+      "roomFullyInView": true
+    },
+    {
+      "file": "v4-oakvalley_shop_interior.png",
+      "sha256": "2fc4078913b3b3b0f9bf5cd19c67f8b0a6e26fb3475dddc740cc91ecaf048dc6",
+      "regionId": "oakvalley_shop_interior",
+      "player": {
+        "x": 720,
+        "y": 632,
+        "z": 0,
+        "facing": "N",
+        "moving": false
+      },
+      "camera": {
+        "x": 360,
+        "y": 377.5,
+        "zoom": 2,
+        "w": 720,
+        "h": 421
+      },
+      "cameraBounds": {
+        "x": 616,
+        "y": 472,
+        "w": 208,
+        "h": 232
+      },
+      "roomFullyInView": true
+    },
+    {
+      "file": "v4-oakvalley_workshop_interior.png",
+      "sha256": "3a1620e83656e2a0229055216676bfe557765165dd031eb93e1d72d4f728a51f",
+      "regionId": "oakvalley_workshop_interior",
+      "player": {
+        "x": 720,
+        "y": 632,
+        "z": 0,
+        "facing": "N",
+        "moving": false
+      },
+      "camera": {
+        "x": 360,
+        "y": 377.5,
+        "zoom": 2,
+        "w": 720,
+        "h": 421
+      },
+      "cameraBounds": {
+        "x": 616,
+        "y": 472,
+        "w": 208,
+        "h": 232
+      },
+      "roomFullyInView": true
+    },
+    {
+      "file": "v4-oakvalley_home_west_interior.png",
+      "sha256": "c9ffe3046d283cc8db5a1974bf02905186adcf4011dbf36cff9151784564c082",
+      "regionId": "oakvalley_home_west_interior",
+      "player": {
+        "x": 720,
+        "y": 632,
+        "z": 0,
+        "facing": "N",
+        "moving": false
+      },
+      "camera": {
+        "x": 360,
+        "y": 385.5,
+        "zoom": 2,
+        "w": 720,
+        "h": 421
+      },
+      "cameraBounds": {
+        "x": 632,
+        "y": 488,
+        "w": 176,
+        "h": 216
+      },
+      "roomFullyInView": true
+    },
+    {
+      "file": "v4-oakvalley_home_south_interior.png",
+      "sha256": "da3c851e4e1a5c685d288fb46986926ab497e3b4cbe9dbd125665f36238098ae",
+      "regionId": "oakvalley_home_south_interior",
+      "player": {
+        "x": 720,
+        "y": 632,
+        "z": 0,
+        "facing": "N",
+        "moving": false
+      },
+      "camera": {
+        "x": 360,
+        "y": 385.5,
+        "zoom": 2,
+        "w": 720,
+        "h": 421
+      },
+      "cameraBounds": {
+        "x": 632,
+        "y": 488,
+        "w": 176,
+        "h": 216
+      },
+      "roomFullyInView": true
+    },
+    {
+      "file": "v4-outside-entry.png",
+      "sha256": "1769fa9b35dea7b3910ccb58b00459a8b4e937e27709859d27549f66ead47e3c",
+      "regionId": "oakvalley_village",
+      "player": {
+        "x": 320.000000000002,
+        "y": 135.9999999999998,
+        "z": 0,
+        "facing": "N",
+        "moving": false
+      },
+      "camera": {
+        "x": 0,
+        "y": 0,
+        "zoom": 2,
+        "w": 720,
+        "h": 421
+      },
+      "cameraBounds": null,
+      "roomFullyInView": null
+    },
+    {
+      "file": "v4-outside-inn.png",
+      "sha256": "26d34c595ee7862a9d094115c441f58a9beb16dca2be673028885f4de9831e0d",
+      "regionId": "oakvalley_village",
+      "player": {
+        "x": 520,
+        "y": 379.99999999999994,
+        "z": 0,
+        "facing": "E",
+        "moving": false
+      },
+      "camera": {
+        "x": 160,
+        "y": 118.97999999999996,
+        "zoom": 2,
+        "w": 720,
+        "h": 421
+      },
+      "cameraBounds": null,
+      "roomFullyInView": null
+    },
+    {
+      "file": "v4-outside-square.png",
+      "sha256": "01e001896f893cfea973ab9d81e101fe681efe05e633e38042ef285d7b069190",
+      "regionId": "oakvalley_village",
+      "player": {
+        "x": 696.0000000000003,
+        "y": 576.0000000000007,
+        "z": 0,
+        "facing": "S",
+        "moving": false
+      },
+      "camera": {
+        "x": 336.00000000000034,
+        "y": 314.9800000000007,
+        "zoom": 2,
+        "w": 720,
+        "h": 421
+      },
+      "cameraBounds": null,
+      "roomFullyInView": null
+    },
+    {
+      "file": "v4-outside-workshop.png",
+      "sha256": "4372999ee5f3c4344c31de09105a4f2a701f4fbba2f2e6585e1aae1833f9dfc1",
+      "regionId": "oakvalley_village",
+      "player": {
+        "x": 960.0000000000007,
+        "y": 636,
+        "z": 0,
+        "facing": "S",
+        "moving": false
+      },
+      "camera": {
+        "x": 600.0000000000007,
+        "y": 374.98,
+        "zoom": 2,
+        "w": 720,
+        "h": 421
+      },
+      "cameraBounds": null,
+      "roomFullyInView": null
+    },
+    {
+      "file": "v4-outside-map.png",
+      "sha256": "8e4d01b9c6cc694ad225a70438283f83c4f6d230f2493e4a27b376fdeb76d54a",
+      "regionId": "oakvalley_village",
+      "view": "actual-runtime-full-map-export",
+      "playerDrawn": false
+    }
+  ],
+  "hostSha256": "92764320f399713abe952ccf207acbbb88cd5d061d446cb35950af5d2849f818",
+  "hostKeySupport": "Existing actual Canvas host, only key repeat forwarding added",
+  "graphicsMocked": false,
+  "browserVerified": false,
+  "officialEditorCompatibility": false,
+  "productionIntegration": false,
+  "userVisualApproval": "pending"
+}

@@ -1,0 +1,31 @@
+{
+  "candidateId": "WORLD-OAKVALLEY-COHERENCE-04",
+  "userVisualApproval": "pending",
+  "commercialQualityApproved": false,
+  "previousV3VisualStatus": "user_rejected",
+  "reviewedActualPrivateFiles": {
+    "Oakvalley-Medieval-Map.png": "8e4d01b9c6cc694ad225a70438283f83c4f6d230f2493e4a27b376fdeb76d54a",
+    "Oakvalley-Five-Compact-Interiors.png": "33774cedd3b5e440325d0494b974c863d49ad315188b10f6b3190aab8e660ca1",
+    "Oakvalley-Medieval-Buildings.png": "ec265757f0aec880b4c23e600a616a7f5fbc8d47cc5c58bab8f755b1173c0052"
+  },
+  "observations": [
+    "Five buildings share A04 brown roofs, timber, plaster and brick; square bright-blue windows and striped A02 canopy replaced by original timber hatch/shutters/lattice.",
+    "All five interior floor rectangles are 25% of the V3 floor area, with two door-apron tiles unchanged; native furniture and character scale is unchanged.",
+    "Large checkerboard tile alternation removed; continuous source surfaces and native16 source water retain authored connections.",
+    "Outer tree groves, narrower frontage, smaller well court and household/workshop yards define routes and destinations."
+  ],
+  "remainingLimits": [
+    "A02 original well, notice sign and some fence tones remain lighter and differ from the dark timber family; further visual review is required.",
+    "The five buildings use two supplied roof silhouettes and a common material family; this is source assembly, not completed bespoke original architecture.",
+    "Furniture interactions are inspect-only; sitting, sleeping, use animations and resident daily schedules are not implemented.",
+    "Fixed village scenery does not grant universal chopping or resource-clearance behavior.",
+    "Actual browser UI and user-device download/play remain unverified."
+  ],
+  "originalReferencePixelsUsed": false,
+  "sourceRgbRecolor": false,
+  "newOriginalArtCount": 0,
+  "actualBrowserVerified": false,
+  "officialEditorCompatibility": false,
+  "productionIntegration": false,
+  "downloadIssue": "User reported link access unavailable; HTML runtime failure not established."
+}

@@ -1,0 +1,119 @@
+{
+  "candidate": "WORLD-OAKVALLEY-COHERENCE-04",
+  "buildingRevision": 2,
+  "method": "Read actual native PNG alpha as 8-neighbor components and check declared south-door return clearance only.",
+  "assets": [
+    {
+      "id": "ov4_inn_a04",
+      "pngSha256": "123fcf277d97cd60f2949bf49f1edce10d8850ea9ddb3cc1db40c568f1dd291c",
+      "alphaComponents": [
+        {
+          "pixels": 18154,
+          "bounds": [
+            0,
+            1,
+            128,
+            192
+          ]
+        }
+      ],
+      "expectedComponentCount": 1,
+      "componentCountMatches": true,
+      "tinyStrayComponents": [],
+      "safeDoorApproachClearFor8pxRadius": true
+    },
+    {
+      "id": "ov4_shop_a04",
+      "pngSha256": "b0459f5b3f426a42a2d6f8b08a0817f4a5ea2545f298202945ff82cbb58bcdd5",
+      "alphaComponents": [
+        {
+          "pixels": 12964,
+          "bounds": [
+            0,
+            14,
+            128,
+            144
+          ]
+        }
+      ],
+      "expectedComponentCount": 1,
+      "componentCountMatches": true,
+      "tinyStrayComponents": [],
+      "safeDoorApproachClearFor8pxRadius": true
+    },
+    {
+      "id": "ov4_workshop_a04",
+      "pngSha256": "98a2ed9021036e2847b58a1bba2686011ef07aa31f758b2aaadcfa23566207f1",
+      "alphaComponents": [
+        {
+          "pixels": 9222,
+          "bounds": [
+            0,
+            0,
+            96,
+            136
+          ]
+        },
+        {
+          "pixels": 1766,
+          "bounds": [
+            110,
+            79,
+            146,
+            136
+          ]
+        }
+      ],
+      "expectedComponentCount": 2,
+      "componentCountMatches": true,
+      "tinyStrayComponents": [],
+      "safeDoorApproachClearFor8pxRadius": true
+    },
+    {
+      "id": "ov4_home_west_a04",
+      "pngSha256": "b78811e5fbf5e1cabc9a9c4d7041cf09577ad568ce2239e0facd8871200c3b24",
+      "alphaComponents": [
+        {
+          "pixels": 13546,
+          "bounds": [
+            0,
+            1,
+            128,
+            144
+          ]
+        }
+      ],
+      "expectedComponentCount": 1,
+      "componentCountMatches": true,
+      "tinyStrayComponents": [],
+      "safeDoorApproachClearFor8pxRadius": true
+    },
+    {
+      "id": "ov4_home_south_a04",
+      "pngSha256": "e435cdc0c7b148da989c61bacf2d4f177dc9cec40d723ae57c90da0623cdafc2",
+      "alphaComponents": [
+        {
+          "pixels": 9222,
+          "bounds": [
+            0,
+            0,
+            96,
+            136
+          ]
+        }
+      ],
+      "expectedComponentCount": 1,
+      "componentCountMatches": true,
+      "tinyStrayComponents": [],
+      "safeDoorApproachClearFor8pxRadius": true
+    }
+  ],
+  "expectedDisconnectedParts": {
+    "ov4_workshop_a04": "Original furnace intentionally separated from the main facade within the same assembly."
+  },
+  "sourcePixelValidation": "source-pixel-validation.json",
+  "mapPlacementAndRuntimeCollision": "not_verified_here",
+  "visualReview": "author_and_parent_reviewed_material_candidate",
+  "userApproval": "unapproved",
+  "passed": true
+}

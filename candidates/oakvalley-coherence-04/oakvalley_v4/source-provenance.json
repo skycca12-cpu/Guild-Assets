@@ -1,0 +1,101 @@
+{
+  "candidateId": "WORLD-OAKVALLEY-COHERENCE-04",
+  "baseV3Sha256": "cc09c262e6f025b6d0ad4153970d4510b983f530cf72d388f6867aa4d9b24aa1",
+  "sourcePngFilesOverwritten": false,
+  "externalReferencePixelsUsed": false,
+  "globalRgbFilter": false,
+  "oldImageKeysPreserved": 343,
+  "unchangedOriginalScenes": 15,
+  "newOriginalArtCount": 0,
+  "terrainAdapters": [
+    {
+      "key": "oakv4/terrain/connected-soil.png",
+      "rgbSource": "building_work/A04/Pixel Crawler - Free Pack/Environment/Tilesets/Floors_Tiles.png",
+      "rgbRect": [
+        176,
+        160,
+        16,
+        16
+      ],
+      "alphaSource": "oakvalley_v2/terrain/original-warm-path-mask.png",
+      "rgbRecolored": false,
+      "newArtCount": 0
+    },
+    {
+      "key": "oakv4/terrain/connected-cobble.png",
+      "rgbSource": "building_work/A04/Pixel Crawler - Free Pack/Environment/Tilesets/Floors_Tiles.png",
+      "rgbRect": [
+        96,
+        160,
+        16,
+        16
+      ],
+      "alphaSource": "oakvalley_v2/terrain/original-warm-path-mask.png",
+      "rgbRecolored": false,
+      "newArtCount": 0
+    },
+    {
+      "key": "oakv4/terrain/a04-water-original.png",
+      "source": "A04 Environment/Tilesets/Water_tiles.png",
+      "nativeTilePx": 16,
+      "rgbRecolored": false,
+      "cornerMaskOrigins": {
+        "0": [
+          0,
+          0
+        ],
+        "1": [
+          48,
+          64
+        ],
+        "2": [
+          16,
+          64
+        ],
+        "3": [
+          32,
+          64
+        ],
+        "4": [
+          16,
+          0
+        ],
+        "6": [
+          0,
+          32
+        ],
+        "7": [
+          16,
+          48
+        ],
+        "8": [
+          48,
+          0
+        ],
+        "9": [
+          64,
+          32
+        ],
+        "11": [
+          48,
+          48
+        ],
+        "12": [
+          32,
+          0
+        ],
+        "13": [
+          48,
+          16
+        ],
+        "14": [
+          16,
+          16
+        ]
+      },
+      "collisionGeometry": "V2 preserved, visual bank now native16"
+    }
+  ],
+  "vegetationAssets": 11,
+  "buildingRegistry": "oakvalley_v4_assets/asset-registry.json"
+}

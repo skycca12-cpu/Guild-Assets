@@ -1,0 +1,67 @@
+[
+  {
+    "instanceId": "village_inn",
+    "assetId": "ov4_inn_a04",
+    "shadowAssetId": "ov4_inn_shadow_a04",
+    "doorOffset": {
+      "x": 24,
+      "y": 0
+    },
+    "safeReturnOffset": {
+      "x": 24,
+      "y": 24
+    }
+  },
+  {
+    "instanceId": "village_shop",
+    "assetId": "ov4_shop_a04",
+    "shadowAssetId": "ov4_shop_shadow_a04",
+    "doorOffset": {
+      "x": 32,
+      "y": 0
+    },
+    "safeReturnOffset": {
+      "x": 32,
+      "y": 24
+    }
+  },
+  {
+    "instanceId": "village_workshop",
+    "assetId": "ov4_workshop_a04",
+    "shadowAssetId": "ov4_workshop_shadow_a04",
+    "doorOffset": {
+      "x": -16,
+      "y": 0
+    },
+    "safeReturnOffset": {
+      "x": -16,
+      "y": 24
+    }
+  },
+  {
+    "instanceId": "village_home_west",
+    "assetId": "ov4_home_west_a04",
+    "shadowAssetId": "ov4_home_west_shadow_a04",
+    "doorOffset": {
+      "x": 16,
+      "y": 0
+    },
+    "safeReturnOffset": {
+      "x": 16,
+      "y": 24
+    }
+  },
+  {
+    "instanceId": "village_home_south",
+    "assetId": "ov4_home_south_a04",
+    "shadowAssetId": "ov4_home_south_shadow_a04",
+    "doorOffset": {
+      "x": 16,
+      "y": 0
+    },
+    "safeReturnOffset": {
+      "x": 16,
+      "y": 24
+    }
+  }
+]

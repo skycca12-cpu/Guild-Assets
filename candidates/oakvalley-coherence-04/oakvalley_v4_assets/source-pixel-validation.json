@@ -1,0 +1,115 @@
+{
+  "task": "WORLD-OAKVALLEY-COHERENCE-04",
+  "passed": true,
+  "checks": [
+    {
+      "id": "ov4_inn_a04",
+      "sourceParts": 15,
+      "sourceCropHashesMatch": true,
+      "nativeReconstructionByteIdentical": true,
+      "exactInteger2xExport": true,
+      "nativeAlphaPreserved": true,
+      "rgbRecolored": false,
+      "sha256": "123fcf277d97cd60f2949bf49f1edce10d8850ea9ddb3cc1db40c568f1dd291c"
+    },
+    {
+      "id": "ov4_shop_a04",
+      "sourceParts": 9,
+      "sourceCropHashesMatch": true,
+      "nativeReconstructionByteIdentical": true,
+      "exactInteger2xExport": true,
+      "nativeAlphaPreserved": true,
+      "rgbRecolored": false,
+      "sha256": "b0459f5b3f426a42a2d6f8b08a0817f4a5ea2545f298202945ff82cbb58bcdd5"
+    },
+    {
+      "id": "ov4_workshop_a04",
+      "sourceParts": 9,
+      "sourceCropHashesMatch": true,
+      "nativeReconstructionByteIdentical": true,
+      "exactInteger2xExport": true,
+      "nativeAlphaPreserved": true,
+      "rgbRecolored": false,
+      "sha256": "98a2ed9021036e2847b58a1bba2686011ef07aa31f758b2aaadcfa23566207f1"
+    },
+    {
+      "id": "ov4_home_west_a04",
+      "sourceParts": 12,
+      "sourceCropHashesMatch": true,
+      "nativeReconstructionByteIdentical": true,
+      "exactInteger2xExport": true,
+      "nativeAlphaPreserved": true,
+      "rgbRecolored": false,
+      "sha256": "b78811e5fbf5e1cabc9a9c4d7041cf09577ad568ce2239e0facd8871200c3b24"
+    },
+    {
+      "id": "ov4_home_south_a04",
+      "sourceParts": 7,
+      "sourceCropHashesMatch": true,
+      "nativeReconstructionByteIdentical": true,
+      "exactInteger2xExport": true,
+      "nativeAlphaPreserved": true,
+      "rgbRecolored": false,
+      "sha256": "e435cdc0c7b148da989c61bacf2d4f177dc9cec40d723ae57c90da0623cdafc2"
+    },
+    {
+      "id": "ov4_inn_shadow_a04",
+      "sourceParts": 18,
+      "sourceCropHashesMatch": true,
+      "nativeReconstructionByteIdentical": true,
+      "exactInteger2xExport": true,
+      "nativeAlphaPreserved": true,
+      "rgbRecolored": false,
+      "sha256": "3db6c3cb2683a2fa8eeb11439739d4afaa64ea9173981beb42aba00e23b687ea"
+    },
+    {
+      "id": "ov4_shop_shadow_a04",
+      "sourceParts": 18,
+      "sourceCropHashesMatch": true,
+      "nativeReconstructionByteIdentical": true,
+      "exactInteger2xExport": true,
+      "nativeAlphaPreserved": true,
+      "rgbRecolored": false,
+      "sha256": "a25728b388cf6beb0e38a11e3f7980c9fe12bd72c57bd820816370625329260b"
+    },
+    {
+      "id": "ov4_workshop_shadow_a04",
+      "sourceParts": 18,
+      "sourceCropHashesMatch": true,
+      "nativeReconstructionByteIdentical": true,
+      "exactInteger2xExport": true,
+      "nativeAlphaPreserved": true,
+      "rgbRecolored": false,
+      "sha256": "ad62da635abb9ebe51b3244037a385b6773cf149081b9fb30455252c748448f5"
+    },
+    {
+      "id": "ov4_home_west_shadow_a04",
+      "sourceParts": 18,
+      "sourceCropHashesMatch": true,
+      "nativeReconstructionByteIdentical": true,
+      "exactInteger2xExport": true,
+      "nativeAlphaPreserved": true,
+      "rgbRecolored": false,
+      "sha256": "a25728b388cf6beb0e38a11e3f7980c9fe12bd72c57bd820816370625329260b"
+    },
+    {
+      "id": "ov4_home_south_shadow_a04",
+      "sourceParts": 12,
+      "sourceCropHashesMatch": true,
+      "nativeReconstructionByteIdentical": true,
+      "exactInteger2xExport": true,
+      "nativeAlphaPreserved": true,
+      "rgbRecolored": false,
+      "sha256": "7cd52ed350050ed8cd7a18b81515fd85547787154ad2867696bc86fc596c97ff"
+    }
+  ],
+  "sourceArchivesHashMatched": true,
+  "scope": "Original PNG/crop/reconstruction/export bytes only. This is not runtime/visual/user/production approval.",
+  "buildingAssemblies": 5,
+  "technicalShadows": 5,
+  "newOriginalArtCount": 0,
+  "visualReview": "contact_sheet_reviewed_candidate",
+  "mapRuntimeReview": "unverified",
+  "userApproval": "unverified",
+  "privateImagesPublished": false
+}

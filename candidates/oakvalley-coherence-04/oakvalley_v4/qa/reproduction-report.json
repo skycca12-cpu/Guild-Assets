@@ -1,0 +1,882 @@
+{
+  "candidateId": "WORLD-OAKVALLEY-COHERENCE-04",
+  "freshWorkspace": true,
+  "privateInputFiles": 3,
+  "originalInputsUnchanged": true,
+  "baseV2BundleSha256": "82177126a7b640519626b19852d68fdddb4d1b73716d9f1d4d9e63e232d73379",
+  "baseV3BundleSha256": "cc09c262e6f025b6d0ad4153970d4510b983f530cf72d388f6867aa4d9b24aa1",
+  "sourceGameZipSha256": "83ab90bbdd9ea901029f670d2ceaf4e2f6e98988eba96142edb54b0dd1ec8318",
+  "changedExistingScenes": [
+    "oakvalley_village",
+    "oakvalley_inn_interior",
+    "oakvalley_shop_interior",
+    "oakvalley_workshop_interior",
+    "oakvalley_home_west_interior",
+    "oakvalley_home_south_interior"
+  ],
+  "unchangedOriginalScenes": 15,
+  "existingRoomCount": 5,
+  "sourcePixelChecksPassed": true,
+  "originalV3ImageBytesPreserved": 343,
+  "protectedGameImagesUnchanged": 6,
+  "exactSourceSelectedAssets": [
+    "ov4_leaf_tree_a04",
+    "ov4_young_tree_a04",
+    "ov4_pine_tree_a04",
+    "ov4_round_bush_a04",
+    "ov4_low_bush_a04",
+    "ov4_fern_a04",
+    "ov4_reeds_a04",
+    "ov4_pink_flower_a04",
+    "ov4_small_sprig_a04",
+    "ov4_wood_bench_a04",
+    "ov4_wood_table_a04"
+  ],
+  "newOriginalArtCount": 0,
+  "matchedOutputCount": 135,
+  "outputs": [
+    {
+      "path": "oakvalley_v4/bundle.json",
+      "expectedSha256": "58f63c8e769a2b91f362427946f5951bdf7d99ecf330d35fc8480f2bcc91a173",
+      "actualSha256": "58f63c8e769a2b91f362427946f5951bdf7d99ecf330d35fc8480f2bcc91a173",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4/door-contract.json",
+      "expectedSha256": "e0b8fadc143c39d269212c8ac3d96b851636c583cbdf0ed8c6bd797cdc6eb6a9",
+      "actualSha256": "e0b8fadc143c39d269212c8ac3d96b851636c583cbdf0ed8c6bd797cdc6eb6a9",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4/frontage-review.png",
+      "expectedSha256": "942259d1735e54fab61e844607b7a5e75114bdfbd9f889f51c7213ac5a9cc297",
+      "actualSha256": "942259d1735e54fab61e844607b7a5e75114bdfbd9f889f51c7213ac5a9cc297",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4/oakvalley_village.png",
+      "expectedSha256": "fda3b48467a3fcc4f1ee248d726caa9fd0a68b1b133e403cbcc0ea21c002adb9",
+      "actualSha256": "fda3b48467a3fcc4f1ee248d726caa9fd0a68b1b133e403cbcc0ea21c002adb9",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4/selected-asset-registry.json",
+      "expectedSha256": "5b41bf759b57da7bbba52817ef19c79c189d5158145f767d1f0bdb74db716e8f",
+      "actualSha256": "5b41bf759b57da7bbba52817ef19c79c189d5158145f767d1f0bdb74db716e8f",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4/selected-private/connected-cobble.png",
+      "expectedSha256": "76e565a36e2b72b72932d6333758eb2747c116105cdac3383b3f70b2b261fc95",
+      "actualSha256": "76e565a36e2b72b72932d6333758eb2747c116105cdac3383b3f70b2b261fc95",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4/selected-private/connected-soil.png",
+      "expectedSha256": "1f66ee0b4d1e281c196488b2377349bd841eb609f99f9c6a9c37891eaee00cca",
+      "actualSha256": "1f66ee0b4d1e281c196488b2377349bd841eb609f99f9c6a9c37891eaee00cca",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4/selected-private/ov4_fern_a04.png",
+      "expectedSha256": "1d2d88f867bb96dcf81807c8e5be27fbc52321708f9e588c0f4576af50c71c34",
+      "actualSha256": "1d2d88f867bb96dcf81807c8e5be27fbc52321708f9e588c0f4576af50c71c34",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4/selected-private/ov4_leaf_tree_a04.png",
+      "expectedSha256": "3ff7b8b2ed1700eb58b656055e5376c69b0683dc4cae41a635bfd3eec589a585",
+      "actualSha256": "3ff7b8b2ed1700eb58b656055e5376c69b0683dc4cae41a635bfd3eec589a585",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4/selected-private/ov4_low_bush_a04.png",
+      "expectedSha256": "fb0e48d431182a5285b27e1294c368cc424a2b51014d6f3f98eae88328fa474a",
+      "actualSha256": "fb0e48d431182a5285b27e1294c368cc424a2b51014d6f3f98eae88328fa474a",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4/selected-private/ov4_pine_tree_a04.png",
+      "expectedSha256": "f96211e08008028ec6dd736f2ac3003ffe440220e28b371d54fbba95792fee5a",
+      "actualSha256": "f96211e08008028ec6dd736f2ac3003ffe440220e28b371d54fbba95792fee5a",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4/selected-private/ov4_pink_flower_a04.png",
+      "expectedSha256": "1a6e5c89ce7c4f58f177c20a4a0352ca59ec4528bbf1211394616351368fe1f0",
+      "actualSha256": "1a6e5c89ce7c4f58f177c20a4a0352ca59ec4528bbf1211394616351368fe1f0",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4/selected-private/ov4_reeds_a04.png",
+      "expectedSha256": "0d9c893ac0a47d065c189ec0b3f91bdbb5061ff37b3bdf09fdea5ec786c2f4b5",
+      "actualSha256": "0d9c893ac0a47d065c189ec0b3f91bdbb5061ff37b3bdf09fdea5ec786c2f4b5",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4/selected-private/ov4_round_bush_a04.png",
+      "expectedSha256": "de84b53fe6b9bdce241c15e687127bdf5c183930bb19229cb7152ad258fd79aa",
+      "actualSha256": "de84b53fe6b9bdce241c15e687127bdf5c183930bb19229cb7152ad258fd79aa",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4/selected-private/ov4_small_sprig_a04.png",
+      "expectedSha256": "4044d78abff1ee8305719f05ce3b299c49135022302e86dda7b41894a4a4b65d",
+      "actualSha256": "4044d78abff1ee8305719f05ce3b299c49135022302e86dda7b41894a4a4b65d",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4/selected-private/ov4_wood_bench_a04.png",
+      "expectedSha256": "2e611370a36a9d3b4e26b7bbdeb39b43e2e08cfc4bb3215316a5bd069673b5dd",
+      "actualSha256": "2e611370a36a9d3b4e26b7bbdeb39b43e2e08cfc4bb3215316a5bd069673b5dd",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4/selected-private/ov4_wood_table_a04.png",
+      "expectedSha256": "e3d3a261396ea124cf6e55fdfb372bc70065c12d98f97ab8188386755dadebb5",
+      "actualSha256": "e3d3a261396ea124cf6e55fdfb372bc70065c12d98f97ab8188386755dadebb5",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4/selected-private/ov4_young_tree_a04.png",
+      "expectedSha256": "25f3762b3b45d026d1f1a01a44a9ebc79f07b4bc898ce0c21cbe809a461f48bf",
+      "actualSha256": "25f3762b3b45d026d1f1a01a44a9ebc79f07b4bc898ce0c21cbe809a461f48bf",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4/source-provenance.json",
+      "expectedSha256": "9030ad6282160fcc6ad6cd96a1ac0f4b7453dba71bbb23d59cb7af325e9d0c26",
+      "actualSha256": "9030ad6282160fcc6ad6cd96a1ac0f4b7453dba71bbb23d59cb7af325e9d0c26",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4_assets/asset-registry.json",
+      "expectedSha256": "c1feb3d365aa3b72b42f77956fcb4c2c62db70364239a3d1e8893d05dccd590c",
+      "actualSha256": "c1feb3d365aa3b72b42f77956fcb4c2c62db70364239a3d1e8893d05dccd590c",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4_assets/building-alpha-and-door-check.json",
+      "expectedSha256": "bb79c75d648ee0c58703d9a0b1ea13a0357164deb2aeade7a6d8eb1dcf403c11",
+      "actualSha256": "bb79c75d648ee0c58703d9a0b1ea13a0357164deb2aeade7a6d8eb1dcf403c11",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4_assets/building-instance-map.json",
+      "expectedSha256": "ff1b27f548595952c5410ede55c6b66676889ce1c70359ecb415c0720f3ac6a9",
+      "actualSha256": "ff1b27f548595952c5410ede55c6b66676889ce1c70359ecb415c0720f3ac6a9",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4_assets/png/ov4_home_south_a04.png",
+      "expectedSha256": "e435cdc0c7b148da989c61bacf2d4f177dc9cec40d723ae57c90da0623cdafc2",
+      "actualSha256": "e435cdc0c7b148da989c61bacf2d4f177dc9cec40d723ae57c90da0623cdafc2",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4_assets/png/ov4_home_south_shadow_a04.png",
+      "expectedSha256": "7cd52ed350050ed8cd7a18b81515fd85547787154ad2867696bc86fc596c97ff",
+      "actualSha256": "7cd52ed350050ed8cd7a18b81515fd85547787154ad2867696bc86fc596c97ff",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4_assets/png/ov4_home_west_a04.png",
+      "expectedSha256": "b78811e5fbf5e1cabc9a9c4d7041cf09577ad568ce2239e0facd8871200c3b24",
+      "actualSha256": "b78811e5fbf5e1cabc9a9c4d7041cf09577ad568ce2239e0facd8871200c3b24",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4_assets/png/ov4_home_west_shadow_a04.png",
+      "expectedSha256": "a25728b388cf6beb0e38a11e3f7980c9fe12bd72c57bd820816370625329260b",
+      "actualSha256": "a25728b388cf6beb0e38a11e3f7980c9fe12bd72c57bd820816370625329260b",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4_assets/png/ov4_inn_a04.png",
+      "expectedSha256": "123fcf277d97cd60f2949bf49f1edce10d8850ea9ddb3cc1db40c568f1dd291c",
+      "actualSha256": "123fcf277d97cd60f2949bf49f1edce10d8850ea9ddb3cc1db40c568f1dd291c",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4_assets/png/ov4_inn_shadow_a04.png",
+      "expectedSha256": "3db6c3cb2683a2fa8eeb11439739d4afaa64ea9173981beb42aba00e23b687ea",
+      "actualSha256": "3db6c3cb2683a2fa8eeb11439739d4afaa64ea9173981beb42aba00e23b687ea",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4_assets/png/ov4_shop_a04.png",
+      "expectedSha256": "b0459f5b3f426a42a2d6f8b08a0817f4a5ea2545f298202945ff82cbb58bcdd5",
+      "actualSha256": "b0459f5b3f426a42a2d6f8b08a0817f4a5ea2545f298202945ff82cbb58bcdd5",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4_assets/png/ov4_shop_shadow_a04.png",
+      "expectedSha256": "a25728b388cf6beb0e38a11e3f7980c9fe12bd72c57bd820816370625329260b",
+      "actualSha256": "a25728b388cf6beb0e38a11e3f7980c9fe12bd72c57bd820816370625329260b",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4_assets/png/ov4_workshop_a04.png",
+      "expectedSha256": "98a2ed9021036e2847b58a1bba2686011ef07aa31f758b2aaadcfa23566207f1",
+      "actualSha256": "98a2ed9021036e2847b58a1bba2686011ef07aa31f758b2aaadcfa23566207f1",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4_assets/png/ov4_workshop_shadow_a04.png",
+      "expectedSha256": "ad62da635abb9ebe51b3244037a385b6773cf149081b9fb30455252c748448f5",
+      "actualSha256": "ad62da635abb9ebe51b3244037a385b6773cf149081b9fb30455252c748448f5",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4_assets/source-pixel-validation.json",
+      "expectedSha256": "8fa5263064239842e013a1067e777b642f6bda056298de37bfaea00493c62fba",
+      "actualSha256": "8fa5263064239842e013a1067e777b642f6bda056298de37bfaea00493c62fba",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4_assets/source-receipt.json",
+      "expectedSha256": "9dcb3679e940deaeffe95f1832456d442609161de4f38bbf01c5ada371d56169",
+      "actualSha256": "9dcb3679e940deaeffe95f1832456d442609161de4f38bbf01c5ada371d56169",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4_interiors/area-and-material-review.json",
+      "expectedSha256": "64e5d3cf85fb52f6bc1d541ad4d1790227dff04e22f68c425714f7c75d0ceb91",
+      "actualSha256": "64e5d3cf85fb52f6bc1d541ad4d1790227dff04e22f68c425714f7c75d0ceb91",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4_interiors/asset-registry.json",
+      "expectedSha256": "4dfaa751bf013ca27fff0330fb98e3127d3dae79eeb25987e9e3286166f910fd",
+      "actualSha256": "4dfaa751bf013ca27fff0330fb98e3127d3dae79eeb25987e9e3286166f910fd",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4_interiors/door-contract.json",
+      "expectedSha256": "65247de6cab718eb31556268c53c2fcb0f4a8198a068380a0d7c7f2de72a7e64",
+      "actualSha256": "65247de6cab718eb31556268c53c2fcb0f4a8198a068380a0d7c7f2de72a7e64",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4_interiors/interior-manifest.json",
+      "expectedSha256": "6f7e223bde4195bf2f4275bfe6d6976cd7e156a108ce0b2a1fbb04d335760e9b",
+      "actualSha256": "6f7e223bde4195bf2f4275bfe6d6976cd7e156a108ce0b2a1fbb04d335760e9b",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4_interiors/oakvalley_home_south_interior/asset-registry.json",
+      "expectedSha256": "da02b25d56a74150ea1670ef50f41d94ae0699352379dbccdd5f8f76f5f9e08a",
+      "actualSha256": "da02b25d56a74150ea1670ef50f41d94ae0699352379dbccdd5f8f76f5f9e08a",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4_interiors/oakvalley_home_south_interior/bundle.json",
+      "expectedSha256": "24bccfbe733ce0881d11ac01c950720c3fa9b1404b972d614ad7c3281f2f8179",
+      "actualSha256": "24bccfbe733ce0881d11ac01c950720c3fa9b1404b972d614ad7c3281f2f8179",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4_interiors/oakvalley_home_south_interior/geometry-qa.json",
+      "expectedSha256": "f3dacb9d5ffe092b5021d583c8282a9e7651530d023d65427080b6841090e187",
+      "actualSha256": "f3dacb9d5ffe092b5021d583c8282a9e7651530d023d65427080b6841090e187",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4_interiors/oakvalley_home_south_interior/map.json",
+      "expectedSha256": "22721adaf1ee9a44cf09ea29bdfd7a0ed6ea43454b033b529106277e29be759c",
+      "actualSha256": "22721adaf1ee9a44cf09ea29bdfd7a0ed6ea43454b033b529106277e29be759c",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4_interiors/oakvalley_home_south_interior/overview.png",
+      "expectedSha256": "b0827b4058d2ecb89af6c3a475710bec94366349d2391e3fa59743245d89e17c",
+      "actualSha256": "b0827b4058d2ecb89af6c3a475710bec94366349d2391e3fa59743245d89e17c",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4_interiors/oakvalley_home_south_interior/qa-waypoints.json",
+      "expectedSha256": "0f8f6806fbe081b286aca8517742f133376de2468149c69e746dd148edb4f8fa",
+      "actualSha256": "0f8f6806fbe081b286aca8517742f133376de2468149c69e746dd148edb4f8fa",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4_interiors/oakvalley_home_south_interior/room-preview.png",
+      "expectedSha256": "9412d00b85c3296299e58541582420a48d8b34481a79a3d23568cadd71bd2195",
+      "actualSha256": "9412d00b85c3296299e58541582420a48d8b34481a79a3d23568cadd71bd2195",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4_interiors/oakvalley_home_south_interior/source-receipt.json",
+      "expectedSha256": "369f0bf3ebb7bf551d01cc34c53e63a892eb4325ec99b011c981506d2529cf07",
+      "actualSha256": "369f0bf3ebb7bf551d01cc34c53e63a892eb4325ec99b011c981506d2529cf07",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4_interiors/oakvalley_home_west_interior/asset-registry.json",
+      "expectedSha256": "56f36804124efd4f293c24abef50afd030c8c7b81b372d8873ed7052716d04f7",
+      "actualSha256": "56f36804124efd4f293c24abef50afd030c8c7b81b372d8873ed7052716d04f7",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4_interiors/oakvalley_home_west_interior/bundle.json",
+      "expectedSha256": "dad984c83725bd252cd481a2f11f7a811661454c5f15aa801200d611cb4f5a0e",
+      "actualSha256": "dad984c83725bd252cd481a2f11f7a811661454c5f15aa801200d611cb4f5a0e",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4_interiors/oakvalley_home_west_interior/geometry-qa.json",
+      "expectedSha256": "9893d60c81c95d7c50759115a10db046f8086f7d7cca2d9d1cf98ed75bf839b9",
+      "actualSha256": "9893d60c81c95d7c50759115a10db046f8086f7d7cca2d9d1cf98ed75bf839b9",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4_interiors/oakvalley_home_west_interior/map.json",
+      "expectedSha256": "4576d272f155b033f182e8f4a561bc7edf7a2c142cf7a7f33a6bae3725d232aa",
+      "actualSha256": "4576d272f155b033f182e8f4a561bc7edf7a2c142cf7a7f33a6bae3725d232aa",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4_interiors/oakvalley_home_west_interior/overview.png",
+      "expectedSha256": "29e0f3e41ad6f8704bd003104ab743eb0daeb9d6df383d650f8314f69b3c63ad",
+      "actualSha256": "29e0f3e41ad6f8704bd003104ab743eb0daeb9d6df383d650f8314f69b3c63ad",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4_interiors/oakvalley_home_west_interior/qa-waypoints.json",
+      "expectedSha256": "dcd4f7ebc19b8ae1155fb55a4953418c30c5101a39a21197d8235e65dbab2a96",
+      "actualSha256": "dcd4f7ebc19b8ae1155fb55a4953418c30c5101a39a21197d8235e65dbab2a96",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4_interiors/oakvalley_home_west_interior/room-preview.png",
+      "expectedSha256": "b4ab4fceefe0b828c6c1b8a9d0160fa1276567dd2d98ee151f6796e4294df0a4",
+      "actualSha256": "b4ab4fceefe0b828c6c1b8a9d0160fa1276567dd2d98ee151f6796e4294df0a4",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4_interiors/oakvalley_home_west_interior/source-receipt.json",
+      "expectedSha256": "22e344f0d5863cd25b86826e565bb607fe9532facb6bcefeb08f9f7cd0ba70b1",
+      "actualSha256": "22e344f0d5863cd25b86826e565bb607fe9532facb6bcefeb08f9f7cd0ba70b1",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4_interiors/oakvalley_inn_interior/asset-registry.json",
+      "expectedSha256": "5e4c0634da28c2c14f286e30a9134e66c6df79882220082cf1af3b635d771f27",
+      "actualSha256": "5e4c0634da28c2c14f286e30a9134e66c6df79882220082cf1af3b635d771f27",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4_interiors/oakvalley_inn_interior/bundle.json",
+      "expectedSha256": "eee0e3dc5c978f5ac79caa9cefb3151734db6e95f1cfeec7933148da97f590e6",
+      "actualSha256": "eee0e3dc5c978f5ac79caa9cefb3151734db6e95f1cfeec7933148da97f590e6",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4_interiors/oakvalley_inn_interior/geometry-qa.json",
+      "expectedSha256": "35ada331cd3f453b7c9e40d4ad2456ec3cd37c2e6f74f52045adb2496c11e8f3",
+      "actualSha256": "35ada331cd3f453b7c9e40d4ad2456ec3cd37c2e6f74f52045adb2496c11e8f3",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4_interiors/oakvalley_inn_interior/map.json",
+      "expectedSha256": "fe7f3ea9df20208eebcfbb605a4f3a18cbc4a48f9bf5a16e747213cb71d9e178",
+      "actualSha256": "fe7f3ea9df20208eebcfbb605a4f3a18cbc4a48f9bf5a16e747213cb71d9e178",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4_interiors/oakvalley_inn_interior/overview.png",
+      "expectedSha256": "4e29154d4d731f846bd0ff5664dd116d58098512fd08af0c08eefa199ca319f9",
+      "actualSha256": "4e29154d4d731f846bd0ff5664dd116d58098512fd08af0c08eefa199ca319f9",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4_interiors/oakvalley_inn_interior/qa-waypoints.json",
+      "expectedSha256": "149e7d6ba395bd7596220d357587439c5cdd9768bb43eb054a820c33c06e17a0",
+      "actualSha256": "149e7d6ba395bd7596220d357587439c5cdd9768bb43eb054a820c33c06e17a0",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4_interiors/oakvalley_inn_interior/room-preview.png",
+      "expectedSha256": "8bb0f01bf0283e582fc965dfaf18f9f6fb5440731256e75c2aa86b09f5713fc6",
+      "actualSha256": "8bb0f01bf0283e582fc965dfaf18f9f6fb5440731256e75c2aa86b09f5713fc6",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4_interiors/oakvalley_inn_interior/source-receipt.json",
+      "expectedSha256": "96c06e73b304448e84bf1fd279de33a818d58f8f119204fd5bb42b81bae64590",
+      "actualSha256": "96c06e73b304448e84bf1fd279de33a818d58f8f119204fd5bb42b81bae64590",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4_interiors/oakvalley_shop_interior/asset-registry.json",
+      "expectedSha256": "87b222ef22258d4fe577dfa599260de4915b3627bb74459db286d7ebc2cf08e2",
+      "actualSha256": "87b222ef22258d4fe577dfa599260de4915b3627bb74459db286d7ebc2cf08e2",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4_interiors/oakvalley_shop_interior/bundle.json",
+      "expectedSha256": "f86896d61c914648f2e074b0866f25cb649d852099f86c206a17d988ed701e12",
+      "actualSha256": "f86896d61c914648f2e074b0866f25cb649d852099f86c206a17d988ed701e12",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4_interiors/oakvalley_shop_interior/geometry-qa.json",
+      "expectedSha256": "2130ab5002eaa30ce8ebfd5521b353435d27f6efa95caee42803c860096bfab3",
+      "actualSha256": "2130ab5002eaa30ce8ebfd5521b353435d27f6efa95caee42803c860096bfab3",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4_interiors/oakvalley_shop_interior/map.json",
+      "expectedSha256": "e1d89f7d8de746b27dfc83da1084ae34bd70740959bb4f92ab2dcfc69ea6976f",
+      "actualSha256": "e1d89f7d8de746b27dfc83da1084ae34bd70740959bb4f92ab2dcfc69ea6976f",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4_interiors/oakvalley_shop_interior/overview.png",
+      "expectedSha256": "9febb35dcedb4252773997dd90c4a684f14bad6c80ef2956dc178904951fe42c",
+      "actualSha256": "9febb35dcedb4252773997dd90c4a684f14bad6c80ef2956dc178904951fe42c",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4_interiors/oakvalley_shop_interior/qa-waypoints.json",
+      "expectedSha256": "4ec1d5f334f7d951896d5fc00845eccd0d1fa178ceb16cc614b32e787d6a01a0",
+      "actualSha256": "4ec1d5f334f7d951896d5fc00845eccd0d1fa178ceb16cc614b32e787d6a01a0",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4_interiors/oakvalley_shop_interior/room-preview.png",
+      "expectedSha256": "82091a5801141475fdcf1fe28e256225ec9a2da086e89411df9c142e0e72ed58",
+      "actualSha256": "82091a5801141475fdcf1fe28e256225ec9a2da086e89411df9c142e0e72ed58",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4_interiors/oakvalley_shop_interior/source-receipt.json",
+      "expectedSha256": "6bda5b2855490bd2f10ba38b692761d53ab223c131d1dc5374b4432c5b66680a",
+      "actualSha256": "6bda5b2855490bd2f10ba38b692761d53ab223c131d1dc5374b4432c5b66680a",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4_interiors/oakvalley_workshop_interior/asset-registry.json",
+      "expectedSha256": "9f1223e71406e7aea1514d3fbac06811ac4c3e46205a82cc61017dbdd04331a5",
+      "actualSha256": "9f1223e71406e7aea1514d3fbac06811ac4c3e46205a82cc61017dbdd04331a5",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4_interiors/oakvalley_workshop_interior/bundle.json",
+      "expectedSha256": "80daa9f142eb6e9987addc3e52dbdea9aca8dbd1e39eca97154e7ddb804cdef9",
+      "actualSha256": "80daa9f142eb6e9987addc3e52dbdea9aca8dbd1e39eca97154e7ddb804cdef9",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4_interiors/oakvalley_workshop_interior/geometry-qa.json",
+      "expectedSha256": "c4052c11d7f95688e56ed0622dc1b9a9003e934226818e12789c6b37534fb914",
+      "actualSha256": "c4052c11d7f95688e56ed0622dc1b9a9003e934226818e12789c6b37534fb914",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4_interiors/oakvalley_workshop_interior/map.json",
+      "expectedSha256": "5e1711053e2ff3b4d9d56fdcf1206b352c967818efcfe3b9ea4c788f6172ae70",
+      "actualSha256": "5e1711053e2ff3b4d9d56fdcf1206b352c967818efcfe3b9ea4c788f6172ae70",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4_interiors/oakvalley_workshop_interior/overview.png",
+      "expectedSha256": "1d39aa6e276a18ed1721726333811c8f9f05d63fbcfcc9bc4f3f399a26069ca1",
+      "actualSha256": "1d39aa6e276a18ed1721726333811c8f9f05d63fbcfcc9bc4f3f399a26069ca1",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4_interiors/oakvalley_workshop_interior/qa-waypoints.json",
+      "expectedSha256": "05fddf2cc6d39fd9b35c8caf393b572e42800a76d25dfe449ff136f0f226fd5c",
+      "actualSha256": "05fddf2cc6d39fd9b35c8caf393b572e42800a76d25dfe449ff136f0f226fd5c",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4_interiors/oakvalley_workshop_interior/room-preview.png",
+      "expectedSha256": "74eec54098bf6812a3fdf558ee1c7bb553c75dbf02841a10e9b1f812a5883c49",
+      "actualSha256": "74eec54098bf6812a3fdf558ee1c7bb553c75dbf02841a10e9b1f812a5883c49",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4_interiors/oakvalley_workshop_interior/source-receipt.json",
+      "expectedSha256": "c985253278e8f656b04890f86d33d3580facb19bc6f8a18993fb1bb3e8c10f44",
+      "actualSha256": "c985253278e8f656b04890f86d33d3580facb19bc6f8a18993fb1bb3e8c10f44",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4_interiors/qa-waypoints.json",
+      "expectedSha256": "57302fbca1c5d6142469fc49479479f61024c00d1877b3e3c1a14100389b0ee0",
+      "actualSha256": "57302fbca1c5d6142469fc49479479f61024c00d1877b3e3c1a14100389b0ee0",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4_interiors/source-pixel-validation.json",
+      "expectedSha256": "48a9917efc148620990df078efbeee9fd6a30f4f74977bde2f27c9b930a729cb",
+      "actualSha256": "48a9917efc148620990df078efbeee9fd6a30f4f74977bde2f27c9b930a729cb",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4_interiors/source-receipt.json",
+      "expectedSha256": "ff8dcaf755f59b7999831da08817bde27768de0a6665e4a44c56bb7cd282e773",
+      "actualSha256": "ff8dcaf755f59b7999831da08817bde27768de0a6665e4a44c56bb7cd282e773",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4_interiors/sprites/adv_archer.png",
+      "expectedSha256": "e17257d87007bfb0fa039b2b737383485d98d98ef1f048b73162791712a18428",
+      "actualSha256": "e17257d87007bfb0fa039b2b737383485d98d98ef1f048b73162791712a18428",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4_interiors/sprites/adv_rogue.png",
+      "expectedSha256": "f0fe7c918db336c73915ca2045420430514455557764ed7b4f65e08f1416cc4c",
+      "actualSha256": "f0fe7c918db336c73915ca2045420430514455557764ed7b4f65e08f1416cc4c",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4_interiors/sprites/ovi3_anvil_station.png",
+      "expectedSha256": "f16faa3e07a3c904fa73c3a9843b6cdcc3f75bf663c1d69dc064d4b31d4b7e11",
+      "actualSha256": "f16faa3e07a3c904fa73c3a9843b6cdcc3f75bf663c1d69dc064d4b31d4b7e11",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4_interiors/sprites/ovi3_barrel.png",
+      "expectedSha256": "4f282d21a030c8b3d33289a15a60566ba69d632e87d48f912753ec53d9c0e476",
+      "actualSha256": "4f282d21a030c8b3d33289a15a60566ba69d632e87d48f912753ec53d9c0e476",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4_interiors/sprites/ovi3_basket.png",
+      "expectedSha256": "25b97e2b44a95462c85fe66d68c28d3ac189cf18dc411432199da019d00d7378",
+      "actualSha256": "25b97e2b44a95462c85fe66d68c28d3ac189cf18dc411432199da019d00d7378",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4_interiors/sprites/ovi3_bed_single.png",
+      "expectedSha256": "35935b583327d7dc16b5a239e27bc2acc62b6b6287c4a3894e18facb95ef62e3",
+      "actualSha256": "35935b583327d7dc16b5a239e27bc2acc62b6b6287c4a3894e18facb95ef62e3",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4_interiors/sprites/ovi3_bed_wide.png",
+      "expectedSha256": "0d5e2478b0c3e030036dd1b4735dcd6b04808ccc4d909b3a929dc0b88565c0e2",
+      "actualSha256": "0d5e2478b0c3e030036dd1b4735dcd6b04808ccc4d909b3a929dc0b88565c0e2",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4_interiors/sprites/ovi3_bench.png",
+      "expectedSha256": "669243b145bced10b70d05595ba9de848aeb4c78073357a05ea08305070e6078",
+      "actualSha256": "669243b145bced10b70d05595ba9de848aeb4c78073357a05ea08305070e6078",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4_interiors/sprites/ovi3_brick_furnace.png",
+      "expectedSha256": "86342dd7b2e7bd778f38893f04f2e2977ddc6ebd85bb1734072bf7bb952a24d4",
+      "actualSha256": "86342dd7b2e7bd778f38893f04f2e2977ddc6ebd85bb1734072bf7bb952a24d4",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4_interiors/sprites/ovi3_chair.png",
+      "expectedSha256": "b537fa868592d2e33a5f987bc720cff20b4e100993e8b12fa9a0884485c09e0f",
+      "actualSha256": "b537fa868592d2e33a5f987bc720cff20b4e100993e8b12fa9a0884485c09e0f",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4_interiors/sprites/ovi3_chair_small.png",
+      "expectedSha256": "16b08e62e73e332ed28e426ac3f4c960c7f257a1240244fb7f1455ebdbbb4b09",
+      "actualSha256": "16b08e62e73e332ed28e426ac3f4c960c7f257a1240244fb7f1455ebdbbb4b09",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4_interiors/sprites/ovi3_chest.png",
+      "expectedSha256": "89e2a64ea42b83ab6376b85a2d8620360fe015340ad53edd9e7520c607a7254b",
+      "actualSha256": "89e2a64ea42b83ab6376b85a2d8620360fe015340ad53edd9e7520c607a7254b",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4_interiors/sprites/ovi3_dining_set.png",
+      "expectedSha256": "10e043639767b0f832832c21379f209e01c344603c031a4efc97d9701ba16256",
+      "actualSha256": "10e043639767b0f832832c21379f209e01c344603c031a4efc97d9701ba16256",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4_interiors/sprites/ovi3_exit_door.png",
+      "expectedSha256": "844fd5d24f22f96bf3533d8c5f752aeda260c261e6a1d7f04efc802d6ebe32ee",
+      "actualSha256": "844fd5d24f22f96bf3533d8c5f752aeda260c261e6a1d7f04efc802d6ebe32ee",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4_interiors/sprites/ovi3_floor_parquet_0.png",
+      "expectedSha256": "368b2d35af3a2a6295030abd3edbd40fa379a86541259838076a7b76be7bf361",
+      "actualSha256": "368b2d35af3a2a6295030abd3edbd40fa379a86541259838076a7b76be7bf361",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4_interiors/sprites/ovi3_floor_parquet_1.png",
+      "expectedSha256": "d0b6b41bc2f89d42ae225daec8ca49fdedf93ea4da221e9113620746c204554f",
+      "actualSha256": "d0b6b41bc2f89d42ae225daec8ca49fdedf93ea4da221e9113620746c204554f",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4_interiors/sprites/ovi3_floor_parquet_2.png",
+      "expectedSha256": "85f0accbdc71335b04f3770bc1ecd432d72bd005a2bc251dbd53eac0b992de9b",
+      "actualSha256": "85f0accbdc71335b04f3770bc1ecd432d72bd005a2bc251dbd53eac0b992de9b",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4_interiors/sprites/ovi3_floor_parquet_3.png",
+      "expectedSha256": "d0b6b41bc2f89d42ae225daec8ca49fdedf93ea4da221e9113620746c204554f",
+      "actualSha256": "d0b6b41bc2f89d42ae225daec8ca49fdedf93ea4da221e9113620746c204554f",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4_interiors/sprites/ovi3_floor_parquet_4.png",
+      "expectedSha256": "85f0accbdc71335b04f3770bc1ecd432d72bd005a2bc251dbd53eac0b992de9b",
+      "actualSha256": "85f0accbdc71335b04f3770bc1ecd432d72bd005a2bc251dbd53eac0b992de9b",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4_interiors/sprites/ovi3_floor_parquet_5.png",
+      "expectedSha256": "368b2d35af3a2a6295030abd3edbd40fa379a86541259838076a7b76be7bf361",
+      "actualSha256": "368b2d35af3a2a6295030abd3edbd40fa379a86541259838076a7b76be7bf361",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4_interiors/sprites/ovi3_floor_stone.png",
+      "expectedSha256": "0e16e2f979f09fe884081fe4a0f4c8835d82b330c229da2ce604e49ce3d7e403",
+      "actualSha256": "0e16e2f979f09fe884081fe4a0f4c8835d82b330c229da2ce604e49ce3d7e403",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4_interiors/sprites/ovi3_floor_wood_0.png",
+      "expectedSha256": "6350dbaf096cb534698606ca69fd5b2c866770a67f1b1ef86a2a62097e5533ed",
+      "actualSha256": "6350dbaf096cb534698606ca69fd5b2c866770a67f1b1ef86a2a62097e5533ed",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4_interiors/sprites/ovi3_floor_wood_1.png",
+      "expectedSha256": "5bdfcf06ecc752d4a2cf147b3e579c27f2e1e376cc7c2d642cadd61455ca999f",
+      "actualSha256": "5bdfcf06ecc752d4a2cf147b3e579c27f2e1e376cc7c2d642cadd61455ca999f",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4_interiors/sprites/ovi3_floor_wood_2.png",
+      "expectedSha256": "6350dbaf096cb534698606ca69fd5b2c866770a67f1b1ef86a2a62097e5533ed",
+      "actualSha256": "6350dbaf096cb534698606ca69fd5b2c866770a67f1b1ef86a2a62097e5533ed",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4_interiors/sprites/ovi3_floor_wood_3.png",
+      "expectedSha256": "6350dbaf096cb534698606ca69fd5b2c866770a67f1b1ef86a2a62097e5533ed",
+      "actualSha256": "6350dbaf096cb534698606ca69fd5b2c866770a67f1b1ef86a2a62097e5533ed",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4_interiors/sprites/ovi3_floor_wood_4.png",
+      "expectedSha256": "5bdfcf06ecc752d4a2cf147b3e579c27f2e1e376cc7c2d642cadd61455ca999f",
+      "actualSha256": "5bdfcf06ecc752d4a2cf147b3e579c27f2e1e376cc7c2d642cadd61455ca999f",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4_interiors/sprites/ovi3_floor_wood_5.png",
+      "expectedSha256": "6350dbaf096cb534698606ca69fd5b2c866770a67f1b1ef86a2a62097e5533ed",
+      "actualSha256": "6350dbaf096cb534698606ca69fd5b2c866770a67f1b1ef86a2a62097e5533ed",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4_interiors/sprites/ovi3_floor_wood_6.png",
+      "expectedSha256": "6350dbaf096cb534698606ca69fd5b2c866770a67f1b1ef86a2a62097e5533ed",
+      "actualSha256": "6350dbaf096cb534698606ca69fd5b2c866770a67f1b1ef86a2a62097e5533ed",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4_interiors/sprites/ovi3_floor_wood_7.png",
+      "expectedSha256": "5bdfcf06ecc752d4a2cf147b3e579c27f2e1e376cc7c2d642cadd61455ca999f",
+      "actualSha256": "5bdfcf06ecc752d4a2cf147b3e579c27f2e1e376cc7c2d642cadd61455ca999f",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4_interiors/sprites/ovi3_floor_wood_8.png",
+      "expectedSha256": "6350dbaf096cb534698606ca69fd5b2c866770a67f1b1ef86a2a62097e5533ed",
+      "actualSha256": "6350dbaf096cb534698606ca69fd5b2c866770a67f1b1ef86a2a62097e5533ed",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4_interiors/sprites/ovi3_hearth.png",
+      "expectedSha256": "e3805a09543b4b0b198a396702f21dcff50432248a582761ae3398657706f0bb",
+      "actualSha256": "e3805a09543b4b0b198a396702f21dcff50432248a582761ae3398657706f0bb",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4_interiors/sprites/ovi3_leaf_pot.png",
+      "expectedSha256": "5bea579f81fdc2afc4f108138cace2c538e19aba802704b9cfb0d3f3fda88b8f",
+      "actualSha256": "5bea579f81fdc2afc4f108138cace2c538e19aba802704b9cfb0d3f3fda88b8f",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4_interiors/sprites/ovi3_logs.png",
+      "expectedSha256": "b475c8de7ad26987d8fa4575ff7af01c43ec115fb2f2daa93f72180a8f55bc97",
+      "actualSha256": "b475c8de7ad26987d8fa4575ff7af01c43ec115fb2f2daa93f72180a8f55bc97",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4_interiors/sprites/ovi3_manual_workbench.png",
+      "expectedSha256": "a28d5e6726917f397200278f3c7e2474e85477018cafa1d6cad095e48c489217",
+      "actualSha256": "a28d5e6726917f397200278f3c7e2474e85477018cafa1d6cad095e48c489217",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4_interiors/sprites/ovi3_pantry.png",
+      "expectedSha256": "28ac99c2b82992d6d12e3cddcda5c6d7d8a108f0cb4d1c67fa8ab52985a3df30",
+      "actualSha256": "28ac99c2b82992d6d12e3cddcda5c6d7d8a108f0cb4d1c67fa8ab52985a3df30",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4_interiors/sprites/ovi3_reading_desk.png",
+      "expectedSha256": "0838b6009573a3399757eb3e5553f5ad947b55b95d74944cc4e664856765c61f",
+      "actualSha256": "0838b6009573a3399757eb3e5553f5ad947b55b95d74944cc4e664856765c61f",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4_interiors/sprites/ovi3_rug_small.png",
+      "expectedSha256": "538567df0ccd3c8cc3aff44d24b96dd26584576e965b8dcbc877c14f60d88749",
+      "actualSha256": "538567df0ccd3c8cc3aff44d24b96dd26584576e965b8dcbc877c14f60d88749",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4_interiors/sprites/ovi3_sawing.png",
+      "expectedSha256": "f2edcefac8369ebbd305ee868ff179bbccf46636d223371b8cfd6b8e78e119e8",
+      "actualSha256": "f2edcefac8369ebbd305ee868ff179bbccf46636d223371b8cfd6b8e78e119e8",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4_interiors/sprites/ovi3_shelf.png",
+      "expectedSha256": "3fc102033e32641511c6506e2be671a37548ffd4160021784918577e8fd23364",
+      "actualSha256": "3fc102033e32641511c6506e2be671a37548ffd4160021784918577e8fd23364",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4_interiors/sprites/ovi3_stool.png",
+      "expectedSha256": "32543ae49bde780e067f6ff26c25e5d6b19bf2c2a371a07722138c57edf3cdf2",
+      "actualSha256": "32543ae49bde780e067f6ff26c25e5d6b19bf2c2a371a07722138c57edf3cdf2",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4_interiors/sprites/ovi3_table_long.png",
+      "expectedSha256": "e9d5866ea586b9ad4622b2f7ae8aa87e227abe08817af71d856b93bacda5173f",
+      "actualSha256": "e9d5866ea586b9ad4622b2f7ae8aa87e227abe08817af71d856b93bacda5173f",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4_interiors/sprites/ovi3_table_round.png",
+      "expectedSha256": "80adaa8a55b8f017f9bd6b223b40d1954257ed60d7a3dccc4fdc1af820194cec",
+      "actualSha256": "80adaa8a55b8f017f9bd6b223b40d1954257ed60d7a3dccc4fdc1af820194cec",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4_interiors/sprites/ovi3_wall_cream.png",
+      "expectedSha256": "7643bd044d3b1340f1e4e7ff81a9b930708497a7c3a5c114f396a0ec3995ed9b",
+      "actualSha256": "7643bd044d3b1340f1e4e7ff81a9b930708497a7c3a5c114f396a0ec3995ed9b",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4_interiors/sprites/ovi3_wall_cutaway.png",
+      "expectedSha256": "c0de92ed04b66433456f97866041fedbdec85276ad91bc7a46486c3b2344ff74",
+      "actualSha256": "c0de92ed04b66433456f97866041fedbdec85276ad91bc7a46486c3b2344ff74",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4_interiors/sprites/ovi3_wall_side.png",
+      "expectedSha256": "526135148b71c838b08343f5a83ccaf518e94226c121d283c5b0d9a7c056bced",
+      "actualSha256": "526135148b71c838b08343f5a83ccaf518e94226c121d283c5b0d9a7c056bced",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4_interiors/sprites/ovi3_wall_timber.png",
+      "expectedSha256": "f507c3343fef339c7aa7e492c4dc0e925c85e3de4bc9f93444737e773100b3a2",
+      "actualSha256": "f507c3343fef339c7aa7e492c4dc0e925c85e3de4bc9f93444737e773100b3a2",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4_interiors/sprites/ovi3_wares_shelf.png",
+      "expectedSha256": "7a599161720dbb3e7adbf5e5e2b1955bf044ca5be6406a64fe720eb88b70524e",
+      "actualSha256": "7a599161720dbb3e7adbf5e5e2b1955bf044ca5be6406a64fe720eb88b70524e",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4_interiors/sprites/ovi3_window.png",
+      "expectedSha256": "09b872ec47a9e7741ed0dc08a912001a72a6051b50dcacb1bbd8881a257d8b49",
+      "actualSha256": "09b872ec47a9e7741ed0dc08a912001a72a6051b50dcacb1bbd8881a257d8b49",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4_interiors/sprites/ovi3_window_shutters.png",
+      "expectedSha256": "b7afb4150b8a7e417f8360399e0ff072ab490b194d88fd6183ccac744cde7ff3",
+      "actualSha256": "b7afb4150b8a7e417f8360399e0ff072ab490b194d88fd6183ccac744cde7ff3",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4_interiors/sprites/ovi4_wall_cream_half.png",
+      "expectedSha256": "38d8d762f891478b1f36cb3364460082d8ffe9e361986b77c8269f0fb1078800",
+      "actualSha256": "38d8d762f891478b1f36cb3364460082d8ffe9e361986b77c8269f0fb1078800",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4_interiors/sprites/ovi4_wall_timber_half.png",
+      "expectedSha256": "0ead2e34dc3255d8ae9577eb12e2a1ba040ce06d11f69edb30beb3d5cd287ad1",
+      "actualSha256": "0ead2e34dc3255d8ae9577eb12e2a1ba040ce06d11f69edb30beb3d5cd287ad1",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4_interiors/sprites/ovi4_window_closed_shutters.png",
+      "expectedSha256": "895b3e01482068f72a77e79046747b1455267866d3b21a7182b1c45e03b95b0e",
+      "actualSha256": "895b3e01482068f72a77e79046747b1455267866d3b21a7182b1c45e03b95b0e",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4_interiors/sprites/ovi4_wood_water_bucket.png",
+      "expectedSha256": "12b32f04bcd26e6ee177ed8b07ad911987dcd83166d22fbbd34ff0ec8a57364d",
+      "actualSha256": "12b32f04bcd26e6ee177ed8b07ad911987dcd83166d22fbbd34ff0ec8a57364d",
+      "identical": true
+    },
+    {
+      "path": "oakvalley_v4/Oakvalley-Coherence-04.html",
+      "expectedSha256": "ec439456d6327fb215ffdfad04cd7f71f605389a25f9b40985f67b17e8f1c2c6",
+      "actualSha256": "ec439456d6327fb215ffdfad04cd7f71f605389a25f9b40985f67b17e8f1c2c6",
+      "identical": true
+    }
+  ],
+  "python": "3.12.16",
+  "Pillow": "13.0.0",
+  "buildLog": [
+    {
+      "script": "oakvalley_v4_assets/build_coherent_buildings.py",
+      "stdout": "{\"buildings\": 5, \"shadows\": 5, \"rgbChanged\": false, \"output\": \"<new-private-workspace>/oakvalley_v4_assets\"}",
+      "stderr": ""
+    },
+    {
+      "script": "oakvalley_v4_assets/verify_source_pixels.py",
+      "stdout": "{\"passed\": true, \"buildingAssemblies\": 5, \"technicalShadows\": 5, \"sourceRgbChanged\": false, \"export\": \"exact 2x nearest\"}",
+      "stderr": ""
+    },
+    {
+      "script": "oakvalley_v4_assets/verify_alpha_and_doors.py",
+      "stdout": "{\"passed\": true, \"buildingRevision\": 2, \"buildingCount\": 5}",
+      "stderr": ""
+    },
+    {
+      "script": "oakvalley_v4_interiors/build_oakvalley_interiors_v4.py",
+      "stdout": "{\"scene\": \"oakvalley_home_west_interior\", \"furnitureAndWalls\": 39, \"geometryPassed\": true, \"failedWaypoints\": []}\n{\"scene\": \"oakvalley_home_south_interior\", \"furnitureAndWalls\": 38, \"geometryPassed\": true, \"failedWaypoints\": []}\n{\"scene\": \"oakvalley_shop_interior\", \"furnitureAndWalls\": 47, \"geometryPassed\": true, \"failedWaypoints\": []}\n{\"scene\": \"oakvalley_workshop_interior\", \"furnitureAndWalls\": 41, \"geometryPassed\": true, \"failedWaypoints\": []}\n{\"scene\": \"oakvalley_inn_interior\", \"furnitureAndWalls\": 70, \"geometryPassed\": true, \"failedWaypoints\": []}\n{\"completedScenes\": 5, \"output\": \"<new-private-workspace>/oakvalley_v4_interiors\", \"actualRuntime\": \"pending\", \"userApproval\": false}",
+      "stderr": ""
+    },
+    {
+      "script": "build_oakvalley_coherence_v4.py",
+      "stdout": "{\"candidate\": \"WORLD-OAKVALLEY-COHERENCE-04\", \"exteriorOnly\": false, \"objects\": 479, \"assets\": 54, \"terrainDraws\": 7586, \"newOriginalArtCount\": 0}",
+      "stderr": ""
+    }
+  ],
+  "actualBrowserVerified": false,
+  "productionIntegration": false,
+  "userApproval": false,
+  "scope": "Byte reproduction, exact source crop/export, and old scene/image/quest preservation; not visual or gameplay approval."
+}

@@ -1,0 +1,76 @@
+{
+  "candidateId": "WORLD-OAKVALLEY-COHERENCE-04",
+  "bundleSha256": "58f63c8e769a2b91f362427946f5951bdf7d99ecf330d35fc8480f2bcc91a173",
+  "qaReportSha256": "3aad4860a4b3b86f8255173ec87d531099475ac8603cdcd5d013f8de9b86c350",
+  "changedExistingRegions": [
+    "oakvalley_village",
+    "oakvalley_home_west_interior",
+    "oakvalley_home_south_interior",
+    "oakvalley_inn_interior",
+    "oakvalley_shop_interior",
+    "oakvalley_workshop_interior"
+  ],
+  "otherOriginalScenesPreserved": 15,
+  "roomAreaRatio": 0.25,
+  "furnitureScaleChanged": false,
+  "sourcePngFilesOverwritten": false,
+  "newOriginalArtCount": 0,
+  "externalReferencePixelsUsed": false,
+  "publicPixelUpload": false,
+  "officialEditorCompatibility": false,
+  "productionIntegration": false,
+  "actualBrowserVerified": false,
+  "downloadLinkAccessOnUserDevice": "unconfirmed",
+  "userVisualApproval": "pending",
+  "embeddedScriptsMatchFrozenInputs": true,
+  "files": {
+    "README_KO.md": {
+      "bytes": 4476,
+      "sha256": "7075c306313c7570a9c17444da66ce381ebf6d95d9c1f6d9b07884a512c1eed6"
+    },
+    "oakvalley_shop_interior-room.png": {
+      "bytes": 12461,
+      "sha256": "9887abbc28093ea7c6aaf7cbd1346445cc70fbb5ca7698e3bbf7c8fac64701bc"
+    },
+    "Oakvalley-Medieval-Map.png": {
+      "bytes": 495739,
+      "sha256": "8e4d01b9c6cc694ad225a70438283f83c4f6d230f2493e4a27b376fdeb76d54a"
+    },
+    "Oakvalley-Five-Compact-Interiors.png": {
+      "bytes": 128577,
+      "sha256": "33774cedd3b5e440325d0494b974c863d49ad315188b10f6b3190aab8e660ca1"
+    },
+    "Oakvalley-Medieval-Buildings.png": {
+      "bytes": 44165,
+      "sha256": "ec265757f0aec880b4c23e600a616a7f5fbc8d47cc5c58bab8f755b1173c0052"
+    },
+    "oakvalley_home_south_interior-room.png": {
+      "bytes": 15731,
+      "sha256": "bae515d182feeaac4522a2b9ecd5cb7ad8141d97f7ae4de4da662c0350e5e35c"
+    },
+    "Oakvalley-Medieval-Frontage.png": {
+      "bytes": 63419,
+      "sha256": "0ab377ea9f72d5908fe7ec044006e97d547eb5ad8d9a3f2386a9bc6e252cc52b"
+    },
+    "Oakvalley-Quarter-Room-Comparison.png": {
+      "bytes": 65519,
+      "sha256": "8c3fc6f7342ba8f03c977c43050c72fce4ad1f4b87cf2c3c131e0a3cf74871bf"
+    },
+    "oakvalley_home_west_interior-room.png": {
+      "bytes": 16164,
+      "sha256": "194482b80735284b3fbe1a939ac4ee79a99fde240f08810968e0aa29aa7be0eb"
+    },
+    "oakvalley_workshop_interior-room.png": {
+      "bytes": 14957,
+      "sha256": "ec60dc85b096d199979fafd106e19062d8fcd690446a9fa7952dcde190674c27"
+    },
+    "Oakvalley-Medieval-Quarter-Rooms.html": {
+      "bytes": 19565616,
+      "sha256": "ec439456d6327fb215ffdfad04cd7f71f605389a25f9b40985f67b17e8f1c2c6"
+    },
+    "oakvalley_inn_interior-room.png": {
+      "bytes": 15289,
+      "sha256": "0b2efa55051f44f9d1c2ac8890360cb9e15a6741d891cf13ffa38b654f4fe59f"
+    }
+  }
+}
