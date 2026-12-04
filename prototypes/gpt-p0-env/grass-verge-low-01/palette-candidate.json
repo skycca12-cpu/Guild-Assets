@@ -1,0 +1,23 @@
+{
+  "assetId": "gpt-p0.grass-verge-low-01",
+  "name": "낮은 풀잎 경계",
+  "group": "foliage",
+  "tool": "prop",
+  "pngPath": "/dev-map/grass-verge-low-01.png",
+  "logicalSize": [
+    32,
+    12
+  ],
+  "pivot": [
+    16,
+    10.5
+  ],
+  "collisionRect": null,
+  "heightPolicy": "surface",
+  "renderPass": "ground",
+  "connectivity": "none",
+  "variants": [
+    "flipX"
+  ],
+  "entity": "decoration"
+}

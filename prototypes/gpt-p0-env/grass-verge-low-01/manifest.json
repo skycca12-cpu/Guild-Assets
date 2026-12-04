@@ -1,0 +1,25 @@
+{
+  "assetId": "gpt-p0.grass-verge-low-01",
+  "owner": "GPT",
+  "group": "ENV-GRASS",
+  "sourceSize": [
+    64,
+    24
+  ],
+  "logicalSize": [
+    32,
+    12
+  ],
+  "sha256": "6fc2a67a2c9d3defd12c5a9a094258a697b93e7ebc05d25f39d8d85b18e357e0",
+  "source": "original hand-authored pixel clusters; color reference existing project grass-lit and verge-grass-fan",
+  "status": "candidate; low contrast and repeat rhythm unresolved",
+  "editorContract": "provisional adaptation of 1cded477 grass-tuft registration; runtime untested",
+  "placement": "manual overlay only, not autotile; no terrain collision override",
+  "state": "static",
+  "season": "standard",
+  "license": "original internal project work; no external asset used",
+  "visualQA": "static mixed grass/tuft board at source and logical sizes; no opaque background; fringe reads as a line, subtle at logical size; requires further density and repeat review",
+  "functionalQA": "not tested",
+  "userApproval": "pending",
+  "counting": "one candidate, zero approved"
+}
