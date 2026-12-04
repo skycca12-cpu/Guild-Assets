@@ -1,0 +1,32 @@
+// Run the supplied project's actual validator, without modifying its region list.
+// This checks the candidate document/asset contract, not editor UI or game integration.
+const fs=require('fs'),path=require('path'),vm=require('vm'),assert=require('node:assert/strict'),crypto=require('crypto');
+const {stripTypeScriptTypes}=require('node:module');
+const project=path.resolve(process.argv[2]||path.join(__dirname,'../project'));
+const bundlePath=path.resolve(process.argv[3]||path.join(__dirname,'bundle.json'));
+const registryPath=path.join(project,'src/game/exteriorRegionRegistry.ts');
+const contractPath=path.join(project,'src/game/worldEditorContract.ts');
+const registry=fs.readFileSync(registryPath,'utf8'),raw=fs.readFileSync(contractPath,'utf8');
+const start=registry.indexOf('export const WORLD_ROUTE_NODES:'),end=registry.indexOf('export const SUNLIT_MEADOW_CANDIDATE_SPECIES');
+assert.ok(start>0&&end>start,'Actual source route catalog anchors were not found.');
+const routeSource=stripTypeScriptTypes(registry.slice(start,end),{mode:'strip'}).replace(/^export /gm,'');
+const routes=vm.runInNewContext(routeSource+';({WORLD_ROUTE_NODES,WORLD_ROUTE_EDGES})',{});
+const rawSunlitMeadow=JSON.parse(fs.readFileSync(path.join(project,'data/sunlit-meadow-layout.json'),'utf8'));
+const js=stripTypeScriptTypes(raw,{mode:'strip'}).replace(/^import[^;]*;\s*/gm,'').replace(/^export /gm,'');
+const contract=vm.runInNewContext(js+';({validateRegionDocument,validateAssetDefinition,VALID_14_REGION_IDS})',{...routes,rawSunlitMeadow,Map,Set,console});
+const bundleBytes=fs.readFileSync(bundlePath);
+const bundle=JSON.parse(bundleBytes.toString('utf8')),assets=new Map(bundle.assets.map(a=>[a.id,a]));
+assert.equal(assets.size,bundle.assets.length,'Candidate asset IDs must be unique.');
+const sourceAcceptsSunlitMeadow=contract.VALID_14_REGION_IDS.has('sunlit_meadow');
+const candidate=contract.validateRegionDocument(bundle.document,assets,{targetPublishStatus:'candidate'});
+const assetResults=bundle.assets.map(a=>({id:a.id,...contract.validateAssetDefinition(a)}));
+const priorRegistry=JSON.parse(fs.readFileSync(path.join(project,'data/world-editor/assets/registry.json'),'utf8'));
+const collisions=priorRegistry.assets.filter(a=>assets.has(a.id)&&JSON.stringify(a)!==JSON.stringify(assets.get(a.id))).map(a=>a.id);
+const sha=x=>crypto.createHash('sha256').update(x).digest('hex');
+const report={sourceAcceptsSunlitMeadow,candidate,assets:assetResults,conflictingExistingAssetIds:collisions,validatorSource:'User-supplied project/src/game/worldEditorContract.ts; actual functions through Node TypeScript erasure',sourceHashes:{contractSha256:sha(raw),routeRegistrySha256:sha(registry),bundleSha256:sha(bundleBytes)},sourceProjectModified:false,regionRegistrationPatchRequired:false,activeRegionWritten:false,sourceEditorRenderingVerified:false,productionIntegrationVerified:false,userApproved:false};
+const qa=path.join(__dirname,'qa');fs.mkdirSync(qa,{recursive:true});const reportPath=path.join(qa,'actual-editor-contract-report.json');fs.writeFileSync(reportPath,JSON.stringify(report,null,2));
+assert.equal(sourceAcceptsSunlitMeadow,true,'The actual source must already know the selected region.');
+assert.equal(candidate.valid,true,JSON.stringify(candidate.errors));
+assert.equal(assetResults.filter(r=>!r.valid).length,0,JSON.stringify(assetResults.filter(r=>!r.valid)));
+assert.equal(collisions.length,0,'Conflicting existing asset definitions may not be replaced.');
+console.log(JSON.stringify({valid:true,assetCount:assetResults.length,warnings:candidate.warnings.length,regionRegistrationPatchRequired:false,report:reportPath}));
