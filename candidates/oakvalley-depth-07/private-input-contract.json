@@ -1,0 +1,73 @@
+{
+  "candidateId": "WORLD-OAKVALLEY-DEPTH-07",
+  "baseV6BundleSha256": "0ca3228009b364f6691057cf0fbfb4d4037ba91af6e56f35009bc3e28f7decac",
+  "baseV6PrivateZipSha256": "0e11b27fb1f1b29c7f71f48b73061500680e8600d8bc6f367df30eacfd86dbe5",
+  "baseV6Files": [
+    {
+      "name": "bundle.json",
+      "sha256": "0ca3228009b364f6691057cf0fbfb4d4037ba91af6e56f35009bc3e28f7decac",
+      "privateZipMember": "candidate/bundle.json",
+      "maxBytes": 100663296
+    },
+    {
+      "name": "runtime.js",
+      "sha256": "a84a61a0806271ea790dce480834bac3804e52cc279529063a16f1761084c6db",
+      "privateZipMember": "candidate/runtime.js",
+      "maxBytes": 4194304
+    },
+    {
+      "name": "index.template.html",
+      "sha256": "234fc21502504b551db79336800e362726a6753cc0501506cae0a204a3f9ac14",
+      "privateZipMember": "candidate/index.template.html",
+      "maxBytes": 4194304
+    },
+    {
+      "name": "quest-bridge.js",
+      "sha256": "cbd01c16b1481c54b7c6a833ac7ef084f560fffc890decefa9227929637c43e1",
+      "privateZipMember": "candidate/quest-bridge.js",
+      "maxBytes": 4194304
+    },
+    {
+      "name": "source-quest-engine.js",
+      "sha256": "c8f4830729e245ea15bd9fe3a2061e88c423690edbd9dca89dc7a02b622fddcd",
+      "privateZipMember": "candidate/source-quest-engine.js",
+      "maxBytes": 4194304
+    },
+    {
+      "name": "door-contract.json",
+      "sha256": "e0b8fadc143c39d269212c8ac3d96b851636c583cbdf0ed8c6bd797cdc6eb6a9",
+      "privateZipMember": "candidate/door-contract.json",
+      "maxBytes": 4194304
+    },
+    {
+      "name": "layout-change-manifest.json",
+      "sha256": "d2f0b06c350a2e731017cdd4ca6c008135a0d4065d7e86f27babc4f4de37e2ea",
+      "privateZipMember": "metadata/layout-change-manifest.json",
+      "maxBytes": 4194304
+    }
+  ],
+  "sourcePngs": [
+    {
+      "id": "A01_STRUCT",
+      "destination": "sources/A01/Texture/TX Struct.png",
+      "sha256": "ef29e2c13d1dc77e2431ee38a9c9a118b420352d3b27c7ac28adbc3224cdb5a8",
+      "maxBytes": 4194304
+    },
+    {
+      "id": "A01_WALL",
+      "destination": "sources/A01/Texture/TX Tileset Wall.png",
+      "sha256": "9c32a07a940e23352dd43a92f724480fedf0cd43edd530219d6e29801e9cc2bb",
+      "maxBytes": 4194304
+    },
+    {
+      "id": "A04_FLOORS",
+      "destination": "building_work/A04/Pixel Crawler - Free Pack/Environment/Tilesets/Floors_Tiles.png",
+      "sha256": "9c30bb02ff1f776ed6a036270af63d9ad2e369c37c68440f28b1a87ad0d44891",
+      "maxBytes": 4194304
+    }
+  ],
+  "publicSourceImagesIncluded": false,
+  "newOriginalArtCount": 0,
+  "sourceOverwritesAllowed": false,
+  "networkRequired": false
+}

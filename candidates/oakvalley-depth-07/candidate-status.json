@@ -1,0 +1,24 @@
+{
+  "candidateId": "WORLD-OAKVALLEY-DEPTH-07",
+  "bundleSha256": "d990f223f8e293da9d5d8c4586c4315a16059d2556637cc608fc8082df4e807b",
+  "visualReview": "ready_for_user_review_limited_scope",
+  "functionality": "focused_real_js_png_canvas_checks_passed",
+  "userApproval": "pending",
+  "browserVerified": false,
+  "officialEditorCompatibility": "provisional_extension",
+  "productionIntegration": false,
+  "newOriginalArtCount": 0,
+  "preservedOtherRegions": 15,
+  "preservedCropCount": 39,
+  "nativeArchCount": 1,
+  "removedInteriorDoorSprites": 5,
+  "removedResidentialIndustrialFurnaces": 3,
+  "newLifestyleSimulation": false,
+  "evidence": {
+    "v7-focused-qa-report.json": "cc71b6b125c764ac1d0798c6cbeb0eb7bea230f0c59b8d817574268e212a57ed",
+    "v7-render-receipt.json": "f17e6b1704c0e3614eec34ac051b05a278bb07a6dcb1c140c472fe4ff2786647",
+    "independent-visual-review.json": "e63ba5741d108b6e726063bd0d5d29dc0e5498ea1a07f90b437f0a4d70266090",
+    "original-preservation-report.json": "aadb3857a683ad41d1c16f19ffba3abc6ef74ad8016baeb767f1eed865447b55",
+    "reproduction-report.json": "174104d47c564211d49d3842965c9a82981dafcdfcfdefdcdc77c6ae72152869"
+  }
+}

@@ -1,0 +1,360 @@
+{
+  "sourceFiles": [
+    {
+      "path": "sources/A01/Texture/TX Struct.png",
+      "sha256": "ef29e2c13d1dc77e2431ee38a9c9a118b420352d3b27c7ac28adbc3224cdb5a8"
+    },
+    {
+      "path": "sources/A01/Texture/TX Tileset Wall.png",
+      "sha256": "9c32a07a940e23352dd43a92f724480fedf0cd43edd530219d6e29801e9cc2bb"
+    }
+  ],
+  "sourceRects": [
+    {
+      "file": "sources/A01/Texture/TX Struct.png",
+      "rect": [
+        416,
+        128,
+        64,
+        64
+      ],
+      "use": "one original arch fitted to the actual visible channel, top cap replaced by same-family continuous masonry course"
+    },
+    {
+      "file": "sources/A01/Texture/TX Tileset Wall.png",
+      "rect": [
+        32,
+        192,
+        128,
+        40
+      ],
+      "use": "continuous upper cap and masonry"
+    },
+    {
+      "file": "sources/A01/Texture/TX Tileset Wall.png",
+      "rect": [
+        32,
+        216,
+        128,
+        40
+      ],
+      "use": "short bank abutment texture"
+    }
+  ],
+  "pngs": [
+    {
+      "id": "ov7_bridge_stone_front_a01",
+      "file": "bridge-private/ov7_bridge_stone_front_a01.png",
+      "imageKey": "oakv7/bridge/ov7_bridge_stone_front_a01.png",
+      "sha256": "97a076d2ed928cdd01e58aa612578b913a8c683a920b7130fa6f097182bc773f",
+      "nativeSize": [
+        320,
+        88
+      ],
+      "logicalSize": [
+        160.0,
+        44.0
+      ]
+    },
+    {
+      "id": "ov7_bridge_water_contact_shadow",
+      "file": "bridge-private/ov7_bridge_water_contact_shadow.png",
+      "imageKey": "oakv7/bridge/ov7_bridge_water_contact_shadow.png",
+      "sha256": "f969a331be5ae1e0eef6b74b42f625beddec35cf109c3ceb10d08622cc54be1c",
+      "nativeSize": [
+        328,
+        100
+      ],
+      "logicalSize": [
+        164.0,
+        50.0
+      ]
+    }
+  ],
+  "asset": {
+    "id": "ov7_bridge_stone_front_a01",
+    "version": 1,
+    "name": "돌다리 전면 석축과 통수 아치",
+    "category": "environment",
+    "tags": [
+      "다리",
+      "연결 지형",
+      "A01 원본 조합",
+      "후보"
+    ],
+    "source": {
+      "pack": "A01",
+      "file": "bridge-private/ov7_bridge_stone_front_a01.png",
+      "url": "oakv7/bridge/ov7_bridge_stone_front_a01.png",
+      "hash": "97a076d2ed928cdd01e58aa612578b913a8c683a920b7130fa6f097182bc773f"
+    },
+    "licenseStatus": "local_allowed",
+    "approvalStatus": "unverified",
+    "logicalSize": {
+      "w": 160,
+      "h": 44
+    },
+    "originalSize": {
+      "w": 320,
+      "h": 88
+    },
+    "pivot": {
+      "x": 0,
+      "y": 12
+    },
+    "supportedDirections": [
+      "S"
+    ],
+    "allowFlipX": false,
+    "directionalSprites": {
+      "S": {
+        "url": "oakv7/bridge/ov7_bridge_stone_front_a01.png"
+      }
+    },
+    "collisionByDirection": {
+      "S": []
+    },
+    "elevationPolicy": {
+      "blocksMovement": false,
+      "minElevation": 0,
+      "maxElevation": 0
+    },
+    "renderPass": "ySort",
+    "layerGroup": "connected_terrain",
+    "functionType": "decor",
+    "implementationStatus": "candidate_extension",
+    "connectionRules": {
+      "orientation": "east-west",
+      "deckRect": [
+        1136,
+        304,
+        160,
+        48
+      ],
+      "pairedExistingCollisionZones": [
+        "oakv2_bridge_north_rail",
+        "oakv2_bridge_south_rail"
+      ],
+      "underpassWalkable": false,
+      "requiresFixedYSortBaseline": 344
+    }
+  },
+  "instance": {
+    "instanceId": "oakv7_bridge_front",
+    "assetId": "ov7_bridge_stone_front_a01",
+    "assetVersion": 1,
+    "x": 1136,
+    "y": 344,
+    "z": 0,
+    "direction": "S",
+    "flipX": false,
+    "solid": false,
+    "state": "terrain-connection",
+    "label": "기존 돌다리의 석축·통수 아치·물 접점"
+  },
+  "removedTerrainDraws": [
+    {
+      "image": "oakv2/terrain/cainos-wall.png",
+      "rect": {
+        "x": 32,
+        "y": 192,
+        "w": 32,
+        "h": 32
+      },
+      "x": 1136,
+      "y": 344,
+      "w": 16,
+      "h": 16
+    },
+    {
+      "image": "oakv2/terrain/cainos-wall.png",
+      "rect": {
+        "x": 32,
+        "y": 192,
+        "w": 32,
+        "h": 32
+      },
+      "x": 1152,
+      "y": 344,
+      "w": 16,
+      "h": 16
+    },
+    {
+      "image": "oakv2/terrain/cainos-wall.png",
+      "rect": {
+        "x": 32,
+        "y": 192,
+        "w": 32,
+        "h": 32
+      },
+      "x": 1168,
+      "y": 344,
+      "w": 16,
+      "h": 16
+    },
+    {
+      "image": "oakv2/terrain/cainos-wall.png",
+      "rect": {
+        "x": 32,
+        "y": 192,
+        "w": 32,
+        "h": 32
+      },
+      "x": 1184,
+      "y": 344,
+      "w": 16,
+      "h": 16
+    },
+    {
+      "image": "oakv2/terrain/cainos-wall.png",
+      "rect": {
+        "x": 32,
+        "y": 192,
+        "w": 32,
+        "h": 32
+      },
+      "x": 1200,
+      "y": 344,
+      "w": 16,
+      "h": 16
+    },
+    {
+      "image": "oakv2/terrain/cainos-wall.png",
+      "rect": {
+        "x": 32,
+        "y": 192,
+        "w": 32,
+        "h": 32
+      },
+      "x": 1216,
+      "y": 344,
+      "w": 16,
+      "h": 16
+    },
+    {
+      "image": "oakv2/terrain/cainos-wall.png",
+      "rect": {
+        "x": 32,
+        "y": 192,
+        "w": 32,
+        "h": 32
+      },
+      "x": 1232,
+      "y": 344,
+      "w": 16,
+      "h": 16
+    },
+    {
+      "image": "oakv2/terrain/cainos-wall.png",
+      "rect": {
+        "x": 32,
+        "y": 192,
+        "w": 32,
+        "h": 32
+      },
+      "x": 1248,
+      "y": 344,
+      "w": 16,
+      "h": 16
+    },
+    {
+      "image": "oakv2/terrain/cainos-wall.png",
+      "rect": {
+        "x": 32,
+        "y": 192,
+        "w": 32,
+        "h": 32
+      },
+      "x": 1264,
+      "y": 344,
+      "w": 16,
+      "h": 16
+    },
+    {
+      "image": "oakv2/terrain/cainos-wall.png",
+      "rect": {
+        "x": 32,
+        "y": 192,
+        "w": 32,
+        "h": 32
+      },
+      "x": 1280,
+      "y": 344,
+      "w": 16,
+      "h": 16
+    }
+  ],
+  "addedTerrainDraws": [
+    {
+      "image": "oakv7/bridge/ov7_bridge_water_contact_shadow.png",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 328,
+        "h": 100
+      },
+      "x": 1136,
+      "y": 332,
+      "w": 164,
+      "h": 50
+    }
+  ],
+  "allowedVisualRects": [
+    {
+      "x": 1136,
+      "y": 332,
+      "w": 164,
+      "h": 50
+    }
+  ],
+  "allowedCollisionRects": [],
+  "changedGroundCells": [],
+  "deckRect": {
+    "x": 1136,
+    "y": 304,
+    "w": 160,
+    "h": 48
+  },
+  "deckCellsPreserved": 30,
+  "frontBounds": {
+    "x": 1136,
+    "y": 332,
+    "w": 160,
+    "h": 44
+  },
+  "frontInstanceId": "oakv7_bridge_front",
+  "archOpenings": [
+    {
+      "x": 1192,
+      "y": 356,
+      "w": 16,
+      "h": 20
+    }
+  ],
+  "nativeArchCount": 1,
+  "rejectedTwoArchDraftReason": "right opening overlapped the visible original riverbank despite the broader water collision cells",
+  "ySortBaseline": 344,
+  "walkableSurfaceZ": 0,
+  "railCollisionZonesUnchanged": true,
+  "shadowAdaptation": {
+    "rgb": [
+      29,
+      38,
+      38
+    ],
+    "opacity": 0.22,
+    "logicalOffset": [
+      2,
+      5
+    ],
+    "maskSource": "assembled native stone silhouette",
+    "clip": "existing water cells at world y >= 352",
+    "declaredTechnicalAdaptation": true,
+    "nativeWaterShadowClaim": false
+  },
+  "newOriginalArtCount": 0,
+  "originalSourceFilesOverwritten": false,
+  "underpassNavigationImplemented": false,
+  "officialEditorCompatibility": "unverified_bridge_extension",
+  "userApproval": "pending"
+}

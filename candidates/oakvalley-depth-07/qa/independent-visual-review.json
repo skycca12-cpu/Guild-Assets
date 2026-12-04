@@ -1,0 +1,349 @@
+{
+  "candidateId": "WORLD-OAKVALLEY-DEPTH-07",
+  "reviewDateAsiaSeoul": "2026-12-05",
+  "bundleSha256": "d990f223f8e293da9d5d8c4586c4315a16059d2556637cc608fc8082df4e807b",
+  "baseV6BundleSha256": "0ca3228009b364f6691057cf0fbfb4d4037ba91af6e56f35009bc3e28f7decac",
+  "reviewStatus": "ready_for_user_review_limited_scope",
+  "userApproval": "pending",
+  "commercialQualityApproved": false,
+  "productionIntegrationApproved": false,
+  "browserVerified": false,
+  "reviewer": "v6_farm_materials agent",
+  "independence": {
+    "bridgeAndInteriors": "Independent visual review of source assemblies and placements implemented by the root and interiors agent.",
+    "yards": "This reviewer implemented the yard helper, so its yard findings are implementation self-review. Root separately viewed the actual yard map and workshop detail before freezing.",
+    "functionalQA": "Separate runtime agent supplied the final focused QA report. Images alone are not interaction, collision, browser or user approval."
+  },
+  "renderingMethod": "Actual final runtime.js and embedded source PNGs rendered by the Node Canvas host; selected 2x/4x details are nearest-neighbour integer crops of actual runtime exports. This is not Chrome or the official game/editor.",
+  "inputEvidence": [
+    {
+      "file": "oakvalley_v7/bundle.json",
+      "sha256": "d990f223f8e293da9d5d8c4586c4315a16059d2556637cc608fc8082df4e807b"
+    },
+    {
+      "file": "oakvalley_v7/qa/v7-render-receipt.json",
+      "sha256": "f17e6b1704c0e3614eec34ac051b05a278bb07a6dcb1c140c472fe4ff2786647"
+    },
+    {
+      "file": "oakvalley_v7/qa/v7-focused-qa-report.json",
+      "sha256": "cc71b6b125c764ac1d0798c6cbeb0eb7bea230f0c59b8d817574268e212a57ed"
+    },
+    {
+      "file": "oakvalley_v7/qa/qa-input.json",
+      "sha256": "3e084023850d4ab58d26f9592b35752622cb68b3821a2ea1c6fbe9dbf5fcf18a"
+    },
+    {
+      "file": "oakvalley_v7/bridge-assembly-manifest.json",
+      "sha256": "63e8d36fc6a2f2d272430243bff8b656a634867c05e7afe3371ad0b6595ddf1c"
+    },
+    {
+      "file": "oakvalley_v7/yards-change-manifest.json",
+      "sha256": "2046d966fcc4567dfc37b596cde6ae9d2ba5141fec213ef0465ecbb71c8d19bf"
+    },
+    {
+      "file": "oakvalley_v7/interiors-manifest.json",
+      "sha256": "07c5a1f220b7e2455eef7f9e8da348ec53290d2d004763b6d5286e75b2b7805f"
+    },
+    {
+      "file": "oakvalley_v7/door-contract.json",
+      "sha256": "e0b8fadc143c39d269212c8ac3d96b851636c583cbdf0ed8c6bd797cdc6eb6a9"
+    },
+    {
+      "file": "build_v7_bridge.py",
+      "sha256": "51b1d4c335c254b21693538c45241e0a93a474d7d8cc8675455c3b78f3754454"
+    },
+    {
+      "file": "build_v7_yards.py",
+      "sha256": "cf6b5d05868395955ff75e03e12bca736e3a6e3f7955f353ef28b7077e41c374"
+    },
+    {
+      "file": "build_v7_interiors.py",
+      "sha256": "16be013ce9fe098e4c6bcc1ff25591a62b156ec47318be56846f27b8475e1a47"
+    }
+  ],
+  "runtimeSourceHashes": {
+    "runtime.js": "381fb3a9a52903693e9d327f72dc77f99cb80504478edbe69ca13d18be746a24",
+    "quest-bridge.js": "cbd01c16b1481c54b7c6a833ac7ef084f560fffc890decefa9227929637c43e1",
+    "source-quest-engine.js": "c8f4830729e245ea15bd9fe3a2061e88c423690edbd9dca89dc7a02b622fddcd",
+    "index.template.html": "a99af821ab0147c825c4c21d13b58d36ba25011ddccef855ec432cb50090ec4d"
+  },
+  "directlyViewedFinalCaptures": [
+    {
+      "file": "oakvalley_v7/qa/v7-full-map.png",
+      "sha256": "171fce39eb5604863712c30f8c626b84533ed69e100392c11fae3670a01c0e22",
+      "regionId": "oakvalley_village",
+      "kind": "actual-runtime-full-map-export",
+      "playerDrawn": false,
+      "directlyViewed": true
+    },
+    {
+      "file": "oakvalley_v7/qa/v7-oakvalley_inn_interior-detail-2x.png",
+      "sha256": "6b211a99ea22a3a5477274077134b01facef53ecd791e3ed7c8f047af8f47b6f",
+      "kind": "integer-crop-of-actual-runtime-export",
+      "crop": {
+        "x": 600,
+        "y": 440,
+        "w": 240,
+        "h": 264
+      },
+      "integerScale": 2,
+      "sourceSha256": "f460842f5e694db7d9c44502bb3f045cb473387ee134475786e47d04c750d044",
+      "directlyViewed": true
+    },
+    {
+      "file": "oakvalley_v7/qa/v7-oakvalley_shop_interior-detail-2x.png",
+      "sha256": "0ce7d302ca73763a39d094c6c39f025a27c94d88dcae64964e643ea96b28aed1",
+      "kind": "integer-crop-of-actual-runtime-export",
+      "crop": {
+        "x": 616,
+        "y": 472,
+        "w": 208,
+        "h": 232
+      },
+      "integerScale": 2,
+      "sourceSha256": "3f37fb88759f1f538f78ab7f7ffbb345500b7b3839aef5cd90c01076969071e2",
+      "directlyViewed": true
+    },
+    {
+      "file": "oakvalley_v7/qa/v7-oakvalley_workshop_interior-detail-2x.png",
+      "sha256": "ceb5b38adda2019459cf2bada5a7847e5164d7b0cd3381c028cace75f2bc73f6",
+      "kind": "integer-crop-of-actual-runtime-export",
+      "crop": {
+        "x": 616,
+        "y": 472,
+        "w": 208,
+        "h": 232
+      },
+      "integerScale": 2,
+      "sourceSha256": "8d3f3f62ead75ea5c8e1b336a1cec69c4e9a9a255c5919ceecd5153a9c603e43",
+      "directlyViewed": true
+    },
+    {
+      "file": "oakvalley_v7/qa/v7-oakvalley_home_west_interior-detail-2x.png",
+      "sha256": "3dbb74b2e6b94dea226cb0c38103fd7a4936bb7bcd735d56ad7e30e06fd83b2b",
+      "kind": "integer-crop-of-actual-runtime-export",
+      "crop": {
+        "x": 632,
+        "y": 488,
+        "w": 176,
+        "h": 216
+      },
+      "integerScale": 2,
+      "sourceSha256": "71e79016f1fa077755c3cacd8cb1e67e7bc48857078fef68bd8cf4f572c27d51",
+      "directlyViewed": true
+    },
+    {
+      "file": "oakvalley_v7/qa/v7-oakvalley_home_south_interior-detail-2x.png",
+      "sha256": "4433517084b88c88932abea2364d69a6b960098aabf0fa0ea051f85691a963ed",
+      "kind": "integer-crop-of-actual-runtime-export",
+      "crop": {
+        "x": 632,
+        "y": 488,
+        "w": 176,
+        "h": 216
+      },
+      "integerScale": 2,
+      "sourceSha256": "7b55c635a944de0f057e94b317d43becb6c9b54299fdae0154be4810454039c7",
+      "directlyViewed": true
+    },
+    {
+      "file": "oakvalley_v7/qa/v7-oakvalley_home_west_interior-camera.png",
+      "sha256": "bf1f50b3595f96165da554a6c1a784948ad02ae7c7ed020d29dd62fedb04093d",
+      "kind": "actual-runtime-camera",
+      "frameTimeMs": 1160,
+      "player": {
+        "x": 744.0000000000007,
+        "y": 640,
+        "z": 0,
+        "facing": "N",
+        "moving": false
+      },
+      "camera": {
+        "x": 360,
+        "y": 385.5,
+        "zoom": 2,
+        "w": 720,
+        "h": 421
+      },
+      "directlyViewed": true
+    },
+    {
+      "file": "oakvalley_v7/qa/v7-bridge-front-west-camera.png",
+      "sha256": "d3f7e794e8b90a50cb2ec8170398dd7918226a57930ac6d478f7f09cf8e7b319",
+      "kind": "actual-runtime-camera",
+      "frameTimeMs": 1192,
+      "player": {
+        "x": 1152.000000000001,
+        "y": 337.99999999999994,
+        "z": 0,
+        "facing": "W",
+        "moving": false
+      },
+      "camera": {
+        "x": 720,
+        "y": 76.97999999999996,
+        "zoom": 2,
+        "w": 720,
+        "h": 421
+      },
+      "evidenceContainer": "v7-focused-qa-report.json:bridge.occlusion",
+      "directlyViewed": true
+    },
+    {
+      "file": "oakvalley_v7/qa/v7-bridge-detail-4x.png",
+      "sha256": "86cf9e0aa95de0d6d5ae06986a7ebb91e8715eb53dc4c2f8208ea3441a7b7fd2",
+      "kind": "integer-crop-of-actual-runtime-export",
+      "crop": {
+        "x": 1104,
+        "y": 264,
+        "w": 240,
+        "h": 144
+      },
+      "integerScale": 4,
+      "sourceSha256": "171fce39eb5604863712c30f8c626b84533ed69e100392c11fae3670a01c0e22",
+      "directlyViewed": true
+    },
+    {
+      "file": "oakvalley_v7/qa/v7-yard-ov7_yard_grass_workshop_back-detail-2x.png",
+      "sha256": "249c6f704873d2f3926fcff9597902e783179a687faffb5eca287b686b2023e6",
+      "kind": "integer-crop-of-actual-runtime-export",
+      "crop": {
+        "x": 1000,
+        "y": 408,
+        "w": 128,
+        "h": 160
+      },
+      "integerScale": 2,
+      "sourceSha256": "171fce39eb5604863712c30f8c626b84533ed69e100392c11fae3670a01c0e22",
+      "directlyViewed": true
+    },
+    {
+      "file": "oakvalley_v7/qa/v7-yard-ov7_yard_grass_west_garden-detail-2x.png",
+      "sha256": "925a470c05b960f2f92e743021ec8a0fe77ceef349d19cc4e86501ed24f51d69",
+      "kind": "integer-crop-of-actual-runtime-export",
+      "crop": {
+        "x": 216,
+        "y": 440,
+        "w": 144,
+        "h": 176
+      },
+      "integerScale": 2,
+      "sourceSha256": "171fce39eb5604863712c30f8c626b84533ed69e100392c11fae3670a01c0e22",
+      "directlyViewed": true
+    }
+  ],
+  "additionalFinalBridgeVisualEvidence": {
+    "receipt": {
+      "file": "v7_yards_research/final-integration-views/bridge-visual-capture-final.json",
+      "sha256": "dea0d87ec680103e9f69ad48c5d05515618fc15ad496ad3086fd3075b69e3276"
+    },
+    "camera": {
+      "file": "v7_yards_research/final-integration-views/v7-final-bridge-foot-337-camera.png",
+      "sha256": "0e1ea8e46aeaf55e83c9d91c54b3048d72c1c63cbfc86fee713111383968dbab"
+    },
+    "cameraDirectlyViewed": true,
+    "player": {
+      "x": 1200,
+      "y": 337,
+      "z": 0,
+      "facing": "S"
+    },
+    "scope": "Visual-only independently positioned player on the unblocked deck; not a walking test."
+  },
+  "observations": [
+    {
+      "id": "bridge-depth",
+      "finding": "The bridge now has a continuous original-family stone front, a single curved native arch and support piers. The transparent arch exposes the existing stream; the actual player camera shows the front rail covering the lower legs. The deck and the facade have a consistent pixel scale.",
+      "disposition": "targeted visual improvement observed"
+    },
+    {
+      "id": "yard-layering",
+      "finding": "Five house-side darker original grass patches and reused low bushes, ferns and short fences produce grouped planting beside the houses. In the west and workshop details the ground patch reads beneath a plant group instead of a bare oval. Major dirt routes remain visibly open. Eight repeated ground-flower placements were removed while pots and limited flower accents remain.",
+      "disposition": "targeted improvement; yard self-review plus root review"
+    },
+    {
+      "id": "inn",
+      "finding": "Two beds, shared chest, wardrobe/storage and common table read as lodging. The furnace and internal floor-box frames are absent. Chairs now face the table from its upper edge. The lower doorway is a gap/threshold in the room boundary, without a floating door sprite.",
+      "disposition": "visible purpose and floor continuity improved"
+    },
+    {
+      "id": "shop",
+      "finding": "Shelves, storage and a desk/counter identify the shop, with the owner bed at the back. The former isolated interior divider is absent. Floor boards remain continuous and the bottom exit is integrated into the boundary.",
+      "disposition": "visible purpose and floor continuity improved"
+    },
+    {
+      "id": "workshop",
+      "finding": "The furnace remains in the workshop on its stone base, accompanied by original benches, tools, anvil and storage. Its different ground material is confined to the work area, which explains the material boundary. The main lower approach stays visually clear.",
+      "disposition": "purpose-appropriate furnace and tool area observed"
+    },
+    {
+      "id": "homes",
+      "finding": "The two homes are compact rooms with beds, shelves and domestic table/reading desk, without workshop furnaces. In the final d990 captures the west table and south desk are moved upward to y648 and leave visible floor below their fronts. These are the corrected final images, not the earlier 16b0cc draft.",
+      "disposition": "final front-floor clearance improvement observed; actual E result belongs to separate QA"
+    },
+    {
+      "id": "room-frames",
+      "finding": "All five viewed interiors have coherent wall/baseboard boundaries and a visible bottom threshold. No detached floating exit door is visible in these final captures. Wood, wall plaster and blue bedding remain recognisable original materials.",
+      "disposition": "targeted visual improvement observed"
+    }
+  ],
+  "remainingLimitations": [
+    {
+      "id": "village-density",
+      "priority": "follow-up visual work",
+      "finding": "Large low-detail grass spaces remain between the five planted house margins, the village centre and map perimeter. The yard pass improves local habitation cues but does not finish overall town density.",
+      "googleFollowUp": "Add a small number of purpose-specific owned yards, daily-use objects and intentional clearings after story and route constraints are checked; avoid filling empty space with repeated props."
+    },
+    {
+      "id": "road-and-field-form",
+      "priority": "follow-up visual work",
+      "finding": "Long road frontages still read as broad straight strips with repeating gravel distribution. The preserved farm plots have improved corners but regular 39-crop rows remain visually schematic.",
+      "googleFollowUp": "Refine selected long junctions and material transitions using connected source terrain while preserving traversable widths and existing crop coordinates unless a new gameplay contract approves relocation."
+    },
+    {
+      "id": "interior-camera",
+      "priority": "presentation integration",
+      "finding": "The actual 1440x842 home camera leaves very large uniform dark-green margins around the compact room. Room detail crops look occupied, but the default gameplay camera does not present that detail strongly.",
+      "googleFollowUp": "Use room-aware integer zoom, centring and an intentional outside-room background; verify door return framing and source pixel density. Enlarging the room to fill the screen would undo the requested compact interiors."
+    },
+    {
+      "id": "bridge-proportion",
+      "priority": "follow-up visual work",
+      "finding": "The one native arch is small relative to the full 160-logical-pixel deck and long cap, leaving substantial masonry abutment width. This fits the actual narrow water opening but is not a multi-arch bridge. The water-contact shadow is a declared technical silhouette at 0.22 opacity and reads blockier at 4x than hand-authored reflected water.",
+      "googleFollowUp": "Keep current river, deck collision and native density. If later revising the silhouette, retain source-backed masonry and inspect the actual water alpha; do not enlarge the river merely to justify extra arches."
+    },
+    {
+      "id": "gameplay-and-style-approval",
+      "priority": "separate acceptance gate",
+      "finding": "These pictures do not establish farming, sleeping, sitting, interior schedule simulation or finished commercial art quality. Existing story/quest preservation and candidate interactions are separate from those systems.",
+      "googleFollowUp": "Integrate only into the review candidate, then test the actual browser/editor and intended game save pipeline. Obtain user visual approval before formal main integration or broad quality approval."
+    }
+  ],
+  "functionalEvidenceSeparate": {
+    "report": {
+      "file": "oakvalley_v7/qa/v7-focused-qa-report.json",
+      "sha256": "cc71b6b125c764ac1d0798c6cbeb0eb7bea230f0c59b8d817574268e212a57ed"
+    },
+    "reportedPassed": true,
+    "graphicsMocked": false,
+    "browserVerified": false,
+    "officialEditorCompatibility": false,
+    "productionIntegration": false,
+    "userVisualApproval": "pending",
+    "note": "Focused Node runtime evidence is referenced, not rerun by this visual reviewer. The previously blocked workshop test origin was an unchanged existing NPC, and its documented route uses the original right-hand passage."
+  },
+  "provenancePolicy": {
+    "referencePixelsCopied": false,
+    "imageGenerationUsed": false,
+    "newHandPaintedOriginalArtCount": 0,
+    "sourcePixels": "Native original PNG assemblies; darker grass original RGB with declared alpha adapters; declared derived bridge contact shadow.",
+    "privateOriginalRedistributionApproved": false,
+    "sourceLicensesRead": [
+      "project/asset-catalog/ASSET-LICENSES.md",
+      "world_research/SOURCE-LICENSES.md",
+      "building_work/A04/Pixel Crawler - Free Pack/Terms.txt"
+    ],
+    "graphicsStandardRead": "oakvalley_coherence_research/GRAPHICS-STANDARD.snapshot.md"
+  },
+  "finalDisposition": "No new blocker was found in the reviewed final images for this limited candidate handoff. The listed density, material repetition, camera and bridge-detail limits remain. This status is readiness for user review only."
+}

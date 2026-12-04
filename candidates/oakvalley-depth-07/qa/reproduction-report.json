@@ -1,0 +1,296 @@
+{
+  "candidateId": "WORLD-OAKVALLEY-DEPTH-07",
+  "passed": true,
+  "scope": "Two isolated deterministic final builds after the house-table access correction. Frozen private V6 folder and private V6 ZIP modes each use the three required original PNGs. No browser or official-editor play test.",
+  "candidateBundleSha256": "d990f223f8e293da9d5d8c4586c4315a16059d2556637cc608fc8082df4e807b",
+  "baseV6BundleSha256": "0ca3228009b364f6691057cf0fbfb4d4037ba91af6e56f35009bc3e28f7decac",
+  "isolatedBuildCount": 2,
+  "expectedOutputCount": 17,
+  "matchedOutputsPerBuild": 17,
+  "totalMatchedOutputComparisons": 34,
+  "comparedPngCountPerBuild": 7,
+  "identicalOutputsAcrossBothBuilds": true,
+  "privateInputsUnchanged": true,
+  "copiedInputsUnchanged": true,
+  "runs": [
+    {
+      "candidateId": "WORLD-OAKVALLEY-DEPTH-07",
+      "passed": true,
+      "scope": "Deterministic private-input build reproduction; no browser or official game/editor play test.",
+      "baseV6BundleSha256": "0ca3228009b364f6691057cf0fbfb4d4037ba91af6e56f35009bc3e28f7decac",
+      "privateInputKind": "frozen_v6_directory",
+      "privateInputsUnchanged": true,
+      "copiedInputsUnchanged": true,
+      "requiredSourcePngHashes": {
+        "A01_STRUCT": "ef29e2c13d1dc77e2431ee38a9c9a118b420352d3b27c7ac28adbc3224cdb5a8",
+        "A01_WALL": "9c32a07a940e23352dd43a92f724480fedf0cd43edd530219d6e29801e9cc2bb",
+        "A04_FLOORS": "9c30bb02ff1f776ed6a036270af63d9ad2e369c37c68440f28b1a87ad0d44891"
+      },
+      "builderHashes": {
+        "build_oakvalley_depth_v7.py": "eea2559fad7cfe076d14a4cae6d3ae2db81cbbf9a5cc7a8a255de6d999d8a524",
+        "build_v7_bridge.py": "51b1d4c335c254b21693538c45241e0a93a474d7d8cc8675455c3b78f3754454",
+        "build_v7_yards.py": "cf6b5d05868395955ff75e03e12bca736e3a6e3f7955f353ef28b7077e41c374",
+        "build_v7_interiors.py": "16be013ce9fe098e4c6bcc1ff25591a62b156ec47318be56846f27b8475e1a47",
+        "reproduce_oakvalley_depth_v7.py": "71e49dc5b70388e8164b598058b4e0e60e7f9087eed1b862230f27d58b06fba2",
+        "world_candidate/test_runtime_node.cjs": "92764320f399713abe952ccf207acbbb88cd5d061d446cb35950af5d2849f818"
+      },
+      "expectedOutputCount": 17,
+      "matchedOutputs": 17,
+      "comparedPngCount": 7,
+      "unexpectedOutputs": [],
+      "missingOutputs": [],
+      "files": [
+        {
+          "path": "oakvalley_v7/bridge-assembly-manifest.json",
+          "expectedSha256": "63e8d36fc6a2f2d272430243bff8b656a634867c05e7afe3371ad0b6595ddf1c",
+          "actualSha256": "63e8d36fc6a2f2d272430243bff8b656a634867c05e7afe3371ad0b6595ddf1c",
+          "matched": true
+        },
+        {
+          "path": "oakvalley_v7/bridge-private/ov7_bridge_stone_front_a01.png",
+          "expectedSha256": "97a076d2ed928cdd01e58aa612578b913a8c683a920b7130fa6f097182bc773f",
+          "actualSha256": "97a076d2ed928cdd01e58aa612578b913a8c683a920b7130fa6f097182bc773f",
+          "matched": true
+        },
+        {
+          "path": "oakvalley_v7/bridge-private/ov7_bridge_water_contact_shadow.png",
+          "expectedSha256": "f969a331be5ae1e0eef6b74b42f625beddec35cf109c3ceb10d08622cc54be1c",
+          "actualSha256": "f969a331be5ae1e0eef6b74b42f625beddec35cf109c3ceb10d08622cc54be1c",
+          "matched": true
+        },
+        {
+          "path": "oakvalley_v7/bundle.json",
+          "expectedSha256": "d990f223f8e293da9d5d8c4586c4315a16059d2556637cc608fc8082df4e807b",
+          "actualSha256": "d990f223f8e293da9d5d8c4586c4315a16059d2556637cc608fc8082df4e807b",
+          "matched": true
+        },
+        {
+          "path": "oakvalley_v7/door-contract.json",
+          "expectedSha256": "e0b8fadc143c39d269212c8ac3d96b851636c583cbdf0ed8c6bd797cdc6eb6a9",
+          "actualSha256": "e0b8fadc143c39d269212c8ac3d96b851636c583cbdf0ed8c6bd797cdc6eb6a9",
+          "matched": true
+        },
+        {
+          "path": "oakvalley_v7/index.template.html",
+          "expectedSha256": "a99af821ab0147c825c4c21d13b58d36ba25011ddccef855ec432cb50090ec4d",
+          "actualSha256": "a99af821ab0147c825c4c21d13b58d36ba25011ddccef855ec432cb50090ec4d",
+          "matched": true
+        },
+        {
+          "path": "oakvalley_v7/interiors-manifest.json",
+          "expectedSha256": "07c5a1f220b7e2455eef7f9e8da348ec53290d2d004763b6d5286e75b2b7805f",
+          "actualSha256": "07c5a1f220b7e2455eef7f9e8da348ec53290d2d004763b6d5286e75b2b7805f",
+          "matched": true
+        },
+        {
+          "path": "oakvalley_v7/layout-change-manifest.json",
+          "expectedSha256": "cc3201448eafb2ac710a58e3c7f9770b3202fc632b6f354c4c1a4dd2866fe2cb",
+          "actualSha256": "cc3201448eafb2ac710a58e3c7f9770b3202fc632b6f354c4c1a4dd2866fe2cb",
+          "matched": true
+        },
+        {
+          "path": "oakvalley_v7/quest-bridge.js",
+          "expectedSha256": "cbd01c16b1481c54b7c6a833ac7ef084f560fffc890decefa9227929637c43e1",
+          "actualSha256": "cbd01c16b1481c54b7c6a833ac7ef084f560fffc890decefa9227929637c43e1",
+          "matched": true
+        },
+        {
+          "path": "oakvalley_v7/runtime.js",
+          "expectedSha256": "381fb3a9a52903693e9d327f72dc77f99cb80504478edbe69ca13d18be746a24",
+          "actualSha256": "381fb3a9a52903693e9d327f72dc77f99cb80504478edbe69ca13d18be746a24",
+          "matched": true
+        },
+        {
+          "path": "oakvalley_v7/source-quest-engine.js",
+          "expectedSha256": "c8f4830729e245ea15bd9fe3a2061e88c423690edbd9dca89dc7a02b622fddcd",
+          "actualSha256": "c8f4830729e245ea15bd9fe3a2061e88c423690edbd9dca89dc7a02b622fddcd",
+          "matched": true
+        },
+        {
+          "path": "oakvalley_v7/yards-change-manifest.json",
+          "expectedSha256": "2046d966fcc4567dfc37b596cde6ae9d2ba5141fec213ef0465ecbb71c8d19bf",
+          "actualSha256": "2046d966fcc4567dfc37b596cde6ae9d2ba5141fec213ef0465ecbb71c8d19bf",
+          "matched": true
+        },
+        {
+          "path": "oakvalley_v7/yards-private/ov7_yard_grass_inn_side.png",
+          "expectedSha256": "6354a6644a611d53946be3b1d108abec2678e2e5bb9aacaa2f5ea91e65896a88",
+          "actualSha256": "6354a6644a611d53946be3b1d108abec2678e2e5bb9aacaa2f5ea91e65896a88",
+          "matched": true
+        },
+        {
+          "path": "oakvalley_v7/yards-private/ov7_yard_grass_shop_side.png",
+          "expectedSha256": "eea6505bb0799f855112f220bfc000342ce5e99bbdb24a8669617abe1eb1f9ac",
+          "actualSha256": "eea6505bb0799f855112f220bfc000342ce5e99bbdb24a8669617abe1eb1f9ac",
+          "matched": true
+        },
+        {
+          "path": "oakvalley_v7/yards-private/ov7_yard_grass_south_garden.png",
+          "expectedSha256": "15d63dc14d91c6ac94cc378e1880acf0003523c7bdd087c50a50c4e932096d8d",
+          "actualSha256": "15d63dc14d91c6ac94cc378e1880acf0003523c7bdd087c50a50c4e932096d8d",
+          "matched": true
+        },
+        {
+          "path": "oakvalley_v7/yards-private/ov7_yard_grass_west_garden.png",
+          "expectedSha256": "20f78ab2ff37eeaa0d306c30110c1febd1e86ba900b7894a5327a3aa854a2c66",
+          "actualSha256": "20f78ab2ff37eeaa0d306c30110c1febd1e86ba900b7894a5327a3aa854a2c66",
+          "matched": true
+        },
+        {
+          "path": "oakvalley_v7/yards-private/ov7_yard_grass_workshop_back.png",
+          "expectedSha256": "39500d4119de2de9e66ee4ee313cf6e952f33fc395a22925269d7fdadd709495",
+          "actualSha256": "39500d4119de2de9e66ee4ee313cf6e952f33fc395a22925269d7fdadd709495",
+          "matched": true
+        }
+      ],
+      "browserVerified": false,
+      "officialEditorVerified": false,
+      "productionIntegration": false,
+      "userApproval": "pending",
+      "newOriginalArtCount": 0
+    },
+    {
+      "candidateId": "WORLD-OAKVALLEY-DEPTH-07",
+      "passed": true,
+      "scope": "Deterministic private-input build reproduction; no browser or official game/editor play test.",
+      "baseV6BundleSha256": "0ca3228009b364f6691057cf0fbfb4d4037ba91af6e56f35009bc3e28f7decac",
+      "privateInputKind": "frozen_v6_private_zip",
+      "privateInputsUnchanged": true,
+      "copiedInputsUnchanged": true,
+      "requiredSourcePngHashes": {
+        "A01_STRUCT": "ef29e2c13d1dc77e2431ee38a9c9a118b420352d3b27c7ac28adbc3224cdb5a8",
+        "A01_WALL": "9c32a07a940e23352dd43a92f724480fedf0cd43edd530219d6e29801e9cc2bb",
+        "A04_FLOORS": "9c30bb02ff1f776ed6a036270af63d9ad2e369c37c68440f28b1a87ad0d44891"
+      },
+      "builderHashes": {
+        "build_oakvalley_depth_v7.py": "eea2559fad7cfe076d14a4cae6d3ae2db81cbbf9a5cc7a8a255de6d999d8a524",
+        "build_v7_bridge.py": "51b1d4c335c254b21693538c45241e0a93a474d7d8cc8675455c3b78f3754454",
+        "build_v7_yards.py": "cf6b5d05868395955ff75e03e12bca736e3a6e3f7955f353ef28b7077e41c374",
+        "build_v7_interiors.py": "16be013ce9fe098e4c6bcc1ff25591a62b156ec47318be56846f27b8475e1a47",
+        "reproduce_oakvalley_depth_v7.py": "71e49dc5b70388e8164b598058b4e0e60e7f9087eed1b862230f27d58b06fba2",
+        "world_candidate/test_runtime_node.cjs": "92764320f399713abe952ccf207acbbb88cd5d061d446cb35950af5d2849f818"
+      },
+      "expectedOutputCount": 17,
+      "matchedOutputs": 17,
+      "comparedPngCount": 7,
+      "unexpectedOutputs": [],
+      "missingOutputs": [],
+      "files": [
+        {
+          "path": "oakvalley_v7/bridge-assembly-manifest.json",
+          "expectedSha256": "63e8d36fc6a2f2d272430243bff8b656a634867c05e7afe3371ad0b6595ddf1c",
+          "actualSha256": "63e8d36fc6a2f2d272430243bff8b656a634867c05e7afe3371ad0b6595ddf1c",
+          "matched": true
+        },
+        {
+          "path": "oakvalley_v7/bridge-private/ov7_bridge_stone_front_a01.png",
+          "expectedSha256": "97a076d2ed928cdd01e58aa612578b913a8c683a920b7130fa6f097182bc773f",
+          "actualSha256": "97a076d2ed928cdd01e58aa612578b913a8c683a920b7130fa6f097182bc773f",
+          "matched": true
+        },
+        {
+          "path": "oakvalley_v7/bridge-private/ov7_bridge_water_contact_shadow.png",
+          "expectedSha256": "f969a331be5ae1e0eef6b74b42f625beddec35cf109c3ceb10d08622cc54be1c",
+          "actualSha256": "f969a331be5ae1e0eef6b74b42f625beddec35cf109c3ceb10d08622cc54be1c",
+          "matched": true
+        },
+        {
+          "path": "oakvalley_v7/bundle.json",
+          "expectedSha256": "d990f223f8e293da9d5d8c4586c4315a16059d2556637cc608fc8082df4e807b",
+          "actualSha256": "d990f223f8e293da9d5d8c4586c4315a16059d2556637cc608fc8082df4e807b",
+          "matched": true
+        },
+        {
+          "path": "oakvalley_v7/door-contract.json",
+          "expectedSha256": "e0b8fadc143c39d269212c8ac3d96b851636c583cbdf0ed8c6bd797cdc6eb6a9",
+          "actualSha256": "e0b8fadc143c39d269212c8ac3d96b851636c583cbdf0ed8c6bd797cdc6eb6a9",
+          "matched": true
+        },
+        {
+          "path": "oakvalley_v7/index.template.html",
+          "expectedSha256": "a99af821ab0147c825c4c21d13b58d36ba25011ddccef855ec432cb50090ec4d",
+          "actualSha256": "a99af821ab0147c825c4c21d13b58d36ba25011ddccef855ec432cb50090ec4d",
+          "matched": true
+        },
+        {
+          "path": "oakvalley_v7/interiors-manifest.json",
+          "expectedSha256": "07c5a1f220b7e2455eef7f9e8da348ec53290d2d004763b6d5286e75b2b7805f",
+          "actualSha256": "07c5a1f220b7e2455eef7f9e8da348ec53290d2d004763b6d5286e75b2b7805f",
+          "matched": true
+        },
+        {
+          "path": "oakvalley_v7/layout-change-manifest.json",
+          "expectedSha256": "cc3201448eafb2ac710a58e3c7f9770b3202fc632b6f354c4c1a4dd2866fe2cb",
+          "actualSha256": "cc3201448eafb2ac710a58e3c7f9770b3202fc632b6f354c4c1a4dd2866fe2cb",
+          "matched": true
+        },
+        {
+          "path": "oakvalley_v7/quest-bridge.js",
+          "expectedSha256": "cbd01c16b1481c54b7c6a833ac7ef084f560fffc890decefa9227929637c43e1",
+          "actualSha256": "cbd01c16b1481c54b7c6a833ac7ef084f560fffc890decefa9227929637c43e1",
+          "matched": true
+        },
+        {
+          "path": "oakvalley_v7/runtime.js",
+          "expectedSha256": "381fb3a9a52903693e9d327f72dc77f99cb80504478edbe69ca13d18be746a24",
+          "actualSha256": "381fb3a9a52903693e9d327f72dc77f99cb80504478edbe69ca13d18be746a24",
+          "matched": true
+        },
+        {
+          "path": "oakvalley_v7/source-quest-engine.js",
+          "expectedSha256": "c8f4830729e245ea15bd9fe3a2061e88c423690edbd9dca89dc7a02b622fddcd",
+          "actualSha256": "c8f4830729e245ea15bd9fe3a2061e88c423690edbd9dca89dc7a02b622fddcd",
+          "matched": true
+        },
+        {
+          "path": "oakvalley_v7/yards-change-manifest.json",
+          "expectedSha256": "2046d966fcc4567dfc37b596cde6ae9d2ba5141fec213ef0465ecbb71c8d19bf",
+          "actualSha256": "2046d966fcc4567dfc37b596cde6ae9d2ba5141fec213ef0465ecbb71c8d19bf",
+          "matched": true
+        },
+        {
+          "path": "oakvalley_v7/yards-private/ov7_yard_grass_inn_side.png",
+          "expectedSha256": "6354a6644a611d53946be3b1d108abec2678e2e5bb9aacaa2f5ea91e65896a88",
+          "actualSha256": "6354a6644a611d53946be3b1d108abec2678e2e5bb9aacaa2f5ea91e65896a88",
+          "matched": true
+        },
+        {
+          "path": "oakvalley_v7/yards-private/ov7_yard_grass_shop_side.png",
+          "expectedSha256": "eea6505bb0799f855112f220bfc000342ce5e99bbdb24a8669617abe1eb1f9ac",
+          "actualSha256": "eea6505bb0799f855112f220bfc000342ce5e99bbdb24a8669617abe1eb1f9ac",
+          "matched": true
+        },
+        {
+          "path": "oakvalley_v7/yards-private/ov7_yard_grass_south_garden.png",
+          "expectedSha256": "15d63dc14d91c6ac94cc378e1880acf0003523c7bdd087c50a50c4e932096d8d",
+          "actualSha256": "15d63dc14d91c6ac94cc378e1880acf0003523c7bdd087c50a50c4e932096d8d",
+          "matched": true
+        },
+        {
+          "path": "oakvalley_v7/yards-private/ov7_yard_grass_west_garden.png",
+          "expectedSha256": "20f78ab2ff37eeaa0d306c30110c1febd1e86ba900b7894a5327a3aa854a2c66",
+          "actualSha256": "20f78ab2ff37eeaa0d306c30110c1febd1e86ba900b7894a5327a3aa854a2c66",
+          "matched": true
+        },
+        {
+          "path": "oakvalley_v7/yards-private/ov7_yard_grass_workshop_back.png",
+          "expectedSha256": "39500d4119de2de9e66ee4ee313cf6e952f33fc395a22925269d7fdadd709495",
+          "actualSha256": "39500d4119de2de9e66ee4ee313cf6e952f33fc395a22925269d7fdadd709495",
+          "matched": true
+        }
+      ],
+      "browserVerified": false,
+      "officialEditorVerified": false,
+      "productionIntegration": false,
+      "userApproval": "pending",
+      "newOriginalArtCount": 0
+    }
+  ],
+  "supersedesCandidateBundleSha256": "16b0ccdfa751de0571c825b216301055dd09aa8f2775e4f5698fd02246f4f869",
+  "priorEvidencePreserved": true,
+  "browserVerified": false,
+  "officialEditorVerified": false,
+  "productionIntegration": false,
+  "userApproval": "pending",
+  "newOriginalArtCount": 0
+}

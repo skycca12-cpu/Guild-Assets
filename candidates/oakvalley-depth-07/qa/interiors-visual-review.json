@@ -1,0 +1,228 @@
+{
+  "scopeId": "WORLD-OAKVALLEY-DEPTH-07",
+  "reviewScope": "Final combined V7 interiors: exact rendered pixel comparison binds the directly viewed five room crops to the final d990 candidate.",
+  "candidateBundleSha256": "d990f223f8e293da9d5d8c4586c4315a16059d2556637cc608fc8082df4e807b",
+  "helperSha256": "16be013ce9fe098e4c6bcc1ff25591a62b156ec47318be56846f27b8475e1a47",
+  "manifestSha256": "e796d4607b4495a716d714c47f12219775521aab316f66a36718dc32867f6379",
+  "runtimeInspectionReportSha256": "d51682f1890a88c0059524206f7b6615507365bbcb2fbb9651a86751cf0e35ac",
+  "reviewed": [
+    "User image(8).png is the existing two-bed inn: workshop furnace, boxed bed frames, separated chairs and floating door are visible.",
+    "Final actual-runtime three-times enlarged room captures for all five interiors were viewed directly. The preserved-entry inn camera with player was also viewed.",
+    "The industrial furnace is removed from the inn and two homes; the workshop retains its original furnace and stone floor.",
+    "Large bedroom mats and 14 internal inn frame objects are removed. The beds, chest and wall storage read as one lodging room.",
+    "Native south-facing chairs are placed at the north table edge. The shop stool and workshop records chair use the same physical relationship without extra desks.",
+    "All five lower thresholds retain their visible wall opening and stand-alone E exit portal; the floating door image is absent.",
+    "Existing blue bedding and brown original wood remain; no furniture recoloring, image editing or new character work.",
+    "Root independent review identified the shop L-shaped internal divider as another floor-frame defect. Its seven detached internal wall pieces were removed, the final shop render was viewed again, and all five runtime approach checks were refreshed successfully.",
+    "Actual E priority exposed narrow access to the two house tables at y654. Both tables moved back to y648, chairs stayed y630, and final room renders were inspected again. Actual keyboard walking to the front at (680,656) and (760,656) now produces the correct inspect instead of exit."
+  ],
+  "runtimeEvidence": {
+    "validationErrors": 0,
+    "portalsPresentAfterRuntimeSync": 5,
+    "allConfiguredWaypointsReachable": true,
+    "inspectionUsesWarp": true,
+    "collisionBFSUsesActualRuntime": true,
+    "actualKeyboardEntranceExitNotTestedHere": true,
+    "reachableNearbyInspectObjectsByCollisionBFS": 18,
+    "actualTwoHouseFrontEChecks": [
+      {
+        "point": {
+          "x": 680,
+          "y": 656
+        },
+        "instanceId": "oakvalley_home_west_interior_ovi3_dining_set_035",
+        "usedActualKeyboardWalk": true,
+        "interaction": {
+          "kind": "inspect",
+          "instanceId": "oakvalley_home_west_interior_ovi3_dining_set_035"
+        },
+        "exitNotSelected": true,
+        "sourceQuestStateUnchanged": true
+      },
+      {
+        "point": {
+          "x": 760,
+          "y": 656
+        },
+        "instanceId": "oakvalley_home_south_interior_ovi3_reading_desk_034",
+        "usedActualKeyboardWalk": true,
+        "interaction": {
+          "kind": "inspect",
+          "instanceId": "oakvalley_home_south_interior_ovi3_reading_desk_034"
+        },
+        "exitNotSelected": true,
+        "sourceQuestStateUnchanged": true
+      }
+    ],
+    "allFiveDoorRoundTripsTestedHere": false
+  },
+  "captures": [
+    {
+      "regionId": "oakvalley_inn_interior",
+      "file": "oakvalley_inn_interior-room-3x.png",
+      "sha256": "78f720090ca56073ff2beb471b981a30140c3edf4c59a86496a18bc2aa62f2f9",
+      "scale": 3,
+      "source": "actual runtime frame export",
+      "crop": {
+        "x": 600,
+        "y": 440,
+        "w": 240,
+        "h": 264
+      },
+      "playerDrawn": false
+    },
+    {
+      "regionId": "oakvalley_shop_interior",
+      "file": "oakvalley_shop_interior-room-3x.png",
+      "sha256": "46e834a8aebce9b624eab64f0535c1eb611bcf1c10da7c3fd75ef643215a1c28",
+      "scale": 3,
+      "source": "actual runtime frame export",
+      "crop": {
+        "x": 616,
+        "y": 472,
+        "w": 208,
+        "h": 232
+      },
+      "playerDrawn": false
+    },
+    {
+      "regionId": "oakvalley_workshop_interior",
+      "file": "oakvalley_workshop_interior-room-3x.png",
+      "sha256": "ed27a92f2113d784c264e28863738a22e41fc4dde0ba6abd53ed5ebd2ae88171",
+      "scale": 3,
+      "source": "actual runtime frame export",
+      "crop": {
+        "x": 616,
+        "y": 472,
+        "w": 208,
+        "h": 232
+      },
+      "playerDrawn": false
+    },
+    {
+      "regionId": "oakvalley_home_west_interior",
+      "file": "oakvalley_home_west_interior-room-3x.png",
+      "sha256": "cb6d2f5fbe419b8e814f3c34f52f14ece5daf10ecd3ddeb668194a2c3660d705",
+      "scale": 3,
+      "source": "actual runtime frame export",
+      "crop": {
+        "x": 632,
+        "y": 488,
+        "w": 176,
+        "h": 216
+      },
+      "playerDrawn": false
+    },
+    {
+      "regionId": "oakvalley_home_south_interior",
+      "file": "oakvalley_home_south_interior-room-3x.png",
+      "sha256": "871f08c7204d81c16c278d87901a839bebf2da32309a96e8e6bb01abd671e064",
+      "scale": 3,
+      "source": "actual runtime frame export",
+      "crop": {
+        "x": 632,
+        "y": 488,
+        "w": 176,
+        "h": 216
+      },
+      "playerDrawn": false
+    }
+  ],
+  "visualDisposition": "Limited candidate improvement verified in all five final room views, with independent actual gameplay QA. User approval, browser/official integration and commercial quality remain unconfirmed.",
+  "userApproved": false,
+  "commercialQualityApproved": false,
+  "remainingLimits": [
+    "The open exit is the existing floor threshold, without a door animation.",
+    "Sitting, sleeping, indoor cooking and household simulation were not added.",
+    "Actual browser and official game/editor integration were not tested."
+  ],
+  "helperPreviewBundleSha256": "65a8116d9c34eb3bff8c74d0fc68dc92a2caa9893f5a1aacf2cf92a483d91f45",
+  "finalInteriorManifestSha256": "07c5a1f220b7e2455eef7f9e8da348ec53290d2d004763b6d5286e75b2b7805f",
+  "finalRenderedPixelComparisons": [
+    {
+      "regionId": "oakvalley_inn_interior",
+      "finalFullMapFile": "v7-oakvalley_inn_interior-full-map.png",
+      "finalFullMapSha256": "f460842f5e694db7d9c44502bb3f045cb473387ee134475786e47d04c750d044",
+      "observedHelperCropFile": "oakvalley_inn_interior-room-3x.png",
+      "observedHelperCropSha256": "78f720090ca56073ff2beb471b981a30140c3edf4c59a86496a18bc2aa62f2f9",
+      "crop": {
+        "x": 600,
+        "y": 440,
+        "w": 240,
+        "h": 264
+      },
+      "comparisonScale": 3,
+      "pixelIdenticalToDirectlyViewedCrop": true
+    },
+    {
+      "regionId": "oakvalley_shop_interior",
+      "finalFullMapFile": "v7-oakvalley_shop_interior-full-map.png",
+      "finalFullMapSha256": "3f37fb88759f1f538f78ab7f7ffbb345500b7b3839aef5cd90c01076969071e2",
+      "observedHelperCropFile": "oakvalley_shop_interior-room-3x.png",
+      "observedHelperCropSha256": "46e834a8aebce9b624eab64f0535c1eb611bcf1c10da7c3fd75ef643215a1c28",
+      "crop": {
+        "x": 616,
+        "y": 472,
+        "w": 208,
+        "h": 232
+      },
+      "comparisonScale": 3,
+      "pixelIdenticalToDirectlyViewedCrop": true
+    },
+    {
+      "regionId": "oakvalley_workshop_interior",
+      "finalFullMapFile": "v7-oakvalley_workshop_interior-full-map.png",
+      "finalFullMapSha256": "8d3f3f62ead75ea5c8e1b336a1cec69c4e9a9a255c5919ceecd5153a9c603e43",
+      "observedHelperCropFile": "oakvalley_workshop_interior-room-3x.png",
+      "observedHelperCropSha256": "ed27a92f2113d784c264e28863738a22e41fc4dde0ba6abd53ed5ebd2ae88171",
+      "crop": {
+        "x": 616,
+        "y": 472,
+        "w": 208,
+        "h": 232
+      },
+      "comparisonScale": 3,
+      "pixelIdenticalToDirectlyViewedCrop": true
+    },
+    {
+      "regionId": "oakvalley_home_west_interior",
+      "finalFullMapFile": "v7-oakvalley_home_west_interior-full-map.png",
+      "finalFullMapSha256": "71e79016f1fa077755c3cacd8cb1e67e7bc48857078fef68bd8cf4f572c27d51",
+      "observedHelperCropFile": "oakvalley_home_west_interior-room-3x.png",
+      "observedHelperCropSha256": "cb6d2f5fbe419b8e814f3c34f52f14ece5daf10ecd3ddeb668194a2c3660d705",
+      "crop": {
+        "x": 632,
+        "y": 488,
+        "w": 176,
+        "h": 216
+      },
+      "comparisonScale": 3,
+      "pixelIdenticalToDirectlyViewedCrop": true
+    },
+    {
+      "regionId": "oakvalley_home_south_interior",
+      "finalFullMapFile": "v7-oakvalley_home_south_interior-full-map.png",
+      "finalFullMapSha256": "7b55c635a944de0f057e94b317d43becb6c9b54299fdae0154be4810454039c7",
+      "observedHelperCropFile": "oakvalley_home_south_interior-room-3x.png",
+      "observedHelperCropSha256": "871f08c7204d81c16c278d87901a839bebf2da32309a96e8e6bb01abd671e064",
+      "crop": {
+        "x": 632,
+        "y": 488,
+        "w": 176,
+        "h": 216
+      },
+      "comparisonScale": 3,
+      "pixelIdenticalToDirectlyViewedCrop": true
+    }
+  ],
+  "allFiveFinalViewsPixelIdenticalToReviewedHelperViews": true,
+  "actualCombinedGameplayEvidence": {
+    "file": "v7-focused-qa-report.json",
+    "sha256": "cc71b6b125c764ac1d0798c6cbeb0eb7bea230f0c59b8d817574268e212a57ed",
+    "source": "separate runtime QA agent",
+    "allFiveActualKeyboardDoorRoundTrips": true,
+    "actualFurnitureInspects": 18,
+    "sourceQuestStateSaveRestore": true,
+    "environment": "actual JavaScript runtime and PNG assets using Skia Canvas with minimal DOM; not browser or official game integration"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "scopeId": "WORLD-OAKVALLEY-DEPTH-07",
+  "checkedAtUTC": "2026-12-04T17:31:23Z",
+  "candidateBranch": "gpt/oakvalley-depth-07-20261205",
+  "candidateBranchHead": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37",
+  "assetsMain": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37",
+  "gameMain": "e5b7c876a08c5a58428c4726bf65336f2a715c2f",
+  "editor": "1cded477eb1cfb42643fbc20d96ae17f609a1348",
+  "land": "4227c41b5d0ac51f1f4c996ad5db0381d26b52b3",
+  "scheduledLease": {
+    "owner": null,
+    "expires": 0
+  },
+  "issueCommentCounts": {
+    "assets22": 28,
+    "editor7": 4,
+    "land8": 9
+  },
+  "latestIssueCommentIds": {
+    "assets22": 7418185756,
+    "editor7": 7403479049,
+    "land8": 7418109433
+  },
+  "openAssetPRs": [
+    {
+      "number": 21,
+      "head": "fda19e42e3d0c1d9be850a05234d1edc8e49f344",
+      "title": "[후보/미통합] 햇살초원 V3 농경지 이동 및 북쪽 입구 정렬"
+    },
+    {
+      "number": 20,
+      "head": "929848f3a2b072e4bb97b715ab56096d676f1ff0",
+      "title": "[후보/미통합] 햇살 초원 길·잔디 경계 보강"
+    },
+    {
+      "number": 19,
+      "head": "a3c836c9875ca88d0de809792599c7889d795663",
+      "title": "가구 후보 3종 연동 차단점 및 진행 현황 근거 (검수 대기)"
+    }
+  ],
+  "openGamePRs": [],
+  "conflictingActiveCandidateLeaseFound": false,
+  "userApprovalEvidenceFound": false,
+  "officialLandDefectsStillSeparate": [
+    7416504278,
+    7418109433
+  ],
+  "scheduledLeaseModified": false,
+  "mainMerge": false
+}

@@ -1,0 +1,625 @@
+{
+  "candidateId": "WORLD-OAKVALLEY-DEPTH-07",
+  "bundleSha256": "d990f223f8e293da9d5d8c4586c4315a16059d2556637cc608fc8082df4e807b",
+  "sourceScripts": {
+    "runtime.js": "381fb3a9a52903693e9d327f72dc77f99cb80504478edbe69ca13d18be746a24",
+    "quest-bridge.js": "cbd01c16b1481c54b7c6a833ac7ef084f560fffc890decefa9227929637c43e1",
+    "source-quest-engine.js": "c8f4830729e245ea15bd9fe3a2061e88c423690edbd9dca89dc7a02b622fddcd",
+    "index.template.html": "a99af821ab0147c825c4c21d13b58d36ba25011ddccef855ec432cb50090ec4d"
+  },
+  "captures": [
+    {
+      "file": "v7-full-map.png",
+      "sha256": "171fce39eb5604863712c30f8c626b84533ed69e100392c11fae3670a01c0e22",
+      "regionId": "oakvalley_village",
+      "kind": "actual-runtime-full-map-export",
+      "playerDrawn": false
+    },
+    {
+      "file": "v7-oakvalley_inn_interior-full-map.png",
+      "sha256": "f460842f5e694db7d9c44502bb3f045cb473387ee134475786e47d04c750d044",
+      "kind": "actual-runtime-full-map-export",
+      "regionId": "oakvalley_inn_interior",
+      "playerDrawn": false
+    },
+    {
+      "file": "v7-oakvalley_shop_interior-full-map.png",
+      "sha256": "3f37fb88759f1f538f78ab7f7ffbb345500b7b3839aef5cd90c01076969071e2",
+      "kind": "actual-runtime-full-map-export",
+      "regionId": "oakvalley_shop_interior",
+      "playerDrawn": false
+    },
+    {
+      "file": "v7-oakvalley_workshop_interior-full-map.png",
+      "sha256": "8d3f3f62ead75ea5c8e1b336a1cec69c4e9a9a255c5919ceecd5153a9c603e43",
+      "kind": "actual-runtime-full-map-export",
+      "regionId": "oakvalley_workshop_interior",
+      "playerDrawn": false
+    },
+    {
+      "file": "v7-oakvalley_home_west_interior-full-map.png",
+      "sha256": "71e79016f1fa077755c3cacd8cb1e67e7bc48857078fef68bd8cf4f572c27d51",
+      "kind": "actual-runtime-full-map-export",
+      "regionId": "oakvalley_home_west_interior",
+      "playerDrawn": false
+    },
+    {
+      "file": "v7-oakvalley_home_south_interior-full-map.png",
+      "sha256": "7b55c635a944de0f057e94b317d43becb6c9b54299fdae0154be4810454039c7",
+      "kind": "actual-runtime-full-map-export",
+      "regionId": "oakvalley_home_south_interior",
+      "playerDrawn": false
+    },
+    {
+      "file": "v7-corridor-inn_street.png",
+      "sha256": "04c5318c04da5192ff2aef89fdea187cc00f196cadbc421a8267a92e663e33c6",
+      "kind": "actual-runtime-camera",
+      "frameTimeMs": 1016,
+      "player": {
+        "x": 944,
+        "y": 424,
+        "z": 0,
+        "facing": "E",
+        "moving": false
+      },
+      "camera": {
+        "x": 584,
+        "y": 162.98000000000002,
+        "zoom": 2,
+        "w": 720,
+        "h": 421
+      }
+    },
+    {
+      "file": "v7-corridor-inn_door.png",
+      "sha256": "0a25eeec73cf256916db76df6978ca51a92c4074093ee99f6ffe8fb2d70a2e8b",
+      "kind": "actual-runtime-camera",
+      "frameTimeMs": 1032,
+      "player": {
+        "x": 543.9999999999993,
+        "y": 396.00000000000006,
+        "z": 0,
+        "facing": "S",
+        "moving": false
+      },
+      "camera": {
+        "x": 183.99999999999932,
+        "y": 134.98000000000008,
+        "zoom": 2,
+        "w": 720,
+        "h": 421
+      }
+    },
+    {
+      "file": "v7-corridor-shop_door.png",
+      "sha256": "5cc27d46240bcc4fe8025189fa87bf541863a0b24daad81f08dbd864247d9d7e",
+      "kind": "actual-runtime-camera",
+      "frameTimeMs": 1048,
+      "player": {
+        "x": 768.0000000000007,
+        "y": 406,
+        "z": 0,
+        "facing": "S",
+        "moving": false
+      },
+      "camera": {
+        "x": 408.0000000000007,
+        "y": 144.98000000000002,
+        "zoom": 2,
+        "w": 720,
+        "h": 421
+      }
+    },
+    {
+      "file": "v7-corridor-well_connector.png",
+      "sha256": "cecdd67f3f70aec134ab009114332298ade56aeb4bc5d039a85b65ef3352e505",
+      "kind": "actual-runtime-camera",
+      "frameTimeMs": 1064,
+      "player": {
+        "x": 800,
+        "y": 576.0000000000001,
+        "z": 0,
+        "facing": "S",
+        "moving": false
+      },
+      "camera": {
+        "x": 440,
+        "y": 314.98000000000013,
+        "zoom": 2,
+        "w": 720,
+        "h": 421
+      }
+    },
+    {
+      "file": "v7-corridor-pond_walk.png",
+      "sha256": "afbd7d48f0caa6f7d395e4c037b116b929dfeabfc6989421bf1f80521b2ce02f",
+      "kind": "actual-runtime-camera",
+      "frameTimeMs": 1080,
+      "player": {
+        "x": 304,
+        "y": 816.0000000000001,
+        "z": 0,
+        "facing": "W",
+        "moving": false
+      },
+      "camera": {
+        "x": 0,
+        "y": 554.9800000000001,
+        "zoom": 2,
+        "w": 720,
+        "h": 421
+      }
+    },
+    {
+      "file": "v7-corridor-pond_bench_approach.png",
+      "sha256": "e42fe336eb991a5e6184371e48c088200d6a78e7421de981af70450edad06095",
+      "kind": "actual-runtime-camera",
+      "frameTimeMs": 1096,
+      "player": {
+        "x": 311.99999999999994,
+        "y": 788,
+        "z": 0,
+        "facing": "W",
+        "moving": false
+      },
+      "camera": {
+        "x": 0,
+        "y": 526.98,
+        "zoom": 2,
+        "w": 720,
+        "h": 421
+      }
+    },
+    {
+      "file": "v7-oakvalley_inn_interior-camera.png",
+      "sha256": "a2e01f9520eabdc567be65424de70358dbfe1a027239e1ec0bd7aa9480fbf2b3",
+      "kind": "actual-runtime-camera",
+      "frameTimeMs": 1112,
+      "player": {
+        "x": 655.9999999999997,
+        "y": 640.0000000000002,
+        "z": 0,
+        "facing": "W",
+        "moving": false
+      },
+      "camera": {
+        "x": 360,
+        "y": 361.5,
+        "zoom": 2,
+        "w": 720,
+        "h": 421
+      }
+    },
+    {
+      "file": "v7-oakvalley_inn_interior-detail-2x.png",
+      "sha256": "6b211a99ea22a3a5477274077134b01facef53ecd791e3ed7c8f047af8f47b6f",
+      "kind": "integer-crop-of-actual-runtime-export",
+      "crop": {
+        "x": 600,
+        "y": 440,
+        "w": 240,
+        "h": 264
+      },
+      "integerScale": 2,
+      "sourceSha256": "f460842f5e694db7d9c44502bb3f045cb473387ee134475786e47d04c750d044"
+    },
+    {
+      "file": "v7-oakvalley_inn_interior-detail-4x.png",
+      "sha256": "2613d0b8004f9fca74f602ee3abcfcdcc7ac3c56a56b78ccb3393d502430e2b3",
+      "kind": "integer-crop-of-actual-runtime-export",
+      "crop": {
+        "x": 600,
+        "y": 440,
+        "w": 240,
+        "h": 264
+      },
+      "integerScale": 4,
+      "sourceSha256": "f460842f5e694db7d9c44502bb3f045cb473387ee134475786e47d04c750d044"
+    },
+    {
+      "file": "v7-oakvalley_shop_interior-camera.png",
+      "sha256": "dc0b8577af24cf3c0dbce84d3ee7f10d8ce6c4e864a12af8b4b47efdc78c164c",
+      "kind": "actual-runtime-camera",
+      "frameTimeMs": 1128,
+      "player": {
+        "x": 784.0000000000007,
+        "y": 599.9999999999999,
+        "z": 0,
+        "facing": "N",
+        "moving": false
+      },
+      "camera": {
+        "x": 360,
+        "y": 377.5,
+        "zoom": 2,
+        "w": 720,
+        "h": 421
+      }
+    },
+    {
+      "file": "v7-oakvalley_shop_interior-detail-2x.png",
+      "sha256": "0ce7d302ca73763a39d094c6c39f025a27c94d88dcae64964e643ea96b28aed1",
+      "kind": "integer-crop-of-actual-runtime-export",
+      "crop": {
+        "x": 616,
+        "y": 472,
+        "w": 208,
+        "h": 232
+      },
+      "integerScale": 2,
+      "sourceSha256": "3f37fb88759f1f538f78ab7f7ffbb345500b7b3839aef5cd90c01076969071e2"
+    },
+    {
+      "file": "v7-oakvalley_shop_interior-detail-4x.png",
+      "sha256": "c1aa6f53043f8ed863d70b27625c304aeebb87573e42155f647db7e11593f924",
+      "kind": "integer-crop-of-actual-runtime-export",
+      "crop": {
+        "x": 616,
+        "y": 472,
+        "w": 208,
+        "h": 232
+      },
+      "integerScale": 4,
+      "sourceSha256": "3f37fb88759f1f538f78ab7f7ffbb345500b7b3839aef5cd90c01076969071e2"
+    },
+    {
+      "file": "v7-oakvalley_workshop_interior-camera.png",
+      "sha256": "65147ac50e3a21d263b0c0805cffba7ad5a915c72f9b7a63be1ddd8f61bc4f7b",
+      "kind": "actual-runtime-camera",
+      "frameTimeMs": 1144,
+      "player": {
+        "x": 663.9999999999997,
+        "y": 656.0000000000002,
+        "z": 0,
+        "facing": "W",
+        "moving": false
+      },
+      "camera": {
+        "x": 360,
+        "y": 377.5,
+        "zoom": 2,
+        "w": 720,
+        "h": 421
+      }
+    },
+    {
+      "file": "v7-oakvalley_workshop_interior-detail-2x.png",
+      "sha256": "ceb5b38adda2019459cf2bada5a7847e5164d7b0cd3381c028cace75f2bc73f6",
+      "kind": "integer-crop-of-actual-runtime-export",
+      "crop": {
+        "x": 616,
+        "y": 472,
+        "w": 208,
+        "h": 232
+      },
+      "integerScale": 2,
+      "sourceSha256": "8d3f3f62ead75ea5c8e1b336a1cec69c4e9a9a255c5919ceecd5153a9c603e43"
+    },
+    {
+      "file": "v7-oakvalley_workshop_interior-detail-4x.png",
+      "sha256": "d88ec61944273d9c1aa4a87756ae493e8cfc84482081a1083982e5ad29836906",
+      "kind": "integer-crop-of-actual-runtime-export",
+      "crop": {
+        "x": 616,
+        "y": 472,
+        "w": 208,
+        "h": 232
+      },
+      "integerScale": 4,
+      "sourceSha256": "8d3f3f62ead75ea5c8e1b336a1cec69c4e9a9a255c5919ceecd5153a9c603e43"
+    },
+    {
+      "file": "v7-oakvalley_home_west_interior-camera.png",
+      "sha256": "bf1f50b3595f96165da554a6c1a784948ad02ae7c7ed020d29dd62fedb04093d",
+      "kind": "actual-runtime-camera",
+      "frameTimeMs": 1160,
+      "player": {
+        "x": 744.0000000000007,
+        "y": 640,
+        "z": 0,
+        "facing": "N",
+        "moving": false
+      },
+      "camera": {
+        "x": 360,
+        "y": 385.5,
+        "zoom": 2,
+        "w": 720,
+        "h": 421
+      }
+    },
+    {
+      "file": "v7-oakvalley_home_west_interior-detail-2x.png",
+      "sha256": "3dbb74b2e6b94dea226cb0c38103fd7a4936bb7bcd735d56ad7e30e06fd83b2b",
+      "kind": "integer-crop-of-actual-runtime-export",
+      "crop": {
+        "x": 632,
+        "y": 488,
+        "w": 176,
+        "h": 216
+      },
+      "integerScale": 2,
+      "sourceSha256": "71e79016f1fa077755c3cacd8cb1e67e7bc48857078fef68bd8cf4f572c27d51"
+    },
+    {
+      "file": "v7-oakvalley_home_west_interior-detail-4x.png",
+      "sha256": "2726a87ed1c2a3d5d9cc046704d9f7bc28dcb2325b037e55e3333b1edbab9791",
+      "kind": "integer-crop-of-actual-runtime-export",
+      "crop": {
+        "x": 632,
+        "y": 488,
+        "w": 176,
+        "h": 216
+      },
+      "integerScale": 4,
+      "sourceSha256": "71e79016f1fa077755c3cacd8cb1e67e7bc48857078fef68bd8cf4f572c27d51"
+    },
+    {
+      "file": "v7-oakvalley_home_south_interior-camera.png",
+      "sha256": "4af44ca4798a20339080cf4db72d7611a82e173cc30898ff16cdd633ca57dfeb",
+      "kind": "actual-runtime-camera",
+      "frameTimeMs": 1176,
+      "player": {
+        "x": 695.9999999999993,
+        "y": 640,
+        "z": 0,
+        "facing": "N",
+        "moving": false
+      },
+      "camera": {
+        "x": 360,
+        "y": 385.5,
+        "zoom": 2,
+        "w": 720,
+        "h": 421
+      }
+    },
+    {
+      "file": "v7-oakvalley_home_south_interior-detail-2x.png",
+      "sha256": "4433517084b88c88932abea2364d69a6b960098aabf0fa0ea051f85691a963ed",
+      "kind": "integer-crop-of-actual-runtime-export",
+      "crop": {
+        "x": 632,
+        "y": 488,
+        "w": 176,
+        "h": 216
+      },
+      "integerScale": 2,
+      "sourceSha256": "7b55c635a944de0f057e94b317d43becb6c9b54299fdae0154be4810454039c7"
+    },
+    {
+      "file": "v7-oakvalley_home_south_interior-detail-4x.png",
+      "sha256": "28fe5ed50ff1043908c20e6f3ea4cec112b11a02c9a2ba7a2b47ab8239efecdd",
+      "kind": "integer-crop-of-actual-runtime-export",
+      "crop": {
+        "x": 632,
+        "y": 488,
+        "w": 176,
+        "h": 216
+      },
+      "integerScale": 4,
+      "sourceSha256": "7b55c635a944de0f057e94b317d43becb6c9b54299fdae0154be4810454039c7"
+    },
+    {
+      "file": "v7-yard-ov7_yard_grass_inn_side-detail-2x.png",
+      "sha256": "2081734ab9fd5c4ad6a23bd7d1c8954d1b9d89490179f4dccba504343f29ff4c",
+      "kind": "integer-crop-of-actual-runtime-export",
+      "crop": {
+        "x": 344,
+        "y": 152,
+        "w": 160,
+        "h": 224
+      },
+      "integerScale": 2,
+      "sourceSha256": "171fce39eb5604863712c30f8c626b84533ed69e100392c11fae3670a01c0e22"
+    },
+    {
+      "file": "v7-yard-ov7_yard_grass_inn_side-detail-4x.png",
+      "sha256": "6de673744e6138f8cf2ad10be7ea060391f1b7e5e4f548264def24010f62f9c6",
+      "kind": "integer-crop-of-actual-runtime-export",
+      "crop": {
+        "x": 344,
+        "y": 152,
+        "w": 160,
+        "h": 224
+      },
+      "integerScale": 4,
+      "sourceSha256": "171fce39eb5604863712c30f8c626b84533ed69e100392c11fae3670a01c0e22"
+    },
+    {
+      "file": "v7-yard-ov7_yard_grass_shop_side-detail-2x.png",
+      "sha256": "de4ad7daa81e44fc6eb2dc9a358991185bd6d5e7db81afc1b271114137738e78",
+      "kind": "integer-crop-of-actual-runtime-export",
+      "crop": {
+        "x": 552,
+        "y": 168,
+        "w": 144,
+        "h": 208
+      },
+      "integerScale": 2,
+      "sourceSha256": "171fce39eb5604863712c30f8c626b84533ed69e100392c11fae3670a01c0e22"
+    },
+    {
+      "file": "v7-yard-ov7_yard_grass_shop_side-detail-4x.png",
+      "sha256": "3dd6293ba616b1f4e7b24a1c059696b58f61e23ffb9a4bab49e54a9818932622",
+      "kind": "integer-crop-of-actual-runtime-export",
+      "crop": {
+        "x": 552,
+        "y": 168,
+        "w": 144,
+        "h": 208
+      },
+      "integerScale": 4,
+      "sourceSha256": "171fce39eb5604863712c30f8c626b84533ed69e100392c11fae3670a01c0e22"
+    },
+    {
+      "file": "v7-yard-ov7_yard_grass_west_garden-detail-2x.png",
+      "sha256": "925a470c05b960f2f92e743021ec8a0fe77ceef349d19cc4e86501ed24f51d69",
+      "kind": "integer-crop-of-actual-runtime-export",
+      "crop": {
+        "x": 216,
+        "y": 440,
+        "w": 144,
+        "h": 176
+      },
+      "integerScale": 2,
+      "sourceSha256": "171fce39eb5604863712c30f8c626b84533ed69e100392c11fae3670a01c0e22"
+    },
+    {
+      "file": "v7-yard-ov7_yard_grass_west_garden-detail-4x.png",
+      "sha256": "11b8e3960347ab20dfbdf0bd78d91f7cdbe59911d8242801bfc2b5d424fb40f5",
+      "kind": "integer-crop-of-actual-runtime-export",
+      "crop": {
+        "x": 216,
+        "y": 440,
+        "w": 144,
+        "h": 176
+      },
+      "integerScale": 4,
+      "sourceSha256": "171fce39eb5604863712c30f8c626b84533ed69e100392c11fae3670a01c0e22"
+    },
+    {
+      "file": "v7-yard-ov7_yard_grass_south_garden-detail-2x.png",
+      "sha256": "aeb58c25abb52e412224ceaef26f593060c2591f61c5984cf09284b9a581e47b",
+      "kind": "integer-crop-of-actual-runtime-export",
+      "crop": {
+        "x": 632,
+        "y": 616,
+        "w": 176,
+        "h": 192
+      },
+      "integerScale": 2,
+      "sourceSha256": "171fce39eb5604863712c30f8c626b84533ed69e100392c11fae3670a01c0e22"
+    },
+    {
+      "file": "v7-yard-ov7_yard_grass_south_garden-detail-4x.png",
+      "sha256": "afb8977ac4f2f7b7588e67f1942dc16cac0606dfe4f19f27877f0c5b0d1e3e46",
+      "kind": "integer-crop-of-actual-runtime-export",
+      "crop": {
+        "x": 632,
+        "y": 616,
+        "w": 176,
+        "h": 192
+      },
+      "integerScale": 4,
+      "sourceSha256": "171fce39eb5604863712c30f8c626b84533ed69e100392c11fae3670a01c0e22"
+    },
+    {
+      "file": "v7-yard-ov7_yard_grass_workshop_back-detail-2x.png",
+      "sha256": "249c6f704873d2f3926fcff9597902e783179a687faffb5eca287b686b2023e6",
+      "kind": "integer-crop-of-actual-runtime-export",
+      "crop": {
+        "x": 1000,
+        "y": 408,
+        "w": 128,
+        "h": 160
+      },
+      "integerScale": 2,
+      "sourceSha256": "171fce39eb5604863712c30f8c626b84533ed69e100392c11fae3670a01c0e22"
+    },
+    {
+      "file": "v7-yard-ov7_yard_grass_workshop_back-detail-4x.png",
+      "sha256": "ca20a809c6abe771ce13ab5bc1cc319029ed421c02ba43e63996ca8fdd29d887",
+      "kind": "integer-crop-of-actual-runtime-export",
+      "crop": {
+        "x": 1000,
+        "y": 408,
+        "w": 128,
+        "h": 160
+      },
+      "integerScale": 4,
+      "sourceSha256": "171fce39eb5604863712c30f8c626b84533ed69e100392c11fae3670a01c0e22"
+    },
+    {
+      "file": "v7-bridge-west-entry-camera.png",
+      "sha256": "0096bf04c19926e4dfc53ad62ff190cd524bc37dd8a0bb3f0eec9e06fe9d87a1",
+      "kind": "actual-runtime-camera",
+      "frameTimeMs": 1256,
+      "player": {
+        "x": 1119.9999999999998,
+        "y": 327.99999999999994,
+        "z": 0,
+        "facing": "N",
+        "moving": false
+      },
+      "camera": {
+        "x": 720,
+        "y": 66.97999999999996,
+        "zoom": 2,
+        "w": 720,
+        "h": 421
+      }
+    },
+    {
+      "file": "v7-bridge-center-camera.png",
+      "sha256": "a0cb7f20e2b8d908ac756d7e84dc04f625d2fba990641ac33b2d53c44a438664",
+      "kind": "actual-runtime-camera",
+      "frameTimeMs": 1272,
+      "player": {
+        "x": 1203.999999999994,
+        "y": 327.99999999999994,
+        "z": 0,
+        "facing": "E",
+        "moving": false
+      },
+      "camera": {
+        "x": 720,
+        "y": 66.97999999999996,
+        "zoom": 2,
+        "w": 720,
+        "h": 421
+      }
+    },
+    {
+      "file": "v7-bridge-east-entry-camera.png",
+      "sha256": "3c8fceb8dd3790025516e7a7ce5177872e0df69cc07de3392843f82bfaa1ebb4",
+      "kind": "actual-runtime-camera",
+      "frameTimeMs": 1288,
+      "player": {
+        "x": 1311.9999999999914,
+        "y": 327.99999999999994,
+        "z": 0,
+        "facing": "E",
+        "moving": false
+      },
+      "camera": {
+        "x": 720,
+        "y": 66.97999999999996,
+        "zoom": 2,
+        "w": 720,
+        "h": 421
+      }
+    },
+    {
+      "file": "v7-bridge-detail-2x.png",
+      "sha256": "e0ea94503924d963ecd7d364a9c12945d389e8fbe89184f498a6f08d271d1d60",
+      "kind": "integer-crop-of-actual-runtime-export",
+      "crop": {
+        "x": 1104,
+        "y": 264,
+        "w": 240,
+        "h": 144
+      },
+      "integerScale": 2,
+      "sourceSha256": "171fce39eb5604863712c30f8c626b84533ed69e100392c11fae3670a01c0e22"
+    },
+    {
+      "file": "v7-bridge-detail-4x.png",
+      "sha256": "86cf9e0aa95de0d6d5ae06986a7ebb91e8715eb53dc4c2f8208ea3441a7b7fd2",
+      "kind": "integer-crop-of-actual-runtime-export",
+      "crop": {
+        "x": 1104,
+        "y": 264,
+        "w": 240,
+        "h": 144
+      },
+      "integerScale": 4,
+      "sourceSha256": "171fce39eb5604863712c30f8c626b84533ed69e100392c11fae3670a01c0e22"
+    }
+  ],
+  "graphicsMocked": false,
+  "browserVerified": false,
+  "officialEditorCompatibility": false,
+  "sourceOriginalsModified": false,
+  "cameraFramesUseActualRuntime": true
+}

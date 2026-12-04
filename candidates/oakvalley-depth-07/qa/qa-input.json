@@ -1,0 +1,7617 @@
+{
+  "candidateBundleSha256": "d990f223f8e293da9d5d8c4586c4315a16059d2556637cc608fc8082df4e807b",
+  "baseV6BundleSha256": "0ca3228009b364f6691057cf0fbfb4d4037ba91af6e56f35009bc3e28f7decac",
+  "sourceManifests": [
+    {
+      "file": "layout-change-manifest.json",
+      "sha256": "cc3201448eafb2ac710a58e3c7f9770b3202fc632b6f354c4c1a4dd2866fe2cb"
+    },
+    {
+      "file": "bridge-assembly-manifest.json",
+      "sha256": "63e8d36fc6a2f2d272430243bff8b656a634867c05e7afe3371ad0b6595ddf1c"
+    },
+    {
+      "file": "yards-change-manifest.json",
+      "sha256": "2046d966fcc4567dfc37b596cde6ae9d2ba5141fec213ef0465ecbb71c8d19bf"
+    },
+    {
+      "file": "interiors-manifest.json",
+      "sha256": "07c5a1f220b7e2455eef7f9e8da348ec53290d2d004763b6d5286e75b2b7805f"
+    }
+  ],
+  "regions": {
+    "oakvalley_village": {
+      "objectDeltas": [
+        {
+          "instanceId": "oakv7_bridge_front",
+          "kind": "added",
+          "old": null,
+          "new": {
+            "instanceId": "oakv7_bridge_front",
+            "assetId": "ov7_bridge_stone_front_a01",
+            "assetVersion": 1,
+            "x": 1136,
+            "y": 344,
+            "z": 0,
+            "direction": "S",
+            "flipX": false,
+            "solid": false,
+            "state": "terrain-connection",
+            "label": "기존 돌다리의 석축·통수 아치·물 접점"
+          },
+          "newSpriteRect": {
+            "x": 1136,
+            "y": 332,
+            "w": 160,
+            "h": 44
+          },
+          "newCollisionRects": []
+        },
+        {
+          "instanceId": "ov4_ov4_pink_flower_a04_464",
+          "kind": "removed",
+          "old": {
+            "instanceId": "ov4_ov4_pink_flower_a04_464",
+            "assetId": "ov4_pink_flower_a04",
+            "assetVersion": 1,
+            "x": 448,
+            "y": 352,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "foliage_props",
+            "label": "정원 분홍꽃",
+            "solid": false,
+            "state": "fixed_town_scenery"
+          },
+          "new": null,
+          "oldSpriteRect": {
+            "x": 432,
+            "y": 323,
+            "w": 32,
+            "h": 32
+          },
+          "oldCollisionRects": []
+        },
+        {
+          "instanceId": "ov4_ov4_pink_flower_a04_465",
+          "kind": "removed",
+          "old": {
+            "instanceId": "ov4_ov4_pink_flower_a04_465",
+            "assetId": "ov4_pink_flower_a04",
+            "assetVersion": 1,
+            "x": 452,
+            "y": 456,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "foliage_props",
+            "label": "정원 분홍꽃",
+            "solid": false,
+            "state": "fixed_town_scenery"
+          },
+          "new": null,
+          "oldSpriteRect": {
+            "x": 436,
+            "y": 427,
+            "w": 32,
+            "h": 32
+          },
+          "oldCollisionRects": []
+        },
+        {
+          "instanceId": "ov4_ov4_pink_flower_a04_467",
+          "kind": "removed",
+          "old": {
+            "instanceId": "ov4_ov4_pink_flower_a04_467",
+            "assetId": "ov4_pink_flower_a04",
+            "assetVersion": 1,
+            "x": 272,
+            "y": 576,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "foliage_props",
+            "label": "정원 분홍꽃",
+            "solid": false,
+            "state": "fixed_town_scenery"
+          },
+          "new": null,
+          "oldSpriteRect": {
+            "x": 256,
+            "y": 547,
+            "w": 32,
+            "h": 32
+          },
+          "oldCollisionRects": []
+        },
+        {
+          "instanceId": "ov4_ov4_pink_flower_a04_468",
+          "kind": "removed",
+          "old": {
+            "instanceId": "ov4_ov4_pink_flower_a04_468",
+            "assetId": "ov4_pink_flower_a04",
+            "assetVersion": 1,
+            "x": 288,
+            "y": 576,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "foliage_props",
+            "label": "정원 분홍꽃",
+            "solid": false,
+            "state": "fixed_town_scenery"
+          },
+          "new": null,
+          "oldSpriteRect": {
+            "x": 272,
+            "y": 547,
+            "w": 32,
+            "h": 32
+          },
+          "oldCollisionRects": []
+        },
+        {
+          "instanceId": "ov4_ov4_pink_flower_a04_469",
+          "kind": "removed",
+          "old": {
+            "instanceId": "ov4_ov4_pink_flower_a04_469",
+            "assetId": "ov4_pink_flower_a04",
+            "assetVersion": 1,
+            "x": 528,
+            "y": 752,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "foliage_props",
+            "label": "정원 분홍꽃",
+            "solid": false,
+            "state": "fixed_town_scenery"
+          },
+          "new": null,
+          "oldSpriteRect": {
+            "x": 512,
+            "y": 723,
+            "w": 32,
+            "h": 32
+          },
+          "oldCollisionRects": []
+        },
+        {
+          "instanceId": "ov4_ov4_pink_flower_a04_470",
+          "kind": "removed",
+          "old": {
+            "instanceId": "ov4_ov4_pink_flower_a04_470",
+            "assetId": "ov4_pink_flower_a04",
+            "assetVersion": 1,
+            "x": 544,
+            "y": 752,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "foliage_props",
+            "label": "정원 분홍꽃",
+            "solid": false,
+            "state": "fixed_town_scenery"
+          },
+          "new": null,
+          "oldSpriteRect": {
+            "x": 528,
+            "y": 723,
+            "w": 32,
+            "h": 32
+          },
+          "oldCollisionRects": []
+        },
+        {
+          "instanceId": "ov4_ov4_pink_flower_a04_471",
+          "kind": "removed",
+          "old": {
+            "instanceId": "ov4_ov4_pink_flower_a04_471",
+            "assetId": "ov4_pink_flower_a04",
+            "assetVersion": 1,
+            "x": 680,
+            "y": 848,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "foliage_props",
+            "label": "정원 분홍꽃",
+            "solid": false,
+            "state": "fixed_town_scenery"
+          },
+          "new": null,
+          "oldSpriteRect": {
+            "x": 664,
+            "y": 819,
+            "w": 32,
+            "h": 32
+          },
+          "oldCollisionRects": []
+        },
+        {
+          "instanceId": "ov4_ov4_pink_flower_a04_472",
+          "kind": "removed",
+          "old": {
+            "instanceId": "ov4_ov4_pink_flower_a04_472",
+            "assetId": "ov4_pink_flower_a04",
+            "assetVersion": 1,
+            "x": 696,
+            "y": 848,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "foliage_props",
+            "label": "정원 분홍꽃",
+            "solid": false,
+            "state": "fixed_town_scenery"
+          },
+          "new": null,
+          "oldSpriteRect": {
+            "x": 680,
+            "y": 819,
+            "w": 32,
+            "h": 32
+          },
+          "oldCollisionRects": []
+        },
+        {
+          "instanceId": "ov7_yard_inn_side_bush_001",
+          "kind": "added",
+          "old": null,
+          "new": {
+            "instanceId": "ov7_yard_inn_side_bush_001",
+            "assetId": "ov4_low_bush_a04",
+            "assetVersion": 1,
+            "x": 404,
+            "y": 250,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "foliage_props",
+            "label": "마당 낮은 수풀",
+            "solid": true,
+            "state": "candidate_static_original"
+          },
+          "newSpriteRect": {
+            "x": 380,
+            "y": 221,
+            "w": 48,
+            "h": 32
+          },
+          "newCollisionRects": [
+            {
+              "x": 392,
+              "y": 246,
+              "w": 24,
+              "h": 6
+            }
+          ]
+        },
+        {
+          "instanceId": "ov7_yard_inn_side_bush_002",
+          "kind": "added",
+          "old": null,
+          "new": {
+            "instanceId": "ov7_yard_inn_side_bush_002",
+            "assetId": "ov4_round_bush_a04",
+            "assetVersion": 1,
+            "x": 432,
+            "y": 278,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "foliage_props",
+            "label": "길가 둥근 수풀",
+            "solid": true,
+            "state": "candidate_static_original"
+          },
+          "newSpriteRect": {
+            "x": 408,
+            "y": 249,
+            "w": 48,
+            "h": 32
+          },
+          "newCollisionRects": [
+            {
+              "x": 418,
+              "y": 273,
+              "w": 28,
+              "h": 7
+            }
+          ]
+        },
+        {
+          "instanceId": "ov7_yard_inn_side_bush_003",
+          "kind": "added",
+          "old": null,
+          "new": {
+            "instanceId": "ov7_yard_inn_side_bush_003",
+            "assetId": "ov4_low_bush_a04",
+            "assetVersion": 1,
+            "x": 412,
+            "y": 312,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "foliage_props",
+            "label": "마당 낮은 수풀",
+            "solid": true,
+            "state": "candidate_static_original"
+          },
+          "newSpriteRect": {
+            "x": 388,
+            "y": 283,
+            "w": 48,
+            "h": 32
+          },
+          "newCollisionRects": [
+            {
+              "x": 400,
+              "y": 308,
+              "w": 24,
+              "h": 6
+            }
+          ]
+        },
+        {
+          "instanceId": "ov7_yard_inn_side_ground_plant_020",
+          "kind": "added",
+          "old": null,
+          "new": {
+            "instanceId": "ov7_yard_inn_side_ground_plant_020",
+            "assetId": "ov4_fern_a04",
+            "assetVersion": 1,
+            "x": 441,
+            "y": 224,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "foliage_props",
+            "label": "숲 풀잎",
+            "solid": false,
+            "state": "candidate_static_original"
+          },
+          "newSpriteRect": {
+            "x": 425,
+            "y": 195,
+            "w": 32,
+            "h": 32
+          },
+          "newCollisionRects": []
+        },
+        {
+          "instanceId": "ov7_yard_inn_side_ground_plant_021",
+          "kind": "added",
+          "old": null,
+          "new": {
+            "instanceId": "ov7_yard_inn_side_ground_plant_021",
+            "assetId": "ov4_small_sprig_a04",
+            "assetVersion": 1,
+            "x": 407,
+            "y": 241,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "foliage_props",
+            "label": "작은 풀",
+            "solid": false,
+            "state": "candidate_static_original"
+          },
+          "newSpriteRect": {
+            "x": 399,
+            "y": 228,
+            "w": 16,
+            "h": 16
+          },
+          "newCollisionRects": []
+        },
+        {
+          "instanceId": "ov7_yard_inn_side_ground_plant_022",
+          "kind": "added",
+          "old": null,
+          "new": {
+            "instanceId": "ov7_yard_inn_side_ground_plant_022",
+            "assetId": "ov4_small_sprig_a04",
+            "assetVersion": 1,
+            "x": 420,
+            "y": 240,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "foliage_props",
+            "label": "작은 풀",
+            "solid": false,
+            "state": "candidate_static_original"
+          },
+          "newSpriteRect": {
+            "x": 412,
+            "y": 227,
+            "w": 16,
+            "h": 16
+          },
+          "newCollisionRects": []
+        },
+        {
+          "instanceId": "ov7_yard_inn_side_ground_plant_023",
+          "kind": "added",
+          "old": null,
+          "new": {
+            "instanceId": "ov7_yard_inn_side_ground_plant_023",
+            "assetId": "ov4_small_sprig_a04",
+            "assetVersion": 1,
+            "x": 385,
+            "y": 241,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "foliage_props",
+            "label": "작은 풀",
+            "solid": false,
+            "state": "candidate_static_original"
+          },
+          "newSpriteRect": {
+            "x": 377,
+            "y": 228,
+            "w": 16,
+            "h": 16
+          },
+          "newCollisionRects": []
+        },
+        {
+          "instanceId": "ov7_yard_inn_side_ground_plant_024",
+          "kind": "added",
+          "old": null,
+          "new": {
+            "instanceId": "ov7_yard_inn_side_ground_plant_024",
+            "assetId": "ov4_small_sprig_a04",
+            "assetVersion": 1,
+            "x": 426,
+            "y": 304,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "foliage_props",
+            "label": "작은 풀",
+            "solid": false,
+            "state": "candidate_static_original"
+          },
+          "newSpriteRect": {
+            "x": 418,
+            "y": 291,
+            "w": 16,
+            "h": 16
+          },
+          "newCollisionRects": []
+        },
+        {
+          "instanceId": "ov7_yard_inn_side_ground_plant_025",
+          "kind": "added",
+          "old": null,
+          "new": {
+            "instanceId": "ov7_yard_inn_side_ground_plant_025",
+            "assetId": "ov4_fern_a04",
+            "assetVersion": 1,
+            "x": 401,
+            "y": 216,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "foliage_props",
+            "label": "숲 풀잎",
+            "solid": false,
+            "state": "candidate_static_original"
+          },
+          "newSpriteRect": {
+            "x": 385,
+            "y": 187,
+            "w": 32,
+            "h": 32
+          },
+          "newCollisionRects": []
+        },
+        {
+          "instanceId": "ov7_yard_inn_side_ground_plant_026",
+          "kind": "added",
+          "old": null,
+          "new": {
+            "instanceId": "ov7_yard_inn_side_ground_plant_026",
+            "assetId": "ov4_small_sprig_a04",
+            "assetVersion": 1,
+            "x": 439,
+            "y": 270,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "foliage_props",
+            "label": "작은 풀",
+            "solid": false,
+            "state": "candidate_static_original"
+          },
+          "newSpriteRect": {
+            "x": 431,
+            "y": 257,
+            "w": 16,
+            "h": 16
+          },
+          "newCollisionRects": []
+        },
+        {
+          "instanceId": "ov7_yard_inn_side_ground_plant_027",
+          "kind": "added",
+          "old": null,
+          "new": {
+            "instanceId": "ov7_yard_inn_side_ground_plant_027",
+            "assetId": "ov4_small_sprig_a04",
+            "assetVersion": 1,
+            "x": 410,
+            "y": 208,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "foliage_props",
+            "label": "작은 풀",
+            "solid": false,
+            "state": "candidate_static_original"
+          },
+          "newSpriteRect": {
+            "x": 402,
+            "y": 195,
+            "w": 16,
+            "h": 16
+          },
+          "newCollisionRects": []
+        },
+        {
+          "instanceId": "ov7_yard_inn_side_ground_plant_028",
+          "kind": "added",
+          "old": null,
+          "new": {
+            "instanceId": "ov7_yard_inn_side_ground_plant_028",
+            "assetId": "ov4_small_sprig_a04",
+            "assetVersion": 1,
+            "x": 428,
+            "y": 226,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "foliage_props",
+            "label": "작은 풀",
+            "solid": false,
+            "state": "candidate_static_original"
+          },
+          "newSpriteRect": {
+            "x": 420,
+            "y": 213,
+            "w": 16,
+            "h": 16
+          },
+          "newCollisionRects": []
+        },
+        {
+          "instanceId": "ov7_yard_inn_side_short_fence_014",
+          "kind": "added",
+          "old": null,
+          "new": {
+            "instanceId": "ov7_yard_inn_side_short_fence_014",
+            "assetId": "oak_fence_rail_a02",
+            "assetVersion": 1,
+            "x": 398,
+            "y": 320,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "foliage_props",
+            "label": "넓은 간격 두 줄 목재 울타리",
+            "solid": true,
+            "state": "candidate_static_original"
+          },
+          "newSpriteRect": {
+            "x": 380,
+            "y": 300,
+            "w": 36,
+            "h": 24
+          },
+          "newCollisionRects": [
+            {
+              "x": 381.5,
+              "y": 317,
+              "w": 33,
+              "h": 3
+            }
+          ]
+        },
+        {
+          "instanceId": "ov7_yard_inn_side_short_fence_015",
+          "kind": "added",
+          "old": null,
+          "new": {
+            "instanceId": "ov7_yard_inn_side_short_fence_015",
+            "assetId": "oak_fence_rail_a02",
+            "assetVersion": 1,
+            "x": 434,
+            "y": 320,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "foliage_props",
+            "label": "넓은 간격 두 줄 목재 울타리",
+            "solid": true,
+            "state": "candidate_static_original"
+          },
+          "newSpriteRect": {
+            "x": 416,
+            "y": 300,
+            "w": 36,
+            "h": 24
+          },
+          "newCollisionRects": [
+            {
+              "x": 417.5,
+              "y": 317,
+              "w": 33,
+              "h": 3
+            }
+          ]
+        },
+        {
+          "instanceId": "ov7_yard_shop_side_bush_004",
+          "kind": "added",
+          "old": null,
+          "new": {
+            "instanceId": "ov7_yard_shop_side_bush_004",
+            "assetId": "ov4_low_bush_a04",
+            "assetVersion": 1,
+            "x": 610,
+            "y": 254,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "foliage_props",
+            "label": "마당 낮은 수풀",
+            "solid": true,
+            "state": "candidate_static_original"
+          },
+          "newSpriteRect": {
+            "x": 586,
+            "y": 225,
+            "w": 48,
+            "h": 32
+          },
+          "newCollisionRects": [
+            {
+              "x": 598,
+              "y": 250,
+              "w": 24,
+              "h": 6
+            }
+          ]
+        },
+        {
+          "instanceId": "ov7_yard_shop_side_bush_005",
+          "kind": "added",
+          "old": null,
+          "new": {
+            "instanceId": "ov7_yard_shop_side_bush_005",
+            "assetId": "ov4_round_bush_a04",
+            "assetVersion": 1,
+            "x": 636,
+            "y": 282,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "foliage_props",
+            "label": "길가 둥근 수풀",
+            "solid": true,
+            "state": "candidate_static_original"
+          },
+          "newSpriteRect": {
+            "x": 612,
+            "y": 253,
+            "w": 48,
+            "h": 32
+          },
+          "newCollisionRects": [
+            {
+              "x": 622,
+              "y": 277,
+              "w": 28,
+              "h": 7
+            }
+          ]
+        },
+        {
+          "instanceId": "ov7_yard_shop_side_bush_006",
+          "kind": "added",
+          "old": null,
+          "new": {
+            "instanceId": "ov7_yard_shop_side_bush_006",
+            "assetId": "ov4_low_bush_a04",
+            "assetVersion": 1,
+            "x": 618,
+            "y": 310,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "foliage_props",
+            "label": "마당 낮은 수풀",
+            "solid": true,
+            "state": "candidate_static_original"
+          },
+          "newSpriteRect": {
+            "x": 594,
+            "y": 281,
+            "w": 48,
+            "h": 32
+          },
+          "newCollisionRects": [
+            {
+              "x": 606,
+              "y": 306,
+              "w": 24,
+              "h": 6
+            }
+          ]
+        },
+        {
+          "instanceId": "ov7_yard_shop_side_ground_plant_029",
+          "kind": "added",
+          "old": null,
+          "new": {
+            "instanceId": "ov7_yard_shop_side_ground_plant_029",
+            "assetId": "ov4_fern_a04",
+            "assetVersion": 1,
+            "x": 607,
+            "y": 227,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "foliage_props",
+            "label": "숲 풀잎",
+            "solid": false,
+            "state": "candidate_static_original"
+          },
+          "newSpriteRect": {
+            "x": 591,
+            "y": 198,
+            "w": 32,
+            "h": 32
+          },
+          "newCollisionRects": []
+        },
+        {
+          "instanceId": "ov7_yard_shop_side_ground_plant_030",
+          "kind": "added",
+          "old": null,
+          "new": {
+            "instanceId": "ov7_yard_shop_side_ground_plant_030",
+            "assetId": "ov4_small_sprig_a04",
+            "assetVersion": 1,
+            "x": 641,
+            "y": 269,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "foliage_props",
+            "label": "작은 풀",
+            "solid": false,
+            "state": "candidate_static_original"
+          },
+          "newSpriteRect": {
+            "x": 633,
+            "y": 256,
+            "w": 16,
+            "h": 16
+          },
+          "newCollisionRects": []
+        },
+        {
+          "instanceId": "ov7_yard_shop_side_ground_plant_031",
+          "kind": "added",
+          "old": null,
+          "new": {
+            "instanceId": "ov7_yard_shop_side_ground_plant_031",
+            "assetId": "ov4_small_sprig_a04",
+            "assetVersion": 1,
+            "x": 614,
+            "y": 236,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "foliage_props",
+            "label": "작은 풀",
+            "solid": false,
+            "state": "candidate_static_original"
+          },
+          "newSpriteRect": {
+            "x": 606,
+            "y": 223,
+            "w": 16,
+            "h": 16
+          },
+          "newCollisionRects": []
+        },
+        {
+          "instanceId": "ov7_yard_shop_side_ground_plant_032",
+          "kind": "added",
+          "old": null,
+          "new": {
+            "instanceId": "ov7_yard_shop_side_ground_plant_032",
+            "assetId": "ov4_small_sprig_a04",
+            "assetVersion": 1,
+            "x": 593,
+            "y": 265,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "foliage_props",
+            "label": "작은 풀",
+            "solid": false,
+            "state": "candidate_static_original"
+          },
+          "newSpriteRect": {
+            "x": 585,
+            "y": 252,
+            "w": 16,
+            "h": 16
+          },
+          "newCollisionRects": []
+        },
+        {
+          "instanceId": "ov7_yard_shop_side_ground_plant_033",
+          "kind": "added",
+          "old": null,
+          "new": {
+            "instanceId": "ov7_yard_shop_side_ground_plant_033",
+            "assetId": "ov4_small_sprig_a04",
+            "assetVersion": 1,
+            "x": 613,
+            "y": 242,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "foliage_props",
+            "label": "작은 풀",
+            "solid": false,
+            "state": "candidate_static_original"
+          },
+          "newSpriteRect": {
+            "x": 605,
+            "y": 229,
+            "w": 16,
+            "h": 16
+          },
+          "newCollisionRects": []
+        },
+        {
+          "instanceId": "ov7_yard_shop_side_ground_plant_034",
+          "kind": "added",
+          "old": null,
+          "new": {
+            "instanceId": "ov7_yard_shop_side_ground_plant_034",
+            "assetId": "ov4_fern_a04",
+            "assetVersion": 1,
+            "x": 612,
+            "y": 246,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "foliage_props",
+            "label": "숲 풀잎",
+            "solid": false,
+            "state": "candidate_static_original"
+          },
+          "newSpriteRect": {
+            "x": 596,
+            "y": 217,
+            "w": 32,
+            "h": 32
+          },
+          "newCollisionRects": []
+        },
+        {
+          "instanceId": "ov7_yard_shop_side_ground_plant_035",
+          "kind": "added",
+          "old": null,
+          "new": {
+            "instanceId": "ov7_yard_shop_side_ground_plant_035",
+            "assetId": "ov4_small_sprig_a04",
+            "assetVersion": 1,
+            "x": 621,
+            "y": 302,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "foliage_props",
+            "label": "작은 풀",
+            "solid": false,
+            "state": "candidate_static_original"
+          },
+          "newSpriteRect": {
+            "x": 613,
+            "y": 289,
+            "w": 16,
+            "h": 16
+          },
+          "newCollisionRects": []
+        },
+        {
+          "instanceId": "ov7_yard_shop_side_ground_plant_037",
+          "kind": "added",
+          "old": null,
+          "new": {
+            "instanceId": "ov7_yard_shop_side_ground_plant_037",
+            "assetId": "ov4_small_sprig_a04",
+            "assetVersion": 1,
+            "x": 638,
+            "y": 248,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "foliage_props",
+            "label": "작은 풀",
+            "solid": false,
+            "state": "candidate_static_original"
+          },
+          "newSpriteRect": {
+            "x": 630,
+            "y": 235,
+            "w": 16,
+            "h": 16
+          },
+          "newCollisionRects": []
+        },
+        {
+          "instanceId": "ov7_yard_shop_side_ground_plant_038",
+          "kind": "added",
+          "old": null,
+          "new": {
+            "instanceId": "ov7_yard_shop_side_ground_plant_038",
+            "assetId": "ov4_small_sprig_a04",
+            "assetVersion": 1,
+            "x": 609,
+            "y": 283,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "foliage_props",
+            "label": "작은 풀",
+            "solid": false,
+            "state": "candidate_static_original"
+          },
+          "newSpriteRect": {
+            "x": 601,
+            "y": 270,
+            "w": 16,
+            "h": 16
+          },
+          "newCollisionRects": []
+        },
+        {
+          "instanceId": "ov7_yard_shop_side_short_fence_016",
+          "kind": "added",
+          "old": null,
+          "new": {
+            "instanceId": "ov7_yard_shop_side_short_fence_016",
+            "assetId": "oak_fence_rail_a02",
+            "assetVersion": 1,
+            "x": 608,
+            "y": 324,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "foliage_props",
+            "label": "넓은 간격 두 줄 목재 울타리",
+            "solid": true,
+            "state": "candidate_static_original"
+          },
+          "newSpriteRect": {
+            "x": 590,
+            "y": 304,
+            "w": 36,
+            "h": 24
+          },
+          "newCollisionRects": [
+            {
+              "x": 591.5,
+              "y": 321,
+              "w": 33,
+              "h": 3
+            }
+          ]
+        },
+        {
+          "instanceId": "ov7_yard_south_garden_bush_009",
+          "kind": "added",
+          "old": null,
+          "new": {
+            "instanceId": "ov7_yard_south_garden_bush_009",
+            "assetId": "ov4_low_bush_a04",
+            "assetVersion": 1,
+            "x": 702,
+            "y": 692,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "foliage_props",
+            "label": "마당 낮은 수풀",
+            "solid": true,
+            "state": "candidate_static_original"
+          },
+          "newSpriteRect": {
+            "x": 678,
+            "y": 663,
+            "w": 48,
+            "h": 32
+          },
+          "newCollisionRects": [
+            {
+              "x": 690,
+              "y": 688,
+              "w": 24,
+              "h": 6
+            }
+          ]
+        },
+        {
+          "instanceId": "ov7_yard_south_garden_bush_010",
+          "kind": "added",
+          "old": null,
+          "new": {
+            "instanceId": "ov7_yard_south_garden_bush_010",
+            "assetId": "ov4_round_bush_a04",
+            "assetVersion": 1,
+            "x": 736,
+            "y": 718,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "foliage_props",
+            "label": "길가 둥근 수풀",
+            "solid": true,
+            "state": "candidate_static_original"
+          },
+          "newSpriteRect": {
+            "x": 712,
+            "y": 689,
+            "w": 48,
+            "h": 32
+          },
+          "newCollisionRects": [
+            {
+              "x": 722,
+              "y": 713,
+              "w": 28,
+              "h": 7
+            }
+          ]
+        },
+        {
+          "instanceId": "ov7_yard_south_garden_bush_011",
+          "kind": "added",
+          "old": null,
+          "new": {
+            "instanceId": "ov7_yard_south_garden_bush_011",
+            "assetId": "ov4_low_bush_a04",
+            "assetVersion": 1,
+            "x": 712,
+            "y": 746,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "foliage_props",
+            "label": "마당 낮은 수풀",
+            "solid": true,
+            "state": "candidate_static_original"
+          },
+          "newSpriteRect": {
+            "x": 688,
+            "y": 717,
+            "w": 48,
+            "h": 32
+          },
+          "newCollisionRects": [
+            {
+              "x": 700,
+              "y": 742,
+              "w": 24,
+              "h": 6
+            }
+          ]
+        },
+        {
+          "instanceId": "ov7_yard_south_garden_ground_plant_048",
+          "kind": "added",
+          "old": null,
+          "new": {
+            "instanceId": "ov7_yard_south_garden_ground_plant_048",
+            "assetId": "ov4_fern_a04",
+            "assetVersion": 1,
+            "x": 728,
+            "y": 744,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "foliage_props",
+            "label": "숲 풀잎",
+            "solid": false,
+            "state": "candidate_static_original"
+          },
+          "newSpriteRect": {
+            "x": 712,
+            "y": 715,
+            "w": 32,
+            "h": 32
+          },
+          "newCollisionRects": []
+        },
+        {
+          "instanceId": "ov7_yard_south_garden_ground_plant_049",
+          "kind": "added",
+          "old": null,
+          "new": {
+            "instanceId": "ov7_yard_south_garden_ground_plant_049",
+            "assetId": "ov4_small_sprig_a04",
+            "assetVersion": 1,
+            "x": 746,
+            "y": 703,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "foliage_props",
+            "label": "작은 풀",
+            "solid": false,
+            "state": "candidate_static_original"
+          },
+          "newSpriteRect": {
+            "x": 738,
+            "y": 690,
+            "w": 16,
+            "h": 16
+          },
+          "newCollisionRects": []
+        },
+        {
+          "instanceId": "ov7_yard_south_garden_ground_plant_050",
+          "kind": "added",
+          "old": null,
+          "new": {
+            "instanceId": "ov7_yard_south_garden_ground_plant_050",
+            "assetId": "ov4_small_sprig_a04",
+            "assetVersion": 1,
+            "x": 687,
+            "y": 682,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "foliage_props",
+            "label": "작은 풀",
+            "solid": false,
+            "state": "candidate_static_original"
+          },
+          "newSpriteRect": {
+            "x": 679,
+            "y": 669,
+            "w": 16,
+            "h": 16
+          },
+          "newCollisionRects": []
+        },
+        {
+          "instanceId": "ov7_yard_south_garden_ground_plant_051",
+          "kind": "added",
+          "old": null,
+          "new": {
+            "instanceId": "ov7_yard_south_garden_ground_plant_051",
+            "assetId": "ov4_small_sprig_a04",
+            "assetVersion": 1,
+            "x": 731,
+            "y": 705,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "foliage_props",
+            "label": "작은 풀",
+            "solid": false,
+            "state": "candidate_static_original"
+          },
+          "newSpriteRect": {
+            "x": 723,
+            "y": 692,
+            "w": 16,
+            "h": 16
+          },
+          "newCollisionRects": []
+        },
+        {
+          "instanceId": "ov7_yard_south_garden_ground_plant_052",
+          "kind": "added",
+          "old": null,
+          "new": {
+            "instanceId": "ov7_yard_south_garden_ground_plant_052",
+            "assetId": "ov4_small_sprig_a04",
+            "assetVersion": 1,
+            "x": 726,
+            "y": 679,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "foliage_props",
+            "label": "작은 풀",
+            "solid": false,
+            "state": "candidate_static_original"
+          },
+          "newSpriteRect": {
+            "x": 718,
+            "y": 666,
+            "w": 16,
+            "h": 16
+          },
+          "newCollisionRects": []
+        },
+        {
+          "instanceId": "ov7_yard_south_garden_ground_plant_053",
+          "kind": "added",
+          "old": null,
+          "new": {
+            "instanceId": "ov7_yard_south_garden_ground_plant_053",
+            "assetId": "ov4_fern_a04",
+            "assetVersion": 1,
+            "x": 707,
+            "y": 735,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "foliage_props",
+            "label": "숲 풀잎",
+            "solid": false,
+            "state": "candidate_static_original"
+          },
+          "newSpriteRect": {
+            "x": 691,
+            "y": 706,
+            "w": 32,
+            "h": 32
+          },
+          "newCollisionRects": []
+        },
+        {
+          "instanceId": "ov7_yard_south_garden_ground_plant_054",
+          "kind": "added",
+          "old": null,
+          "new": {
+            "instanceId": "ov7_yard_south_garden_ground_plant_054",
+            "assetId": "ov4_small_sprig_a04",
+            "assetVersion": 1,
+            "x": 683,
+            "y": 719,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "foliage_props",
+            "label": "작은 풀",
+            "solid": false,
+            "state": "candidate_static_original"
+          },
+          "newSpriteRect": {
+            "x": 675,
+            "y": 706,
+            "w": 16,
+            "h": 16
+          },
+          "newCollisionRects": []
+        },
+        {
+          "instanceId": "ov7_yard_south_garden_ground_plant_055",
+          "kind": "added",
+          "old": null,
+          "new": {
+            "instanceId": "ov7_yard_south_garden_ground_plant_055",
+            "assetId": "ov4_small_sprig_a04",
+            "assetVersion": 1,
+            "x": 699,
+            "y": 665,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "foliage_props",
+            "label": "작은 풀",
+            "solid": false,
+            "state": "candidate_static_original"
+          },
+          "newSpriteRect": {
+            "x": 691,
+            "y": 652,
+            "w": 16,
+            "h": 16
+          },
+          "newCollisionRects": []
+        },
+        {
+          "instanceId": "ov7_yard_south_garden_ground_plant_056",
+          "kind": "added",
+          "old": null,
+          "new": {
+            "instanceId": "ov7_yard_south_garden_ground_plant_056",
+            "assetId": "ov4_small_sprig_a04",
+            "assetVersion": 1,
+            "x": 700,
+            "y": 711,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "foliage_props",
+            "label": "작은 풀",
+            "solid": false,
+            "state": "candidate_static_original"
+          },
+          "newSpriteRect": {
+            "x": 692,
+            "y": 698,
+            "w": 16,
+            "h": 16
+          },
+          "newCollisionRects": []
+        },
+        {
+          "instanceId": "ov7_yard_south_garden_short_fence_018",
+          "kind": "added",
+          "old": null,
+          "new": {
+            "instanceId": "ov7_yard_south_garden_short_fence_018",
+            "assetId": "oak_fence_rail_a02",
+            "assetVersion": 1,
+            "x": 714,
+            "y": 760,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "foliage_props",
+            "label": "넓은 간격 두 줄 목재 울타리",
+            "solid": true,
+            "state": "candidate_static_original"
+          },
+          "newSpriteRect": {
+            "x": 696,
+            "y": 740,
+            "w": 36,
+            "h": 24
+          },
+          "newCollisionRects": [
+            {
+              "x": 697.5,
+              "y": 757,
+              "w": 33,
+              "h": 3
+            }
+          ]
+        },
+        {
+          "instanceId": "ov7_yard_west_garden_bush_007",
+          "kind": "added",
+          "old": null,
+          "new": {
+            "instanceId": "ov7_yard_west_garden_bush_007",
+            "assetId": "ov4_low_bush_a04",
+            "assetVersion": 1,
+            "x": 278,
+            "y": 522,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "foliage_props",
+            "label": "마당 낮은 수풀",
+            "solid": true,
+            "state": "candidate_static_original"
+          },
+          "newSpriteRect": {
+            "x": 254,
+            "y": 493,
+            "w": 48,
+            "h": 32
+          },
+          "newCollisionRects": [
+            {
+              "x": 266,
+              "y": 518,
+              "w": 24,
+              "h": 6
+            }
+          ]
+        },
+        {
+          "instanceId": "ov7_yard_west_garden_bush_008",
+          "kind": "added",
+          "old": null,
+          "new": {
+            "instanceId": "ov7_yard_west_garden_bush_008",
+            "assetId": "ov4_round_bush_a04",
+            "assetVersion": 1,
+            "x": 294,
+            "y": 548,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "foliage_props",
+            "label": "길가 둥근 수풀",
+            "solid": true,
+            "state": "candidate_static_original"
+          },
+          "newSpriteRect": {
+            "x": 270,
+            "y": 519,
+            "w": 48,
+            "h": 32
+          },
+          "newCollisionRects": [
+            {
+              "x": 280,
+              "y": 543,
+              "w": 28,
+              "h": 7
+            }
+          ]
+        },
+        {
+          "instanceId": "ov7_yard_west_garden_ground_plant_039",
+          "kind": "added",
+          "old": null,
+          "new": {
+            "instanceId": "ov7_yard_west_garden_ground_plant_039",
+            "assetId": "ov4_fern_a04",
+            "assetVersion": 1,
+            "x": 270,
+            "y": 502,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "foliage_props",
+            "label": "숲 풀잎",
+            "solid": false,
+            "state": "candidate_static_original"
+          },
+          "newSpriteRect": {
+            "x": 254,
+            "y": 473,
+            "w": 32,
+            "h": 32
+          },
+          "newCollisionRects": []
+        },
+        {
+          "instanceId": "ov7_yard_west_garden_ground_plant_040",
+          "kind": "added",
+          "old": null,
+          "new": {
+            "instanceId": "ov7_yard_west_garden_ground_plant_040",
+            "assetId": "ov4_small_sprig_a04",
+            "assetVersion": 1,
+            "x": 305,
+            "y": 538,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "foliage_props",
+            "label": "작은 풀",
+            "solid": false,
+            "state": "candidate_static_original"
+          },
+          "newSpriteRect": {
+            "x": 297,
+            "y": 525,
+            "w": 16,
+            "h": 16
+          },
+          "newCollisionRects": []
+        },
+        {
+          "instanceId": "ov7_yard_west_garden_ground_plant_041",
+          "kind": "added",
+          "old": null,
+          "new": {
+            "instanceId": "ov7_yard_west_garden_ground_plant_041",
+            "assetId": "ov4_small_sprig_a04",
+            "assetVersion": 1,
+            "x": 273,
+            "y": 530,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "foliage_props",
+            "label": "작은 풀",
+            "solid": false,
+            "state": "candidate_static_original"
+          },
+          "newSpriteRect": {
+            "x": 265,
+            "y": 517,
+            "w": 16,
+            "h": 16
+          },
+          "newCollisionRects": []
+        },
+        {
+          "instanceId": "ov7_yard_west_garden_ground_plant_042",
+          "kind": "added",
+          "old": null,
+          "new": {
+            "instanceId": "ov7_yard_west_garden_ground_plant_042",
+            "assetId": "ov4_small_sprig_a04",
+            "assetVersion": 1,
+            "x": 257,
+            "y": 538,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "foliage_props",
+            "label": "작은 풀",
+            "solid": false,
+            "state": "candidate_static_original"
+          },
+          "newSpriteRect": {
+            "x": 249,
+            "y": 525,
+            "w": 16,
+            "h": 16
+          },
+          "newCollisionRects": []
+        },
+        {
+          "instanceId": "ov7_yard_west_garden_ground_plant_043",
+          "kind": "added",
+          "old": null,
+          "new": {
+            "instanceId": "ov7_yard_west_garden_ground_plant_043",
+            "assetId": "ov4_small_sprig_a04",
+            "assetVersion": 1,
+            "x": 285,
+            "y": 557,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "foliage_props",
+            "label": "작은 풀",
+            "solid": false,
+            "state": "candidate_static_original"
+          },
+          "newSpriteRect": {
+            "x": 277,
+            "y": 544,
+            "w": 16,
+            "h": 16
+          },
+          "newCollisionRects": []
+        },
+        {
+          "instanceId": "ov7_yard_west_garden_ground_plant_044",
+          "kind": "added",
+          "old": null,
+          "new": {
+            "instanceId": "ov7_yard_west_garden_ground_plant_044",
+            "assetId": "ov4_fern_a04",
+            "assetVersion": 1,
+            "x": 296,
+            "y": 521,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "foliage_props",
+            "label": "숲 풀잎",
+            "solid": false,
+            "state": "candidate_static_original"
+          },
+          "newSpriteRect": {
+            "x": 280,
+            "y": 492,
+            "w": 32,
+            "h": 32
+          },
+          "newCollisionRects": []
+        },
+        {
+          "instanceId": "ov7_yard_west_garden_ground_plant_045",
+          "kind": "added",
+          "old": null,
+          "new": {
+            "instanceId": "ov7_yard_west_garden_ground_plant_045",
+            "assetId": "ov4_small_sprig_a04",
+            "assetVersion": 1,
+            "x": 298,
+            "y": 561,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "foliage_props",
+            "label": "작은 풀",
+            "solid": false,
+            "state": "candidate_static_original"
+          },
+          "newSpriteRect": {
+            "x": 290,
+            "y": 548,
+            "w": 16,
+            "h": 16
+          },
+          "newCollisionRects": []
+        },
+        {
+          "instanceId": "ov7_yard_west_garden_ground_plant_046",
+          "kind": "added",
+          "old": null,
+          "new": {
+            "instanceId": "ov7_yard_west_garden_ground_plant_046",
+            "assetId": "ov4_small_sprig_a04",
+            "assetVersion": 1,
+            "x": 296,
+            "y": 494,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "foliage_props",
+            "label": "작은 풀",
+            "solid": false,
+            "state": "candidate_static_original"
+          },
+          "newSpriteRect": {
+            "x": 288,
+            "y": 481,
+            "w": 16,
+            "h": 16
+          },
+          "newCollisionRects": []
+        },
+        {
+          "instanceId": "ov7_yard_west_garden_ground_plant_047",
+          "kind": "added",
+          "old": null,
+          "new": {
+            "instanceId": "ov7_yard_west_garden_ground_plant_047",
+            "assetId": "ov4_small_sprig_a04",
+            "assetVersion": 1,
+            "x": 273,
+            "y": 527,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "foliage_props",
+            "label": "작은 풀",
+            "solid": false,
+            "state": "candidate_static_original"
+          },
+          "newSpriteRect": {
+            "x": 265,
+            "y": 514,
+            "w": 16,
+            "h": 16
+          },
+          "newCollisionRects": []
+        },
+        {
+          "instanceId": "ov7_yard_workshop_back_bush_012",
+          "kind": "added",
+          "old": null,
+          "new": {
+            "instanceId": "ov7_yard_workshop_back_bush_012",
+            "assetId": "ov4_low_bush_a04",
+            "assetVersion": 1,
+            "x": 1060,
+            "y": 480,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "foliage_props",
+            "label": "마당 낮은 수풀",
+            "solid": true,
+            "state": "candidate_static_original"
+          },
+          "newSpriteRect": {
+            "x": 1036,
+            "y": 451,
+            "w": 48,
+            "h": 32
+          },
+          "newCollisionRects": [
+            {
+              "x": 1048,
+              "y": 476,
+              "w": 24,
+              "h": 6
+            }
+          ]
+        },
+        {
+          "instanceId": "ov7_yard_workshop_back_bush_013",
+          "kind": "added",
+          "old": null,
+          "new": {
+            "instanceId": "ov7_yard_workshop_back_bush_013",
+            "assetId": "ov4_round_bush_a04",
+            "assetVersion": 1,
+            "x": 1068,
+            "y": 512,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "foliage_props",
+            "label": "길가 둥근 수풀",
+            "solid": true,
+            "state": "candidate_static_original"
+          },
+          "newSpriteRect": {
+            "x": 1044,
+            "y": 483,
+            "w": 48,
+            "h": 32
+          },
+          "newCollisionRects": [
+            {
+              "x": 1054,
+              "y": 507,
+              "w": 28,
+              "h": 7
+            }
+          ]
+        },
+        {
+          "instanceId": "ov7_yard_workshop_back_ground_plant_057",
+          "kind": "added",
+          "old": null,
+          "new": {
+            "instanceId": "ov7_yard_workshop_back_ground_plant_057",
+            "assetId": "ov4_fern_a04",
+            "assetVersion": 1,
+            "x": 1049,
+            "y": 509,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "foliage_props",
+            "label": "숲 풀잎",
+            "solid": false,
+            "state": "candidate_static_original"
+          },
+          "newSpriteRect": {
+            "x": 1033,
+            "y": 480,
+            "w": 32,
+            "h": 32
+          },
+          "newCollisionRects": []
+        },
+        {
+          "instanceId": "ov7_yard_workshop_back_ground_plant_058",
+          "kind": "added",
+          "old": null,
+          "new": {
+            "instanceId": "ov7_yard_workshop_back_ground_plant_058",
+            "assetId": "ov4_small_sprig_a04",
+            "assetVersion": 1,
+            "x": 1085,
+            "y": 494,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "foliage_props",
+            "label": "작은 풀",
+            "solid": false,
+            "state": "candidate_static_original"
+          },
+          "newSpriteRect": {
+            "x": 1077,
+            "y": 481,
+            "w": 16,
+            "h": 16
+          },
+          "newCollisionRects": []
+        },
+        {
+          "instanceId": "ov7_yard_workshop_back_ground_plant_059",
+          "kind": "added",
+          "old": null,
+          "new": {
+            "instanceId": "ov7_yard_workshop_back_ground_plant_059",
+            "assetId": "ov4_small_sprig_a04",
+            "assetVersion": 1,
+            "x": 1042,
+            "y": 497,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "foliage_props",
+            "label": "작은 풀",
+            "solid": false,
+            "state": "candidate_static_original"
+          },
+          "newSpriteRect": {
+            "x": 1034,
+            "y": 484,
+            "w": 16,
+            "h": 16
+          },
+          "newCollisionRects": []
+        },
+        {
+          "instanceId": "ov7_yard_workshop_back_ground_plant_060",
+          "kind": "added",
+          "old": null,
+          "new": {
+            "instanceId": "ov7_yard_workshop_back_ground_plant_060",
+            "assetId": "ov4_small_sprig_a04",
+            "assetVersion": 1,
+            "x": 1052,
+            "y": 525,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "foliage_props",
+            "label": "작은 풀",
+            "solid": false,
+            "state": "candidate_static_original"
+          },
+          "newSpriteRect": {
+            "x": 1044,
+            "y": 512,
+            "w": 16,
+            "h": 16
+          },
+          "newCollisionRects": []
+        },
+        {
+          "instanceId": "ov7_yard_workshop_back_ground_plant_061",
+          "kind": "added",
+          "old": null,
+          "new": {
+            "instanceId": "ov7_yard_workshop_back_ground_plant_061",
+            "assetId": "ov4_small_sprig_a04",
+            "assetVersion": 1,
+            "x": 1057,
+            "y": 461,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "foliage_props",
+            "label": "작은 풀",
+            "solid": false,
+            "state": "candidate_static_original"
+          },
+          "newSpriteRect": {
+            "x": 1049,
+            "y": 448,
+            "w": 16,
+            "h": 16
+          },
+          "newCollisionRects": []
+        },
+        {
+          "instanceId": "ov7_yard_workshop_back_ground_plant_062",
+          "kind": "added",
+          "old": null,
+          "new": {
+            "instanceId": "ov7_yard_workshop_back_ground_plant_062",
+            "assetId": "ov4_fern_a04",
+            "assetVersion": 1,
+            "x": 1043,
+            "y": 462,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "foliage_props",
+            "label": "숲 풀잎",
+            "solid": false,
+            "state": "candidate_static_original"
+          },
+          "newSpriteRect": {
+            "x": 1027,
+            "y": 433,
+            "w": 32,
+            "h": 32
+          },
+          "newCollisionRects": []
+        },
+        {
+          "instanceId": "ov7_yard_workshop_back_ground_plant_063",
+          "kind": "added",
+          "old": null,
+          "new": {
+            "instanceId": "ov7_yard_workshop_back_ground_plant_063",
+            "assetId": "ov4_small_sprig_a04",
+            "assetVersion": 1,
+            "x": 1077,
+            "y": 479,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "foliage_props",
+            "label": "작은 풀",
+            "solid": false,
+            "state": "candidate_static_original"
+          },
+          "newSpriteRect": {
+            "x": 1069,
+            "y": 466,
+            "w": 16,
+            "h": 16
+          },
+          "newCollisionRects": []
+        },
+        {
+          "instanceId": "ov7_yard_workshop_back_ground_plant_064",
+          "kind": "added",
+          "old": null,
+          "new": {
+            "instanceId": "ov7_yard_workshop_back_ground_plant_064",
+            "assetId": "ov4_small_sprig_a04",
+            "assetVersion": 1,
+            "x": 1064,
+            "y": 519,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "foliage_props",
+            "label": "작은 풀",
+            "solid": false,
+            "state": "candidate_static_original"
+          },
+          "newSpriteRect": {
+            "x": 1056,
+            "y": 506,
+            "w": 16,
+            "h": 16
+          },
+          "newCollisionRects": []
+        },
+        {
+          "instanceId": "ov7_yard_workshop_back_ground_plant_065",
+          "kind": "added",
+          "old": null,
+          "new": {
+            "instanceId": "ov7_yard_workshop_back_ground_plant_065",
+            "assetId": "ov4_small_sprig_a04",
+            "assetVersion": 1,
+            "x": 1056,
+            "y": 495,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "foliage_props",
+            "label": "작은 풀",
+            "solid": false,
+            "state": "candidate_static_original"
+          },
+          "newSpriteRect": {
+            "x": 1048,
+            "y": 482,
+            "w": 16,
+            "h": 16
+          },
+          "newCollisionRects": []
+        }
+      ],
+      "allowedVisualRects": [
+        {
+          "x": 1136,
+          "y": 332,
+          "w": 160,
+          "h": 44
+        },
+        {
+          "x": 432,
+          "y": 323,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "x": 436,
+          "y": 427,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "x": 256,
+          "y": 547,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "x": 272,
+          "y": 547,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "x": 512,
+          "y": 723,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "x": 528,
+          "y": 723,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "x": 664,
+          "y": 819,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "x": 680,
+          "y": 819,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "x": 380,
+          "y": 221,
+          "w": 48,
+          "h": 32
+        },
+        {
+          "x": 408,
+          "y": 249,
+          "w": 48,
+          "h": 32
+        },
+        {
+          "x": 388,
+          "y": 283,
+          "w": 48,
+          "h": 32
+        },
+        {
+          "x": 425,
+          "y": 195,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "x": 399,
+          "y": 228,
+          "w": 16,
+          "h": 16
+        },
+        {
+          "x": 412,
+          "y": 227,
+          "w": 16,
+          "h": 16
+        },
+        {
+          "x": 377,
+          "y": 228,
+          "w": 16,
+          "h": 16
+        },
+        {
+          "x": 418,
+          "y": 291,
+          "w": 16,
+          "h": 16
+        },
+        {
+          "x": 385,
+          "y": 187,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "x": 431,
+          "y": 257,
+          "w": 16,
+          "h": 16
+        },
+        {
+          "x": 402,
+          "y": 195,
+          "w": 16,
+          "h": 16
+        },
+        {
+          "x": 420,
+          "y": 213,
+          "w": 16,
+          "h": 16
+        },
+        {
+          "x": 380,
+          "y": 300,
+          "w": 36,
+          "h": 24
+        },
+        {
+          "x": 416,
+          "y": 300,
+          "w": 36,
+          "h": 24
+        },
+        {
+          "x": 586,
+          "y": 225,
+          "w": 48,
+          "h": 32
+        },
+        {
+          "x": 612,
+          "y": 253,
+          "w": 48,
+          "h": 32
+        },
+        {
+          "x": 594,
+          "y": 281,
+          "w": 48,
+          "h": 32
+        },
+        {
+          "x": 591,
+          "y": 198,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "x": 633,
+          "y": 256,
+          "w": 16,
+          "h": 16
+        },
+        {
+          "x": 606,
+          "y": 223,
+          "w": 16,
+          "h": 16
+        },
+        {
+          "x": 585,
+          "y": 252,
+          "w": 16,
+          "h": 16
+        },
+        {
+          "x": 605,
+          "y": 229,
+          "w": 16,
+          "h": 16
+        },
+        {
+          "x": 596,
+          "y": 217,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "x": 613,
+          "y": 289,
+          "w": 16,
+          "h": 16
+        },
+        {
+          "x": 630,
+          "y": 235,
+          "w": 16,
+          "h": 16
+        },
+        {
+          "x": 601,
+          "y": 270,
+          "w": 16,
+          "h": 16
+        },
+        {
+          "x": 590,
+          "y": 304,
+          "w": 36,
+          "h": 24
+        },
+        {
+          "x": 678,
+          "y": 663,
+          "w": 48,
+          "h": 32
+        },
+        {
+          "x": 712,
+          "y": 689,
+          "w": 48,
+          "h": 32
+        },
+        {
+          "x": 688,
+          "y": 717,
+          "w": 48,
+          "h": 32
+        },
+        {
+          "x": 712,
+          "y": 715,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "x": 738,
+          "y": 690,
+          "w": 16,
+          "h": 16
+        },
+        {
+          "x": 679,
+          "y": 669,
+          "w": 16,
+          "h": 16
+        },
+        {
+          "x": 723,
+          "y": 692,
+          "w": 16,
+          "h": 16
+        },
+        {
+          "x": 718,
+          "y": 666,
+          "w": 16,
+          "h": 16
+        },
+        {
+          "x": 691,
+          "y": 706,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "x": 675,
+          "y": 706,
+          "w": 16,
+          "h": 16
+        },
+        {
+          "x": 691,
+          "y": 652,
+          "w": 16,
+          "h": 16
+        },
+        {
+          "x": 692,
+          "y": 698,
+          "w": 16,
+          "h": 16
+        },
+        {
+          "x": 696,
+          "y": 740,
+          "w": 36,
+          "h": 24
+        },
+        {
+          "x": 254,
+          "y": 493,
+          "w": 48,
+          "h": 32
+        },
+        {
+          "x": 270,
+          "y": 519,
+          "w": 48,
+          "h": 32
+        },
+        {
+          "x": 254,
+          "y": 473,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "x": 297,
+          "y": 525,
+          "w": 16,
+          "h": 16
+        },
+        {
+          "x": 265,
+          "y": 517,
+          "w": 16,
+          "h": 16
+        },
+        {
+          "x": 249,
+          "y": 525,
+          "w": 16,
+          "h": 16
+        },
+        {
+          "x": 277,
+          "y": 544,
+          "w": 16,
+          "h": 16
+        },
+        {
+          "x": 280,
+          "y": 492,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "x": 290,
+          "y": 548,
+          "w": 16,
+          "h": 16
+        },
+        {
+          "x": 288,
+          "y": 481,
+          "w": 16,
+          "h": 16
+        },
+        {
+          "x": 265,
+          "y": 514,
+          "w": 16,
+          "h": 16
+        },
+        {
+          "x": 1036,
+          "y": 451,
+          "w": 48,
+          "h": 32
+        },
+        {
+          "x": 1044,
+          "y": 483,
+          "w": 48,
+          "h": 32
+        },
+        {
+          "x": 1033,
+          "y": 480,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "x": 1077,
+          "y": 481,
+          "w": 16,
+          "h": 16
+        },
+        {
+          "x": 1034,
+          "y": 484,
+          "w": 16,
+          "h": 16
+        },
+        {
+          "x": 1044,
+          "y": 512,
+          "w": 16,
+          "h": 16
+        },
+        {
+          "x": 1049,
+          "y": 448,
+          "w": 16,
+          "h": 16
+        },
+        {
+          "x": 1027,
+          "y": 433,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "x": 1069,
+          "y": 466,
+          "w": 16,
+          "h": 16
+        },
+        {
+          "x": 1056,
+          "y": 506,
+          "w": 16,
+          "h": 16
+        },
+        {
+          "x": 1048,
+          "y": 482,
+          "w": 16,
+          "h": 16
+        },
+        {
+          "x": 1136,
+          "y": 332,
+          "w": 164,
+          "h": 50
+        },
+        {
+          "x": 368,
+          "y": 176,
+          "w": 112,
+          "h": 176
+        },
+        {
+          "x": 576,
+          "y": 192,
+          "w": 96,
+          "h": 160
+        },
+        {
+          "x": 240,
+          "y": 464,
+          "w": 96,
+          "h": 128
+        },
+        {
+          "x": 656,
+          "y": 640,
+          "w": 128,
+          "h": 144
+        },
+        {
+          "x": 1024,
+          "y": 432,
+          "w": 80,
+          "h": 112
+        },
+        {
+          "x": 432,
+          "y": 323,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "x": 436,
+          "y": 427,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "x": 256,
+          "y": 547,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "x": 272,
+          "y": 547,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "x": 512,
+          "y": 723,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "x": 528,
+          "y": 723,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "x": 664,
+          "y": 819,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "x": 680,
+          "y": 819,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "x": 380,
+          "y": 221,
+          "w": 48,
+          "h": 32
+        },
+        {
+          "x": 408,
+          "y": 249,
+          "w": 48,
+          "h": 32
+        },
+        {
+          "x": 388,
+          "y": 283,
+          "w": 48,
+          "h": 32
+        },
+        {
+          "x": 586,
+          "y": 225,
+          "w": 48,
+          "h": 32
+        },
+        {
+          "x": 612,
+          "y": 253,
+          "w": 48,
+          "h": 32
+        },
+        {
+          "x": 594,
+          "y": 281,
+          "w": 48,
+          "h": 32
+        },
+        {
+          "x": 254,
+          "y": 493,
+          "w": 48,
+          "h": 32
+        },
+        {
+          "x": 270,
+          "y": 519,
+          "w": 48,
+          "h": 32
+        },
+        {
+          "x": 678,
+          "y": 663,
+          "w": 48,
+          "h": 32
+        },
+        {
+          "x": 712,
+          "y": 689,
+          "w": 48,
+          "h": 32
+        },
+        {
+          "x": 688,
+          "y": 717,
+          "w": 48,
+          "h": 32
+        },
+        {
+          "x": 1036,
+          "y": 451,
+          "w": 48,
+          "h": 32
+        },
+        {
+          "x": 1044,
+          "y": 483,
+          "w": 48,
+          "h": 32
+        },
+        {
+          "x": 380,
+          "y": 300,
+          "w": 36,
+          "h": 24
+        },
+        {
+          "x": 416,
+          "y": 300,
+          "w": 36,
+          "h": 24
+        },
+        {
+          "x": 590,
+          "y": 304,
+          "w": 36,
+          "h": 24
+        },
+        {
+          "x": 696,
+          "y": 740,
+          "w": 36,
+          "h": 24
+        },
+        {
+          "x": 425,
+          "y": 195,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "x": 399,
+          "y": 228,
+          "w": 16,
+          "h": 16
+        },
+        {
+          "x": 412,
+          "y": 227,
+          "w": 16,
+          "h": 16
+        },
+        {
+          "x": 377,
+          "y": 228,
+          "w": 16,
+          "h": 16
+        },
+        {
+          "x": 418,
+          "y": 291,
+          "w": 16,
+          "h": 16
+        },
+        {
+          "x": 385,
+          "y": 187,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "x": 431,
+          "y": 257,
+          "w": 16,
+          "h": 16
+        },
+        {
+          "x": 402,
+          "y": 195,
+          "w": 16,
+          "h": 16
+        },
+        {
+          "x": 420,
+          "y": 213,
+          "w": 16,
+          "h": 16
+        },
+        {
+          "x": 591,
+          "y": 198,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "x": 633,
+          "y": 256,
+          "w": 16,
+          "h": 16
+        },
+        {
+          "x": 606,
+          "y": 223,
+          "w": 16,
+          "h": 16
+        },
+        {
+          "x": 585,
+          "y": 252,
+          "w": 16,
+          "h": 16
+        },
+        {
+          "x": 605,
+          "y": 229,
+          "w": 16,
+          "h": 16
+        },
+        {
+          "x": 596,
+          "y": 217,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "x": 613,
+          "y": 289,
+          "w": 16,
+          "h": 16
+        },
+        {
+          "x": 630,
+          "y": 235,
+          "w": 16,
+          "h": 16
+        },
+        {
+          "x": 601,
+          "y": 270,
+          "w": 16,
+          "h": 16
+        },
+        {
+          "x": 254,
+          "y": 473,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "x": 297,
+          "y": 525,
+          "w": 16,
+          "h": 16
+        },
+        {
+          "x": 265,
+          "y": 517,
+          "w": 16,
+          "h": 16
+        },
+        {
+          "x": 249,
+          "y": 525,
+          "w": 16,
+          "h": 16
+        },
+        {
+          "x": 277,
+          "y": 544,
+          "w": 16,
+          "h": 16
+        },
+        {
+          "x": 280,
+          "y": 492,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "x": 290,
+          "y": 548,
+          "w": 16,
+          "h": 16
+        },
+        {
+          "x": 288,
+          "y": 481,
+          "w": 16,
+          "h": 16
+        },
+        {
+          "x": 265,
+          "y": 514,
+          "w": 16,
+          "h": 16
+        },
+        {
+          "x": 712,
+          "y": 715,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "x": 738,
+          "y": 690,
+          "w": 16,
+          "h": 16
+        },
+        {
+          "x": 679,
+          "y": 669,
+          "w": 16,
+          "h": 16
+        },
+        {
+          "x": 723,
+          "y": 692,
+          "w": 16,
+          "h": 16
+        },
+        {
+          "x": 718,
+          "y": 666,
+          "w": 16,
+          "h": 16
+        },
+        {
+          "x": 691,
+          "y": 706,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "x": 675,
+          "y": 706,
+          "w": 16,
+          "h": 16
+        },
+        {
+          "x": 691,
+          "y": 652,
+          "w": 16,
+          "h": 16
+        },
+        {
+          "x": 692,
+          "y": 698,
+          "w": 16,
+          "h": 16
+        },
+        {
+          "x": 1033,
+          "y": 480,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "x": 1077,
+          "y": 481,
+          "w": 16,
+          "h": 16
+        },
+        {
+          "x": 1034,
+          "y": 484,
+          "w": 16,
+          "h": 16
+        },
+        {
+          "x": 1044,
+          "y": 512,
+          "w": 16,
+          "h": 16
+        },
+        {
+          "x": 1049,
+          "y": 448,
+          "w": 16,
+          "h": 16
+        },
+        {
+          "x": 1027,
+          "y": 433,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "x": 1069,
+          "y": 466,
+          "w": 16,
+          "h": 16
+        },
+        {
+          "x": 1056,
+          "y": 506,
+          "w": 16,
+          "h": 16
+        },
+        {
+          "x": 1048,
+          "y": 482,
+          "w": 16,
+          "h": 16
+        }
+      ],
+      "allowedCollisionRects": [
+        {
+          "x": 392,
+          "y": 246,
+          "w": 24,
+          "h": 6
+        },
+        {
+          "x": 418,
+          "y": 273,
+          "w": 28,
+          "h": 7
+        },
+        {
+          "x": 400,
+          "y": 308,
+          "w": 24,
+          "h": 6
+        },
+        {
+          "x": 381.5,
+          "y": 317,
+          "w": 33,
+          "h": 3
+        },
+        {
+          "x": 417.5,
+          "y": 317,
+          "w": 33,
+          "h": 3
+        },
+        {
+          "x": 598,
+          "y": 250,
+          "w": 24,
+          "h": 6
+        },
+        {
+          "x": 622,
+          "y": 277,
+          "w": 28,
+          "h": 7
+        },
+        {
+          "x": 606,
+          "y": 306,
+          "w": 24,
+          "h": 6
+        },
+        {
+          "x": 591.5,
+          "y": 321,
+          "w": 33,
+          "h": 3
+        },
+        {
+          "x": 690,
+          "y": 688,
+          "w": 24,
+          "h": 6
+        },
+        {
+          "x": 722,
+          "y": 713,
+          "w": 28,
+          "h": 7
+        },
+        {
+          "x": 700,
+          "y": 742,
+          "w": 24,
+          "h": 6
+        },
+        {
+          "x": 697.5,
+          "y": 757,
+          "w": 33,
+          "h": 3
+        },
+        {
+          "x": 266,
+          "y": 518,
+          "w": 24,
+          "h": 6
+        },
+        {
+          "x": 280,
+          "y": 543,
+          "w": 28,
+          "h": 7
+        },
+        {
+          "x": 1048,
+          "y": 476,
+          "w": 24,
+          "h": 6
+        },
+        {
+          "x": 1054,
+          "y": 507,
+          "w": 28,
+          "h": 7
+        },
+        {
+          "x": 392,
+          "y": 246,
+          "w": 24,
+          "h": 6
+        },
+        {
+          "x": 418,
+          "y": 273,
+          "w": 28,
+          "h": 7
+        },
+        {
+          "x": 400,
+          "y": 308,
+          "w": 24,
+          "h": 6
+        },
+        {
+          "x": 598,
+          "y": 250,
+          "w": 24,
+          "h": 6
+        },
+        {
+          "x": 622,
+          "y": 277,
+          "w": 28,
+          "h": 7
+        },
+        {
+          "x": 606,
+          "y": 306,
+          "w": 24,
+          "h": 6
+        },
+        {
+          "x": 266,
+          "y": 518,
+          "w": 24,
+          "h": 6
+        },
+        {
+          "x": 280,
+          "y": 543,
+          "w": 28,
+          "h": 7
+        },
+        {
+          "x": 690,
+          "y": 688,
+          "w": 24,
+          "h": 6
+        },
+        {
+          "x": 722,
+          "y": 713,
+          "w": 28,
+          "h": 7
+        },
+        {
+          "x": 700,
+          "y": 742,
+          "w": 24,
+          "h": 6
+        },
+        {
+          "x": 1048,
+          "y": 476,
+          "w": 24,
+          "h": 6
+        },
+        {
+          "x": 1054,
+          "y": 507,
+          "w": 28,
+          "h": 7
+        },
+        {
+          "x": 381.5,
+          "y": 317,
+          "w": 33,
+          "h": 3
+        },
+        {
+          "x": 417.5,
+          "y": 317,
+          "w": 33,
+          "h": 3
+        },
+        {
+          "x": 591.5,
+          "y": 321,
+          "w": 33,
+          "h": 3
+        },
+        {
+          "x": 697.5,
+          "y": 757,
+          "w": 33,
+          "h": 3
+        }
+      ],
+      "changedGroundCells": [],
+      "removedDoorInstanceIds": [],
+      "interactionDeltas": [],
+      "removedAssetIds": []
+    },
+    "oakvalley_inn_interior": {
+      "objectDeltas": [
+        {
+          "instanceId": "oakvalley_inn_interior_door",
+          "kind": "removed",
+          "old": {
+            "instanceId": "oakvalley_inn_interior_door",
+            "assetId": "ovi3_exit_door",
+            "assetVersion": 1,
+            "x": 720,
+            "y": 696,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "structures",
+            "solid": false,
+            "state": "terrain-boundary",
+            "label": "바깥으로 나가는 문"
+          },
+          "new": null,
+          "oldSpriteRect": {
+            "x": 696,
+            "y": 648,
+            "w": 48,
+            "h": 48
+          },
+          "oldCollisionRects": []
+        },
+        {
+          "instanceId": "oakvalley_inn_interior_ovi3_brick_furnace_063",
+          "kind": "removed",
+          "old": {
+            "instanceId": "oakvalley_inn_interior_ovi3_brick_furnace_063",
+            "assetId": "ovi3_brick_furnace",
+            "assetVersion": 1,
+            "x": 800,
+            "y": 568,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "foliage_props",
+            "solid": true,
+            "state": "candidate",
+            "label": "작업장 벽돌 화로"
+          },
+          "new": null,
+          "oldSpriteRect": {
+            "x": 776,
+            "y": 505,
+            "w": 48,
+            "h": 64
+          },
+          "oldCollisionRects": [
+            {
+              "x": 778,
+              "y": 544,
+              "w": 44,
+              "h": 24
+            }
+          ]
+        },
+        {
+          "instanceId": "oakvalley_inn_interior_ovi3_chair_068",
+          "kind": "updated",
+          "old": {
+            "instanceId": "oakvalley_inn_interior_ovi3_chair_068",
+            "assetId": "ovi3_chair",
+            "assetVersion": 1,
+            "x": 640,
+            "y": 664,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "foliage_props",
+            "solid": true,
+            "state": "candidate",
+            "label": "나무 의자"
+          },
+          "new": {
+            "instanceId": "oakvalley_inn_interior_ovi3_chair_068",
+            "assetId": "ovi3_chair_small",
+            "assetVersion": 1,
+            "x": 640,
+            "y": 608,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "foliage_props",
+            "solid": true,
+            "state": "candidate",
+            "label": "낮은 나무 의자"
+          },
+          "oldSpriteRect": {
+            "x": 632,
+            "y": 638,
+            "w": 16,
+            "h": 32
+          },
+          "oldCollisionRects": [
+            {
+              "x": 634,
+              "y": 654,
+              "w": 12,
+              "h": 10
+            }
+          ],
+          "newSpriteRect": {
+            "x": 632,
+            "y": 582,
+            "w": 16,
+            "h": 32
+          },
+          "newCollisionRects": [
+            {
+              "x": 634,
+              "y": 600,
+              "w": 12,
+              "h": 8
+            }
+          ]
+        },
+        {
+          "instanceId": "oakvalley_inn_interior_ovi3_chair_small_069",
+          "kind": "updated",
+          "old": {
+            "instanceId": "oakvalley_inn_interior_ovi3_chair_small_069",
+            "assetId": "ovi3_chair_small",
+            "assetVersion": 1,
+            "x": 664,
+            "y": 664,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "foliage_props",
+            "solid": true,
+            "state": "candidate",
+            "label": "낮은 나무 의자"
+          },
+          "new": {
+            "instanceId": "oakvalley_inn_interior_ovi3_chair_small_069",
+            "assetId": "ovi3_chair_small",
+            "assetVersion": 1,
+            "x": 664,
+            "y": 608,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "foliage_props",
+            "solid": true,
+            "state": "candidate",
+            "label": "낮은 나무 의자"
+          },
+          "oldSpriteRect": {
+            "x": 656,
+            "y": 638,
+            "w": 16,
+            "h": 32
+          },
+          "oldCollisionRects": [
+            {
+              "x": 658,
+              "y": 656,
+              "w": 12,
+              "h": 8
+            }
+          ],
+          "newSpriteRect": {
+            "x": 656,
+            "y": 582,
+            "w": 16,
+            "h": 32
+          },
+          "newCollisionRects": [
+            {
+              "x": 658,
+              "y": 600,
+              "w": 12,
+              "h": 8
+            }
+          ]
+        },
+        {
+          "instanceId": "oakvalley_inn_interior_ovi3_chest_062",
+          "kind": "updated",
+          "old": {
+            "instanceId": "oakvalley_inn_interior_ovi3_chest_062",
+            "assetId": "ovi3_chest",
+            "assetVersion": 1,
+            "x": 760,
+            "y": 536,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "foliage_props",
+            "solid": true,
+            "state": "candidate",
+            "label": "목재 보관함"
+          },
+          "new": {
+            "instanceId": "oakvalley_inn_interior_ovi3_chest_062",
+            "assetId": "ovi3_chest",
+            "assetVersion": 1,
+            "x": 664,
+            "y": 552,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "foliage_props",
+            "solid": true,
+            "state": "candidate",
+            "label": "목재 보관함"
+          },
+          "oldSpriteRect": {
+            "x": 744,
+            "y": 505,
+            "w": 32,
+            "h": 32
+          },
+          "oldCollisionRects": [
+            {
+              "x": 745,
+              "y": 519,
+              "w": 30,
+              "h": 17
+            }
+          ],
+          "newSpriteRect": {
+            "x": 648,
+            "y": 521,
+            "w": 32,
+            "h": 32
+          },
+          "newCollisionRects": [
+            {
+              "x": 649,
+              "y": 535,
+              "w": 30,
+              "h": 17
+            }
+          ]
+        },
+        {
+          "instanceId": "oakvalley_inn_interior_ovi3_dining_set_067",
+          "kind": "updated",
+          "old": {
+            "instanceId": "oakvalley_inn_interior_ovi3_dining_set_067",
+            "assetId": "ovi3_dining_set",
+            "assetVersion": 1,
+            "x": 656,
+            "y": 648,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "foliage_props",
+            "solid": true,
+            "state": "candidate",
+            "label": "그릇이 놓인 식탁"
+          },
+          "new": {
+            "instanceId": "oakvalley_inn_interior_ovi3_dining_set_067",
+            "assetId": "ovi3_dining_set",
+            "assetVersion": 1,
+            "x": 656,
+            "y": 632,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "foliage_props",
+            "solid": true,
+            "state": "candidate",
+            "label": "그릇이 놓인 식탁"
+          },
+          "oldSpriteRect": {
+            "x": 624,
+            "y": 622,
+            "w": 64,
+            "h": 32
+          },
+          "oldCollisionRects": [
+            {
+              "x": 626,
+              "y": 630,
+              "w": 60,
+              "h": 18
+            }
+          ],
+          "newSpriteRect": {
+            "x": 624,
+            "y": 606,
+            "w": 64,
+            "h": 32
+          },
+          "newCollisionRects": [
+            {
+              "x": 626,
+              "y": 614,
+              "w": 60,
+              "h": 18
+            }
+          ]
+        },
+        {
+          "instanceId": "oakvalley_inn_interior_ovi3_leaf_pot_057",
+          "kind": "updated",
+          "old": {
+            "instanceId": "oakvalley_inn_interior_ovi3_leaf_pot_057",
+            "assetId": "ovi3_leaf_pot",
+            "assetVersion": 1,
+            "x": 656,
+            "y": 536,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "foliage_props",
+            "solid": true,
+            "state": "candidate",
+            "label": "잎이 자라는 화분"
+          },
+          "new": {
+            "instanceId": "oakvalley_inn_interior_ovi3_leaf_pot_057",
+            "assetId": "ovi3_leaf_pot",
+            "assetVersion": 1,
+            "x": 656,
+            "y": 584,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "foliage_props",
+            "solid": true,
+            "state": "candidate",
+            "label": "잎이 자라는 화분"
+          },
+          "oldSpriteRect": {
+            "x": 648,
+            "y": 504,
+            "w": 16,
+            "h": 32
+          },
+          "oldCollisionRects": [
+            {
+              "x": 651,
+              "y": 529,
+              "w": 10,
+              "h": 7
+            }
+          ],
+          "newSpriteRect": {
+            "x": 648,
+            "y": 552,
+            "w": 16,
+            "h": 32
+          },
+          "newCollisionRects": [
+            {
+              "x": 651,
+              "y": 577,
+              "w": 10,
+              "h": 7
+            }
+          ]
+        },
+        {
+          "instanceId": "oakvalley_inn_interior_ovi3_leaf_pot_060",
+          "kind": "updated",
+          "old": {
+            "instanceId": "oakvalley_inn_interior_ovi3_leaf_pot_060",
+            "assetId": "ovi3_leaf_pot",
+            "assetVersion": 1,
+            "x": 728,
+            "y": 536,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "foliage_props",
+            "solid": true,
+            "state": "candidate",
+            "label": "잎이 자라는 화분"
+          },
+          "new": {
+            "instanceId": "oakvalley_inn_interior_ovi3_leaf_pot_060",
+            "assetId": "ovi3_leaf_pot",
+            "assetVersion": 1,
+            "x": 816,
+            "y": 560,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "foliage_props",
+            "solid": true,
+            "state": "candidate",
+            "label": "잎이 자라는 화분"
+          },
+          "oldSpriteRect": {
+            "x": 720,
+            "y": 504,
+            "w": 16,
+            "h": 32
+          },
+          "oldCollisionRects": [
+            {
+              "x": 723,
+              "y": 529,
+              "w": 10,
+              "h": 7
+            }
+          ],
+          "newSpriteRect": {
+            "x": 808,
+            "y": 528,
+            "w": 16,
+            "h": 32
+          },
+          "newCollisionRects": [
+            {
+              "x": 811,
+              "y": 553,
+              "w": 10,
+              "h": 7
+            }
+          ]
+        },
+        {
+          "instanceId": "oakvalley_inn_interior_ovi3_reading_desk_065",
+          "kind": "updated",
+          "old": {
+            "instanceId": "oakvalley_inn_interior_ovi3_reading_desk_065",
+            "assetId": "ovi3_reading_desk",
+            "assetVersion": 1,
+            "x": 792,
+            "y": 640,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "foliage_props",
+            "solid": true,
+            "state": "candidate",
+            "label": "펼친 책이 있는 책상"
+          },
+          "new": {
+            "instanceId": "oakvalley_inn_interior_ovi3_reading_desk_065",
+            "assetId": "ovi3_reading_desk",
+            "assetVersion": 1,
+            "x": 792,
+            "y": 600,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "foliage_props",
+            "solid": true,
+            "state": "candidate",
+            "label": "펼친 책이 있는 책상"
+          },
+          "oldSpriteRect": {
+            "x": 760,
+            "y": 614,
+            "w": 64,
+            "h": 32
+          },
+          "oldCollisionRects": [
+            {
+              "x": 762,
+              "y": 622,
+              "w": 60,
+              "h": 18
+            }
+          ],
+          "newSpriteRect": {
+            "x": 760,
+            "y": 574,
+            "w": 64,
+            "h": 32
+          },
+          "newCollisionRects": [
+            {
+              "x": 762,
+              "y": 582,
+              "w": 60,
+              "h": 18
+            }
+          ]
+        },
+        {
+          "instanceId": "oakvalley_inn_interior_ovi3_rug_small_058",
+          "kind": "removed",
+          "old": {
+            "instanceId": "oakvalley_inn_interior_ovi3_rug_small_058",
+            "assetId": "ovi3_rug_small",
+            "assetVersion": 1,
+            "x": 640,
+            "y": 592,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "ground",
+            "solid": false,
+            "state": "candidate",
+            "label": "테두리 있는 작은 카펫"
+          },
+          "new": null,
+          "oldSpriteRect": {
+            "x": 616,
+            "y": 544,
+            "w": 48,
+            "h": 48
+          },
+          "oldCollisionRects": []
+        },
+        {
+          "instanceId": "oakvalley_inn_interior_ovi3_rug_small_061",
+          "kind": "removed",
+          "old": {
+            "instanceId": "oakvalley_inn_interior_ovi3_rug_small_061",
+            "assetId": "ovi3_rug_small",
+            "assetVersion": 1,
+            "x": 704,
+            "y": 592,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "ground",
+            "solid": false,
+            "state": "candidate",
+            "label": "테두리 있는 작은 카펫"
+          },
+          "new": null,
+          "oldSpriteRect": {
+            "x": 680,
+            "y": 544,
+            "w": 48,
+            "h": 48
+          },
+          "oldCollisionRects": []
+        },
+        {
+          "instanceId": "oakvalley_inn_interior_ovi3_stool_066",
+          "kind": "updated",
+          "old": {
+            "instanceId": "oakvalley_inn_interior_ovi3_stool_066",
+            "assetId": "ovi3_stool",
+            "assetVersion": 1,
+            "x": 784,
+            "y": 664,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "foliage_props",
+            "solid": true,
+            "state": "candidate",
+            "label": "작은 발판 의자"
+          },
+          "new": {
+            "instanceId": "oakvalley_inn_interior_ovi3_stool_066",
+            "assetId": "ovi3_stool",
+            "assetVersion": 1,
+            "x": 784,
+            "y": 576,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "foliage_props",
+            "solid": true,
+            "state": "candidate",
+            "label": "작은 발판 의자"
+          },
+          "oldSpriteRect": {
+            "x": 776,
+            "y": 648,
+            "w": 16,
+            "h": 16
+          },
+          "oldCollisionRects": [
+            {
+              "x": 778,
+              "y": 656,
+              "w": 12,
+              "h": 8
+            }
+          ],
+          "newSpriteRect": {
+            "x": 776,
+            "y": 560,
+            "w": 16,
+            "h": 16
+          },
+          "newCollisionRects": [
+            {
+              "x": 778,
+              "y": 568,
+              "w": 12,
+              "h": 8
+            }
+          ]
+        },
+        {
+          "instanceId": "oakvalley_inn_interior_ovi3_wall_cutaway_052",
+          "kind": "removed",
+          "old": {
+            "instanceId": "oakvalley_inn_interior_ovi3_wall_cutaway_052",
+            "assetId": "ovi3_wall_cutaway",
+            "assetVersion": 1,
+            "x": 616,
+            "y": 592,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "structures",
+            "solid": true,
+            "state": "terrain-boundary",
+            "label": "낮게 보이는 목재 벽 상단"
+          },
+          "new": null,
+          "oldSpriteRect": {
+            "x": 608,
+            "y": 584,
+            "w": 16,
+            "h": 8
+          },
+          "oldCollisionRects": [
+            {
+              "x": 608,
+              "y": 584,
+              "w": 16,
+              "h": 8
+            }
+          ]
+        },
+        {
+          "instanceId": "oakvalley_inn_interior_ovi3_wall_cutaway_053",
+          "kind": "removed",
+          "old": {
+            "instanceId": "oakvalley_inn_interior_ovi3_wall_cutaway_053",
+            "assetId": "ovi3_wall_cutaway",
+            "assetVersion": 1,
+            "x": 664,
+            "y": 592,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "structures",
+            "solid": true,
+            "state": "terrain-boundary",
+            "label": "낮게 보이는 목재 벽 상단"
+          },
+          "new": null,
+          "oldSpriteRect": {
+            "x": 656,
+            "y": 584,
+            "w": 16,
+            "h": 8
+          },
+          "oldCollisionRects": [
+            {
+              "x": 656,
+              "y": 584,
+              "w": 16,
+              "h": 8
+            }
+          ]
+        },
+        {
+          "instanceId": "oakvalley_inn_interior_ovi3_wall_cutaway_054",
+          "kind": "removed",
+          "old": {
+            "instanceId": "oakvalley_inn_interior_ovi3_wall_cutaway_054",
+            "assetId": "ovi3_wall_cutaway",
+            "assetVersion": 1,
+            "x": 680,
+            "y": 592,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "structures",
+            "solid": true,
+            "state": "terrain-boundary",
+            "label": "낮게 보이는 목재 벽 상단"
+          },
+          "new": null,
+          "oldSpriteRect": {
+            "x": 672,
+            "y": 584,
+            "w": 16,
+            "h": 8
+          },
+          "oldCollisionRects": [
+            {
+              "x": 672,
+              "y": 584,
+              "w": 16,
+              "h": 8
+            }
+          ]
+        },
+        {
+          "instanceId": "oakvalley_inn_interior_ovi3_wall_cutaway_055",
+          "kind": "removed",
+          "old": {
+            "instanceId": "oakvalley_inn_interior_ovi3_wall_cutaway_055",
+            "assetId": "ovi3_wall_cutaway",
+            "assetVersion": 1,
+            "x": 728,
+            "y": 592,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "structures",
+            "solid": true,
+            "state": "terrain-boundary",
+            "label": "낮게 보이는 목재 벽 상단"
+          },
+          "new": null,
+          "oldSpriteRect": {
+            "x": 720,
+            "y": 584,
+            "w": 16,
+            "h": 8
+          },
+          "oldCollisionRects": [
+            {
+              "x": 720,
+              "y": 584,
+              "w": 16,
+              "h": 8
+            }
+          ]
+        },
+        {
+          "instanceId": "oakvalley_inn_interior_ovi3_wall_side_042",
+          "kind": "removed",
+          "old": {
+            "instanceId": "oakvalley_inn_interior_ovi3_wall_side_042",
+            "assetId": "ovi3_wall_side",
+            "assetVersion": 1,
+            "x": 675.5,
+            "y": 528,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "structures",
+            "solid": true,
+            "state": "terrain-boundary",
+            "label": "원본 측면 목재 벽 단면"
+          },
+          "new": null,
+          "oldSpriteRect": {
+            "x": 672,
+            "y": 512,
+            "w": 7,
+            "h": 16
+          },
+          "oldCollisionRects": [
+            {
+              "x": 672,
+              "y": 512,
+              "w": 7,
+              "h": 16
+            }
+          ]
+        },
+        {
+          "instanceId": "oakvalley_inn_interior_ovi3_wall_side_043",
+          "kind": "removed",
+          "old": {
+            "instanceId": "oakvalley_inn_interior_ovi3_wall_side_043",
+            "assetId": "ovi3_wall_side",
+            "assetVersion": 1,
+            "x": 675.5,
+            "y": 544,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "structures",
+            "solid": true,
+            "state": "terrain-boundary",
+            "label": "원본 측면 목재 벽 단면"
+          },
+          "new": null,
+          "oldSpriteRect": {
+            "x": 672,
+            "y": 528,
+            "w": 7,
+            "h": 16
+          },
+          "oldCollisionRects": [
+            {
+              "x": 672,
+              "y": 528,
+              "w": 7,
+              "h": 16
+            }
+          ]
+        },
+        {
+          "instanceId": "oakvalley_inn_interior_ovi3_wall_side_044",
+          "kind": "removed",
+          "old": {
+            "instanceId": "oakvalley_inn_interior_ovi3_wall_side_044",
+            "assetId": "ovi3_wall_side",
+            "assetVersion": 1,
+            "x": 675.5,
+            "y": 560,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "structures",
+            "solid": true,
+            "state": "terrain-boundary",
+            "label": "원본 측면 목재 벽 단면"
+          },
+          "new": null,
+          "oldSpriteRect": {
+            "x": 672,
+            "y": 544,
+            "w": 7,
+            "h": 16
+          },
+          "oldCollisionRects": [
+            {
+              "x": 672,
+              "y": 544,
+              "w": 7,
+              "h": 16
+            }
+          ]
+        },
+        {
+          "instanceId": "oakvalley_inn_interior_ovi3_wall_side_045",
+          "kind": "removed",
+          "old": {
+            "instanceId": "oakvalley_inn_interior_ovi3_wall_side_045",
+            "assetId": "ovi3_wall_side",
+            "assetVersion": 1,
+            "x": 675.5,
+            "y": 576,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "structures",
+            "solid": true,
+            "state": "terrain-boundary",
+            "label": "원본 측면 목재 벽 단면"
+          },
+          "new": null,
+          "oldSpriteRect": {
+            "x": 672,
+            "y": 560,
+            "w": 7,
+            "h": 16
+          },
+          "oldCollisionRects": [
+            {
+              "x": 672,
+              "y": 560,
+              "w": 7,
+              "h": 16
+            }
+          ]
+        },
+        {
+          "instanceId": "oakvalley_inn_interior_ovi3_wall_side_046",
+          "kind": "removed",
+          "old": {
+            "instanceId": "oakvalley_inn_interior_ovi3_wall_side_046",
+            "assetId": "ovi3_wall_side",
+            "assetVersion": 1,
+            "x": 675.5,
+            "y": 592,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "structures",
+            "solid": true,
+            "state": "terrain-boundary",
+            "label": "원본 측면 목재 벽 단면"
+          },
+          "new": null,
+          "oldSpriteRect": {
+            "x": 672,
+            "y": 576,
+            "w": 7,
+            "h": 16
+          },
+          "oldCollisionRects": [
+            {
+              "x": 672,
+              "y": 576,
+              "w": 7,
+              "h": 16
+            }
+          ]
+        },
+        {
+          "instanceId": "oakvalley_inn_interior_ovi3_wall_side_047",
+          "kind": "removed",
+          "old": {
+            "instanceId": "oakvalley_inn_interior_ovi3_wall_side_047",
+            "assetId": "ovi3_wall_side",
+            "assetVersion": 1,
+            "x": 739.5,
+            "y": 528,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "structures",
+            "solid": true,
+            "state": "terrain-boundary",
+            "label": "원본 측면 목재 벽 단면"
+          },
+          "new": null,
+          "oldSpriteRect": {
+            "x": 736,
+            "y": 512,
+            "w": 7,
+            "h": 16
+          },
+          "oldCollisionRects": [
+            {
+              "x": 736,
+              "y": 512,
+              "w": 7,
+              "h": 16
+            }
+          ]
+        },
+        {
+          "instanceId": "oakvalley_inn_interior_ovi3_wall_side_048",
+          "kind": "removed",
+          "old": {
+            "instanceId": "oakvalley_inn_interior_ovi3_wall_side_048",
+            "assetId": "ovi3_wall_side",
+            "assetVersion": 1,
+            "x": 739.5,
+            "y": 544,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "structures",
+            "solid": true,
+            "state": "terrain-boundary",
+            "label": "원본 측면 목재 벽 단면"
+          },
+          "new": null,
+          "oldSpriteRect": {
+            "x": 736,
+            "y": 528,
+            "w": 7,
+            "h": 16
+          },
+          "oldCollisionRects": [
+            {
+              "x": 736,
+              "y": 528,
+              "w": 7,
+              "h": 16
+            }
+          ]
+        },
+        {
+          "instanceId": "oakvalley_inn_interior_ovi3_wall_side_049",
+          "kind": "removed",
+          "old": {
+            "instanceId": "oakvalley_inn_interior_ovi3_wall_side_049",
+            "assetId": "ovi3_wall_side",
+            "assetVersion": 1,
+            "x": 739.5,
+            "y": 560,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "structures",
+            "solid": true,
+            "state": "terrain-boundary",
+            "label": "원본 측면 목재 벽 단면"
+          },
+          "new": null,
+          "oldSpriteRect": {
+            "x": 736,
+            "y": 544,
+            "w": 7,
+            "h": 16
+          },
+          "oldCollisionRects": [
+            {
+              "x": 736,
+              "y": 544,
+              "w": 7,
+              "h": 16
+            }
+          ]
+        },
+        {
+          "instanceId": "oakvalley_inn_interior_ovi3_wall_side_050",
+          "kind": "removed",
+          "old": {
+            "instanceId": "oakvalley_inn_interior_ovi3_wall_side_050",
+            "assetId": "ovi3_wall_side",
+            "assetVersion": 1,
+            "x": 739.5,
+            "y": 576,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "structures",
+            "solid": true,
+            "state": "terrain-boundary",
+            "label": "원본 측면 목재 벽 단면"
+          },
+          "new": null,
+          "oldSpriteRect": {
+            "x": 736,
+            "y": 560,
+            "w": 7,
+            "h": 16
+          },
+          "oldCollisionRects": [
+            {
+              "x": 736,
+              "y": 560,
+              "w": 7,
+              "h": 16
+            }
+          ]
+        },
+        {
+          "instanceId": "oakvalley_inn_interior_ovi3_wall_side_051",
+          "kind": "removed",
+          "old": {
+            "instanceId": "oakvalley_inn_interior_ovi3_wall_side_051",
+            "assetId": "ovi3_wall_side",
+            "assetVersion": 1,
+            "x": 739.5,
+            "y": 592,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "structures",
+            "solid": true,
+            "state": "terrain-boundary",
+            "label": "원본 측면 목재 벽 단면"
+          },
+          "new": null,
+          "oldSpriteRect": {
+            "x": 736,
+            "y": 576,
+            "w": 7,
+            "h": 16
+          },
+          "oldCollisionRects": [
+            {
+              "x": 736,
+              "y": 576,
+              "w": 7,
+              "h": 16
+            }
+          ]
+        },
+        {
+          "instanceId": "oakvalley_inn_interior_ovi4_wood_water_bucket_064",
+          "kind": "updated",
+          "old": {
+            "instanceId": "oakvalley_inn_interior_ovi4_wood_water_bucket_064",
+            "assetId": "ovi4_wood_water_bucket",
+            "assetVersion": 1,
+            "x": 760,
+            "y": 560,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "foliage_props",
+            "solid": true,
+            "state": "candidate",
+            "label": "물을 담은 나무 물통"
+          },
+          "new": {
+            "instanceId": "oakvalley_inn_interior_ovi4_wood_water_bucket_064",
+            "assetId": "ovi4_wood_water_bucket",
+            "assetVersion": 1,
+            "x": 800,
+            "y": 568,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "foliage_props",
+            "solid": true,
+            "state": "candidate",
+            "label": "물을 담은 나무 물통"
+          },
+          "oldSpriteRect": {
+            "x": 752,
+            "y": 544,
+            "w": 16,
+            "h": 16
+          },
+          "oldCollisionRects": [
+            {
+              "x": 754,
+              "y": 553,
+              "w": 12,
+              "h": 7
+            }
+          ],
+          "newSpriteRect": {
+            "x": 792,
+            "y": 552,
+            "w": 16,
+            "h": 16
+          },
+          "newCollisionRects": [
+            {
+              "x": 794,
+              "y": 561,
+              "w": 12,
+              "h": 7
+            }
+          ]
+        },
+        {
+          "instanceId": "ov7_inn_household_pantry",
+          "kind": "added",
+          "old": null,
+          "new": {
+            "instanceId": "ov7_inn_household_pantry",
+            "assetId": "ovi3_pantry",
+            "assetVersion": 1,
+            "x": 784,
+            "y": 544,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "foliage_props",
+            "solid": true,
+            "state": "candidate",
+            "label": "그릇 수납장"
+          },
+          "newSpriteRect": {
+            "x": 760,
+            "y": 512,
+            "w": 48,
+            "h": 32
+          },
+          "newCollisionRects": [
+            {
+              "x": 761,
+              "y": 531,
+              "w": 46,
+              "h": 13
+            }
+          ]
+        }
+      ],
+      "allowedVisualRects": [
+        {
+          "x": 696,
+          "y": 648,
+          "w": 48,
+          "h": 48
+        },
+        {
+          "x": 776,
+          "y": 505,
+          "w": 48,
+          "h": 64
+        },
+        {
+          "x": 632,
+          "y": 638,
+          "w": 16,
+          "h": 32
+        },
+        {
+          "x": 632,
+          "y": 582,
+          "w": 16,
+          "h": 32
+        },
+        {
+          "x": 656,
+          "y": 638,
+          "w": 16,
+          "h": 32
+        },
+        {
+          "x": 656,
+          "y": 582,
+          "w": 16,
+          "h": 32
+        },
+        {
+          "x": 744,
+          "y": 505,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "x": 648,
+          "y": 521,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "x": 624,
+          "y": 622,
+          "w": 64,
+          "h": 32
+        },
+        {
+          "x": 624,
+          "y": 606,
+          "w": 64,
+          "h": 32
+        },
+        {
+          "x": 648,
+          "y": 504,
+          "w": 16,
+          "h": 32
+        },
+        {
+          "x": 648,
+          "y": 552,
+          "w": 16,
+          "h": 32
+        },
+        {
+          "x": 720,
+          "y": 504,
+          "w": 16,
+          "h": 32
+        },
+        {
+          "x": 808,
+          "y": 528,
+          "w": 16,
+          "h": 32
+        },
+        {
+          "x": 760,
+          "y": 614,
+          "w": 64,
+          "h": 32
+        },
+        {
+          "x": 760,
+          "y": 574,
+          "w": 64,
+          "h": 32
+        },
+        {
+          "x": 616,
+          "y": 544,
+          "w": 48,
+          "h": 48
+        },
+        {
+          "x": 680,
+          "y": 544,
+          "w": 48,
+          "h": 48
+        },
+        {
+          "x": 776,
+          "y": 648,
+          "w": 16,
+          "h": 16
+        },
+        {
+          "x": 776,
+          "y": 560,
+          "w": 16,
+          "h": 16
+        },
+        {
+          "x": 608,
+          "y": 584,
+          "w": 16,
+          "h": 8
+        },
+        {
+          "x": 656,
+          "y": 584,
+          "w": 16,
+          "h": 8
+        },
+        {
+          "x": 672,
+          "y": 584,
+          "w": 16,
+          "h": 8
+        },
+        {
+          "x": 720,
+          "y": 584,
+          "w": 16,
+          "h": 8
+        },
+        {
+          "x": 672,
+          "y": 512,
+          "w": 7,
+          "h": 16
+        },
+        {
+          "x": 672,
+          "y": 528,
+          "w": 7,
+          "h": 16
+        },
+        {
+          "x": 672,
+          "y": 544,
+          "w": 7,
+          "h": 16
+        },
+        {
+          "x": 672,
+          "y": 560,
+          "w": 7,
+          "h": 16
+        },
+        {
+          "x": 672,
+          "y": 576,
+          "w": 7,
+          "h": 16
+        },
+        {
+          "x": 736,
+          "y": 512,
+          "w": 7,
+          "h": 16
+        },
+        {
+          "x": 736,
+          "y": 528,
+          "w": 7,
+          "h": 16
+        },
+        {
+          "x": 736,
+          "y": 544,
+          "w": 7,
+          "h": 16
+        },
+        {
+          "x": 736,
+          "y": 560,
+          "w": 7,
+          "h": 16
+        },
+        {
+          "x": 736,
+          "y": 576,
+          "w": 7,
+          "h": 16
+        },
+        {
+          "x": 752,
+          "y": 544,
+          "w": 16,
+          "h": 16
+        },
+        {
+          "x": 792,
+          "y": 552,
+          "w": 16,
+          "h": 16
+        },
+        {
+          "x": 760,
+          "y": 512,
+          "w": 48,
+          "h": 32
+        },
+        {
+          "x": 696,
+          "y": 648,
+          "w": 48,
+          "h": 48,
+          "instanceId": "oakvalley_inn_interior_door",
+          "version": "old"
+        },
+        {
+          "x": 776,
+          "y": 505,
+          "w": 48,
+          "h": 64,
+          "instanceId": "oakvalley_inn_interior_ovi3_brick_furnace_063",
+          "version": "old"
+        },
+        {
+          "x": 632,
+          "y": 638,
+          "w": 16,
+          "h": 32,
+          "instanceId": "oakvalley_inn_interior_ovi3_chair_068",
+          "version": "old"
+        },
+        {
+          "x": 632,
+          "y": 582,
+          "w": 16,
+          "h": 32,
+          "instanceId": "oakvalley_inn_interior_ovi3_chair_068",
+          "version": "new"
+        },
+        {
+          "x": 656,
+          "y": 638,
+          "w": 16,
+          "h": 32,
+          "instanceId": "oakvalley_inn_interior_ovi3_chair_small_069",
+          "version": "old"
+        },
+        {
+          "x": 656,
+          "y": 582,
+          "w": 16,
+          "h": 32,
+          "instanceId": "oakvalley_inn_interior_ovi3_chair_small_069",
+          "version": "new"
+        },
+        {
+          "x": 744,
+          "y": 505,
+          "w": 32,
+          "h": 32,
+          "instanceId": "oakvalley_inn_interior_ovi3_chest_062",
+          "version": "old"
+        },
+        {
+          "x": 648,
+          "y": 521,
+          "w": 32,
+          "h": 32,
+          "instanceId": "oakvalley_inn_interior_ovi3_chest_062",
+          "version": "new"
+        },
+        {
+          "x": 624,
+          "y": 622,
+          "w": 64,
+          "h": 32,
+          "instanceId": "oakvalley_inn_interior_ovi3_dining_set_067",
+          "version": "old"
+        },
+        {
+          "x": 624,
+          "y": 606,
+          "w": 64,
+          "h": 32,
+          "instanceId": "oakvalley_inn_interior_ovi3_dining_set_067",
+          "version": "new"
+        },
+        {
+          "x": 648,
+          "y": 504,
+          "w": 16,
+          "h": 32,
+          "instanceId": "oakvalley_inn_interior_ovi3_leaf_pot_057",
+          "version": "old"
+        },
+        {
+          "x": 648,
+          "y": 552,
+          "w": 16,
+          "h": 32,
+          "instanceId": "oakvalley_inn_interior_ovi3_leaf_pot_057",
+          "version": "new"
+        },
+        {
+          "x": 720,
+          "y": 504,
+          "w": 16,
+          "h": 32,
+          "instanceId": "oakvalley_inn_interior_ovi3_leaf_pot_060",
+          "version": "old"
+        },
+        {
+          "x": 808,
+          "y": 528,
+          "w": 16,
+          "h": 32,
+          "instanceId": "oakvalley_inn_interior_ovi3_leaf_pot_060",
+          "version": "new"
+        },
+        {
+          "x": 760,
+          "y": 614,
+          "w": 64,
+          "h": 32,
+          "instanceId": "oakvalley_inn_interior_ovi3_reading_desk_065",
+          "version": "old"
+        },
+        {
+          "x": 760,
+          "y": 574,
+          "w": 64,
+          "h": 32,
+          "instanceId": "oakvalley_inn_interior_ovi3_reading_desk_065",
+          "version": "new"
+        },
+        {
+          "x": 616,
+          "y": 544,
+          "w": 48,
+          "h": 48,
+          "instanceId": "oakvalley_inn_interior_ovi3_rug_small_058",
+          "version": "old"
+        },
+        {
+          "x": 680,
+          "y": 544,
+          "w": 48,
+          "h": 48,
+          "instanceId": "oakvalley_inn_interior_ovi3_rug_small_061",
+          "version": "old"
+        },
+        {
+          "x": 776,
+          "y": 648,
+          "w": 16,
+          "h": 16,
+          "instanceId": "oakvalley_inn_interior_ovi3_stool_066",
+          "version": "old"
+        },
+        {
+          "x": 776,
+          "y": 560,
+          "w": 16,
+          "h": 16,
+          "instanceId": "oakvalley_inn_interior_ovi3_stool_066",
+          "version": "new"
+        },
+        {
+          "x": 608,
+          "y": 584,
+          "w": 16,
+          "h": 8,
+          "instanceId": "oakvalley_inn_interior_ovi3_wall_cutaway_052",
+          "version": "old"
+        },
+        {
+          "x": 656,
+          "y": 584,
+          "w": 16,
+          "h": 8,
+          "instanceId": "oakvalley_inn_interior_ovi3_wall_cutaway_053",
+          "version": "old"
+        },
+        {
+          "x": 672,
+          "y": 584,
+          "w": 16,
+          "h": 8,
+          "instanceId": "oakvalley_inn_interior_ovi3_wall_cutaway_054",
+          "version": "old"
+        },
+        {
+          "x": 720,
+          "y": 584,
+          "w": 16,
+          "h": 8,
+          "instanceId": "oakvalley_inn_interior_ovi3_wall_cutaway_055",
+          "version": "old"
+        },
+        {
+          "x": 672,
+          "y": 512,
+          "w": 7,
+          "h": 16,
+          "instanceId": "oakvalley_inn_interior_ovi3_wall_side_042",
+          "version": "old"
+        },
+        {
+          "x": 672,
+          "y": 528,
+          "w": 7,
+          "h": 16,
+          "instanceId": "oakvalley_inn_interior_ovi3_wall_side_043",
+          "version": "old"
+        },
+        {
+          "x": 672,
+          "y": 544,
+          "w": 7,
+          "h": 16,
+          "instanceId": "oakvalley_inn_interior_ovi3_wall_side_044",
+          "version": "old"
+        },
+        {
+          "x": 672,
+          "y": 560,
+          "w": 7,
+          "h": 16,
+          "instanceId": "oakvalley_inn_interior_ovi3_wall_side_045",
+          "version": "old"
+        },
+        {
+          "x": 672,
+          "y": 576,
+          "w": 7,
+          "h": 16,
+          "instanceId": "oakvalley_inn_interior_ovi3_wall_side_046",
+          "version": "old"
+        },
+        {
+          "x": 736,
+          "y": 512,
+          "w": 7,
+          "h": 16,
+          "instanceId": "oakvalley_inn_interior_ovi3_wall_side_047",
+          "version": "old"
+        },
+        {
+          "x": 736,
+          "y": 528,
+          "w": 7,
+          "h": 16,
+          "instanceId": "oakvalley_inn_interior_ovi3_wall_side_048",
+          "version": "old"
+        },
+        {
+          "x": 736,
+          "y": 544,
+          "w": 7,
+          "h": 16,
+          "instanceId": "oakvalley_inn_interior_ovi3_wall_side_049",
+          "version": "old"
+        },
+        {
+          "x": 736,
+          "y": 560,
+          "w": 7,
+          "h": 16,
+          "instanceId": "oakvalley_inn_interior_ovi3_wall_side_050",
+          "version": "old"
+        },
+        {
+          "x": 736,
+          "y": 576,
+          "w": 7,
+          "h": 16,
+          "instanceId": "oakvalley_inn_interior_ovi3_wall_side_051",
+          "version": "old"
+        },
+        {
+          "x": 752,
+          "y": 544,
+          "w": 16,
+          "h": 16,
+          "instanceId": "oakvalley_inn_interior_ovi4_wood_water_bucket_064",
+          "version": "old"
+        },
+        {
+          "x": 792,
+          "y": 552,
+          "w": 16,
+          "h": 16,
+          "instanceId": "oakvalley_inn_interior_ovi4_wood_water_bucket_064",
+          "version": "new"
+        },
+        {
+          "x": 760,
+          "y": 512,
+          "w": 48,
+          "h": 32,
+          "instanceId": "ov7_inn_household_pantry",
+          "version": "new"
+        }
+      ],
+      "allowedCollisionRects": [
+        {
+          "x": 778,
+          "y": 544,
+          "w": 44,
+          "h": 24
+        },
+        {
+          "x": 634,
+          "y": 654,
+          "w": 12,
+          "h": 10
+        },
+        {
+          "x": 634,
+          "y": 600,
+          "w": 12,
+          "h": 8
+        },
+        {
+          "x": 658,
+          "y": 656,
+          "w": 12,
+          "h": 8
+        },
+        {
+          "x": 658,
+          "y": 600,
+          "w": 12,
+          "h": 8
+        },
+        {
+          "x": 745,
+          "y": 519,
+          "w": 30,
+          "h": 17
+        },
+        {
+          "x": 649,
+          "y": 535,
+          "w": 30,
+          "h": 17
+        },
+        {
+          "x": 626,
+          "y": 630,
+          "w": 60,
+          "h": 18
+        },
+        {
+          "x": 626,
+          "y": 614,
+          "w": 60,
+          "h": 18
+        },
+        {
+          "x": 651,
+          "y": 529,
+          "w": 10,
+          "h": 7
+        },
+        {
+          "x": 651,
+          "y": 577,
+          "w": 10,
+          "h": 7
+        },
+        {
+          "x": 723,
+          "y": 529,
+          "w": 10,
+          "h": 7
+        },
+        {
+          "x": 811,
+          "y": 553,
+          "w": 10,
+          "h": 7
+        },
+        {
+          "x": 762,
+          "y": 622,
+          "w": 60,
+          "h": 18
+        },
+        {
+          "x": 762,
+          "y": 582,
+          "w": 60,
+          "h": 18
+        },
+        {
+          "x": 778,
+          "y": 656,
+          "w": 12,
+          "h": 8
+        },
+        {
+          "x": 778,
+          "y": 568,
+          "w": 12,
+          "h": 8
+        },
+        {
+          "x": 608,
+          "y": 584,
+          "w": 16,
+          "h": 8
+        },
+        {
+          "x": 656,
+          "y": 584,
+          "w": 16,
+          "h": 8
+        },
+        {
+          "x": 672,
+          "y": 584,
+          "w": 16,
+          "h": 8
+        },
+        {
+          "x": 720,
+          "y": 584,
+          "w": 16,
+          "h": 8
+        },
+        {
+          "x": 672,
+          "y": 512,
+          "w": 7,
+          "h": 16
+        },
+        {
+          "x": 672,
+          "y": 528,
+          "w": 7,
+          "h": 16
+        },
+        {
+          "x": 672,
+          "y": 544,
+          "w": 7,
+          "h": 16
+        },
+        {
+          "x": 672,
+          "y": 560,
+          "w": 7,
+          "h": 16
+        },
+        {
+          "x": 672,
+          "y": 576,
+          "w": 7,
+          "h": 16
+        },
+        {
+          "x": 736,
+          "y": 512,
+          "w": 7,
+          "h": 16
+        },
+        {
+          "x": 736,
+          "y": 528,
+          "w": 7,
+          "h": 16
+        },
+        {
+          "x": 736,
+          "y": 544,
+          "w": 7,
+          "h": 16
+        },
+        {
+          "x": 736,
+          "y": 560,
+          "w": 7,
+          "h": 16
+        },
+        {
+          "x": 736,
+          "y": 576,
+          "w": 7,
+          "h": 16
+        },
+        {
+          "x": 754,
+          "y": 553,
+          "w": 12,
+          "h": 7
+        },
+        {
+          "x": 794,
+          "y": 561,
+          "w": 12,
+          "h": 7
+        },
+        {
+          "x": 761,
+          "y": 531,
+          "w": 46,
+          "h": 13
+        },
+        {
+          "x": 778,
+          "y": 544,
+          "w": 44,
+          "h": 24,
+          "instanceId": "oakvalley_inn_interior_ovi3_brick_furnace_063",
+          "version": "old"
+        },
+        {
+          "x": 634,
+          "y": 654,
+          "w": 12,
+          "h": 10,
+          "instanceId": "oakvalley_inn_interior_ovi3_chair_068",
+          "version": "old"
+        },
+        {
+          "x": 634,
+          "y": 600,
+          "w": 12,
+          "h": 8,
+          "instanceId": "oakvalley_inn_interior_ovi3_chair_068",
+          "version": "new"
+        },
+        {
+          "x": 658,
+          "y": 656,
+          "w": 12,
+          "h": 8,
+          "instanceId": "oakvalley_inn_interior_ovi3_chair_small_069",
+          "version": "old"
+        },
+        {
+          "x": 658,
+          "y": 600,
+          "w": 12,
+          "h": 8,
+          "instanceId": "oakvalley_inn_interior_ovi3_chair_small_069",
+          "version": "new"
+        },
+        {
+          "x": 745,
+          "y": 519,
+          "w": 30,
+          "h": 17,
+          "instanceId": "oakvalley_inn_interior_ovi3_chest_062",
+          "version": "old"
+        },
+        {
+          "x": 649,
+          "y": 535,
+          "w": 30,
+          "h": 17,
+          "instanceId": "oakvalley_inn_interior_ovi3_chest_062",
+          "version": "new"
+        },
+        {
+          "x": 626,
+          "y": 630,
+          "w": 60,
+          "h": 18,
+          "instanceId": "oakvalley_inn_interior_ovi3_dining_set_067",
+          "version": "old"
+        },
+        {
+          "x": 626,
+          "y": 614,
+          "w": 60,
+          "h": 18,
+          "instanceId": "oakvalley_inn_interior_ovi3_dining_set_067",
+          "version": "new"
+        },
+        {
+          "x": 651,
+          "y": 529,
+          "w": 10,
+          "h": 7,
+          "instanceId": "oakvalley_inn_interior_ovi3_leaf_pot_057",
+          "version": "old"
+        },
+        {
+          "x": 651,
+          "y": 577,
+          "w": 10,
+          "h": 7,
+          "instanceId": "oakvalley_inn_interior_ovi3_leaf_pot_057",
+          "version": "new"
+        },
+        {
+          "x": 723,
+          "y": 529,
+          "w": 10,
+          "h": 7,
+          "instanceId": "oakvalley_inn_interior_ovi3_leaf_pot_060",
+          "version": "old"
+        },
+        {
+          "x": 811,
+          "y": 553,
+          "w": 10,
+          "h": 7,
+          "instanceId": "oakvalley_inn_interior_ovi3_leaf_pot_060",
+          "version": "new"
+        },
+        {
+          "x": 762,
+          "y": 622,
+          "w": 60,
+          "h": 18,
+          "instanceId": "oakvalley_inn_interior_ovi3_reading_desk_065",
+          "version": "old"
+        },
+        {
+          "x": 762,
+          "y": 582,
+          "w": 60,
+          "h": 18,
+          "instanceId": "oakvalley_inn_interior_ovi3_reading_desk_065",
+          "version": "new"
+        },
+        {
+          "x": 778,
+          "y": 656,
+          "w": 12,
+          "h": 8,
+          "instanceId": "oakvalley_inn_interior_ovi3_stool_066",
+          "version": "old"
+        },
+        {
+          "x": 778,
+          "y": 568,
+          "w": 12,
+          "h": 8,
+          "instanceId": "oakvalley_inn_interior_ovi3_stool_066",
+          "version": "new"
+        },
+        {
+          "x": 608,
+          "y": 584,
+          "w": 16,
+          "h": 8,
+          "instanceId": "oakvalley_inn_interior_ovi3_wall_cutaway_052",
+          "version": "old"
+        },
+        {
+          "x": 656,
+          "y": 584,
+          "w": 16,
+          "h": 8,
+          "instanceId": "oakvalley_inn_interior_ovi3_wall_cutaway_053",
+          "version": "old"
+        },
+        {
+          "x": 672,
+          "y": 584,
+          "w": 16,
+          "h": 8,
+          "instanceId": "oakvalley_inn_interior_ovi3_wall_cutaway_054",
+          "version": "old"
+        },
+        {
+          "x": 720,
+          "y": 584,
+          "w": 16,
+          "h": 8,
+          "instanceId": "oakvalley_inn_interior_ovi3_wall_cutaway_055",
+          "version": "old"
+        },
+        {
+          "x": 672,
+          "y": 512,
+          "w": 7,
+          "h": 16,
+          "instanceId": "oakvalley_inn_interior_ovi3_wall_side_042",
+          "version": "old"
+        },
+        {
+          "x": 672,
+          "y": 528,
+          "w": 7,
+          "h": 16,
+          "instanceId": "oakvalley_inn_interior_ovi3_wall_side_043",
+          "version": "old"
+        },
+        {
+          "x": 672,
+          "y": 544,
+          "w": 7,
+          "h": 16,
+          "instanceId": "oakvalley_inn_interior_ovi3_wall_side_044",
+          "version": "old"
+        },
+        {
+          "x": 672,
+          "y": 560,
+          "w": 7,
+          "h": 16,
+          "instanceId": "oakvalley_inn_interior_ovi3_wall_side_045",
+          "version": "old"
+        },
+        {
+          "x": 672,
+          "y": 576,
+          "w": 7,
+          "h": 16,
+          "instanceId": "oakvalley_inn_interior_ovi3_wall_side_046",
+          "version": "old"
+        },
+        {
+          "x": 736,
+          "y": 512,
+          "w": 7,
+          "h": 16,
+          "instanceId": "oakvalley_inn_interior_ovi3_wall_side_047",
+          "version": "old"
+        },
+        {
+          "x": 736,
+          "y": 528,
+          "w": 7,
+          "h": 16,
+          "instanceId": "oakvalley_inn_interior_ovi3_wall_side_048",
+          "version": "old"
+        },
+        {
+          "x": 736,
+          "y": 544,
+          "w": 7,
+          "h": 16,
+          "instanceId": "oakvalley_inn_interior_ovi3_wall_side_049",
+          "version": "old"
+        },
+        {
+          "x": 736,
+          "y": 560,
+          "w": 7,
+          "h": 16,
+          "instanceId": "oakvalley_inn_interior_ovi3_wall_side_050",
+          "version": "old"
+        },
+        {
+          "x": 736,
+          "y": 576,
+          "w": 7,
+          "h": 16,
+          "instanceId": "oakvalley_inn_interior_ovi3_wall_side_051",
+          "version": "old"
+        },
+        {
+          "x": 754,
+          "y": 553,
+          "w": 12,
+          "h": 7,
+          "instanceId": "oakvalley_inn_interior_ovi4_wood_water_bucket_064",
+          "version": "old"
+        },
+        {
+          "x": 794,
+          "y": 561,
+          "w": 12,
+          "h": 7,
+          "instanceId": "oakvalley_inn_interior_ovi4_wood_water_bucket_064",
+          "version": "new"
+        },
+        {
+          "x": 761,
+          "y": 531,
+          "w": 46,
+          "h": 13,
+          "instanceId": "ov7_inn_household_pantry",
+          "version": "new"
+        }
+      ],
+      "changedGroundCells": [],
+      "removedDoorInstanceIds": [
+        "oakvalley_inn_interior_door"
+      ],
+      "interactionDeltas": [
+        {
+          "instanceId": "oakvalley_inn_interior_door",
+          "old": {
+            "kind": "door",
+            "portalId": "oakvalley_inn_interior_exit",
+            "text": "마을로 나갑니다."
+          },
+          "new": null
+        },
+        {
+          "instanceId": "oakvalley_inn_interior_ovi3_bed_single_056",
+          "old": {
+            "kind": "inspect",
+            "text": "공용 식사 자리에서 들어오는 첫 번째 작은 객실입니다."
+          },
+          "new": {
+            "kind": "inspect",
+            "text": "북쪽 벽에 놓은 첫 번째 숙박 침상입니다."
+          }
+        },
+        {
+          "instanceId": "oakvalley_inn_interior_ovi3_bed_single_059",
+          "old": {
+            "kind": "inspect",
+            "text": "침구를 갖춘 두 번째 작은 객실입니다."
+          },
+          "new": {
+            "kind": "inspect",
+            "text": "침구를 정돈한 두 번째 숙박 침상입니다."
+          }
+        },
+        {
+          "instanceId": "oakvalley_inn_interior_ovi3_brick_furnace_063",
+          "old": {
+            "kind": "inspect",
+            "text": "여관 음식을 데우는 장작 화덕입니다."
+          },
+          "new": null
+        }
+      ],
+      "removedAssetIds": []
+    },
+    "oakvalley_shop_interior": {
+      "objectDeltas": [
+        {
+          "instanceId": "oakvalley_shop_interior_door",
+          "kind": "removed",
+          "old": {
+            "instanceId": "oakvalley_shop_interior_door",
+            "assetId": "ovi3_exit_door",
+            "assetVersion": 1,
+            "x": 720,
+            "y": 696,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "structures",
+            "solid": false,
+            "state": "terrain-boundary",
+            "label": "바깥으로 나가는 문"
+          },
+          "new": null,
+          "oldSpriteRect": {
+            "x": 696,
+            "y": 648,
+            "w": 48,
+            "h": 48
+          },
+          "oldCollisionRects": []
+        },
+        {
+          "instanceId": "oakvalley_shop_interior_ovi3_stool_044",
+          "kind": "updated",
+          "old": {
+            "instanceId": "oakvalley_shop_interior_ovi3_stool_044",
+            "assetId": "ovi3_stool",
+            "assetVersion": 1,
+            "x": 656,
+            "y": 650,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "foliage_props",
+            "solid": true,
+            "state": "candidate",
+            "label": "작은 발판 의자"
+          },
+          "new": {
+            "instanceId": "oakvalley_shop_interior_ovi3_stool_044",
+            "assetId": "ovi3_stool",
+            "assetVersion": 1,
+            "x": 672,
+            "y": 606,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "foliage_props",
+            "solid": true,
+            "state": "candidate",
+            "label": "작은 발판 의자"
+          },
+          "oldSpriteRect": {
+            "x": 648,
+            "y": 634,
+            "w": 16,
+            "h": 16
+          },
+          "oldCollisionRects": [
+            {
+              "x": 650,
+              "y": 642,
+              "w": 12,
+              "h": 8
+            }
+          ],
+          "newSpriteRect": {
+            "x": 664,
+            "y": 590,
+            "w": 16,
+            "h": 16
+          },
+          "newCollisionRects": [
+            {
+              "x": 666,
+              "y": 598,
+              "w": 12,
+              "h": 8
+            }
+          ]
+        },
+        {
+          "instanceId": "oakvalley_shop_interior_ovi3_wall_cutaway_039",
+          "kind": "removed",
+          "old": {
+            "instanceId": "oakvalley_shop_interior_ovi3_wall_cutaway_039",
+            "assetId": "ovi3_wall_cutaway",
+            "assetVersion": 1,
+            "x": 760,
+            "y": 624,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "structures",
+            "solid": true,
+            "state": "terrain-boundary",
+            "label": "낮게 보이는 목재 벽 상단"
+          },
+          "new": null,
+          "oldSpriteRect": {
+            "x": 752,
+            "y": 616,
+            "w": 16,
+            "h": 8
+          },
+          "oldCollisionRects": [
+            {
+              "x": 752,
+              "y": 616,
+              "w": 16,
+              "h": 8
+            }
+          ]
+        },
+        {
+          "instanceId": "oakvalley_shop_interior_ovi3_wall_cutaway_040",
+          "kind": "removed",
+          "old": {
+            "instanceId": "oakvalley_shop_interior_ovi3_wall_cutaway_040",
+            "assetId": "ovi3_wall_cutaway",
+            "assetVersion": 1,
+            "x": 808,
+            "y": 624,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "structures",
+            "solid": true,
+            "state": "terrain-boundary",
+            "label": "낮게 보이는 목재 벽 상단"
+          },
+          "new": null,
+          "oldSpriteRect": {
+            "x": 800,
+            "y": 616,
+            "w": 16,
+            "h": 8
+          },
+          "oldCollisionRects": [
+            {
+              "x": 800,
+              "y": 616,
+              "w": 16,
+              "h": 8
+            }
+          ]
+        },
+        {
+          "instanceId": "oakvalley_shop_interior_ovi3_wall_side_034",
+          "kind": "removed",
+          "old": {
+            "instanceId": "oakvalley_shop_interior_ovi3_wall_side_034",
+            "assetId": "ovi3_wall_side",
+            "assetVersion": 1,
+            "x": 747.5,
+            "y": 560,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "structures",
+            "solid": true,
+            "state": "terrain-boundary",
+            "label": "원본 측면 목재 벽 단면"
+          },
+          "new": null,
+          "oldSpriteRect": {
+            "x": 744,
+            "y": 544,
+            "w": 7,
+            "h": 16
+          },
+          "oldCollisionRects": [
+            {
+              "x": 744,
+              "y": 544,
+              "w": 7,
+              "h": 16
+            }
+          ]
+        },
+        {
+          "instanceId": "oakvalley_shop_interior_ovi3_wall_side_035",
+          "kind": "removed",
+          "old": {
+            "instanceId": "oakvalley_shop_interior_ovi3_wall_side_035",
+            "assetId": "ovi3_wall_side",
+            "assetVersion": 1,
+            "x": 747.5,
+            "y": 576,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "structures",
+            "solid": true,
+            "state": "terrain-boundary",
+            "label": "원본 측면 목재 벽 단면"
+          },
+          "new": null,
+          "oldSpriteRect": {
+            "x": 744,
+            "y": 560,
+            "w": 7,
+            "h": 16
+          },
+          "oldCollisionRects": [
+            {
+              "x": 744,
+              "y": 560,
+              "w": 7,
+              "h": 16
+            }
+          ]
+        },
+        {
+          "instanceId": "oakvalley_shop_interior_ovi3_wall_side_036",
+          "kind": "removed",
+          "old": {
+            "instanceId": "oakvalley_shop_interior_ovi3_wall_side_036",
+            "assetId": "ovi3_wall_side",
+            "assetVersion": 1,
+            "x": 747.5,
+            "y": 592,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "structures",
+            "solid": true,
+            "state": "terrain-boundary",
+            "label": "원본 측면 목재 벽 단면"
+          },
+          "new": null,
+          "oldSpriteRect": {
+            "x": 744,
+            "y": 576,
+            "w": 7,
+            "h": 16
+          },
+          "oldCollisionRects": [
+            {
+              "x": 744,
+              "y": 576,
+              "w": 7,
+              "h": 16
+            }
+          ]
+        },
+        {
+          "instanceId": "oakvalley_shop_interior_ovi3_wall_side_037",
+          "kind": "removed",
+          "old": {
+            "instanceId": "oakvalley_shop_interior_ovi3_wall_side_037",
+            "assetId": "ovi3_wall_side",
+            "assetVersion": 1,
+            "x": 747.5,
+            "y": 608,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "structures",
+            "solid": true,
+            "state": "terrain-boundary",
+            "label": "원본 측면 목재 벽 단면"
+          },
+          "new": null,
+          "oldSpriteRect": {
+            "x": 744,
+            "y": 592,
+            "w": 7,
+            "h": 16
+          },
+          "oldCollisionRects": [
+            {
+              "x": 744,
+              "y": 592,
+              "w": 7,
+              "h": 16
+            }
+          ]
+        },
+        {
+          "instanceId": "oakvalley_shop_interior_ovi3_wall_side_038",
+          "kind": "removed",
+          "old": {
+            "instanceId": "oakvalley_shop_interior_ovi3_wall_side_038",
+            "assetId": "ovi3_wall_side",
+            "assetVersion": 1,
+            "x": 747.5,
+            "y": 624,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "structures",
+            "solid": true,
+            "state": "terrain-boundary",
+            "label": "원본 측면 목재 벽 단면"
+          },
+          "new": null,
+          "oldSpriteRect": {
+            "x": 744,
+            "y": 608,
+            "w": 7,
+            "h": 16
+          },
+          "oldCollisionRects": [
+            {
+              "x": 744,
+              "y": 608,
+              "w": 7,
+              "h": 16
+            }
+          ]
+        }
+      ],
+      "allowedVisualRects": [
+        {
+          "x": 696,
+          "y": 648,
+          "w": 48,
+          "h": 48
+        },
+        {
+          "x": 648,
+          "y": 634,
+          "w": 16,
+          "h": 16
+        },
+        {
+          "x": 664,
+          "y": 590,
+          "w": 16,
+          "h": 16
+        },
+        {
+          "x": 752,
+          "y": 616,
+          "w": 16,
+          "h": 8
+        },
+        {
+          "x": 800,
+          "y": 616,
+          "w": 16,
+          "h": 8
+        },
+        {
+          "x": 744,
+          "y": 544,
+          "w": 7,
+          "h": 16
+        },
+        {
+          "x": 744,
+          "y": 560,
+          "w": 7,
+          "h": 16
+        },
+        {
+          "x": 744,
+          "y": 576,
+          "w": 7,
+          "h": 16
+        },
+        {
+          "x": 744,
+          "y": 592,
+          "w": 7,
+          "h": 16
+        },
+        {
+          "x": 744,
+          "y": 608,
+          "w": 7,
+          "h": 16
+        },
+        {
+          "x": 696,
+          "y": 648,
+          "w": 48,
+          "h": 48,
+          "instanceId": "oakvalley_shop_interior_door",
+          "version": "old"
+        },
+        {
+          "x": 648,
+          "y": 634,
+          "w": 16,
+          "h": 16,
+          "instanceId": "oakvalley_shop_interior_ovi3_stool_044",
+          "version": "old"
+        },
+        {
+          "x": 664,
+          "y": 590,
+          "w": 16,
+          "h": 16,
+          "instanceId": "oakvalley_shop_interior_ovi3_stool_044",
+          "version": "new"
+        },
+        {
+          "x": 752,
+          "y": 616,
+          "w": 16,
+          "h": 8,
+          "instanceId": "oakvalley_shop_interior_ovi3_wall_cutaway_039",
+          "version": "old"
+        },
+        {
+          "x": 800,
+          "y": 616,
+          "w": 16,
+          "h": 8,
+          "instanceId": "oakvalley_shop_interior_ovi3_wall_cutaway_040",
+          "version": "old"
+        },
+        {
+          "x": 744,
+          "y": 544,
+          "w": 7,
+          "h": 16,
+          "instanceId": "oakvalley_shop_interior_ovi3_wall_side_034",
+          "version": "old"
+        },
+        {
+          "x": 744,
+          "y": 560,
+          "w": 7,
+          "h": 16,
+          "instanceId": "oakvalley_shop_interior_ovi3_wall_side_035",
+          "version": "old"
+        },
+        {
+          "x": 744,
+          "y": 576,
+          "w": 7,
+          "h": 16,
+          "instanceId": "oakvalley_shop_interior_ovi3_wall_side_036",
+          "version": "old"
+        },
+        {
+          "x": 744,
+          "y": 592,
+          "w": 7,
+          "h": 16,
+          "instanceId": "oakvalley_shop_interior_ovi3_wall_side_037",
+          "version": "old"
+        },
+        {
+          "x": 744,
+          "y": 608,
+          "w": 7,
+          "h": 16,
+          "instanceId": "oakvalley_shop_interior_ovi3_wall_side_038",
+          "version": "old"
+        }
+      ],
+      "allowedCollisionRects": [
+        {
+          "x": 650,
+          "y": 642,
+          "w": 12,
+          "h": 8
+        },
+        {
+          "x": 666,
+          "y": 598,
+          "w": 12,
+          "h": 8
+        },
+        {
+          "x": 752,
+          "y": 616,
+          "w": 16,
+          "h": 8
+        },
+        {
+          "x": 800,
+          "y": 616,
+          "w": 16,
+          "h": 8
+        },
+        {
+          "x": 744,
+          "y": 544,
+          "w": 7,
+          "h": 16
+        },
+        {
+          "x": 744,
+          "y": 560,
+          "w": 7,
+          "h": 16
+        },
+        {
+          "x": 744,
+          "y": 576,
+          "w": 7,
+          "h": 16
+        },
+        {
+          "x": 744,
+          "y": 592,
+          "w": 7,
+          "h": 16
+        },
+        {
+          "x": 744,
+          "y": 608,
+          "w": 7,
+          "h": 16
+        },
+        {
+          "x": 650,
+          "y": 642,
+          "w": 12,
+          "h": 8,
+          "instanceId": "oakvalley_shop_interior_ovi3_stool_044",
+          "version": "old"
+        },
+        {
+          "x": 666,
+          "y": 598,
+          "w": 12,
+          "h": 8,
+          "instanceId": "oakvalley_shop_interior_ovi3_stool_044",
+          "version": "new"
+        },
+        {
+          "x": 752,
+          "y": 616,
+          "w": 16,
+          "h": 8,
+          "instanceId": "oakvalley_shop_interior_ovi3_wall_cutaway_039",
+          "version": "old"
+        },
+        {
+          "x": 800,
+          "y": 616,
+          "w": 16,
+          "h": 8,
+          "instanceId": "oakvalley_shop_interior_ovi3_wall_cutaway_040",
+          "version": "old"
+        },
+        {
+          "x": 744,
+          "y": 544,
+          "w": 7,
+          "h": 16,
+          "instanceId": "oakvalley_shop_interior_ovi3_wall_side_034",
+          "version": "old"
+        },
+        {
+          "x": 744,
+          "y": 560,
+          "w": 7,
+          "h": 16,
+          "instanceId": "oakvalley_shop_interior_ovi3_wall_side_035",
+          "version": "old"
+        },
+        {
+          "x": 744,
+          "y": 576,
+          "w": 7,
+          "h": 16,
+          "instanceId": "oakvalley_shop_interior_ovi3_wall_side_036",
+          "version": "old"
+        },
+        {
+          "x": 744,
+          "y": 592,
+          "w": 7,
+          "h": 16,
+          "instanceId": "oakvalley_shop_interior_ovi3_wall_side_037",
+          "version": "old"
+        },
+        {
+          "x": 744,
+          "y": 608,
+          "w": 7,
+          "h": 16,
+          "instanceId": "oakvalley_shop_interior_ovi3_wall_side_038",
+          "version": "old"
+        }
+      ],
+      "changedGroundCells": [],
+      "removedDoorInstanceIds": [
+        "oakvalley_shop_interior_door"
+      ],
+      "interactionDeltas": [
+        {
+          "instanceId": "oakvalley_shop_interior_door",
+          "old": {
+            "kind": "door",
+            "portalId": "oakvalley_shop_interior_exit",
+            "text": "마을로 나갑니다."
+          },
+          "new": null
+        }
+      ],
+      "removedAssetIds": []
+    },
+    "oakvalley_workshop_interior": {
+      "objectDeltas": [
+        {
+          "instanceId": "oakvalley_workshop_interior_door",
+          "kind": "removed",
+          "old": {
+            "instanceId": "oakvalley_workshop_interior_door",
+            "assetId": "ovi3_exit_door",
+            "assetVersion": 1,
+            "x": 720,
+            "y": 696,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "structures",
+            "solid": false,
+            "state": "terrain-boundary",
+            "label": "바깥으로 나가는 문"
+          },
+          "new": null,
+          "oldSpriteRect": {
+            "x": 696,
+            "y": 648,
+            "w": 48,
+            "h": 48
+          },
+          "oldCollisionRects": []
+        },
+        {
+          "instanceId": "oakvalley_workshop_interior_ovi3_chair_039",
+          "kind": "removed",
+          "old": {
+            "instanceId": "oakvalley_workshop_interior_ovi3_chair_039",
+            "assetId": "ovi3_chair",
+            "assetVersion": 1,
+            "x": 648,
+            "y": 664,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "foliage_props",
+            "solid": true,
+            "state": "candidate",
+            "label": "나무 의자"
+          },
+          "new": null,
+          "oldSpriteRect": {
+            "x": 640,
+            "y": 638,
+            "w": 16,
+            "h": 32
+          },
+          "oldCollisionRects": [
+            {
+              "x": 642,
+              "y": 654,
+              "w": 12,
+              "h": 10
+            }
+          ]
+        },
+        {
+          "instanceId": "oakvalley_workshop_interior_ovi3_chair_small_040",
+          "kind": "updated",
+          "old": {
+            "instanceId": "oakvalley_workshop_interior_ovi3_chair_small_040",
+            "assetId": "ovi3_chair_small",
+            "assetVersion": 1,
+            "x": 672,
+            "y": 664,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "foliage_props",
+            "solid": true,
+            "state": "candidate",
+            "label": "낮은 나무 의자"
+          },
+          "new": {
+            "instanceId": "oakvalley_workshop_interior_ovi3_chair_small_040",
+            "assetId": "ovi3_chair_small",
+            "assetVersion": 1,
+            "x": 664,
+            "y": 624,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "foliage_props",
+            "solid": true,
+            "state": "candidate",
+            "label": "낮은 나무 의자"
+          },
+          "oldSpriteRect": {
+            "x": 664,
+            "y": 638,
+            "w": 16,
+            "h": 32
+          },
+          "oldCollisionRects": [
+            {
+              "x": 666,
+              "y": 656,
+              "w": 12,
+              "h": 8
+            }
+          ],
+          "newSpriteRect": {
+            "x": 656,
+            "y": 598,
+            "w": 16,
+            "h": 32
+          },
+          "newCollisionRects": [
+            {
+              "x": 658,
+              "y": 616,
+              "w": 12,
+              "h": 8
+            }
+          ]
+        }
+      ],
+      "allowedVisualRects": [
+        {
+          "x": 696,
+          "y": 648,
+          "w": 48,
+          "h": 48
+        },
+        {
+          "x": 640,
+          "y": 638,
+          "w": 16,
+          "h": 32
+        },
+        {
+          "x": 664,
+          "y": 638,
+          "w": 16,
+          "h": 32
+        },
+        {
+          "x": 656,
+          "y": 598,
+          "w": 16,
+          "h": 32
+        },
+        {
+          "x": 696,
+          "y": 648,
+          "w": 48,
+          "h": 48,
+          "instanceId": "oakvalley_workshop_interior_door",
+          "version": "old"
+        },
+        {
+          "x": 640,
+          "y": 638,
+          "w": 16,
+          "h": 32,
+          "instanceId": "oakvalley_workshop_interior_ovi3_chair_039",
+          "version": "old"
+        },
+        {
+          "x": 664,
+          "y": 638,
+          "w": 16,
+          "h": 32,
+          "instanceId": "oakvalley_workshop_interior_ovi3_chair_small_040",
+          "version": "old"
+        },
+        {
+          "x": 656,
+          "y": 598,
+          "w": 16,
+          "h": 32,
+          "instanceId": "oakvalley_workshop_interior_ovi3_chair_small_040",
+          "version": "new"
+        }
+      ],
+      "allowedCollisionRects": [
+        {
+          "x": 642,
+          "y": 654,
+          "w": 12,
+          "h": 10
+        },
+        {
+          "x": 666,
+          "y": 656,
+          "w": 12,
+          "h": 8
+        },
+        {
+          "x": 658,
+          "y": 616,
+          "w": 12,
+          "h": 8
+        },
+        {
+          "x": 642,
+          "y": 654,
+          "w": 12,
+          "h": 10,
+          "instanceId": "oakvalley_workshop_interior_ovi3_chair_039",
+          "version": "old"
+        },
+        {
+          "x": 666,
+          "y": 656,
+          "w": 12,
+          "h": 8,
+          "instanceId": "oakvalley_workshop_interior_ovi3_chair_small_040",
+          "version": "old"
+        },
+        {
+          "x": 658,
+          "y": 616,
+          "w": 12,
+          "h": 8,
+          "instanceId": "oakvalley_workshop_interior_ovi3_chair_small_040",
+          "version": "new"
+        }
+      ],
+      "changedGroundCells": [],
+      "removedDoorInstanceIds": [
+        "oakvalley_workshop_interior_door"
+      ],
+      "interactionDeltas": [
+        {
+          "instanceId": "oakvalley_workshop_interior_door",
+          "old": {
+            "kind": "door",
+            "portalId": "oakvalley_workshop_interior_exit",
+            "text": "마을로 나갑니다."
+          },
+          "new": null
+        }
+      ],
+      "removedAssetIds": []
+    },
+    "oakvalley_home_west_interior": {
+      "objectDeltas": [
+        {
+          "instanceId": "oakvalley_home_west_interior_door",
+          "kind": "removed",
+          "old": {
+            "instanceId": "oakvalley_home_west_interior_door",
+            "assetId": "ovi3_exit_door",
+            "assetVersion": 1,
+            "x": 720,
+            "y": 696,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "structures",
+            "solid": false,
+            "state": "terrain-boundary",
+            "label": "바깥으로 나가는 문"
+          },
+          "new": null,
+          "oldSpriteRect": {
+            "x": 696,
+            "y": 648,
+            "w": 48,
+            "h": 48
+          },
+          "oldCollisionRects": []
+        },
+        {
+          "instanceId": "oakvalley_home_west_interior_ovi3_brick_furnace_033",
+          "kind": "removed",
+          "old": {
+            "instanceId": "oakvalley_home_west_interior_ovi3_brick_furnace_033",
+            "assetId": "ovi3_brick_furnace",
+            "assetVersion": 1,
+            "x": 776,
+            "y": 616,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "foliage_props",
+            "solid": true,
+            "state": "candidate",
+            "label": "작업장 벽돌 화로"
+          },
+          "new": null,
+          "oldSpriteRect": {
+            "x": 752,
+            "y": 553,
+            "w": 48,
+            "h": 64
+          },
+          "oldCollisionRects": [
+            {
+              "x": 754,
+              "y": 592,
+              "w": 44,
+              "h": 24
+            }
+          ]
+        },
+        {
+          "instanceId": "oakvalley_home_west_interior_ovi3_chair_036",
+          "kind": "updated",
+          "old": {
+            "instanceId": "oakvalley_home_west_interior_ovi3_chair_036",
+            "assetId": "ovi3_chair",
+            "assetVersion": 1,
+            "x": 664,
+            "y": 664,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "foliage_props",
+            "solid": true,
+            "state": "candidate",
+            "label": "나무 의자"
+          },
+          "new": {
+            "instanceId": "oakvalley_home_west_interior_ovi3_chair_036",
+            "assetId": "ovi3_chair_small",
+            "assetVersion": 1,
+            "x": 664,
+            "y": 630,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "foliage_props",
+            "solid": true,
+            "state": "candidate",
+            "label": "낮은 나무 의자"
+          },
+          "oldSpriteRect": {
+            "x": 656,
+            "y": 638,
+            "w": 16,
+            "h": 32
+          },
+          "oldCollisionRects": [
+            {
+              "x": 658,
+              "y": 654,
+              "w": 12,
+              "h": 10
+            }
+          ],
+          "newSpriteRect": {
+            "x": 656,
+            "y": 604,
+            "w": 16,
+            "h": 32
+          },
+          "newCollisionRects": [
+            {
+              "x": 658,
+              "y": 622,
+              "w": 12,
+              "h": 8
+            }
+          ]
+        },
+        {
+          "instanceId": "oakvalley_home_west_interior_ovi3_chair_small_037",
+          "kind": "updated",
+          "old": {
+            "instanceId": "oakvalley_home_west_interior_ovi3_chair_small_037",
+            "assetId": "ovi3_chair_small",
+            "assetVersion": 1,
+            "x": 688,
+            "y": 664,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "foliage_props",
+            "solid": true,
+            "state": "candidate",
+            "label": "낮은 나무 의자"
+          },
+          "new": {
+            "instanceId": "oakvalley_home_west_interior_ovi3_chair_small_037",
+            "assetId": "ovi3_chair_small",
+            "assetVersion": 1,
+            "x": 688,
+            "y": 630,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "foliage_props",
+            "solid": true,
+            "state": "candidate",
+            "label": "낮은 나무 의자"
+          },
+          "oldSpriteRect": {
+            "x": 680,
+            "y": 638,
+            "w": 16,
+            "h": 32
+          },
+          "oldCollisionRects": [
+            {
+              "x": 682,
+              "y": 656,
+              "w": 12,
+              "h": 8
+            }
+          ],
+          "newSpriteRect": {
+            "x": 680,
+            "y": 604,
+            "w": 16,
+            "h": 32
+          },
+          "newCollisionRects": [
+            {
+              "x": 682,
+              "y": 622,
+              "w": 12,
+              "h": 8
+            }
+          ]
+        },
+        {
+          "instanceId": "oakvalley_home_west_interior_ovi3_rug_small_032",
+          "kind": "removed",
+          "old": {
+            "instanceId": "oakvalley_home_west_interior_ovi3_rug_small_032",
+            "assetId": "ovi3_rug_small",
+            "assetVersion": 1,
+            "x": 664,
+            "y": 640,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "ground",
+            "solid": false,
+            "state": "candidate",
+            "label": "테두리 있는 작은 카펫"
+          },
+          "new": null,
+          "oldSpriteRect": {
+            "x": 640,
+            "y": 592,
+            "w": 48,
+            "h": 48
+          },
+          "oldCollisionRects": []
+        },
+        {
+          "instanceId": "oakvalley_home_west_interior_ovi3_wares_shelf_031",
+          "kind": "updated",
+          "old": {
+            "instanceId": "oakvalley_home_west_interior_ovi3_wares_shelf_031",
+            "assetId": "ovi3_wares_shelf",
+            "assetVersion": 1,
+            "x": 704,
+            "y": 592,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "foliage_props",
+            "solid": true,
+            "state": "candidate",
+            "label": "생활 용기가 놓인 선반"
+          },
+          "new": {
+            "instanceId": "oakvalley_home_west_interior_ovi3_wares_shelf_031",
+            "assetId": "ovi3_wares_shelf",
+            "assetVersion": 1,
+            "x": 768,
+            "y": 584,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "foliage_props",
+            "solid": true,
+            "state": "candidate",
+            "label": "생활 용기가 놓인 선반"
+          },
+          "oldSpriteRect": {
+            "x": 680,
+            "y": 544,
+            "w": 48,
+            "h": 48
+          },
+          "oldCollisionRects": [
+            {
+              "x": 681,
+              "y": 577,
+              "w": 46,
+              "h": 15
+            }
+          ],
+          "newSpriteRect": {
+            "x": 744,
+            "y": 536,
+            "w": 48,
+            "h": 48
+          },
+          "newCollisionRects": [
+            {
+              "x": 745,
+              "y": 569,
+              "w": 46,
+              "h": 15
+            }
+          ]
+        },
+        {
+          "instanceId": "oakvalley_home_west_interior_ovi4_wood_water_bucket_034",
+          "kind": "updated",
+          "old": {
+            "instanceId": "oakvalley_home_west_interior_ovi4_wood_water_bucket_034",
+            "assetId": "ovi4_wood_water_bucket",
+            "assetVersion": 1,
+            "x": 744,
+            "y": 576,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "foliage_props",
+            "solid": true,
+            "state": "candidate",
+            "label": "물을 담은 나무 물통"
+          },
+          "new": {
+            "instanceId": "oakvalley_home_west_interior_ovi4_wood_water_bucket_034",
+            "assetId": "ovi4_wood_water_bucket",
+            "assetVersion": 1,
+            "x": 784,
+            "y": 608,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "foliage_props",
+            "solid": true,
+            "state": "candidate",
+            "label": "물을 담은 나무 물통"
+          },
+          "oldSpriteRect": {
+            "x": 736,
+            "y": 560,
+            "w": 16,
+            "h": 16
+          },
+          "oldCollisionRects": [
+            {
+              "x": 738,
+              "y": 569,
+              "w": 12,
+              "h": 7
+            }
+          ],
+          "newSpriteRect": {
+            "x": 776,
+            "y": 592,
+            "w": 16,
+            "h": 16
+          },
+          "newCollisionRects": [
+            {
+              "x": 778,
+              "y": 601,
+              "w": 12,
+              "h": 7
+            }
+          ]
+        }
+      ],
+      "allowedVisualRects": [
+        {
+          "x": 696,
+          "y": 648,
+          "w": 48,
+          "h": 48
+        },
+        {
+          "x": 752,
+          "y": 553,
+          "w": 48,
+          "h": 64
+        },
+        {
+          "x": 656,
+          "y": 638,
+          "w": 16,
+          "h": 32
+        },
+        {
+          "x": 656,
+          "y": 604,
+          "w": 16,
+          "h": 32
+        },
+        {
+          "x": 680,
+          "y": 638,
+          "w": 16,
+          "h": 32
+        },
+        {
+          "x": 680,
+          "y": 604,
+          "w": 16,
+          "h": 32
+        },
+        {
+          "x": 640,
+          "y": 592,
+          "w": 48,
+          "h": 48
+        },
+        {
+          "x": 680,
+          "y": 544,
+          "w": 48,
+          "h": 48
+        },
+        {
+          "x": 744,
+          "y": 536,
+          "w": 48,
+          "h": 48
+        },
+        {
+          "x": 736,
+          "y": 560,
+          "w": 16,
+          "h": 16
+        },
+        {
+          "x": 776,
+          "y": 592,
+          "w": 16,
+          "h": 16
+        },
+        {
+          "x": 696,
+          "y": 648,
+          "w": 48,
+          "h": 48,
+          "instanceId": "oakvalley_home_west_interior_door",
+          "version": "old"
+        },
+        {
+          "x": 752,
+          "y": 553,
+          "w": 48,
+          "h": 64,
+          "instanceId": "oakvalley_home_west_interior_ovi3_brick_furnace_033",
+          "version": "old"
+        },
+        {
+          "x": 656,
+          "y": 638,
+          "w": 16,
+          "h": 32,
+          "instanceId": "oakvalley_home_west_interior_ovi3_chair_036",
+          "version": "old"
+        },
+        {
+          "x": 656,
+          "y": 604,
+          "w": 16,
+          "h": 32,
+          "instanceId": "oakvalley_home_west_interior_ovi3_chair_036",
+          "version": "new"
+        },
+        {
+          "x": 680,
+          "y": 638,
+          "w": 16,
+          "h": 32,
+          "instanceId": "oakvalley_home_west_interior_ovi3_chair_small_037",
+          "version": "old"
+        },
+        {
+          "x": 680,
+          "y": 604,
+          "w": 16,
+          "h": 32,
+          "instanceId": "oakvalley_home_west_interior_ovi3_chair_small_037",
+          "version": "new"
+        },
+        {
+          "x": 640,
+          "y": 592,
+          "w": 48,
+          "h": 48,
+          "instanceId": "oakvalley_home_west_interior_ovi3_rug_small_032",
+          "version": "old"
+        },
+        {
+          "x": 680,
+          "y": 544,
+          "w": 48,
+          "h": 48,
+          "instanceId": "oakvalley_home_west_interior_ovi3_wares_shelf_031",
+          "version": "old"
+        },
+        {
+          "x": 744,
+          "y": 536,
+          "w": 48,
+          "h": 48,
+          "instanceId": "oakvalley_home_west_interior_ovi3_wares_shelf_031",
+          "version": "new"
+        },
+        {
+          "x": 736,
+          "y": 560,
+          "w": 16,
+          "h": 16,
+          "instanceId": "oakvalley_home_west_interior_ovi4_wood_water_bucket_034",
+          "version": "old"
+        },
+        {
+          "x": 776,
+          "y": 592,
+          "w": 16,
+          "h": 16,
+          "instanceId": "oakvalley_home_west_interior_ovi4_wood_water_bucket_034",
+          "version": "new"
+        }
+      ],
+      "allowedCollisionRects": [
+        {
+          "x": 754,
+          "y": 592,
+          "w": 44,
+          "h": 24
+        },
+        {
+          "x": 658,
+          "y": 654,
+          "w": 12,
+          "h": 10
+        },
+        {
+          "x": 658,
+          "y": 622,
+          "w": 12,
+          "h": 8
+        },
+        {
+          "x": 682,
+          "y": 656,
+          "w": 12,
+          "h": 8
+        },
+        {
+          "x": 682,
+          "y": 622,
+          "w": 12,
+          "h": 8
+        },
+        {
+          "x": 681,
+          "y": 577,
+          "w": 46,
+          "h": 15
+        },
+        {
+          "x": 745,
+          "y": 569,
+          "w": 46,
+          "h": 15
+        },
+        {
+          "x": 738,
+          "y": 569,
+          "w": 12,
+          "h": 7
+        },
+        {
+          "x": 778,
+          "y": 601,
+          "w": 12,
+          "h": 7
+        },
+        {
+          "x": 754,
+          "y": 592,
+          "w": 44,
+          "h": 24,
+          "instanceId": "oakvalley_home_west_interior_ovi3_brick_furnace_033",
+          "version": "old"
+        },
+        {
+          "x": 658,
+          "y": 654,
+          "w": 12,
+          "h": 10,
+          "instanceId": "oakvalley_home_west_interior_ovi3_chair_036",
+          "version": "old"
+        },
+        {
+          "x": 658,
+          "y": 622,
+          "w": 12,
+          "h": 8,
+          "instanceId": "oakvalley_home_west_interior_ovi3_chair_036",
+          "version": "new"
+        },
+        {
+          "x": 682,
+          "y": 656,
+          "w": 12,
+          "h": 8,
+          "instanceId": "oakvalley_home_west_interior_ovi3_chair_small_037",
+          "version": "old"
+        },
+        {
+          "x": 682,
+          "y": 622,
+          "w": 12,
+          "h": 8,
+          "instanceId": "oakvalley_home_west_interior_ovi3_chair_small_037",
+          "version": "new"
+        },
+        {
+          "x": 681,
+          "y": 577,
+          "w": 46,
+          "h": 15,
+          "instanceId": "oakvalley_home_west_interior_ovi3_wares_shelf_031",
+          "version": "old"
+        },
+        {
+          "x": 745,
+          "y": 569,
+          "w": 46,
+          "h": 15,
+          "instanceId": "oakvalley_home_west_interior_ovi3_wares_shelf_031",
+          "version": "new"
+        },
+        {
+          "x": 738,
+          "y": 569,
+          "w": 12,
+          "h": 7,
+          "instanceId": "oakvalley_home_west_interior_ovi4_wood_water_bucket_034",
+          "version": "old"
+        },
+        {
+          "x": 778,
+          "y": 601,
+          "w": 12,
+          "h": 7,
+          "instanceId": "oakvalley_home_west_interior_ovi4_wood_water_bucket_034",
+          "version": "new"
+        }
+      ],
+      "changedGroundCells": [],
+      "removedDoorInstanceIds": [
+        "oakvalley_home_west_interior_door"
+      ],
+      "interactionDeltas": [
+        {
+          "instanceId": "oakvalley_home_west_interior_door",
+          "old": {
+            "kind": "door",
+            "portalId": "oakvalley_home_west_interior_exit",
+            "text": "마을로 나갑니다."
+          },
+          "new": null
+        },
+        {
+          "instanceId": "oakvalley_home_west_interior_ovi3_bed_single_030",
+          "old": {
+            "kind": "inspect",
+            "text": "선반으로 나눈 작은 잠자리입니다."
+          },
+          "new": {
+            "kind": "inspect",
+            "text": "벽 쪽에 놓은 작은 침상입니다."
+          }
+        },
+        {
+          "instanceId": "oakvalley_home_west_interior_ovi3_brick_furnace_033",
+          "old": {
+            "kind": "inspect",
+            "text": "장작을 때는 벽돌 화덕과 나무 물통입니다."
+          },
+          "new": null
+        },
+        {
+          "instanceId": "oakvalley_home_west_interior_ovi3_dining_set_035",
+          "old": {
+            "kind": "inspect",
+            "text": "부엌 가까이 붙여 놓은 식탁입니다."
+          },
+          "new": {
+            "kind": "inspect",
+            "text": "두 사람이 나란히 쓸 수 있는 작은 생활 식탁입니다."
+          }
+        }
+      ],
+      "removedAssetIds": []
+    },
+    "oakvalley_home_south_interior": {
+      "objectDeltas": [
+        {
+          "instanceId": "oakvalley_home_south_interior_door",
+          "kind": "removed",
+          "old": {
+            "instanceId": "oakvalley_home_south_interior_door",
+            "assetId": "ovi3_exit_door",
+            "assetVersion": 1,
+            "x": 720,
+            "y": 696,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "structures",
+            "solid": false,
+            "state": "terrain-boundary",
+            "label": "바깥으로 나가는 문"
+          },
+          "new": null,
+          "oldSpriteRect": {
+            "x": 696,
+            "y": 648,
+            "w": 48,
+            "h": 48
+          },
+          "oldCollisionRects": []
+        },
+        {
+          "instanceId": "oakvalley_home_south_interior_ovi3_brick_furnace_033",
+          "kind": "removed",
+          "old": {
+            "instanceId": "oakvalley_home_south_interior_ovi3_brick_furnace_033",
+            "assetId": "ovi3_brick_furnace",
+            "assetVersion": 1,
+            "x": 664,
+            "y": 616,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "foliage_props",
+            "solid": true,
+            "state": "candidate",
+            "label": "작업장 벽돌 화로"
+          },
+          "new": null,
+          "oldSpriteRect": {
+            "x": 640,
+            "y": 553,
+            "w": 48,
+            "h": 64
+          },
+          "oldCollisionRects": [
+            {
+              "x": 642,
+              "y": 592,
+              "w": 44,
+              "h": 24
+            }
+          ]
+        },
+        {
+          "instanceId": "oakvalley_home_south_interior_ovi3_chair_035",
+          "kind": "removed",
+          "old": {
+            "instanceId": "oakvalley_home_south_interior_ovi3_chair_035",
+            "assetId": "ovi3_chair",
+            "assetVersion": 1,
+            "x": 752,
+            "y": 664,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "foliage_props",
+            "solid": true,
+            "state": "candidate",
+            "label": "나무 의자"
+          },
+          "new": null,
+          "oldSpriteRect": {
+            "x": 744,
+            "y": 638,
+            "w": 16,
+            "h": 32
+          },
+          "oldCollisionRects": [
+            {
+              "x": 746,
+              "y": 654,
+              "w": 12,
+              "h": 10
+            }
+          ]
+        },
+        {
+          "instanceId": "oakvalley_home_south_interior_ovi3_chair_small_036",
+          "kind": "updated",
+          "old": {
+            "instanceId": "oakvalley_home_south_interior_ovi3_chair_small_036",
+            "assetId": "ovi3_chair_small",
+            "assetVersion": 1,
+            "x": 776,
+            "y": 664,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "foliage_props",
+            "solid": true,
+            "state": "candidate",
+            "label": "낮은 나무 의자"
+          },
+          "new": {
+            "instanceId": "oakvalley_home_south_interior_ovi3_chair_small_036",
+            "assetId": "ovi3_chair_small",
+            "assetVersion": 1,
+            "x": 760,
+            "y": 630,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "foliage_props",
+            "solid": true,
+            "state": "candidate",
+            "label": "낮은 나무 의자"
+          },
+          "oldSpriteRect": {
+            "x": 768,
+            "y": 638,
+            "w": 16,
+            "h": 32
+          },
+          "oldCollisionRects": [
+            {
+              "x": 770,
+              "y": 656,
+              "w": 12,
+              "h": 8
+            }
+          ],
+          "newSpriteRect": {
+            "x": 752,
+            "y": 604,
+            "w": 16,
+            "h": 32
+          },
+          "newCollisionRects": [
+            {
+              "x": 754,
+              "y": 622,
+              "w": 12,
+              "h": 8
+            }
+          ]
+        },
+        {
+          "instanceId": "oakvalley_home_south_interior_ovi3_rug_small_032",
+          "kind": "removed",
+          "old": {
+            "instanceId": "oakvalley_home_south_interior_ovi3_rug_small_032",
+            "assetId": "ovi3_rug_small",
+            "assetVersion": 1,
+            "x": 768,
+            "y": 640,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "ground",
+            "solid": false,
+            "state": "candidate",
+            "label": "테두리 있는 작은 카펫"
+          },
+          "new": null,
+          "oldSpriteRect": {
+            "x": 744,
+            "y": 592,
+            "w": 48,
+            "h": 48
+          },
+          "oldCollisionRects": []
+        },
+        {
+          "instanceId": "oakvalley_home_south_interior_ovi3_wares_shelf_031",
+          "kind": "updated",
+          "old": {
+            "instanceId": "oakvalley_home_south_interior_ovi3_wares_shelf_031",
+            "assetId": "ovi3_wares_shelf",
+            "assetVersion": 1,
+            "x": 720,
+            "y": 592,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "foliage_props",
+            "solid": true,
+            "state": "candidate",
+            "label": "생활 용기가 놓인 선반"
+          },
+          "new": {
+            "instanceId": "oakvalley_home_south_interior_ovi3_wares_shelf_031",
+            "assetId": "ovi3_wares_shelf",
+            "assetVersion": 1,
+            "x": 672,
+            "y": 584,
+            "z": 0,
+            "direction": "S",
+            "layerGroup": "foliage_props",
+            "solid": true,
+            "state": "candidate",
+            "label": "생활 용기가 놓인 선반"
+          },
+          "oldSpriteRect": {
+            "x": 696,
+            "y": 544,
+            "w": 48,
+            "h": 48
+          },
+          "oldCollisionRects": [
+            {
+              "x": 697,
+              "y": 577,
+              "w": 46,
+              "h": 15
+            }
+          ],
+          "newSpriteRect": {
+            "x": 648,
+            "y": 536,
+            "w": 48,
+            "h": 48
+          },
+          "newCollisionRects": [
+            {
+              "x": 649,
+              "y": 569,
+              "w": 46,
+              "h": 15
+            }
+          ]
+        }
+      ],
+      "allowedVisualRects": [
+        {
+          "x": 696,
+          "y": 648,
+          "w": 48,
+          "h": 48
+        },
+        {
+          "x": 640,
+          "y": 553,
+          "w": 48,
+          "h": 64
+        },
+        {
+          "x": 744,
+          "y": 638,
+          "w": 16,
+          "h": 32
+        },
+        {
+          "x": 768,
+          "y": 638,
+          "w": 16,
+          "h": 32
+        },
+        {
+          "x": 752,
+          "y": 604,
+          "w": 16,
+          "h": 32
+        },
+        {
+          "x": 744,
+          "y": 592,
+          "w": 48,
+          "h": 48
+        },
+        {
+          "x": 696,
+          "y": 544,
+          "w": 48,
+          "h": 48
+        },
+        {
+          "x": 648,
+          "y": 536,
+          "w": 48,
+          "h": 48
+        },
+        {
+          "x": 696,
+          "y": 648,
+          "w": 48,
+          "h": 48,
+          "instanceId": "oakvalley_home_south_interior_door",
+          "version": "old"
+        },
+        {
+          "x": 640,
+          "y": 553,
+          "w": 48,
+          "h": 64,
+          "instanceId": "oakvalley_home_south_interior_ovi3_brick_furnace_033",
+          "version": "old"
+        },
+        {
+          "x": 744,
+          "y": 638,
+          "w": 16,
+          "h": 32,
+          "instanceId": "oakvalley_home_south_interior_ovi3_chair_035",
+          "version": "old"
+        },
+        {
+          "x": 768,
+          "y": 638,
+          "w": 16,
+          "h": 32,
+          "instanceId": "oakvalley_home_south_interior_ovi3_chair_small_036",
+          "version": "old"
+        },
+        {
+          "x": 752,
+          "y": 604,
+          "w": 16,
+          "h": 32,
+          "instanceId": "oakvalley_home_south_interior_ovi3_chair_small_036",
+          "version": "new"
+        },
+        {
+          "x": 744,
+          "y": 592,
+          "w": 48,
+          "h": 48,
+          "instanceId": "oakvalley_home_south_interior_ovi3_rug_small_032",
+          "version": "old"
+        },
+        {
+          "x": 696,
+          "y": 544,
+          "w": 48,
+          "h": 48,
+          "instanceId": "oakvalley_home_south_interior_ovi3_wares_shelf_031",
+          "version": "old"
+        },
+        {
+          "x": 648,
+          "y": 536,
+          "w": 48,
+          "h": 48,
+          "instanceId": "oakvalley_home_south_interior_ovi3_wares_shelf_031",
+          "version": "new"
+        }
+      ],
+      "allowedCollisionRects": [
+        {
+          "x": 642,
+          "y": 592,
+          "w": 44,
+          "h": 24
+        },
+        {
+          "x": 746,
+          "y": 654,
+          "w": 12,
+          "h": 10
+        },
+        {
+          "x": 770,
+          "y": 656,
+          "w": 12,
+          "h": 8
+        },
+        {
+          "x": 754,
+          "y": 622,
+          "w": 12,
+          "h": 8
+        },
+        {
+          "x": 697,
+          "y": 577,
+          "w": 46,
+          "h": 15
+        },
+        {
+          "x": 649,
+          "y": 569,
+          "w": 46,
+          "h": 15
+        },
+        {
+          "x": 642,
+          "y": 592,
+          "w": 44,
+          "h": 24,
+          "instanceId": "oakvalley_home_south_interior_ovi3_brick_furnace_033",
+          "version": "old"
+        },
+        {
+          "x": 746,
+          "y": 654,
+          "w": 12,
+          "h": 10,
+          "instanceId": "oakvalley_home_south_interior_ovi3_chair_035",
+          "version": "old"
+        },
+        {
+          "x": 770,
+          "y": 656,
+          "w": 12,
+          "h": 8,
+          "instanceId": "oakvalley_home_south_interior_ovi3_chair_small_036",
+          "version": "old"
+        },
+        {
+          "x": 754,
+          "y": 622,
+          "w": 12,
+          "h": 8,
+          "instanceId": "oakvalley_home_south_interior_ovi3_chair_small_036",
+          "version": "new"
+        },
+        {
+          "x": 697,
+          "y": 577,
+          "w": 46,
+          "h": 15,
+          "instanceId": "oakvalley_home_south_interior_ovi3_wares_shelf_031",
+          "version": "old"
+        },
+        {
+          "x": 649,
+          "y": 569,
+          "w": 46,
+          "h": 15,
+          "instanceId": "oakvalley_home_south_interior_ovi3_wares_shelf_031",
+          "version": "new"
+        }
+      ],
+      "changedGroundCells": [],
+      "removedDoorInstanceIds": [
+        "oakvalley_home_south_interior_door"
+      ],
+      "interactionDeltas": [
+        {
+          "instanceId": "oakvalley_home_south_interior_door",
+          "old": {
+            "kind": "door",
+            "portalId": "oakvalley_home_south_interior_exit",
+            "text": "마을로 나갑니다."
+          },
+          "new": null
+        },
+        {
+          "instanceId": "oakvalley_home_south_interior_ovi3_bed_wide_030",
+          "old": {
+            "kind": "inspect",
+            "text": "선반 뒤에 마련한 작은 잠자리입니다."
+          },
+          "new": {
+            "kind": "inspect",
+            "text": "벽 쪽의 넓은 침구와 생활용품 선반입니다."
+          }
+        },
+        {
+          "instanceId": "oakvalley_home_south_interior_ovi3_brick_furnace_033",
+          "old": {
+            "kind": "inspect",
+            "text": "장작을 넣어 쓰는 벽돌 화덕입니다."
+          },
+          "new": null
+        }
+      ],
+      "removedAssetIds": []
+    }
+  },
+  "bridge": {
+    "frontInstanceIds": [
+      "oakv7_bridge_front"
+    ],
+    "waterOpeningProbes": [
+      {
+        "x": 1196,
+        "y": 368
+      },
+      {
+        "x": 1204,
+        "y": 368
+      }
+    ],
+    "occlusionPoses": [
+      {
+        "id": "front-west",
+        "x": 1152,
+        "y": 338
+      },
+      {
+        "id": "front-center",
+        "x": 1200,
+        "y": 338
+      },
+      {
+        "id": "front-east",
+        "x": 1280,
+        "y": 338
+      }
+    ],
+    "frontBankPose": {
+      "x": 1176,
+      "y": 380
+    },
+    "captureBounds": {
+      "x": 1104,
+      "y": 264,
+      "w": 240,
+      "h": 144
+    }
+  },
+  "access": {
+    "yardClearanceInstanceIds": [
+      "ov7_yard_inn_side_bush_001",
+      "ov7_yard_inn_side_bush_002",
+      "ov7_yard_inn_side_bush_003",
+      "ov7_yard_inn_side_ground_plant_020",
+      "ov7_yard_inn_side_ground_plant_021",
+      "ov7_yard_inn_side_ground_plant_022",
+      "ov7_yard_inn_side_ground_plant_023",
+      "ov7_yard_inn_side_ground_plant_024",
+      "ov7_yard_inn_side_ground_plant_025",
+      "ov7_yard_inn_side_ground_plant_026",
+      "ov7_yard_inn_side_ground_plant_027",
+      "ov7_yard_inn_side_ground_plant_028",
+      "ov7_yard_inn_side_short_fence_014",
+      "ov7_yard_inn_side_short_fence_015",
+      "ov7_yard_shop_side_bush_004",
+      "ov7_yard_shop_side_bush_005",
+      "ov7_yard_shop_side_bush_006",
+      "ov7_yard_shop_side_ground_plant_029",
+      "ov7_yard_shop_side_ground_plant_030",
+      "ov7_yard_shop_side_ground_plant_031",
+      "ov7_yard_shop_side_ground_plant_032",
+      "ov7_yard_shop_side_ground_plant_033",
+      "ov7_yard_shop_side_ground_plant_034",
+      "ov7_yard_shop_side_ground_plant_035",
+      "ov7_yard_shop_side_ground_plant_037",
+      "ov7_yard_shop_side_ground_plant_038",
+      "ov7_yard_shop_side_short_fence_016",
+      "ov7_yard_south_garden_bush_009",
+      "ov7_yard_south_garden_bush_010",
+      "ov7_yard_south_garden_bush_011",
+      "ov7_yard_south_garden_ground_plant_048",
+      "ov7_yard_south_garden_ground_plant_049",
+      "ov7_yard_south_garden_ground_plant_050",
+      "ov7_yard_south_garden_ground_plant_051",
+      "ov7_yard_south_garden_ground_plant_052",
+      "ov7_yard_south_garden_ground_plant_053",
+      "ov7_yard_south_garden_ground_plant_054",
+      "ov7_yard_south_garden_ground_plant_055",
+      "ov7_yard_south_garden_ground_plant_056",
+      "ov7_yard_south_garden_short_fence_018",
+      "ov7_yard_west_garden_bush_007",
+      "ov7_yard_west_garden_bush_008",
+      "ov7_yard_west_garden_ground_plant_039",
+      "ov7_yard_west_garden_ground_plant_040",
+      "ov7_yard_west_garden_ground_plant_041",
+      "ov7_yard_west_garden_ground_plant_042",
+      "ov7_yard_west_garden_ground_plant_043",
+      "ov7_yard_west_garden_ground_plant_044",
+      "ov7_yard_west_garden_ground_plant_045",
+      "ov7_yard_west_garden_ground_plant_046",
+      "ov7_yard_west_garden_ground_plant_047",
+      "ov7_yard_workshop_back_bush_012",
+      "ov7_yard_workshop_back_bush_013",
+      "ov7_yard_workshop_back_ground_plant_057",
+      "ov7_yard_workshop_back_ground_plant_058",
+      "ov7_yard_workshop_back_ground_plant_059",
+      "ov7_yard_workshop_back_ground_plant_060",
+      "ov7_yard_workshop_back_ground_plant_061",
+      "ov7_yard_workshop_back_ground_plant_062",
+      "ov7_yard_workshop_back_ground_plant_063",
+      "ov7_yard_workshop_back_ground_plant_064",
+      "ov7_yard_workshop_back_ground_plant_065"
+    ],
+    "interiors": {
+      "oakvalley_inn_interior": {
+        "approachPoints": [
+          {
+            "id": "west_guest_room",
+            "x": 632,
+            "y": 576
+          },
+          {
+            "id": "east_guest_room",
+            "x": 704,
+            "y": 576
+          },
+          {
+            "id": "common_table",
+            "x": 696,
+            "y": 632
+          },
+          {
+            "id": "service_counter",
+            "x": 752,
+            "y": 600
+          },
+          {
+            "id": "household_storage",
+            "x": 784,
+            "y": 552
+          }
+        ],
+        "inspectInstanceIds": [
+          "oakvalley_inn_interior_ovi3_bed_single_056",
+          "oakvalley_inn_interior_ovi3_bed_single_059",
+          "oakvalley_inn_interior_ovi3_reading_desk_065",
+          "oakvalley_inn_interior_ovi3_dining_set_067"
+        ],
+        "captureBounds": {
+          "x": 600,
+          "y": 440,
+          "w": 240,
+          "h": 264
+        }
+      },
+      "oakvalley_shop_interior": {
+        "approachPoints": [
+          {
+            "id": "stock",
+            "x": 688,
+            "y": 584
+          },
+          {
+            "id": "counter",
+            "x": 704,
+            "y": 648
+          },
+          {
+            "id": "back_rest",
+            "x": 784,
+            "y": 608
+          },
+          {
+            "id": "rear_entry",
+            "x": 784,
+            "y": 640
+          }
+        ],
+        "inspectInstanceIds": [
+          "oakvalley_shop_interior_ovi3_wares_shelf_041",
+          "oakvalley_shop_interior_ovi3_reading_desk_043",
+          "oakvalley_shop_interior_ovi3_bed_single_045"
+        ],
+        "captureBounds": {
+          "x": 616,
+          "y": 472,
+          "w": 208,
+          "h": 232
+        }
+      },
+      "oakvalley_workshop_interior": {
+        "approachPoints": [
+          {
+            "id": "furnace",
+            "x": 688,
+            "y": 600
+          },
+          {
+            "id": "workbench",
+            "x": 720,
+            "y": 608
+          },
+          {
+            "id": "anvil",
+            "x": 784,
+            "y": 592
+          },
+          {
+            "id": "sawing",
+            "x": 752,
+            "y": 624
+          },
+          {
+            "id": "record",
+            "x": 704,
+            "y": 648
+          }
+        ],
+        "inspectInstanceIds": [
+          "oakvalley_workshop_interior_ovi3_brick_furnace_033",
+          "oakvalley_workshop_interior_ovi3_manual_workbench_034",
+          "oakvalley_workshop_interior_ovi3_anvil_station_035",
+          "oakvalley_workshop_interior_ovi3_sawing_036",
+          "oakvalley_workshop_interior_ovi3_reading_desk_038"
+        ],
+        "captureBounds": {
+          "x": 616,
+          "y": 472,
+          "w": 208,
+          "h": 232
+        }
+      },
+      "oakvalley_home_west_interior": {
+        "approachPoints": [
+          {
+            "id": "bedside",
+            "x": 664,
+            "y": 616
+          },
+          {
+            "id": "dining",
+            "x": 720,
+            "y": 648
+          },
+          {
+            "id": "resident_tomas",
+            "x": 744,
+            "y": 656
+          },
+          {
+            "id": "household_storage",
+            "x": 768,
+            "y": 604
+          }
+        ],
+        "inspectInstanceIds": [
+          "oakvalley_home_west_interior_ovi3_bed_single_030",
+          "oakvalley_home_west_interior_ovi3_dining_set_035",
+          "oakvalley_home_west_tomas"
+        ],
+        "captureBounds": {
+          "x": 632,
+          "y": 488,
+          "w": 176,
+          "h": 216
+        },
+        "requiredFrontApproaches": [
+          {
+            "instanceId": "oakvalley_home_west_interior_ovi3_dining_set_035",
+            "point": {
+              "x": 680,
+              "y": 656
+            },
+            "lane": [
+              [
+                664,
+                656
+              ],
+              [
+                680,
+                656
+              ],
+              [
+                696,
+                656
+              ]
+            ]
+          }
+        ]
+      },
+      "oakvalley_home_south_interior": {
+        "approachPoints": [
+          {
+            "id": "bedside",
+            "x": 768,
+            "y": 616
+          },
+          {
+            "id": "reading",
+            "x": 720,
+            "y": 648
+          },
+          {
+            "id": "resident_leo",
+            "x": 696,
+            "y": 656
+          },
+          {
+            "id": "household_storage",
+            "x": 672,
+            "y": 604
+          }
+        ],
+        "inspectInstanceIds": [
+          "oakvalley_home_south_interior_ovi3_bed_wide_030",
+          "oakvalley_home_south_interior_ovi3_reading_desk_034",
+          "oakvalley_home_south_leo"
+        ],
+        "captureBounds": {
+          "x": 632,
+          "y": 488,
+          "w": 176,
+          "h": 216
+        },
+        "requiredFrontApproaches": [
+          {
+            "instanceId": "oakvalley_home_south_interior_ovi3_reading_desk_034",
+            "point": {
+              "x": 760,
+              "y": 656
+            },
+            "lane": [
+              [
+                744,
+                656
+              ],
+              [
+                760,
+                656
+              ],
+              [
+                776,
+                656
+              ]
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "yards": {
+    "patches": [
+      {
+        "id": "ov7_yard_grass_inn_side",
+        "bounds": {
+          "x": 368,
+          "y": 176,
+          "w": 112,
+          "h": 176
+        },
+        "visiblePixels": 8087,
+        "terrainDraw": {
+          "image": "oakv7/yards/ov7_yard_grass_inn_side.png",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 224,
+            "h": 352
+          },
+          "x": 368,
+          "y": 176,
+          "w": 112,
+          "h": 176
+        }
+      },
+      {
+        "id": "ov7_yard_grass_shop_side",
+        "bounds": {
+          "x": 576,
+          "y": 192,
+          "w": 96,
+          "h": 160
+        },
+        "visiblePixels": 5517,
+        "terrainDraw": {
+          "image": "oakv7/yards/ov7_yard_grass_shop_side.png",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 192,
+            "h": 320
+          },
+          "x": 576,
+          "y": 192,
+          "w": 96,
+          "h": 160
+        }
+      },
+      {
+        "id": "ov7_yard_grass_west_garden",
+        "bounds": {
+          "x": 240,
+          "y": 464,
+          "w": 96,
+          "h": 128
+        },
+        "visiblePixels": 3835,
+        "terrainDraw": {
+          "image": "oakv7/yards/ov7_yard_grass_west_garden.png",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 192,
+            "h": 256
+          },
+          "x": 240,
+          "y": 464,
+          "w": 96,
+          "h": 128
+        }
+      },
+      {
+        "id": "ov7_yard_grass_south_garden",
+        "bounds": {
+          "x": 656,
+          "y": 640,
+          "w": 128,
+          "h": 144
+        },
+        "visiblePixels": 6347,
+        "terrainDraw": {
+          "image": "oakv7/yards/ov7_yard_grass_south_garden.png",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 256,
+            "h": 288
+          },
+          "x": 656,
+          "y": 640,
+          "w": 128,
+          "h": 144
+        }
+      },
+      {
+        "id": "ov7_yard_grass_workshop_back",
+        "bounds": {
+          "x": 1024,
+          "y": 432,
+          "w": 80,
+          "h": 112
+        },
+        "visiblePixels": 3095,
+        "terrainDraw": {
+          "image": "oakv7/yards/ov7_yard_grass_workshop_back.png",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 160,
+            "h": 224
+          },
+          "x": 1024,
+          "y": 432,
+          "w": 80,
+          "h": 112
+        }
+      }
+    ]
+  },
+  "baselineRouteExceptions": [
+    {
+      "id": "workshop-existing-tool-seller",
+      "assumedStart": {
+        "x": 944,
+        "y": 664
+      },
+      "expectedBlocker": "village_tool_seller",
+      "replacementRoute": [
+        [
+          960,
+          664
+        ],
+        [
+          960,
+          644
+        ],
+        [
+          944,
+          644
+        ],
+        [
+          944,
+          632
+        ]
+      ],
+      "reason": "The V6 and V7 original tool-seller NPC occupies the initially assumed straight-line starting point; preserve that NPC and use the existing right-hand access lane."
+    }
+  ],
+  "scopeNote": "Original bridge water/path/elevation, compact footprints, source characters, game quests and door coordinate contracts remain fixed. New rendering is inspected in the actual Node Canvas runtime, not a browser."
+}

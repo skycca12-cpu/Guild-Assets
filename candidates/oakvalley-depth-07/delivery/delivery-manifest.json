@@ -1,0 +1,101 @@
+{
+  "candidateId": "WORLD-OAKVALLEY-DEPTH-07",
+  "bundleSha256": "d990f223f8e293da9d5d8c4586c4315a16059d2556637cc608fc8082df4e807b",
+  "visualReview": "ready_for_user_review_limited_scope",
+  "functionality": "focused_real_js_png_canvas_checks_passed",
+  "userApproval": "pending",
+  "browserVerified": false,
+  "officialEditorCompatibility": "provisional_extension",
+  "productionIntegration": false,
+  "newOriginalArtCount": 0,
+  "preservedOtherRegions": 15,
+  "preservedCropCount": 39,
+  "nativeArchCount": 1,
+  "removedInteriorDoorSprites": 5,
+  "removedResidentialIndustrialFurnaces": 3,
+  "newLifestyleSimulation": false,
+  "evidence": {
+    "v7-focused-qa-report.json": "cc71b6b125c764ac1d0798c6cbeb0eb7bea230f0c59b8d817574268e212a57ed",
+    "v7-render-receipt.json": "f17e6b1704c0e3614eec34ac051b05a278bb07a6dcb1c140c472fe4ff2786647",
+    "independent-visual-review.json": "e63ba5741d108b6e726063bd0d5d29dc0e5498ea1a07f90b437f0a4d70266090",
+    "original-preservation-report.json": "aadb3857a683ad41d1c16f19ffba3abc6ef74ad8016baeb767f1eed865447b55",
+    "reproduction-report.json": "174104d47c564211d49d3842965c9a82981dafcdfcfdefdcdc77c6ae72152869"
+  },
+  "selfContainedHtml": true,
+  "embeddedRuntimeMatchesTestedRuntime": true,
+  "comparisons": [
+    {
+      "file": "Oakvalley-V7-Bridge-Before-After.png",
+      "integerScale": 2,
+      "gamePixelsRepainted": false,
+      "labelsOutsideGameFrame": true,
+      "beforeSourceSha256": "9c00fae8555361c52a19db1fc215c4541dd2def8cd1f2336ee479a9a24100804",
+      "afterSourceSha256": "171fce39eb5604863712c30f8c626b84533ed69e100392c11fae3670a01c0e22",
+      "cropRect": [
+        1104,
+        272,
+        1328,
+        416
+      ]
+    },
+    {
+      "file": "Oakvalley-V7-Yard-Before-After.png",
+      "integerScale": 2,
+      "gamePixelsRepainted": false,
+      "labelsOutsideGameFrame": true,
+      "beforeSourceSha256": "9c00fae8555361c52a19db1fc215c4541dd2def8cd1f2336ee479a9a24100804",
+      "afterSourceSha256": "171fce39eb5604863712c30f8c626b84533ed69e100392c11fae3670a01c0e22",
+      "cropRect": [
+        208,
+        432,
+        464,
+        656
+      ]
+    },
+    {
+      "file": "Oakvalley-V7-Inn-Before-After.png",
+      "integerScale": 2,
+      "gamePixelsRepainted": false,
+      "labelsOutsideGameFrame": true,
+      "beforeSourceSha256": "e429f1e9dabd642b177e49611a4a63fc4174b5612e4fa7f41650cfbc52e0245c",
+      "afterSourceSha256": "f460842f5e694db7d9c44502bb3f045cb473387ee134475786e47d04c750d044",
+      "regionId": "oakvalley_inn_interior"
+    }
+  ],
+  "publicPixelUpload": false,
+  "downloadOnUserDevice": "not_yet_confirmed",
+  "files": {
+    "Oakvalley-V7-Bridge-Before-After.png": {
+      "sha256": "1997abb46e07b03fb58d0faeefbc1105d3c721535266f30d2a7bcde80a5acb2f",
+      "bytes": 31312
+    },
+    "Oakvalley-V7-Homes.png": {
+      "sha256": "606b32189f13a6043ef4a862eb391f3a37144cd59339564e65a1fafa7d6c3e2b",
+      "bytes": 24321
+    },
+    "Oakvalley-V7-Inn-Before-After.png": {
+      "sha256": "6a2e2f89964e47e8ae2f3a6c9ab6c0d3b7669c70a8b085b5f03424aee0f4dd04",
+      "bytes": 33394
+    },
+    "Oakvalley-V7-Interiors.png": {
+      "sha256": "be5a94d9753230fc422dfb956f1df800c9401dcc4ef11b14d8d957d39e08a852",
+      "bytes": 81693
+    },
+    "Oakvalley-V7-Map.png": {
+      "sha256": "171fce39eb5604863712c30f8c626b84533ed69e100392c11fae3670a01c0e22",
+      "bytes": 569052
+    },
+    "Oakvalley-V7-Play.html": {
+      "sha256": "d0367dc10df0d3c8925c1c1e53f224fe14e1d8db57df57a420d07b786aea5917",
+      "bytes": 19898265
+    },
+    "Oakvalley-V7-Yard-Before-After.png": {
+      "sha256": "5d7a774d585d394b6c7444a09bcd1ff2683b7839789c0d6606f64fafdfe191ca",
+      "bytes": 52038
+    },
+    "README_KO.md": {
+      "sha256": "10bc4fa41f995a78df467da2aab3894578551fc31d1e34341f298f75caf01126",
+      "bytes": 4928
+    }
+  }
+}

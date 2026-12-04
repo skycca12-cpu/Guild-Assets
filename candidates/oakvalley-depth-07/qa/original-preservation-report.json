@@ -1,0 +1,337 @@
+{
+  "candidateId": "WORLD-OAKVALLEY-DEPTH-07",
+  "candidateBundleSha256": "d990f223f8e293da9d5d8c4586c4315a16059d2556637cc608fc8082df4e807b",
+  "verificationScriptSha256": "fc595f68335dd0f3691c860b6620f34d7365992f337dd4c4fab8d693f7c33a36",
+  "scope": "Read-only original-project, prior 23 baselines and frozen V4/V5/V6 runtime and private delivery preservation; this is not V7 visual or browser approval.",
+  "sourceIndexSha256": "b99c3e44bdbdb378e97f6eaba0eab58707454e1d8ec7f0d5cfedf46c42dd4b78",
+  "sourceIndexFileSha256": "244ace36c56283b7b0ecc1cda07a8e971307ab23838d8065c5d1179cc4888098",
+  "originalProjectFileCount": 1804,
+  "originalProjectChanged": [],
+  "originalProjectMissing": [],
+  "originalProjectPreserved": true,
+  "priorCandidateBaselineCount": 23,
+  "frozenV4BaselineCount": 9,
+  "frozenV5BaselineCount": 9,
+  "frozenV6BaselineCount": 9,
+  "totalBaselineCount": 50,
+  "priorCandidateBaselines": [
+    {
+      "path": "candidate/runtime.js",
+      "expectedSha256": "9c77b693df4baf5aeb56427e879358ea204583e2df0f0e0fa75ce3b2ab256853",
+      "actualSha256": "9c77b693df4baf5aeb56427e879358ea204583e2df0f0e0fa75ce3b2ab256853",
+      "unchanged": true
+    },
+    {
+      "path": "candidate/bundle.json",
+      "expectedSha256": "d38f455e4071e4e7d994daa53cfe96d5d24112f6e77d2ffbdc56cafc5931892b",
+      "actualSha256": "d38f455e4071e4e7d994daa53cfe96d5d24112f6e77d2ffbdc56cafc5931892b",
+      "unchanged": true
+    },
+    {
+      "path": "meadow_candidate/runtime.js",
+      "expectedSha256": "add6d51539de8404b0e7dfad38fe6ceaf103ce7a7ec039b008bdd1f74942ff97",
+      "actualSha256": "add6d51539de8404b0e7dfad38fe6ceaf103ce7a7ec039b008bdd1f74942ff97",
+      "unchanged": true
+    },
+    {
+      "path": "meadow_candidate/bundle.json",
+      "expectedSha256": "38b0413657f0f0e6769208f85c1617e92479cf299ccebf8fa85832d55f03c765",
+      "actualSha256": "38b0413657f0f0e6769208f85c1617e92479cf299ccebf8fa85832d55f03c765",
+      "unchanged": true
+    },
+    {
+      "path": "world_candidate/bundle.json",
+      "expectedSha256": "382c472297e5be0f90e51d52d5841edebed6c5d6d6ea1bcf66e4022aeedd5d29",
+      "actualSha256": "382c472297e5be0f90e51d52d5841edebed6c5d6d6ea1bcf66e4022aeedd5d29",
+      "unchanged": true
+    },
+    {
+      "path": "world_candidate/runtime.js",
+      "expectedSha256": "7a0f0b7d55dae5c3b46963c4b985754e612fc8c97a383f0710b07b1bd5e22887",
+      "actualSha256": "7a0f0b7d55dae5c3b46963c4b985754e612fc8c97a383f0710b07b1bd5e22887",
+      "unchanged": true
+    },
+    {
+      "path": "world_deliverables/World-Story-14-Maps.html",
+      "expectedSha256": "2425de385dd0e48b856cfcf40f56317f41114e8ecff53de34f9c14c28d55b22d",
+      "actualSha256": "2425de385dd0e48b856cfcf40f56317f41114e8ecff53de34f9c14c28d55b22d",
+      "unchanged": true
+    },
+    {
+      "path": "oakvalley_v2/bundle.json",
+      "expectedSha256": "82177126a7b640519626b19852d68fdddb4d1b73716d9f1d4d9e63e232d73379",
+      "actualSha256": "82177126a7b640519626b19852d68fdddb4d1b73716d9f1d4d9e63e232d73379",
+      "unchanged": true
+    },
+    {
+      "path": "oakvalley_v2/runtime.js",
+      "expectedSha256": "bb9c04cf2f99bd11d196a00c9b56b636bc8f9e84d7f3288c5d129a6ecc9b7001",
+      "actualSha256": "bb9c04cf2f99bd11d196a00c9b56b636bc8f9e84d7f3288c5d129a6ecc9b7001",
+      "unchanged": true
+    },
+    {
+      "path": "oakvalley_v2/index.template.html",
+      "expectedSha256": "60049b78a8bc58c677e8c3b18242582754ee2a0792b7ee0b17cd96223308f743",
+      "actualSha256": "60049b78a8bc58c677e8c3b18242582754ee2a0792b7ee0b17cd96223308f743",
+      "unchanged": true
+    },
+    {
+      "path": "oakvalley_v2/quest-bridge.js",
+      "expectedSha256": "cbd01c16b1481c54b7c6a833ac7ef084f560fffc890decefa9227929637c43e1",
+      "actualSha256": "cbd01c16b1481c54b7c6a833ac7ef084f560fffc890decefa9227929637c43e1",
+      "unchanged": true
+    },
+    {
+      "path": "oakvalley_v2/source-quest-engine.js",
+      "expectedSha256": "c8f4830729e245ea15bd9fe3a2061e88c423690edbd9dca89dc7a02b622fddcd",
+      "actualSha256": "c8f4830729e245ea15bd9fe3a2061e88c423690edbd9dca89dc7a02b622fddcd",
+      "unchanged": true
+    },
+    {
+      "path": "oakvalley_v2_deliverables/Oakvalley-Visual-Rebuild.html",
+      "expectedSha256": "30b02171125bd8f0aed3edba9b3a918cc35774fc4474ac3a649e2848172f7d78",
+      "actualSha256": "30b02171125bd8f0aed3edba9b3a918cc35774fc4474ac3a649e2848172f7d78",
+      "unchanged": true
+    },
+    {
+      "path": "oakvalley_v3/bundle.json",
+      "expectedSha256": "cc09c262e6f025b6d0ad4153970d4510b983f530cf72d388f6867aa4d9b24aa1",
+      "actualSha256": "cc09c262e6f025b6d0ad4153970d4510b983f530cf72d388f6867aa4d9b24aa1",
+      "unchanged": true
+    },
+    {
+      "path": "oakvalley_v3/runtime.js",
+      "expectedSha256": "2c02d9eada16a896f741659d5e168c0364476aaf0fc94e6c6ced2eeedf8e168b",
+      "actualSha256": "2c02d9eada16a896f741659d5e168c0364476aaf0fc94e6c6ced2eeedf8e168b",
+      "unchanged": true
+    },
+    {
+      "path": "oakvalley_v3/index.template.html",
+      "expectedSha256": "fcd9921f7e4d56ed908b52139067ffec6ce0396f68f869f4b2dc2bba7f9f524d",
+      "actualSha256": "fcd9921f7e4d56ed908b52139067ffec6ce0396f68f869f4b2dc2bba7f9f524d",
+      "unchanged": true
+    },
+    {
+      "path": "oakvalley_v3/quest-bridge.js",
+      "expectedSha256": "cbd01c16b1481c54b7c6a833ac7ef084f560fffc890decefa9227929637c43e1",
+      "actualSha256": "cbd01c16b1481c54b7c6a833ac7ef084f560fffc890decefa9227929637c43e1",
+      "unchanged": true
+    },
+    {
+      "path": "oakvalley_v3/source-quest-engine.js",
+      "expectedSha256": "c8f4830729e245ea15bd9fe3a2061e88c423690edbd9dca89dc7a02b622fddcd",
+      "actualSha256": "c8f4830729e245ea15bd9fe3a2061e88c423690edbd9dca89dc7a02b622fddcd",
+      "unchanged": true
+    },
+    {
+      "path": "oakvalley_v3/door-contract.json",
+      "expectedSha256": "83731e12d9082ef0bfda0b47657ebdb532dd4a8d705038b7b2213d5d89128458",
+      "actualSha256": "83731e12d9082ef0bfda0b47657ebdb532dd4a8d705038b7b2213d5d89128458",
+      "unchanged": true
+    },
+    {
+      "path": "oakvalley_v3/qa/verify_livedin.cjs",
+      "expectedSha256": "bca437be3d858c5e464c4b4b74e1ab9141b710238d0ed26467ca998abe6d0f33",
+      "actualSha256": "bca437be3d858c5e464c4b4b74e1ab9141b710238d0ed26467ca998abe6d0f33",
+      "unchanged": true
+    },
+    {
+      "path": "oakvalley_v3/qa/v3-focused-qa-report.json",
+      "expectedSha256": "54378e80e8b8772e04ff43caad2c5991e2cee0770638058f36c63243a64b876c",
+      "actualSha256": "54378e80e8b8772e04ff43caad2c5991e2cee0770638058f36c63243a64b876c",
+      "unchanged": true
+    },
+    {
+      "path": "oakvalley_v3/runtime-extension-provenance.json",
+      "expectedSha256": "673b4a67bac48431fc9ed2a09e994f830855d8cae5f5ca1079a28ecb02eb9160",
+      "actualSha256": "673b4a67bac48431fc9ed2a09e994f830855d8cae5f5ca1079a28ecb02eb9160",
+      "unchanged": true
+    },
+    {
+      "path": "oakvalley_v3_deliverables/Oakvalley-Lived-In.html",
+      "expectedSha256": "cc20914f1bb6d408c006bf6ad1511f532d7f703f6caa7160620b9c407adda259",
+      "actualSha256": "cc20914f1bb6d408c006bf6ad1511f532d7f703f6caa7160620b9c407adda259",
+      "unchanged": true
+    },
+    {
+      "path": "oakvalley_v4/bundle.json",
+      "expectedSha256": "58f63c8e769a2b91f362427946f5951bdf7d99ecf330d35fc8480f2bcc91a173",
+      "actualSha256": "58f63c8e769a2b91f362427946f5951bdf7d99ecf330d35fc8480f2bcc91a173",
+      "unchanged": true
+    },
+    {
+      "path": "oakvalley_v4/runtime.js",
+      "expectedSha256": "80fb5b8476ab5edab76fba621145901e7c2a8dbccb3d5c22d6503723fb2bc2a7",
+      "actualSha256": "80fb5b8476ab5edab76fba621145901e7c2a8dbccb3d5c22d6503723fb2bc2a7",
+      "unchanged": true
+    },
+    {
+      "path": "oakvalley_v4/index.template.html",
+      "expectedSha256": "0a930290cdad6479074957d41654ab8025f85a75061910f793a937a15ec6373a",
+      "actualSha256": "0a930290cdad6479074957d41654ab8025f85a75061910f793a937a15ec6373a",
+      "unchanged": true
+    },
+    {
+      "path": "oakvalley_v4/quest-bridge.js",
+      "expectedSha256": "cbd01c16b1481c54b7c6a833ac7ef084f560fffc890decefa9227929637c43e1",
+      "actualSha256": "cbd01c16b1481c54b7c6a833ac7ef084f560fffc890decefa9227929637c43e1",
+      "unchanged": true
+    },
+    {
+      "path": "oakvalley_v4/source-quest-engine.js",
+      "expectedSha256": "c8f4830729e245ea15bd9fe3a2061e88c423690edbd9dca89dc7a02b622fddcd",
+      "actualSha256": "c8f4830729e245ea15bd9fe3a2061e88c423690edbd9dca89dc7a02b622fddcd",
+      "unchanged": true
+    },
+    {
+      "path": "oakvalley_v4/door-contract.json",
+      "expectedSha256": "e0b8fadc143c39d269212c8ac3d96b851636c583cbdf0ed8c6bd797cdc6eb6a9",
+      "actualSha256": "e0b8fadc143c39d269212c8ac3d96b851636c583cbdf0ed8c6bd797cdc6eb6a9",
+      "unchanged": true
+    },
+    {
+      "path": "oakvalley_v4_deliverables/Oakvalley-Medieval-Quarter-Rooms.html",
+      "expectedSha256": "ec439456d6327fb215ffdfad04cd7f71f605389a25f9b40985f67b17e8f1c2c6",
+      "actualSha256": "ec439456d6327fb215ffdfad04cd7f71f605389a25f9b40985f67b17e8f1c2c6",
+      "unchanged": true
+    },
+    {
+      "path": "oakvalley_v4_deliverables/Oakvalley-Medieval-Private.zip",
+      "expectedSha256": "0c0a5173e1ff1cc569d4d0d05f32c8966d3866c33a9005cbafe89e57a6732e7e",
+      "actualSha256": "0c0a5173e1ff1cc569d4d0d05f32c8966d3866c33a9005cbafe89e57a6732e7e",
+      "unchanged": true
+    },
+    {
+      "path": "oakvalley_v4_deliverables/Oakvalley-Medieval-Map.png",
+      "expectedSha256": "8e4d01b9c6cc694ad225a70438283f83c4f6d230f2493e4a27b376fdeb76d54a",
+      "actualSha256": "8e4d01b9c6cc694ad225a70438283f83c4f6d230f2493e4a27b376fdeb76d54a",
+      "unchanged": true
+    },
+    {
+      "path": "oakvalley_v5/bundle.json",
+      "expectedSha256": "0d9f60ec600ed036698962f9fe99c93333d9aeb441a763a1b8782f8bb14d6561",
+      "actualSha256": "0d9f60ec600ed036698962f9fe99c93333d9aeb441a763a1b8782f8bb14d6561",
+      "unchanged": true
+    },
+    {
+      "path": "oakvalley_v5/runtime.js",
+      "expectedSha256": "954ea8bf2f85a72bd35fd0316eb1d67a9c78d86340a23a5fd0963e865aab31c5",
+      "actualSha256": "954ea8bf2f85a72bd35fd0316eb1d67a9c78d86340a23a5fd0963e865aab31c5",
+      "unchanged": true
+    },
+    {
+      "path": "oakvalley_v5/index.template.html",
+      "expectedSha256": "fcb5a9b6b1bde0e7db3e6644a0b32225ca44a05d34e696cea890b7529cce648e",
+      "actualSha256": "fcb5a9b6b1bde0e7db3e6644a0b32225ca44a05d34e696cea890b7529cce648e",
+      "unchanged": true
+    },
+    {
+      "path": "oakvalley_v5/quest-bridge.js",
+      "expectedSha256": "cbd01c16b1481c54b7c6a833ac7ef084f560fffc890decefa9227929637c43e1",
+      "actualSha256": "cbd01c16b1481c54b7c6a833ac7ef084f560fffc890decefa9227929637c43e1",
+      "unchanged": true
+    },
+    {
+      "path": "oakvalley_v5/source-quest-engine.js",
+      "expectedSha256": "c8f4830729e245ea15bd9fe3a2061e88c423690edbd9dca89dc7a02b622fddcd",
+      "actualSha256": "c8f4830729e245ea15bd9fe3a2061e88c423690edbd9dca89dc7a02b622fddcd",
+      "unchanged": true
+    },
+    {
+      "path": "oakvalley_v5/door-contract.json",
+      "expectedSha256": "e0b8fadc143c39d269212c8ac3d96b851636c583cbdf0ed8c6bd797cdc6eb6a9",
+      "actualSha256": "e0b8fadc143c39d269212c8ac3d96b851636c583cbdf0ed8c6bd797cdc6eb6a9",
+      "unchanged": true
+    },
+    {
+      "path": "oakvalley_v5_deliverables/Oakvalley-Earth-and-Gravel.html",
+      "expectedSha256": "f25f0ad0a10ccba2331277eee9f468880d2dad0ffc0dccb84eedba327e872ee4",
+      "actualSha256": "f25f0ad0a10ccba2331277eee9f468880d2dad0ffc0dccb84eedba327e872ee4",
+      "unchanged": true
+    },
+    {
+      "path": "oakvalley_v5_deliverables/Oakvalley-Gravel-Map.png",
+      "expectedSha256": "273a24be7083ad01a1bad70a0388cae9072e7cfa261e6f978dfbde194d0dec82",
+      "actualSha256": "273a24be7083ad01a1bad70a0388cae9072e7cfa261e6f978dfbde194d0dec82",
+      "unchanged": true
+    },
+    {
+      "path": "oakvalley_v5_deliverables/Oakvalley-Gravel-Private.zip",
+      "expectedSha256": "6617ac5f3a7e46110ce5924971a38cf984fb299c5f967cd0e9468595b0c585e9",
+      "actualSha256": "6617ac5f3a7e46110ce5924971a38cf984fb299c5f967cd0e9468595b0c585e9",
+      "unchanged": true
+    },
+    {
+      "path": "oakvalley_v6/bundle.json",
+      "expectedSha256": "0ca3228009b364f6691057cf0fbfb4d4037ba91af6e56f35009bc3e28f7decac",
+      "actualSha256": "0ca3228009b364f6691057cf0fbfb4d4037ba91af6e56f35009bc3e28f7decac",
+      "unchanged": true
+    },
+    {
+      "path": "oakvalley_v6/runtime.js",
+      "expectedSha256": "a84a61a0806271ea790dce480834bac3804e52cc279529063a16f1761084c6db",
+      "actualSha256": "a84a61a0806271ea790dce480834bac3804e52cc279529063a16f1761084c6db",
+      "unchanged": true
+    },
+    {
+      "path": "oakvalley_v6/index.template.html",
+      "expectedSha256": "234fc21502504b551db79336800e362726a6753cc0501506cae0a204a3f9ac14",
+      "actualSha256": "234fc21502504b551db79336800e362726a6753cc0501506cae0a204a3f9ac14",
+      "unchanged": true
+    },
+    {
+      "path": "oakvalley_v6/quest-bridge.js",
+      "expectedSha256": "cbd01c16b1481c54b7c6a833ac7ef084f560fffc890decefa9227929637c43e1",
+      "actualSha256": "cbd01c16b1481c54b7c6a833ac7ef084f560fffc890decefa9227929637c43e1",
+      "unchanged": true
+    },
+    {
+      "path": "oakvalley_v6/source-quest-engine.js",
+      "expectedSha256": "c8f4830729e245ea15bd9fe3a2061e88c423690edbd9dca89dc7a02b622fddcd",
+      "actualSha256": "c8f4830729e245ea15bd9fe3a2061e88c423690edbd9dca89dc7a02b622fddcd",
+      "unchanged": true
+    },
+    {
+      "path": "oakvalley_v6/door-contract.json",
+      "expectedSha256": "e0b8fadc143c39d269212c8ac3d96b851636c583cbdf0ed8c6bd797cdc6eb6a9",
+      "actualSha256": "e0b8fadc143c39d269212c8ac3d96b851636c583cbdf0ed8c6bd797cdc6eb6a9",
+      "unchanged": true
+    },
+    {
+      "path": "oakvalley_v6_deliverables/Oakvalley-Natural-Edges.html",
+      "expectedSha256": "4619ca0158d58580485293bdcbca5a9532478233b994bbed870791b08a2fe08a",
+      "actualSha256": "4619ca0158d58580485293bdcbca5a9532478233b994bbed870791b08a2fe08a",
+      "unchanged": true
+    },
+    {
+      "path": "oakvalley_v6_deliverables/Oakvalley-V6-Private.zip",
+      "expectedSha256": "0e11b27fb1f1b29c7f71f48b73061500680e8600d8bc6f367df30eacfd86dbe5",
+      "actualSha256": "0e11b27fb1f1b29c7f71f48b73061500680e8600d8bc6f367df30eacfd86dbe5",
+      "unchanged": true
+    },
+    {
+      "path": "oakvalley_v6_deliverables/Oakvalley-V6-Map.png",
+      "expectedSha256": "9c00fae8555361c52a19db1fc215c4541dd2def8cd1f2336ee479a9a24100804",
+      "actualSha256": "9c00fae8555361c52a19db1fc215c4541dd2def8cd1f2336ee479a9a24100804",
+      "unchanged": true
+    }
+  ],
+  "v2BundleUnchanged": true,
+  "v3BundleUnchanged": true,
+  "originalGameArchive": {
+    "expectedSha256": "83ab90bbdd9ea901029f670d2ceaf4e2f6e98988eba96142edb54b0dd1ec8318",
+    "actualSha256": "83ab90bbdd9ea901029f670d2ceaf4e2f6e98988eba96142edb54b0dd1ec8318",
+    "unchanged": true
+  },
+  "v3VisualStatus": "user_rejected",
+  "v3UserDeliveryStatus": "user_reported_download_link_unavailable_runtime_failure_not_established",
+  "v4VisualStatus": "path_revision_requested_by_user",
+  "v4UserApproval": false,
+  "v4BundleUnchanged": true,
+  "v6BundleUnchanged": true,
+  "v5UserApproval": false,
+  "v6UserApproval": false,
+  "v7UserApproval": false,
+  "productionIntegration": false,
+  "passed": true
+}

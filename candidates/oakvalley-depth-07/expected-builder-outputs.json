@@ -1,0 +1,91 @@
+{
+  "candidateId": "WORLD-OAKVALLEY-DEPTH-07",
+  "baseV6BundleSha256": "0ca3228009b364f6691057cf0fbfb4d4037ba91af6e56f35009bc3e28f7decac",
+  "files": [
+    {
+      "path": "oakvalley_v7/bridge-assembly-manifest.json",
+      "sha256": "63e8d36fc6a2f2d272430243bff8b656a634867c05e7afe3371ad0b6595ddf1c",
+      "bytes": 7441
+    },
+    {
+      "path": "oakvalley_v7/bridge-private/ov7_bridge_stone_front_a01.png",
+      "sha256": "97a076d2ed928cdd01e58aa612578b913a8c683a920b7130fa6f097182bc773f",
+      "bytes": 3221
+    },
+    {
+      "path": "oakvalley_v7/bridge-private/ov7_bridge_water_contact_shadow.png",
+      "sha256": "f969a331be5ae1e0eef6b74b42f625beddec35cf109c3ceb10d08622cc54be1c",
+      "bytes": 602
+    },
+    {
+      "path": "oakvalley_v7/bundle.json",
+      "sha256": "d990f223f8e293da9d5d8c4586c4315a16059d2556637cc608fc8082df4e807b",
+      "bytes": 42937140
+    },
+    {
+      "path": "oakvalley_v7/door-contract.json",
+      "sha256": "e0b8fadc143c39d269212c8ac3d96b851636c583cbdf0ed8c6bd797cdc6eb6a9",
+      "bytes": 7410
+    },
+    {
+      "path": "oakvalley_v7/index.template.html",
+      "sha256": "a99af821ab0147c825c4c21d13b58d36ba25011ddccef855ec432cb50090ec4d",
+      "bytes": 14046
+    },
+    {
+      "path": "oakvalley_v7/interiors-manifest.json",
+      "sha256": "07c5a1f220b7e2455eef7f9e8da348ec53290d2d004763b6d5286e75b2b7805f",
+      "bytes": 144185
+    },
+    {
+      "path": "oakvalley_v7/layout-change-manifest.json",
+      "sha256": "cc3201448eafb2ac710a58e3c7f9770b3202fc632b6f354c4c1a4dd2866fe2cb",
+      "bytes": 491133
+    },
+    {
+      "path": "oakvalley_v7/quest-bridge.js",
+      "sha256": "cbd01c16b1481c54b7c6a833ac7ef084f560fffc890decefa9227929637c43e1",
+      "bytes": 8460
+    },
+    {
+      "path": "oakvalley_v7/runtime.js",
+      "sha256": "381fb3a9a52903693e9d327f72dc77f99cb80504478edbe69ca13d18be746a24",
+      "bytes": 75596
+    },
+    {
+      "path": "oakvalley_v7/source-quest-engine.js",
+      "sha256": "c8f4830729e245ea15bd9fe3a2061e88c423690edbd9dca89dc7a02b622fddcd",
+      "bytes": 13339
+    },
+    {
+      "path": "oakvalley_v7/yards-change-manifest.json",
+      "sha256": "2046d966fcc4567dfc37b596cde6ae9d2ba5141fec213ef0465ecbb71c8d19bf",
+      "bytes": 91266
+    },
+    {
+      "path": "oakvalley_v7/yards-private/ov7_yard_grass_inn_side.png",
+      "sha256": "6354a6644a611d53946be3b1d108abec2678e2e5bb9aacaa2f5ea91e65896a88",
+      "bytes": 5906
+    },
+    {
+      "path": "oakvalley_v7/yards-private/ov7_yard_grass_shop_side.png",
+      "sha256": "eea6505bb0799f855112f220bfc000342ce5e99bbdb24a8669617abe1eb1f9ac",
+      "bytes": 4890
+    },
+    {
+      "path": "oakvalley_v7/yards-private/ov7_yard_grass_south_garden.png",
+      "sha256": "15d63dc14d91c6ac94cc378e1880acf0003523c7bdd087c50a50c4e932096d8d",
+      "bytes": 5847
+    },
+    {
+      "path": "oakvalley_v7/yards-private/ov7_yard_grass_west_garden.png",
+      "sha256": "20f78ab2ff37eeaa0d306c30110c1febd1e86ba900b7894a5327a3aa854a2c66",
+      "bytes": 4001
+    },
+    {
+      "path": "oakvalley_v7/yards-private/ov7_yard_grass_workshop_back.png",
+      "sha256": "39500d4119de2de9e66ee4ee313cf6e952f33fc395a22925269d7fdadd709495",
+      "bytes": 3513
+    }
+  ]
+}

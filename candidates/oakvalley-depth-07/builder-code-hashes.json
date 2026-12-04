@@ -1,0 +1,29 @@
+{
+  "candidateId": "WORLD-OAKVALLEY-DEPTH-07",
+  "files": [
+    {
+      "path": "build_oakvalley_depth_v7.py",
+      "sha256": "eea2559fad7cfe076d14a4cae6d3ae2db81cbbf9a5cc7a8a255de6d999d8a524"
+    },
+    {
+      "path": "build_v7_bridge.py",
+      "sha256": "51b1d4c335c254b21693538c45241e0a93a474d7d8cc8675455c3b78f3754454"
+    },
+    {
+      "path": "build_v7_yards.py",
+      "sha256": "cf6b5d05868395955ff75e03e12bca736e3a6e3f7955f353ef28b7077e41c374"
+    },
+    {
+      "path": "build_v7_interiors.py",
+      "sha256": "16be013ce9fe098e4c6bcc1ff25591a62b156ec47318be56846f27b8475e1a47"
+    },
+    {
+      "path": "reproduce_oakvalley_depth_v7.py",
+      "sha256": "71e49dc5b70388e8164b598058b4e0e60e7f9087eed1b862230f27d58b06fba2"
+    },
+    {
+      "path": "world_candidate/test_runtime_node.cjs",
+      "sha256": "92764320f399713abe952ccf207acbbb88cd5d061d446cb35950af5d2849f818"
+    }
+  ]
+}

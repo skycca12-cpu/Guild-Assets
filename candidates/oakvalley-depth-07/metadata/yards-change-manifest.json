@@ -1,0 +1,3985 @@
+{
+  "scope": "V7 original grass layers and grouped house-side greenery only",
+  "objectDeltas": [
+    {
+      "operation": "remove",
+      "reason": "reduce repeated purple ground flower strips",
+      "old": {
+        "instanceId": "ov4_ov4_pink_flower_a04_464",
+        "assetId": "ov4_pink_flower_a04",
+        "assetVersion": 1,
+        "x": 448,
+        "y": 352,
+        "z": 0,
+        "direction": "S",
+        "layerGroup": "foliage_props",
+        "label": "정원 분홍꽃",
+        "solid": false,
+        "state": "fixed_town_scenery"
+      },
+      "new": null
+    },
+    {
+      "operation": "remove",
+      "reason": "reduce repeated purple ground flower strips",
+      "old": {
+        "instanceId": "ov4_ov4_pink_flower_a04_465",
+        "assetId": "ov4_pink_flower_a04",
+        "assetVersion": 1,
+        "x": 452,
+        "y": 456,
+        "z": 0,
+        "direction": "S",
+        "layerGroup": "foliage_props",
+        "label": "정원 분홍꽃",
+        "solid": false,
+        "state": "fixed_town_scenery"
+      },
+      "new": null
+    },
+    {
+      "operation": "remove",
+      "reason": "reduce repeated purple ground flower strips",
+      "old": {
+        "instanceId": "ov4_ov4_pink_flower_a04_467",
+        "assetId": "ov4_pink_flower_a04",
+        "assetVersion": 1,
+        "x": 272,
+        "y": 576,
+        "z": 0,
+        "direction": "S",
+        "layerGroup": "foliage_props",
+        "label": "정원 분홍꽃",
+        "solid": false,
+        "state": "fixed_town_scenery"
+      },
+      "new": null
+    },
+    {
+      "operation": "remove",
+      "reason": "reduce repeated purple ground flower strips",
+      "old": {
+        "instanceId": "ov4_ov4_pink_flower_a04_468",
+        "assetId": "ov4_pink_flower_a04",
+        "assetVersion": 1,
+        "x": 288,
+        "y": 576,
+        "z": 0,
+        "direction": "S",
+        "layerGroup": "foliage_props",
+        "label": "정원 분홍꽃",
+        "solid": false,
+        "state": "fixed_town_scenery"
+      },
+      "new": null
+    },
+    {
+      "operation": "remove",
+      "reason": "reduce repeated purple ground flower strips",
+      "old": {
+        "instanceId": "ov4_ov4_pink_flower_a04_469",
+        "assetId": "ov4_pink_flower_a04",
+        "assetVersion": 1,
+        "x": 528,
+        "y": 752,
+        "z": 0,
+        "direction": "S",
+        "layerGroup": "foliage_props",
+        "label": "정원 분홍꽃",
+        "solid": false,
+        "state": "fixed_town_scenery"
+      },
+      "new": null
+    },
+    {
+      "operation": "remove",
+      "reason": "reduce repeated purple ground flower strips",
+      "old": {
+        "instanceId": "ov4_ov4_pink_flower_a04_470",
+        "assetId": "ov4_pink_flower_a04",
+        "assetVersion": 1,
+        "x": 544,
+        "y": 752,
+        "z": 0,
+        "direction": "S",
+        "layerGroup": "foliage_props",
+        "label": "정원 분홍꽃",
+        "solid": false,
+        "state": "fixed_town_scenery"
+      },
+      "new": null
+    },
+    {
+      "operation": "remove",
+      "reason": "reduce repeated purple ground flower strips",
+      "old": {
+        "instanceId": "ov4_ov4_pink_flower_a04_471",
+        "assetId": "ov4_pink_flower_a04",
+        "assetVersion": 1,
+        "x": 680,
+        "y": 848,
+        "z": 0,
+        "direction": "S",
+        "layerGroup": "foliage_props",
+        "label": "정원 분홍꽃",
+        "solid": false,
+        "state": "fixed_town_scenery"
+      },
+      "new": null
+    },
+    {
+      "operation": "remove",
+      "reason": "reduce repeated purple ground flower strips",
+      "old": {
+        "instanceId": "ov4_ov4_pink_flower_a04_472",
+        "assetId": "ov4_pink_flower_a04",
+        "assetVersion": 1,
+        "x": 696,
+        "y": 848,
+        "z": 0,
+        "direction": "S",
+        "layerGroup": "foliage_props",
+        "label": "정원 분홍꽃",
+        "solid": false,
+        "state": "fixed_town_scenery"
+      },
+      "new": null
+    },
+    {
+      "operation": "add",
+      "reason": "house-side grouped greenery",
+      "old": null,
+      "new": {
+        "instanceId": "ov7_yard_inn_side_bush_001",
+        "assetId": "ov4_low_bush_a04",
+        "assetVersion": 1,
+        "x": 404,
+        "y": 250,
+        "z": 0,
+        "direction": "S",
+        "layerGroup": "foliage_props",
+        "label": "마당 낮은 수풀",
+        "solid": true,
+        "state": "candidate_static_original"
+      }
+    },
+    {
+      "operation": "add",
+      "reason": "house-side grouped greenery",
+      "old": null,
+      "new": {
+        "instanceId": "ov7_yard_inn_side_bush_002",
+        "assetId": "ov4_round_bush_a04",
+        "assetVersion": 1,
+        "x": 432,
+        "y": 278,
+        "z": 0,
+        "direction": "S",
+        "layerGroup": "foliage_props",
+        "label": "길가 둥근 수풀",
+        "solid": true,
+        "state": "candidate_static_original"
+      }
+    },
+    {
+      "operation": "add",
+      "reason": "house-side grouped greenery",
+      "old": null,
+      "new": {
+        "instanceId": "ov7_yard_inn_side_bush_003",
+        "assetId": "ov4_low_bush_a04",
+        "assetVersion": 1,
+        "x": 412,
+        "y": 312,
+        "z": 0,
+        "direction": "S",
+        "layerGroup": "foliage_props",
+        "label": "마당 낮은 수풀",
+        "solid": true,
+        "state": "candidate_static_original"
+      }
+    },
+    {
+      "operation": "add",
+      "reason": "house-side grouped greenery",
+      "old": null,
+      "new": {
+        "instanceId": "ov7_yard_shop_side_bush_004",
+        "assetId": "ov4_low_bush_a04",
+        "assetVersion": 1,
+        "x": 610,
+        "y": 254,
+        "z": 0,
+        "direction": "S",
+        "layerGroup": "foliage_props",
+        "label": "마당 낮은 수풀",
+        "solid": true,
+        "state": "candidate_static_original"
+      }
+    },
+    {
+      "operation": "add",
+      "reason": "house-side grouped greenery",
+      "old": null,
+      "new": {
+        "instanceId": "ov7_yard_shop_side_bush_005",
+        "assetId": "ov4_round_bush_a04",
+        "assetVersion": 1,
+        "x": 636,
+        "y": 282,
+        "z": 0,
+        "direction": "S",
+        "layerGroup": "foliage_props",
+        "label": "길가 둥근 수풀",
+        "solid": true,
+        "state": "candidate_static_original"
+      }
+    },
+    {
+      "operation": "add",
+      "reason": "house-side grouped greenery",
+      "old": null,
+      "new": {
+        "instanceId": "ov7_yard_shop_side_bush_006",
+        "assetId": "ov4_low_bush_a04",
+        "assetVersion": 1,
+        "x": 618,
+        "y": 310,
+        "z": 0,
+        "direction": "S",
+        "layerGroup": "foliage_props",
+        "label": "마당 낮은 수풀",
+        "solid": true,
+        "state": "candidate_static_original"
+      }
+    },
+    {
+      "operation": "add",
+      "reason": "house-side grouped greenery",
+      "old": null,
+      "new": {
+        "instanceId": "ov7_yard_west_garden_bush_007",
+        "assetId": "ov4_low_bush_a04",
+        "assetVersion": 1,
+        "x": 278,
+        "y": 522,
+        "z": 0,
+        "direction": "S",
+        "layerGroup": "foliage_props",
+        "label": "마당 낮은 수풀",
+        "solid": true,
+        "state": "candidate_static_original"
+      }
+    },
+    {
+      "operation": "add",
+      "reason": "house-side grouped greenery",
+      "old": null,
+      "new": {
+        "instanceId": "ov7_yard_west_garden_bush_008",
+        "assetId": "ov4_round_bush_a04",
+        "assetVersion": 1,
+        "x": 294,
+        "y": 548,
+        "z": 0,
+        "direction": "S",
+        "layerGroup": "foliage_props",
+        "label": "길가 둥근 수풀",
+        "solid": true,
+        "state": "candidate_static_original"
+      }
+    },
+    {
+      "operation": "add",
+      "reason": "house-side grouped greenery",
+      "old": null,
+      "new": {
+        "instanceId": "ov7_yard_south_garden_bush_009",
+        "assetId": "ov4_low_bush_a04",
+        "assetVersion": 1,
+        "x": 702,
+        "y": 692,
+        "z": 0,
+        "direction": "S",
+        "layerGroup": "foliage_props",
+        "label": "마당 낮은 수풀",
+        "solid": true,
+        "state": "candidate_static_original"
+      }
+    },
+    {
+      "operation": "add",
+      "reason": "house-side grouped greenery",
+      "old": null,
+      "new": {
+        "instanceId": "ov7_yard_south_garden_bush_010",
+        "assetId": "ov4_round_bush_a04",
+        "assetVersion": 1,
+        "x": 736,
+        "y": 718,
+        "z": 0,
+        "direction": "S",
+        "layerGroup": "foliage_props",
+        "label": "길가 둥근 수풀",
+        "solid": true,
+        "state": "candidate_static_original"
+      }
+    },
+    {
+      "operation": "add",
+      "reason": "house-side grouped greenery",
+      "old": null,
+      "new": {
+        "instanceId": "ov7_yard_south_garden_bush_011",
+        "assetId": "ov4_low_bush_a04",
+        "assetVersion": 1,
+        "x": 712,
+        "y": 746,
+        "z": 0,
+        "direction": "S",
+        "layerGroup": "foliage_props",
+        "label": "마당 낮은 수풀",
+        "solid": true,
+        "state": "candidate_static_original"
+      }
+    },
+    {
+      "operation": "add",
+      "reason": "house-side grouped greenery",
+      "old": null,
+      "new": {
+        "instanceId": "ov7_yard_workshop_back_bush_012",
+        "assetId": "ov4_low_bush_a04",
+        "assetVersion": 1,
+        "x": 1060,
+        "y": 480,
+        "z": 0,
+        "direction": "S",
+        "layerGroup": "foliage_props",
+        "label": "마당 낮은 수풀",
+        "solid": true,
+        "state": "candidate_static_original"
+      }
+    },
+    {
+      "operation": "add",
+      "reason": "house-side grouped greenery",
+      "old": null,
+      "new": {
+        "instanceId": "ov7_yard_workshop_back_bush_013",
+        "assetId": "ov4_round_bush_a04",
+        "assetVersion": 1,
+        "x": 1068,
+        "y": 512,
+        "z": 0,
+        "direction": "S",
+        "layerGroup": "foliage_props",
+        "label": "길가 둥근 수풀",
+        "solid": true,
+        "state": "candidate_static_original"
+      }
+    },
+    {
+      "operation": "add",
+      "reason": "house-side grouped greenery",
+      "old": null,
+      "new": {
+        "instanceId": "ov7_yard_inn_side_short_fence_014",
+        "assetId": "oak_fence_rail_a02",
+        "assetVersion": 1,
+        "x": 398,
+        "y": 320,
+        "z": 0,
+        "direction": "S",
+        "layerGroup": "foliage_props",
+        "label": "넓은 간격 두 줄 목재 울타리",
+        "solid": true,
+        "state": "candidate_static_original"
+      }
+    },
+    {
+      "operation": "add",
+      "reason": "house-side grouped greenery",
+      "old": null,
+      "new": {
+        "instanceId": "ov7_yard_inn_side_short_fence_015",
+        "assetId": "oak_fence_rail_a02",
+        "assetVersion": 1,
+        "x": 434,
+        "y": 320,
+        "z": 0,
+        "direction": "S",
+        "layerGroup": "foliage_props",
+        "label": "넓은 간격 두 줄 목재 울타리",
+        "solid": true,
+        "state": "candidate_static_original"
+      }
+    },
+    {
+      "operation": "add",
+      "reason": "house-side grouped greenery",
+      "old": null,
+      "new": {
+        "instanceId": "ov7_yard_shop_side_short_fence_016",
+        "assetId": "oak_fence_rail_a02",
+        "assetVersion": 1,
+        "x": 608,
+        "y": 324,
+        "z": 0,
+        "direction": "S",
+        "layerGroup": "foliage_props",
+        "label": "넓은 간격 두 줄 목재 울타리",
+        "solid": true,
+        "state": "candidate_static_original"
+      }
+    },
+    {
+      "operation": "add",
+      "reason": "house-side grouped greenery",
+      "old": null,
+      "new": {
+        "instanceId": "ov7_yard_south_garden_short_fence_018",
+        "assetId": "oak_fence_rail_a02",
+        "assetVersion": 1,
+        "x": 714,
+        "y": 760,
+        "z": 0,
+        "direction": "S",
+        "layerGroup": "foliage_props",
+        "label": "넓은 간격 두 줄 목재 울타리",
+        "solid": true,
+        "state": "candidate_static_original"
+      }
+    },
+    {
+      "operation": "add",
+      "reason": "house-side grouped greenery",
+      "old": null,
+      "new": {
+        "instanceId": "ov7_yard_inn_side_ground_plant_020",
+        "assetId": "ov4_fern_a04",
+        "assetVersion": 1,
+        "x": 441,
+        "y": 224,
+        "z": 0,
+        "direction": "S",
+        "layerGroup": "foliage_props",
+        "label": "숲 풀잎",
+        "solid": false,
+        "state": "candidate_static_original"
+      }
+    },
+    {
+      "operation": "add",
+      "reason": "house-side grouped greenery",
+      "old": null,
+      "new": {
+        "instanceId": "ov7_yard_inn_side_ground_plant_021",
+        "assetId": "ov4_small_sprig_a04",
+        "assetVersion": 1,
+        "x": 407,
+        "y": 241,
+        "z": 0,
+        "direction": "S",
+        "layerGroup": "foliage_props",
+        "label": "작은 풀",
+        "solid": false,
+        "state": "candidate_static_original"
+      }
+    },
+    {
+      "operation": "add",
+      "reason": "house-side grouped greenery",
+      "old": null,
+      "new": {
+        "instanceId": "ov7_yard_inn_side_ground_plant_022",
+        "assetId": "ov4_small_sprig_a04",
+        "assetVersion": 1,
+        "x": 420,
+        "y": 240,
+        "z": 0,
+        "direction": "S",
+        "layerGroup": "foliage_props",
+        "label": "작은 풀",
+        "solid": false,
+        "state": "candidate_static_original"
+      }
+    },
+    {
+      "operation": "add",
+      "reason": "house-side grouped greenery",
+      "old": null,
+      "new": {
+        "instanceId": "ov7_yard_inn_side_ground_plant_023",
+        "assetId": "ov4_small_sprig_a04",
+        "assetVersion": 1,
+        "x": 385,
+        "y": 241,
+        "z": 0,
+        "direction": "S",
+        "layerGroup": "foliage_props",
+        "label": "작은 풀",
+        "solid": false,
+        "state": "candidate_static_original"
+      }
+    },
+    {
+      "operation": "add",
+      "reason": "house-side grouped greenery",
+      "old": null,
+      "new": {
+        "instanceId": "ov7_yard_inn_side_ground_plant_024",
+        "assetId": "ov4_small_sprig_a04",
+        "assetVersion": 1,
+        "x": 426,
+        "y": 304,
+        "z": 0,
+        "direction": "S",
+        "layerGroup": "foliage_props",
+        "label": "작은 풀",
+        "solid": false,
+        "state": "candidate_static_original"
+      }
+    },
+    {
+      "operation": "add",
+      "reason": "house-side grouped greenery",
+      "old": null,
+      "new": {
+        "instanceId": "ov7_yard_inn_side_ground_plant_025",
+        "assetId": "ov4_fern_a04",
+        "assetVersion": 1,
+        "x": 401,
+        "y": 216,
+        "z": 0,
+        "direction": "S",
+        "layerGroup": "foliage_props",
+        "label": "숲 풀잎",
+        "solid": false,
+        "state": "candidate_static_original"
+      }
+    },
+    {
+      "operation": "add",
+      "reason": "house-side grouped greenery",
+      "old": null,
+      "new": {
+        "instanceId": "ov7_yard_inn_side_ground_plant_026",
+        "assetId": "ov4_small_sprig_a04",
+        "assetVersion": 1,
+        "x": 439,
+        "y": 270,
+        "z": 0,
+        "direction": "S",
+        "layerGroup": "foliage_props",
+        "label": "작은 풀",
+        "solid": false,
+        "state": "candidate_static_original"
+      }
+    },
+    {
+      "operation": "add",
+      "reason": "house-side grouped greenery",
+      "old": null,
+      "new": {
+        "instanceId": "ov7_yard_inn_side_ground_plant_027",
+        "assetId": "ov4_small_sprig_a04",
+        "assetVersion": 1,
+        "x": 410,
+        "y": 208,
+        "z": 0,
+        "direction": "S",
+        "layerGroup": "foliage_props",
+        "label": "작은 풀",
+        "solid": false,
+        "state": "candidate_static_original"
+      }
+    },
+    {
+      "operation": "add",
+      "reason": "house-side grouped greenery",
+      "old": null,
+      "new": {
+        "instanceId": "ov7_yard_inn_side_ground_plant_028",
+        "assetId": "ov4_small_sprig_a04",
+        "assetVersion": 1,
+        "x": 428,
+        "y": 226,
+        "z": 0,
+        "direction": "S",
+        "layerGroup": "foliage_props",
+        "label": "작은 풀",
+        "solid": false,
+        "state": "candidate_static_original"
+      }
+    },
+    {
+      "operation": "add",
+      "reason": "house-side grouped greenery",
+      "old": null,
+      "new": {
+        "instanceId": "ov7_yard_shop_side_ground_plant_029",
+        "assetId": "ov4_fern_a04",
+        "assetVersion": 1,
+        "x": 607,
+        "y": 227,
+        "z": 0,
+        "direction": "S",
+        "layerGroup": "foliage_props",
+        "label": "숲 풀잎",
+        "solid": false,
+        "state": "candidate_static_original"
+      }
+    },
+    {
+      "operation": "add",
+      "reason": "house-side grouped greenery",
+      "old": null,
+      "new": {
+        "instanceId": "ov7_yard_shop_side_ground_plant_030",
+        "assetId": "ov4_small_sprig_a04",
+        "assetVersion": 1,
+        "x": 641,
+        "y": 269,
+        "z": 0,
+        "direction": "S",
+        "layerGroup": "foliage_props",
+        "label": "작은 풀",
+        "solid": false,
+        "state": "candidate_static_original"
+      }
+    },
+    {
+      "operation": "add",
+      "reason": "house-side grouped greenery",
+      "old": null,
+      "new": {
+        "instanceId": "ov7_yard_shop_side_ground_plant_031",
+        "assetId": "ov4_small_sprig_a04",
+        "assetVersion": 1,
+        "x": 614,
+        "y": 236,
+        "z": 0,
+        "direction": "S",
+        "layerGroup": "foliage_props",
+        "label": "작은 풀",
+        "solid": false,
+        "state": "candidate_static_original"
+      }
+    },
+    {
+      "operation": "add",
+      "reason": "house-side grouped greenery",
+      "old": null,
+      "new": {
+        "instanceId": "ov7_yard_shop_side_ground_plant_032",
+        "assetId": "ov4_small_sprig_a04",
+        "assetVersion": 1,
+        "x": 593,
+        "y": 265,
+        "z": 0,
+        "direction": "S",
+        "layerGroup": "foliage_props",
+        "label": "작은 풀",
+        "solid": false,
+        "state": "candidate_static_original"
+      }
+    },
+    {
+      "operation": "add",
+      "reason": "house-side grouped greenery",
+      "old": null,
+      "new": {
+        "instanceId": "ov7_yard_shop_side_ground_plant_033",
+        "assetId": "ov4_small_sprig_a04",
+        "assetVersion": 1,
+        "x": 613,
+        "y": 242,
+        "z": 0,
+        "direction": "S",
+        "layerGroup": "foliage_props",
+        "label": "작은 풀",
+        "solid": false,
+        "state": "candidate_static_original"
+      }
+    },
+    {
+      "operation": "add",
+      "reason": "house-side grouped greenery",
+      "old": null,
+      "new": {
+        "instanceId": "ov7_yard_shop_side_ground_plant_034",
+        "assetId": "ov4_fern_a04",
+        "assetVersion": 1,
+        "x": 612,
+        "y": 246,
+        "z": 0,
+        "direction": "S",
+        "layerGroup": "foliage_props",
+        "label": "숲 풀잎",
+        "solid": false,
+        "state": "candidate_static_original"
+      }
+    },
+    {
+      "operation": "add",
+      "reason": "house-side grouped greenery",
+      "old": null,
+      "new": {
+        "instanceId": "ov7_yard_shop_side_ground_plant_035",
+        "assetId": "ov4_small_sprig_a04",
+        "assetVersion": 1,
+        "x": 621,
+        "y": 302,
+        "z": 0,
+        "direction": "S",
+        "layerGroup": "foliage_props",
+        "label": "작은 풀",
+        "solid": false,
+        "state": "candidate_static_original"
+      }
+    },
+    {
+      "operation": "add",
+      "reason": "house-side grouped greenery",
+      "old": null,
+      "new": {
+        "instanceId": "ov7_yard_shop_side_ground_plant_037",
+        "assetId": "ov4_small_sprig_a04",
+        "assetVersion": 1,
+        "x": 638,
+        "y": 248,
+        "z": 0,
+        "direction": "S",
+        "layerGroup": "foliage_props",
+        "label": "작은 풀",
+        "solid": false,
+        "state": "candidate_static_original"
+      }
+    },
+    {
+      "operation": "add",
+      "reason": "house-side grouped greenery",
+      "old": null,
+      "new": {
+        "instanceId": "ov7_yard_shop_side_ground_plant_038",
+        "assetId": "ov4_small_sprig_a04",
+        "assetVersion": 1,
+        "x": 609,
+        "y": 283,
+        "z": 0,
+        "direction": "S",
+        "layerGroup": "foliage_props",
+        "label": "작은 풀",
+        "solid": false,
+        "state": "candidate_static_original"
+      }
+    },
+    {
+      "operation": "add",
+      "reason": "house-side grouped greenery",
+      "old": null,
+      "new": {
+        "instanceId": "ov7_yard_west_garden_ground_plant_039",
+        "assetId": "ov4_fern_a04",
+        "assetVersion": 1,
+        "x": 270,
+        "y": 502,
+        "z": 0,
+        "direction": "S",
+        "layerGroup": "foliage_props",
+        "label": "숲 풀잎",
+        "solid": false,
+        "state": "candidate_static_original"
+      }
+    },
+    {
+      "operation": "add",
+      "reason": "house-side grouped greenery",
+      "old": null,
+      "new": {
+        "instanceId": "ov7_yard_west_garden_ground_plant_040",
+        "assetId": "ov4_small_sprig_a04",
+        "assetVersion": 1,
+        "x": 305,
+        "y": 538,
+        "z": 0,
+        "direction": "S",
+        "layerGroup": "foliage_props",
+        "label": "작은 풀",
+        "solid": false,
+        "state": "candidate_static_original"
+      }
+    },
+    {
+      "operation": "add",
+      "reason": "house-side grouped greenery",
+      "old": null,
+      "new": {
+        "instanceId": "ov7_yard_west_garden_ground_plant_041",
+        "assetId": "ov4_small_sprig_a04",
+        "assetVersion": 1,
+        "x": 273,
+        "y": 530,
+        "z": 0,
+        "direction": "S",
+        "layerGroup": "foliage_props",
+        "label": "작은 풀",
+        "solid": false,
+        "state": "candidate_static_original"
+      }
+    },
+    {
+      "operation": "add",
+      "reason": "house-side grouped greenery",
+      "old": null,
+      "new": {
+        "instanceId": "ov7_yard_west_garden_ground_plant_042",
+        "assetId": "ov4_small_sprig_a04",
+        "assetVersion": 1,
+        "x": 257,
+        "y": 538,
+        "z": 0,
+        "direction": "S",
+        "layerGroup": "foliage_props",
+        "label": "작은 풀",
+        "solid": false,
+        "state": "candidate_static_original"
+      }
+    },
+    {
+      "operation": "add",
+      "reason": "house-side grouped greenery",
+      "old": null,
+      "new": {
+        "instanceId": "ov7_yard_west_garden_ground_plant_043",
+        "assetId": "ov4_small_sprig_a04",
+        "assetVersion": 1,
+        "x": 285,
+        "y": 557,
+        "z": 0,
+        "direction": "S",
+        "layerGroup": "foliage_props",
+        "label": "작은 풀",
+        "solid": false,
+        "state": "candidate_static_original"
+      }
+    },
+    {
+      "operation": "add",
+      "reason": "house-side grouped greenery",
+      "old": null,
+      "new": {
+        "instanceId": "ov7_yard_west_garden_ground_plant_044",
+        "assetId": "ov4_fern_a04",
+        "assetVersion": 1,
+        "x": 296,
+        "y": 521,
+        "z": 0,
+        "direction": "S",
+        "layerGroup": "foliage_props",
+        "label": "숲 풀잎",
+        "solid": false,
+        "state": "candidate_static_original"
+      }
+    },
+    {
+      "operation": "add",
+      "reason": "house-side grouped greenery",
+      "old": null,
+      "new": {
+        "instanceId": "ov7_yard_west_garden_ground_plant_045",
+        "assetId": "ov4_small_sprig_a04",
+        "assetVersion": 1,
+        "x": 298,
+        "y": 561,
+        "z": 0,
+        "direction": "S",
+        "layerGroup": "foliage_props",
+        "label": "작은 풀",
+        "solid": false,
+        "state": "candidate_static_original"
+      }
+    },
+    {
+      "operation": "add",
+      "reason": "house-side grouped greenery",
+      "old": null,
+      "new": {
+        "instanceId": "ov7_yard_west_garden_ground_plant_046",
+        "assetId": "ov4_small_sprig_a04",
+        "assetVersion": 1,
+        "x": 296,
+        "y": 494,
+        "z": 0,
+        "direction": "S",
+        "layerGroup": "foliage_props",
+        "label": "작은 풀",
+        "solid": false,
+        "state": "candidate_static_original"
+      }
+    },
+    {
+      "operation": "add",
+      "reason": "house-side grouped greenery",
+      "old": null,
+      "new": {
+        "instanceId": "ov7_yard_west_garden_ground_plant_047",
+        "assetId": "ov4_small_sprig_a04",
+        "assetVersion": 1,
+        "x": 273,
+        "y": 527,
+        "z": 0,
+        "direction": "S",
+        "layerGroup": "foliage_props",
+        "label": "작은 풀",
+        "solid": false,
+        "state": "candidate_static_original"
+      }
+    },
+    {
+      "operation": "add",
+      "reason": "house-side grouped greenery",
+      "old": null,
+      "new": {
+        "instanceId": "ov7_yard_south_garden_ground_plant_048",
+        "assetId": "ov4_fern_a04",
+        "assetVersion": 1,
+        "x": 728,
+        "y": 744,
+        "z": 0,
+        "direction": "S",
+        "layerGroup": "foliage_props",
+        "label": "숲 풀잎",
+        "solid": false,
+        "state": "candidate_static_original"
+      }
+    },
+    {
+      "operation": "add",
+      "reason": "house-side grouped greenery",
+      "old": null,
+      "new": {
+        "instanceId": "ov7_yard_south_garden_ground_plant_049",
+        "assetId": "ov4_small_sprig_a04",
+        "assetVersion": 1,
+        "x": 746,
+        "y": 703,
+        "z": 0,
+        "direction": "S",
+        "layerGroup": "foliage_props",
+        "label": "작은 풀",
+        "solid": false,
+        "state": "candidate_static_original"
+      }
+    },
+    {
+      "operation": "add",
+      "reason": "house-side grouped greenery",
+      "old": null,
+      "new": {
+        "instanceId": "ov7_yard_south_garden_ground_plant_050",
+        "assetId": "ov4_small_sprig_a04",
+        "assetVersion": 1,
+        "x": 687,
+        "y": 682,
+        "z": 0,
+        "direction": "S",
+        "layerGroup": "foliage_props",
+        "label": "작은 풀",
+        "solid": false,
+        "state": "candidate_static_original"
+      }
+    },
+    {
+      "operation": "add",
+      "reason": "house-side grouped greenery",
+      "old": null,
+      "new": {
+        "instanceId": "ov7_yard_south_garden_ground_plant_051",
+        "assetId": "ov4_small_sprig_a04",
+        "assetVersion": 1,
+        "x": 731,
+        "y": 705,
+        "z": 0,
+        "direction": "S",
+        "layerGroup": "foliage_props",
+        "label": "작은 풀",
+        "solid": false,
+        "state": "candidate_static_original"
+      }
+    },
+    {
+      "operation": "add",
+      "reason": "house-side grouped greenery",
+      "old": null,
+      "new": {
+        "instanceId": "ov7_yard_south_garden_ground_plant_052",
+        "assetId": "ov4_small_sprig_a04",
+        "assetVersion": 1,
+        "x": 726,
+        "y": 679,
+        "z": 0,
+        "direction": "S",
+        "layerGroup": "foliage_props",
+        "label": "작은 풀",
+        "solid": false,
+        "state": "candidate_static_original"
+      }
+    },
+    {
+      "operation": "add",
+      "reason": "house-side grouped greenery",
+      "old": null,
+      "new": {
+        "instanceId": "ov7_yard_south_garden_ground_plant_053",
+        "assetId": "ov4_fern_a04",
+        "assetVersion": 1,
+        "x": 707,
+        "y": 735,
+        "z": 0,
+        "direction": "S",
+        "layerGroup": "foliage_props",
+        "label": "숲 풀잎",
+        "solid": false,
+        "state": "candidate_static_original"
+      }
+    },
+    {
+      "operation": "add",
+      "reason": "house-side grouped greenery",
+      "old": null,
+      "new": {
+        "instanceId": "ov7_yard_south_garden_ground_plant_054",
+        "assetId": "ov4_small_sprig_a04",
+        "assetVersion": 1,
+        "x": 683,
+        "y": 719,
+        "z": 0,
+        "direction": "S",
+        "layerGroup": "foliage_props",
+        "label": "작은 풀",
+        "solid": false,
+        "state": "candidate_static_original"
+      }
+    },
+    {
+      "operation": "add",
+      "reason": "house-side grouped greenery",
+      "old": null,
+      "new": {
+        "instanceId": "ov7_yard_south_garden_ground_plant_055",
+        "assetId": "ov4_small_sprig_a04",
+        "assetVersion": 1,
+        "x": 699,
+        "y": 665,
+        "z": 0,
+        "direction": "S",
+        "layerGroup": "foliage_props",
+        "label": "작은 풀",
+        "solid": false,
+        "state": "candidate_static_original"
+      }
+    },
+    {
+      "operation": "add",
+      "reason": "house-side grouped greenery",
+      "old": null,
+      "new": {
+        "instanceId": "ov7_yard_south_garden_ground_plant_056",
+        "assetId": "ov4_small_sprig_a04",
+        "assetVersion": 1,
+        "x": 700,
+        "y": 711,
+        "z": 0,
+        "direction": "S",
+        "layerGroup": "foliage_props",
+        "label": "작은 풀",
+        "solid": false,
+        "state": "candidate_static_original"
+      }
+    },
+    {
+      "operation": "add",
+      "reason": "house-side grouped greenery",
+      "old": null,
+      "new": {
+        "instanceId": "ov7_yard_workshop_back_ground_plant_057",
+        "assetId": "ov4_fern_a04",
+        "assetVersion": 1,
+        "x": 1049,
+        "y": 509,
+        "z": 0,
+        "direction": "S",
+        "layerGroup": "foliage_props",
+        "label": "숲 풀잎",
+        "solid": false,
+        "state": "candidate_static_original"
+      }
+    },
+    {
+      "operation": "add",
+      "reason": "house-side grouped greenery",
+      "old": null,
+      "new": {
+        "instanceId": "ov7_yard_workshop_back_ground_plant_058",
+        "assetId": "ov4_small_sprig_a04",
+        "assetVersion": 1,
+        "x": 1085,
+        "y": 494,
+        "z": 0,
+        "direction": "S",
+        "layerGroup": "foliage_props",
+        "label": "작은 풀",
+        "solid": false,
+        "state": "candidate_static_original"
+      }
+    },
+    {
+      "operation": "add",
+      "reason": "house-side grouped greenery",
+      "old": null,
+      "new": {
+        "instanceId": "ov7_yard_workshop_back_ground_plant_059",
+        "assetId": "ov4_small_sprig_a04",
+        "assetVersion": 1,
+        "x": 1042,
+        "y": 497,
+        "z": 0,
+        "direction": "S",
+        "layerGroup": "foliage_props",
+        "label": "작은 풀",
+        "solid": false,
+        "state": "candidate_static_original"
+      }
+    },
+    {
+      "operation": "add",
+      "reason": "house-side grouped greenery",
+      "old": null,
+      "new": {
+        "instanceId": "ov7_yard_workshop_back_ground_plant_060",
+        "assetId": "ov4_small_sprig_a04",
+        "assetVersion": 1,
+        "x": 1052,
+        "y": 525,
+        "z": 0,
+        "direction": "S",
+        "layerGroup": "foliage_props",
+        "label": "작은 풀",
+        "solid": false,
+        "state": "candidate_static_original"
+      }
+    },
+    {
+      "operation": "add",
+      "reason": "house-side grouped greenery",
+      "old": null,
+      "new": {
+        "instanceId": "ov7_yard_workshop_back_ground_plant_061",
+        "assetId": "ov4_small_sprig_a04",
+        "assetVersion": 1,
+        "x": 1057,
+        "y": 461,
+        "z": 0,
+        "direction": "S",
+        "layerGroup": "foliage_props",
+        "label": "작은 풀",
+        "solid": false,
+        "state": "candidate_static_original"
+      }
+    },
+    {
+      "operation": "add",
+      "reason": "house-side grouped greenery",
+      "old": null,
+      "new": {
+        "instanceId": "ov7_yard_workshop_back_ground_plant_062",
+        "assetId": "ov4_fern_a04",
+        "assetVersion": 1,
+        "x": 1043,
+        "y": 462,
+        "z": 0,
+        "direction": "S",
+        "layerGroup": "foliage_props",
+        "label": "숲 풀잎",
+        "solid": false,
+        "state": "candidate_static_original"
+      }
+    },
+    {
+      "operation": "add",
+      "reason": "house-side grouped greenery",
+      "old": null,
+      "new": {
+        "instanceId": "ov7_yard_workshop_back_ground_plant_063",
+        "assetId": "ov4_small_sprig_a04",
+        "assetVersion": 1,
+        "x": 1077,
+        "y": 479,
+        "z": 0,
+        "direction": "S",
+        "layerGroup": "foliage_props",
+        "label": "작은 풀",
+        "solid": false,
+        "state": "candidate_static_original"
+      }
+    },
+    {
+      "operation": "add",
+      "reason": "house-side grouped greenery",
+      "old": null,
+      "new": {
+        "instanceId": "ov7_yard_workshop_back_ground_plant_064",
+        "assetId": "ov4_small_sprig_a04",
+        "assetVersion": 1,
+        "x": 1064,
+        "y": 519,
+        "z": 0,
+        "direction": "S",
+        "layerGroup": "foliage_props",
+        "label": "작은 풀",
+        "solid": false,
+        "state": "candidate_static_original"
+      }
+    },
+    {
+      "operation": "add",
+      "reason": "house-side grouped greenery",
+      "old": null,
+      "new": {
+        "instanceId": "ov7_yard_workshop_back_ground_plant_065",
+        "assetId": "ov4_small_sprig_a04",
+        "assetVersion": 1,
+        "x": 1056,
+        "y": 495,
+        "z": 0,
+        "direction": "S",
+        "layerGroup": "foliage_props",
+        "label": "작은 풀",
+        "solid": false,
+        "state": "candidate_static_original"
+      }
+    }
+  ],
+  "allowedVisualRects": [
+    {
+      "x": 368,
+      "y": 176,
+      "w": 112,
+      "h": 176
+    },
+    {
+      "x": 576,
+      "y": 192,
+      "w": 96,
+      "h": 160
+    },
+    {
+      "x": 240,
+      "y": 464,
+      "w": 96,
+      "h": 128
+    },
+    {
+      "x": 656,
+      "y": 640,
+      "w": 128,
+      "h": 144
+    },
+    {
+      "x": 1024,
+      "y": 432,
+      "w": 80,
+      "h": 112
+    },
+    {
+      "x": 432,
+      "y": 323,
+      "w": 32,
+      "h": 32
+    },
+    {
+      "x": 436,
+      "y": 427,
+      "w": 32,
+      "h": 32
+    },
+    {
+      "x": 256,
+      "y": 547,
+      "w": 32,
+      "h": 32
+    },
+    {
+      "x": 272,
+      "y": 547,
+      "w": 32,
+      "h": 32
+    },
+    {
+      "x": 512,
+      "y": 723,
+      "w": 32,
+      "h": 32
+    },
+    {
+      "x": 528,
+      "y": 723,
+      "w": 32,
+      "h": 32
+    },
+    {
+      "x": 664,
+      "y": 819,
+      "w": 32,
+      "h": 32
+    },
+    {
+      "x": 680,
+      "y": 819,
+      "w": 32,
+      "h": 32
+    },
+    {
+      "x": 380,
+      "y": 221,
+      "w": 48,
+      "h": 32
+    },
+    {
+      "x": 408,
+      "y": 249,
+      "w": 48,
+      "h": 32
+    },
+    {
+      "x": 388,
+      "y": 283,
+      "w": 48,
+      "h": 32
+    },
+    {
+      "x": 586,
+      "y": 225,
+      "w": 48,
+      "h": 32
+    },
+    {
+      "x": 612,
+      "y": 253,
+      "w": 48,
+      "h": 32
+    },
+    {
+      "x": 594,
+      "y": 281,
+      "w": 48,
+      "h": 32
+    },
+    {
+      "x": 254,
+      "y": 493,
+      "w": 48,
+      "h": 32
+    },
+    {
+      "x": 270,
+      "y": 519,
+      "w": 48,
+      "h": 32
+    },
+    {
+      "x": 678,
+      "y": 663,
+      "w": 48,
+      "h": 32
+    },
+    {
+      "x": 712,
+      "y": 689,
+      "w": 48,
+      "h": 32
+    },
+    {
+      "x": 688,
+      "y": 717,
+      "w": 48,
+      "h": 32
+    },
+    {
+      "x": 1036,
+      "y": 451,
+      "w": 48,
+      "h": 32
+    },
+    {
+      "x": 1044,
+      "y": 483,
+      "w": 48,
+      "h": 32
+    },
+    {
+      "x": 380.0,
+      "y": 300.0,
+      "w": 36.0,
+      "h": 24.0
+    },
+    {
+      "x": 416.0,
+      "y": 300.0,
+      "w": 36.0,
+      "h": 24.0
+    },
+    {
+      "x": 590.0,
+      "y": 304.0,
+      "w": 36.0,
+      "h": 24.0
+    },
+    {
+      "x": 696.0,
+      "y": 740.0,
+      "w": 36.0,
+      "h": 24.0
+    },
+    {
+      "x": 425,
+      "y": 195,
+      "w": 32,
+      "h": 32
+    },
+    {
+      "x": 399,
+      "y": 228,
+      "w": 16,
+      "h": 16
+    },
+    {
+      "x": 412,
+      "y": 227,
+      "w": 16,
+      "h": 16
+    },
+    {
+      "x": 377,
+      "y": 228,
+      "w": 16,
+      "h": 16
+    },
+    {
+      "x": 418,
+      "y": 291,
+      "w": 16,
+      "h": 16
+    },
+    {
+      "x": 385,
+      "y": 187,
+      "w": 32,
+      "h": 32
+    },
+    {
+      "x": 431,
+      "y": 257,
+      "w": 16,
+      "h": 16
+    },
+    {
+      "x": 402,
+      "y": 195,
+      "w": 16,
+      "h": 16
+    },
+    {
+      "x": 420,
+      "y": 213,
+      "w": 16,
+      "h": 16
+    },
+    {
+      "x": 591,
+      "y": 198,
+      "w": 32,
+      "h": 32
+    },
+    {
+      "x": 633,
+      "y": 256,
+      "w": 16,
+      "h": 16
+    },
+    {
+      "x": 606,
+      "y": 223,
+      "w": 16,
+      "h": 16
+    },
+    {
+      "x": 585,
+      "y": 252,
+      "w": 16,
+      "h": 16
+    },
+    {
+      "x": 605,
+      "y": 229,
+      "w": 16,
+      "h": 16
+    },
+    {
+      "x": 596,
+      "y": 217,
+      "w": 32,
+      "h": 32
+    },
+    {
+      "x": 613,
+      "y": 289,
+      "w": 16,
+      "h": 16
+    },
+    {
+      "x": 630,
+      "y": 235,
+      "w": 16,
+      "h": 16
+    },
+    {
+      "x": 601,
+      "y": 270,
+      "w": 16,
+      "h": 16
+    },
+    {
+      "x": 254,
+      "y": 473,
+      "w": 32,
+      "h": 32
+    },
+    {
+      "x": 297,
+      "y": 525,
+      "w": 16,
+      "h": 16
+    },
+    {
+      "x": 265,
+      "y": 517,
+      "w": 16,
+      "h": 16
+    },
+    {
+      "x": 249,
+      "y": 525,
+      "w": 16,
+      "h": 16
+    },
+    {
+      "x": 277,
+      "y": 544,
+      "w": 16,
+      "h": 16
+    },
+    {
+      "x": 280,
+      "y": 492,
+      "w": 32,
+      "h": 32
+    },
+    {
+      "x": 290,
+      "y": 548,
+      "w": 16,
+      "h": 16
+    },
+    {
+      "x": 288,
+      "y": 481,
+      "w": 16,
+      "h": 16
+    },
+    {
+      "x": 265,
+      "y": 514,
+      "w": 16,
+      "h": 16
+    },
+    {
+      "x": 712,
+      "y": 715,
+      "w": 32,
+      "h": 32
+    },
+    {
+      "x": 738,
+      "y": 690,
+      "w": 16,
+      "h": 16
+    },
+    {
+      "x": 679,
+      "y": 669,
+      "w": 16,
+      "h": 16
+    },
+    {
+      "x": 723,
+      "y": 692,
+      "w": 16,
+      "h": 16
+    },
+    {
+      "x": 718,
+      "y": 666,
+      "w": 16,
+      "h": 16
+    },
+    {
+      "x": 691,
+      "y": 706,
+      "w": 32,
+      "h": 32
+    },
+    {
+      "x": 675,
+      "y": 706,
+      "w": 16,
+      "h": 16
+    },
+    {
+      "x": 691,
+      "y": 652,
+      "w": 16,
+      "h": 16
+    },
+    {
+      "x": 692,
+      "y": 698,
+      "w": 16,
+      "h": 16
+    },
+    {
+      "x": 1033,
+      "y": 480,
+      "w": 32,
+      "h": 32
+    },
+    {
+      "x": 1077,
+      "y": 481,
+      "w": 16,
+      "h": 16
+    },
+    {
+      "x": 1034,
+      "y": 484,
+      "w": 16,
+      "h": 16
+    },
+    {
+      "x": 1044,
+      "y": 512,
+      "w": 16,
+      "h": 16
+    },
+    {
+      "x": 1049,
+      "y": 448,
+      "w": 16,
+      "h": 16
+    },
+    {
+      "x": 1027,
+      "y": 433,
+      "w": 32,
+      "h": 32
+    },
+    {
+      "x": 1069,
+      "y": 466,
+      "w": 16,
+      "h": 16
+    },
+    {
+      "x": 1056,
+      "y": 506,
+      "w": 16,
+      "h": 16
+    },
+    {
+      "x": 1048,
+      "y": 482,
+      "w": 16,
+      "h": 16
+    }
+  ],
+  "allowedCollisionRects": [
+    {
+      "x": 392,
+      "y": 246,
+      "w": 24,
+      "h": 6
+    },
+    {
+      "x": 418,
+      "y": 273,
+      "w": 28,
+      "h": 7
+    },
+    {
+      "x": 400,
+      "y": 308,
+      "w": 24,
+      "h": 6
+    },
+    {
+      "x": 598,
+      "y": 250,
+      "w": 24,
+      "h": 6
+    },
+    {
+      "x": 622,
+      "y": 277,
+      "w": 28,
+      "h": 7
+    },
+    {
+      "x": 606,
+      "y": 306,
+      "w": 24,
+      "h": 6
+    },
+    {
+      "x": 266,
+      "y": 518,
+      "w": 24,
+      "h": 6
+    },
+    {
+      "x": 280,
+      "y": 543,
+      "w": 28,
+      "h": 7
+    },
+    {
+      "x": 690,
+      "y": 688,
+      "w": 24,
+      "h": 6
+    },
+    {
+      "x": 722,
+      "y": 713,
+      "w": 28,
+      "h": 7
+    },
+    {
+      "x": 700,
+      "y": 742,
+      "w": 24,
+      "h": 6
+    },
+    {
+      "x": 1048,
+      "y": 476,
+      "w": 24,
+      "h": 6
+    },
+    {
+      "x": 1054,
+      "y": 507,
+      "w": 28,
+      "h": 7
+    },
+    {
+      "x": 381.5,
+      "y": 317.0,
+      "w": 33.0,
+      "h": 3.0
+    },
+    {
+      "x": 417.5,
+      "y": 317.0,
+      "w": 33.0,
+      "h": 3.0
+    },
+    {
+      "x": 591.5,
+      "y": 321.0,
+      "w": 33.0,
+      "h": 3.0
+    },
+    {
+      "x": 697.5,
+      "y": 757.0,
+      "w": 33.0,
+      "h": 3.0
+    }
+  ],
+  "changedGroundCells": [],
+  "assetRegistry": [
+    {
+      "id": "ov7_yard_grass_inn_side",
+      "source": {
+        "pack": "A04",
+        "file": "ov7_yard_grass_inn_side.png",
+        "url": "oakv7/yards/ov7_yard_grass_inn_side.png",
+        "hash": "6354a6644a611d53946be3b1d108abec2678e2e5bb9aacaa2f5ea91e65896a88"
+      },
+      "logicalSize": {
+        "w": 112,
+        "h": 176
+      },
+      "originalSize": {
+        "w": 224,
+        "h": 352
+      },
+      "pivot": {
+        "x": 0,
+        "y": 0
+      },
+      "collisionByDirection": {
+        "S": []
+      },
+      "supportedDirections": [
+        "S"
+      ],
+      "height": 0,
+      "renderPass": "ground",
+      "ySort": false,
+      "foreground": false,
+      "sourceParts": [
+        {
+          "pack": "A04",
+          "file": "building_work/A04/Pixel Crawler - Free Pack/Environment/Tilesets/Floors_Tiles.png",
+          "fileSha256": "9c30bb02ff1f776ed6a036270af63d9ad2e369c37c68440f28b1a87ad0d44891",
+          "rect": {
+            "x": 16,
+            "y": 176,
+            "w": 16,
+            "h": 16
+          },
+          "role": "unchanged original darker-grass RGB"
+        },
+        {
+          "pack": "A04",
+          "file": "building_work/A04/Pixel Crawler - Free Pack/Environment/Tilesets/Floors_Tiles.png",
+          "fileSha256": "9c30bb02ff1f776ed6a036270af63d9ad2e369c37c68440f28b1a87ad0d44891",
+          "rect": {
+            "x": 32,
+            "y": 176,
+            "w": 16,
+            "h": 16
+          },
+          "role": "unchanged original darker-grass RGB"
+        },
+        {
+          "pack": "A04",
+          "file": "building_work/A04/Pixel Crawler - Free Pack/Environment/Tilesets/Floors_Tiles.png",
+          "fileSha256": "9c30bb02ff1f776ed6a036270af63d9ad2e369c37c68440f28b1a87ad0d44891",
+          "rect": {
+            "x": 48,
+            "y": 176,
+            "w": 16,
+            "h": 16
+          },
+          "role": "unchanged original darker-grass RGB"
+        },
+        {
+          "pack": "A04",
+          "file": "building_work/A04/Pixel Crawler - Free Pack/Environment/Tilesets/Floors_Tiles.png",
+          "fileSha256": "9c30bb02ff1f776ed6a036270af63d9ad2e369c37c68440f28b1a87ad0d44891",
+          "rect": {
+            "x": 64,
+            "y": 112,
+            "w": 16,
+            "h": 16
+          },
+          "role": "native grass alpha profile only"
+        },
+        {
+          "pack": "A04",
+          "file": "building_work/A04/Pixel Crawler - Free Pack/Environment/Tilesets/Floors_Tiles.png",
+          "fileSha256": "9c30bb02ff1f776ed6a036270af63d9ad2e369c37c68440f28b1a87ad0d44891",
+          "rect": {
+            "x": 0,
+            "y": 112,
+            "w": 16,
+            "h": 16
+          },
+          "role": "native grass alpha profile only"
+        },
+        {
+          "pack": "A04",
+          "file": "building_work/A04/Pixel Crawler - Free Pack/Environment/Tilesets/Floors_Tiles.png",
+          "fileSha256": "9c30bb02ff1f776ed6a036270af63d9ad2e369c37c68440f28b1a87ad0d44891",
+          "rect": {
+            "x": 32,
+            "y": 144,
+            "w": 16,
+            "h": 16
+          },
+          "role": "native grass alpha profile only"
+        },
+        {
+          "pack": "A04",
+          "file": "building_work/A04/Pixel Crawler - Free Pack/Environment/Tilesets/Floors_Tiles.png",
+          "fileSha256": "9c30bb02ff1f776ed6a036270af63d9ad2e369c37c68440f28b1a87ad0d44891",
+          "rect": {
+            "x": 32,
+            "y": 80,
+            "w": 16,
+            "h": 16
+          },
+          "role": "native grass alpha profile only"
+        }
+      ],
+      "technicalAlpha": "Authored nonrectangular garden contour intersect native grass edge profiles and actual allowed grass pixels; no RGB modification",
+      "pixelScale": {
+        "nativeTilePx": 16,
+        "logicalTilePx": 16,
+        "exportedTilePx": 32
+      },
+      "newOriginalArtCount": 0,
+      "rgbRecolored": false,
+      "status": "candidate_private_terrain_adapter",
+      "userApproval": "pending",
+      "connectionRules": {
+        "noRoadWaterOrFarmExpansion": true,
+        "sourceEdgeProfiles": {
+          "left": [
+            3,
+            4,
+            4,
+            2,
+            3,
+            1,
+            2,
+            2,
+            2,
+            3,
+            4,
+            3,
+            4,
+            4,
+            4,
+            4
+          ],
+          "right": [
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            2,
+            3,
+            4,
+            3,
+            4,
+            4,
+            4
+          ],
+          "top": [
+            4,
+            4,
+            3,
+            3,
+            3,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "bottom": [
+            2,
+            1,
+            2,
+            2,
+            3,
+            3,
+            3,
+            4,
+            2,
+            3,
+            4,
+            4,
+            4,
+            4,
+            4,
+            3
+          ]
+        },
+        "shape": [
+          [
+            378,
+            218
+          ],
+          [
+            402,
+            192
+          ],
+          [
+            436,
+            194
+          ],
+          [
+            460,
+            220
+          ],
+          [
+            458,
+            262
+          ],
+          [
+            446,
+            310
+          ],
+          [
+            432,
+            334
+          ],
+          [
+            396,
+            326
+          ],
+          [
+            382,
+            284
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ov7_yard_grass_shop_side",
+      "source": {
+        "pack": "A04",
+        "file": "ov7_yard_grass_shop_side.png",
+        "url": "oakv7/yards/ov7_yard_grass_shop_side.png",
+        "hash": "eea6505bb0799f855112f220bfc000342ce5e99bbdb24a8669617abe1eb1f9ac"
+      },
+      "logicalSize": {
+        "w": 96,
+        "h": 160
+      },
+      "originalSize": {
+        "w": 192,
+        "h": 320
+      },
+      "pivot": {
+        "x": 0,
+        "y": 0
+      },
+      "collisionByDirection": {
+        "S": []
+      },
+      "supportedDirections": [
+        "S"
+      ],
+      "height": 0,
+      "renderPass": "ground",
+      "ySort": false,
+      "foreground": false,
+      "sourceParts": [
+        {
+          "pack": "A04",
+          "file": "building_work/A04/Pixel Crawler - Free Pack/Environment/Tilesets/Floors_Tiles.png",
+          "fileSha256": "9c30bb02ff1f776ed6a036270af63d9ad2e369c37c68440f28b1a87ad0d44891",
+          "rect": {
+            "x": 16,
+            "y": 176,
+            "w": 16,
+            "h": 16
+          },
+          "role": "unchanged original darker-grass RGB"
+        },
+        {
+          "pack": "A04",
+          "file": "building_work/A04/Pixel Crawler - Free Pack/Environment/Tilesets/Floors_Tiles.png",
+          "fileSha256": "9c30bb02ff1f776ed6a036270af63d9ad2e369c37c68440f28b1a87ad0d44891",
+          "rect": {
+            "x": 32,
+            "y": 176,
+            "w": 16,
+            "h": 16
+          },
+          "role": "unchanged original darker-grass RGB"
+        },
+        {
+          "pack": "A04",
+          "file": "building_work/A04/Pixel Crawler - Free Pack/Environment/Tilesets/Floors_Tiles.png",
+          "fileSha256": "9c30bb02ff1f776ed6a036270af63d9ad2e369c37c68440f28b1a87ad0d44891",
+          "rect": {
+            "x": 48,
+            "y": 176,
+            "w": 16,
+            "h": 16
+          },
+          "role": "unchanged original darker-grass RGB"
+        },
+        {
+          "pack": "A04",
+          "file": "building_work/A04/Pixel Crawler - Free Pack/Environment/Tilesets/Floors_Tiles.png",
+          "fileSha256": "9c30bb02ff1f776ed6a036270af63d9ad2e369c37c68440f28b1a87ad0d44891",
+          "rect": {
+            "x": 64,
+            "y": 112,
+            "w": 16,
+            "h": 16
+          },
+          "role": "native grass alpha profile only"
+        },
+        {
+          "pack": "A04",
+          "file": "building_work/A04/Pixel Crawler - Free Pack/Environment/Tilesets/Floors_Tiles.png",
+          "fileSha256": "9c30bb02ff1f776ed6a036270af63d9ad2e369c37c68440f28b1a87ad0d44891",
+          "rect": {
+            "x": 0,
+            "y": 112,
+            "w": 16,
+            "h": 16
+          },
+          "role": "native grass alpha profile only"
+        },
+        {
+          "pack": "A04",
+          "file": "building_work/A04/Pixel Crawler - Free Pack/Environment/Tilesets/Floors_Tiles.png",
+          "fileSha256": "9c30bb02ff1f776ed6a036270af63d9ad2e369c37c68440f28b1a87ad0d44891",
+          "rect": {
+            "x": 32,
+            "y": 144,
+            "w": 16,
+            "h": 16
+          },
+          "role": "native grass alpha profile only"
+        },
+        {
+          "pack": "A04",
+          "file": "building_work/A04/Pixel Crawler - Free Pack/Environment/Tilesets/Floors_Tiles.png",
+          "fileSha256": "9c30bb02ff1f776ed6a036270af63d9ad2e369c37c68440f28b1a87ad0d44891",
+          "rect": {
+            "x": 32,
+            "y": 80,
+            "w": 16,
+            "h": 16
+          },
+          "role": "native grass alpha profile only"
+        }
+      ],
+      "technicalAlpha": "Authored nonrectangular garden contour intersect native grass edge profiles and actual allowed grass pixels; no RGB modification",
+      "pixelScale": {
+        "nativeTilePx": 16,
+        "logicalTilePx": 16,
+        "exportedTilePx": 32
+      },
+      "newOriginalArtCount": 0,
+      "rgbRecolored": false,
+      "status": "candidate_private_terrain_adapter",
+      "userApproval": "pending",
+      "connectionRules": {
+        "noRoadWaterOrFarmExpansion": true,
+        "sourceEdgeProfiles": {
+          "left": [
+            3,
+            4,
+            4,
+            2,
+            3,
+            1,
+            2,
+            2,
+            2,
+            3,
+            4,
+            3,
+            4,
+            4,
+            4,
+            4
+          ],
+          "right": [
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            2,
+            3,
+            4,
+            3,
+            4,
+            4,
+            4
+          ],
+          "top": [
+            4,
+            4,
+            3,
+            3,
+            3,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "bottom": [
+            2,
+            1,
+            2,
+            2,
+            3,
+            3,
+            3,
+            4,
+            2,
+            3,
+            4,
+            4,
+            4,
+            4,
+            4,
+            3
+          ]
+        },
+        "shape": [
+          [
+            590,
+            234
+          ],
+          [
+            610,
+            214
+          ],
+          [
+            642,
+            222
+          ],
+          [
+            656,
+            252
+          ],
+          [
+            650,
+            288
+          ],
+          [
+            646,
+            324
+          ],
+          [
+            610,
+            332
+          ],
+          [
+            588,
+            308
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ov7_yard_grass_west_garden",
+      "source": {
+        "pack": "A04",
+        "file": "ov7_yard_grass_west_garden.png",
+        "url": "oakv7/yards/ov7_yard_grass_west_garden.png",
+        "hash": "20f78ab2ff37eeaa0d306c30110c1febd1e86ba900b7894a5327a3aa854a2c66"
+      },
+      "logicalSize": {
+        "w": 96,
+        "h": 128
+      },
+      "originalSize": {
+        "w": 192,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0,
+        "y": 0
+      },
+      "collisionByDirection": {
+        "S": []
+      },
+      "supportedDirections": [
+        "S"
+      ],
+      "height": 0,
+      "renderPass": "ground",
+      "ySort": false,
+      "foreground": false,
+      "sourceParts": [
+        {
+          "pack": "A04",
+          "file": "building_work/A04/Pixel Crawler - Free Pack/Environment/Tilesets/Floors_Tiles.png",
+          "fileSha256": "9c30bb02ff1f776ed6a036270af63d9ad2e369c37c68440f28b1a87ad0d44891",
+          "rect": {
+            "x": 16,
+            "y": 176,
+            "w": 16,
+            "h": 16
+          },
+          "role": "unchanged original darker-grass RGB"
+        },
+        {
+          "pack": "A04",
+          "file": "building_work/A04/Pixel Crawler - Free Pack/Environment/Tilesets/Floors_Tiles.png",
+          "fileSha256": "9c30bb02ff1f776ed6a036270af63d9ad2e369c37c68440f28b1a87ad0d44891",
+          "rect": {
+            "x": 32,
+            "y": 176,
+            "w": 16,
+            "h": 16
+          },
+          "role": "unchanged original darker-grass RGB"
+        },
+        {
+          "pack": "A04",
+          "file": "building_work/A04/Pixel Crawler - Free Pack/Environment/Tilesets/Floors_Tiles.png",
+          "fileSha256": "9c30bb02ff1f776ed6a036270af63d9ad2e369c37c68440f28b1a87ad0d44891",
+          "rect": {
+            "x": 48,
+            "y": 176,
+            "w": 16,
+            "h": 16
+          },
+          "role": "unchanged original darker-grass RGB"
+        },
+        {
+          "pack": "A04",
+          "file": "building_work/A04/Pixel Crawler - Free Pack/Environment/Tilesets/Floors_Tiles.png",
+          "fileSha256": "9c30bb02ff1f776ed6a036270af63d9ad2e369c37c68440f28b1a87ad0d44891",
+          "rect": {
+            "x": 64,
+            "y": 112,
+            "w": 16,
+            "h": 16
+          },
+          "role": "native grass alpha profile only"
+        },
+        {
+          "pack": "A04",
+          "file": "building_work/A04/Pixel Crawler - Free Pack/Environment/Tilesets/Floors_Tiles.png",
+          "fileSha256": "9c30bb02ff1f776ed6a036270af63d9ad2e369c37c68440f28b1a87ad0d44891",
+          "rect": {
+            "x": 0,
+            "y": 112,
+            "w": 16,
+            "h": 16
+          },
+          "role": "native grass alpha profile only"
+        },
+        {
+          "pack": "A04",
+          "file": "building_work/A04/Pixel Crawler - Free Pack/Environment/Tilesets/Floors_Tiles.png",
+          "fileSha256": "9c30bb02ff1f776ed6a036270af63d9ad2e369c37c68440f28b1a87ad0d44891",
+          "rect": {
+            "x": 32,
+            "y": 144,
+            "w": 16,
+            "h": 16
+          },
+          "role": "native grass alpha profile only"
+        },
+        {
+          "pack": "A04",
+          "file": "building_work/A04/Pixel Crawler - Free Pack/Environment/Tilesets/Floors_Tiles.png",
+          "fileSha256": "9c30bb02ff1f776ed6a036270af63d9ad2e369c37c68440f28b1a87ad0d44891",
+          "rect": {
+            "x": 32,
+            "y": 80,
+            "w": 16,
+            "h": 16
+          },
+          "role": "native grass alpha profile only"
+        }
+      ],
+      "technicalAlpha": "Authored nonrectangular garden contour intersect native grass edge profiles and actual allowed grass pixels; no RGB modification",
+      "pixelScale": {
+        "nativeTilePx": 16,
+        "logicalTilePx": 16,
+        "exportedTilePx": 32
+      },
+      "newOriginalArtCount": 0,
+      "rgbRecolored": false,
+      "status": "candidate_private_terrain_adapter",
+      "userApproval": "pending",
+      "connectionRules": {
+        "noRoadWaterOrFarmExpansion": true,
+        "sourceEdgeProfiles": {
+          "left": [
+            3,
+            4,
+            4,
+            2,
+            3,
+            1,
+            2,
+            2,
+            2,
+            3,
+            4,
+            3,
+            4,
+            4,
+            4,
+            4
+          ],
+          "right": [
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            2,
+            3,
+            4,
+            3,
+            4,
+            4,
+            4
+          ],
+          "top": [
+            4,
+            4,
+            3,
+            3,
+            3,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "bottom": [
+            2,
+            1,
+            2,
+            2,
+            3,
+            3,
+            3,
+            4,
+            2,
+            3,
+            4,
+            4,
+            4,
+            4,
+            4,
+            3
+          ]
+        },
+        "shape": [
+          [
+            252,
+            500
+          ],
+          [
+            270,
+            486
+          ],
+          [
+            300,
+            490
+          ],
+          [
+            316,
+            512
+          ],
+          [
+            310,
+            548
+          ],
+          [
+            298,
+            572
+          ],
+          [
+            264,
+            570
+          ],
+          [
+            250,
+            546
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ov7_yard_grass_south_garden",
+      "source": {
+        "pack": "A04",
+        "file": "ov7_yard_grass_south_garden.png",
+        "url": "oakv7/yards/ov7_yard_grass_south_garden.png",
+        "hash": "15d63dc14d91c6ac94cc378e1880acf0003523c7bdd087c50a50c4e932096d8d"
+      },
+      "logicalSize": {
+        "w": 128,
+        "h": 144
+      },
+      "originalSize": {
+        "w": 256,
+        "h": 288
+      },
+      "pivot": {
+        "x": 0,
+        "y": 0
+      },
+      "collisionByDirection": {
+        "S": []
+      },
+      "supportedDirections": [
+        "S"
+      ],
+      "height": 0,
+      "renderPass": "ground",
+      "ySort": false,
+      "foreground": false,
+      "sourceParts": [
+        {
+          "pack": "A04",
+          "file": "building_work/A04/Pixel Crawler - Free Pack/Environment/Tilesets/Floors_Tiles.png",
+          "fileSha256": "9c30bb02ff1f776ed6a036270af63d9ad2e369c37c68440f28b1a87ad0d44891",
+          "rect": {
+            "x": 16,
+            "y": 176,
+            "w": 16,
+            "h": 16
+          },
+          "role": "unchanged original darker-grass RGB"
+        },
+        {
+          "pack": "A04",
+          "file": "building_work/A04/Pixel Crawler - Free Pack/Environment/Tilesets/Floors_Tiles.png",
+          "fileSha256": "9c30bb02ff1f776ed6a036270af63d9ad2e369c37c68440f28b1a87ad0d44891",
+          "rect": {
+            "x": 32,
+            "y": 176,
+            "w": 16,
+            "h": 16
+          },
+          "role": "unchanged original darker-grass RGB"
+        },
+        {
+          "pack": "A04",
+          "file": "building_work/A04/Pixel Crawler - Free Pack/Environment/Tilesets/Floors_Tiles.png",
+          "fileSha256": "9c30bb02ff1f776ed6a036270af63d9ad2e369c37c68440f28b1a87ad0d44891",
+          "rect": {
+            "x": 48,
+            "y": 176,
+            "w": 16,
+            "h": 16
+          },
+          "role": "unchanged original darker-grass RGB"
+        },
+        {
+          "pack": "A04",
+          "file": "building_work/A04/Pixel Crawler - Free Pack/Environment/Tilesets/Floors_Tiles.png",
+          "fileSha256": "9c30bb02ff1f776ed6a036270af63d9ad2e369c37c68440f28b1a87ad0d44891",
+          "rect": {
+            "x": 64,
+            "y": 112,
+            "w": 16,
+            "h": 16
+          },
+          "role": "native grass alpha profile only"
+        },
+        {
+          "pack": "A04",
+          "file": "building_work/A04/Pixel Crawler - Free Pack/Environment/Tilesets/Floors_Tiles.png",
+          "fileSha256": "9c30bb02ff1f776ed6a036270af63d9ad2e369c37c68440f28b1a87ad0d44891",
+          "rect": {
+            "x": 0,
+            "y": 112,
+            "w": 16,
+            "h": 16
+          },
+          "role": "native grass alpha profile only"
+        },
+        {
+          "pack": "A04",
+          "file": "building_work/A04/Pixel Crawler - Free Pack/Environment/Tilesets/Floors_Tiles.png",
+          "fileSha256": "9c30bb02ff1f776ed6a036270af63d9ad2e369c37c68440f28b1a87ad0d44891",
+          "rect": {
+            "x": 32,
+            "y": 144,
+            "w": 16,
+            "h": 16
+          },
+          "role": "native grass alpha profile only"
+        },
+        {
+          "pack": "A04",
+          "file": "building_work/A04/Pixel Crawler - Free Pack/Environment/Tilesets/Floors_Tiles.png",
+          "fileSha256": "9c30bb02ff1f776ed6a036270af63d9ad2e369c37c68440f28b1a87ad0d44891",
+          "rect": {
+            "x": 32,
+            "y": 80,
+            "w": 16,
+            "h": 16
+          },
+          "role": "native grass alpha profile only"
+        }
+      ],
+      "technicalAlpha": "Authored nonrectangular garden contour intersect native grass edge profiles and actual allowed grass pixels; no RGB modification",
+      "pixelScale": {
+        "nativeTilePx": 16,
+        "logicalTilePx": 16,
+        "exportedTilePx": 32
+      },
+      "newOriginalArtCount": 0,
+      "rgbRecolored": false,
+      "status": "candidate_private_terrain_adapter",
+      "userApproval": "pending",
+      "connectionRules": {
+        "noRoadWaterOrFarmExpansion": true,
+        "sourceEdgeProfiles": {
+          "left": [
+            3,
+            4,
+            4,
+            2,
+            3,
+            1,
+            2,
+            2,
+            2,
+            3,
+            4,
+            3,
+            4,
+            4,
+            4,
+            4
+          ],
+          "right": [
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            2,
+            3,
+            4,
+            3,
+            4,
+            4,
+            4
+          ],
+          "top": [
+            4,
+            4,
+            3,
+            3,
+            3,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "bottom": [
+            2,
+            1,
+            2,
+            2,
+            3,
+            3,
+            3,
+            4,
+            2,
+            3,
+            4,
+            4,
+            4,
+            4,
+            4,
+            3
+          ]
+        },
+        "shape": [
+          [
+            680,
+            668
+          ],
+          [
+            710,
+            654
+          ],
+          [
+            744,
+            670
+          ],
+          [
+            752,
+            706
+          ],
+          [
+            768,
+            732
+          ],
+          [
+            754,
+            758
+          ],
+          [
+            712,
+            764
+          ],
+          [
+            678,
+            742
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ov7_yard_grass_workshop_back",
+      "source": {
+        "pack": "A04",
+        "file": "ov7_yard_grass_workshop_back.png",
+        "url": "oakv7/yards/ov7_yard_grass_workshop_back.png",
+        "hash": "39500d4119de2de9e66ee4ee313cf6e952f33fc395a22925269d7fdadd709495"
+      },
+      "logicalSize": {
+        "w": 80,
+        "h": 112
+      },
+      "originalSize": {
+        "w": 160,
+        "h": 224
+      },
+      "pivot": {
+        "x": 0,
+        "y": 0
+      },
+      "collisionByDirection": {
+        "S": []
+      },
+      "supportedDirections": [
+        "S"
+      ],
+      "height": 0,
+      "renderPass": "ground",
+      "ySort": false,
+      "foreground": false,
+      "sourceParts": [
+        {
+          "pack": "A04",
+          "file": "building_work/A04/Pixel Crawler - Free Pack/Environment/Tilesets/Floors_Tiles.png",
+          "fileSha256": "9c30bb02ff1f776ed6a036270af63d9ad2e369c37c68440f28b1a87ad0d44891",
+          "rect": {
+            "x": 16,
+            "y": 176,
+            "w": 16,
+            "h": 16
+          },
+          "role": "unchanged original darker-grass RGB"
+        },
+        {
+          "pack": "A04",
+          "file": "building_work/A04/Pixel Crawler - Free Pack/Environment/Tilesets/Floors_Tiles.png",
+          "fileSha256": "9c30bb02ff1f776ed6a036270af63d9ad2e369c37c68440f28b1a87ad0d44891",
+          "rect": {
+            "x": 32,
+            "y": 176,
+            "w": 16,
+            "h": 16
+          },
+          "role": "unchanged original darker-grass RGB"
+        },
+        {
+          "pack": "A04",
+          "file": "building_work/A04/Pixel Crawler - Free Pack/Environment/Tilesets/Floors_Tiles.png",
+          "fileSha256": "9c30bb02ff1f776ed6a036270af63d9ad2e369c37c68440f28b1a87ad0d44891",
+          "rect": {
+            "x": 48,
+            "y": 176,
+            "w": 16,
+            "h": 16
+          },
+          "role": "unchanged original darker-grass RGB"
+        },
+        {
+          "pack": "A04",
+          "file": "building_work/A04/Pixel Crawler - Free Pack/Environment/Tilesets/Floors_Tiles.png",
+          "fileSha256": "9c30bb02ff1f776ed6a036270af63d9ad2e369c37c68440f28b1a87ad0d44891",
+          "rect": {
+            "x": 64,
+            "y": 112,
+            "w": 16,
+            "h": 16
+          },
+          "role": "native grass alpha profile only"
+        },
+        {
+          "pack": "A04",
+          "file": "building_work/A04/Pixel Crawler - Free Pack/Environment/Tilesets/Floors_Tiles.png",
+          "fileSha256": "9c30bb02ff1f776ed6a036270af63d9ad2e369c37c68440f28b1a87ad0d44891",
+          "rect": {
+            "x": 0,
+            "y": 112,
+            "w": 16,
+            "h": 16
+          },
+          "role": "native grass alpha profile only"
+        },
+        {
+          "pack": "A04",
+          "file": "building_work/A04/Pixel Crawler - Free Pack/Environment/Tilesets/Floors_Tiles.png",
+          "fileSha256": "9c30bb02ff1f776ed6a036270af63d9ad2e369c37c68440f28b1a87ad0d44891",
+          "rect": {
+            "x": 32,
+            "y": 144,
+            "w": 16,
+            "h": 16
+          },
+          "role": "native grass alpha profile only"
+        },
+        {
+          "pack": "A04",
+          "file": "building_work/A04/Pixel Crawler - Free Pack/Environment/Tilesets/Floors_Tiles.png",
+          "fileSha256": "9c30bb02ff1f776ed6a036270af63d9ad2e369c37c68440f28b1a87ad0d44891",
+          "rect": {
+            "x": 32,
+            "y": 80,
+            "w": 16,
+            "h": 16
+          },
+          "role": "native grass alpha profile only"
+        }
+      ],
+      "technicalAlpha": "Authored nonrectangular garden contour intersect native grass edge profiles and actual allowed grass pixels; no RGB modification",
+      "pixelScale": {
+        "nativeTilePx": 16,
+        "logicalTilePx": 16,
+        "exportedTilePx": 32
+      },
+      "newOriginalArtCount": 0,
+      "rgbRecolored": false,
+      "status": "candidate_private_terrain_adapter",
+      "userApproval": "pending",
+      "connectionRules": {
+        "noRoadWaterOrFarmExpansion": true,
+        "sourceEdgeProfiles": {
+          "left": [
+            3,
+            4,
+            4,
+            2,
+            3,
+            1,
+            2,
+            2,
+            2,
+            3,
+            4,
+            3,
+            4,
+            4,
+            4,
+            4
+          ],
+          "right": [
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            2,
+            3,
+            4,
+            3,
+            4,
+            4,
+            4
+          ],
+          "top": [
+            4,
+            4,
+            3,
+            3,
+            3,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "bottom": [
+            2,
+            1,
+            2,
+            2,
+            3,
+            3,
+            3,
+            4,
+            2,
+            3,
+            4,
+            4,
+            4,
+            4,
+            4,
+            3
+          ]
+        },
+        "shape": [
+          [
+            1038,
+            452
+          ],
+          [
+            1064,
+            444
+          ],
+          [
+            1086,
+            462
+          ],
+          [
+            1090,
+            494
+          ],
+          [
+            1076,
+            522
+          ],
+          [
+            1048,
+            530
+          ],
+          [
+            1032,
+            506
+          ]
+        ]
+      }
+    }
+  ],
+  "reusedAssetRegistrations": [],
+  "patches": [
+    {
+      "id": "ov7_yard_grass_inn_side",
+      "bounds": {
+        "x": 368,
+        "y": 176,
+        "w": 112,
+        "h": 176
+      },
+      "visiblePixels": 8087,
+      "terrainDraw": {
+        "image": "oakv7/yards/ov7_yard_grass_inn_side.png",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "w": 224,
+          "h": 352
+        },
+        "x": 368,
+        "y": 176,
+        "w": 112,
+        "h": 176
+      }
+    },
+    {
+      "id": "ov7_yard_grass_shop_side",
+      "bounds": {
+        "x": 576,
+        "y": 192,
+        "w": 96,
+        "h": 160
+      },
+      "visiblePixels": 5517,
+      "terrainDraw": {
+        "image": "oakv7/yards/ov7_yard_grass_shop_side.png",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "w": 192,
+          "h": 320
+        },
+        "x": 576,
+        "y": 192,
+        "w": 96,
+        "h": 160
+      }
+    },
+    {
+      "id": "ov7_yard_grass_west_garden",
+      "bounds": {
+        "x": 240,
+        "y": 464,
+        "w": 96,
+        "h": 128
+      },
+      "visiblePixels": 3835,
+      "terrainDraw": {
+        "image": "oakv7/yards/ov7_yard_grass_west_garden.png",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "w": 192,
+          "h": 256
+        },
+        "x": 240,
+        "y": 464,
+        "w": 96,
+        "h": 128
+      }
+    },
+    {
+      "id": "ov7_yard_grass_south_garden",
+      "bounds": {
+        "x": 656,
+        "y": 640,
+        "w": 128,
+        "h": 144
+      },
+      "visiblePixels": 6347,
+      "terrainDraw": {
+        "image": "oakv7/yards/ov7_yard_grass_south_garden.png",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "w": 256,
+          "h": 288
+        },
+        "x": 656,
+        "y": 640,
+        "w": 128,
+        "h": 144
+      }
+    },
+    {
+      "id": "ov7_yard_grass_workshop_back",
+      "bounds": {
+        "x": 1024,
+        "y": 432,
+        "w": 80,
+        "h": 112
+      },
+      "visiblePixels": 3095,
+      "terrainDraw": {
+        "image": "oakv7/yards/ov7_yard_grass_workshop_back.png",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "w": 160,
+          "h": 224
+        },
+        "x": 1024,
+        "y": 432,
+        "w": 80,
+        "h": 112
+      }
+    }
+  ],
+  "placedObjects": [
+    {
+      "instanceId": "ov7_yard_inn_side_bush_001",
+      "assetId": "ov4_low_bush_a04",
+      "x": 404,
+      "y": 250,
+      "solid": true,
+      "visibleAlphaExcludedFromPaths": true,
+      "zone": "inn_side"
+    },
+    {
+      "instanceId": "ov7_yard_inn_side_bush_002",
+      "assetId": "ov4_round_bush_a04",
+      "x": 432,
+      "y": 278,
+      "solid": true,
+      "visibleAlphaExcludedFromPaths": true,
+      "zone": "inn_side"
+    },
+    {
+      "instanceId": "ov7_yard_inn_side_bush_003",
+      "assetId": "ov4_low_bush_a04",
+      "x": 412,
+      "y": 312,
+      "solid": true,
+      "visibleAlphaExcludedFromPaths": true,
+      "zone": "inn_side"
+    },
+    {
+      "instanceId": "ov7_yard_shop_side_bush_004",
+      "assetId": "ov4_low_bush_a04",
+      "x": 610,
+      "y": 254,
+      "solid": true,
+      "visibleAlphaExcludedFromPaths": true,
+      "zone": "shop_side"
+    },
+    {
+      "instanceId": "ov7_yard_shop_side_bush_005",
+      "assetId": "ov4_round_bush_a04",
+      "x": 636,
+      "y": 282,
+      "solid": true,
+      "visibleAlphaExcludedFromPaths": true,
+      "zone": "shop_side"
+    },
+    {
+      "instanceId": "ov7_yard_shop_side_bush_006",
+      "assetId": "ov4_low_bush_a04",
+      "x": 618,
+      "y": 310,
+      "solid": true,
+      "visibleAlphaExcludedFromPaths": true,
+      "zone": "shop_side"
+    },
+    {
+      "instanceId": "ov7_yard_west_garden_bush_007",
+      "assetId": "ov4_low_bush_a04",
+      "x": 278,
+      "y": 522,
+      "solid": true,
+      "visibleAlphaExcludedFromPaths": true,
+      "zone": "west_garden"
+    },
+    {
+      "instanceId": "ov7_yard_west_garden_bush_008",
+      "assetId": "ov4_round_bush_a04",
+      "x": 294,
+      "y": 548,
+      "solid": true,
+      "visibleAlphaExcludedFromPaths": true,
+      "zone": "west_garden"
+    },
+    {
+      "instanceId": "ov7_yard_south_garden_bush_009",
+      "assetId": "ov4_low_bush_a04",
+      "x": 702,
+      "y": 692,
+      "solid": true,
+      "visibleAlphaExcludedFromPaths": true,
+      "zone": "south_garden"
+    },
+    {
+      "instanceId": "ov7_yard_south_garden_bush_010",
+      "assetId": "ov4_round_bush_a04",
+      "x": 736,
+      "y": 718,
+      "solid": true,
+      "visibleAlphaExcludedFromPaths": true,
+      "zone": "south_garden"
+    },
+    {
+      "instanceId": "ov7_yard_south_garden_bush_011",
+      "assetId": "ov4_low_bush_a04",
+      "x": 712,
+      "y": 746,
+      "solid": true,
+      "visibleAlphaExcludedFromPaths": true,
+      "zone": "south_garden"
+    },
+    {
+      "instanceId": "ov7_yard_workshop_back_bush_012",
+      "assetId": "ov4_low_bush_a04",
+      "x": 1060,
+      "y": 480,
+      "solid": true,
+      "visibleAlphaExcludedFromPaths": true,
+      "zone": "workshop_back"
+    },
+    {
+      "instanceId": "ov7_yard_workshop_back_bush_013",
+      "assetId": "ov4_round_bush_a04",
+      "x": 1068,
+      "y": 512,
+      "solid": true,
+      "visibleAlphaExcludedFromPaths": true,
+      "zone": "workshop_back"
+    },
+    {
+      "instanceId": "ov7_yard_inn_side_short_fence_014",
+      "assetId": "oak_fence_rail_a02",
+      "x": 398,
+      "y": 320,
+      "solid": true,
+      "visibleAlphaExcludedFromPaths": true,
+      "zone": "inn_side"
+    },
+    {
+      "instanceId": "ov7_yard_inn_side_short_fence_015",
+      "assetId": "oak_fence_rail_a02",
+      "x": 434,
+      "y": 320,
+      "solid": true,
+      "visibleAlphaExcludedFromPaths": true,
+      "zone": "inn_side"
+    },
+    {
+      "instanceId": "ov7_yard_shop_side_short_fence_016",
+      "assetId": "oak_fence_rail_a02",
+      "x": 608,
+      "y": 324,
+      "solid": true,
+      "visibleAlphaExcludedFromPaths": true,
+      "zone": "shop_side"
+    },
+    {
+      "instanceId": "ov7_yard_south_garden_short_fence_018",
+      "assetId": "oak_fence_rail_a02",
+      "x": 714,
+      "y": 760,
+      "solid": true,
+      "visibleAlphaExcludedFromPaths": true,
+      "zone": "south_garden"
+    },
+    {
+      "instanceId": "ov7_yard_inn_side_ground_plant_020",
+      "assetId": "ov4_fern_a04",
+      "x": 441,
+      "y": 224,
+      "solid": false,
+      "visibleAlphaExcludedFromPaths": true,
+      "zone": "inn_side"
+    },
+    {
+      "instanceId": "ov7_yard_inn_side_ground_plant_021",
+      "assetId": "ov4_small_sprig_a04",
+      "x": 407,
+      "y": 241,
+      "solid": false,
+      "visibleAlphaExcludedFromPaths": true,
+      "zone": "inn_side"
+    },
+    {
+      "instanceId": "ov7_yard_inn_side_ground_plant_022",
+      "assetId": "ov4_small_sprig_a04",
+      "x": 420,
+      "y": 240,
+      "solid": false,
+      "visibleAlphaExcludedFromPaths": true,
+      "zone": "inn_side"
+    },
+    {
+      "instanceId": "ov7_yard_inn_side_ground_plant_023",
+      "assetId": "ov4_small_sprig_a04",
+      "x": 385,
+      "y": 241,
+      "solid": false,
+      "visibleAlphaExcludedFromPaths": true,
+      "zone": "inn_side"
+    },
+    {
+      "instanceId": "ov7_yard_inn_side_ground_plant_024",
+      "assetId": "ov4_small_sprig_a04",
+      "x": 426,
+      "y": 304,
+      "solid": false,
+      "visibleAlphaExcludedFromPaths": true,
+      "zone": "inn_side"
+    },
+    {
+      "instanceId": "ov7_yard_inn_side_ground_plant_025",
+      "assetId": "ov4_fern_a04",
+      "x": 401,
+      "y": 216,
+      "solid": false,
+      "visibleAlphaExcludedFromPaths": true,
+      "zone": "inn_side"
+    },
+    {
+      "instanceId": "ov7_yard_inn_side_ground_plant_026",
+      "assetId": "ov4_small_sprig_a04",
+      "x": 439,
+      "y": 270,
+      "solid": false,
+      "visibleAlphaExcludedFromPaths": true,
+      "zone": "inn_side"
+    },
+    {
+      "instanceId": "ov7_yard_inn_side_ground_plant_027",
+      "assetId": "ov4_small_sprig_a04",
+      "x": 410,
+      "y": 208,
+      "solid": false,
+      "visibleAlphaExcludedFromPaths": true,
+      "zone": "inn_side"
+    },
+    {
+      "instanceId": "ov7_yard_inn_side_ground_plant_028",
+      "assetId": "ov4_small_sprig_a04",
+      "x": 428,
+      "y": 226,
+      "solid": false,
+      "visibleAlphaExcludedFromPaths": true,
+      "zone": "inn_side"
+    },
+    {
+      "instanceId": "ov7_yard_shop_side_ground_plant_029",
+      "assetId": "ov4_fern_a04",
+      "x": 607,
+      "y": 227,
+      "solid": false,
+      "visibleAlphaExcludedFromPaths": true,
+      "zone": "shop_side"
+    },
+    {
+      "instanceId": "ov7_yard_shop_side_ground_plant_030",
+      "assetId": "ov4_small_sprig_a04",
+      "x": 641,
+      "y": 269,
+      "solid": false,
+      "visibleAlphaExcludedFromPaths": true,
+      "zone": "shop_side"
+    },
+    {
+      "instanceId": "ov7_yard_shop_side_ground_plant_031",
+      "assetId": "ov4_small_sprig_a04",
+      "x": 614,
+      "y": 236,
+      "solid": false,
+      "visibleAlphaExcludedFromPaths": true,
+      "zone": "shop_side"
+    },
+    {
+      "instanceId": "ov7_yard_shop_side_ground_plant_032",
+      "assetId": "ov4_small_sprig_a04",
+      "x": 593,
+      "y": 265,
+      "solid": false,
+      "visibleAlphaExcludedFromPaths": true,
+      "zone": "shop_side"
+    },
+    {
+      "instanceId": "ov7_yard_shop_side_ground_plant_033",
+      "assetId": "ov4_small_sprig_a04",
+      "x": 613,
+      "y": 242,
+      "solid": false,
+      "visibleAlphaExcludedFromPaths": true,
+      "zone": "shop_side"
+    },
+    {
+      "instanceId": "ov7_yard_shop_side_ground_plant_034",
+      "assetId": "ov4_fern_a04",
+      "x": 612,
+      "y": 246,
+      "solid": false,
+      "visibleAlphaExcludedFromPaths": true,
+      "zone": "shop_side"
+    },
+    {
+      "instanceId": "ov7_yard_shop_side_ground_plant_035",
+      "assetId": "ov4_small_sprig_a04",
+      "x": 621,
+      "y": 302,
+      "solid": false,
+      "visibleAlphaExcludedFromPaths": true,
+      "zone": "shop_side"
+    },
+    {
+      "instanceId": "ov7_yard_shop_side_ground_plant_037",
+      "assetId": "ov4_small_sprig_a04",
+      "x": 638,
+      "y": 248,
+      "solid": false,
+      "visibleAlphaExcludedFromPaths": true,
+      "zone": "shop_side"
+    },
+    {
+      "instanceId": "ov7_yard_shop_side_ground_plant_038",
+      "assetId": "ov4_small_sprig_a04",
+      "x": 609,
+      "y": 283,
+      "solid": false,
+      "visibleAlphaExcludedFromPaths": true,
+      "zone": "shop_side"
+    },
+    {
+      "instanceId": "ov7_yard_west_garden_ground_plant_039",
+      "assetId": "ov4_fern_a04",
+      "x": 270,
+      "y": 502,
+      "solid": false,
+      "visibleAlphaExcludedFromPaths": true,
+      "zone": "west_garden"
+    },
+    {
+      "instanceId": "ov7_yard_west_garden_ground_plant_040",
+      "assetId": "ov4_small_sprig_a04",
+      "x": 305,
+      "y": 538,
+      "solid": false,
+      "visibleAlphaExcludedFromPaths": true,
+      "zone": "west_garden"
+    },
+    {
+      "instanceId": "ov7_yard_west_garden_ground_plant_041",
+      "assetId": "ov4_small_sprig_a04",
+      "x": 273,
+      "y": 530,
+      "solid": false,
+      "visibleAlphaExcludedFromPaths": true,
+      "zone": "west_garden"
+    },
+    {
+      "instanceId": "ov7_yard_west_garden_ground_plant_042",
+      "assetId": "ov4_small_sprig_a04",
+      "x": 257,
+      "y": 538,
+      "solid": false,
+      "visibleAlphaExcludedFromPaths": true,
+      "zone": "west_garden"
+    },
+    {
+      "instanceId": "ov7_yard_west_garden_ground_plant_043",
+      "assetId": "ov4_small_sprig_a04",
+      "x": 285,
+      "y": 557,
+      "solid": false,
+      "visibleAlphaExcludedFromPaths": true,
+      "zone": "west_garden"
+    },
+    {
+      "instanceId": "ov7_yard_west_garden_ground_plant_044",
+      "assetId": "ov4_fern_a04",
+      "x": 296,
+      "y": 521,
+      "solid": false,
+      "visibleAlphaExcludedFromPaths": true,
+      "zone": "west_garden"
+    },
+    {
+      "instanceId": "ov7_yard_west_garden_ground_plant_045",
+      "assetId": "ov4_small_sprig_a04",
+      "x": 298,
+      "y": 561,
+      "solid": false,
+      "visibleAlphaExcludedFromPaths": true,
+      "zone": "west_garden"
+    },
+    {
+      "instanceId": "ov7_yard_west_garden_ground_plant_046",
+      "assetId": "ov4_small_sprig_a04",
+      "x": 296,
+      "y": 494,
+      "solid": false,
+      "visibleAlphaExcludedFromPaths": true,
+      "zone": "west_garden"
+    },
+    {
+      "instanceId": "ov7_yard_west_garden_ground_plant_047",
+      "assetId": "ov4_small_sprig_a04",
+      "x": 273,
+      "y": 527,
+      "solid": false,
+      "visibleAlphaExcludedFromPaths": true,
+      "zone": "west_garden"
+    },
+    {
+      "instanceId": "ov7_yard_south_garden_ground_plant_048",
+      "assetId": "ov4_fern_a04",
+      "x": 728,
+      "y": 744,
+      "solid": false,
+      "visibleAlphaExcludedFromPaths": true,
+      "zone": "south_garden"
+    },
+    {
+      "instanceId": "ov7_yard_south_garden_ground_plant_049",
+      "assetId": "ov4_small_sprig_a04",
+      "x": 746,
+      "y": 703,
+      "solid": false,
+      "visibleAlphaExcludedFromPaths": true,
+      "zone": "south_garden"
+    },
+    {
+      "instanceId": "ov7_yard_south_garden_ground_plant_050",
+      "assetId": "ov4_small_sprig_a04",
+      "x": 687,
+      "y": 682,
+      "solid": false,
+      "visibleAlphaExcludedFromPaths": true,
+      "zone": "south_garden"
+    },
+    {
+      "instanceId": "ov7_yard_south_garden_ground_plant_051",
+      "assetId": "ov4_small_sprig_a04",
+      "x": 731,
+      "y": 705,
+      "solid": false,
+      "visibleAlphaExcludedFromPaths": true,
+      "zone": "south_garden"
+    },
+    {
+      "instanceId": "ov7_yard_south_garden_ground_plant_052",
+      "assetId": "ov4_small_sprig_a04",
+      "x": 726,
+      "y": 679,
+      "solid": false,
+      "visibleAlphaExcludedFromPaths": true,
+      "zone": "south_garden"
+    },
+    {
+      "instanceId": "ov7_yard_south_garden_ground_plant_053",
+      "assetId": "ov4_fern_a04",
+      "x": 707,
+      "y": 735,
+      "solid": false,
+      "visibleAlphaExcludedFromPaths": true,
+      "zone": "south_garden"
+    },
+    {
+      "instanceId": "ov7_yard_south_garden_ground_plant_054",
+      "assetId": "ov4_small_sprig_a04",
+      "x": 683,
+      "y": 719,
+      "solid": false,
+      "visibleAlphaExcludedFromPaths": true,
+      "zone": "south_garden"
+    },
+    {
+      "instanceId": "ov7_yard_south_garden_ground_plant_055",
+      "assetId": "ov4_small_sprig_a04",
+      "x": 699,
+      "y": 665,
+      "solid": false,
+      "visibleAlphaExcludedFromPaths": true,
+      "zone": "south_garden"
+    },
+    {
+      "instanceId": "ov7_yard_south_garden_ground_plant_056",
+      "assetId": "ov4_small_sprig_a04",
+      "x": 700,
+      "y": 711,
+      "solid": false,
+      "visibleAlphaExcludedFromPaths": true,
+      "zone": "south_garden"
+    },
+    {
+      "instanceId": "ov7_yard_workshop_back_ground_plant_057",
+      "assetId": "ov4_fern_a04",
+      "x": 1049,
+      "y": 509,
+      "solid": false,
+      "visibleAlphaExcludedFromPaths": true,
+      "zone": "workshop_back"
+    },
+    {
+      "instanceId": "ov7_yard_workshop_back_ground_plant_058",
+      "assetId": "ov4_small_sprig_a04",
+      "x": 1085,
+      "y": 494,
+      "solid": false,
+      "visibleAlphaExcludedFromPaths": true,
+      "zone": "workshop_back"
+    },
+    {
+      "instanceId": "ov7_yard_workshop_back_ground_plant_059",
+      "assetId": "ov4_small_sprig_a04",
+      "x": 1042,
+      "y": 497,
+      "solid": false,
+      "visibleAlphaExcludedFromPaths": true,
+      "zone": "workshop_back"
+    },
+    {
+      "instanceId": "ov7_yard_workshop_back_ground_plant_060",
+      "assetId": "ov4_small_sprig_a04",
+      "x": 1052,
+      "y": 525,
+      "solid": false,
+      "visibleAlphaExcludedFromPaths": true,
+      "zone": "workshop_back"
+    },
+    {
+      "instanceId": "ov7_yard_workshop_back_ground_plant_061",
+      "assetId": "ov4_small_sprig_a04",
+      "x": 1057,
+      "y": 461,
+      "solid": false,
+      "visibleAlphaExcludedFromPaths": true,
+      "zone": "workshop_back"
+    },
+    {
+      "instanceId": "ov7_yard_workshop_back_ground_plant_062",
+      "assetId": "ov4_fern_a04",
+      "x": 1043,
+      "y": 462,
+      "solid": false,
+      "visibleAlphaExcludedFromPaths": true,
+      "zone": "workshop_back"
+    },
+    {
+      "instanceId": "ov7_yard_workshop_back_ground_plant_063",
+      "assetId": "ov4_small_sprig_a04",
+      "x": 1077,
+      "y": 479,
+      "solid": false,
+      "visibleAlphaExcludedFromPaths": true,
+      "zone": "workshop_back"
+    },
+    {
+      "instanceId": "ov7_yard_workshop_back_ground_plant_064",
+      "assetId": "ov4_small_sprig_a04",
+      "x": 1064,
+      "y": 519,
+      "solid": false,
+      "visibleAlphaExcludedFromPaths": true,
+      "zone": "workshop_back"
+    },
+    {
+      "instanceId": "ov7_yard_workshop_back_ground_plant_065",
+      "assetId": "ov4_small_sprig_a04",
+      "x": 1056,
+      "y": 495,
+      "solid": false,
+      "visibleAlphaExcludedFromPaths": true,
+      "zone": "workshop_back"
+    }
+  ],
+  "skippedPlacements": [
+    {
+      "assetId": "oak_fence_rail_a02",
+      "requested": [
+        636,
+        324
+      ],
+      "zone": "shop_side",
+      "reason": "protected terrain, architecture, source-alpha or collider exclusion"
+    },
+    {
+      "assetId": "oak_fence_rail_a02",
+      "requested": [
+        730,
+        752
+      ],
+      "zone": "south_garden",
+      "reason": "protected terrain, architecture, source-alpha or collider exclusion"
+    },
+    {
+      "assetId": "ov4_small_sprig_a04",
+      "requested": [
+        608,
+        322
+      ],
+      "zone": "shop_side",
+      "reason": "protected terrain, architecture, source-alpha or collider exclusion"
+    }
+  ],
+  "protectedCorridors": [
+    {
+      "id": "inn_street",
+      "points": [
+        [
+          424,
+          408
+        ],
+        [
+          496,
+          394
+        ],
+        [
+          590,
+          394
+        ],
+        [
+          672,
+          408
+        ],
+        [
+          754,
+          406
+        ],
+        [
+          828,
+          410
+        ],
+        [
+          944,
+          424
+        ]
+      ],
+      "halfWidth": 13
+    },
+    {
+      "id": "inn_door",
+      "points": [
+        [
+          544,
+          376
+        ],
+        [
+          544,
+          396
+        ]
+      ],
+      "halfWidth": 10
+    },
+    {
+      "id": "shop_door",
+      "points": [
+        [
+          768,
+          376
+        ],
+        [
+          768,
+          406
+        ]
+      ],
+      "halfWidth": 10
+    },
+    {
+      "id": "well_connector",
+      "points": [
+        [
+          692,
+          416
+        ],
+        [
+          692,
+          472
+        ],
+        [
+          680,
+          496
+        ],
+        [
+          676,
+          536
+        ],
+        [
+          700,
+          552
+        ],
+        [
+          776,
+          552
+        ],
+        [
+          800,
+          576
+        ]
+      ],
+      "halfWidth": 11
+    },
+    {
+      "id": "pond_walk",
+      "points": [
+        [
+          384,
+          728
+        ],
+        [
+          384,
+          752
+        ],
+        [
+          328,
+          800
+        ],
+        [
+          304,
+          816
+        ]
+      ],
+      "halfWidth": 13
+    },
+    {
+      "id": "pond_bench_approach",
+      "points": [
+        [
+          352,
+          780
+        ],
+        [
+          336,
+          788
+        ],
+        [
+          312,
+          788
+        ]
+      ],
+      "halfWidth": 9
+    }
+  ],
+  "doorApproaches": [
+    [
+      544,
+      376,
+      408
+    ],
+    [
+      768,
+      376,
+      408
+    ],
+    [
+      944,
+      632,
+      664
+    ],
+    [
+      400,
+      632,
+      664
+    ],
+    [
+      640,
+      776,
+      808
+    ]
+  ],
+  "farmBuffers": [
+    {
+      "x": 272,
+      "y": 592,
+      "w": 64,
+      "h": 64
+    },
+    {
+      "x": 520,
+      "y": 768,
+      "w": 64,
+      "h": 64
+    },
+    {
+      "x": 928,
+      "y": 192,
+      "w": 80,
+      "h": 64
+    }
+  ],
+  "oldImageKeysPreserved": 433,
+  "sourcePng": "building_work/A04/Pixel Crawler - Free Pack/Environment/Tilesets/Floors_Tiles.png",
+  "sourcePngSha256": "9c30bb02ff1f776ed6a036270af63d9ad2e369c37c68440f28b1a87ad0d44891",
+  "sourceArchiveSha256": "d704da1ace748ae5d6dd26a2e821e88ab0b3192b456e708f2140645f1660d36b",
+  "newOriginalArtCount": 0,
+  "rgbRecolored": false,
+  "userApproval": "pending",
+  "visualReview": "pending",
+  "runtimeReview": "pending",
+  "browserVerified": false,
+  "terrainDraws": [
+    {
+      "image": "oakv7/yards/ov7_yard_grass_inn_side.png",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 224,
+        "h": 352
+      },
+      "x": 368,
+      "y": 176,
+      "w": 112,
+      "h": 176
+    },
+    {
+      "image": "oakv7/yards/ov7_yard_grass_shop_side.png",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 192,
+        "h": 320
+      },
+      "x": 576,
+      "y": 192,
+      "w": 96,
+      "h": 160
+    },
+    {
+      "image": "oakv7/yards/ov7_yard_grass_west_garden.png",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 192,
+        "h": 256
+      },
+      "x": 240,
+      "y": 464,
+      "w": 96,
+      "h": 128
+    },
+    {
+      "image": "oakv7/yards/ov7_yard_grass_south_garden.png",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 288
+      },
+      "x": 656,
+      "y": 640,
+      "w": 128,
+      "h": 144
+    },
+    {
+      "image": "oakv7/yards/ov7_yard_grass_workshop_back.png",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 224
+      },
+      "x": 1024,
+      "y": 432,
+      "w": 80,
+      "h": 112
+    }
+  ],
+  "opaqueExclusionRule": "New patch alpha is zero outside original meadow_grass/path none/water none cells, actual non-base terrain alpha, six corridors with4px margin, five door approaches and three farm6px buffers. Every added object opaque pixel must pass the same grass/corridor checks plus actual architecture alpha with2px clearance.",
+  "frozenV6BundleSha256": "0ca3228009b364f6691057cf0fbfb4d4037ba91af6e56f35009bc3e28f7decac"
+}
