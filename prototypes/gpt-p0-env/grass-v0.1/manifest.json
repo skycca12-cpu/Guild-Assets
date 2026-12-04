@@ -1,0 +1,141 @@
+{
+  "id": "gpt-p0-grass-v0.1",
+  "group": "ENV-GRASS",
+  "owner": "GPT",
+  "status": "candidate-needs-visual-improvement",
+  "contract": "provisional; C-EDITOR-01 not verified",
+  "mapTileLogicalPx": 16,
+  "mapTileSourcePx": 32,
+  "source": "https://github.com/skycca12-cpu/Dungeon-Guild-Game/blob/251ba4adf92f7a7ba740c7538dc9fcf8db29bd79/qa/c-map-01/shared-nature/c-env-01/png/grass-lit.png",
+  "sourceBlob": "4c293fcb33cf93056e6c69a916fe3d31ac12d352",
+  "assets": [
+    {
+      "assetId": "gpt-p0.grass-lush-a",
+      "file": "grass-lush-a.png",
+      "family": "grass-lush",
+      "variant": "a",
+      "sourceSize": [
+        32,
+        32
+      ],
+      "logicalSize": [
+        16,
+        16
+      ],
+      "pivot": [
+        8,
+        16
+      ],
+      "footprintTiles": [
+        1,
+        1
+      ],
+      "collision": {
+        "policy": "inherit-map",
+        "polygon": null
+      },
+      "heightPolicy": "inherit-map",
+      "renderPass": "ground",
+      "season": "temperate-standard",
+      "state": "static",
+      "connection": {
+        "role": "grass fill",
+        "edgePolicy": "outermost pixels exactly preserved from grass-lit"
+      },
+      "sha256": "538dbb71c0f74d0634ca82f3c1c60edd0ce977715e1441485c2eabe510a120d6",
+      "license": "Internal project art derived from existing project PNG with new hand-authored pixel clusters."
+    },
+    {
+      "assetId": "gpt-p0.grass-lush-b",
+      "file": "grass-lush-b.png",
+      "family": "grass-lush",
+      "variant": "b",
+      "sourceSize": [
+        32,
+        32
+      ],
+      "logicalSize": [
+        16,
+        16
+      ],
+      "pivot": [
+        8,
+        16
+      ],
+      "footprintTiles": [
+        1,
+        1
+      ],
+      "collision": {
+        "policy": "inherit-map",
+        "polygon": null
+      },
+      "heightPolicy": "inherit-map",
+      "renderPass": "ground",
+      "season": "temperate-standard",
+      "state": "static",
+      "connection": {
+        "role": "grass fill",
+        "edgePolicy": "outermost pixels exactly preserved from grass-lit"
+      },
+      "sha256": "403ca2170e6ad21010260676d7877a3aeb809f64fc4edbf3eb9d76acc43e941c",
+      "license": "Internal project art derived from existing project PNG with new hand-authored pixel clusters."
+    }
+  ],
+  "qa": {
+    "dimensions": "32x32 RGB",
+    "changedPixels": [
+      119,
+      109
+    ],
+    "outermostEdgeVsBase": "all identical for both",
+    "mixedLayout": [
+      [
+        0,
+        1,
+        2,
+        0,
+        1,
+        0
+      ],
+      [
+        2,
+        1,
+        0,
+        2,
+        1,
+        2
+      ],
+      [
+        1,
+        2,
+        2,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        2,
+        2,
+        1
+      ],
+      [
+        1,
+        2,
+        1,
+        1,
+        0,
+        2
+      ]
+    ],
+    "visual": "6x5 mixed board inspected at 4x. No added straight tile border; repeating tuft rhythm remains visible, density/variation need improvement. Not a high-quality pass.",
+    "gameRuntime": "not tested",
+    "editorImport": "not tested",
+    "independentReview": "pending",
+    "userApproval": "pending",
+    "counting": "2 variations of one candidate family; zero final approved designs"
+  }
+}
