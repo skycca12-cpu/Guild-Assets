@@ -126,6 +126,57 @@ function connectivity(api){
   elements.get('undo-btn').click();assert.equal(api.exportDocument().objects.find(o=>o.instanceId===pick.o.instanceId).x,pick.o.x);
   elements.get('redo-btn').click();assert.equal(api.exportDocument().objects.find(o=>o.instanceId===pick.o.instanceId).x,pick.o.x+16);
   tests.push('Actual editor controls undo and redo placement');
+  // Regression: a building's shadow and original entry anchor must be edited as one group.
+  const beforeHallEdits=JSON.parse(JSON.stringify(api.exportDocument()));
+  const hallId='estate_guild_hall',shadowId='estate_guild_ground_shadow',portalId='portal_estate_to_guild_interior';
+  function assertHallGroup(id,x,y,hasPortal){
+    const d=api.exportDocument(),h=d.objects.find(o=>o.instanceId===id);
+    assert.ok(h);assert.equal(h.x,x);assert.equal(h.y,y);
+    const children=d.objects.filter(o=>o.state==='attached:'+id);
+    assert.equal(children.length,1,'A hall must have exactly one attached shadow.');
+    assert.equal(children[0].assetId,'estate_hall_ground_shadow_a04');assert.equal(children[0].x,x);assert.equal(children[0].y,y);
+    if(hasPortal){const p=d.portals.find(p=>p.id===portalId);assert.ok(p);assert.equal(p.x,x);assert.equal(p.y,y+11);}
+    return {h,shadow:children[0]};
+  }
+  const originalHall=beforeHallEdits.objects.find(o=>o.instanceId===hallId);
+  assertHallGroup(hallId,originalHall.x,originalHall.y,true);
+  assert.equal(api.select(shadowId),false,'A shadow is never an independent editor selection.');
+  assert.ok(elements.get('palette').options.every(o=>o.value!=='estate_hall_ground_shadow_a04'),'Attached shadows must not appear in the placement palette.');
+  assert.notEqual(api.pick(originalHall.x+20,originalHall.y+7),shadowId,'Ground shadow pixels may not be picked independently.');
+  api.select(hallId);elements.get('edit-x').value=originalHall.x+32;elements.get('edit-y').value=originalHall.y+16;elements.get('position-btn').click();
+  assertHallGroup(hallId,originalHall.x+32,originalHall.y+16,true);
+  elements.get('undo-btn').click();assertHallGroup(hallId,originalHall.x,originalHall.y,true);
+  elements.get('redo-btn').click();assertHallGroup(hallId,originalHall.x+32,originalHall.y+16,true);
+  // The pointermove assertion is deliberately before pointerup: no lagging shadow while dragging.
+  let h=api.exportDocument().objects.find(o=>o.instanceId===hallId),px=h.x-35,py=h.y-60;
+  assert.equal(api.pick(px,py),hallId);env.pointer('pointerdown',px,py);env.pointer('pointermove',px+16,py+8);
+  assertHallGroup(hallId,h.x+16,h.y+8,true);env.pointer('pointerup',px+16,py+8);
+  const movedHall=api.exportDocument().objects.find(o=>o.instanceId===hallId);
+  tests.push('Hall coordinate edit and in-progress drag move shadow and door portal; undo/redo preserve group');
+  const groupedExport=JSON.parse(JSON.stringify(api.exportDocument()));api.restore(groupedExport);
+  assertHallGroup(hallId,movedHall.x,movedHall.y,true);assert.deepEqual(JSON.parse(JSON.stringify(api.exportDocument())),groupedExport);
+  api.save();env=await boot();({api,elements}=env);assertHallGroup(hallId,movedHall.x,movedHall.y,true);
+  elements.get('edit-btn').click();elements.get('overview-btn').click();env.frame(1050);
+  tests.push('Hall attachment metadata survives JSON import and saved fresh-runtime reload');
+  api.select(hallId);elements.get('duplicate-btn').click();
+  const copiedId=api.snapshot().selected,copied=assertHallGroup(copiedId,movedHall.x+16,movedHall.y+16,false);
+  assert.equal(copied.h.state,'decor-copy');assert.equal(copied.h.entryTarget,undefined);
+  assert.equal(api.exportDocument().portals.filter(p=>p.targetRegionId==='adventurer_guild').length,1,'Decor copies must not duplicate the original interior portal.');
+  elements.get('delete-btn').click();assert.equal(api.exportDocument().objects.some(o=>o.instanceId===copiedId||o.state==='attached:'+copiedId),false);
+  assertHallGroup(hallId,movedHall.x,movedHall.y,true);
+  elements.get('undo-btn').click();assertHallGroup(copiedId,movedHall.x+16,movedHall.y+16,false);
+  elements.get('redo-btn').click();assert.equal(api.exportDocument().objects.some(o=>o.state==='attached:'+copiedId),false);
+  api.select(hallId);elements.get('delete-btn').click();
+  assert.equal(api.exportDocument().objects.some(o=>o.instanceId===hallId||o.instanceId===shadowId),false);
+  assert.equal(api.exportDocument().portals.some(p=>p.id===portalId),false);
+  elements.get('undo-btn').click();assertHallGroup(hallId,movedHall.x,movedHall.y,true);
+  elements.get('redo-btn').click();assert.equal(api.exportDocument().portals.some(p=>p.id===portalId),false);
+  elements.get('palette').value='estate_guild_hall_a04';elements.get('add-btn').click();
+  const placedId=api.snapshot().selected,placed=api.exportDocument().objects.find(o=>o.instanceId===placedId);
+  assertHallGroup(placedId,placed.x,placed.y,false);assert.equal(placed.state,'decor-copy');assert.equal(api.exportDocument().portals.some(p=>p.id===portalId),false);
+  elements.get('delete-btn').click();assert.equal(api.exportDocument().objects.some(o=>o.assetId==='estate_hall_ground_shadow_a04'),false);
+  tests.push('Hall duplicate/add include one shadow; delete removes attachments; only the original hall owns a door portal');
+  api.restore(beforeHallEdits);
   const singleDir=api.exportDocument().objects.find(o=>bundle.assets.find(a=>a.id===o.assetId)?.supportedDirections.length===1);assert.ok(singleDir);
   api.select(singleDir.instanceId);assert.equal(elements.get('rotate-btn').disabled,true);elements.get('rotate-btn').click();
   assert.equal(api.exportDocument().objects.find(o=>o.instanceId===singleDir.instanceId).direction,singleDir.direction);tests.push('Unsupported facing directions remain disabled and cannot rotate the sprite');

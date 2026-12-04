@@ -27,6 +27,57 @@
   };
   const categories={terrain:'지형',elevation:'절벽·계단',water:'물·다리',nature:'나무·식생',architecture:'건물·구조물',props:'생활 소품',farm:'농사',npc:'인물',creature:'생물',gatherable:'정리·채집',portal_event:'이동·이벤트',fx:'효과'};
   const resourceNames={wood:'목재',stone:'돌',fiber:'풀'};
+  // Candidate-only attachment contract. Serialize the parent in the child's state
+  // so a saved/imported/duplicated hall keeps its shadow, without modifying the bundle.
+  const HALL_ASSET='estate_guild_hall_a04', SHADOW_ASSET='estate_hall_ground_shadow_a04';
+  const ORIGINAL_HALL='estate_guild_hall', ORIGINAL_SHADOW='estate_guild_ground_shadow';
+  const INTERIOR_PORTAL='portal_estate_to_guild_interior', ATTACHED='attached:';
+  const initialHall=initial.objects.find(o=>o.instanceId===ORIGINAL_HALL);
+  const initialShadow=initial.objects.find(o=>o.instanceId===ORIGINAL_SHADOW);
+  const initialDoor=initial.portals.find(p=>p.id===INTERIOR_PORTAL);
+  const shadowOffset={x:(initialShadow?.x||0)-(initialHall?.x||0),y:(initialShadow?.y||0)-(initialHall?.y||0)};
+  const doorOffset={x:(initialDoor?.x||0)-(initialHall?.x||0),y:(initialDoor?.y||0)-(initialHall?.y||0)};
+  let instanceSequence=0;
+  function isAttachment(o){return o.assetId===SHADOW_ASSET||o.state?.startsWith(ATTACHED);}
+  function uniqueInstanceId(prefix,d=doc){let id=prefix;while(d.objects.some(o=>o.instanceId===id))id=`${prefix}_${++instanceSequence}`;return id;}
+  function syncHallAttachments(d=doc){
+    const halls=d.objects.filter(o=>o.assetId===HALL_ASSET);
+    const parents=new Map(halls.map(o=>[o.instanceId,o]));
+    // Drop detached shadows, including remnants from older candidate saves.
+    d.objects=d.objects.filter(o=>{
+      if(o.assetId!==SHADOW_ASSET)return true;
+      const parentId=o.state?.startsWith(ATTACHED)?o.state.slice(ATTACHED.length):o.instanceId===ORIGINAL_SHADOW?ORIGINAL_HALL:null;
+      return parentId&&parents.has(parentId);
+    });
+    for(const hall of halls){
+      if(hall.instanceId===ORIGINAL_HALL&&initialDoor){
+        hall.x=clamp(hall.x,Math.max(0,-doorOffset.x),Math.min(W,W-doorOffset.x));
+        hall.y=clamp(hall.y,Math.max(0,-doorOffset.y),Math.min(H,H-doorOffset.y));
+      }
+      let shadow=d.objects.find(o=>o.assetId===SHADOW_ASSET&&(o.state===ATTACHED+hall.instanceId||(hall.instanceId===ORIGINAL_HALL&&o.instanceId===ORIGINAL_SHADOW)));
+      if(!shadow&&initialShadow){
+        shadow=clone(initialShadow);
+        shadow.instanceId=uniqueInstanceId(hall.instanceId===ORIGINAL_HALL?ORIGINAL_SHADOW:`${hall.instanceId}_shadow`,d);
+        d.objects.push(shadow);
+      }
+      if(shadow){
+        shadow.state=ATTACHED+hall.instanceId;shadow.x=hall.x+shadowOffset.x;shadow.y=hall.y+shadowOffset.y;
+        shadow.z=hall.z;shadow.direction=hall.direction;shadow.solid=false;
+        if(hall.flipX!==undefined)shadow.flipX=hall.flipX;else delete shadow.flipX;
+        // Keep exactly one shadow for this parent even if an imported file contains duplicates.
+        d.objects=d.objects.filter(o=>o===shadow||o.assetId!==SHADOW_ASSET||o.state!==ATTACHED+hall.instanceId);
+      }
+    }
+    const mainHall=parents.get(ORIGINAL_HALL);
+    if(!mainHall)d.portals=d.portals.filter(p=>p.id!==INTERIOR_PORTAL);
+    else if(initialDoor){
+      let portal=d.portals.find(p=>p.id===INTERIOR_PORTAL);
+      if(!portal){portal=clone(initialDoor);d.portals.push(portal);}
+      portal.x=mainHall.x+doorOffset.x;portal.y=mainHall.y+doorOffset.y;
+    }
+  }
+  function movePlacement(o,x,y){o.x=clamp(x,0,W);o.y=clamp(y,0,H);syncHallAttachments();}
+  function makeDecorHall(o){o.state='decor-copy';o.label='길드 본관 (장식 배치)';delete o.entryTarget;delete o.behaviorRef;delete o.questRef;delete o.resourceRef;}
   const refUrl = ref => typeof ref === 'string' ? ref : ref?.url;
   function imageFor(key) { return imageCache.get(key); }
   function assetSprite(a, o={direction:'S'}) {
@@ -50,7 +101,7 @@
   function toast(s,ms=3200) { $('toast').textContent=s;$('toast').classList.add('visible');clearTimeout(state.toastTimer);state.toastTimer=setTimeout(()=>$('toast').classList.remove('visible'),ms); }
   function setCounts() { const entries=Object.entries(state.resources).filter(([,n])=>n>0);$('count-text').textContent=entries.length ? entries.map(([k,v])=>`${resourceNames[k]||k} ${v}`).join(' · ') : '—'; }
   function checkpoint() {state.history.push(clone(doc));if(state.history.length>40)state.history.shift();state.redo=[];}
-  function changed() {doc.revision=(doc.revision||0)+1;doc.status='candidate';doc.updatedAt=new Date().toISOString();state.saved=false;rebuildRequiredVersions();updateSelection();}
+  function changed() {syncHallAttachments();doc.revision=(doc.revision||0)+1;doc.status='candidate';doc.updatedAt=new Date().toISOString();state.saved=false;rebuildRequiredVersions();updateSelection();}
   function rebuildRequiredVersions() {doc.requiredAssetVersions=Object.fromEntries([...new Set(doc.objects.map(o=>o.assetId))].map(id=>[id,assets.get(id)?.version||1]));}
   function validateDocument(d) {
     const errors=[];
@@ -80,7 +131,7 @@
     const errs=validateDocument(d);if(errs.length)throw new Error(errs.join('\n'));
     // Atlas terrain belongs to this candidate. Reject a mismatched tile layout instead of silently displaying stale ground.
     for(const k of ['ground','water','path','elevation'])if(JSON.stringify(d[k])!==JSON.stringify(initial[k]))throw new Error('이 파일에서는 오브젝트 배치를 불러올 수 있습니다. 다른 지형 레이어는 해당 맵의 아틀라스 데이터가 함께 필요합니다.');
-    doc=clone(d);doc.status='candidate';
+    doc=clone(d);doc.status='candidate';syncHallAttachments();rebuildRequiredVersions();
     state.cleared=new Set(Array.isArray(s.cleared)?s.cleared.filter(id=>doc.objects.some(o=>o.instanceId===id)):[]);
     state.resources={wood:0,stone:0,fiber:0,...s.resources};
     const p=s.player;
@@ -245,7 +296,7 @@
   function hitObject(x,y) {
     const sorted=visibleObjects().slice().sort((a,b)=>(b.z||0)-(a.z||0)||b.y-a.y);
     for(const o of sorted){
-      const a=assets.get(o.assetId);if(!a)continue;const b=bounds(o,a);
+      const a=assets.get(o.assetId);if(!a||isAttachment(o))continue;const b=bounds(o,a);
       if(x<b.x||y<b.y||x>b.x+b.w||y>b.y+b.h)continue;
       const s=assetSprite(a,o),key=s.url||a.source.url,img=imageFor(key);if(!img)continue;
       const r=s.rect||a.source.rect||{x:0,y:0,w:img.naturalWidth,h:img.naturalHeight};
@@ -269,15 +320,15 @@
     $('undo-btn').disabled=state.history.length===0;$('redo-btn').disabled=state.redo.length===0;
   }
   function setEdit(on){state.edit=on;state.keys.clear();$('editor').classList.toggle('open',on);$('edit-btn').classList.toggle('active',on);$('edit-btn').textContent=on?'걷기 모드':'배치 편집';$('help').innerHTML=on?'클릭·드래그 배치 &nbsp; <kbd>Space</kbd>+드래그 화면 이동 &nbsp; <kbd>Delete</kbd> 삭제':'<kbd>WASD</kbd><kbd>↑↓←→</kbd> 이동 &nbsp; <kbd>E</kbd> 살펴보기·정리 &nbsp; <kbd>Shift</kbd> 달리기';updateSelection();canvas.focus();}
-  function duplicate(){const o=objById(state.selected);if(!o)return;checkpoint();const n=clone(o);n.instanceId=`${o.assetId}_copy_${Date.now().toString(36)}`;n.x=clamp(n.x+16,0,W);n.y=clamp(n.y+16,0,H);doc.objects.push(n);state.selected=n.instanceId;changed();}
-  function removeSelected(){const o=objById(state.selected);if(!o)return;checkpoint();doc.objects=doc.objects.filter(x=>x.instanceId!==o.instanceId);state.selected=null;changed();}
+  function duplicate(){const o=objById(state.selected);if(!o||isAttachment(o))return;checkpoint();const n=clone(o);n.instanceId=uniqueInstanceId(`${o.assetId}_copy_${Date.now().toString(36)}`);n.x=clamp(n.x+16,0,W);n.y=clamp(n.y+16,0,H);if(n.assetId===HALL_ASSET)makeDecorHall(n);doc.objects.push(n);state.selected=n.instanceId;changed();}
+  function removeSelected(){const o=objById(state.selected);if(!o||isAttachment(o))return;checkpoint();doc.objects=doc.objects.filter(x=>x.instanceId!==o.instanceId&&x.state!==ATTACHED+o.instanceId);state.selected=null;changed();}
   function rotate(){const o=objById(state.selected);if(!o)return;const a=assets.get(o.assetId),dirs=a.supportedDirections.filter(d=>a.directionalSprites[d]);if(dirs.length<2){toast('이 원본에는 다른 방향 이미지가 없습니다.');return;}checkpoint();o.direction=dirs[(dirs.indexOf(o.direction)+1)%dirs.length];changed();}
   function populatePalette(){
-    const cats=[...new Set(B.assets.map(a=>a.category))];for(const c of cats){const o=document.createElement('option');o.value=c;o.textContent=categories[c]||c;$('palette-category').append(o);}
+    const cats=[...new Set(B.assets.filter(a=>a.id!==SHADOW_ASSET).map(a=>a.category))];for(const c of cats){const o=document.createElement('option');o.value=c;o.textContent=categories[c]||c;$('palette-category').append(o);}
     updatePalette();
   }
-  function updatePalette(){const select=$('palette');select.textContent='';for(const a of B.assets.filter(a=>$('palette-category').value==='all'||a.category===$('palette-category').value)){const o=document.createElement('option');o.value=a.id;o.textContent=a.name;select.append(o);}if(select.options.length)select.selectedIndex=0;}
-  function addAsset(){const a=assets.get($('palette').value);if(!a)return;checkpoint();const viewW=(canvas.clientWidth-304)/state.camera.zoom;const x=clamp(Math.round((state.camera.x+viewW/2)/16)*16,0,W),y=clamp(Math.round((state.camera.y+state.camera.h/2)/16)*16,0,H);const o={instanceId:`${a.id}_placed_${Date.now().toString(36)}`,assetId:a.id,assetVersion:a.version,x,y,z:0,direction:a.supportedDirections[0],layerGroup:a.layerGroup};doc.objects.push(o);state.selected=o.instanceId;changed();toast('새 에셋을 화면 가운데에 놓았어요.');}
+  function updatePalette(){const select=$('palette');select.textContent='';for(const a of B.assets.filter(a=>a.id!==SHADOW_ASSET&&($('palette-category').value==='all'||a.category===$('palette-category').value))){const o=document.createElement('option');o.value=a.id;o.textContent=a.name;select.append(o);}if(select.options.length)select.selectedIndex=0;}
+  function addAsset(){const a=assets.get($('palette').value);if(!a||a.id===SHADOW_ASSET)return;checkpoint();const viewW=(canvas.clientWidth-304)/state.camera.zoom;const x=clamp(Math.round((state.camera.x+viewW/2)/16)*16,0,W),y=clamp(Math.round((state.camera.y+state.camera.h/2)/16)*16,0,H);const o={instanceId:uniqueInstanceId(`${a.id}_placed_${Date.now().toString(36)}`),assetId:a.id,assetVersion:a.version,x,y,z:0,direction:a.supportedDirections[0],layerGroup:a.layerGroup};if(a.id===HALL_ASSET)makeDecorHall(o);doc.objects.push(o);state.selected=o.instanceId;changed();toast('새 에셋을 화면 가운데에 놓았어요.');}
   function photo(){const c=document.createElement('canvas');c.width=W;c.height=H;const p=c.getContext('2d');drawWorld(p,{player:false,edit:false});c.toBlob(blob=>{const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='guild-estate-map.png';a.click();setTimeout(()=>URL.revokeObjectURL(url),2500);});}
   $('start-btn').onclick=()=>{$('intro').classList.add('hidden');canvas.focus();};
   $('info-btn').onclick=()=>{$('intro').classList.remove('hidden');state.keys.clear();};
@@ -286,12 +337,12 @@
   $('export-btn').onclick=exportMap;$('session-export-btn').onclick=exportSession;
   $('import-btn').onclick=()=>$('load-input').click();
   $('load-input').onchange=async e=>{const f=e.target.files[0];if(!f)return;try{const s=JSON.parse(await f.text());restore(s);toast('부지 배치를 불러왔어요.');}catch(err){toast(err.message,9000);}e.target.value='';};
-  $('reset-btn').onclick=()=>{if(!confirm('현재 후보의 배치와 정리 기록을 처음 상태로 되돌릴까요? 정식 게임 세이브와는 무관합니다.'))return;doc=clone(initial);state.cleared.clear();state.resources={wood:0,stone:0,fiber:0};state.player={x:doc.spawn.x,y:doc.spawn.y,z:0,facing:'S',moving:false};state.history=[];state.redo=[];state.selected=null;try{localStorage.removeItem(SAVE_KEY);}catch{}setCounts();updateSelection();toast('처음 부지로 되돌렸어요.');};
+  $('reset-btn').onclick=()=>{if(!confirm('현재 후보의 배치와 정리 기록을 처음 상태로 되돌릴까요? 정식 게임 세이브와는 무관합니다.'))return;doc=clone(initial);syncHallAttachments();state.cleared.clear();state.resources={wood:0,stone:0,fiber:0};state.player={x:doc.spawn.x,y:doc.spawn.y,z:0,facing:'S',moving:false};state.history=[];state.redo=[];state.selected=null;try{localStorage.removeItem(SAVE_KEY);}catch{}setCounts();updateSelection();toast('처음 부지로 되돌렸어요.');};
   $('rotate-btn').onclick=rotate;$('duplicate-btn').onclick=duplicate;$('delete-btn').onclick=removeSelected;
   $('flip-btn').onclick=()=>{const o=objById(state.selected);if(!o||!assets.get(o.assetId).allowFlipX)return;checkpoint();o.flipX=!o.flipX;changed();};
-  $('position-btn').onclick=()=>{const o=objById(state.selected);if(!o)return;const x=Number($('edit-x').value),y=Number($('edit-y').value);if(!Number.isFinite(x)||!Number.isFinite(y))return;checkpoint();o.x=clamp(x,0,W);o.y=clamp(y,0,H);changed();};
-  $('undo-btn').onclick=()=>{if(!state.history.length)return;state.redo.push(clone(doc));doc=state.history.pop();state.selected=null;state.saved=false;updateSelection();};
-  $('redo-btn').onclick=()=>{if(!state.redo.length)return;state.history.push(clone(doc));doc=state.redo.pop();state.selected=null;state.saved=false;updateSelection();};
+  $('position-btn').onclick=()=>{const o=objById(state.selected);if(!o||isAttachment(o))return;const x=Number($('edit-x').value),y=Number($('edit-y').value);if(!Number.isFinite(x)||!Number.isFinite(y))return;checkpoint();movePlacement(o,x,y);changed();};
+  $('undo-btn').onclick=()=>{if(!state.history.length)return;state.redo.push(clone(doc));doc=state.history.pop();syncHallAttachments();state.selected=null;state.saved=false;updateSelection();};
+  $('redo-btn').onclick=()=>{if(!state.redo.length)return;state.history.push(clone(doc));doc=state.redo.pop();syncHallAttachments();state.selected=null;state.saved=false;updateSelection();};
   $('palette-category').onchange=updatePalette;$('add-btn').onclick=addAsset;
   $('touch-interact').onclick=interact;
   for(const el of document.querySelectorAll('[data-key]')){el.onpointerdown=e=>{e.preventDefault();el.setPointerCapture(e.pointerId);state.keys.add(el.dataset.key);};el.onpointerup=el.onpointercancel=()=>state.keys.delete(el.dataset.key);}
@@ -306,11 +357,12 @@
   });
   window.addEventListener('keyup',e=>state.keys.delete(e.key));window.addEventListener('blur',()=>state.keys.clear());
   canvas.addEventListener('pointerdown',e=>{canvas.focus();if(!state.edit)return;canvas.setPointerCapture(e.pointerId);const p=eventWorld(e);if(state.keys.has(' ')||e.button===1){state.pan={x:e.clientX,y:e.clientY,cx:state.camera.x,cy:state.camera.y};return;}const o=hitObject(p.x,p.y);state.selected=o?.instanceId||null;if(o)state.dragging={id:o.instanceId,dx:p.x-o.x,dy:p.y-o.y,startX:o.x,startY:o.y,checkpoint:false};updateSelection();});
-  canvas.addEventListener('pointermove',e=>{if(state.pan&&!state.overview){state.camera.x=state.pan.cx-(e.clientX-state.pan.x)/state.camera.zoom;state.camera.y=state.pan.cy-(e.clientY-state.pan.y)/state.camera.zoom;return;}const drag=state.dragging;if(!drag)return;const o=objById(drag.id);if(!o)return;const p=eventWorld(e);if(!drag.checkpoint&&Math.hypot(p.x-drag.dx-drag.startX,p.y-drag.dy-drag.startY)>2){checkpoint();drag.checkpoint=true;}if(drag.checkpoint){const snap=$('snap').checked?16:1;o.x=clamp(Math.round((p.x-drag.dx)/snap)*snap,0,W);o.y=clamp(Math.round((p.y-drag.dy)/snap)*snap,0,H);updateSelection();}});
+  canvas.addEventListener('pointermove',e=>{if(state.pan&&!state.overview){state.camera.x=state.pan.cx-(e.clientX-state.pan.x)/state.camera.zoom;state.camera.y=state.pan.cy-(e.clientY-state.pan.y)/state.camera.zoom;return;}const drag=state.dragging;if(!drag)return;const o=objById(drag.id);if(!o)return;const p=eventWorld(e);if(!drag.checkpoint&&Math.hypot(p.x-drag.dx-drag.startX,p.y-drag.dy-drag.startY)>2){checkpoint();drag.checkpoint=true;}if(drag.checkpoint){const snap=$('snap').checked?16:1;movePlacement(o,Math.round((p.x-drag.dx)/snap)*snap,Math.round((p.y-drag.dy)/snap)*snap);updateSelection();}});
   canvas.addEventListener('pointerup',()=>{if(state.dragging?.checkpoint)changed();state.dragging=null;state.pan=null;});
   canvas.addEventListener('pointercancel',()=>{state.dragging=null;state.pan=null;});
   canvas.addEventListener('contextmenu',e=>e.preventDefault());
   async function init(){
+    syncHallAttachments();
     const errs=validateDocument(doc);if(errs.length)throw new Error(errs.join('\n'));
     const keys=new Set();
     for(const a of B.assets){keys.add(a.source.url);for(const r of Object.values(a.directionalSprites||{}))keys.add(r.url);}
@@ -339,7 +391,7 @@
     validate:()=>validateDocument(doc),
     warp:(x,y)=>{const b=isBlocked(x,y);if(b.blocked)return b;state.player.x=x;state.player.y=y;state.player.z=b.z;return {blocked:false};},
     move:(dx,dy,seconds)=>{for(let t=0;t<seconds;t+=.016)move(dx,dy,Math.min(.016,seconds-t));return clone(state.player);},
-    select:id=>{if(!objById(id))return false;state.selected=id;updateSelection();return true;},
+    select:id=>{const o=objById(id);if(!o||isAttachment(o))return false;state.selected=id;updateSelection();return true;},
     pick:(x,y)=>hitObject(x,y)?.instanceId||null,
     frame:()=>{const c=document.createElement('canvas');c.width=W;c.height=H;drawWorld(c.getContext('2d'),{player:false,edit:false});return c.toDataURL('image/png');},
     saveKey:SAVE_KEY,
