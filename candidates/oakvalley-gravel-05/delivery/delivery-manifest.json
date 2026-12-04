@@ -1,0 +1,67 @@
+{
+  "candidateId": "WORLD-OAKVALLEY-GRAVEL-05",
+  "bundleSha256": "0d9f60ec600ed036698962f9fe99c93333d9aeb441a763a1b8782f8bb14d6561",
+  "visualReview": "ready_for_user_review_in_limited_surface_scope",
+  "userVisualApproval": "pending",
+  "functionality": "focused_candidate_canvas_checks_passed",
+  "actualBrowserVerified": false,
+  "officialEditorCompatibility": "provisional_terrain_extension",
+  "productionIntegration": false,
+  "newOriginalArtCount": 0,
+  "uniqueReusedStoneShapes": 9,
+  "unchangedOtherScenes": 20,
+  "knownRemainingArtIssues": [
+    "broad empty lawns",
+    "flat terrain",
+    "tree placement within town",
+    "strong tree-canopy color"
+  ],
+  "evidence": {
+    "functionalReportSha256": "457694dae0d0a8263e47178b01abd14da3d7adc45124d9e36b14f7c4049bb560",
+    "visualReportSha256": "67384dcfee122fd924b07206babf954b46e12d27aa27c06daae80b10ca3682b1",
+    "sourcePixelReportSha256": "1c8590736030fa207f7c679dcfc0f1b4ad9753dee503e58d4c58850d5345bf7d",
+    "preservationReportSha256": "7fd14f76387717fe2406d3d1480e6ced912040a149640d4f019475880e3568b0",
+    "reproductionReportSha256": "21cdadd096596d7c58a4428f75724fe0d2b064cd5ccf5433c178d15e4cda2beb"
+  },
+  "selfContainedHtml": true,
+  "embeddedScriptsMatchVerifiedInputs": true,
+  "publicPixelUpload": false,
+  "fullMapCaptureSha256": "273a24be7083ad01a1bad70a0388cae9072e7cfa261e6f978dfbde194d0dec82",
+  "streetCrop": {
+    "sourceSha256": "273a24be7083ad01a1bad70a0388cae9072e7cfa261e6f978dfbde194d0dec82",
+    "rect": [
+      400,
+      208,
+      864,
+      632
+    ],
+    "integerScale": 2
+  },
+  "downloadOnUserDevice": "not_yet_confirmed",
+  "files": {
+    "Oakvalley-Earth-and-Gravel.html": {
+      "bytes": 19800977,
+      "sha256": "f25f0ad0a10ccba2331277eee9f468880d2dad0ffc0dccb84eedba327e872ee4"
+    },
+    "Oakvalley-Gravel-Before-After.png": {
+      "bytes": 129740,
+      "sha256": "9997ee7d738695210d7f067d7c6928efd1dc191fb642e9ec320b752f054ffb1d"
+    },
+    "Oakvalley-Gravel-Map.png": {
+      "bytes": 551056,
+      "sha256": "273a24be7083ad01a1bad70a0388cae9072e7cfa261e6f978dfbde194d0dec82"
+    },
+    "Oakvalley-Gravel-Street.png": {
+      "bytes": 81148,
+      "sha256": "b840449666862697caa19181721c09f9d531d106fb6bdbdabb2143accb834f43"
+    },
+    "Oakvalley-Gravel-Workshop.png": {
+      "bytes": 215579,
+      "sha256": "0278db1c9f1408947b0d4949e1c6edfaef0b9816bef15411f8cb10ec5f74c344"
+    },
+    "README_KO.md": {
+      "bytes": 4410,
+      "sha256": "dd81501f822836d6a49b48a2ac7ff98ecd5a3859c1360fd3b80f74c846f56399"
+    }
+  }
+}

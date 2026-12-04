@@ -1,0 +1,155 @@
+{
+  "candidateId": "WORLD-OAKVALLEY-GRAVEL-05",
+  "baseV4BundleSha256": "58f63c8e769a2b91f362427946f5951bdf7d99ecf330d35fc8480f2bcc91a173",
+  "sourceArchiveSha256": "d704da1ace748ae5d6dd26a2e821e88ab0b3192b456e708f2140645f1660d36b",
+  "sourceFiles": {
+    "Tilesets/Floors_Tiles.png": "9c30bb02ff1f776ed6a036270af63d9ad2e369c37c68440f28b1a87ad0d44891",
+    "Props/Static/Rocks.png": "37b0e1bd023f945099f30cf79d37a8098a5acbb5c616a4c2482bc0cb3c923464",
+    "Props/Static/Vegetation.png": "44259a988c5f5b83ca0f15fb980a30d2f44e50e86f486df0b8ae6e68ed8bb65b"
+  },
+  "sourceTermsSha256": "1d3e08e2ded4b14b716d8fdd60270ce653deac35e8e3231c7b15d46d4a1822b0",
+  "sourcePngFilesOverwritten": false,
+  "referenceGamePixelsUsed": false,
+  "globalRgbFilter": false,
+  "pebbleRotationOrReflection": false,
+  "newOriginalArtCount": 0,
+  "uniqueReusedStoneShapes": 9,
+  "duplicateSourceRectsNotCounted": [
+    [
+      101,
+      88,
+      5,
+      2
+    ],
+    [
+      101,
+      103,
+      5,
+      3
+    ],
+    [
+      117,
+      103,
+      6,
+      4
+    ]
+  ],
+  "oldImageKeysPreserved": 408,
+  "otherScenesPreserved": 20,
+  "fiveInteriorsPreserved": true,
+  "originalVillageObjectsPreserved": 479,
+  "originalBridgeTilesPreserved": 30,
+  "removedCourtCobbleDraws": 291,
+  "soilTiles": 1112,
+  "pebblePlacements": 2435,
+  "grassTips": 37,
+  "stoneAlphaCoverageOfEarth": 0.07012,
+  "allStonesWithinEarthMask": true,
+  "noStoneAlphaOverlap": true,
+  "zones": [
+    {
+      "zone": "shopfront",
+      "rect": [
+        580,
+        380,
+        160,
+        40
+      ],
+      "eligibleEarthPixels": 6400,
+      "actualStoneAlphaPixels": 1022,
+      "actualStoneCoverage": 0.1597
+    },
+    {
+      "zone": "well_approach",
+      "rect": [
+        668,
+        448,
+        48,
+        64
+      ],
+      "eligibleEarthPixels": 3072,
+      "actualStoneAlphaPixels": 291,
+      "actualStoneCoverage": 0.0947
+    },
+    {
+      "zone": "workshop_yard",
+      "rect": [
+        992,
+        616,
+        72,
+        64
+      ],
+      "eligibleEarthPixels": 4608,
+      "actualStoneAlphaPixels": 636,
+      "actualStoneCoverage": 0.138
+    },
+    {
+      "zone": "west_home_yard",
+      "rect": [
+        380,
+        612,
+        40,
+        48
+      ],
+      "eligibleEarthPixels": 1282,
+      "actualStoneAlphaPixels": 116,
+      "actualStoneCoverage": 0.0905
+    },
+    {
+      "zone": "south_home_path",
+      "rect": [
+        628,
+        764,
+        40,
+        40
+      ],
+      "eligibleEarthPixels": 873,
+      "actualStoneAlphaPixels": 51,
+      "actualStoneCoverage": 0.0584
+    },
+    {
+      "zone": "north_forest",
+      "rect": [
+        296,
+        80,
+        48,
+        112
+      ],
+      "eligibleEarthPixels": 5250,
+      "actualStoneAlphaPixels": 79,
+      "actualStoneCoverage": 0.015
+    },
+    {
+      "zone": "west_woodland",
+      "rect": [
+        64,
+        684,
+        112,
+        40
+      ],
+      "eligibleEarthPixels": 4480,
+      "actualStoneAlphaPixels": 182,
+      "actualStoneCoverage": 0.0406
+    },
+    {
+      "zone": "pond_footpath",
+      "rect": [
+        354,
+        744,
+        48,
+        40
+      ],
+      "eligibleEarthPixels": 860,
+      "actualStoneAlphaPixels": 10,
+      "actualStoneCoverage": 0.0116
+    }
+  ],
+  "visualReview": "pending",
+  "actualBrowserVerified": false,
+  "userVisualApproval": "pending",
+  "productionIntegration": false,
+  "limitations": [
+    "No finished gravel tile exists in inspected sources; discrete original stone sprites are used.",
+    "Terrain relief, broad empty lawn and mixed prop outlines remain separate art tasks."
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "task": "WORLD-OAKVALLEY-GRAVEL-05",
+  "checkedOnUserDate": "2026-12-04",
+  "stage": "final_prepublication_read",
+  "heads": {
+    "assetsMain": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37",
+    "gameMain": "e5b7c876a08c5a58428c4726bf65336f2a715c2f",
+    "editor": "1cded477eb1cfb42643fbc20d96ae17f609a1348",
+    "land": "4227c41b5d0ac51f1f4c996ad5db0381d26b52b3",
+    "v4": "06800d352fec1edba5a3e5863e0d4110d7f2d017",
+    "v5BeforePublication": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37",
+    "reservedCharacter": "ac00738edef220f711ceb9af89f2872592a67c57"
+  },
+  "sharedList": [
+    {
+      "url": "https://github.com/skycca12-cpu/Guild-Assets/issues/22#issuecomment-7402072604",
+      "bodySha256": "c87fab8698df985e40359493423c686b01c067448cf35b2f60bd6325ee60e119"
+    },
+    {
+      "url": "https://github.com/skycca12-cpu/Guild-Assets/issues/22#issuecomment-7402276680",
+      "bodySha256": "ef1d28ef48a602cca9125fef8f0e9394800162871f832459e0d37b9afab262ba"
+    },
+    {
+      "url": "https://github.com/skycca12-cpu/Guild-Assets/issues/22#issuecomment-7403478370",
+      "bodySha256": "d4649f6c7ebd1ee9c7c61ada74455e5ac8574b3857cda2b92603f61b2fc24d35"
+    }
+  ],
+  "issueCountsBeforeLease": {
+    "7": 4,
+    "8": 7,
+    "22": 23
+  },
+  "sharedScheduledLease": {
+    "value": {
+      "owner": null,
+      "expires": 0
+    },
+    "blob": "0d40a08e4be3e453583902c156b3c0313c31a661",
+    "changed": false
+  },
+  "duplicateScopeLeaseObserved": false,
+  "openAssetPRs": [
+    {
+      "number": 21,
+      "head": "fda19e42e3d0c1d9be850a05234d1edc8e49f344"
+    },
+    {
+      "number": 20,
+      "head": "929848f3a2b072e4bb97b715ab56096d676f1ff0"
+    },
+    {
+      "number": 19,
+      "head": "a3c836c9875ca88d0de809792599c7889d795663"
+    }
+  ],
+  "openGamePRs": [],
+  "graphicsStandard": {
+    "path": "asset-pipeline/GRAPHICS-STANDARD.md",
+    "blob": "902b616f590806b8982d07ba8fb623e8b756466c"
+  },
+  "recordedQA": {
+    "editorTrueChecks": 17,
+    "editorBlob": "d7dd6c571f8d51844446a6deba69dda0abfc2507",
+    "portableProtocol": "http:",
+    "landRecordedChecks": 11,
+    "landBlob": "34d7f52f60afc3e228472b48661d39a7ae7589c7",
+    "reexecutedByThisRemoteTask": false,
+    "editorPushActions": 0,
+    "landPushActions": 0
+  },
+  "editorContract": {
+    "modelBlob": "aec41f043d9b8e33a6af6f54a110a1d157ba1aca",
+    "runtimeBlob": "d8da43f2ee78688784ae8f736335f1ae49880ecd",
+    "doorTarget": "adventurer_guild only",
+    "newFiveInteriorsOfficiallySupported": false
+  },
+  "newRemoteEvidence": [
+    {
+      "url": "https://github.com/skycca12-cpu/Guild-Assets/issues/22#issuecomment-7415084646",
+      "result": "A04 original soil and sparse pebbles tested as material sample only; gravel visual approval withheld; no map lease claimed"
+    },
+    {
+      "url": "https://github.com/skycca12-cpu/Dungeon-Guild-Game/issues/8#issuecomment-7415073064",
+      "result": "Initial reachability and resource totals via independent BFS/source analysis; not gameplay UI rerun; existing land defects unresolved"
+    }
+  ],
+  "candidateUserApproval": "pending",
+  "candidateDirectionAuthorized": true,
+  "mainIntegration": "not_authorized",
+  "lease": {
+    "task": "WORLD-OAKVALLEY-GRAVEL-05",
+    "id": 7415132073,
+    "url": "https://github.com/skycca12-cpu/Guild-Assets/issues/22#issuecomment-7415132073",
+    "createdAt": "2026-12-04T14:58:08Z",
+    "bodyVerified": true,
+    "status": "in_progress_no_result_claim",
+    "sharedScheduledLeaseChanged": false
+  },
+  "branch": {
+    "task": "WORLD-OAKVALLEY-GRAVEL-05",
+    "branch": "gpt/oakvalley-gravel-05-20261204",
+    "prefix": "candidates/oakvalley-gravel-05",
+    "sha": "fded79d815bb6bcb940c9b3ca9fd953d07dc9e37",
+    "baseTree": "bda88b9f870cf17faee3315ed22dcbd1afba2302",
+    "created": true,
+    "verified": true,
+    "mainChanged": false
+  },
+  "mainChanged": false,
+  "privateImagesPublished": false,
+  "issueCounts": {
+    "7": 4,
+    "8": 7,
+    "22": 24
+  },
+  "newRemoteCommentsSinceLease": {
+    "7": [],
+    "8": [],
+    "22": []
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "stage": "draft-2-visual-review-before-freeze",
+  "bundleSha256": "0d9f60ec600ed036698962f9fe99c93333d9aeb441a763a1b8782f8bb14d6561",
+  "reviewedBy": "independent materials agent",
+  "captures": [
+    {
+      "path": "oakvalley_v5/qa-preview-2/v5-preview-full-map.png",
+      "sha256": "273a24be7083ad01a1bad70a0388cae9072e7cfa261e6f978dfbde194d0dec82",
+      "actuallyViewed": true,
+      "scale": "full map 1 logical px per pixel"
+    },
+    {
+      "path": "oakvalley_v5/qa-preview-2/v5-preview-inn-frontage.png",
+      "sha256": "294cffa9103a030979c9ef88303cb409fe34e2dbf49f6f8ce0d23b13c141cba9",
+      "actuallyViewed": true,
+      "scale": "actual camera 2 screen pixels per logical pixel"
+    },
+    {
+      "path": "oakvalley_v5/qa-preview-2/v5-preview-well-court.png",
+      "sha256": "2fdab63a37748a266a68c1c23e969a1ffcc9484ba2d7fafb7ba749171e20c5de",
+      "actuallyViewed": true,
+      "scale": "actual camera 2 screen pixels per logical pixel"
+    },
+    {
+      "path": "oakvalley_v5/qa-preview-2/v5-preview-workshop-yard.png",
+      "sha256": "417a6699d836a62540f3b7391359b19027aff4892baea82c3bcfd2fbd42005a7",
+      "actuallyViewed": true,
+      "scale": "actual camera 2 screen pixels per logical pixel"
+    },
+    {
+      "path": "oakvalley_v5/qa-preview-2/v5-preview-home-yard.png",
+      "sha256": "e3bf7eb4bf5adf2a1ef3b97047785839cc3280f97d5013915f430e65af90708c",
+      "actuallyViewed": true,
+      "scale": "actual camera 2 screen pixels per logical pixel"
+    },
+    {
+      "path": "oakvalley_v5/qa-preview-2/v5-preview-forest-lane.png",
+      "sha256": "e410fb3bbcbb6fb71a648004bb91c16b4b4ce222bccafa237c52cb0b6c1398ab",
+      "actuallyViewed": true,
+      "scale": "actual camera 2 screen pixels per logical pixel"
+    }
+  ],
+  "status": "ready-for-user-review-in-limited-surface-scope",
+  "userApproval": "pending",
+  "visualJudgment": "Compared with V4 and first V5 draft, broad fitted-cobble plaza has become warm earth with finer and more continuous original small gravel in travelled bands. The map reads as gravel-mixed earth, not a uniform compacted grey crushed-stone road.",
+  "observedImprovements": [
+    "Source-native light pebble density now connects the main travel band across the shopfront without blanket-filling the entire court.",
+    "The workshop apron is denser while doors, house approaches and forest retain more exposed earth.",
+    "Dark crescent-shaped pebble noise is reduced compared with draft 1.",
+    "Repeated grass-tip border stamps are reduced; remaining groups are less evenly spaced.",
+    "Fine pebbles are smaller than the character feet at the actual camera scale."
+  ],
+  "remainingLimitations": [
+    "Small black-edged Rocks pebbles remain occasional visible accents.",
+    "Wide empty grass, flat terrain, limited internal tree grouping and strong canopy saturation remain from V4.",
+    "Existing mix of A02 props and A04 architecture remains a wider art-coherence limitation.",
+    "No complete original gravel ground tile was found; this is actual discrete source pebble reuse, not new handmade art."
+  ],
+  "recommendation": "Stop additional density tuning for this isolated revision; present actual captures and playable candidate for user review. Do not call the complete village commercially approved.",
+  "verificationLimits": [
+    "Reviewed real candidate JS/PNG Canvas captures, not a real browser UI session.",
+    "Image review does not establish editor support, collision/quest functionality or save/restore correctness.",
+    "Functional evidence must come from the separate focused runtime QA and user play."
+  ]
+}

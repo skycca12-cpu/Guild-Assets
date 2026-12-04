@@ -1,0 +1,176 @@
+{
+  "candidateId": "WORLD-OAKVALLEY-GRAVEL-05",
+  "passed": true,
+  "scope": "Private-input reconstruction; optional actual Node Canvas checks are not browser or official-game verification.",
+  "baseV4BundleSha256": "58f63c8e769a2b91f362427946f5951bdf7d99ecf330d35fc8480f2bcc91a173",
+  "a04OriginalArchiveSha256": "d704da1ace748ae5d6dd26a2e821e88ab0b3192b456e708f2140645f1660d36b",
+  "privateInputKind": "v4_private_zip_member",
+  "privateInputsUnchanged": true,
+  "copiedInputsUnchanged": true,
+  "originalArchiveMembersExtracted": [
+    "Pixel Crawler - Free Pack/Environment/Tilesets/Floors_Tiles.png",
+    "Pixel Crawler - Free Pack/Environment/Props/Static/Rocks.png",
+    "Pixel Crawler - Free Pack/Environment/Props/Static/Vegetation.png",
+    "Pixel Crawler - Free Pack/Terms.txt"
+  ],
+  "builderSha256": "fca4f61c7890d95ae3211374c9807f9c051232e2fb0048236a3129ce45d4d480",
+  "focusedNodeCanvasQaExecuted": false,
+  "expectedOutputComparisonRequested": true,
+  "expectedOutputCount": 25,
+  "matchedOutputs": 25,
+  "files": [
+    {
+      "path": "oakvalley_v5/bundle.json",
+      "expectedSha256": "0d9f60ec600ed036698962f9fe99c93333d9aeb441a763a1b8782f8bb14d6561",
+      "actualSha256": "0d9f60ec600ed036698962f9fe99c93333d9aeb441a763a1b8782f8bb14d6561",
+      "matched": true
+    },
+    {
+      "path": "oakvalley_v5/runtime.js",
+      "expectedSha256": "954ea8bf2f85a72bd35fd0316eb1d67a9c78d86340a23a5fd0963e865aab31c5",
+      "actualSha256": "954ea8bf2f85a72bd35fd0316eb1d67a9c78d86340a23a5fd0963e865aab31c5",
+      "matched": true
+    },
+    {
+      "path": "oakvalley_v5/index.template.html",
+      "expectedSha256": "fcb5a9b6b1bde0e7db3e6644a0b32225ca44a05d34e696cea890b7529cce648e",
+      "actualSha256": "fcb5a9b6b1bde0e7db3e6644a0b32225ca44a05d34e696cea890b7529cce648e",
+      "matched": true
+    },
+    {
+      "path": "oakvalley_v5/door-contract.json",
+      "expectedSha256": "e0b8fadc143c39d269212c8ac3d96b851636c583cbdf0ed8c6bd797cdc6eb6a9",
+      "actualSha256": "e0b8fadc143c39d269212c8ac3d96b851636c583cbdf0ed8c6bd797cdc6eb6a9",
+      "matched": true
+    },
+    {
+      "path": "oakvalley_v5/quest-bridge.js",
+      "expectedSha256": "cbd01c16b1481c54b7c6a833ac7ef084f560fffc890decefa9227929637c43e1",
+      "actualSha256": "cbd01c16b1481c54b7c6a833ac7ef084f560fffc890decefa9227929637c43e1",
+      "matched": true
+    },
+    {
+      "path": "oakvalley_v5/source-quest-engine.js",
+      "expectedSha256": "c8f4830729e245ea15bd9fe3a2061e88c423690edbd9dca89dc7a02b622fddcd",
+      "actualSha256": "c8f4830729e245ea15bd9fe3a2061e88c423690edbd9dca89dc7a02b622fddcd",
+      "matched": true
+    },
+    {
+      "path": "oakvalley_v5/source-provenance.json",
+      "expectedSha256": "18f8b9a06d978c56e10908501d18957bf44095ae6415fe79751bead7a6e02e82",
+      "actualSha256": "18f8b9a06d978c56e10908501d18957bf44095ae6415fe79751bead7a6e02e82",
+      "matched": true
+    },
+    {
+      "path": "oakvalley_v5/source-pixel-validation.json",
+      "expectedSha256": "1c8590736030fa207f7c679dcfc0f1b4ad9753dee503e58d4c58850d5345bf7d",
+      "actualSha256": "1c8590736030fa207f7c679dcfc0f1b4ad9753dee503e58d4c58850d5345bf7d",
+      "matched": true
+    },
+    {
+      "path": "oakvalley_v5/terrain-asset-registry.json",
+      "expectedSha256": "fdf9f843fb13b46b9782a1ef60daded955990bb1dda2291c877ac654b2bc9170",
+      "actualSha256": "fdf9f843fb13b46b9782a1ef60daded955990bb1dda2291c877ac654b2bc9170",
+      "matched": true
+    },
+    {
+      "path": "oakvalley_v5/terrain-placement-manifest.json",
+      "expectedSha256": "fb043865a431168af2ad708bd476aaa1ba5523712091ab41ddb18dc3db8757e8",
+      "actualSha256": "fb043865a431168af2ad708bd476aaa1ba5523712091ab41ddb18dc3db8757e8",
+      "matched": true
+    },
+    {
+      "path": "oakvalley_v5/terrain-private/ov5_connected_soil_0.png",
+      "expectedSha256": "a2902067fad4db2a158af1fbf33d6bfc1b4709b011f2a89aac52bc3598c7bf7c",
+      "actualSha256": "a2902067fad4db2a158af1fbf33d6bfc1b4709b011f2a89aac52bc3598c7bf7c",
+      "matched": true
+    },
+    {
+      "path": "oakvalley_v5/terrain-private/ov5_connected_soil_1.png",
+      "expectedSha256": "fc7ada2068377896e2319f3e75563e1ead88c067b399cdb03999bae3cf887f69",
+      "actualSha256": "fc7ada2068377896e2319f3e75563e1ead88c067b399cdb03999bae3cf887f69",
+      "matched": true
+    },
+    {
+      "path": "oakvalley_v5/terrain-private/ov5_connected_soil_2.png",
+      "expectedSha256": "99ef79f50862297679ac1a7f6dd0a43c2242d9656173eb966d8bf59e2c7981b4",
+      "actualSha256": "99ef79f50862297679ac1a7f6dd0a43c2242d9656173eb966d8bf59e2c7981b4",
+      "matched": true
+    },
+    {
+      "path": "oakvalley_v5/terrain-private/ov5_grit_01.png",
+      "expectedSha256": "f200705c019d0e9e2ec298d9d740f177f5c67f37512e3cabb49e1c2d7db1ff48",
+      "actualSha256": "f200705c019d0e9e2ec298d9d740f177f5c67f37512e3cabb49e1c2d7db1ff48",
+      "matched": true
+    },
+    {
+      "path": "oakvalley_v5/terrain-private/ov5_grit_02.png",
+      "expectedSha256": "665e0ae58f3b0d1b4e0d139d94fc515c42dc3946ab2d9b25f0764878d476361a",
+      "actualSha256": "665e0ae58f3b0d1b4e0d139d94fc515c42dc3946ab2d9b25f0764878d476361a",
+      "matched": true
+    },
+    {
+      "path": "oakvalley_v5/terrain-private/ov5_grit_03.png",
+      "expectedSha256": "d129947b483c32c566695034d6683e32b216657b7149bdfff81898af13682e45",
+      "actualSha256": "d129947b483c32c566695034d6683e32b216657b7149bdfff81898af13682e45",
+      "matched": true
+    },
+    {
+      "path": "oakvalley_v5/terrain-private/ov5_grit_04.png",
+      "expectedSha256": "4d9f5aaddcdd49d2d3d3f016d0fc9928242fba8501c79ad922f9faa02a70d33d",
+      "actualSha256": "4d9f5aaddcdd49d2d3d3f016d0fc9928242fba8501c79ad922f9faa02a70d33d",
+      "matched": true
+    },
+    {
+      "path": "oakvalley_v5/terrain-private/ov5_grit_05.png",
+      "expectedSha256": "5a6b03a6ecc11a96e1a44df0bd0917876b9a807f1c37e5b7ea36c98014c21757",
+      "actualSha256": "5a6b03a6ecc11a96e1a44df0bd0917876b9a807f1c37e5b7ea36c98014c21757",
+      "matched": true
+    },
+    {
+      "path": "oakvalley_v5/terrain-private/ov5_rock_flat_a.png",
+      "expectedSha256": "ce8381ed0d969a3c8aec10a59ee1a7fe3b2c435c3a62b2162199eeb835a9d76c",
+      "actualSha256": "ce8381ed0d969a3c8aec10a59ee1a7fe3b2c435c3a62b2162199eeb835a9d76c",
+      "matched": true
+    },
+    {
+      "path": "oakvalley_v5/terrain-private/ov5_rock_flat_b.png",
+      "expectedSha256": "4d7e0e2c922735c7b3e152ebe45d26d5341457d0a20a97e2ceb9c2b2f0ec9441",
+      "actualSha256": "4d7e0e2c922735c7b3e152ebe45d26d5341457d0a20a97e2ceb9c2b2f0ec9441",
+      "matched": true
+    },
+    {
+      "path": "oakvalley_v5/terrain-private/ov5_rock_flat_c.png",
+      "expectedSha256": "40f3f246a20ff621417636b5d5f24ebd0e9ff02e92dbd8579516cb3756f46bf8",
+      "actualSha256": "40f3f246a20ff621417636b5d5f24ebd0e9ff02e92dbd8579516cb3756f46bf8",
+      "matched": true
+    },
+    {
+      "path": "oakvalley_v5/terrain-private/ov5_rock_small_d.png",
+      "expectedSha256": "3172f2152f8579a78a69fa4eac3109b4066ea5b82b1e64ef22b4f26c20dbe2cc",
+      "actualSha256": "3172f2152f8579a78a69fa4eac3109b4066ea5b82b1e64ef22b4f26c20dbe2cc",
+      "matched": true
+    },
+    {
+      "path": "oakvalley_v5/terrain-private/ov5_soil_0.png",
+      "expectedSha256": "f48dde69b59fbfcd13ba0073c3c124a8c8d3302f3b2dd356b20e5c33689d522a",
+      "actualSha256": "f48dde69b59fbfcd13ba0073c3c124a8c8d3302f3b2dd356b20e5c33689d522a",
+      "matched": true
+    },
+    {
+      "path": "oakvalley_v5/terrain-private/ov5_soil_1.png",
+      "expectedSha256": "cba6752664dfc4d8e916fa2dc60cfba10f633e18b6b71c8b8c8fc9f90d1edf64",
+      "actualSha256": "cba6752664dfc4d8e916fa2dc60cfba10f633e18b6b71c8b8c8fc9f90d1edf64",
+      "matched": true
+    },
+    {
+      "path": "oakvalley_v5/terrain-private/ov5_soil_2.png",
+      "expectedSha256": "f46cbbca052f22fb020b02748dc16d0ec6696068e6b2f770eb5e95ebc2e1053a",
+      "actualSha256": "f46cbbca052f22fb020b02748dc16d0ec6696068e6b2f770eb5e95ebc2e1053a",
+      "matched": true
+    }
+  ],
+  "browserVerified": false,
+  "productionIntegration": false,
+  "userApproval": "pending"
+}

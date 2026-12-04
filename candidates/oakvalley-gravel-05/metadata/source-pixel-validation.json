@@ -1,0 +1,128 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "id": "ov5_rock_flat_a",
+      "originalRgbaExact": true,
+      "logicalSize": [
+        5,
+        2
+      ],
+      "originalCropRgbaSha256": "7d35c7f97f4736fca82a2c512deb5766be535707338b0c764a508706ec3bcc55",
+      "independentPngSha256": "ce8381ed0d969a3c8aec10a59ee1a7fe3b2c435c3a62b2162199eeb835a9d76c"
+    },
+    {
+      "id": "ov5_rock_flat_b",
+      "originalRgbaExact": true,
+      "logicalSize": [
+        5,
+        3
+      ],
+      "originalCropRgbaSha256": "830a530bd2d377f9a0759868c07c8600159263688aa26bc4a660d657d6fa598d",
+      "independentPngSha256": "4d7e0e2c922735c7b3e152ebe45d26d5341457d0a20a97e2ceb9c2b2f0ec9441"
+    },
+    {
+      "id": "ov5_rock_flat_c",
+      "originalRgbaExact": true,
+      "logicalSize": [
+        5,
+        3
+      ],
+      "originalCropRgbaSha256": "e07c5ad340499c0aef1fec7f076fb1fb971e8ad1003bd6ca1f61713510754a5d",
+      "independentPngSha256": "40f3f246a20ff621417636b5d5f24ebd0e9ff02e92dbd8579516cb3756f46bf8"
+    },
+    {
+      "id": "ov5_rock_small_d",
+      "originalRgbaExact": true,
+      "logicalSize": [
+        6,
+        4
+      ],
+      "originalCropRgbaSha256": "859c4d82d767e94fcf43e0eb3c5f0a572cec0bf9771321e6998d17ad1ce49c65",
+      "independentPngSha256": "3172f2152f8579a78a69fa4eac3109b4066ea5b82b1e64ef22b4f26c20dbe2cc"
+    },
+    {
+      "id": "ov5_grit_01",
+      "originalRgbaExact": true,
+      "logicalSize": [
+        1,
+        2
+      ],
+      "originalCropRgbaSha256": "d953acde446146bd98d429913005ef73aa93110c01cbfb4e83a801b0c225d36a",
+      "independentPngSha256": "f200705c019d0e9e2ec298d9d740f177f5c67f37512e3cabb49e1c2d7db1ff48"
+    },
+    {
+      "id": "ov5_grit_02",
+      "originalRgbaExact": true,
+      "logicalSize": [
+        3,
+        4
+      ],
+      "originalCropRgbaSha256": "b2f1fe71a0a21c3d71cdaed88a0a608ee0cae49162c69582e69fb869d78e82bc",
+      "independentPngSha256": "665e0ae58f3b0d1b4e0d139d94fc515c42dc3946ab2d9b25f0764878d476361a"
+    },
+    {
+      "id": "ov5_grit_03",
+      "originalRgbaExact": true,
+      "logicalSize": [
+        3,
+        4
+      ],
+      "originalCropRgbaSha256": "33fff35646501de989ed9bd6677b2f964b36d86152c47dff26ee7fb913c3e798",
+      "independentPngSha256": "d129947b483c32c566695034d6683e32b216657b7149bdfff81898af13682e45"
+    },
+    {
+      "id": "ov5_grit_04",
+      "originalRgbaExact": true,
+      "logicalSize": [
+        3,
+        3
+      ],
+      "originalCropRgbaSha256": "b182bdbf0106235ee6a63646e248d2deaad25b1456717a73f2522640f8f36d89",
+      "independentPngSha256": "4d9f5aaddcdd49d2d3d3f016d0fc9928242fba8501c79ad922f9faa02a70d33d"
+    },
+    {
+      "id": "ov5_grit_05",
+      "originalRgbaExact": true,
+      "logicalSize": [
+        2,
+        3
+      ],
+      "originalCropRgbaSha256": "b6898593ba94ea52542a30caa5049e8d7e6ff1a9c4b2511908b5d0954521deb4",
+      "independentPngSha256": "5a6b03a6ecc11a96e1a44df0bd0917876b9a807f1c37e5b7ea36c98014c21757"
+    },
+    {
+      "id": "ov5_soil_0",
+      "originalRgbaExact": true,
+      "logicalSize": [
+        16,
+        16
+      ],
+      "originalCropRgbaSha256": "8b8cc68103fba5bdd1acc4ace29e64a5e53e3ba62a0237833b4e4181c943a58f",
+      "independentPngSha256": "f48dde69b59fbfcd13ba0073c3c124a8c8d3302f3b2dd356b20e5c33689d522a"
+    },
+    {
+      "id": "ov5_soil_1",
+      "originalRgbaExact": true,
+      "logicalSize": [
+        16,
+        16
+      ],
+      "originalCropRgbaSha256": "128d3af161ff62ad879f023eb6ea967c343c5f16e77ef8558b461a6cbd848762",
+      "independentPngSha256": "cba6752664dfc4d8e916fa2dc60cfba10f633e18b6b71c8b8c8fc9f90d1edf64"
+    },
+    {
+      "id": "ov5_soil_2",
+      "originalRgbaExact": true,
+      "logicalSize": [
+        16,
+        16
+      ],
+      "originalCropRgbaSha256": "62687a112b6ed07989d5c243bdcc3cd49cd8e20faf69f938ec3a3b1117e07e6e",
+      "independentPngSha256": "f46cbbca052f22fb020b02748dc16d0ec6696068e6b2f770eb5e95ebc2e1053a"
+    }
+  ],
+  "newOriginalArtCount": 0,
+  "sourcePixelChanges": 0,
+  "sourcePngFilesOverwritten": false
+}

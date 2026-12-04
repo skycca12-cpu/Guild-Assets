@@ -1,0 +1,1124 @@
+{
+  "candidateId": "WORLD-OAKVALLEY-GRAVEL-05",
+  "status": "candidate_original_reuse",
+  "newOriginalArtCount": 0,
+  "uniqueReusedStoneShapes": 9,
+  "uniqueReusedSoilTiles": 3,
+  "technicalConnectionAdapters": 3,
+  "editorContract": "existing candidate terrainDraws; official terrain import unverified",
+  "assets": [
+    {
+      "id": "ov5_rock_flat_a",
+      "version": 1,
+      "name": "원본 잔자갈 rock_flat_a",
+      "category": "terrain",
+      "source": {
+        "pack": "A04",
+        "file": "ov5_rock_flat_a.png",
+        "url": "oakv5/terrain/ov5_rock_flat_a.png",
+        "hash": "ce8381ed0d969a3c8aec10a59ee1a7fe3b2c435c3a62b2162199eeb835a9d76c"
+      },
+      "logicalSize": {
+        "w": 5,
+        "h": 2
+      },
+      "originalSize": {
+        "w": 10,
+        "h": 4
+      },
+      "pivot": {
+        "x": 2.5,
+        "y": 2
+      },
+      "pixelScale": {
+        "sourceNativeTilePx": 16,
+        "logicalTilePx": 16,
+        "exportedTilePx": 32,
+        "resampling": "nearest_integer_2x_only"
+      },
+      "supportedDirections": [
+        "S"
+      ],
+      "allowFlipX": false,
+      "directionalSprites": {
+        "S": {
+          "url": "oakv5/terrain/ov5_rock_flat_a.png"
+        }
+      },
+      "collisionByDirection": {
+        "S": []
+      },
+      "height": 0,
+      "elevationPolicy": {
+        "blocksMovement": false
+      },
+      "renderPass": "ground",
+      "layerGroup": "ground",
+      "ySort": false,
+      "foreground": false,
+      "connectionRules": {
+        "type": "ground decoration",
+        "walkable": true,
+        "height": 0,
+        "preserveOriginalScale": true
+      },
+      "status": "candidate_original_reuse",
+      "approvalStatus": "pending",
+      "licenseStatus": "local_allowed",
+      "distribution": "private_only",
+      "newOriginalArtCount": 0,
+      "sourceParts": [
+        {
+          "pack": "A04",
+          "archiveSha256": "d704da1ace748ae5d6dd26a2e821e88ab0b3192b456e708f2140645f1660d36b",
+          "file": "Environment/Props/Static/Rocks.png",
+          "fileSha256": "37b0e1bd023f945099f30cf79d37a8098a5acbb5c616a4c2482bc0cb3c923464",
+          "rect": {
+            "x": 101,
+            "y": 72,
+            "w": 5,
+            "h": 2
+          },
+          "cropRgbaSha256": "7d35c7f97f4736fca82a2c512deb5766be535707338b0c764a508706ec3bcc55",
+          "rgbRecolored": false,
+          "alphaChanged": false
+        }
+      ]
+    },
+    {
+      "id": "ov5_rock_flat_b",
+      "version": 1,
+      "name": "원본 잔자갈 rock_flat_b",
+      "category": "terrain",
+      "source": {
+        "pack": "A04",
+        "file": "ov5_rock_flat_b.png",
+        "url": "oakv5/terrain/ov5_rock_flat_b.png",
+        "hash": "4d7e0e2c922735c7b3e152ebe45d26d5341457d0a20a97e2ceb9c2b2f0ec9441"
+      },
+      "logicalSize": {
+        "w": 5,
+        "h": 3
+      },
+      "originalSize": {
+        "w": 10,
+        "h": 6
+      },
+      "pivot": {
+        "x": 2.5,
+        "y": 3
+      },
+      "pixelScale": {
+        "sourceNativeTilePx": 16,
+        "logicalTilePx": 16,
+        "exportedTilePx": 32,
+        "resampling": "nearest_integer_2x_only"
+      },
+      "supportedDirections": [
+        "S"
+      ],
+      "allowFlipX": false,
+      "directionalSprites": {
+        "S": {
+          "url": "oakv5/terrain/ov5_rock_flat_b.png"
+        }
+      },
+      "collisionByDirection": {
+        "S": []
+      },
+      "height": 0,
+      "elevationPolicy": {
+        "blocksMovement": false
+      },
+      "renderPass": "ground",
+      "layerGroup": "ground",
+      "ySort": false,
+      "foreground": false,
+      "connectionRules": {
+        "type": "ground decoration",
+        "walkable": true,
+        "height": 0,
+        "preserveOriginalScale": true
+      },
+      "status": "candidate_original_reuse",
+      "approvalStatus": "pending",
+      "licenseStatus": "local_allowed",
+      "distribution": "private_only",
+      "newOriginalArtCount": 0,
+      "sourceParts": [
+        {
+          "pack": "A04",
+          "archiveSha256": "d704da1ace748ae5d6dd26a2e821e88ab0b3192b456e708f2140645f1660d36b",
+          "file": "Environment/Props/Static/Rocks.png",
+          "fileSha256": "37b0e1bd023f945099f30cf79d37a8098a5acbb5c616a4c2482bc0cb3c923464",
+          "rect": {
+            "x": 117,
+            "y": 71,
+            "w": 5,
+            "h": 3
+          },
+          "cropRgbaSha256": "830a530bd2d377f9a0759868c07c8600159263688aa26bc4a660d657d6fa598d",
+          "rgbRecolored": false,
+          "alphaChanged": false
+        }
+      ]
+    },
+    {
+      "id": "ov5_rock_flat_c",
+      "version": 1,
+      "name": "원본 잔자갈 rock_flat_c",
+      "category": "terrain",
+      "source": {
+        "pack": "A04",
+        "file": "ov5_rock_flat_c.png",
+        "url": "oakv5/terrain/ov5_rock_flat_c.png",
+        "hash": "40f3f246a20ff621417636b5d5f24ebd0e9ff02e92dbd8579516cb3756f46bf8"
+      },
+      "logicalSize": {
+        "w": 5,
+        "h": 3
+      },
+      "originalSize": {
+        "w": 10,
+        "h": 6
+      },
+      "pivot": {
+        "x": 2.5,
+        "y": 3
+      },
+      "pixelScale": {
+        "sourceNativeTilePx": 16,
+        "logicalTilePx": 16,
+        "exportedTilePx": 32,
+        "resampling": "nearest_integer_2x_only"
+      },
+      "supportedDirections": [
+        "S"
+      ],
+      "allowFlipX": false,
+      "directionalSprites": {
+        "S": {
+          "url": "oakv5/terrain/ov5_rock_flat_c.png"
+        }
+      },
+      "collisionByDirection": {
+        "S": []
+      },
+      "height": 0,
+      "elevationPolicy": {
+        "blocksMovement": false
+      },
+      "renderPass": "ground",
+      "layerGroup": "ground",
+      "ySort": false,
+      "foreground": false,
+      "connectionRules": {
+        "type": "ground decoration",
+        "walkable": true,
+        "height": 0,
+        "preserveOriginalScale": true
+      },
+      "status": "candidate_original_reuse",
+      "approvalStatus": "pending",
+      "licenseStatus": "local_allowed",
+      "distribution": "private_only",
+      "newOriginalArtCount": 0,
+      "sourceParts": [
+        {
+          "pack": "A04",
+          "archiveSha256": "d704da1ace748ae5d6dd26a2e821e88ab0b3192b456e708f2140645f1660d36b",
+          "file": "Environment/Props/Static/Rocks.png",
+          "fileSha256": "37b0e1bd023f945099f30cf79d37a8098a5acbb5c616a4c2482bc0cb3c923464",
+          "rect": {
+            "x": 117,
+            "y": 86,
+            "w": 5,
+            "h": 3
+          },
+          "cropRgbaSha256": "e07c5ad340499c0aef1fec7f076fb1fb971e8ad1003bd6ca1f61713510754a5d",
+          "rgbRecolored": false,
+          "alphaChanged": false
+        }
+      ]
+    },
+    {
+      "id": "ov5_rock_small_d",
+      "version": 1,
+      "name": "원본 잔자갈 rock_small_d",
+      "category": "terrain",
+      "source": {
+        "pack": "A04",
+        "file": "ov5_rock_small_d.png",
+        "url": "oakv5/terrain/ov5_rock_small_d.png",
+        "hash": "3172f2152f8579a78a69fa4eac3109b4066ea5b82b1e64ef22b4f26c20dbe2cc"
+      },
+      "logicalSize": {
+        "w": 6,
+        "h": 4
+      },
+      "originalSize": {
+        "w": 12,
+        "h": 8
+      },
+      "pivot": {
+        "x": 3.0,
+        "y": 4
+      },
+      "pixelScale": {
+        "sourceNativeTilePx": 16,
+        "logicalTilePx": 16,
+        "exportedTilePx": 32,
+        "resampling": "nearest_integer_2x_only"
+      },
+      "supportedDirections": [
+        "S"
+      ],
+      "allowFlipX": false,
+      "directionalSprites": {
+        "S": {
+          "url": "oakv5/terrain/ov5_rock_small_d.png"
+        }
+      },
+      "collisionByDirection": {
+        "S": []
+      },
+      "height": 0,
+      "elevationPolicy": {
+        "blocksMovement": false
+      },
+      "renderPass": "ground",
+      "layerGroup": "ground",
+      "ySort": false,
+      "foreground": false,
+      "connectionRules": {
+        "type": "ground decoration",
+        "walkable": true,
+        "height": 0,
+        "preserveOriginalScale": true
+      },
+      "status": "candidate_original_reuse",
+      "approvalStatus": "pending",
+      "licenseStatus": "local_allowed",
+      "distribution": "private_only",
+      "newOriginalArtCount": 0,
+      "sourceParts": [
+        {
+          "pack": "A04",
+          "archiveSha256": "d704da1ace748ae5d6dd26a2e821e88ab0b3192b456e708f2140645f1660d36b",
+          "file": "Environment/Props/Static/Rocks.png",
+          "fileSha256": "37b0e1bd023f945099f30cf79d37a8098a5acbb5c616a4c2482bc0cb3c923464",
+          "rect": {
+            "x": 133,
+            "y": 71,
+            "w": 6,
+            "h": 4
+          },
+          "cropRgbaSha256": "859c4d82d767e94fcf43e0eb3c5f0a572cec0bf9771321e6998d17ad1ce49c65",
+          "rgbRecolored": false,
+          "alphaChanged": false
+        }
+      ]
+    },
+    {
+      "id": "ov5_grit_01",
+      "version": 1,
+      "name": "원본 잔자갈 grit_01",
+      "category": "terrain",
+      "source": {
+        "pack": "A04",
+        "file": "ov5_grit_01.png",
+        "url": "oakv5/terrain/ov5_grit_01.png",
+        "hash": "f200705c019d0e9e2ec298d9d740f177f5c67f37512e3cabb49e1c2d7db1ff48"
+      },
+      "logicalSize": {
+        "w": 1,
+        "h": 2
+      },
+      "originalSize": {
+        "w": 2,
+        "h": 4
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 2
+      },
+      "pixelScale": {
+        "sourceNativeTilePx": 16,
+        "logicalTilePx": 16,
+        "exportedTilePx": 32,
+        "resampling": "nearest_integer_2x_only"
+      },
+      "supportedDirections": [
+        "S"
+      ],
+      "allowFlipX": false,
+      "directionalSprites": {
+        "S": {
+          "url": "oakv5/terrain/ov5_grit_01.png"
+        }
+      },
+      "collisionByDirection": {
+        "S": []
+      },
+      "height": 0,
+      "elevationPolicy": {
+        "blocksMovement": false
+      },
+      "renderPass": "ground",
+      "layerGroup": "ground",
+      "ySort": false,
+      "foreground": false,
+      "connectionRules": {
+        "type": "ground decoration",
+        "walkable": true,
+        "height": 0,
+        "preserveOriginalScale": true
+      },
+      "status": "candidate_original_reuse",
+      "approvalStatus": "pending",
+      "licenseStatus": "local_allowed",
+      "distribution": "private_only",
+      "newOriginalArtCount": 0,
+      "sourceParts": [
+        {
+          "pack": "A04",
+          "archiveSha256": "d704da1ace748ae5d6dd26a2e821e88ab0b3192b456e708f2140645f1660d36b",
+          "file": "Environment/Props/Static/Vegetation.png",
+          "fileSha256": "44259a988c5f5b83ca0f15fb980a30d2f44e50e86f486df0b8ae6e68ed8bb65b",
+          "rect": {
+            "x": 227,
+            "y": 403,
+            "w": 1,
+            "h": 2
+          },
+          "cropRgbaSha256": "d953acde446146bd98d429913005ef73aa93110c01cbfb4e83a801b0c225d36a",
+          "rgbRecolored": false,
+          "alphaChanged": false
+        }
+      ]
+    },
+    {
+      "id": "ov5_grit_02",
+      "version": 1,
+      "name": "원본 잔자갈 grit_02",
+      "category": "terrain",
+      "source": {
+        "pack": "A04",
+        "file": "ov5_grit_02.png",
+        "url": "oakv5/terrain/ov5_grit_02.png",
+        "hash": "665e0ae58f3b0d1b4e0d139d94fc515c42dc3946ab2d9b25f0764878d476361a"
+      },
+      "logicalSize": {
+        "w": 3,
+        "h": 4
+      },
+      "originalSize": {
+        "w": 6,
+        "h": 8
+      },
+      "pivot": {
+        "x": 1.5,
+        "y": 4
+      },
+      "pixelScale": {
+        "sourceNativeTilePx": 16,
+        "logicalTilePx": 16,
+        "exportedTilePx": 32,
+        "resampling": "nearest_integer_2x_only"
+      },
+      "supportedDirections": [
+        "S"
+      ],
+      "allowFlipX": false,
+      "directionalSprites": {
+        "S": {
+          "url": "oakv5/terrain/ov5_grit_02.png"
+        }
+      },
+      "collisionByDirection": {
+        "S": []
+      },
+      "height": 0,
+      "elevationPolicy": {
+        "blocksMovement": false
+      },
+      "renderPass": "ground",
+      "layerGroup": "ground",
+      "ySort": false,
+      "foreground": false,
+      "connectionRules": {
+        "type": "ground decoration",
+        "walkable": true,
+        "height": 0,
+        "preserveOriginalScale": true
+      },
+      "status": "candidate_original_reuse",
+      "approvalStatus": "pending",
+      "licenseStatus": "local_allowed",
+      "distribution": "private_only",
+      "newOriginalArtCount": 0,
+      "sourceParts": [
+        {
+          "pack": "A04",
+          "archiveSha256": "d704da1ace748ae5d6dd26a2e821e88ab0b3192b456e708f2140645f1660d36b",
+          "file": "Environment/Props/Static/Vegetation.png",
+          "fileSha256": "44259a988c5f5b83ca0f15fb980a30d2f44e50e86f486df0b8ae6e68ed8bb65b",
+          "rect": {
+            "x": 235,
+            "y": 402,
+            "w": 3,
+            "h": 4
+          },
+          "cropRgbaSha256": "b2f1fe71a0a21c3d71cdaed88a0a608ee0cae49162c69582e69fb869d78e82bc",
+          "rgbRecolored": false,
+          "alphaChanged": false
+        }
+      ]
+    },
+    {
+      "id": "ov5_grit_03",
+      "version": 1,
+      "name": "원본 잔자갈 grit_03",
+      "category": "terrain",
+      "source": {
+        "pack": "A04",
+        "file": "ov5_grit_03.png",
+        "url": "oakv5/terrain/ov5_grit_03.png",
+        "hash": "d129947b483c32c566695034d6683e32b216657b7149bdfff81898af13682e45"
+      },
+      "logicalSize": {
+        "w": 3,
+        "h": 4
+      },
+      "originalSize": {
+        "w": 6,
+        "h": 8
+      },
+      "pivot": {
+        "x": 1.5,
+        "y": 4
+      },
+      "pixelScale": {
+        "sourceNativeTilePx": 16,
+        "logicalTilePx": 16,
+        "exportedTilePx": 32,
+        "resampling": "nearest_integer_2x_only"
+      },
+      "supportedDirections": [
+        "S"
+      ],
+      "allowFlipX": false,
+      "directionalSprites": {
+        "S": {
+          "url": "oakv5/terrain/ov5_grit_03.png"
+        }
+      },
+      "collisionByDirection": {
+        "S": []
+      },
+      "height": 0,
+      "elevationPolicy": {
+        "blocksMovement": false
+      },
+      "renderPass": "ground",
+      "layerGroup": "ground",
+      "ySort": false,
+      "foreground": false,
+      "connectionRules": {
+        "type": "ground decoration",
+        "walkable": true,
+        "height": 0,
+        "preserveOriginalScale": true
+      },
+      "status": "candidate_original_reuse",
+      "approvalStatus": "pending",
+      "licenseStatus": "local_allowed",
+      "distribution": "private_only",
+      "newOriginalArtCount": 0,
+      "sourceParts": [
+        {
+          "pack": "A04",
+          "archiveSha256": "d704da1ace748ae5d6dd26a2e821e88ab0b3192b456e708f2140645f1660d36b",
+          "file": "Environment/Props/Static/Vegetation.png",
+          "fileSha256": "44259a988c5f5b83ca0f15fb980a30d2f44e50e86f486df0b8ae6e68ed8bb65b",
+          "rect": {
+            "x": 235,
+            "y": 410,
+            "w": 3,
+            "h": 4
+          },
+          "cropRgbaSha256": "33fff35646501de989ed9bd6677b2f964b36d86152c47dff26ee7fb913c3e798",
+          "rgbRecolored": false,
+          "alphaChanged": false
+        }
+      ]
+    },
+    {
+      "id": "ov5_grit_04",
+      "version": 1,
+      "name": "원본 잔자갈 grit_04",
+      "category": "terrain",
+      "source": {
+        "pack": "A04",
+        "file": "ov5_grit_04.png",
+        "url": "oakv5/terrain/ov5_grit_04.png",
+        "hash": "4d9f5aaddcdd49d2d3d3f016d0fc9928242fba8501c79ad922f9faa02a70d33d"
+      },
+      "logicalSize": {
+        "w": 3,
+        "h": 3
+      },
+      "originalSize": {
+        "w": 6,
+        "h": 6
+      },
+      "pivot": {
+        "x": 1.5,
+        "y": 3
+      },
+      "pixelScale": {
+        "sourceNativeTilePx": 16,
+        "logicalTilePx": 16,
+        "exportedTilePx": 32,
+        "resampling": "nearest_integer_2x_only"
+      },
+      "supportedDirections": [
+        "S"
+      ],
+      "allowFlipX": false,
+      "directionalSprites": {
+        "S": {
+          "url": "oakv5/terrain/ov5_grit_04.png"
+        }
+      },
+      "collisionByDirection": {
+        "S": []
+      },
+      "height": 0,
+      "elevationPolicy": {
+        "blocksMovement": false
+      },
+      "renderPass": "ground",
+      "layerGroup": "ground",
+      "ySort": false,
+      "foreground": false,
+      "connectionRules": {
+        "type": "ground decoration",
+        "walkable": true,
+        "height": 0,
+        "preserveOriginalScale": true
+      },
+      "status": "candidate_original_reuse",
+      "approvalStatus": "pending",
+      "licenseStatus": "local_allowed",
+      "distribution": "private_only",
+      "newOriginalArtCount": 0,
+      "sourceParts": [
+        {
+          "pack": "A04",
+          "archiveSha256": "d704da1ace748ae5d6dd26a2e821e88ab0b3192b456e708f2140645f1660d36b",
+          "file": "Environment/Props/Static/Vegetation.png",
+          "fileSha256": "44259a988c5f5b83ca0f15fb980a30d2f44e50e86f486df0b8ae6e68ed8bb65b",
+          "rect": {
+            "x": 252,
+            "y": 401,
+            "w": 3,
+            "h": 3
+          },
+          "cropRgbaSha256": "b182bdbf0106235ee6a63646e248d2deaad25b1456717a73f2522640f8f36d89",
+          "rgbRecolored": false,
+          "alphaChanged": false
+        }
+      ]
+    },
+    {
+      "id": "ov5_grit_05",
+      "version": 1,
+      "name": "원본 잔자갈 grit_05",
+      "category": "terrain",
+      "source": {
+        "pack": "A04",
+        "file": "ov5_grit_05.png",
+        "url": "oakv5/terrain/ov5_grit_05.png",
+        "hash": "5a6b03a6ecc11a96e1a44df0bd0917876b9a807f1c37e5b7ea36c98014c21757"
+      },
+      "logicalSize": {
+        "w": 2,
+        "h": 3
+      },
+      "originalSize": {
+        "w": 4,
+        "h": 6
+      },
+      "pivot": {
+        "x": 1.0,
+        "y": 3
+      },
+      "pixelScale": {
+        "sourceNativeTilePx": 16,
+        "logicalTilePx": 16,
+        "exportedTilePx": 32,
+        "resampling": "nearest_integer_2x_only"
+      },
+      "supportedDirections": [
+        "S"
+      ],
+      "allowFlipX": false,
+      "directionalSprites": {
+        "S": {
+          "url": "oakv5/terrain/ov5_grit_05.png"
+        }
+      },
+      "collisionByDirection": {
+        "S": []
+      },
+      "height": 0,
+      "elevationPolicy": {
+        "blocksMovement": false
+      },
+      "renderPass": "ground",
+      "layerGroup": "ground",
+      "ySort": false,
+      "foreground": false,
+      "connectionRules": {
+        "type": "ground decoration",
+        "walkable": true,
+        "height": 0,
+        "preserveOriginalScale": true
+      },
+      "status": "candidate_original_reuse",
+      "approvalStatus": "pending",
+      "licenseStatus": "local_allowed",
+      "distribution": "private_only",
+      "newOriginalArtCount": 0,
+      "sourceParts": [
+        {
+          "pack": "A04",
+          "archiveSha256": "d704da1ace748ae5d6dd26a2e821e88ab0b3192b456e708f2140645f1660d36b",
+          "file": "Environment/Props/Static/Vegetation.png",
+          "fileSha256": "44259a988c5f5b83ca0f15fb980a30d2f44e50e86f486df0b8ae6e68ed8bb65b",
+          "rect": {
+            "x": 237,
+            "y": 418,
+            "w": 2,
+            "h": 3
+          },
+          "cropRgbaSha256": "b6898593ba94ea52542a30caa5049e8d7e6ff1a9c4b2511908b5d0954521deb4",
+          "rgbRecolored": false,
+          "alphaChanged": false
+        }
+      ]
+    },
+    {
+      "id": "ov5_soil_0",
+      "version": 1,
+      "name": "원본 흙 0",
+      "category": "terrain",
+      "source": {
+        "pack": "A04",
+        "file": "ov5_soil_0.png",
+        "url": "oakv5/terrain/ov5_soil_0.png",
+        "hash": "f48dde69b59fbfcd13ba0073c3c124a8c8d3302f3b2dd356b20e5c33689d522a"
+      },
+      "logicalSize": {
+        "w": 16,
+        "h": 16
+      },
+      "originalSize": {
+        "w": 32,
+        "h": 32
+      },
+      "pivot": {
+        "x": 8.0,
+        "y": 16
+      },
+      "pixelScale": {
+        "sourceNativeTilePx": 16,
+        "logicalTilePx": 16,
+        "exportedTilePx": 32,
+        "resampling": "nearest_integer_2x_only"
+      },
+      "supportedDirections": [
+        "S"
+      ],
+      "allowFlipX": false,
+      "directionalSprites": {
+        "S": {
+          "url": "oakv5/terrain/ov5_soil_0.png"
+        }
+      },
+      "collisionByDirection": {
+        "S": []
+      },
+      "height": 0,
+      "elevationPolicy": {
+        "blocksMovement": false
+      },
+      "renderPass": "ground",
+      "layerGroup": "ground",
+      "ySort": false,
+      "foreground": false,
+      "connectionRules": {
+        "type": "source terrain tile",
+        "walkable": true,
+        "height": 0,
+        "preserveOriginalScale": true
+      },
+      "status": "candidate_original_reuse",
+      "approvalStatus": "pending",
+      "licenseStatus": "local_allowed",
+      "distribution": "private_only",
+      "newOriginalArtCount": 0,
+      "sourceParts": [
+        {
+          "pack": "A04",
+          "archiveSha256": "d704da1ace748ae5d6dd26a2e821e88ab0b3192b456e708f2140645f1660d36b",
+          "file": "Environment/Tilesets/Floors_Tiles.png",
+          "fileSha256": "9c30bb02ff1f776ed6a036270af63d9ad2e369c37c68440f28b1a87ad0d44891",
+          "rect": {
+            "x": 176,
+            "y": 160,
+            "w": 16,
+            "h": 16
+          },
+          "cropRgbaSha256": "8b8cc68103fba5bdd1acc4ace29e64a5e53e3ba62a0237833b4e4181c943a58f",
+          "rgbRecolored": false,
+          "alphaChanged": false
+        }
+      ]
+    },
+    {
+      "id": "ov5_soil_1",
+      "version": 1,
+      "name": "원본 흙 1",
+      "category": "terrain",
+      "source": {
+        "pack": "A04",
+        "file": "ov5_soil_1.png",
+        "url": "oakv5/terrain/ov5_soil_1.png",
+        "hash": "cba6752664dfc4d8e916fa2dc60cfba10f633e18b6b71c8b8c8fc9f90d1edf64"
+      },
+      "logicalSize": {
+        "w": 16,
+        "h": 16
+      },
+      "originalSize": {
+        "w": 32,
+        "h": 32
+      },
+      "pivot": {
+        "x": 8.0,
+        "y": 16
+      },
+      "pixelScale": {
+        "sourceNativeTilePx": 16,
+        "logicalTilePx": 16,
+        "exportedTilePx": 32,
+        "resampling": "nearest_integer_2x_only"
+      },
+      "supportedDirections": [
+        "S"
+      ],
+      "allowFlipX": false,
+      "directionalSprites": {
+        "S": {
+          "url": "oakv5/terrain/ov5_soil_1.png"
+        }
+      },
+      "collisionByDirection": {
+        "S": []
+      },
+      "height": 0,
+      "elevationPolicy": {
+        "blocksMovement": false
+      },
+      "renderPass": "ground",
+      "layerGroup": "ground",
+      "ySort": false,
+      "foreground": false,
+      "connectionRules": {
+        "type": "source terrain tile",
+        "walkable": true,
+        "height": 0,
+        "preserveOriginalScale": true
+      },
+      "status": "candidate_original_reuse",
+      "approvalStatus": "pending",
+      "licenseStatus": "local_allowed",
+      "distribution": "private_only",
+      "newOriginalArtCount": 0,
+      "sourceParts": [
+        {
+          "pack": "A04",
+          "archiveSha256": "d704da1ace748ae5d6dd26a2e821e88ab0b3192b456e708f2140645f1660d36b",
+          "file": "Environment/Tilesets/Floors_Tiles.png",
+          "fileSha256": "9c30bb02ff1f776ed6a036270af63d9ad2e369c37c68440f28b1a87ad0d44891",
+          "rect": {
+            "x": 192,
+            "y": 160,
+            "w": 16,
+            "h": 16
+          },
+          "cropRgbaSha256": "128d3af161ff62ad879f023eb6ea967c343c5f16e77ef8558b461a6cbd848762",
+          "rgbRecolored": false,
+          "alphaChanged": false
+        }
+      ]
+    },
+    {
+      "id": "ov5_soil_2",
+      "version": 1,
+      "name": "원본 흙 2",
+      "category": "terrain",
+      "source": {
+        "pack": "A04",
+        "file": "ov5_soil_2.png",
+        "url": "oakv5/terrain/ov5_soil_2.png",
+        "hash": "f46cbbca052f22fb020b02748dc16d0ec6696068e6b2f770eb5e95ebc2e1053a"
+      },
+      "logicalSize": {
+        "w": 16,
+        "h": 16
+      },
+      "originalSize": {
+        "w": 32,
+        "h": 32
+      },
+      "pivot": {
+        "x": 8.0,
+        "y": 16
+      },
+      "pixelScale": {
+        "sourceNativeTilePx": 16,
+        "logicalTilePx": 16,
+        "exportedTilePx": 32,
+        "resampling": "nearest_integer_2x_only"
+      },
+      "supportedDirections": [
+        "S"
+      ],
+      "allowFlipX": false,
+      "directionalSprites": {
+        "S": {
+          "url": "oakv5/terrain/ov5_soil_2.png"
+        }
+      },
+      "collisionByDirection": {
+        "S": []
+      },
+      "height": 0,
+      "elevationPolicy": {
+        "blocksMovement": false
+      },
+      "renderPass": "ground",
+      "layerGroup": "ground",
+      "ySort": false,
+      "foreground": false,
+      "connectionRules": {
+        "type": "source terrain tile",
+        "walkable": true,
+        "height": 0,
+        "preserveOriginalScale": true
+      },
+      "status": "candidate_original_reuse",
+      "approvalStatus": "pending",
+      "licenseStatus": "local_allowed",
+      "distribution": "private_only",
+      "newOriginalArtCount": 0,
+      "sourceParts": [
+        {
+          "pack": "A04",
+          "archiveSha256": "d704da1ace748ae5d6dd26a2e821e88ab0b3192b456e708f2140645f1660d36b",
+          "file": "Environment/Tilesets/Floors_Tiles.png",
+          "fileSha256": "9c30bb02ff1f776ed6a036270af63d9ad2e369c37c68440f28b1a87ad0d44891",
+          "rect": {
+            "x": 208,
+            "y": 160,
+            "w": 16,
+            "h": 16
+          },
+          "cropRgbaSha256": "62687a112b6ed07989d5c243bdcc3cd49cd8e20faf69f938ec3a3b1117e07e6e",
+          "rgbRecolored": false,
+          "alphaChanged": false
+        }
+      ]
+    },
+    {
+      "id": "ov5_connected_soil_0",
+      "version": 1,
+      "category": "terrain",
+      "source": {
+        "file": "ov5_connected_soil_0.png",
+        "url": "oakv5/terrain/ov5_connected_soil_0.png",
+        "hash": "a2902067fad4db2a158af1fbf33d6bfc1b4709b011f2a89aac52bc3598c7bf7c"
+      },
+      "logicalSize": {
+        "w": 240,
+        "h": 16
+      },
+      "originalSize": {
+        "w": 480,
+        "h": 32
+      },
+      "pivot": {
+        "x": 0,
+        "y": 0
+      },
+      "collisionByDirection": {
+        "S": []
+      },
+      "height": 0,
+      "renderPass": "ground",
+      "layerGroup": "ground",
+      "ySort": false,
+      "foreground": false,
+      "status": "candidate_technical_adapter",
+      "approvalStatus": "pending",
+      "newOriginalArtCount": 0,
+      "sourceAssetId": "ov5_soil_0",
+      "sourceAlphaKey": "oakv4/terrain/connected-soil.png",
+      "rgbRecolored": false,
+      "connectionRules": {
+        "mask": "1 NW + 2 NE + 4 SE + 8 SW outside path",
+        "validMasks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          6,
+          7,
+          8,
+          9,
+          11,
+          12,
+          13,
+          14
+        ],
+        "tileLogicalPx": 16,
+        "tilePngPx": 32,
+        "collision": "preserve V4 geometry",
+        "rotation": 0
+      },
+      "distribution": "private_only"
+    },
+    {
+      "id": "ov5_connected_soil_1",
+      "version": 1,
+      "category": "terrain",
+      "source": {
+        "file": "ov5_connected_soil_1.png",
+        "url": "oakv5/terrain/ov5_connected_soil_1.png",
+        "hash": "fc7ada2068377896e2319f3e75563e1ead88c067b399cdb03999bae3cf887f69"
+      },
+      "logicalSize": {
+        "w": 240,
+        "h": 16
+      },
+      "originalSize": {
+        "w": 480,
+        "h": 32
+      },
+      "pivot": {
+        "x": 0,
+        "y": 0
+      },
+      "collisionByDirection": {
+        "S": []
+      },
+      "height": 0,
+      "renderPass": "ground",
+      "layerGroup": "ground",
+      "ySort": false,
+      "foreground": false,
+      "status": "candidate_technical_adapter",
+      "approvalStatus": "pending",
+      "newOriginalArtCount": 0,
+      "sourceAssetId": "ov5_soil_1",
+      "sourceAlphaKey": "oakv4/terrain/connected-soil.png",
+      "rgbRecolored": false,
+      "connectionRules": {
+        "mask": "1 NW + 2 NE + 4 SE + 8 SW outside path",
+        "validMasks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          6,
+          7,
+          8,
+          9,
+          11,
+          12,
+          13,
+          14
+        ],
+        "tileLogicalPx": 16,
+        "tilePngPx": 32,
+        "collision": "preserve V4 geometry",
+        "rotation": 0
+      },
+      "distribution": "private_only"
+    },
+    {
+      "id": "ov5_connected_soil_2",
+      "version": 1,
+      "category": "terrain",
+      "source": {
+        "file": "ov5_connected_soil_2.png",
+        "url": "oakv5/terrain/ov5_connected_soil_2.png",
+        "hash": "99ef79f50862297679ac1a7f6dd0a43c2242d9656173eb966d8bf59e2c7981b4"
+      },
+      "logicalSize": {
+        "w": 240,
+        "h": 16
+      },
+      "originalSize": {
+        "w": 480,
+        "h": 32
+      },
+      "pivot": {
+        "x": 0,
+        "y": 0
+      },
+      "collisionByDirection": {
+        "S": []
+      },
+      "height": 0,
+      "renderPass": "ground",
+      "layerGroup": "ground",
+      "ySort": false,
+      "foreground": false,
+      "status": "candidate_technical_adapter",
+      "approvalStatus": "pending",
+      "newOriginalArtCount": 0,
+      "sourceAssetId": "ov5_soil_2",
+      "sourceAlphaKey": "oakv4/terrain/connected-soil.png",
+      "rgbRecolored": false,
+      "connectionRules": {
+        "mask": "1 NW + 2 NE + 4 SE + 8 SW outside path",
+        "validMasks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          6,
+          7,
+          8,
+          9,
+          11,
+          12,
+          13,
+          14
+        ],
+        "tileLogicalPx": 16,
+        "tilePngPx": 32,
+        "collision": "preserve V4 geometry",
+        "rotation": 0
+      },
+      "distribution": "private_only"
+    }
+  ]
+}

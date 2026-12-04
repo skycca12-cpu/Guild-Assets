@@ -1,0 +1,334 @@
+{
+  "passed": true,
+  "candidateId": "WORLD-OAKVALLEY-GRAVEL-05",
+  "inputHashes": {
+    "bundle": "0d9f60ec600ed036698962f9fe99c93333d9aeb441a763a1b8782f8bb14d6561",
+    "baseV4Bundle": "58f63c8e769a2b91f362427946f5951bdf7d99ecf330d35fc8480f2bcc91a173",
+    "doorContract": "e0b8fadc143c39d269212c8ac3d96b851636c583cbdf0ed8c6bd797cdc6eb6a9",
+    "runtime.js": "954ea8bf2f85a72bd35fd0316eb1d67a9c78d86340a23a5fd0963e865aab31c5",
+    "quest-bridge.js": "cbd01c16b1481c54b7c6a833ac7ef084f560fffc890decefa9227929637c43e1",
+    "source-quest-engine.js": "c8f4830729e245ea15bd9fe3a2061e88c423690edbd9dca89dc7a02b622fddcd",
+    "index.template.html": "fcb5a9b6b1bde0e7db3e6644a0b32225ca44a05d34e696cea890b7529cce648e",
+    "test": "7f944261a6a021c133496b6f098f7318e0e3ccf15e4a40c459bee22e9a59d856",
+    "host": "92764320f399713abe952ccf207acbbb88cd5d061d446cb35950af5d2849f818"
+  },
+  "scope": "visual road and yard terrain revision, existing functionality preserved",
+  "unchangedOtherOriginalScenes": [
+    "guild_estate",
+    "sunlit_meadow",
+    "meadow_farm_lake",
+    "outer_forest",
+    "deep_forest",
+    "broken_lilith_altar",
+    "mountain_foothills",
+    "mountain_pass",
+    "dwarf_ruin_village",
+    "mine_entrance",
+    "ancient_battlefield",
+    "dying_forest",
+    "lich_tower",
+    "guild_hall",
+    "lich_tower_interior"
+  ],
+  "unchangedCompactInteriorScenes": [
+    "oakvalley_inn_interior",
+    "oakvalley_shop_interior",
+    "oakvalley_workshop_interior",
+    "oakvalley_home_west_interior",
+    "oakvalley_home_south_interior"
+  ],
+  "preservedExistingImageKeys": 408,
+  "existingCharactersAndFurnitureUnchanged": true,
+  "changedTerrainCells": {
+    "ground": 291,
+    "path": 291
+  },
+  "collisionComparison": {
+    "gridStepPx": 8,
+    "samples": 22680,
+    "blockedSamples": 4720,
+    "changed": 0
+  },
+  "villageNavigation": {
+    "targets": 47,
+    "reached": 47
+  },
+  "bridge": [
+    {
+      "from": {
+        "id": "bridge_west",
+        "x": 1120,
+        "y": 328
+      },
+      "to": {
+        "id": "bridge_east",
+        "x": 1312,
+        "y": 328
+      },
+      "actual": {
+        "x": 1311.9999999999814,
+        "y": 327.9999999999997,
+        "z": 0,
+        "facing": "E",
+        "moving": true
+      }
+    },
+    {
+      "from": {
+        "id": "bridge_east",
+        "x": 1312,
+        "y": 328
+      },
+      "to": {
+        "id": "bridge_west",
+        "x": 1120,
+        "y": 328
+      },
+      "actual": {
+        "x": 1119.9999999999964,
+        "y": 327.9999999999997,
+        "z": 0,
+        "facing": "W",
+        "moving": true
+      }
+    }
+  ],
+  "houseDoors": [
+    {
+      "building": "village_inn",
+      "interior": "oakvalley_inn_interior",
+      "exitPortal": "oakvalley_inn_interior_exit",
+      "returnedTo": {
+        "x": 544,
+        "y": 376,
+        "z": 0,
+        "facing": "S",
+        "moving": false
+      }
+    },
+    {
+      "building": "village_shop",
+      "interior": "oakvalley_shop_interior",
+      "exitPortal": "oakvalley_shop_interior_exit",
+      "returnedTo": {
+        "x": 768,
+        "y": 376,
+        "z": 0,
+        "facing": "S",
+        "moving": false
+      }
+    },
+    {
+      "building": "village_workshop",
+      "interior": "oakvalley_workshop_interior",
+      "exitPortal": "oakvalley_workshop_interior_exit",
+      "returnedTo": {
+        "x": 944,
+        "y": 632,
+        "z": 0,
+        "facing": "S",
+        "moving": false
+      }
+    },
+    {
+      "building": "village_home_west",
+      "interior": "oakvalley_home_west_interior",
+      "exitPortal": "oakvalley_home_west_interior_exit",
+      "returnedTo": {
+        "x": 400,
+        "y": 632,
+        "z": 0,
+        "facing": "S",
+        "moving": false
+      }
+    },
+    {
+      "building": "village_home_south",
+      "interior": "oakvalley_home_south_interior",
+      "exitPortal": "oakvalley_home_south_interior_exit",
+      "returnedTo": {
+        "x": 640,
+        "y": 776,
+        "z": 0,
+        "facing": "S",
+        "moving": false
+      }
+    }
+  ],
+  "externalPortals": [
+    {
+      "out": "village_to_estate",
+      "back": "estate_to_village"
+    },
+    {
+      "out": "village_to_meadow",
+      "back": "meadow_to_village"
+    },
+    {
+      "out": "village_to_foothills",
+      "back": "foothills_to_village"
+    },
+    {
+      "out": "village_to_battlefield",
+      "back": "battlefield_to_village"
+    }
+  ],
+  "saveKey": "dungeon-guild:oakvalley-v5:20261204:source-quests-v1",
+  "previousSaveKeysPreserved": true,
+  "persistentSaveUtf16Bytes": 8286,
+  "captures": [
+    {
+      "file": "v5-north-road.png",
+      "sha256": "93e090175aa4a5fe115727d1e5481603da92b9c7eb282b98d4e362b498794304",
+      "kind": "actual-runtime-camera-capture",
+      "regionId": "oakvalley_village",
+      "player": {
+        "x": 320.000000000002,
+        "y": 135.9999999999998,
+        "z": 0,
+        "facing": "N",
+        "moving": false
+      },
+      "camera": {
+        "x": 0,
+        "y": 0,
+        "zoom": 2,
+        "w": 720,
+        "h": 421
+      }
+    },
+    {
+      "file": "v5-inn-frontage.png",
+      "sha256": "94da5d8e17b8efed4b97522949e1532d748c7c7a1166912d55c881f397e6748a",
+      "kind": "actual-runtime-camera-capture",
+      "regionId": "oakvalley_village",
+      "player": {
+        "x": 520,
+        "y": 379.99999999999994,
+        "z": 0,
+        "facing": "E",
+        "moving": false
+      },
+      "camera": {
+        "x": 160,
+        "y": 118.97999999999996,
+        "zoom": 2,
+        "w": 720,
+        "h": 421
+      }
+    },
+    {
+      "file": "v5-well-court.png",
+      "sha256": "3cb206ecbff073a3e0e4622f995e8ec20a4e9feec655812534d7a2eb30360537",
+      "kind": "actual-runtime-camera-capture",
+      "regionId": "oakvalley_village",
+      "player": {
+        "x": 696.0000000000003,
+        "y": 576.0000000000007,
+        "z": 0,
+        "facing": "S",
+        "moving": false
+      },
+      "camera": {
+        "x": 336.00000000000034,
+        "y": 314.9800000000007,
+        "zoom": 2,
+        "w": 720,
+        "h": 421
+      }
+    },
+    {
+      "file": "v5-workshop-yard.png",
+      "sha256": "0278db1c9f1408947b0d4949e1c6edfaef0b9816bef15411f8cb10ec5f74c344",
+      "kind": "actual-runtime-camera-capture",
+      "regionId": "oakvalley_village",
+      "player": {
+        "x": 960.0000000000007,
+        "y": 636,
+        "z": 0,
+        "facing": "S",
+        "moving": false
+      },
+      "camera": {
+        "x": 600.0000000000007,
+        "y": 374.98,
+        "zoom": 2,
+        "w": 720,
+        "h": 421
+      }
+    },
+    {
+      "file": "v5-home-yard.png",
+      "sha256": "164223a3a9a11e5e7cc0e32cdb4d418130885643126c25e44331a210c290641f",
+      "kind": "actual-runtime-camera-capture",
+      "regionId": "oakvalley_village",
+      "player": {
+        "x": 383.9999999999999,
+        "y": 636.0000000000001,
+        "z": 0,
+        "facing": "W",
+        "moving": false
+      },
+      "camera": {
+        "x": 23.999999999999886,
+        "y": 374.98000000000013,
+        "zoom": 2,
+        "w": 720,
+        "h": 421
+      }
+    },
+    {
+      "file": "v5-forest-lane.png",
+      "sha256": "19129f630cacdc1f82c7996abc74dc11ac9a398bb6f0aebcd286f14aad641f37",
+      "kind": "actual-runtime-camera-capture",
+      "regionId": "oakvalley_village",
+      "player": {
+        "x": 159.9999999999998,
+        "y": 703.9999999999993,
+        "z": 0,
+        "facing": "S",
+        "moving": false
+      },
+      "camera": {
+        "x": 0,
+        "y": 442.97999999999934,
+        "zoom": 2,
+        "w": 720,
+        "h": 421
+      }
+    },
+    {
+      "file": "v5-bridge.png",
+      "sha256": "c7874845b43b9d1706984ad132eb6e3ae5bcf33e57fcf0c9598d1718f34b5524",
+      "kind": "actual-runtime-camera-capture",
+      "regionId": "oakvalley_village",
+      "player": {
+        "x": 1215.9999999999993,
+        "y": 328.0000000000001,
+        "z": 0,
+        "facing": "E",
+        "moving": false
+      },
+      "camera": {
+        "x": 720,
+        "y": 66.98000000000013,
+        "zoom": 2,
+        "w": 720,
+        "h": 421
+      }
+    },
+    {
+      "file": "v5-full-map.png",
+      "sha256": "273a24be7083ad01a1bad70a0388cae9072e7cfa261e6f978dfbde194d0dec82",
+      "kind": "actual-runtime-full-map-export",
+      "playerDrawn": false,
+      "width": 1440,
+      "height": 1008
+    }
+  ],
+  "graphicsMocked": false,
+  "browserVerified": false,
+  "officialEditorCompatibility": false,
+  "productionIntegration": false,
+  "userVisualApproval": "pending"
+}
