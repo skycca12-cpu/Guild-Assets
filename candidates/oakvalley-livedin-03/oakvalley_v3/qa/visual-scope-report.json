@@ -1,0 +1,69 @@
+{
+  "candidateId": "WORLD-OAKVALLEY-LIVEDIN-03",
+  "bundleSha256": "cc09c262e6f025b6d0ad4153970d4510b983f530cf72d388f6867aa4d9b24aa1",
+  "reviewMethod": "Direct visual inspection by the implementing assistant of actual local runtime Canvas exports and the owner-review atlas; not browser UI/user approval.",
+  "reviewedFiles": [
+    {
+      "path": "qa/v3-outside-map.png",
+      "sha256": "1fbcf76ae9235ef798f37515f3bda9f1dffacee83428e7f9f3d87eb688b5c997"
+    },
+    {
+      "path": "qa/v3-oakvalley_inn_interior.png",
+      "sha256": "49e3a2859939d566adc311e0f4a42189fde928528fd27e48646fa85b53834f53"
+    },
+    {
+      "path": "qa/v3-oakvalley_shop_interior.png",
+      "sha256": "e46d05381c62964d9636f50c33c9bac672e407a8131f84ec9fd8d19406b74d1a"
+    },
+    {
+      "path": "qa/v3-oakvalley_workshop_interior.png",
+      "sha256": "9749ddad637d0dfe74a7a32d6955ccc512293dd08889a6b17ac769915698165b"
+    },
+    {
+      "path": "qa/v3-oakvalley_home_west_interior.png",
+      "sha256": "9e723ec3ffb50002c55b280f7c074f923ccb795ae10edb19f2697123718659b9"
+    },
+    {
+      "path": "qa/v3-oakvalley_home_south_interior.png",
+      "sha256": "e466c6a1d2462a523744fc8ddf082af8342d1f6cae26cefa2f74333d0c554873"
+    }
+  ],
+  "reviewedDeliveryImages": [
+    "Oakvalley-Five-Interiors.png",
+    "Oakvalley-Style-Before-After.png"
+  ],
+  "observations": [
+    "Material-based palette gives exterior grass, foliage, water, warm timber, cream wall and teal roofing a shared candidate color treatment; original source shapes/pixels remain recognisable.",
+    "Outdoor water/storage/firewood/wares and garden objects are associated with a home, inn, shop, workshop or resting place. Main routes and actual wooden door positions remain legible.",
+    "All five rooms have visibly different functional zones. West home has cooking/dining/sleep/storage; south home reading/cooking/bed alcove; inn guest beds/common hall; workshop tools/stone hearth/materials; shop display/storage/rest.",
+    "North windows remain visible after wall sorting correction. Oversized indoor stove was replaced with the supplied smaller cooking stove. South shelf no longer crosses the side wall.",
+    "Shop north-row repeated wares shelves were replaced by supplied pantry, stocked shelf and empty wooden shelf. The other display shelves retain a repeated fixture design.",
+    "Four compact rooms fit the 2x entry camera. Inn is larger than the viewport and intentionally scrolls: northern wall visible at entry, bottom part of exit is below that entry frame and becomes visible when approached.",
+    "Existing Tomas and Leo source sheets are reused; residents are static candidate placements with inspect text. No new character art or routine behaviour is implied."
+  ],
+  "visibleCorrectionsCompleted": [
+    "north-window sorting",
+    "small cooking stove fit",
+    "south-house shelf inside boundary",
+    "shop shelf repetition reduction",
+    "workshop exterior pile overlap",
+    "true exterior door mats",
+    "inn entry camera top"
+  ],
+  "remainingArtDirection": [
+    "This is a coherent first style pass using supplied assets, not proof of a fully original proprietary art identity or commercial final quality.",
+    "Distinct roof silhouettes, region-specific landmark props, additional bespoke story motifs and richer light/atmosphere are not newly created in this pass.",
+    "Existing wilderness/other15 scene art has not been revised or approved by this work."
+  ],
+  "functionalEvidence": "qa/v3-focused-qa-report.json",
+  "sourceAndPaletteEvidence": "qa/preservation-and-style-report.json",
+  "furnitureUseAnimationImplemented": false,
+  "dailyNPCSchedulesImplemented": false,
+  "candidateArtReview": "ready_for_owner_review",
+  "commercialQualityApproved": false,
+  "userVisualApproval": "pending",
+  "officialEditorCompatibility": false,
+  "mainMerged": false,
+  "privateImagesPublished": false,
+  "colorDerivativesCountAsNewArt": false
+}

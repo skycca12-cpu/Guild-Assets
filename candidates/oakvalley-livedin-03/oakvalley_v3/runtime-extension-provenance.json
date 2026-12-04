@@ -1,0 +1,67 @@
+{
+  "candidateId": "WORLD-OAKVALLEY-LIVEDIN-03",
+  "status": "candidate-functional-qa-passed-user-review-pending",
+  "candidateSceneExtension": true,
+  "newSceneIds": [
+    "oakvalley_inn_interior",
+    "oakvalley_shop_interior",
+    "oakvalley_workshop_interior",
+    "oakvalley_home_west_interior",
+    "oakvalley_home_south_interior"
+  ],
+  "officialRegionRegistryModified": false,
+  "officialEditorCompatibility": false,
+  "productionIntegration": false,
+  "renderer": "Original direct nearest-neighbor 2x retained; only the five new interiors opt into authored cameraBounds",
+  "saveKey": "dungeon-guild:oakvalley-v3:20261204:source-quests-v1",
+  "changes": [
+    "Separate V3 save key and five-interior introduction",
+    "Reciprocal targetPortalId location delta preserves exit offset after a parent building is moved",
+    "Candidate object and required asset version validation",
+    "Optional authored camera bounds center small rooms and clamp larger rooms, preserving the original camera formula when absent",
+    "New interior door interactions show the direct E door-opening label"
+  ],
+  "questEngineChanged": false,
+  "questRewardsOrPricesChanged": false,
+  "newFurnitureActions": "inspect only, as authored in each candidate scene",
+  "sourceFiles": {
+    "runtime.js": "bb9c04cf2f99bd11d196a00c9b56b636bc8f9e84d7f3288c5d129a6ecc9b7001",
+    "quest-bridge.js": "cbd01c16b1481c54b7c6a833ac7ef084f560fffc890decefa9227929637c43e1",
+    "source-quest-engine.js": "c8f4830729e245ea15bd9fe3a2061e88c423690edbd9dca89dc7a02b622fddcd",
+    "index.template.html": "60049b78a8bc58c677e8c3b18242582754ee2a0792b7ee0b17cd96223308f743"
+  },
+  "candidateFiles": {
+    "runtime.js": "2c02d9eada16a896f741659d5e168c0364476aaf0fc94e6c6ced2eeedf8e168b",
+    "quest-bridge.js": "cbd01c16b1481c54b7c6a833ac7ef084f560fffc890decefa9227929637c43e1",
+    "source-quest-engine.js": "c8f4830729e245ea15bd9fe3a2061e88c423690edbd9dca89dc7a02b622fddcd",
+    "index.template.html": "fcd9921f7e4d56ed908b52139067ffec6ce0396f68f869f4b2dc2bba7f9f524d",
+    "door-contract.json": "83731e12d9082ef0bfda0b47657ebdb532dd4a8d705038b7b2213d5d89128458",
+    "qa/verify_livedin.cjs": "bca437be3d858c5e464c4b4b74e1ab9141b710238d0ed26467ca998abe6d0f33"
+  },
+  "inputBundleSha256": "cc09c262e6f025b6d0ad4153970d4510b983f530cf72d388f6867aa4d9b24aa1",
+  "browserVerified": false,
+  "userVisualApproval": "pending",
+  "commercialQualityApproved": false,
+  "verification": {
+    "report": "qa/v3-focused-qa-report.json",
+    "reportSha256": "54378e80e8b8772e04ff43caad2c5991e2cee0770638058f36c63243a64b876c",
+    "host": "Original runtime JS and source PNGs with local Skia Canvas and DOM/event/storage adapter; not a browser",
+    "villageTargets": 47,
+    "interiorTargets": 73,
+    "inspectActions": 24,
+    "doorRoundTrips": 5,
+    "insideSaveReloads": 6,
+    "externalPortalDirections": 8,
+    "persistentSaveUtf16Bytes": 16206,
+    "storageQuotaBytes": 5242880,
+    "previousCandidateSaveKeysPreserved": true,
+    "originalOtherScenesPreserved": 15,
+    "fullMap": "qa/v3-outside-map.png"
+  },
+  "visualChecks": [
+    "Actual 2x entry frames inspected for all five rooms; four smaller rooms are centered and fully visible.",
+    "The larger inn now shows its north wall on entry with cameraPlayerYRatio 0.84 and follows toward its south exit.",
+    "Final shop shelf variation and southern-home shelf placement were inspected in the actual runtime PNGs.",
+    "Visual inspection is separate from user acceptance and commercial art approval."
+  ]
+}
