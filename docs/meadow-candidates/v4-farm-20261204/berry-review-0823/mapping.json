@@ -1,0 +1,77 @@
+{
+  "base_sha256": "d6e8099113f33cbc71cc5276f74c92ac47ee174a4ac5129507774ef98efb4972",
+  "farm_candidate_sha256": "9538675ea54fcb72272106d9f10fdde38131d71aae4c07755d8bcaf5bd79383a",
+  "modified_sha256": "6a273fc547389bbad3686fc7a66f3128846bfa2fa129ec091b686fecf01b2109",
+  "status": "candidate only; no save / resource logic edited; mapped preview injected in renderer harness",
+  "coordinate_mapping": [
+    {
+      "preserveNodeId": "meadow_node_meadow_0164",
+      "fromInstance": "meadow_0164",
+      "from": [
+        212,
+        158
+      ],
+      "candidateInstance": "meadow_0507",
+      "candidate": [
+        94,
+        604
+      ],
+      "blocked": false,
+      "nearestReach": 2
+    },
+    {
+      "preserveNodeId": "meadow_node_meadow_0167",
+      "fromInstance": "meadow_0167",
+      "from": [
+        105,
+        273
+      ],
+      "candidateInstance": "meadow_0497",
+      "candidate": [
+        871,
+        626
+      ],
+      "blocked": false,
+      "nearestReach": 2.23606797749979
+    },
+    {
+      "preserveNodeId": "meadow_node_meadow_0176",
+      "fromInstance": "meadow_0176",
+      "from": [
+        268,
+        246
+      ],
+      "candidateInstance": "meadow_0483",
+      "candidate": [
+        1094,
+        302
+      ],
+      "blocked": false,
+      "nearestReach": 2.8284271247461903
+    }
+  ],
+  "reachableGridCells": 50887,
+  "gridStep": 4,
+  "render": {
+    "spring": {
+      "original_ready_cooldown_diff": 0,
+      "mapped_ready_cooldown_diff": 12,
+      "cooldown_identical_to_original": true
+    },
+    "summer": {
+      "original_ready_cooldown_diff": 0,
+      "mapped_ready_cooldown_diff": 12,
+      "cooldown_identical_to_original": true
+    },
+    "autumn": {
+      "original_ready_cooldown_diff": 0,
+      "mapped_ready_cooldown_diff": 12,
+      "cooldown_identical_to_original": true
+    },
+    "winter": {
+      "original_ready_cooldown_diff": 0,
+      "mapped_ready_cooldown_diff": 12,
+      "cooldown_identical_to_original": true
+    }
+  }
+}

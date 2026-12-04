@@ -1,0 +1,39 @@
+--- a/src/game/sunlitMeadowRegion.ts
++++ b/src/game/sunlitMeadowRegion.ts
+@@ -970,7 +970,7 @@
+ 
+   // 3. Subtle sparkles on ready-to-harvest direct forage points (G03)
+   for (const node of forageNodes) {
+-    if (node.cooldownSec > 0) continue;
++    if (node.cooldownSec > 0 || (style === 'v35_polished' && node.kind === 'wild_berry')) continue;
+     if (node.x < camX - 24 || node.x > camX + camW + 24 || node.y < camY - 24 || node.y > camY + camH + 24) continue;
+     const pulse = 0.45 + 0.55 * Math.sin(timeSec * 3.4 + node.x * 0.05);
+     ctx.save();
+@@ -992,6 +992,8 @@
+   // 4. Y-Sorted 718 Props + Border Framing + Placed Exterior Decorations + Unified Approved Protagonist
+   type SortDraw = { y: number; draw: () => void };
+   const items: SortDraw[] = [];
++  // Berry readiness is drawn on its own bush, not underneath the opaque sprite.
++  const readyBerries = new Map(style === 'v35_polished' ? forageNodes.filter(n => n.kind === 'wild_berry' && n.cooldownSec <= 0).map(n => [n.instanceId, n]) : []);
+   for (const p of style === 'v35_polished' ? MEADOW_V2_SCENE_PROPS : SUNLIT_MEADOW_LAYOUT.props) {
+     if (style === 'v35_polished' && p.asset === 'fence_v3') continue;
+     if (p.x < camX - 160 || p.x > camX + camW + 160 || p.y < camY - 60 || p.y > camY + camH + 170) continue;
+@@ -1000,7 +1002,17 @@
+     }
+     items.push({
+       y: p.y,
+-      draw: () => drawMeadowProp(ctx, p, season, atm, density, style),
++      draw: () => {
++        drawMeadowProp(ctx, p, season, atm, density, style);
++        const berry = readyBerries.get(p.instanceId);
++        if (p.asset === 'bush' && berry) {
++          const pulse = 0.45 + 0.55 * Math.sin(timeSec * 3.4 + berry.x * 0.05);
++          ctx.save();
++          ctx.fillStyle = `rgba(254, 249, 195, ${(0.55 + pulse * 0.4).toFixed(2)})`;
++          ctx.fillRect(Math.round(berry.x - 1), Math.round(berry.y - 14 - pulse * 3), 2, 2);
++          ctx.restore();
++        }
++      },
+     });
+   }
+ 

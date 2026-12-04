@@ -1,0 +1,7 @@
+# 햇살 초원 V5 독립 5레이어 후보 2단계 (2026-12-04)
+사용자 제공 V3 190147, V4.1, 최신 5레이어 1단계 ZIP(sha256 b29de5cf322900f263634d5564c214b1d293701c1c0e6ca1066f5aba5c4fcf8b), 승인 예시 PNG와 전체 맵 구상 SVG 확인 후 독립 후보만 수정. 기존 게임 및 상대 브랜치 미변경. 승인 예시 이미지 자체를 복제하지 않음.
+실제 새 풀 PNG 6개: 14×12, 18×14, 12×12, 20×14, 16×14, 14×12 HD. 논리 크기 1/2, 장식 전용, 충돌 없음. 발 피벗 하단 중앙. 기존 V3 풀 RGB 팔레트의 작은 새 모티프. 렌더러에서 전체 지면에 16,074회 위치 배치, 실제 알파 픽셀 256,477개, 길/물/절벽 픽셀 침범 0. 색상/형태 검수는 정적 후보에서만 실시. 반복 및 밀도 개선 여지 있음.
+숲길 양측 수관 비대칭 배치, 동일 지형/충돌/고정 나무 위치 보존. 도로 사선 틈 제거, 물가 깊이감과 경계 개선. 기존 원본 포털 정합/방향 유지(남서 농장·목장·호수, 우측 오크밸리, 북서 숲 후보 미활성). 
+검수: TypeScript 컴파일/후보 충돌 11 접근점/8px 격자 22,680점 free·connected 동일/고정 나무 9종 위치·배율 동일/기존 채집 ID 14개 보호 목록 유지. 실게임 기능·지역 왕복·카메라·가림·실제 저장 미검증. 물리 호수 범위·지형 변경 없음. 낮 정적 렌더링만 확인. 절벽/계단 디테일, 수관 반복, 호수 식생·나루터·배, 야간, 동물 및 농가 실내 미완료. 승인 예시와의 품질 격차 남음. 자동 병합 금지.
+재현: 5레이어 1단계 ZIP을 별도로 풀고, 이 경로 ground_detail.py를 tools/ground_detail.py로 복사, phase2.patch를 patch -p1 또는 git apply --unidiff-zero로 적용. tsc src/game/meadowLayered/*.ts --strict --target ES2020 --module commonjs --outDir .build && node tools/build.cjs && python tools/render_preview.py /path/to/extracted/V3. native-path-proof.png는 후보 렌더링 좌표 (696,407)~(716,431)의 동일 1배 20×24 전/후 연결이며 전체 화면/실제 GameCanvas 증거가 아님. 실제 전체 맵 및 상세 PNG·전체 코드 ZIP은 사용자 전달 파일 (sha256 d5aba4c7514f700065466ce5e2796a3ad9cfd55f78a1257aa1647fdc2769f7c6). 원격 전체 파일은 일부 용량 제한으로 보관하지 않음.
+참고: https://www.wombatbrawler.com/cast-n-chill 호수 감상 공간 방향. Fields of Mistria Fishing 페이지 접근 실패. 사용자 승인 목표 그림을 맵에 합성하지 않음.
