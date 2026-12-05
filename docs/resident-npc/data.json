@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05 · 걷기 후보 4명 · 정지 후보 이동 코드 검수",
+  "updated": "2026-12-05 · 주민 성격 설정 추가",
   "goal": 40,
   "rows": [
     {
@@ -12,7 +12,8 @@
       "previewTest": true,
       "approved": false,
       "integrated": false,
-      "note": "좌측 리본 및 앞뒤 보행 수정 필요"
+      "note": "좌측 리본 및 앞뒤 보행 수정 필요",
+      "personality": "밝고 호기심 많은 성격. 사람에게 먼저 인사하는 상냥한 아이."
     },
     {
       "id": "npc_ext40_002",
@@ -24,7 +25,8 @@
       "previewTest": true,
       "approved": false,
       "integrated": false,
-      "note": "정지·걷기 명암 차이 재검수"
+      "note": "정지·걷기 명암 차이 재검수",
+      "personality": "장난기 많고 승부욕이 강함. 혼나도 금방 기운을 되찾는 아이."
     },
     {
       "id": "npc_ext40_003",
@@ -37,7 +39,8 @@
       "approved": false,
       "integrated": false,
       "note": "정지·걷기 눈 색과 머리 색조 차이 재검수",
-      "walkPreview": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADYAAABICAMAAACKs/ZeAAAAYFBMVEWVbFXcq5HUnGthUDOxj2YmGxiEVD2znI342sReWkOChjT41Zp7gT0AAABONjY2JicoGhpaQURXPkH0ybBxWE9DLS1vRzr007hpY0hkSEbQqY8tHiEyIRtiPDGOaFashm4tg54cAAAAIHRSTlP/////////////////AP///////////////////////9AeG8gAAAMPSURBVHja5VZHkttADJwhlXZtAZjEHP7/S0NrUWaDrj3YVd6DdWMLPQHTDcDd/+jnvoZGYv8qbBFiQ2OiECBk7CkiwjG+YjZaCCESrBxCT4A8Yrb9ftKKAkQRlz4ggWKMe9pIzreCu+XqBghT8P783G47pG+ThxRwShbxqfUEdxORTAVSwkx4W2HJPOIDZOcqzHa3XCxSdd9MJv26coa7DW4J8JZ1tfZJgJbEea5BB8UP7gxI0y7nd6CRd9dm2gdNw+ATSE9ONz9PeLdeWkZ5SaqM3jhNZ7GarI0AmQ4yz3KUcnMQ7pFGX+y3f0qTg7s/RZ60qK4Ebd0DhYiIGvCFuKdxe7Uu1ICQ1e97m4763QewqWgpiVACiroGEXl4O6DfztcQSty7UhwFDntkuoa4IU9am6hCm6ZEHm2qMZ7IZJJJjJQlHpBXzEY7MVkpsxV3/Qt5ZjIxZWdfqcKi4D11J1MUVmrM6mVJBsmFJ0M7tU6w5p/adZoRGV5NYDtZxWK1tLbmuuJEIJM0q0mtT8tk9Zvu5gEeX71ZfLbrNKRF9/9x972UQ8H7pJu7Xau825Z7QKhHWsg5YxQpFOBJQp9zhHdj6ndjwIciwgOI2IRDxKIwxqIQ8T5ICw4iUW8SsHeTfhNIWWmISNnFbCmR2sw8Ra2MrYsVGdHdU9flN7Ry13U4BYkiHWYyc7V4WHuqOr8IlpKKtrb8pNUDr8uALV+rAkigHsRTAlpDCRu1Im17MohvO9s6kp0Dpb1aRJLV5DRbBRINB5U2Bymzpc1kK6eWzv+pd//Gy8eUHCbzu7ZAdMBdGy40YfUSR+OAD09CkCLqNwEkRtu7dZ0etlMHankZ94jG1DTuabqXSIETaZ3II474URgPSTyX5DEhVUkJFiqO0w0n88JGlMyMM6/ehF8G3DLJ+Zt5gXPOs3HAG7WGdlLDJeydlZ0C3NwmpE2LO+OzfR+vFTa4d74U89z1ZTihvZrLICsgF7cOt+NgeHD3DYFexA6GKgdp5NBz8VvuS4O0B6UpJt92UNB8N/mvjPMDXArO3xer+zIAAAAASUVORK5CYII="
+      "walkPreview": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADYAAABICAMAAACKs/ZeAAAAYFBMVEWVbFXcq5HUnGthUDOxj2YmGxiEVD2znI342sReWkOChjT41Zp7gT0AAABONjY2JicoGhpaQURXPkH0ybBxWE9DLS1vRzr007hpY0hkSEbQqY8tHiEyIRtiPDGOaFashm4tg54cAAAAIHRSTlP/////////////////AP///////////////////////9AeG8gAAAMPSURBVHja5VZHkttADJwhlXZtAZjEHP7/S0NrUWaDrj3YVd6DdWMLPQHTDcDd/+jnvoZGYv8qbBFiQ2OiECBk7CkiwjG+YjZaCCESrBxCT4A8Yrb9ftKKAkQRlz4ggWKMe9pIzreCu+XqBghT8P783G47pG+ThxRwShbxqfUEdxORTAVSwkx4W2HJPOIDZOcqzHa3XCxSdd9MJv26coa7DW4J8JZ1tfZJgJbEea5BB8UP7gxI0y7nd6CRd9dm2gdNw+ATSE9ONz9PeLdeWkZ5SaqM3jhNZ7GarI0AmQ4yz3KUcnMQ7pFGX+y3f0qTg7s/RZ60qK4Ebd0DhYiIGvCFuKdxe7Uu1ICQ1e97m4763QewqWgpiVACiroGEXl4O6DfztcQSty7UhwFDntkuoa4IU9am6hCm6ZEHm2qMZ7IZJJJjJQlHpBXzEY7MVkpsxV3/Qt5ZjIxZWdfqcKi4D11J1MUVmrM6mVJBsmFJ0M7tU6w5p/adZoRGV5NYDtZxWK1tLbmuuJEIJM0q0mtT8tk9Zvu5gEeX71ZfLbrNKRF9/9x972UQ8H7pJu7Xau825Z7QKhHWsg5YxQpFOBJQp9zhHdj6ndjwIciwgOI2IRDxKIwxqIQ8T5ICw4iUW8SsHeTfhNIWWmISNnFbCmR2sw8Ra2MrYsVGdHdU9flN7Ry13U4BYkiHWYyc7V4WHuqOr8IlpKKtrb8pNUDr8uALV+rAkigHsRTAlpDCRu1Im17MohvO9s6kp0Dpb1aRJLV5DRbBRINB5U2Bymzpc1kK6eWzv+pd//Gy8eUHCbzu7ZAdMBdGy40YfUSR+OAD09CkCLqNwEkRtu7dZ0etlMHankZ94jG1DTuabqXSIETaZ3II474URgPSTyX5DEhVUkJFiqO0w0n88JGlMyMM6/ehF8G3DLJ+Zt5gXPOs3HAG7WGdlLDJeydlZ0C3NwmpE2LO+OzfR+vFTa4d74U89z1ZTihvZrLICsgF7cOt+NgeHD3DYFexA6GKgdp5NBz8VvuS4O0B6UpJt92UNB8N/mvjPMDXArO3xer+zIAAAAASUVORK5CYII=",
+      "personality": "조용하고 섬세함. 낯을 가리지만 약초 이야기를 좋아함."
     },
     {
       "id": "npc_ext40_004",
@@ -49,7 +52,8 @@
       "previewTest": false,
       "approved": false,
       "integrated": false,
-      "note": ""
+      "note": "",
+      "personality": "말투가 퉁명스럽고 자존심이 강하지만 맡은 일은 책임지는 성격."
     },
     {
       "id": "npc_ext40_005",
@@ -62,7 +66,8 @@
       "approved": false,
       "integrated": false,
       "note": "정지·걷기 피부색 및 두건 무늬 차이 재검수",
-      "walkPreview": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADYAAABICAMAAACKs/ZeAAAAYFBMVEWdcFBiWUmziV2MWDjQmV4bFBPdspRqUDn107k8REP02sVHJx7Hhz45QDw6PkCzgT7Df2EAAABTNS1wRTgoGhg2JiNGKyYxIR3xyKxQWVRVYVt6TEGHVkjPl1JlPDE3NjLKhbgUAAAAIHRSTlP//////////////////////wD//////////////////20NHeoAAAR6SURBVHjaxVdrk+MoDBQvO/O4x0hIgMH2//+XR2YTWzhXtVV7V7X5MpOOGrDULWH4+qUPPP9J6fpTii9IutACrHZhHRItrMtAjLAeyIP2WSvbXQd9NkpmQHyrbN40bbYWqM3lOHJHWsM2G3Mg7h4Ds/EnDSttGUQtLq1RrqgQvCNN3tJJ4xbahE09nNRAAHVE2uQq80ET9jlnkngcsiJ0ZIp8HJLTNyICB43Qi0ss27m0cUyRmQ6kiuMWY6IzJUJMJlukI+HCArfJizkQJHG55I3ooCX2EzqY6Cy5vBuUaWpn1TgHwjzhuRti9ttfDvAIIoTdkfN4LIQIBT5yQ53JOCPSUNxsaHOTVhwDJfcjkU+VrD6aaDTNANI6ICtHXswgLozxhqsOYg8wym33Oa376ABMdJE78nY1AMQX46BcgnTRjrS80H7Rpv+fu1+C45XmbSllCDFLWS6IWQ4EHjr16/J07kMmfjVGN4XakWKSonFs4GA354NCgs3+EctZysqAduZiNE1a11w8TbndupfRxHM7yhsQlgcCj94Wq7AN9khHBtrEL/Op7tskJCvsnyftlls3Nyst5VxjY15HpLcEP4qrH7IKqmR3b4eqlZIiC9ZEiiY4WRuaejp836xlUpILN5ggVLVbDnx7J9IixFsWimr7nOKtPwnqlJCbpviBiufIbg7xTOUHIWfcqKpDMrEX1nKK/QTb4KZYdi/DDMA5mjIPrL1LYh7EReDLPIhrzmLADUFh9fNF9fMOzxTdaXG+f9PZfzTGEbiXfmO123fC6EJrhsfv9+Yrv9nd/PPZfYroSVtKWcaYcvV7j1mWkfa29A9cWcvQle8hZezKc28cRdP4G/HD1aGznkv/+ANdEbCKkoktszOga2mLA+MHKZu9cB+mqr6G32IQUln5I5UYnpPzm+b7RWXrUzkeysV+vdk4tdMT1hqPLE2UTXG1feTnpqTVxd6Hh5qvuE6YXa5y0CqLnSzZRueAl0xTltNvvbVNYNHr2U29LTnrTncJTUyOzlN3Zcc+Xjcn57PN6E3vgk6dqDdTWSmeSdo47v2aQCJqducFA2t3S95FopYX5sIxjbO7mD3h4FPoMxjggvDT3s8fAuPFDBDwouVExziFQ9yUrkH/MoTji9+uxkn0YiWR3zy7Of7c3Zxe3L2s67Dz3hE/ts5lses60P40q8Gqrz1vHdkGZC++x6hr6Jc3O0SwUfcNY8V6VZSuiNJjfjzMQ1wmUGrUTjMnw7g1CGftguGNq2Q8aMEYidTn51GXiJbRkGoTsFtJVQKoQwburbpllZM5EoaaVZv4lHqPySeNhIiH0ZGkW1fP0j5Zarf7MANwE+jTVGUEK09THipX49TvyvoW9MVIH/g+3fTiTt5vaRhc3cfvN+VuRl43DkHvFi1GfcOuKG7bU9a79feUsJgwXHklcNa7fcdYN4rL92vJOD3n3vJHZF/NPL72ff0NK+RRu4cAH6XsrxTHuxM8sb4wORysTOMy9x/duBu75w9qeTe/XHnnFv+LTf8BPCoCLinmnxYAAAAASUVORK5CYII="
+      "walkPreview": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADYAAABICAMAAACKs/ZeAAAAYFBMVEWdcFBiWUmziV2MWDjQmV4bFBPdspRqUDn107k8REP02sVHJx7Hhz45QDw6PkCzgT7Df2EAAABTNS1wRTgoGhg2JiNGKyYxIR3xyKxQWVRVYVt6TEGHVkjPl1JlPDE3NjLKhbgUAAAAIHRSTlP//////////////////////wD//////////////////20NHeoAAAR6SURBVHjaxVdrk+MoDBQvO/O4x0hIgMH2//+XR2YTWzhXtVV7V7X5MpOOGrDULWH4+qUPPP9J6fpTii9IutACrHZhHRItrMtAjLAeyIP2WSvbXQd9NkpmQHyrbN40bbYWqM3lOHJHWsM2G3Mg7h4Ds/EnDSttGUQtLq1RrqgQvCNN3tJJ4xbahE09nNRAAHVE2uQq80ET9jlnkngcsiJ0ZIp8HJLTNyICB43Qi0ss27m0cUyRmQ6kiuMWY6IzJUJMJlukI+HCArfJizkQJHG55I3ooCX2EzqY6Cy5vBuUaWpn1TgHwjzhuRti9ttfDvAIIoTdkfN4LIQIBT5yQ53JOCPSUNxsaHOTVhwDJfcjkU+VrD6aaDTNANI6ICtHXswgLozxhqsOYg8wym33Oa376ABMdJE78nY1AMQX46BcgnTRjrS80H7Rpv+fu1+C45XmbSllCDFLWS6IWQ4EHjr16/J07kMmfjVGN4XakWKSonFs4GA354NCgs3+EctZysqAduZiNE1a11w8TbndupfRxHM7yhsQlgcCj94Wq7AN9khHBtrEL/Op7tskJCvsnyftlls3Nyst5VxjY15HpLcEP4qrH7IKqmR3b4eqlZIiC9ZEiiY4WRuaejp836xlUpILN5ggVLVbDnx7J9IixFsWimr7nOKtPwnqlJCbpviBiufIbg7xTOUHIWfcqKpDMrEX1nKK/QTb4KZYdi/DDMA5mjIPrL1LYh7EReDLPIhrzmLADUFh9fNF9fMOzxTdaXG+f9PZfzTGEbiXfmO123fC6EJrhsfv9+Yrv9nd/PPZfYroSVtKWcaYcvV7j1mWkfa29A9cWcvQle8hZezKc28cRdP4G/HD1aGznkv/+ANdEbCKkoktszOga2mLA+MHKZu9cB+mqr6G32IQUln5I5UYnpPzm+b7RWXrUzkeysV+vdk4tdMT1hqPLE2UTXG1feTnpqTVxd6Hh5qvuE6YXa5y0CqLnSzZRueAl0xTltNvvbVNYNHr2U29LTnrTncJTUyOzlN3Zcc+Xjcn57PN6E3vgk6dqDdTWSmeSdo47v2aQCJqducFA2t3S95FopYX5sIxjbO7mD3h4FPoMxjggvDT3s8fAuPFDBDwouVExziFQ9yUrkH/MoTji9+uxkn0YiWR3zy7Of7c3Zxe3L2s67Dz3hE/ts5lses60P40q8Gqrz1vHdkGZC++x6hr6Jc3O0SwUfcNY8V6VZSuiNJjfjzMQ1wmUGrUTjMnw7g1CGftguGNq2Q8aMEYidTn51GXiJbRkGoTsFtJVQKoQwburbpllZM5EoaaVZv4lHqPySeNhIiH0ZGkW1fP0j5Zarf7MANwE+jTVGUEK09THipX49TvyvoW9MVIH/g+3fTiTt5vaRhc3cfvN+VuRl43DkHvFi1GfcOuKG7bU9a79feUsJgwXHklcNa7fcdYN4rL92vJOD3n3vJHZF/NPL72ff0NK+RRu4cAH6XsrxTHuxM8sb4wORysTOMy9x/duBu75w9qeTe/XHnnFv+LTf8BPCoCLinmnxYAAAAASUVORK5CYII=",
+      "personality": "사교적이고 자신감 넘치는 성인 상인. 능청스럽고 협상에 능함."
     },
     {
       "id": "npc_ext40_006",
@@ -74,7 +79,8 @@
       "previewTest": true,
       "approved": false,
       "integrated": false,
-      "note": "걷기 원화 대기 · 격리 후보 미끄러짐 코드 수정, 실제 화면 재검수 대기"
+      "note": "걷기 원화 대기 · 격리 후보 미끄러짐 코드 수정, 실제 화면 재검수 대기",
+      "personality": "예의 바르고 지적 호기심이 강함. 사소한 부분까지 꼼꼼히 따짐."
     },
     {
       "id": "npc_ext40_007",
@@ -86,7 +92,8 @@
       "previewTest": true,
       "approved": false,
       "integrated": false,
-      "note": "걷기 원화 대기 · 격리 후보 미끄러짐 코드 수정, 실제 화면 재검수 대기"
+      "note": "걷기 원화 대기 · 격리 후보 미끄러짐 코드 수정, 실제 화면 재검수 대기",
+      "personality": "털털하고 부지런하며 정이 많음. 동물과 이웃을 잘 챙김."
     },
     {
       "id": "npc_ext40_008",
@@ -98,7 +105,8 @@
       "previewTest": true,
       "approved": false,
       "integrated": false,
-      "note": "걷기 원화 대기 · 격리 후보 미끄러짐 코드 수정, 실제 화면 재검수 대기"
+      "note": "걷기 원화 대기 · 격리 후보 미끄러짐 코드 수정, 실제 화면 재검수 대기",
+      "personality": "무뚝뚝하고 직설적이지만 의리가 깊은 장인."
     },
     {
       "id": "npc_ext40_009",
@@ -110,7 +118,8 @@
       "previewTest": false,
       "approved": false,
       "integrated": false,
-      "note": ""
+      "note": "",
+      "personality": "잔소리가 많고 깐깐하지만 손주 같은 아이들에게 약한 할머니."
     },
     {
       "id": "npc_ext40_010",
@@ -122,7 +131,8 @@
       "previewTest": false,
       "approved": false,
       "integrated": false,
-      "note": ""
+      "note": "",
+      "personality": "느긋하고 고집 센 할아버지. 정원 일에 자부심이 있고 옛날이야기를 좋아함."
     }
   ]
 }
