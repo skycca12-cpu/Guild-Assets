@@ -17,9 +17,9 @@
 </style></head><body><header><div><small>던전은 오늘도 영업 중 · 그래픽 에셋</small><h1>마을 NPC</h1></div><small id="npc-updated" role="status">불러오는 중</small></header>
 <main><p class="back"><a href="../#assets">← 그래픽 에셋 · 카테고리</a> · <a href="../#dialogue">대사·이벤트</a></p>
 <section class="summary"><div><h2>전체 목표</h2><strong id="goal">—</strong><p id="waiting">—</p></div><div><h2>제작 후보</h2><strong id="static-count">—</strong><p id="walk-count">—</p></div><div><h2>최종 승인·정식 적용</h2><strong id="approved-count">—</strong><p id="test-count">—</p></div></section>
-<p class="npc-hint">공개 미리보기에서 각 주민의 4방향 정지와 걷기를 볼 수 있습니다. 전체 게임 검증과 최종 승인은 카드에서 별도로 표시합니다.</p>
+<p class="npc-hint">기존 주민 40명과 자경단 8명, 총 48명을 구분해 표시합니다. 자경단은 2026-12-05 사용자 그래픽 승인 상태이며 정식 게임 통합 전입니다. 기존 주민 40명의 미승인 상태는 변경하지 않았습니다.</p>
 <div class="npc-filters"><label>연령대<select id="age"><option value="">전체</option><option>어린이</option><option>청소년</option><option>청년</option><option>성인</option><option>중년</option><option>노년</option><option>미정</option></select></label>
-<label>상태<select id="status"><option value="">전체</option><option value="walk">걷기 후보</option><option value="static">정지 후보만</option><option value="waiting">제작 대기</option><option value="approved">승인</option></select></label>
+<label>상태<select id="status"><option value="">전체</option><option value="walk">걷기 후보</option><option value="static">정지 후보만</option><option value="waiting">제작 대기</option><option value="approved">정식 승인</option><option value="design">그래픽 승인(자경단)</option></select></label>
 <label>검색<input type="search" id="search" placeholder="이름 / 종족 / 직업 / 성격"></label><button id="pause" type="button" aria-pressed="false">걷기 일시정지</button><small id="matches"></small></div>
 <section id="cards" class="npc-grid" aria-label="마을 NPC 제작 현황"></section>
 </main>
@@ -36,7 +36,7 @@ const dirs = ["정면", "왼쪽", "후면", "오른쪽"];
 const sequence = [0, 1, 2, 1];
 const previewColumns = 6;
 const previewCapacity = 36;
-const labels = {approved: "승인", walk: "정지·걷기 후보", static: "정지 후보", waiting: "제작 대기"};
+const labels = {design: "그래픽 승인 · 미적용", approved: "정식 승인", walk: "정지·걷기 후보", static: "정지 후보", waiting: "제작 대기"};
 let rows = [];
 let paused = false;
 let frame = 0;
@@ -44,16 +44,18 @@ let frame = 0;
 const hasStatic = row => row.candidateStatic === true || row.staticCol != null;
 const hasWalk = row => row.candidateWalk === true || row.walkCol != null;
 const hasSheet = row => Number.isInteger(row.publicPreviewCell) && row.publicPreviewCell >= 0 && row.publicPreviewCell < previewCapacity;
-const hasStaticPreview = row => hasSheet(row) || row.staticCol != null;
-const hasWalkPreview = row => hasSheet(row) || row.walkCol != null;
-const status = row => row.approved ? "approved" : hasWalk(row) ? "walk" : hasStatic(row) ? "static" : "waiting";
+const hasMilitiaPreview = row => typeof row.militiaPreviewFile === "string" && /^militia-preview\/npc_militia_04[1-8]\.png$/.test(row.militiaPreviewFile);
+const hasStaticPreview = row => hasMilitiaPreview(row) || hasSheet(row) || row.staticCol != null;
+const hasWalkPreview = row => hasMilitiaPreview(row) || hasSheet(row) || row.walkCol != null;
+const status = row => row.designApproved ? "design" : row.approved ? "approved" : hasWalk(row) ? "walk" : hasStatic(row) ? "static" : "waiting";
 
 function views(row, walking) {
   const group = node("div");
   group.className = "npc-views";
   const hasPublicSheet = hasSheet(row);
+  const isMilitia = hasMilitiaPreview(row);
   const step = hasPublicSheet ? 56 : 54;
-  const firstColumn = hasPublicSheet
+  const firstColumn = isMilitia ? (walking ? 0 : 1) : hasPublicSheet
     ? (row.publicPreviewCell % previewColumns) * 4 + (walking ? 1 : 0)
     : (walking ? row.walkCol : row.staticCol);
   const firstRow = hasPublicSheet ? Math.floor(row.publicPreviewCell / previewColumns) * 4 : 0;
@@ -63,10 +65,14 @@ function views(row, walking) {
     const box = node("div");
     const sprite = node("div");
     box.className = hasPublicSheet ? "npc-sprite-box npc-sprite-box--preview" : "npc-sprite-box";
-    sprite.className = "npc-sprite " + (hasPublicSheet ? "npc-preview" : walking ? "npc-walk" : "npc-static");
+    sprite.className = "npc-sprite " + (isMilitia ? "npc-militia" : hasPublicSheet ? "npc-preview" : walking ? "npc-walk" : "npc-static");
     sprite.setAttribute("role", "img");
     sprite.setAttribute("aria-label", row.name + " " + caption + (walking ? " 걷기" : " 정지"));
-    if (!hasPublicSheet && walking && typeof row.walkPreview === "string" &&
+    if (isMilitia) {
+      sprite.style.backgroundImage = "url(" + row.militiaPreviewFile + ")";
+      sprite.style.backgroundSize = "162px 216px";
+    }
+    if (!hasPublicSheet && !isMilitia && walking && typeof row.walkPreview === "string" &&
         /^data:image\/png;base64,[A-Za-z0-9+/=]+$/.test(row.walkPreview)) {
       sprite.style.backgroundImage = "url(" + row.walkPreview + ")";
       sprite.style.backgroundSize = "162px 216px";
@@ -151,18 +157,19 @@ async function load() {
     const response = await fetch("data.json", {cache: "no-store"});
     if (!response.ok) throw Error("HTTP " + response.status);
     const data = await response.json();
-    if (!Array.isArray(data.rows) || data.goal !== 40) throw Error("원장 형식 오류");
+    if (!Array.isArray(data.rows) || data.goal !== 48) throw Error("원장 형식 오류");
     const byId = new Map(data.rows.map(row => [row.id, row]));
-    rows = Array.from({length: data.goal}, (_, index) => {
+    rows = Array.from({length: 40}, (_, index) => {
       const id = "npc_ext40_" + String(index + 1).padStart(3, "0");
       return byId.get(id) || {id, name: "미정 " + (index + 1) + "번", age: "미정", role: "역할 미정"};
     });
+    rows.push(...data.rows.filter(row => /^npc_militia_04[1-8]$/.test(row.id)).sort((a,b) => a.id.localeCompare(b.id)));
     const staticCount = rows.filter(hasStatic).length;
     const walkCount = rows.filter(hasWalk).length;
     const publicWalkCount = rows.filter(hasWalkPreview).length;
     const approvedCount = rows.filter(row => row.approved && row.integrated).length;
     $("goal").textContent = data.goal + "명";
-    $("waiting").textContent = "걷기 미리보기 공개 " + publicWalkCount + "명";
+    $("waiting").textContent = "걷기 공개 " + publicWalkCount + "명 · 자경단 그래픽 승인 " + rows.filter(row => row.designApproved).length + "명";
     $("static-count").textContent = "정지 " + staticCount + "명";
     $("walk-count").textContent = "걷기 " + walkCount + "명 · 정지 PNG " + staticCount * 4 + "개 · 걷기 PNG " + walkCount * 12 + "개";
     $("approved-count").textContent = approvedCount + "명";
