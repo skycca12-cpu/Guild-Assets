@@ -11,30 +11,168 @@
 .npc-walk{background-image:url(walk-preview.png);background-size:324px 216px}
 .npc-sprite-box{background:conic-gradient(#42394a 25%,#292331 0 50%,#42394a 0 75%,#292331 0) 0 0/12px 12px;padding:2px;border-radius:4px}
 .npc-status{font-size:12px;color:var(--gold,#f1b879)}.npc-filters{display:flex;gap:12px;flex-wrap:wrap;align-items:end}.npc-filters label{display:grid;gap:4px}.npc-hint{font-size:13px;line-height:1.7}.npc-card small{display:block}
+.npc-sprite-box--preview{padding:1px}
+.npc-preview{width:56px;height:56px;background-image:url(resident-preview-28.png);background-size:1344px 1344px}
 .npc-preview-note{font-size:12px;color:var(--muted,#b9a9b7)}
 </style></head><body><header><div><small>던전은 오늘도 영업 중 · 그래픽 에셋</small><h1>마을 NPC</h1></div><small id="npc-updated" role="status">불러오는 중</small></header>
 <main><p class="back"><a href="../#assets">← 그래픽 에셋 · 카테고리</a> · <a href="../#dialogue">대사·이벤트</a></p>
 <section class="summary"><div><h2>전체 목표</h2><strong id="goal">—</strong><p id="waiting">—</p></div><div><h2>제작 후보</h2><strong id="static-count">—</strong><p id="walk-count">—</p></div><div><h2>최종 승인·정식 적용</h2><strong id="approved-count">—</strong><p id="test-count">—</p></div></section>
-<p class="npc-hint">각 카드에서 제작 후보와 최신 검수 상태를 확인할 수 있습니다. 공개된 걷기 미리보기는 4방향의 실제 프레임을 재생합니다.</p>
+<p class="npc-hint">공개 미리보기에서 각 주민의 4방향 정지와 걷기를 볼 수 있습니다. 전체 게임 검증과 최종 승인은 카드에서 별도로 표시합니다.</p>
 <div class="npc-filters"><label>연령대<select id="age"><option value="">전체</option><option>어린이</option><option>청소년</option><option>청년</option><option>성인</option><option>중년</option><option>노년</option><option>미정</option></select></label>
 <label>상태<select id="status"><option value="">전체</option><option value="walk">걷기 후보</option><option value="static">정지 후보만</option><option value="waiting">제작 대기</option><option value="approved">승인</option></select></label>
-<label>검색<input type="search" id="search" placeholder="이름 / ID / 직업 / 성격"></label><button id="pause" type="button" aria-pressed="false">걷기 일시정지</button><small id="matches"></small></div>
+<label>검색<input type="search" id="search" placeholder="이름 / 종족 / 직업 / 성격"></label><button id="pause" type="button" aria-pressed="false">걷기 일시정지</button><small id="matches"></small></div>
 <section id="cards" class="npc-grid" aria-label="마을 NPC 제작 현황"></section>
 </main>
 <script>
 "use strict";
-const $=id=>document.getElementById(id),node=(tag,t)=>Object.assign(document.createElement(tag),t===undefined?{}:{textContent:t});
-let rows=[],paused=false,frame=0;const seq=[0,1,2,1],dirs=["정면","왼쪽","후면","오른쪽"];
-const hasStatic=r=>r.candidateStatic===true||r.staticCol!=null;
-const hasWalk=r=>r.candidateWalk===true||r.walkCol!=null;
-const status=r=>r.approved?"approved":hasWalk(r)?"walk":hasStatic(r)?"static":"waiting";
-const statusText={approved:"승인",walk:"정지·걷기 후보",static:"정지 후보",waiting:"제작 대기"};
-function views(r,walking){const group=node("div");group.className="npc-views";for(let j=0;j<4;j++){const fig=node("figure"),box=node("div"),spr=node("div");box.className="npc-sprite-box";spr.className="npc-sprite "+(walking?"npc-walk":"npc-static");spr.setAttribute("role","img");spr.setAttribute("aria-label",r.name+" "+dirs[j]+(walking?" 걷기":" 정지"));if(walking&&typeof r.walkPreview==="string"&&/^data:image\/png;base64,[A-Za-z0-9+/=]+$/.test(r.walkPreview)){spr.style.backgroundImage="url("+r.walkPreview+")";spr.style.backgroundSize="162px 216px";}spr.style.backgroundPosition=(-54*(walking?r.walkCol:r.staticCol))+"px "+(-54*j)+"px";if(walking)spr.dataset.col=r.walkCol;box.append(spr);fig.append(box,node("figcaption",dirs[j]));group.append(fig)}return group}
-function animate(){for(const s of document.querySelectorAll(".npc-walk"))s.style.backgroundPositionX=(-54*(Number(s.dataset.col)+seq[frame]))+"px"}
-function render(){const a=$("age").value,s=$("status").value,q=$("search").value.trim().toLowerCase();const filtered=rows.filter(r=>(!a||a===r.age)&&(!s||s===status(r))&&(!q||(r.name+" "+r.id+" "+r.role+" "+(r.personality||"")+" "+(r.species||"")).toLowerCase().includes(q)));$("matches").textContent=filtered.length+"명 표시";const cards=$("cards");cards.replaceChildren();for(const r of filtered){const card=node("article");card.className="npc-card";card.dataset.state=status(r);card.append(node("small",r.id),node("h2",r.name),node("p",[r.age,r.species,r.role].filter(Boolean).join(" · ")));const st=node("p",statusText[status(r)]);st.className="npc-status";if(r.personality)card.append(node("p","성격: "+r.personality));card.append(st);if(r.staticCol!=null)card.append(node("small","4방향 정지"),views(r,false));if(r.walkCol!=null)card.append(node("small","4방향 걷기 · 3프레임"),views(r,true));if(hasWalk(r)&&r.walkCol==null){const notice=node("p",r.staticCol==null?"정지·걷기 미리보기 비공개":"걷기 미리보기 비공개");notice.className="npc-preview-note";card.append(notice)}if(r.candidateV8Trial)card.append(node("p","V8 격리 렌더링 확인 · 전체 게임 미검증"));else if(r.previewTest)card.append(node("p","V7 격리 시험 적용 기록 있음 · 정식 통합 미완료"));const currentNote=r.candidateNote||r.note;if(currentNote)card.append(node("p",currentNote));cards.append(card)}animate()}
-for(const id of ["age","status","search"])$(id).addEventListener("input",render);
-$("pause").onclick=()=>{paused=!paused;$("pause").textContent=paused?"걷기 재생":"걷기 일시정지";$("pause").setAttribute("aria-pressed",String(paused))};
-setInterval(()=>{if(!paused){frame=(frame+1)%seq.length;animate()}},170);
-async function load(){try{const res=await fetch("data.json",{cache:"no-store"});if(!res.ok)throw Error("HTTP "+res.status);const d=await res.json();if(!Array.isArray(d.rows)||d.goal!==40)throw Error("원장 형식 오류");const byId=new Map(d.rows.map(r=>[r.id,r]));rows=Array.from({length:d.goal},(_,i)=>{const id="npc_ext40_"+String(i+1).padStart(3,"0");return byId.get(id)||{id,name:"미정 "+(i+1)+"번",age:"미정",role:"역할 미정",approved:false,integrated:false}});const st=rows.filter(hasStatic).length,w=rows.filter(hasWalk).length,ok=rows.filter(r=>r.approved&&r.integrated).length;$("goal").textContent=d.goal+"명";$("waiting").textContent="공개 미리보기 정지 "+rows.filter(r=>r.staticCol!=null).length+"명 · 걷기 "+rows.filter(r=>r.walkCol!=null).length+"명";$("static-count").textContent="정지 "+st+"명";$("walk-count").textContent="걷기 "+w+"명 · 정지 PNG "+st*4+"개 · 걷기 PNG "+w*12+"개";$("approved-count").textContent=ok+"명";$("test-count").textContent="격리 시험 적용 "+rows.filter(r=>r.previewTest||r.candidateV8Trial).length+"명";$("npc-updated").textContent="원장 갱신 "+d.updated;render()}catch(e){$("npc-updated").textContent="원장 로딩 실패: "+e.message}}
+
+const $ = id => document.getElementById(id);
+const node = (tag, text) => {
+  const element = document.createElement(tag);
+  if (text !== undefined) element.textContent = text;
+  return element;
+};
+const dirs = ["정면", "왼쪽", "후면", "오른쪽"];
+const sequence = [0, 1, 2, 1];
+const previewColumns = 6;
+const previewCapacity = 36;
+const labels = {approved: "승인", walk: "정지·걷기 후보", static: "정지 후보", waiting: "제작 대기"};
+let rows = [];
+let paused = false;
+let frame = 0;
+
+const hasStatic = row => row.candidateStatic === true || row.staticCol != null;
+const hasWalk = row => row.candidateWalk === true || row.walkCol != null;
+const hasSheet = row => Number.isInteger(row.publicPreviewCell) && row.publicPreviewCell >= 0 && row.publicPreviewCell < previewCapacity;
+const hasStaticPreview = row => hasSheet(row) || row.staticCol != null;
+const hasWalkPreview = row => hasSheet(row) || row.walkCol != null;
+const status = row => row.approved ? "approved" : hasWalk(row) ? "walk" : hasStatic(row) ? "static" : "waiting";
+
+function views(row, walking) {
+  const group = node("div");
+  group.className = "npc-views";
+  const hasPublicSheet = hasSheet(row);
+  const step = hasPublicSheet ? 56 : 54;
+  const firstColumn = hasPublicSheet
+    ? (row.publicPreviewCell % previewColumns) * 4 + (walking ? 1 : 0)
+    : (walking ? row.walkCol : row.staticCol);
+  const firstRow = hasPublicSheet ? Math.floor(row.publicPreviewCell / previewColumns) * 4 : 0;
+
+  for (const [direction, caption] of dirs.entries()) {
+    const figure = node("figure");
+    const box = node("div");
+    const sprite = node("div");
+    box.className = hasPublicSheet ? "npc-sprite-box npc-sprite-box--preview" : "npc-sprite-box";
+    sprite.className = "npc-sprite " + (hasPublicSheet ? "npc-preview" : walking ? "npc-walk" : "npc-static");
+    sprite.setAttribute("role", "img");
+    sprite.setAttribute("aria-label", row.name + " " + caption + (walking ? " 걷기" : " 정지"));
+    if (!hasPublicSheet && walking && typeof row.walkPreview === "string" &&
+        /^data:image\/png;base64,[A-Za-z0-9+/=]+$/.test(row.walkPreview)) {
+      sprite.style.backgroundImage = "url(" + row.walkPreview + ")";
+      sprite.style.backgroundSize = "162px 216px";
+    }
+    sprite.style.backgroundPosition = (-step * firstColumn) + "px " + (-step * (firstRow + direction)) + "px";
+    if (walking) {
+      sprite.dataset.walkStep = step;
+      sprite.dataset.walkColumn = firstColumn;
+    }
+    box.append(sprite);
+    figure.append(box, node("figcaption", caption));
+    group.append(figure);
+  }
+  return group;
+}
+
+function animate() {
+  for (const sprite of document.querySelectorAll("[data-walk-step]")) {
+    const step = Number(sprite.dataset.walkStep);
+    const column = Number(sprite.dataset.walkColumn);
+    sprite.style.backgroundPositionX = (-step * (column + sequence[frame])) + "px";
+  }
+}
+
+function render() {
+  const age = $("age").value;
+  const state = $("status").value;
+  const query = $("search").value.trim().toLowerCase();
+  const filtered = rows.filter(row => {
+    const haystack = [row.name, row.id, row.role, row.personality, row.species].join(" ").toLowerCase();
+    return (!age || age === row.age) && (!state || state === status(row)) && haystack.includes(query);
+  });
+  $("matches").textContent = filtered.length + "명 표시";
+  const cards = $("cards");
+  cards.replaceChildren();
+  for (const row of filtered) {
+    const card = node("article");
+    card.className = "npc-card";
+    card.dataset.state = status(row);
+    card.dataset.residentId = row.id;
+    card.append(node("small", row.id), node("h2", row.name),
+      node("p", [row.age, row.species, row.role].filter(Boolean).join(" · ")));
+    if (row.personality) card.append(node("p", row.personality));
+    const badge = node("p", labels[status(row)]);
+    badge.className = "npc-status";
+    card.append(badge);
+    if (hasStaticPreview(row)) card.append(node("small", "4방향 정지"), views(row, false));
+    if (hasWalkPreview(row)) {
+      card.append(node("small", "4방향 걷기 · 3프레임"), views(row, true));
+    } else if (hasWalk(row)) {
+      const notice = node("p", "걷기 후보 있음 · 미리보기 비공개");
+      notice.className = "npc-preview-note";
+      card.append(notice);
+    }
+    if (row.candidateV8Trial) {
+      card.append(node("p", "V8 격리 렌더링 확인 · 전체 게임 미검증"));
+    } else if (row.previewTest) {
+      card.append(node("p", "V7 격리 시험 적용 기록 있음 · 정식 통합 미완료"));
+    }
+    const latest = row.candidateNote || row.note;
+    if (latest) card.append(node("p", latest));
+    cards.append(card);
+  }
+  animate();
+}
+
+for (const id of ["age", "status", "search"]) $(id).addEventListener("input", render);
+$("pause").onclick = () => {
+  paused = !paused;
+  $("pause").textContent = paused ? "걷기 재생" : "걷기 일시정지";
+  $("pause").setAttribute("aria-pressed", String(paused));
+};
+setInterval(() => {
+  if (!paused) {
+    frame = (frame + 1) % sequence.length;
+    animate();
+  }
+}, 170);
+
+async function load() {
+  try {
+    const response = await fetch("data.json", {cache: "no-store"});
+    if (!response.ok) throw Error("HTTP " + response.status);
+    const data = await response.json();
+    if (!Array.isArray(data.rows) || data.goal !== 40) throw Error("원장 형식 오류");
+    const byId = new Map(data.rows.map(row => [row.id, row]));
+    rows = Array.from({length: data.goal}, (_, index) => {
+      const id = "npc_ext40_" + String(index + 1).padStart(3, "0");
+      return byId.get(id) || {id, name: "미정 " + (index + 1) + "번", age: "미정", role: "역할 미정"};
+    });
+    const staticCount = rows.filter(hasStatic).length;
+    const walkCount = rows.filter(hasWalk).length;
+    const publicWalkCount = rows.filter(hasWalkPreview).length;
+    const approvedCount = rows.filter(row => row.approved && row.integrated).length;
+    $("goal").textContent = data.goal + "명";
+    $("waiting").textContent = "걷기 미리보기 공개 " + publicWalkCount + "명";
+    $("static-count").textContent = "정지 " + staticCount + "명";
+    $("walk-count").textContent = "걷기 " + walkCount + "명 · 정지 PNG " + staticCount * 4 + "개 · 걷기 PNG " + walkCount * 12 + "개";
+    $("approved-count").textContent = approvedCount + "명";
+    $("test-count").textContent = "격리 시험 적용 " + rows.filter(row => row.previewTest || row.candidateV8Trial).length + "명";
+    $("npc-updated").textContent = "원장 갱신 " + data.updated;
+    render();
+  } catch (error) {
+    $("npc-updated").textContent = "원장 로딩 실패 · " + error.message;
+  }
+}
+
 load();
 </script></body></html>
