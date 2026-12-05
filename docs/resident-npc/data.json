@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05 · 유안·세라·도란 걷기 미리보기",
+  "updated": "2026-12-05 · 후면 걷기와 에블린 재검수 후보",
   "goal": 48,
   "rows": [
     {
@@ -209,7 +209,7 @@
       "candidateStatic": true,
       "candidateWalk": true,
       "candidateV8Trial": true,
-      "candidateNote": "측면의 팔다리 교대와 양치기 복장이 구분됨. 정면과 후면에서 첫 장과 마지막 장의 선행 발이 같아 보임.",
+      "candidateNote": "후면 마지막 접지를 반대편 발로 바꾸고, 두 발이 지나가는 중간 자세를 다시 그렸습니다. 허리 왼쪽 밧줄 위치를 유지했습니다.",
       "publicPreviewCell": 4
     },
     {
@@ -289,7 +289,7 @@
       "candidateStatic": true,
       "candidateWalk": true,
       "candidateV8Trial": true,
-      "candidateNote": "첫 생성의 발밑 그림자를 피하기 위해 단색 배경으로 다시 제작. 측면 팔 교대는 개선됐으나 후면에서 몸이 대각선으로 돌아가고 통과 자세가 정지와 유사함.",
+      "candidateNote": "기존 대각선 후면 세 장을 정후면으로 다시 그렸습니다. 머리와 어깨 방향을 고정하고 양발 접지를 바꿨습니다.",
       "publicPreviewCell": 9
     },
     {
@@ -353,7 +353,7 @@
       "candidateStatic": true,
       "candidateWalk": true,
       "candidateV8Trial": true,
-      "candidateNote": "짚모자·앞치마를 방향마다 유지했고 측면의 팔 교대가 보임. 전후면의 양발 접지를 다시 그려야 함.",
+      "candidateNote": "후면 두 접지에서 같은 왼발이 내려오던 문제를 고치고 마지막은 오른발이 내려오도록 다시 그렸습니다.",
       "publicPreviewCell": 13
     },
     {
@@ -369,7 +369,7 @@
       "candidateStatic": true,
       "candidateWalk": true,
       "candidateV8Trial": true,
-      "candidateNote": "회색 콧수염과 밀가루 묻은 조끼가 유지됨. 양 측면 보폭과 정면 선행 발이 반복됨.",
+      "candidateNote": "후면 마지막 접지를 오른발로 바꿔 양발의 지지 위치가 번갈아 바뀝니다. 회색 머리와 조끼는 같은 참고를 사용했습니다.",
       "publicPreviewCell": 14
     },
     {
@@ -488,7 +488,7 @@
       "candidateWalk": true,
       "candidateV8Trial": true,
       "species": "드워프",
-      "candidateNote": "드워프 노년의 둥근 안경과 체형이 선명함. 정면 초반과 측면의 팔이 정지와 유사해 보행 자세 재작화 필요.",
+      "candidateNote": "네 방향 걷기 12장을 다시 그렸습니다. 좌우는 보이는 팔이 몸 앞뒤로 교대하고 정면·후면은 반대 발이 내려옵니다.",
       "publicPreviewCell": 21
     },
     {
@@ -522,7 +522,7 @@
       "candidateWalk": true,
       "candidateV8Trial": true,
       "species": "인간",
-      "candidateNote": "황색 목도리와 적갈색 머리를 유지했으며 우측의 팔 교대가 보임. 좌측과 전후면의 같은 발 반복은 수정 필요.",
+      "candidateNote": "후면의 오른발 반복을 줄이기 위해 마지막 접지를 왼발로 다시 그렸습니다. 중간 자세의 머리 높이는 추가 확인 대상입니다.",
       "publicPreviewCell": 23
     },
     {
@@ -573,7 +573,7 @@
       "candidateWalk": true,
       "candidateV8Trial": true,
       "species": "인간",
-      "candidateNote": "자수 조끼와 자주색 허리띠 유지. 전면 팔 교대는 보이지만 양측면의 접지 두 자세가 유사함.",
+      "candidateNote": "기존 후면 양쪽 접지는 유지했습니다. 중간에서 무릎을 굽히고 지지발 위로 체중을 지나가게 다시 그렸습니다.",
       "publicPreviewCell": 26
     },
     {
@@ -624,7 +624,7 @@
       "candidateWalk": true,
       "candidateV8Trial": true,
       "species": "드워프",
-      "candidateNote": "정면 및 좌측에서는 팔 교대가 읽히며, 후면의 첫 장과 마지막 장에서 선행 발이 반복됨.",
+      "candidateNote": "후면 마지막에서 가까운 오른발이 반복돼 왼발 접지로 교체했습니다. 가죽 앞치마 끈의 방향을 유지했습니다.",
       "publicPreviewCell": 29
     },
     {
@@ -658,7 +658,7 @@
       "candidateWalk": true,
       "candidateV8Trial": true,
       "species": "엘프",
-      "candidateNote": "측면 팔 교대와 엘프 귀가 읽힘. 후면 접지와 앞치마 폭의 변화 재검수 필요.",
+      "candidateNote": "후면 세 장을 다시 그려 양발을 교대시키고, 정지 원화와 같은 금색 테두리의 파란 앞치마를 세 프레임에 유지했습니다.",
       "publicPreviewCell": 31
     },
     {
@@ -675,7 +675,7 @@
       "candidateWalk": true,
       "candidateV8Trial": true,
       "species": "인간",
-      "candidateNote": "정면 양발 교대가 보이며 밀짚모자와 조끼 유지. 후면과 우측의 보폭 차이가 작음.",
+      "candidateNote": "후면 마지막 접지를 왼발로 교체했습니다. 모자와 조끼는 같은 참고를 사용했습니다.",
       "publicPreviewCell": 32
     },
     {
