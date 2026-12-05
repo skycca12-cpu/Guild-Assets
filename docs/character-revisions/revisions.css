@@ -1,0 +1,98 @@
+.revisions {
+  max-width: 1200px;
+  margin-inline: auto;
+}
+
+.revisions > p {
+  max-width: 70ch;
+  color: var(--muted);
+  line-height: 1.65;
+}
+
+.revision-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 22px;
+  margin: 18px 0 30px;
+}
+
+.revisions section + section {
+  margin-top: 28px;
+}
+
+.character-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 264px), 1fr));
+  gap: 12px;
+  margin: 12px 0 0;
+  padding: 0;
+  list-style: none;
+  align-items: start;
+}
+
+.character-card {
+  display: grid;
+  grid-template-columns: 84px minmax(0, 1fr);
+  gap: 12px;
+  align-items: start;
+  padding: 12px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--panel);
+}
+
+.character-card h3 {
+  margin: 0 0 4px;
+  font-size: 1.05rem;
+}
+
+.character-card p {
+  color: var(--muted);
+  font-size: .9rem;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+
+.character-card .status {
+  margin-bottom: 4px;
+  color: var(--gold);
+}
+
+.character-card img {
+  display: block;
+  width: 84px;
+  height: auto;
+  border-radius: 4px;
+  image-rendering: pixelated;
+}
+
+.character-card details {
+  grid-column: 1 / -1;
+}
+
+.character-card summary {
+  color: var(--gold);
+  cursor: pointer;
+}
+
+.character-card figure {
+  margin-top: 8px;
+}
+
+.character-card .wide-preview {
+  width: 224px;
+  max-width: 100%;
+}
+
+.wide-preview img {
+  width: 100%;
+}
+
+.directions {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  text-align: center;
+  color: var(--muted);
+  font-size: .8rem;
+  margin-top: 4px;
+}
