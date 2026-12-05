@@ -18,7 +18,8 @@
 <main><p class="back"><a href="../#assets">← 그래픽 에셋 · 카테고리</a> · <a href="../#dialogue">대사·이벤트</a></p>
 <section class="summary"><div><h2>전체 목표</h2><strong id="goal">—</strong><p id="waiting">—</p></div><div><h2>제작 후보</h2><strong id="static-count">—</strong><p id="walk-count">—</p></div><div><h2>최종 승인·정식 적용</h2><strong id="approved-count">—</strong><p id="test-count">—</p></div></section>
 <p class="npc-hint">기존 주민 40명과 자경단 8명, 총 48명을 구분해 표시합니다. 자경단은 2026-12-05 사용자 그래픽 승인 상태이며 정식 게임 통합 전입니다. 기존 주민 40명의 미승인 상태는 변경하지 않았습니다.</p>
-<div class="npc-filters"><label>연령대<select id="age"><option value="">전체</option><option>어린이</option><option>청소년</option><option>청년</option><option>성인</option><option>중년</option><option>노년</option><option>미정</option></select></label>
+<p class="npc-hint"><strong>오크밸리 배정 후보 30명(주민 22 · 자경단 8) / 타지역 보류 18명.</strong> 가족관계는 신규 설정이며 건물명·근무 위치는 R11 실물 대조 전 후보입니다. 게임 배치 및 정식 통합 완료를 뜻하지 않습니다.</p>
+<div class="npc-filters"><label>배치 분류<select id="placement"><option value="">전체 48명</option><option value="resident">오크밸리 주민 22명</option><option value="militia">오크밸리 자경단 8명</option><option value="reserve">타지역 배치 보류 18명</option></select></label><label>연령대<select id="age"><option value="">전체</option><option>어린이</option><option>청소년</option><option>청년</option><option>성인</option><option>중년</option><option>노년</option><option>미정</option></select></label>
 <label>상태<select id="status"><option value="">전체</option><option value="walk">걷기 후보</option><option value="static">정지 후보만</option><option value="waiting">제작 대기</option><option value="approved">정식 승인</option><option value="design">그래픽 승인(자경단)</option></select></label>
 <label>검색<input type="search" id="search" placeholder="이름 / 종족 / 직업 / 성격"></label><button id="pause" type="button" aria-pressed="false">걷기 일시정지</button><small id="matches"></small></div>
 <section id="cards" class="npc-grid" aria-label="마을 NPC 제작 현황"></section>
@@ -37,6 +38,160 @@ const sequence = [0, 1, 2, 1];
 const previewColumns = 6;
 const previewCapacity = 36;
 const labels = {design: "그래픽 승인 · 미적용", approved: "정식 승인", walk: "정지·걷기 후보", static: "정지 후보", waiting: "제작 대기"};
+const placementPlan = {
+  "npc_ext40_011": {
+    "group": "resident",
+    "place": "강서 농가",
+    "relation": "배우자 · 토비의 부모"
+  },
+  "npc_ext40_018": {
+    "group": "resident",
+    "place": "강서 농가",
+    "relation": "배우자 · 토비의 부모"
+  },
+  "npc_ext40_002": {
+    "group": "resident",
+    "place": "강서 농가",
+    "relation": "헤다·휴고의 아들"
+  },
+  "npc_ext40_012": {
+    "group": "resident",
+    "place": "양치기 농가",
+    "relation": "배우자 · 멜리의 부모"
+  },
+  "npc_ext40_019": {
+    "group": "resident",
+    "place": "양치기 농가",
+    "relation": "배우자 · 멜리의 부모"
+  },
+  "npc_ext40_028": {
+    "group": "resident",
+    "place": "양치기 농가",
+    "relation": "오르웬·율리아의 딸"
+  },
+  "npc_ext40_009": {
+    "group": "resident",
+    "place": "정원이 있는 집",
+    "relation": "베른의 배우자 · 루나의 조부모"
+  },
+  "npc_ext40_010": {
+    "group": "resident",
+    "place": "정원이 있는 집",
+    "relation": "할마의 배우자 · 루나의 조부모"
+  },
+  "npc_ext40_001": {
+    "group": "resident",
+    "place": "정원이 있는 집",
+    "relation": "할마·베른의 손녀"
+  },
+  "npc_ext40_015": {
+    "group": "resident",
+    "place": "세탁장 겸 주택",
+    "relation": "에나의 할머니"
+  },
+  "npc_ext40_003": {
+    "group": "resident",
+    "place": "세탁장 겸 주택",
+    "relation": "오데트의 손녀"
+  },
+  "npc_ext40_008": {
+    "group": "resident",
+    "place": "대장간 겸 주택",
+    "relation": "노엘의 아버지"
+  },
+  "npc_ext40_004": {
+    "group": "resident",
+    "place": "대장간 겸 주택",
+    "relation": "도란의 아들"
+  },
+  "npc_ext40_007": {
+    "group": "resident",
+    "place": "목장 관리인의 집",
+    "relation": "독신 가구"
+  },
+  "npc_ext40_021": {
+    "group": "resident",
+    "place": "채소 농가",
+    "relation": "독립 가구"
+  },
+  "npc_ext40_022": {
+    "group": "resident",
+    "place": "방앗간",
+    "relation": "독립 가구"
+  },
+  "npc_ext40_023": {
+    "group": "resident",
+    "place": "물가 상점",
+    "relation": "생선 상인"
+  },
+  "npc_ext40_020": {
+    "group": "resident",
+    "place": "여관",
+    "relation": "멜로의 어머니"
+  },
+  "npc_ext40_030": {
+    "group": "resident",
+    "place": "여관",
+    "relation": "셀레스트의 아들"
+  },
+  "npc_ext40_029": {
+    "group": "resident",
+    "place": "기록 보관소",
+    "relation": "유안의 직장 동료"
+  },
+  "npc_ext40_006": {
+    "group": "resident",
+    "place": "기록 보관소",
+    "relation": "에블린의 직장 동료"
+  },
+  "npc_ext40_034": {
+    "group": "resident",
+    "place": "마을 관리소",
+    "relation": "마을 행사 담당"
+  },
+  "npc_militia_041": {
+    "group": "militia",
+    "place": "마을 광장 및 전체 순찰",
+    "relation": "근무 위치 후보"
+  },
+  "npc_militia_042": {
+    "group": "militia",
+    "place": "길드 방향 북쪽 입구",
+    "relation": "근무 위치 후보"
+  },
+  "npc_militia_043": {
+    "group": "militia",
+    "place": "마을 남쪽 진입로",
+    "relation": "근무 위치 후보"
+  },
+  "npc_militia_044": {
+    "group": "militia",
+    "place": "상업 구역 순찰",
+    "relation": "근무 위치 후보"
+  },
+  "npc_militia_045": {
+    "group": "militia",
+    "place": "주요 도로 및 주거 구역 순찰",
+    "relation": "근무 위치 후보"
+  },
+  "npc_militia_046": {
+    "group": "militia",
+    "place": "농경지 외곽",
+    "relation": "근무 위치 후보"
+  },
+  "npc_militia_047": {
+    "group": "militia",
+    "place": "마을 외곽 숲 방향",
+    "relation": "근무 위치 후보"
+  },
+  "npc_militia_048": {
+    "group": "militia",
+    "place": "돌다리 및 물가",
+    "relation": "근무 위치 후보"
+  }
+};
+const placementLabels = {resident:"오크밸리 주민 · 배정 후보",militia:"오크밸리 자경단 · 배정 후보",reserve:"타지역 배치 보류"};
+const placementOf = row => placementPlan[row.id] || {group:"reserve"};
 let rows = [];
 let paused = false;
 let frame = 0;
@@ -103,23 +258,38 @@ function animate() {
 }
 
 function render() {
+  const placement = $("placement").value;
   const age = $("age").value;
   const state = $("status").value;
   const query = $("search").value.trim().toLowerCase();
   const filtered = rows.filter(row => {
-    const haystack = [row.name, row.id, row.role, row.personality, row.species].join(" ").toLowerCase();
-    return (!age || age === row.age) && (!state || state === status(row)) && haystack.includes(query);
+    const assignment = placementOf(row);
+    const haystack = [row.name, row.id, row.role, row.personality, row.species, assignment.place, assignment.relation].join(" ").toLowerCase();
+    return (!placement || placement === assignment.group) && (!age || age === row.age) && (!state || state === status(row)) && haystack.includes(query);
   });
   $("matches").textContent = filtered.length + "명 표시";
   const cards = $("cards");
   cards.replaceChildren();
+  const order = {resident:0,militia:1,reserve:2};
+  filtered.sort((a,b) => order[placementOf(a).group] - order[placementOf(b).group]);
+  let previousGroup = "";
   for (const row of filtered) {
+    const assignment = placementOf(row);
+    if (assignment.group !== previousGroup) {
+      const heading = node("h2", placementLabels[assignment.group] + " (" + filtered.filter(r => placementOf(r).group === assignment.group).length + "명)");
+      heading.style.gridColumn = "1 / -1";
+      cards.append(heading);
+      previousGroup = assignment.group;
+    }
     const card = node("article");
     card.className = "npc-card";
     card.dataset.state = status(row);
     card.dataset.residentId = row.id;
     card.append(node("small", row.id), node("h2", row.name),
       node("p", [row.age, row.species, row.role].filter(Boolean).join(" · ")));
+    card.dataset.placement = assignment.group;
+    card.append(node("small", placementLabels[assignment.group]));
+    if (assignment.place) card.append(node("p", "배정 후보: " + assignment.place + " · " + assignment.relation));
     if (row.personality) card.append(node("p", row.personality));
     const badge = node("p", labels[status(row)]);
     badge.className = "npc-status";
@@ -144,7 +314,7 @@ function render() {
   animate();
 }
 
-for (const id of ["age", "status", "search"]) $(id).addEventListener("input", render);
+for (const id of ["placement", "age", "status", "search"]) $(id).addEventListener("input", render);
 $("pause").onclick = () => {
   paused = !paused;
   $("pause").textContent = paused ? "걷기 재생" : "걷기 일시정지";
