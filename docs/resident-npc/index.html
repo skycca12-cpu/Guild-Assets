@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>마을 NPC · 그래픽 에셋</title><link rel="stylesheet" href="../style.css">
+<style>
+[hidden]{display:none!important}.back{margin-bottom:4px}.npc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(285px,1fr));gap:12px}
+.npc-card{border:1px solid var(--line,#3c333d);border-radius:12px;padding:14px;background:var(--panel,#211c25);min-width:0}
+.npc-card h2{margin:6px 0}.npc-card p{margin:6px 0}.npc-views{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0}
+.npc-views figure{margin:0;display:grid;justify-items:center;gap:3px}.npc-views figcaption{font-size:11px;color:var(--muted,#b9a9b7)}
+.npc-sprite{width:54px;height:54px;image-rendering:pixelated;background-repeat:no-repeat}
+.npc-static{background-image:url(static-preview.png);background-size:378px 216px}
+.npc-walk{background-image:url(walk-preview.png);background-size:324px 216px}
+.npc-sprite-box{background:conic-gradient(#42394a 25%,#292331 0 50%,#42394a 0 75%,#292331 0) 0 0/12px 12px;padding:2px;border-radius:4px}
+.npc-status{font-size:12px;color:var(--gold,#f1b879)}.npc-filters{display:flex;gap:12px;flex-wrap:wrap;align-items:end}.npc-filters label{display:grid;gap:4px}.npc-hint{font-size:13px;line-height:1.7}.npc-card small{display:block}
+</style></head><body><header><div><small>던전은 오늘도 영업 중 · 그래픽 에셋</small><h1>마을 NPC</h1></div><small id="npc-updated" role="status">불러오는 중</small></header>
+<main><p class="back"><a href="../#assets">← 그래픽 에셋 · 카테고리</a> · <a href="../#dialogue">대사·이벤트</a></p>
+<section class="summary"><div><h2>전체 목표</h2><strong id="goal">—</strong><p id="waiting">—</p></div><div><h2>제작 후보</h2><strong id="static-count">—</strong><p id="walk-count">—</p></div><div><h2>최종 승인·정식 적용</h2><strong id="approved-count">—</strong><p id="test-count">—</p></div></section>
+<p class="npc-hint">실제 제작된 PNG의 18px 축소 미리보기(32색, 3배 확대)입니다. 루나·토비 걷기 미리보기는 실제 후보 3프레임을 1→2→3→2 순서로 재생합니다. 전체 게임 검증과 최종 승인은 별도이며 96px 원본과 게임 소스는 공개하지 않습니다.</p>
+<div class="npc-filters"><label>연령대<select id="age"><option value="">전체</option><option>어린이</option><option>청소년</option><option>청년</option><option>성인</option><option>중년</option><option>노년</option><option>미정</option></select></label>
+<label>상태<select id="status"><option value="">전체</option><option value="walk">걷기 후보</option><option value="static">정지 후보만</option><option value="waiting">제작 대기</option><option value="approved">승인</option></select></label>
+<label>검색<input type="search" id="search" placeholder="이름 / ID / 역할"></label><button id="pause" type="button" aria-pressed="false">걷기 일시정지</button><small id="matches"></small></div>
+<section id="cards" class="npc-grid" aria-label="마을 NPC 제작 현황"></section>
+<p class="npc-hint">아직 명부가 확정되지 않은 11~40번은 ID만 표시합니다. 시안·후보·시험 적용을 최종 완성으로 집계하지 않습니다.</p></main>
+<script>
+"use strict";
+const $=id=>document.getElementById(id),node=(tag,t)=>Object.assign(document.createElement(tag),t===undefined?{}:{textContent:t});
+let rows=[],paused=false,frame=0;const seq=[0,1,2,1],dirs=["정면","왼쪽","후면","오른쪽"];
+const status=r=>r.approved?"approved":r.walkCol!=null?"walk":r.staticCol!=null?"static":"waiting";
+const statusText={approved:"승인",walk:"정지·걷기 후보",static:"정지 후보",waiting:"제작 대기"};
+function views(r,walking){const group=node("div");group.className="npc-views";for(let j=0;j<4;j++){const fig=node("figure"),box=node("div"),spr=node("div");box.className="npc-sprite-box";spr.className="npc-sprite "+(walking?"npc-walk":"npc-static");spr.setAttribute("role","img");spr.setAttribute("aria-label",r.name+" "+dirs[j]+(walking?" 걷기":" 정지"));spr.style.backgroundPosition=(-54*(walking?r.walkCol:r.staticCol))+"px "+(-54*j)+"px";if(walking)spr.dataset.col=r.walkCol;box.append(spr);fig.append(box,node("figcaption",dirs[j]));group.append(fig)}return group}
+function animate(){for(const s of document.querySelectorAll(".npc-walk"))s.style.backgroundPositionX=(-54*(Number(s.dataset.col)+seq[frame]))+"px"}
+function render(){const a=$("age").value,s=$("status").value,q=$("search").value.trim().toLowerCase();const filtered=rows.filter(r=>(!a||a===r.age)&&(!s||s===status(r))&&(!q||(r.name+" "+r.id+" "+r.role).toLowerCase().includes(q)));$("matches").textContent=filtered.length+"명 표시";const cards=$("cards");cards.replaceChildren();for(const r of filtered){const card=node("article");card.className="npc-card";card.dataset.state=status(r);card.append(node("small",r.id),node("h2",r.name),node("p",r.age+" · "+r.role));const st=node("p",statusText[status(r)]);st.className="npc-status";card.append(st);if(r.staticCol!=null)card.append(node("small","4방향 정지"),views(r,false));if(r.walkCol!=null)card.append(node("small","4방향 걷기 · 3프레임"),views(r,true));if(r.previewTest)card.append(node("p","V7 격리 시험 적용 기록 있음 · 정식 통합 미완료"));if(r.note)card.append(node("p",r.note));cards.append(card)}animate()}
+for(const id of ["age","status","search"])$(id).addEventListener("input",render);
+$("pause").onclick=()=>{paused=!paused;$("pause").textContent=paused?"걷기 재생":"걷기 일시정지";$("pause").setAttribute("aria-pressed",String(paused))};
+setInterval(()=>{if(!paused){frame=(frame+1)%seq.length;animate()}},170);
+async function load(){try{const res=await fetch("data.json",{cache:"no-store"});if(!res.ok)throw Error("HTTP "+res.status);const d=await res.json();if(!Array.isArray(d.rows)||d.goal!==40)throw Error("원장 형식 오류");const byId=new Map(d.rows.map(r=>[r.id,r]));rows=Array.from({length:d.goal},(_,i)=>{const id="npc_ext40_"+String(i+1).padStart(3,"0");return byId.get(id)||{id,name:"미정 "+(i+1)+"번",age:"미정",role:"역할 미정",approved:false,integrated:false}});const st=rows.filter(r=>r.staticCol!=null).length,w=rows.filter(r=>r.walkCol!=null).length,ok=rows.filter(r=>r.approved&&r.integrated).length;$("goal").textContent=d.goal+"명";$("waiting").textContent="정지 후보 미확보 "+(d.goal-st)+"명";$("static-count").textContent="정지 "+st+"명";$("walk-count").textContent="걷기 "+w+"명 · 정지 PNG "+st*4+"개 · 걷기 PNG "+w*12+"개";$("approved-count").textContent=ok+"명";$("test-count").textContent="격리 시험 적용 "+rows.filter(r=>r.previewTest).length+"명";$("npc-updated").textContent="원장 갱신 "+d.updated;render()}catch(e){$("npc-updated").textContent="원장 로딩 실패: "+e.message}}
+load();
+</script></body></html>

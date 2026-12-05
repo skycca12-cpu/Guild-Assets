@@ -1,0 +1,126 @@
+{
+  "updated": "2026-12-05",
+  "goal": 40,
+  "rows": [
+    {
+      "id": "npc_ext40_001",
+      "name": "루나",
+      "age": "어린이",
+      "role": "꽃집 심부름 아이",
+      "staticCol": 0,
+      "walkCol": 0,
+      "previewTest": true,
+      "approved": false,
+      "integrated": false,
+      "note": "좌측 리본 및 앞뒤 보행 수정 필요"
+    },
+    {
+      "id": "npc_ext40_002",
+      "name": "토비",
+      "age": "어린이",
+      "role": "장난꾸러기 소년",
+      "staticCol": 1,
+      "walkCol": 3,
+      "previewTest": true,
+      "approved": false,
+      "integrated": false,
+      "note": "정지·걷기 명암 차이 재검수"
+    },
+    {
+      "id": "npc_ext40_003",
+      "name": "에나",
+      "age": "청소년",
+      "role": "견습 약초 채집가",
+      "staticCol": 2,
+      "walkCol": null,
+      "previewTest": true,
+      "approved": false,
+      "integrated": false,
+      "note": ""
+    },
+    {
+      "id": "npc_ext40_004",
+      "name": "노엘",
+      "age": "청소년",
+      "role": "전령 소년",
+      "staticCol": null,
+      "walkCol": null,
+      "previewTest": false,
+      "approved": false,
+      "integrated": false,
+      "note": ""
+    },
+    {
+      "id": "npc_ext40_005",
+      "name": "나벨",
+      "age": "청년",
+      "role": "여행 상인",
+      "staticCol": 3,
+      "walkCol": null,
+      "previewTest": true,
+      "approved": false,
+      "integrated": false,
+      "note": ""
+    },
+    {
+      "id": "npc_ext40_006",
+      "name": "유안",
+      "age": "청년",
+      "role": "젊은 학자",
+      "staticCol": 4,
+      "walkCol": null,
+      "previewTest": true,
+      "approved": false,
+      "integrated": false,
+      "note": ""
+    },
+    {
+      "id": "npc_ext40_007",
+      "name": "세라",
+      "age": "성인",
+      "role": "목장 관리인",
+      "staticCol": 5,
+      "walkCol": null,
+      "previewTest": true,
+      "approved": false,
+      "integrated": false,
+      "note": ""
+    },
+    {
+      "id": "npc_ext40_008",
+      "name": "도란",
+      "age": "성인",
+      "role": "대장장이",
+      "staticCol": 6,
+      "walkCol": null,
+      "previewTest": true,
+      "approved": false,
+      "integrated": false,
+      "note": ""
+    },
+    {
+      "id": "npc_ext40_009",
+      "name": "할마",
+      "age": "노년",
+      "role": "노년 재봉사",
+      "staticCol": null,
+      "walkCol": null,
+      "previewTest": false,
+      "approved": false,
+      "integrated": false,
+      "note": ""
+    },
+    {
+      "id": "npc_ext40_010",
+      "name": "베른",
+      "age": "노년",
+      "role": "노년 정원사",
+      "staticCol": null,
+      "walkCol": null,
+      "previewTest": false,
+      "approved": false,
+      "integrated": false,
+      "note": ""
+    }
+  ]
+}
