@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05 · 유안 걷기 원화 분리 검수(보류)",
+  "updated": "2026-12-05 KST",
   "goal": 40,
   "rows": [
     {
@@ -13,7 +13,11 @@
       "approved": false,
       "integrated": false,
       "note": "좌측 리본 및 앞뒤 보행 수정 필요",
-      "personality": "밝고 호기심 많은 성격. 사람에게 먼저 인사하는 상냥한 아이."
+      "personality": "밝고 호기심 많은 성격. 사람에게 먼저 인사하는 상냥한 아이.",
+      "candidateStatic": true,
+      "candidateWalk": true,
+      "candidateV8Trial": true,
+      "candidateNote": "기존 원화 유지. 좌측에서 리본이 흔들리고 정면·후면의 양발 교대가 약하다는 기존 검수 기록."
     },
     {
       "id": "npc_ext40_002",
@@ -26,7 +30,11 @@
       "approved": false,
       "integrated": false,
       "note": "정지·걷기 명암 차이 재검수",
-      "personality": "장난기 많고 승부욕이 강함. 혼나도 금방 기운을 되찾는 아이."
+      "personality": "장난기 많고 승부욕이 강함. 혼나도 금방 기운을 되찾는 아이.",
+      "candidateStatic": true,
+      "candidateWalk": true,
+      "candidateV8Trial": true,
+      "candidateNote": "기존 원화 유지. 정지에서 걷기로 바뀔 때 머리 명암 차이가 있다는 기존 검수 기록."
     },
     {
       "id": "npc_ext40_003",
@@ -40,7 +48,11 @@
       "integrated": false,
       "note": "정지·걷기 눈 색과 머리 색조 차이 재검수",
       "walkPreview": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADYAAABICAMAAACKs/ZeAAAAYFBMVEWVbFXcq5HUnGthUDOxj2YmGxiEVD2znI342sReWkOChjT41Zp7gT0AAABONjY2JicoGhpaQURXPkH0ybBxWE9DLS1vRzr007hpY0hkSEbQqY8tHiEyIRtiPDGOaFashm4tg54cAAAAIHRSTlP/////////////////AP///////////////////////9AeG8gAAAMPSURBVHja5VZHkttADJwhlXZtAZjEHP7/S0NrUWaDrj3YVd6DdWMLPQHTDcDd/+jnvoZGYv8qbBFiQ2OiECBk7CkiwjG+YjZaCCESrBxCT4A8Yrb9ftKKAkQRlz4ggWKMe9pIzreCu+XqBghT8P783G47pG+ThxRwShbxqfUEdxORTAVSwkx4W2HJPOIDZOcqzHa3XCxSdd9MJv26coa7DW4J8JZ1tfZJgJbEea5BB8UP7gxI0y7nd6CRd9dm2gdNw+ATSE9ONz9PeLdeWkZ5SaqM3jhNZ7GarI0AmQ4yz3KUcnMQ7pFGX+y3f0qTg7s/RZ60qK4Ebd0DhYiIGvCFuKdxe7Uu1ICQ1e97m4763QewqWgpiVACiroGEXl4O6DfztcQSty7UhwFDntkuoa4IU9am6hCm6ZEHm2qMZ7IZJJJjJQlHpBXzEY7MVkpsxV3/Qt5ZjIxZWdfqcKi4D11J1MUVmrM6mVJBsmFJ0M7tU6w5p/adZoRGV5NYDtZxWK1tLbmuuJEIJM0q0mtT8tk9Zvu5gEeX71ZfLbrNKRF9/9x972UQ8H7pJu7Xau825Z7QKhHWsg5YxQpFOBJQp9zhHdj6ndjwIciwgOI2IRDxKIwxqIQ8T5ICw4iUW8SsHeTfhNIWWmISNnFbCmR2sw8Ra2MrYsVGdHdU9flN7Ry13U4BYkiHWYyc7V4WHuqOr8IlpKKtrb8pNUDr8uALV+rAkigHsRTAlpDCRu1Im17MohvO9s6kp0Dpb1aRJLV5DRbBRINB5U2Bymzpc1kK6eWzv+pd//Gy8eUHCbzu7ZAdMBdGy40YfUSR+OAD09CkCLqNwEkRtu7dZ0etlMHankZ94jG1DTuabqXSIETaZ3II474URgPSTyX5DEhVUkJFiqO0w0n88JGlMyMM6/ehF8G3DLJ+Zt5gXPOs3HAG7WGdlLDJeydlZ0C3NwmpE2LO+OzfR+vFTa4d74U89z1ZTihvZrLICsgF7cOt+NgeHD3DYFexA6GKgdp5NBz8VvuS4O0B6UpJt92UNB8N/mvjPMDXArO3xer+zIAAAAASUVORK5CYII=",
-      "personality": "조용하고 섬세함. 낯을 가리지만 약초 이야기를 좋아함."
+      "personality": "조용하고 섬세함. 낯을 가리지만 약초 이야기를 좋아함.",
+      "candidateStatic": true,
+      "candidateWalk": true,
+      "candidateV8Trial": true,
+      "candidateNote": "기존 원화 유지. 눈과 머리의 색조, 땋은 머리와 치마의 전환이 다르다는 기존 검수 기록."
     },
     {
       "id": "npc_ext40_004",
@@ -53,7 +65,11 @@
       "approved": false,
       "integrated": false,
       "note": "",
-      "personality": "말투가 퉁명스럽고 자존심이 강하지만 맡은 일은 책임지는 성격."
+      "personality": "말투가 퉁명스럽고 자존심이 강하지만 맡은 일은 책임지는 성격.",
+      "candidateStatic": true,
+      "candidateWalk": true,
+      "candidateV8Trial": true,
+      "candidateNote": "정지·걷기 신규 원화. 전령 가방과 적갈색 목도리 유지. 앞뒤 접지 프레임에서 양발 교대가 약함."
     },
     {
       "id": "npc_ext40_005",
@@ -67,7 +83,11 @@
       "integrated": false,
       "note": "정지·걷기 피부색 및 두건 무늬 차이 재검수",
       "walkPreview": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADYAAABICAMAAACKs/ZeAAAAYFBMVEWdcFBiWUmziV2MWDjQmV4bFBPdspRqUDn107k8REP02sVHJx7Hhz45QDw6PkCzgT7Df2EAAABTNS1wRTgoGhg2JiNGKyYxIR3xyKxQWVRVYVt6TEGHVkjPl1JlPDE3NjLKhbgUAAAAIHRSTlP//////////////////////wD//////////////////20NHeoAAAR6SURBVHjaxVdrk+MoDBQvO/O4x0hIgMH2//+XR2YTWzhXtVV7V7X5MpOOGrDULWH4+qUPPP9J6fpTii9IutACrHZhHRItrMtAjLAeyIP2WSvbXQd9NkpmQHyrbN40bbYWqM3lOHJHWsM2G3Mg7h4Ds/EnDSttGUQtLq1RrqgQvCNN3tJJ4xbahE09nNRAAHVE2uQq80ET9jlnkngcsiJ0ZIp8HJLTNyICB43Qi0ss27m0cUyRmQ6kiuMWY6IzJUJMJlukI+HCArfJizkQJHG55I3ooCX2EzqY6Cy5vBuUaWpn1TgHwjzhuRti9ttfDvAIIoTdkfN4LIQIBT5yQ53JOCPSUNxsaHOTVhwDJfcjkU+VrD6aaDTNANI6ICtHXswgLozxhqsOYg8wym33Oa376ABMdJE78nY1AMQX46BcgnTRjrS80H7Rpv+fu1+C45XmbSllCDFLWS6IWQ4EHjr16/J07kMmfjVGN4XakWKSonFs4GA354NCgs3+EctZysqAduZiNE1a11w8TbndupfRxHM7yhsQlgcCj94Wq7AN9khHBtrEL/Op7tskJCvsnyftlls3Nyst5VxjY15HpLcEP4qrH7IKqmR3b4eqlZIiC9ZEiiY4WRuaejp836xlUpILN5ggVLVbDnx7J9IixFsWimr7nOKtPwnqlJCbpviBiufIbg7xTOUHIWfcqKpDMrEX1nKK/QTb4KZYdi/DDMA5mjIPrL1LYh7EReDLPIhrzmLADUFh9fNF9fMOzxTdaXG+f9PZfzTGEbiXfmO123fC6EJrhsfv9+Yrv9nd/PPZfYroSVtKWcaYcvV7j1mWkfa29A9cWcvQle8hZezKc28cRdP4G/HD1aGznkv/+ANdEbCKkoktszOga2mLA+MHKZu9cB+mqr6G32IQUln5I5UYnpPzm+b7RWXrUzkeysV+vdk4tdMT1hqPLE2UTXG1feTnpqTVxd6Hh5qvuE6YXa5y0CqLnSzZRueAl0xTltNvvbVNYNHr2U29LTnrTncJTUyOzlN3Zcc+Xjcn57PN6E3vgk6dqDdTWSmeSdo47v2aQCJqducFA2t3S95FopYX5sIxjbO7mD3h4FPoMxjggvDT3s8fAuPFDBDwouVExziFQ9yUrkH/MoTji9+uxkn0YiWR3zy7Of7c3Zxe3L2s67Dz3hE/ts5lses60P40q8Gqrz1vHdkGZC++x6hr6Jc3O0SwUfcNY8V6VZSuiNJjfjzMQ1wmUGrUTjMnw7g1CGftguGNq2Q8aMEYidTn51GXiJbRkGoTsFtJVQKoQwburbpllZM5EoaaVZv4lHqPySeNhIiH0ZGkW1fP0j5Zarf7MANwE+jTVGUEK09THipX49TvyvoW9MVIH/g+3fTiTt5vaRhc3cfvN+VuRl43DkHvFi1GfcOuKG7bU9a79feUsJgwXHklcNa7fcdYN4rL92vJOD3n3vJHZF/NPL72ff0NK+RRu4cAH6XsrxTHuxM8sb4wORysTOMy9x/duBu75w9qeTe/XHnnFv+LTf8BPCoCLinmnxYAAAAASUVORK5CYII=",
-      "personality": "사교적이고 자신감 넘치는 성인 상인. 능청스럽고 협상에 능함."
+      "personality": "사교적이고 자신감 넘치는 성인 상인. 능청스럽고 협상에 능함.",
+      "candidateStatic": true,
+      "candidateWalk": true,
+      "candidateV8Trial": true,
+      "candidateNote": "기존 원화 유지. 걷기 피부색과 두건 무늬가 정지와 다르다는 기존 검수 기록."
     },
     {
       "id": "npc_ext40_006",
@@ -80,7 +100,11 @@
       "approved": false,
       "integrated": false,
       "note": "걷기 원화 12프레임 분리·파일검사 완료, 같은 발 반복으로 시각 보류 · 실게임 미검증",
-      "personality": "예의 바르고 지적 호기심이 강함. 사소한 부분까지 꼼꼼히 따짐."
+      "personality": "예의 바르고 지적 호기심이 강함. 사소한 부분까지 꼼꼼히 따짐.",
+      "candidateStatic": true,
+      "candidateWalk": true,
+      "candidateV8Trial": true,
+      "candidateNote": "기존 정지 원화 유지. 네 방향 걷기 3번을 각각 재작화해 같은 발이 반복되는 자세를 교체. 측면 보폭과 외투 폭의 전환은 재검수 필요."
     },
     {
       "id": "npc_ext40_007",
@@ -93,7 +117,11 @@
       "approved": false,
       "integrated": false,
       "note": "걷기 원화 대기 · 격리 후보 미끄러짐 코드 수정, 실제 화면 재검수 대기",
-      "personality": "털털하고 부지런하며 정이 많음. 동물과 이웃을 잘 챙김."
+      "personality": "털털하고 부지런하며 정이 많음. 동물과 이웃을 잘 챙김.",
+      "candidateStatic": true,
+      "candidateWalk": true,
+      "candidateV8Trial": true,
+      "candidateNote": "기존 정지 원화 유지. 걷기 신규 원화. 정면·후면 접지 프레임에서 양발 교대가 약함."
     },
     {
       "id": "npc_ext40_008",
@@ -106,7 +134,11 @@
       "approved": false,
       "integrated": false,
       "note": "걷기 원화 대기 · 격리 후보 미끄러짐 코드 수정, 실제 화면 재검수 대기",
-      "personality": "무뚝뚝하고 직설적이지만 의리가 깊은 장인."
+      "personality": "무뚝뚝하고 직설적이지만 의리가 깊은 장인.",
+      "candidateStatic": true,
+      "candidateWalk": true,
+      "candidateV8Trial": true,
+      "candidateNote": "기존 정지 원화 유지. 걷기 신규 원화. 정면·후면 접지 프레임에서 양발 교대가 약함."
     },
     {
       "id": "npc_ext40_009",
@@ -119,7 +151,11 @@
       "approved": false,
       "integrated": false,
       "note": "",
-      "personality": "잔소리가 많고 깐깐하지만 손주 같은 아이들에게 약한 할머니."
+      "personality": "잔소리가 많고 깐깐하지만 손주 같은 아이들에게 약한 할머니.",
+      "candidateStatic": true,
+      "candidateWalk": true,
+      "candidateV8Trial": true,
+      "candidateNote": "정지·걷기 신규 원화. 회색 머리와 재봉사 앞치마 유지. 정면 접지 프레임의 양발 차이가 약함."
     },
     {
       "id": "npc_ext40_010",
@@ -132,7 +168,223 @@
       "approved": false,
       "integrated": false,
       "note": "",
-      "personality": "느긋하고 고집 센 할아버지. 정원 일에 자부심이 있고 옛날이야기를 좋아함."
+      "personality": "느긋하고 고집 센 할아버지. 정원 일에 자부심이 있고 옛날이야기를 좋아함.",
+      "candidateStatic": true,
+      "candidateWalk": true,
+      "candidateV8Trial": true,
+      "candidateNote": "정지·걷기 신규 원화. 녹색 모자와 황토색 조끼 유지. 정면 접지 프레임의 양발 차이가 약함."
+    },
+    {
+      "id": "npc_ext40_011",
+      "name": "헤다",
+      "age": "중년",
+      "role": "곡물 농부",
+      "personality": "실용적이고 엄하지만 곤란한 이웃에게 먼저 손을 내민다.",
+      "staticCol": null,
+      "walkCol": null,
+      "approved": false,
+      "integrated": false,
+      "candidateStatic": true,
+      "candidateWalk": true,
+      "candidateV8Trial": true,
+      "candidateNote": "정면과 측면에서 팔·다리 교대가 구분됨. 후면은 두 착지 장면에서 어느 발이 앞으로 오는지 작게 읽힘."
+    },
+    {
+      "id": "npc_ext40_012",
+      "name": "오르웬",
+      "age": "중년",
+      "role": "마을 양치기",
+      "personality": "느긋하고 말수가 적으며 무심한 농담으로 긴장을 푼다.",
+      "staticCol": null,
+      "walkCol": null,
+      "approved": false,
+      "integrated": false,
+      "candidateStatic": true,
+      "candidateWalk": true,
+      "candidateV8Trial": true,
+      "candidateNote": "측면의 팔다리 교대와 양치기 복장이 구분됨. 정면과 후면에서 첫 장과 마지막 장의 선행 발이 같아 보임."
+    },
+    {
+      "id": "npc_ext40_013",
+      "name": "리네",
+      "age": "중년",
+      "role": "제빵사",
+      "personality": "재치 있고 손님 이름을 잘 기억한다. 일을 시작하면 무섭도록 꼼꼼하다.",
+      "staticCol": null,
+      "walkCol": null,
+      "approved": false,
+      "integrated": false,
+      "candidateStatic": true,
+      "candidateWalk": true,
+      "candidateV8Trial": true,
+      "candidateNote": "제빵 모자와 앞치마는 선명함. 정면과 후면의 두 접지 장면이 너무 유사하고 좌측 앞발 차이가 작음."
+    },
+    {
+      "id": "npc_ext40_014",
+      "name": "바스코",
+      "age": "중년",
+      "role": "도공",
+      "personality": "말수가 적고 성급한 주문에는 단호하다. 초보 장인에게는 인내심이 많다.",
+      "staticCol": null,
+      "walkCol": null,
+      "approved": false,
+      "integrated": false,
+      "candidateStatic": true,
+      "candidateWalk": true,
+      "candidateV8Trial": true,
+      "candidateNote": "도공 앞치마와 골격은 유지됨. 정면 접지에서 내민 팔과 발이 반복되고 우측의 양발 교대 폭이 작음."
+    },
+    {
+      "id": "npc_ext40_015",
+      "name": "오데트",
+      "age": "노년",
+      "role": "세탁장 관리인",
+      "personality": "수다를 좋아하고 이웃의 형편을 두루 기억한다. 부탁받은 일은 잊지 않는다.",
+      "staticCol": null,
+      "walkCol": null,
+      "approved": false,
+      "integrated": false,
+      "candidateStatic": true,
+      "candidateWalk": true,
+      "candidateV8Trial": true,
+      "candidateNote": "인디고 숄과 회색 올림머리가 방향마다 구분됨. 좌측과 후면의 첫 장과 마지막 장에서 선행 발이 같아 보임."
+    },
+    {
+      "id": "npc_ext40_016",
+      "name": "코린",
+      "age": "중년",
+      "role": "양봉가",
+      "personality": "신중하고 호기심이 많다. 다른 사람도 차분히 기다려 주는 편이다.",
+      "staticCol": null,
+      "walkCol": null,
+      "approved": false,
+      "integrated": false,
+      "candidateStatic": true,
+      "candidateWalk": true,
+      "candidateV8Trial": true,
+      "candidateNote": "정면의 교대와 복장의 실루엣이 뚜렷함. 측면 접지 포즈가 비슷하며 후면의 옆주머니가 사라지는 구간이 있음."
+    },
+    {
+      "id": "npc_ext40_017",
+      "name": "메이든",
+      "age": "중년",
+      "role": "가죽공",
+      "personality": "자부심이 강하지만 마을 아이들의 낡은 가방은 말없이 고쳐 준다.",
+      "staticCol": null,
+      "walkCol": null,
+      "approved": false,
+      "integrated": false,
+      "candidateStatic": true,
+      "candidateWalk": true,
+      "candidateV8Trial": true,
+      "candidateNote": "첫 생성의 발밑 그림자를 피하기 위해 단색 배경으로 다시 제작. 측면 팔 교대는 개선됐으나 후면에서 몸이 대각선으로 돌아가고 통과 자세가 정지와 유사함."
+    },
+    {
+      "id": "npc_ext40_018",
+      "name": "휴고",
+      "age": "중년",
+      "role": "수레 목공",
+      "personality": "호탕하고 부지런하다. 문제가 생기면 말을 아끼고 손부터 움직인다.",
+      "staticCol": null,
+      "walkCol": null,
+      "approved": false,
+      "integrated": false,
+      "candidateStatic": true,
+      "candidateWalk": true,
+      "candidateV8Trial": true,
+      "candidateNote": "첫 생성의 발밑 그림자를 피하기 위해 단색 배경으로 다시 제작. 양측면은 팔 교대가 읽히며 정면 선행 발과 후면 접지 프레임을 다시 그려야 함."
+    },
+    {
+      "id": "npc_ext40_019",
+      "name": "율리아",
+      "age": "중년",
+      "role": "치즈 장인",
+      "personality": "씩씩하고 손이 빠르다. 이웃의 손맛을 칭찬하는 데 인색하지 않다.",
+      "staticCol": null,
+      "walkCol": null,
+      "approved": false,
+      "integrated": false,
+      "candidateStatic": true,
+      "candidateWalk": true,
+      "candidateV8Trial": true,
+      "candidateNote": "앞치마와 머릿수건이 전 방향에서 유지되고 후면 교대가 읽힘. 정면에서는 첫 장과 마지막 장에서 같은 부츠가 앞으로 옴."
+    },
+    {
+      "id": "npc_ext40_020",
+      "name": "셀레스트",
+      "age": "노년",
+      "role": "여관 주인",
+      "personality": "이야기를 잘 들어주고 여행자의 이름과 좋아하는 음식을 오래 기억한다.",
+      "staticCol": null,
+      "walkCol": null,
+      "approved": false,
+      "integrated": false,
+      "candidateStatic": true,
+      "candidateWalk": true,
+      "candidateV8Trial": true,
+      "candidateNote": "노년 얼굴과 올림머리가 선명함. 측면 양팔의 전후 움직임이 약하고 정면 착지의 선행 발이 반복됨."
+    },
+    {
+      "id": "npc_ext40_021",
+      "name": "베카",
+      "age": "중년",
+      "role": "채소 농부",
+      "personality": "한번 약속한 일은 꼭 지킨다. 무뚝뚝한 말투로 도와줄 일을 먼저 물어본다.",
+      "staticCol": null,
+      "walkCol": null,
+      "approved": false,
+      "integrated": false,
+      "candidateStatic": true,
+      "candidateWalk": true,
+      "candidateV8Trial": true,
+      "candidateNote": "짚모자·앞치마를 방향마다 유지했고 측면의 팔 교대가 보임. 전후면의 양발 접지를 다시 그려야 함."
+    },
+    {
+      "id": "npc_ext40_022",
+      "name": "마테오",
+      "age": "노년",
+      "role": "방앗간지기",
+      "personality": "성미가 느긋하고 계산이 빠르다. 손님이 오면 밀가루에 관한 옛날이야기를 들려준다.",
+      "staticCol": null,
+      "walkCol": null,
+      "approved": false,
+      "integrated": false,
+      "candidateStatic": true,
+      "candidateWalk": true,
+      "candidateV8Trial": true,
+      "candidateNote": "회색 콧수염과 밀가루 묻은 조끼가 유지됨. 양 측면 보폭과 정면 선행 발이 반복됨."
+    },
+    {
+      "id": "npc_ext40_023",
+      "name": "피아",
+      "age": "성인",
+      "role": "생선 상인",
+      "personality": "목소리가 크고 흥정이 빠르다. 장이 끝난 뒤에는 골목의 고양이를 돌본다.",
+      "staticCol": null,
+      "walkCol": null,
+      "approved": false,
+      "integrated": false,
+      "candidateStatic": true,
+      "candidateWalk": true,
+      "candidateV8Trial": true,
+      "species": "엘프",
+      "candidateNote": "엘프의 귀와 물빛 앞치마가 네 방향에서 읽힘. 정면 및 우측의 두 접지 자세에서 같은 발이 선행하는 부분 재작화 필요."
+    },
+    {
+      "id": "npc_ext40_024",
+      "name": "세드릭",
+      "age": "중년",
+      "role": "통장이",
+      "personality": "정밀하고 차분하다. 일하다가 항의하는 손님에게도 예의를 잃지 않는다.",
+      "staticCol": null,
+      "walkCol": null,
+      "approved": false,
+      "integrated": false,
+      "candidateStatic": true,
+      "candidateWalk": true,
+      "candidateV8Trial": true,
+      "species": "드워프",
+      "candidateNote": "드워프 성인의 짧고 넓은 체형과 사각 수염이 유지됨. 정면 교대는 읽히나 측면 보폭과 통과에서 몸통 흔들림을 다시 확인해야 함."
     }
   ]
 }
