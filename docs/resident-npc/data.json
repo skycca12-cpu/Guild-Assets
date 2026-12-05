@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-05 · 걷기 후보 4명",
   "goal": 40,
   "rows": [
     {
@@ -32,11 +32,12 @@
       "age": "청소년",
       "role": "견습 약초 채집가",
       "staticCol": 2,
-      "walkCol": null,
+      "walkCol": 0,
       "previewTest": true,
       "approved": false,
       "integrated": false,
-      "note": ""
+      "note": "정지·걷기 눈 색과 머리 색조 차이 재검수",
+      "walkPreview": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADYAAABICAMAAACKs/ZeAAAAYFBMVEWVbFXcq5HUnGthUDOxj2YmGxiEVD2znI342sReWkOChjT41Zp7gT0AAABONjY2JicoGhpaQURXPkH0ybBxWE9DLS1vRzr007hpY0hkSEbQqY8tHiEyIRtiPDGOaFashm4tg54cAAAAIHRSTlP/////////////////AP///////////////////////9AeG8gAAAMPSURBVHja5VZHkttADJwhlXZtAZjEHP7/S0NrUWaDrj3YVd6DdWMLPQHTDcDd/+jnvoZGYv8qbBFiQ2OiECBk7CkiwjG+YjZaCCESrBxCT4A8Yrb9ftKKAkQRlz4ggWKMe9pIzreCu+XqBghT8P783G47pG+ThxRwShbxqfUEdxORTAVSwkx4W2HJPOIDZOcqzHa3XCxSdd9MJv26coa7DW4J8JZ1tfZJgJbEea5BB8UP7gxI0y7nd6CRd9dm2gdNw+ATSE9ONz9PeLdeWkZ5SaqM3jhNZ7GarI0AmQ4yz3KUcnMQ7pFGX+y3f0qTg7s/RZ60qK4Ebd0DhYiIGvCFuKdxe7Uu1ICQ1e97m4763QewqWgpiVACiroGEXl4O6DfztcQSty7UhwFDntkuoa4IU9am6hCm6ZEHm2qMZ7IZJJJjJQlHpBXzEY7MVkpsxV3/Qt5ZjIxZWdfqcKi4D11J1MUVmrM6mVJBsmFJ0M7tU6w5p/adZoRGV5NYDtZxWK1tLbmuuJEIJM0q0mtT8tk9Zvu5gEeX71ZfLbrNKRF9/9x972UQ8H7pJu7Xau825Z7QKhHWsg5YxQpFOBJQp9zhHdj6ndjwIciwgOI2IRDxKIwxqIQ8T5ICw4iUW8SsHeTfhNIWWmISNnFbCmR2sw8Ra2MrYsVGdHdU9flN7Ry13U4BYkiHWYyc7V4WHuqOr8IlpKKtrb8pNUDr8uALV+rAkigHsRTAlpDCRu1Im17MohvO9s6kp0Dpb1aRJLV5DRbBRINB5U2Bymzpc1kK6eWzv+pd//Gy8eUHCbzu7ZAdMBdGy40YfUSR+OAD09CkCLqNwEkRtu7dZ0etlMHankZ94jG1DTuabqXSIETaZ3II474URgPSTyX5DEhVUkJFiqO0w0n88JGlMyMM6/ehF8G3DLJ+Zt5gXPOs3HAG7WGdlLDJeydlZ0C3NwmpE2LO+OzfR+vFTa4d74U89z1ZTihvZrLICsgF7cOt+NgeHD3DYFexA6GKgdp5NBz8VvuS4O0B6UpJt92UNB8N/mvjPMDXArO3xer+zIAAAAASUVORK5CYII="
     },
     {
       "id": "npc_ext40_004",
@@ -56,11 +57,12 @@
       "age": "청년",
       "role": "여행 상인",
       "staticCol": 3,
-      "walkCol": null,
+      "walkCol": 0,
       "previewTest": true,
       "approved": false,
       "integrated": false,
-      "note": ""
+      "note": "정지·걷기 피부색 및 두건 무늬 차이 재검수",
+      "walkPreview": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADYAAABICAMAAACKs/ZeAAAAYFBMVEWdcFBiWUmziV2MWDjQmV4bFBPdspRqUDn107k8REP02sVHJx7Hhz45QDw6PkCzgT7Df2EAAABTNS1wRTgoGhg2JiNGKyYxIR3xyKxQWVRVYVt6TEGHVkjPl1JlPDE3NjLKhbgUAAAAIHRSTlP//////////////////////wD//////////////////20NHeoAAAR6SURBVHjaxVdrk+MoDBQvO/O4x0hIgMH2//+XR2YTWzhXtVV7V7X5MpOOGrDULWH4+qUPPP9J6fpTii9IutACrHZhHRItrMtAjLAeyIP2WSvbXQd9NkpmQHyrbN40bbYWqM3lOHJHWsM2G3Mg7h4Ds/EnDSttGUQtLq1RrqgQvCNN3tJJ4xbahE09nNRAAHVE2uQq80ET9jlnkngcsiJ0ZIp8HJLTNyICB43Qi0ss27m0cUyRmQ6kiuMWY6IzJUJMJlukI+HCArfJizkQJHG55I3ooCX2EzqY6Cy5vBuUaWpn1TgHwjzhuRti9ttfDvAIIoTdkfN4LIQIBT5yQ53JOCPSUNxsaHOTVhwDJfcjkU+VrD6aaDTNANI6ICtHXswgLozxhqsOYg8wym33Oa376ABMdJE78nY1AMQX46BcgnTRjrS80H7Rpv+fu1+C45XmbSllCDFLWS6IWQ4EHjr16/J07kMmfjVGN4XakWKSonFs4GA354NCgs3+EctZysqAduZiNE1a11w8TbndupfRxHM7yhsQlgcCj94Wq7AN9khHBtrEL/Op7tskJCvsnyftlls3Nyst5VxjY15HpLcEP4qrH7IKqmR3b4eqlZIiC9ZEiiY4WRuaejp836xlUpILN5ggVLVbDnx7J9IixFsWimr7nOKtPwnqlJCbpviBiufIbg7xTOUHIWfcqKpDMrEX1nKK/QTb4KZYdi/DDMA5mjIPrL1LYh7EReDLPIhrzmLADUFh9fNF9fMOzxTdaXG+f9PZfzTGEbiXfmO123fC6EJrhsfv9+Yrv9nd/PPZfYroSVtKWcaYcvV7j1mWkfa29A9cWcvQle8hZezKc28cRdP4G/HD1aGznkv/+ANdEbCKkoktszOga2mLA+MHKZu9cB+mqr6G32IQUln5I5UYnpPzm+b7RWXrUzkeysV+vdk4tdMT1hqPLE2UTXG1feTnpqTVxd6Hh5qvuE6YXa5y0CqLnSzZRueAl0xTltNvvbVNYNHr2U29LTnrTncJTUyOzlN3Zcc+Xjcn57PN6E3vgk6dqDdTWSmeSdo47v2aQCJqducFA2t3S95FopYX5sIxjbO7mD3h4FPoMxjggvDT3s8fAuPFDBDwouVExziFQ9yUrkH/MoTji9+uxkn0YiWR3zy7Of7c3Zxe3L2s67Dz3hE/ts5lses60P40q8Gqrz1vHdkGZC++x6hr6Jc3O0SwUfcNY8V6VZSuiNJjfjzMQ1wmUGrUTjMnw7g1CGftguGNq2Q8aMEYidTn51GXiJbRkGoTsFtJVQKoQwburbpllZM5EoaaVZv4lHqPySeNhIiH0ZGkW1fP0j5Zarf7MANwE+jTVGUEK09THipX49TvyvoW9MVIH/g+3fTiTt5vaRhc3cfvN+VuRl43DkHvFi1GfcOuKG7bU9a79feUsJgwXHklcNa7fcdYN4rL92vJOD3n3vJHZF/NPL72ff0NK+RRu4cAH6XsrxTHuxM8sb4wORysTOMy9x/duBu75w9qeTe/XHnnFv+LTf8BPCoCLinmnxYAAAAASUVORK5CYII="
     },
     {
       "id": "npc_ext40_006",
