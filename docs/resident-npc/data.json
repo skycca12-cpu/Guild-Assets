@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05 · 자경단 8명 그래픽 승인 추가 · 40명 주민 승인 상태 유지",
+  "updated": "2026-12-05 · 유안·세라·도란 걷기 미리보기",
   "goal": 48,
   "rows": [
     {
@@ -105,7 +105,8 @@
       "candidateStatic": true,
       "candidateWalk": true,
       "candidateV8Trial": true,
-      "candidateNote": "기존 정지 원화 유지. 네 방향 걷기 3번을 각각 재작화해 같은 발이 반복되는 자세를 교체. 측면 보폭과 외투 폭의 전환은 재검수 필요."
+      "candidateNote": "기존 정지 원화 유지. 네 방향 걷기 3번을 각각 재작화해 같은 발이 반복되는 자세를 교체. 측면 보폭과 외투 폭의 전환은 재검수 필요.",
+      "publicWalkPreviewCell": 33
     },
     {
       "id": "npc_ext40_007",
@@ -122,7 +123,8 @@
       "candidateStatic": true,
       "candidateWalk": true,
       "candidateV8Trial": true,
-      "candidateNote": "기존 정지 원화 유지. 걷기 신규 원화. 정면·후면 접지 프레임에서 양발 교대가 약함."
+      "candidateNote": "기존 정지 원화 유지. 걷기 신규 원화. 정면·후면 접지 프레임에서 양발 교대가 약함.",
+      "publicWalkPreviewCell": 34
     },
     {
       "id": "npc_ext40_008",
@@ -139,7 +141,8 @@
       "candidateStatic": true,
       "candidateWalk": true,
       "candidateV8Trial": true,
-      "candidateNote": "기존 정지 원화 유지. 걷기 신규 원화. 정면·후면 접지 프레임에서 양발 교대가 약함."
+      "candidateNote": "기존 정지 원화 유지. 걷기 신규 원화. 정면·후면 접지 프레임에서 양발 교대가 약함.",
+      "publicWalkPreviewCell": 35
     },
     {
       "id": "npc_ext40_009",

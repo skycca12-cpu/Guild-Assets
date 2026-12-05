@@ -12,7 +12,7 @@
 .npc-sprite-box{background:conic-gradient(#42394a 25%,#292331 0 50%,#42394a 0 75%,#292331 0) 0 0/12px 12px;padding:2px;border-radius:4px}
 .npc-status{font-size:12px;color:var(--gold,#f1b879)}.npc-filters{display:flex;gap:12px;flex-wrap:wrap;align-items:end}.npc-filters label{display:grid;gap:4px}.npc-hint{font-size:13px;line-height:1.7}.npc-card small{display:block}
 .npc-sprite-box--preview{padding:1px}
-.npc-preview{width:56px;height:56px;background-image:url(resident-preview-28.png);background-size:1344px 1344px}
+.npc-preview{width:56px;height:56px;background-image:url(resident-preview-28.png?v=20261205-all40);background-size:1344px 1344px}
 .npc-preview-note{font-size:12px;color:var(--muted,#b9a9b7)}
 </style></head><body><header><div><small>던전은 오늘도 영업 중 · 그래픽 에셋</small><h1>마을 NPC</h1></div><small id="npc-updated" role="status">불러오는 중</small></header>
 <main><p class="back"><a href="../#assets">← 그래픽 에셋 · 카테고리</a> · <a href="../#dialogue">대사·이벤트</a></p>
@@ -43,22 +43,27 @@ let frame = 0;
 
 const hasStatic = row => row.candidateStatic === true || row.staticCol != null;
 const hasWalk = row => row.candidateWalk === true || row.walkCol != null;
-const hasSheet = row => Number.isInteger(row.publicPreviewCell) && row.publicPreviewCell >= 0 && row.publicPreviewCell < previewCapacity;
+const previewCell = (row, walking) => walking ? (row.publicWalkPreviewCell ?? row.publicPreviewCell) : row.publicPreviewCell;
+const hasSheet = (row, walking) => {
+  const cell = previewCell(row, walking);
+  return Number.isInteger(cell) && cell >= 0 && cell < previewCapacity;
+};
 const hasMilitiaPreview = row => typeof row.militiaPreviewFile === "string" && /^militia-preview\/npc_militia_04[1-8]\.png$/.test(row.militiaPreviewFile);
 const hasStaticPreview = row => hasMilitiaPreview(row) || hasSheet(row) || row.staticCol != null;
-const hasWalkPreview = row => hasMilitiaPreview(row) || hasSheet(row) || row.walkCol != null;
+const hasWalkPreview = row => hasMilitiaPreview(row) || hasSheet(row, true) || row.walkCol != null;
 const status = row => row.designApproved ? "design" : row.approved ? "approved" : hasWalk(row) ? "walk" : hasStatic(row) ? "static" : "waiting";
 
 function views(row, walking) {
   const group = node("div");
   group.className = "npc-views";
-  const hasPublicSheet = hasSheet(row);
+  const cell = previewCell(row, walking);
+  const hasPublicSheet = hasSheet(row, walking);
   const isMilitia = hasMilitiaPreview(row);
   const step = hasPublicSheet ? 56 : 54;
   const firstColumn = isMilitia ? (walking ? 0 : 1) : hasPublicSheet
-    ? (row.publicPreviewCell % previewColumns) * 4 + (walking ? 1 : 0)
+    ? (cell % previewColumns) * 4 + (walking ? 1 : 0)
     : (walking ? row.walkCol : row.staticCol);
-  const firstRow = hasPublicSheet ? Math.floor(row.publicPreviewCell / previewColumns) * 4 : 0;
+  const firstRow = hasPublicSheet ? Math.floor(cell / previewColumns) * 4 : 0;
 
   for (const [direction, caption] of dirs.entries()) {
     const figure = node("figure");
